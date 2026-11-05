@@ -1,0 +1,22 @@
+FROM python:3.12-slim
+
+COPY --from=ghcr.io/astral-sh/uv:0.9.28 /uv /uvx /bin/
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    UV_COMPILE_BYTECODE=1 \
+    UV_LINK_MODE=copy \
+    PATH="/app/apps/api/.venv/bin:$PATH" \
+    SOURCE_REGISTER_PATH=/app/data/sources.json
+
+WORKDIR /app/apps/api
+COPY apps/api/pyproject.toml apps/api/uv.lock ./
+RUN uv sync --frozen --no-dev
+
+COPY apps/api/jiuzhou_api ./jiuzhou_api
+COPY data/sources.json /app/data/sources.json
+
+RUN useradd --create-home --uid 10001 jiuzhou
+USER jiuzhou
+EXPOSE 8000
+CMD ["uvicorn", "jiuzhou_api.main:app", "--host", "0.0.0.0", "--port", "8000"]
