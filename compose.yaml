@@ -9,10 +9,12 @@ services:
       SOURCE_REGISTER_PATH: /app/data/sources.json
       ATLAS_DATA_PATH: /app/data/atlas/places.json
       TERRITORIES_DATA_DIR: /app/data/territories
+      CHINA_DIVISIONS_PATH: /app/.local/china-divisions/divisions.geojson.gz
     volumes:
       - ./data/sources.json:/app/data/sources.json:ro
       - ./data/atlas/places.json:/app/data/atlas/places.json:ro
       - ./data/territories:/app/data/territories:ro
+      - ./.local/china-divisions:/app/.local/china-divisions:ro
     ports:
       - "127.0.0.1:${API_PORT:-8000}:8000"
     healthcheck:

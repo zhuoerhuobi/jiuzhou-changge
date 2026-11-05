@@ -12,9 +12,15 @@ dataset 保存来源、归属、实际记录数量、年份范围、采集年份
 
 `data/territories/territories.geojson.gz` 保存 Cliopatria 的时期多边形，每条包含稳定 entityId、唯一时期 id、中文名与源名、polity/relation 类型、有效起讫年、Polygon/MultiPolygon、定位点、范围框、颜色和出处。源 components/memberOf 关系保留，避免把宗主范围与地方政权合并成一个国家。
 
-按 `startYear <= year <= endYear` 获取当年的全球记录。源中6条结束于0年的区间在本项目无零年表示下结束于前1年，原值保留；这不改变任一非零年份的包含关系。`index.json` 的 changeYears 包含开始年与结束后的第一年，前后端可按变化区间复用相同图形。文件更新会刷新后端解析缓存。
+按 `startYear <= year <= endYear` 获取当年的中国及周边记录。源中6条结束于0年的区间在本项目无零年表示下结束于前1年，原值保留；这不改变任一非零年份的包含关系。`index.json` 的 changeYears 包含开始年与结束后的第一年，前后端可按变化区间复用相同图形。文件更新会刷新后端解析缓存。
 
-客户端用实际出现在视野中的多边形组织国家与势力列表；世界视角与中国视角使用同一份数据。几何简化参数、来源版本与校验值见 provenance.json，名称映射独立于几何和源时间。
+区域窗口由索引顶层 regionBounds 定义。多边形按窗口裁剪；borderGeometry 是原始边界与窗口的交集，裁剪产生的矩形边缘不当作历史国界绘制。客户端按实际视野组织政权与势力列表，几何、来源和校验信息见 provenance.json。
+
+## 中国内部区划
+
+公开索引位于 `data/china-divisions/index.json`；几何位于 `.local/china-divisions/divisions.geojson.gz`，可由 `CHINA_DIVISIONS_PATH` 覆盖。每条保存 id、name、level、typeName、有效年代、隶属、出处、labelPoint、bbox 和 Polygon/MultiPolygon。
+
+level 包括 polity（局部政权）、province（州/路/省）、prefecture（府/州/郡）、county（县）。具体历史名称以 typeName 为准，不把古代所有一级区划称为省。截面记录有 snapshotYear 且仅当年生效；每个 level 独立优先当年截面，其他层仍可读取连续时期记录。
 
 ## 核心关系
 
@@ -70,7 +76,9 @@ Tour → 分步关联实体与主张
 | GET /api/v1/overview | 当前数据集 ID、实际地点与来源数、模块状态 |
 | GET /api/v1/atlas | 地图数据集信息与全部已导入的地点记录，供前端按年份/名称筛选 |
 | GET /api/v1/territories/index | 疆域数据集、有效年范围、变化年份与朝代入口 |
-| GET /api/v1/territories?year=1100 | 当前年份的全球国家与势力 GeoJSON，含来源与时期信息 |
+| GET /api/v1/territories?year=1100 | 当前年份中国及周边政权与势力 GeoJSON，含来源与时期信息 |
+| GET /api/v1/china-divisions/index | 中国内部区划的层级、年代、截面年份和来源覆盖 |
+| GET /api/v1/china-divisions?year=1911&level=county | 当年的内部行政区划 GeoJSON，level可为all/polity/province/prefecture/county |
 | GET /api/v1/sources | 从 data/sources.json 读取的来源登记列表 |
 | GET /docs | FastAPI 交互式接口文档 |
 
