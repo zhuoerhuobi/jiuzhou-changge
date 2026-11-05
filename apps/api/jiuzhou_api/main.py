@@ -2,18 +2,27 @@
 
 from typing import Literal
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.middleware.gzip import GZipMiddleware
+from fastapi.responses import JSONResponse
 from pydantic import ValidationError
 
 from jiuzhou_api.atlas import Atlas, load_atlas
 from jiuzhou_api.domain import Contract, Source
 from jiuzhou_api.registry import load_sources
+from jiuzhou_api.territories import (
+    TerritoryCollection,
+    TerritoryIndex,
+    load_territories,
+    load_territory_index,
+)
 
 app = FastAPI(
     title="九州长歌 API",
     version="0.1.0",
-    description="历史地点地图、来源登记与项目概况。当前数据来自版本化文件，数据库尚未接入。",
+    description="历史疆域、地点地图、来源登记与项目概况。数据来自版本化文件，数据库尚未接入。",
 )
+app.add_middleware(GZipMiddleware, minimum_size=1024)
 
 
 class Health(Contract):
@@ -62,6 +71,17 @@ def current_atlas() -> Atlas:
         ) from exc
 
 
+def current_territory_index() -> TerritoryIndex:
+    try:
+        return load_territory_index()
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail="历史疆域索引尚未载入。") from exc
+    except (OSError, ValidationError, ValueError) as exc:
+        raise HTTPException(
+            status_code=503, detail="历史疆域索引暂不可用，请检查配置与数据格式。"
+        ) from exc
+
+
 @app.get("/api/health", response_model=Health, tags=["运行状态"])
 def health() -> Health:
     """Liveness only; does not assert database availability or content readiness."""
@@ -94,3 +114,27 @@ def atlas() -> Atlas:
 @app.get("/api/v1/sources", response_model=list[Source], tags=["史料考据"])
 def sources() -> list[Source]:
     return registered_sources()
+
+
+@app.get("/api/v1/territories/index", response_model=TerritoryIndex, tags=["历史疆域"])
+def territory_index() -> TerritoryIndex:
+    """Dataset provenance, available years, change years and navigation periods."""
+    return current_territory_index()
+
+
+@app.get("/api/v1/territories", response_model=TerritoryCollection, tags=["历史疆域"])
+def territories(
+    year: int = Query(description="历史年份：公元前用负数，不含公元0年"),
+) -> JSONResponse:
+    """Return all global polities and relations whose inclusive year interval contains year."""
+    index = current_territory_index()
+    if year == 0 or not index.dataset.min_year <= year <= index.dataset.max_year:
+        raise HTTPException(status_code=422, detail="年份超出数据范围，或使用了不存在的公元0年。")
+    try:
+        return JSONResponse(content=load_territories(year))
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail="历史疆域数据尚未载入。") from exc
+    except (OSError, EOFError, ValidationError, ValueError) as exc:
+        raise HTTPException(
+            status_code=503, detail="历史疆域数据暂不可用，请检查配置与数据格式。"
+        ) from exc
