@@ -54,6 +54,7 @@
 .division-snapshots button{border:0;border-bottom:1px solid #4e6755;padding:2px 0;background:none;color:#c5c7a3;font-size:9px}
 .division-snapshots button:hover{color:var(--gold)}
 .map-legend .division-key{width:13px;height:1px;border-radius:0;background:#ccd6b1;box-shadow:none}
+.map-caption>p.coverage-notice{max-width:290px;padding:8px 10px;background:#142a31e8;border-left:2px solid #d6b780;color:#e0cfad;font:10px/1.8 sans-serif;letter-spacing:0}
 .division-detail h2{overflow-wrap:anywhere;font-size:27px}
 @media(max-width:1100px){.atlas-brand{min-width:228px}.atlas-header-title{font-size:10px;letter-spacing:1px}.header-actions{gap:12px}}
 @media(max-width:760px){.atlas-brand{min-width:0}.header-actions{gap:9px}.header-actions .division-toggle{font-size:9px;gap:4px}.division-layer-icon{width:11px;height:10px}.division-layer-icon::before{left:3px}.division-layer-icon::after{top:4px}.map-legend{gap:10px;flex-wrap:wrap;right:65px;line-height:1.6}.map-legend .division-legend{font-size:7px}.division-snapshots{padding-left:18px;padding-right:18px;gap:12px}.division-detail h2{font-size:24px}}

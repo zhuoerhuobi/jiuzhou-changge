@@ -17,12 +17,20 @@ import json
 import urllib.parse
 import urllib.request
 import zipfile
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import shapely
 from shapely import make_valid, set_precision
-from shapely.geometry import LineString, MultiLineString, MultiPolygon, Polygon, box, mapping, shape
+from shapely.geometry import (
+    LineString,
+    MultiLineString,
+    MultiPolygon,
+    Polygon,
+    box,
+    mapping,
+    shape,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "territories"
@@ -37,7 +45,8 @@ DOWNLOAD_URL = (
 )
 MIN_YEAR = -3400
 MAX_YEAR = 1912
-REGION_BOUNDS = (60, 0, 150, 65)
+CALIBRATION = json.loads((OUTPUT / "calibration.json").read_text(encoding="utf-8"))
+REGION_BOUNDS = tuple(CALIBRATION["regionBounds"])
 REGION = box(*REGION_BOUNDS)
 SIMPLIFICATION = 0.003
 COORDINATE_GRID = 0.00001
@@ -116,6 +125,90 @@ def next_year(year: int) -> int:
     return 1 if year == -1 else year + 1
 
 
+def previous_year(year: int) -> int:
+    return -1 if year == 1 else year - 1
+
+
+def calibrated_rows(source: dict, stats: Counter, corrections: list[dict]):
+    included = {name for group in CALIBRATION["scope"].values() for name in group}
+    periods = defaultdict(list)
+    for index, period in enumerate(CALIBRATION["periods"]):
+        periods[period["nativeName"]].append((index, period))
+    for source_row, original in enumerate(source["features"]):
+        raw = original["properties"]
+        name = raw["Name"]
+        if raw["Type"].lower() == "relation":
+            stats["diplomaticRelationsOmitted"] += 1
+            continue
+        if split_names(raw.get("Components")):
+            stats["aggregateContainersOmitted"] += 1
+            continue
+        if name not in included:
+            stats["outsideFocusedScope"] += 1
+            continue
+        start = 1 if int(raw["FromYear"]) == 0 else int(raw["FromYear"])
+        end = -1 if int(raw["ToYear"]) == 0 else int(raw["ToYear"])
+        if start > MAX_YEAR or end < MIN_YEAR:
+            stats["outsideWindow"] += 1
+            continue
+        if start > end:
+            raise ValueError(f"Reversed source interval at row {source_row}")
+        for withdrawal in CALIBRATION["withdrawals"]:
+            if "sourceRow" in withdrawal and withdrawal["sourceRow"] != source_row:
+                continue
+            if "nativeName" in withdrawal and withdrawal["nativeName"] != name:
+                continue
+            first = max(start, withdrawal.get("startYear", start))
+            if first > end:
+                continue
+            corrections.append({"sourceRow": source_row, "nativeName": name,
+                                "startYear": first, "endYear": end,
+                                "action": "withdraw", "note": withdrawal["note"],
+                                "coverageLabel": withdrawal.get("coverageLabel")})
+            stats["withdrawnSourceIntervals"] += 1
+            end = previous_year(first)
+        if start > end:
+            continue
+        matches = periods.get(name)
+        if not matches:
+            yield source_row, original, start, end, None, None
+            continue
+        for period_index, period in matches:
+            first, last = max(start, period["startYear"]), min(end, period["endYear"])
+            if first <= last:
+                yield source_row, original, first, last, period_index, period
+        corrections.append({"sourceRow": source_row, "nativeName": name,
+                            "rawFromYear": int(raw["FromYear"]),
+                            "rawToYear": int(raw["ToYear"]), "action": "constrainToPolityPeriod",
+                            "calibrationPeriods": [index for index, _ in matches]})
+
+
+def coverage_gaps(features: list[dict]) -> list[dict]:
+    """Publish missing coverage rather than extending a neighbour's geometry into it."""
+    gaps = []
+    for period in CALIBRATION["periods"]:
+        entity_name = period.get("entityName", period["name"])
+        entity_key = f"polity:{entity_name}"
+        entity_id = "cliopatria-" + hashlib.sha256(entity_key.encode()).hexdigest()[:16]
+        intervals = sorted(
+            (max(f["properties"]["startYear"], period["startYear"]),
+             min(f["properties"]["endYear"], period["endYear"]))
+            for f in features if f["properties"]["entityId"] == entity_id
+            and f["properties"]["startYear"] <= period["endYear"]
+            and f["properties"]["endYear"] >= period["startYear"]
+        )
+        cursor = max(MIN_YEAR, period["startYear"])
+        end = min(MAX_YEAR, period["endYear"])
+        for first, last in intervals:
+            if first > cursor:
+                gaps.append({"name": period["name"], "startYear": cursor,
+                             "endYear": previous_year(first)})
+            cursor = max(cursor, next_year(last))
+        if cursor <= end:
+            gaps.append({"name": period["name"], "startYear": cursor, "endYear": end})
+    return gaps
+
+
 def write_json(path: Path, value: object) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + ".tmp")
@@ -151,13 +244,14 @@ def main() -> None:
     entity_ids = set()
     changes = {MIN_YEAR, MAX_YEAR, 1}
     stats: Counter[str] = Counter()
+    corrections: list[dict] = []
 
-    for source_row, original in enumerate(source["features"]):
+    for source_row, original, start_year, end_year, period_index, period in calibrated_rows(
+        source, stats, corrections
+    ):
         raw = original["properties"]
         raw_start_year, raw_end_year = int(raw["FromYear"]), int(raw["ToYear"])
-        start_year = 1 if raw_start_year == 0 else raw_start_year
-        end_year = -1 if raw_end_year == 0 else raw_end_year
-        if (start_year, end_year) != (raw_start_year, raw_end_year):
+        if raw_start_year == 0 or raw_end_year == 0:
             stats["zeroYearIntervalsNormalized"] += 1
         if start_year > MAX_YEAR or end_year < MIN_YEAR:
             stats["outsideWindow"] += 1
@@ -169,13 +263,14 @@ def main() -> None:
             raise ValueError(f"Unexpected source kind at row {source_row}: {kind}")
         native_name = raw["Name"]
         display_name = chinese_names.get(native_name, native_name)
-        if native_name == "Later Zhou":
-            display_name = "东周" if start_year < 0 else "后周"
-        elif native_name == "Western Jin":
-            display_name = "晋朝"
-        entity_key = f"{kind}:{native_name}"
+        if period is not None:
+            display_name = period["name"]
+        entity_name = period.get("entityName", display_name) if period else native_name
+        entity_key = f"{kind}:{entity_name}"
         entity_id = "cliopatria-" + hashlib.sha256(entity_key.encode()).hexdigest()[:16]
         feature_id = f"cliopatria-{VERSION}-{source_row:05d}"
+        if period is not None:
+            feature_id += f"-{start_year}"
 
         geometry = shape(original["geometry"])
         west, south, east, north = geometry.bounds
@@ -235,13 +330,21 @@ def main() -> None:
             "seshatIds": split_names(raw.get("SeshatID")),
             "sourceRow": source_row,
         }
-        if raw.get("Wikipedia"):
+        if period is not None:
+            properties["calibrationPeriod"] = period_index
+            properties["calibrationNote"] = period["note"]
+            properties["calibrationSources"] = [
+                CALIBRATION["sources"][key] for key in period["sources"]
+            ]
+            stats["calibratedFeatures"] += 1
+        if raw.get("Wikipedia") and period is None:
             phrase = str(raw["Wikipedia"]).replace(" ", "_")
             properties["wikipediaUrl"] = (
                 "https://en.wikipedia.org/wiki/" + urllib.parse.quote(phrase)
             )
         if raw.get("Wikidata"):
-            properties["wikidataId"] = raw["Wikidata"]
+            # The source's identifiers can follow the erroneous name (e.g. Later Zhou).
+            properties["sourceWikidataId" if period else "wikidataId"] = raw["Wikidata"]
         features.append({
             "type": "Feature",
             "id": feature_id,
@@ -264,9 +367,23 @@ def main() -> None:
     temporary_archive = OUTPUT / "territories.geojson.gz.tmp"
     temporary_archive.write_bytes(compressed)
     temporary_archive.replace(OUTPUT / "territories.geojson.gz")
+    gaps = coverage_gaps(features)
+    gaps.extend({"name": row["coverageLabel"], "startYear": row["startYear"],
+                 "endYear": min(row["endYear"], MAX_YEAR)}
+                for row in corrections if row.get("coverageLabel"))
+    chronology_corrections = {}
+    for correction in corrections:
+        if correction["action"] != "constrainToPolityPeriod":
+            continue
+        name = correction["nativeName"]
+        entry = chronology_corrections.setdefault(name, {
+            "nativeName": name, "calibrationPeriods": correction["calibrationPeriods"],
+            "sourceRows": [],
+        })
+        entry["sourceRows"].append(correction["sourceRow"])
     write_json(OUTPUT / "index.json", {
         "dataset": {
-            "id": f"cliopatria-{VERSION}-china-region",
+            "id": f"cliopatria-{VERSION}-china-{hashlib.sha256(compressed).hexdigest()[:12]}",
             "title": "中国及周边历史疆域",
             "sourceUrl": SOURCE_URL,
             "attribution": "Cliopatria / Seshat Global History Databank · CC BY 4.0",
@@ -277,6 +394,8 @@ def main() -> None:
             "entityCount": len(entity_ids),
         },
         "regionBounds": list(REGION_BOUNDS),
+        "coverageGaps": gaps,
+        "coverageNote": "疆域为来源概图，未逐段复原；空白处不表示无人管辖。",
         "changeYears": sorted(changes),
         "periods": [
             {"year": year, "label": label} for year, label in PERIODS
@@ -314,11 +433,16 @@ def main() -> None:
             "nameTranslations": (
                 "names-zh.json then name-overrides.json; source names retained as nativeName"
             ),
-            "periodNameOverrides": {
-                "Later Zhou": "东周 for BCE periods, 后周 for CE periods",
-                "Western Jin": "晋朝; the source periods also include Eastern Jin",
-            },
-            "entityKey": "SHA-256 of source Type and Name, independent of Wikidata identifiers",
+            "calibration": "calibration.json; dated names, constrained intervals and withdrawals",
+            "entityKey": "SHA-256 of type and calibrated identity; original nativeName retained",
+            "coverageGaps": "Missing source geometry within polity periods; never interpolated",
+        },
+        "calibrationVersion": CALIBRATION["version"],
+        "calibrationSha256": hashlib.sha256((OUTPUT / "calibration.json").read_bytes()).hexdigest(),
+        "calibrationSources": CALIBRATION["sources"],
+        "corrections": {
+            "chronology": list(chronology_corrections.values()),
+            "withdrawals": [row for row in corrections if row["action"] == "withdraw"],
         },
         "statistics": dict(stats),
         "output": {

@@ -39,9 +39,15 @@ function TerritoryDetail({ territory, onClose, onFocus }: { territory: Territory
     <h2>{item.name}</h2>
     {item.nativeName && item.nativeName !== item.name && <p className="romanized">{item.nativeName}</p>}
     <dl className="place-facts"><div><dt>这版疆域的年代</dt><dd>{dateSpan(item.startYear, item.endYear)}</dd></div></dl>
+    <p className="place-note">这是来源提供的概略范围，边界和实际控制程度尚未逐段核实。</p>
+    {item.calibrationNote && <p className="place-note">{item.calibrationNote}</p>}
     <button className="focus-territory" type="button" onClick={onFocus}><LocateIcon />定位这片疆域</button>
     {source && <a className="source-link" href={source} target="_blank" rel="noreferrer">查看数据出处 <span aria-hidden="true">↗</span></a>}
     {wikipedia && <a className="related-link" href={wikipedia} target="_blank" rel="noreferrer">阅读相关历史 ↗</a>}
+    {item.calibrationSources?.map(reference => {
+      const url = safeSourceUrl(reference.url);
+      return url && <a className="related-link" key={url} href={url} target="_blank" rel="noreferrer">勘正依据 · {reference.title} ↗</a>;
+    })}
   </section>;
 }
 
@@ -147,6 +153,9 @@ export function App() {
     ? uniqueEntities(frame.features.filter(feature => `${feature.properties.name} ${feature.properties.nativeName}`.toLocaleLowerCase().includes(query)))
     : visibleTerritories, [query, frame.features, visibleTerritories]);
   const regionalCount = useMemo(() => uniqueEntities(frame.features).length, [frame.features]);
+  const coverageGaps = useMemo(() => [...new Set(index?.coverageGaps
+    ?.filter(gap => gap.startYear <= state.year && gap.endYear >= state.year).map(gap => gap.name) || [])], [index, state.year]);
+  const hasRelations = frame.features.some(feature => feature.properties.kind === 'relation');
   const autoDivisionLevel = divisionLevelForZoom(state.camera.zoom);
   const divisionListing = useMemo(() => {
     const visible = new Set(visibleDivisionIds);
@@ -300,15 +309,15 @@ export function App() {
           </button>)}
         </div>}
       </div>
-      <details className="dataset-credit"><summary><span className="data-dot" />中国及周边 · 历史疆域资料 <span>ⓘ</span></summary>{index && <div><p>{index.dataset.entityCount.toLocaleString('zh-CN')} 个国家与势力 · {index.dataset.recordCount.toLocaleString('zh-CN')} 条疆域记录</p><p>实线为国家与政权，虚线为势力范围。</p><a href={sourceUrl} target="_blank" rel="noreferrer">查看数据来源 ↗</a></div>}</details>
+      <details className="dataset-credit"><summary><span className="data-dot" />中国及周边 · 历史疆域资料 <span>ⓘ</span></summary>{index && <div><p>{index.dataset.entityCount.toLocaleString('zh-CN')} 个国家与势力 · {index.dataset.recordCount.toLocaleString('zh-CN')} 条疆域记录</p><p>{index.coverageNote || '色块为来源提供的概略范围。'} 联盟和时期汇总图不作为领土绘制。</p>{coverageGaps.length > 0 && <p>本年缺图：{coverageGaps.join('、')}。没有用前朝、后朝或邻年疆域补绘。</p>}<a href={sourceUrl} target="_blank" rel="noreferrer">查看数据来源 ↗</a></div>}</details>
     </aside>
 
-    <div className="map-caption" aria-hidden="true"><span>CHINA & NEIGHBORS</span><strong>{yearLabel(state.year)} 年 · 天下形势</strong><p>{state.camera.lat.toFixed(2)}° N / {state.camera.lng.toFixed(2)}° E</p></div>
+    <div className="map-caption"><span>CHINA & NEIGHBORS</span><strong>{yearLabel(state.year)} 年 · 天下形势</strong><p>{state.camera.lat.toFixed(2)}° N / {state.camera.lng.toFixed(2)}° E</p>{!loading && !loadError && coverageGaps.length > 0 && <p className="coverage-notice" role="status">部分疆域缺图：{coverageGaps.slice(0, 3).join('、')}{coverageGaps.length > 3 ? '等' : ''}。<br />空白处不表示无人管辖。</p>}</div>
     {loading && <div className="territory-loading" role="status"><span className="loading-dot" />正在展开 {yearLabel(state.year)} 年疆域</div>}
     {selectedTerritory && <TerritoryDetail territory={selectedTerritory} onClose={() => update({ territory: '' })} onFocus={() => focusTerritory(selectedTerritory)} />}
     {selectedDivision && <DivisionDetail division={selectedDivision} onClose={() => update({ division: '' })} onFocus={() => focusDivision(selectedDivision)} />}
     {selectedPlace && <PlaceDetail place={selectedPlace} onClose={() => update({ place: '' })} />}
-    <div className="map-legend"><span><i className="polity-key" />国家与政权</span><span><i className="relation-key" />势力范围</span>{showDivisions && <span className="division-legend"><i className="division-key" />{divisionLoading ? '区划载入中' : divisionLevelLabel ? `内部区划 · ${divisionLevelLabel}` : '内部区划'}</span>}{showPlaces && <span><i />历史地点</span>}</div>
+    <div className="map-legend"><span><i className="polity-key" />政权与势力概图</span>{hasRelations && <span><i className="relation-key" />势力范围</span>}{showDivisions && <span className="division-legend"><i className="division-key" />{divisionLoading ? '区划载入中' : divisionLevelLabel ? `内部区划 · ${divisionLevelLabel}` : '内部区划'}</span>}{showPlaces && <span><i />历史地点</span>}</div>
 
     <section className="time-dock" aria-label="历史年份选择">
       <div className="time-dock-top"><div className="time-eyebrow">时间坐标 <span>TIME</span></div><div className="periods">{index?.periods.map(period => <button type="button" key={period.year} className={state.year === period.year ? 'active' : ''} onClick={() => setYear(period.year)}>{period.label}<span>{yearLabel(period.year)}</span></button>)}</div><span className="year-count">{!loading && !loadError ? `区域内 ${regionalCount} 个势力` : ''}</span></div>

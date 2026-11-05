@@ -73,7 +73,7 @@ export function useAtlas() {
 export interface Camera { lng: number; lat: number; zoom: number }
 export interface AtlasState { year: number; query: string; place: string; territory: string; division: string; camera: Camera }
 export type RegionBounds = [number, number, number, number];
-export const defaultRegionBounds: RegionBounds = [60, 0, 150, 65];
+export const defaultRegionBounds: RegionBounds = [70, 10, 146, 60];
 export const homeCamera: Camera = { lng: 108, lat: 34, zoom: 4 };
 
 export function regionCamera(camera: Camera, bounds: RegionBounds = defaultRegionBounds): Camera {
