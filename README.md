@@ -2,7 +2,7 @@
 
 **可追溯的中国历史数字图谱。** 沿时间、山河、人物与文明探索历史，每项结论都应能回到证据。
 
-当前为 **M0 工程骨架**：六板块入口和共享探索状态可用；来源登记为空，历史内容尚未收录。数据库、内容审核、地图图层和 AI 导览尚未接入。
+当前已实现 **历史地名地图**：CHGIS 真实地点记录与年份联动，可搜索、缩放、点击地点查看存续年份及原始记录。地图使用本地 Natural Earth 陆地、河流和湖泊底图，无需地图服务密钥。当前数据按代表年份和行政类别选取，范围说明可在地图的数据来源中查看。
 
 ## 本地启动
 
@@ -27,7 +27,22 @@ npm run dev
 
 打开 <http://127.0.0.1:5173>。接口文档在 <http://127.0.0.1:8000/docs>。网页通过同源 `/api` 代理访问后端；API 未启动或不可用时页面显示错误并支持重试。
 
-页面选择的板块、时期和检索词保存在 URL，刷新和前进后退可恢复。目前条件仅保存为探索状态，尚无历史数据查询能力。检索词会出现在地址栏，不应输入私密资料。
+地图的年份、选中地点、检索词和视角保存在 URL，刷新和前进后退可恢复。时间筛选使用每条地点记录的起讫年；底图是现代自然地理参考，当前不含历史疆域与古河道复原。
+
+## 地图数据
+
+- `data/atlas/places.json`：供 API 读取的地点记录与数据集信息。
+- `data/atlas/raw/`：本次 CHGIS API 原始响应，便于重新处理。
+- `apps/web/public/atlas/`：本地自然地理底图，来源版本记录在 `sources.json`。
+
+需要重建数据时运行以下程序；已有原始响应和底图缓存会复用：
+
+```sh
+python3 scripts/import_chgis.py
+python3 scripts/build_basemap.py
+```
+
+导入保留 CHGIS 原始 ID、坐标、年份和来源链接；不会触发逐条审批。页面读取已经保存的数据，不随每次浏览请求外部 CHGIS 服务。
 
 ## 常用检查
 
@@ -60,9 +75,11 @@ docker compose --profile storage up -d db
 ## 目录与约定
 
 ```text
-apps/web/          React + TypeScript + Vite 探索工作台
-apps/api/          FastAPI 元数据 API 与历史数据契约
-data/sources.json  受版本管理的来源登记，初始为空
+apps/web/          React + TypeScript + MapLibre 历史地图
+apps/api/          FastAPI 地点数据 API 与历史数据契约
+data/atlas/        地点数据集与原始响应
+data/sources.json  来源登记
+scripts/          地点导入与自然地理底图构建
 .github/workflows/ 构建和静态检查
 compose.yaml      网页、API 与可选 PostGIS 存储
 ```
