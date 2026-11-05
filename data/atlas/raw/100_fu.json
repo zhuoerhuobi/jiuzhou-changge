@@ -1,0 +1,47 @@
+{
+    "system" : "CHGIS - Harvard University & Fudan University",
+    "memo" : "Results for query matching key '%' and year '100' and data source 'CHGIS' and feature type 'fu'",
+    "count of displayed results" : "3",
+    "count of total results" : "3",
+    "placenames" : [
+      {
+        "sys_id" : "hvd_88178",
+        "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88178",
+        "name" : "大兴府",
+        "transcription" : "Daxing Fu",
+        "years" : "0 ~ 1283",
+        "parent sys_id" : "hvd_116054",
+        "parent name" : "燕京路 (Yanjinglu)",
+        "feature type" : "府 (fu)",
+        "object type" : "POINT",
+        "xy coordinates" : "116.36800, 39.93143",
+        "data source" : "CHGIS"
+      },
+      {
+        "sys_id" : "hvd_115217",
+        "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115217",
+        "name" : "凤翔府",
+        "transcription" : "Fengxiangfu",
+        "years" : "-687 ~ 1911",
+        "parent sys_id" : "",
+        "parent name" : "",
+        "feature type" : "府 (fu)",
+        "object type" : "POINT",
+        "xy coordinates" : "107.38592, 34.52252",
+        "data source" : "CHGIS"
+      },
+      {
+        "sys_id" : "hvd_88266",
+        "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88266",
+        "name" : "宣化府",
+        "transcription" : "Xuanhua Fu",
+        "years" : "0 ~ 1911",
+        "parent sys_id" : "hvd_116192",
+        "parent name" : "直隶 (Zhili)",
+        "feature type" : "府 (fu)",
+        "object type" : "POINT",
+        "xy coordinates" : "115.05115, 40.61036",
+        "data source" : "CHGIS"
+      }
+    ]
+}

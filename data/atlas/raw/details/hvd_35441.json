@@ -1,0 +1,87 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35441",
+  "sys_id" : "hvd_35441",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "桂林府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "桂林府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guilin Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1394",
+    "begin rule" : "4",
+    "end" : "1490",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.28006",
+    "longitude" : "110.28626",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西桂林市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1450",
+        "end_year" : "1490",
+        "child id" : "hvd_43945",
+        "name" : "修仁县",
+        "transcribed" : "Xiuren Xian"
+      },
+      {
+        "begin_year" : "1477",
+        "end_year" : "1490",
+        "child id" : "hvd_43957",
+        "name" : "永安州",
+        "transcribed" : "Yong'an Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "桂林府（1394-1490年）编写者：张修桂
+
+明洪武二十七年（1394年），析湖广永州府全州、灌阳县来属，境域扩大1。领临桂、兴安、灵川、阳朔、永福、义宁、古田县、修仁、荔浦、理定、灌阳、全州等县。成化十三年（1477年）二月，于荔浦县立山乡置永安州来属。府治临桂县，治所即今广西桂林市。辖境相当今广西龙胜、兴安、灵川、桂林、临桂、金秀、永福、阳朔、荔浦、蒙山、全州、灌阳等县市地区和鹿寨部分地区2。弘治四年（1491年），析荔浦、修仁、永安州属平乐府，境域缩小3。
+————————————————————
+1，《明史》卷45?地理6?桂林府：“全州，元全州路，属湖广道，洪武元年为府，九年四月降为州，省州治清湘县入焉，属湖广永州府，二十七年八月来属。领县一：灌阳。永宁州，元古县，洪武十四年改为古田县，隆庆五年三月升为永宁州，县旧治在今州南三十里，洪武初移于今州南八里，成化十八年又移今治。领县二：永福，旧属府，隆庆五年三月改属州，西南有理定县，元属静江旧路，正统五年九月省。义宁，旧属府，隆庆五年三月改属州。”（中华书局，1974年，4册，1150页）。
+2，据所领县故址及其后政区变迁和《一统志》广西各县沿革，并参考光绪《广西舆地图》，辖境相当今广西龙胜、兴安、灵川、桂林、临桂、永福、阳朔、荔浦、金秀、蒙山、全州、灌阳等县市地区和鹿寨部分地区。
+3，《明史》卷45?地理6?平乐府?荔浦县：“旧属桂林府，弘治四年来属。”修仁县：“旧属桂林府，弘治四年来属。” 永安州：“元立山县，属府。洪武十八年废为立山乡，属荔浦县。成化十三年二月置州，曰永安，属桂林府。弘治三年九月改为长官司。五年复为州，来属。”（中华书局，1974年，4册，1151页）。统作弘治四年，析荔浦、修仁、永安州属平乐府。",
+  "source uri" : ""
+}

@@ -1,0 +1,107 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112735",
+  "sys_id" : "hvd_112735",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安定郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安定郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anding Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "24",
+    "begin rule" : "3",
+    "end" : "111",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.61763",
+    "longitude" : "107.20225",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "甘肃镇原县东南",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "24",
+        "end year" : "111",
+        "parent id" : "hvd_113654",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-206",
+        "end_year" : "23",
+        "child id" : "hvd_70185",
+        "name" : "泾阳县",
+        "transcribed" : "Jingyang Xian"
+      },
+      {
+        "begin_year" : "24",
+        "end_year" : "30",
+        "child id" : "hvd_70185",
+        "name" : "泾阳县",
+        "transcribed" : "Jingyang Xian"
+      },
+      {
+        "begin_year" : "-114",
+        "end_year" : "23",
+        "child id" : "hvd_70156",
+        "name" : "鹑阴县",
+        "transcribed" : "Chunyin Xian"
+      },
+      {
+        "begin_year" : "24",
+        "end_year" : "24",
+        "child id" : "hvd_70156",
+        "name" : "鹑阴县",
+        "transcribed" : "Chunyin Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_70184",
+        "name" : "安桓县",
+        "transcribed" : "Anhuan Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,121 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32925",
+  "sys_id" : "hvd_32925",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "巴陵郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "巴陵郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Baling Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "29.37126",
+    "longitude" : "113.09766",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南岳阳市城区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "756",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      },
+      {
+        "begin year" : "757",
+        "end year" : "757",
+        "parent id" : "hvd_30207",
+        "name" : "衡州防御使",
+        "transcribed" : "Hengzhou Fangy"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_42106",
+        "name" : "华容县",
+        "transcribed" : "Huarong Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_42100",
+        "name" : "巴陵县",
+        "transcribed" : "Baling Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_42095",
+        "name" : "昌江县",
+        "transcribed" : "Changjiang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_41921",
+        "name" : "沅江县",
+        "transcribed" : "Yuanjiang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_41749",
+        "name" : "湘阴县",
+        "transcribed" : "Xiangyin Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32924",
+        "name" : "岳州",
+        "transcribed" : "Yue Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>巴陵郡（742-757年）治所和界线<br><br>唐天宝元年（742年），改岳州置。⑴治巴陵县（今湖南岳阳市城区），辖巴陵、华容、沅江、湘阴、昌江5县。乾元元年（758年）复为岳州。<br><br>以下具体界线中涉及的地名，均用清代及今天的地名。<br><br>东界：<br>北段为临湘县与湖北蒲圻、崇阳、通城县界。光绪《湖南通志》临湘县图有官庄、铜鼓山等地名，《湖南省普通地图集》临湘县有官庄畈、铜鼓山等地名，二者方位相同。又，据康熙《岳州府志》卷4《山川》，临湘县东南有大云山、东有药姑山，《湖南省普通地图集》方位同，名称未变。此段界线古今相同。<br>南部即平江县东界，与江西省铜鼓县接界。核《江西全省舆图》义宁州图与《湖南省普通地图集》平江县幅，两者界线大致相同，且《江西全省舆图》与《中华人民共和国江西省地图集》相比较，南楼岭、黄龙山等地名，均在今省界。惟《义宁州图》中的“蒋市”、“龙门厂”，当即《湖南省普通地图集》平江县幅的“浆市街”、“龙门厂”，因此，此段界线有所变化。<br><br>南界：<br>东段即平江县南界。据《大清帝国全图》湖南省幅，东段以山脉为界，现仍以山脉为界，当相同。西段，光绪《湖南通志》平江县图有双江口、茶子坪、花门楼、长田市、毛田等地名，在《湖南省普通地图集》平江县幅内为双江口、茶子坪、花门楼、长田市、大毛田，且相对位置同，当是古今界线相同。<br>向西，为清代湘阴县东界南段、南界、西界南段。据光绪《湖南通志》湘阴县图，与平江县南界相邻处有沙溪市，今《湖南省普通地图集》湘阴县幅、《湖南省地图册》汨罗市幅均有，方位相同。向南，光绪《湖南通志》湘阴县图有界都市、高坊、界头铺、樟树港塘、茶壶潭市等地名，在今《湖南省普通地图集》湘阴县幅、《湖南省地图册》汨罗市、湘阴县幅均有，参考山脉、河流走向，当是古今相同。<br>向西，为沅江县与益阳县界。据光绪《湖南省志》益阳县图、《湖南省普通地图集》益阳县幅，古今界线有较大变化。清代界线在今湘阴县与益阳县闪界处西林港北侧，西南向，又东北向，至今益阳县东北资水北侧之沙头，复西北向，接今沅江县西界。<br><br>西界：<br>南端为沅江县与辰阳县界。据汉寿县志编纂委员会编《汉寿县志》第一章第二节《县域》：“1950年6月，寅宾乡所辖赤山一带约95平方公里划给沅江。”（人民出版社，1993年版，31页）据《湖南古今地名辞典》，赤山在今沅江市西北部，因此，此处界线当在赤山以东。北段为华容县与安乡县界，包括清末的南洲直隶厅大部。因大部分在湖区，暂以清光绪《湖南通志》华容县图为参考画出。<br><br>北界：<br>与江陵府、鄂州接界。光绪《湖南通志》华容县图在华容县西北有三汊河，《大清帝国全图》湖北省幅石首县西南也标有三汊河，是三汊河当在华容与石首县交界处。《湖南省普通地图集》华容县幅三汊河标在湖北石首县境，但紧邻省界，因此，此段界线应作没有变化，也就是今三汊河南侧的南县北界即清末华容县北界，并直接与安乡县接界。向东，光绪《湖南通志》华容县图有鼎台铺、五田渡等地名，与《湖南省普通地图集》华容县幅鼎台铺、五田渡等方位相同。此段界线当古今一致。向东，以长江为界，随长江河道的变化而变化。《大清帝国全图》湖南省幅塔市驿在湖南、湖北两省交界，今在华容县境内。往东，为巴陵县与湖北监利县界，以长江为界，长江河道有所变化，参考《湖南省普通地图集》岳阳县幅之长江故道画出。向东，为临湘县与湖北监利县界，仍以长江为界，古今河道相同。与东界连接。<br><br><br>⑴晋·刘昫：《旧唐书》卷40《地理三》：“天宝元年，改为巴陵郡。乾元元年，复为岳州。”（北京，中华书局，1975年，第5册，第1611页）</body></html>",
+  "source uri" : ""
+}

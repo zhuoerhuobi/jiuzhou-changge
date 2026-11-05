@@ -1,0 +1,78 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99490",
+  "sys_id" : "hvd_99490",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "播川郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "播川郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bochuan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.69562",
+    "longitude" : "106.93160",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省遵义市汇川区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_110950",
+        "name" : "播州",
+        "transcribed" : "Bo Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "播川郡（742——757年）（马琦编写）
+先天二年（713年）罢都督府，仍为播州。开元二十六（738年）年，又废胡刀、瑘川两县。天宝元年（742年）改为播川郡。乾元元年（758年），复为播州。领县三：遵义、芙蓉、带水①。以遵义县为附郭，治今贵州省遵义市汇川区②。唐末废③。辖区相当于今贵州省遵义市、遵义县、桐梓县地④。
+
+①《旧唐书》卷40《地理志三?江南道七》载：“（贞观）十四年，改恭水等六县名。二十年，以夷州之芙蓉、瑘川来属。显庆五年，废舍月、胡江、罗为三县。景龙四年，废庄州都督府，以播州为都督府。先天二年，罢都督。开元二十六年，又废胡刀、瑘川两县。天宝元年，改为播川郡。乾元元年，复为播州。领县三。”（中华书局标点本，1975年版，第五册，第1625页）
+②播州治恭水县。恭水县后改名罗蒙，再改遵义。《元和郡县图志》卷30《江南道六?黔州观察使》播州：“夷牢水，经（遵义）县北一里。”（中国古代地理总志丛刊，中华书局，1983年版，下册，第746页）又嘉庆《重修大清一统志》卷511《遵义府》云：“夷牢水，在府城西北。”（四部丛刊续编本，商务印书馆，1983年版）按遵义府城即今贵州省遵义市区，则遵义县则在今遵义市区西北。谭其骧编《中国历史地图集》中标唐遵义县于遵义市，近似，从之。（谭其骧主编《中国历史地图集》，中国地图出版社，1982年版，第六册，图29—30）
+③《宋史》卷89《地理志五?夔州路》：“播州，乐源郡。大观二年，南平夷人杨文贵等献其地，建为州，领播川、琅川、带水三县。”（中华书局标点本，1985年版，第七册，第2229页）唐末播州废弃，为夷人占据。
+④播州所领遵义、芙蓉、带水三县治所，分别为今贵州省遵义市汇川区、汇川区高坪镇金塘村、遵义县毛石镇，故唐播州辖区相当于今贵州省遵义市、遵义县、桐梓县地。",
+  "source uri" : ""
+}

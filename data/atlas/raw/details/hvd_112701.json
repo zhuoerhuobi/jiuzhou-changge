@@ -1,0 +1,240 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112701",
+  "sys_id" : "hvd_112701",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "江夏郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "江夏郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jiangxia Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "14",
+    "begin rule" : "3",
+    "end" : "207",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.84584",
+    "longitude" : "114.79960",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖北新洲县西",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "191",
+        "end year" : "195",
+        "parent id" : "hvd_113655",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      },
+      {
+        "begin year" : "196",
+        "end year" : "207",
+        "parent id" : "hvd_113656",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "23",
+        "end_year" : "207",
+        "child id" : "hvd_43446",
+        "name" : "下雉县",
+        "transcribed" : "Xiazhi Xian"
+      },
+      {
+        "begin_year" : "25",
+        "end_year" : "207",
+        "child id" : "hvd_43583",
+        "name" : "南新市侯国",
+        "transcribed" : "Nanxinshi Houg"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_43592",
+        "name" : "守平县",
+        "transcribed" : "Shouping Xian"
+      },
+      {
+        "begin_year" : "79",
+        "end_year" : "207",
+        "child id" : "hvd_83158",
+        "name" : "平春县",
+        "transcribed" : "Pingchun Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_43502",
+        "name" : "江阳县",
+        "transcribed" : "Jiangyang Xian"
+      },
+      {
+        "begin_year" : "-121",
+        "end_year" : "13",
+        "child id" : "hvd_43420",
+        "name" : "沙羡县",
+        "transcribed" : "Shaxian Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "189",
+        "child id" : "hvd_43420",
+        "name" : "沙羡县",
+        "transcribed" : "Shaxian Xian"
+      },
+      {
+        "begin_year" : "190",
+        "end_year" : "207",
+        "child id" : "hvd_43421",
+        "name" : "沙羡县",
+        "transcribed" : "Shaxian Xian"
+      },
+      {
+        "begin_year" : "62",
+        "end_year" : "207",
+        "child id" : "hvd_43594",
+        "name" : "竟陵侯国",
+        "transcribed" : "Jingling Hougu"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "61",
+        "child id" : "hvd_43593",
+        "name" : "竟陵县",
+        "transcribed" : "Jingling Xian"
+      },
+      {
+        "begin_year" : "54",
+        "end_year" : "207",
+        "child id" : "hvd_43541",
+        "name" : "蕲春侯国",
+        "transcribed" : "Qichun Houguo"
+      },
+      {
+        "begin_year" : "-121",
+        "end_year" : "13",
+        "child id" : "hvd_43540",
+        "name" : "蕲春县",
+        "transcribed" : "Qichun Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "53",
+        "child id" : "hvd_43540",
+        "name" : "蕲春县",
+        "transcribed" : "Qichun Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "207",
+        "child id" : "hvd_43503",
+        "name" : "西陵县",
+        "transcribed" : "Xiling Xian"
+      },
+      {
+        "begin_year" : "-110",
+        "end_year" : "13",
+        "child id" : "hvd_82568",
+        "name" : "轪县",
+        "transcribed" : "Dai Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "58",
+        "child id" : "hvd_82568",
+        "name" : "轪县",
+        "transcribed" : "Dai Xian"
+      },
+      {
+        "begin_year" : "59",
+        "end_year" : "207",
+        "child id" : "hvd_82569",
+        "name" : "轪县侯国",
+        "transcribed" : "Daixian Houguo"
+      },
+      {
+        "begin_year" : "-121",
+        "end_year" : "13",
+        "child id" : "hvd_43506",
+        "name" : "邾县",
+        "transcribed" : "Zhu Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "207",
+        "child id" : "hvd_43506",
+        "name" : "邾县",
+        "transcribed" : "Zhu Xian"
+      },
+      {
+        "begin_year" : "-65",
+        "end_year" : "13",
+        "child id" : "hvd_83176",
+        "name" : "钟武县",
+        "transcribed" : "Zhongwu Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "79",
+        "child id" : "hvd_83176",
+        "name" : "钟武县",
+        "transcribed" : "Zhongwu Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_43445",
+        "name" : "闰光县",
+        "transcribed" : "Runguang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_112607",
+        "name" : "江夏郡",
+        "transcribed" : "Jiangxia Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

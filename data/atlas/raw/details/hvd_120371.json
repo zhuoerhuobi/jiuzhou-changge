@@ -1,0 +1,102 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_120371",
+  "sys_id" : "hvd_120371",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "澄江府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "澄江府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chengjiang Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.67320",
+    "longitude" : "102.91122",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南澄江县凤麓镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120017",
+        "name" : "云南",
+        "transcribed" : "Yunnan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122620",
+        "name" : "新兴州",
+        "transcribed" : "Xinxing Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122578",
+        "name" : "江川县",
+        "transcribed" : "Jiangchuan Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122557",
+        "name" : "河阳县",
+        "transcribed" : "Heyang Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122589",
+        "name" : "路南州",
+        "transcribed" : "Lunan Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

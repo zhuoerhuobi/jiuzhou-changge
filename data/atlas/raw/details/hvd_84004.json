@@ -1,0 +1,191 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_84004",
+  "sys_id" : "hvd_84004",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河南府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河南府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Henan Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.67159",
+    "longitude" : "112.43513",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河南洛阳市市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1643",
+        "parent id" : "hvd_112053",
+        "name" : "河南布政使司",
+        "transcribed" : "Henan Buzhengshisi"
+      },
+      {
+        "begin year" : "1644",
+        "end year" : "1911",
+        "parent id" : "hvd_112094",
+        "name" : "河南省",
+        "transcribed" : "Henan Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82849",
+        "name" : "偃师县",
+        "transcribed" : "Yanshi Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1490",
+        "child id" : "hvd_83180",
+        "name" : "卢氏县",
+        "transcribed" : "Lushi Xian"
+      },
+      {
+        "begin_year" : "1491",
+        "end_year" : "1733",
+        "child id" : "hvd_83180",
+        "name" : "卢氏县",
+        "transcribed" : "Lushi Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1534",
+        "child id" : "hvd_82957",
+        "name" : "孟津县",
+        "transcribed" : "Mengjin Xian"
+      },
+      {
+        "begin_year" : "1535",
+        "end_year" : "1911",
+        "child id" : "hvd_82958",
+        "name" : "孟津县",
+        "transcribed" : "Mengjin Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82864",
+        "name" : "宜阳县",
+        "transcribed" : "Yiyang Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82872",
+        "name" : "宜阳县",
+        "transcribed" : "Yiyang Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_82934",
+        "name" : "嵩县",
+        "transcribed" : "Song Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82876",
+        "name" : "巩县",
+        "transcribed" : "Gong Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82918",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82915",
+        "name" : "永宁县",
+        "transcribed" : "Yongning Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82840",
+        "name" : "洛阳县",
+        "transcribed" : "Luoyang Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_82931",
+        "name" : "渑池县",
+        "transcribed" : "Shengchi Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82892",
+        "name" : "登封县",
+        "transcribed" : "Dengfeng Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1723",
+        "child id" : "hvd_83049",
+        "name" : "陕州",
+        "transcribed" : "Shan Zhou"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_84024",
+        "name" : "河南路",
+        "transcribed" : "Henan Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "河南府（1368---1911）           治今河南洛阳市市治（释文待补）",
+  "source uri" : ""
+}

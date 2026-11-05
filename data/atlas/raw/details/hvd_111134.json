@@ -1,0 +1,121 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_111134",
+  "sys_id" : "hvd_111134",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "常林郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "常林郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changlin Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "754",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.39457",
+    "longitude" : "110.07166",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广西桂平市南",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "754",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "754",
+        "child id" : "hvd_44212",
+        "name" : "常林县",
+        "transcribed" : "Changlin Xian"
+      },
+      {
+        "begin_year" : "755",
+        "end_year" : "757",
+        "child id" : "hvd_44212",
+        "name" : "常林县",
+        "transcribed" : "Changlin Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "754",
+        "child id" : "hvd_44215",
+        "name" : "罗绣县",
+        "transcribed" : "Luoxiu Xian"
+      },
+      {
+        "begin_year" : "755",
+        "end_year" : "757",
+        "child id" : "hvd_44215",
+        "name" : "罗绣县",
+        "transcribed" : "Luoxiu Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "754",
+        "child id" : "hvd_44214",
+        "name" : "阿林县",
+        "transcribed" : "Alin Xian"
+      },
+      {
+        "begin_year" : "755",
+        "end_year" : "757",
+        "child id" : "hvd_44214",
+        "name" : "阿林县",
+        "transcribed" : "Alin Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_110927",
+        "name" : "绣州",
+        "transcribed" : "Xiu Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

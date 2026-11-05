@@ -1,0 +1,288 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87774",
+  "sys_id" : "hvd_87774",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "大名府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "大名府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Daming Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "948",
+    "begin rule" : "4",
+    "end" : "1228",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.30969",
+    "longitude" : "115.21836",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北大名县东北",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "948",
+        "end year" : "950",
+        "parent id" : "hvd_113633",
+        "name" : "后汉",
+        "transcribed" : "Houhan"
+      },
+      {
+        "begin year" : "951",
+        "end year" : "959",
+        "parent id" : "hvd_113634",
+        "name" : "后周",
+        "transcribed" : "Hou Zhou"
+      },
+      {
+        "begin year" : "960",
+        "end year" : "1072",
+        "parent id" : "hvd_113636",
+        "name" : "北宋",
+        "transcribed" : "Beisong"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "948",
+        "end_year" : "1165",
+        "child id" : "hvd_82245",
+        "name" : "内黄县",
+        "transcribed" : "Neihuang Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1228",
+        "child id" : "hvd_45347",
+        "name" : "冠氏县",
+        "transcribed" : "Guanshi Xian"
+      },
+      {
+        "begin_year" : "1229",
+        "end_year" : "1240",
+        "child id" : "hvd_45347",
+        "name" : "冠氏县",
+        "transcribed" : "Guanshi Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1104",
+        "child id" : "hvd_87808",
+        "name" : "南乐县",
+        "transcribed" : "Nanle Xian"
+      },
+      {
+        "begin_year" : "1115",
+        "end_year" : "1228",
+        "child id" : "hvd_87808",
+        "name" : "南乐县",
+        "transcribed" : "Nanle Xian"
+      },
+      {
+        "begin_year" : "1229",
+        "end_year" : "1234",
+        "child id" : "hvd_87808",
+        "name" : "南乐县",
+        "transcribed" : "Nanle Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1228",
+        "child id" : "hvd_45156",
+        "name" : "夏津县",
+        "transcribed" : "Xiajin Xian"
+      },
+      {
+        "begin_year" : "1229",
+        "end_year" : "1240",
+        "child id" : "hvd_45156",
+        "name" : "夏津县",
+        "transcribed" : "Xiajin Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1072",
+        "child id" : "hvd_44801",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1096",
+        "end_year" : "1115",
+        "child id" : "hvd_87795",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1116",
+        "end_year" : "1128",
+        "child id" : "hvd_44802",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1129",
+        "end_year" : "1228",
+        "child id" : "hvd_44803",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1229",
+        "end_year" : "1233",
+        "child id" : "hvd_44803",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1073",
+        "end_year" : "1128",
+        "child id" : "hvd_87775",
+        "name" : "大名路",
+        "transcribed" : "Daminglu"
+      },
+      {
+        "begin_year" : "1128",
+        "end_year" : "1228",
+        "child id" : "hvd_87775",
+        "name" : "大名路",
+        "transcribed" : "Daminglu"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1126",
+        "child id" : "hvd_44855",
+        "name" : "宗城县",
+        "transcribed" : "Zongcheng Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1104",
+        "child id" : "hvd_87964",
+        "name" : "宗城县",
+        "transcribed" : "Zongcheng Xian"
+      },
+      {
+        "begin_year" : "1105",
+        "end_year" : "1127",
+        "child id" : "hvd_87965",
+        "name" : "宗城县",
+        "transcribed" : "Zongcheng Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1127",
+        "child id" : "hvd_87931",
+        "name" : "成安县",
+        "transcribed" : "Chengan Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1072",
+        "child id" : "hvd_87839",
+        "name" : "洹水县",
+        "transcribed" : "Huanshui Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1228",
+        "child id" : "hvd_45344",
+        "name" : "莘县",
+        "transcribed" : "Shen Xian"
+      },
+      {
+        "begin_year" : "1229",
+        "end_year" : "1266",
+        "child id" : "hvd_45344",
+        "name" : "莘县",
+        "transcribed" : "Shen Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1188",
+        "child id" : "hvd_45350",
+        "name" : "馆陶县",
+        "transcribed" : "Guantao Xian"
+      },
+      {
+        "begin_year" : "1189",
+        "end_year" : "1228",
+        "child id" : "hvd_45351",
+        "name" : "馆陶县",
+        "transcribed" : "Guantao Xian"
+      },
+      {
+        "begin_year" : "948",
+        "end_year" : "1166",
+        "child id" : "hvd_87782",
+        "name" : "魏县",
+        "transcribed" : "Wei Xian"
+      },
+      {
+        "begin_year" : "1167",
+        "end_year" : "1228",
+        "child id" : "hvd_87783",
+        "name" : "魏县",
+        "transcribed" : "Wei Xian"
+      },
+      {
+        "begin_year" : "1229",
+        "end_year" : "1234",
+        "child id" : "hvd_87783",
+        "name" : "魏县",
+        "transcribed" : "Wei Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87773",
+        "name" : "广晋府",
+        "transcribed" : "Guangjin  Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "大名府（948-1228）
+后汉乾祐元年（948年）以广晋府改名。⑴治元城、大名县（今河北大名县东北）。北宋熙宁六年属河北东路。⑵辖元城、莘、大名、内黄、成安、魏、馆陶、临清、夏津、清平、冠氏、宗城等县。金属大名府路。领元城、大名、魏、冠氏、南乐、馆陶、夏津、朝城、清平、莘等十县。⑶蒙古初年改为大名路。⑷
+
+⑴《五代会要》卷一九：大名府，“后唐同光元年四月，升魏州为东京，都督府曰兴唐府，元城县为兴唐县，贵乡县为广晋县。至三年三月改为邺都，兴唐为次府。天成四年五月敕：‘先升魏州为邺都。’”“晋天福二年九月，改兴唐府为广晋府，兴唐县为广晋县。三年十一月敕：‘魏州广晋府复升为邺都，置留守，广晋、元城两县为赤县，其余属县为畿县。’”“开运二年四月敕：‘邺都依旧为天雄军。节度管内观察处置等使，邺都留守广晋尹。’汉乾祐元年三月，改广晋府为大名府，广晋县为大名县。”“显德元年正月，废邺都留守，依旧为天雄军大名府，在京兆府之下，其属县地望、官吏品秩，并同京兆府。”（上海古籍出版社，1978年，第309页）
+⑵《宋史》卷86《地理二》，中华书局，第7册，第2121页。
+⑶《金史》卷25《地理中》，中华书局，第2册，第628页。
+⑷邱树森《元史辞典》：“大名路，路名。元太祖十五年（1220），更大名府立大名路，置总管府，隶山东西路，治元城、大名县和录事司（今河北大名东北大街）。”（山东教育出版社，2002年，第35页）",
+  "source uri" : ""
+}

@@ -1,0 +1,116 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_116100",
+  "sys_id" : "hvd_116100",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "潁昌府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "颍昌府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Yingchangfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1071",
+    "begin rule" : "3",
+    "end" : "1127",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.03139",
+    "longitude" : "113.81975",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1080",
+        "end_year" : "1127",
+        "child id" : "hvd_83025",
+        "name" : "临颍县",
+        "transcribed" : "Linying Xian"
+      },
+      {
+        "begin_year" : "1080",
+        "end_year" : "1127",
+        "child id" : "hvd_82794",
+        "name" : "舞阳县",
+        "transcribed" : "Wuyang Xian"
+      },
+      {
+        "begin_year" : "1071",
+        "end_year" : "1126",
+        "child id" : "hvd_82983",
+        "name" : "郏县",
+        "transcribed" : "Jia Xian"
+      },
+      {
+        "begin_year" : "1080",
+        "end_year" : "1127",
+        "child id" : "hvd_83038",
+        "name" : "郾城县",
+        "transcribed" : "Yancheng Xian"
+      },
+      {
+        "begin_year" : "1080",
+        "end_year" : "1127",
+        "child id" : "hvd_83042",
+        "name" : "长社县",
+        "transcribed" : "Changshe Xian"
+      },
+      {
+        "begin_year" : "1080",
+        "end_year" : "1127",
+        "child id" : "hvd_83043",
+        "name" : "长葛县",
+        "transcribed" : "Changge Xian"
+      },
+      {
+        "begin_year" : "1080",
+        "end_year" : "1126",
+        "child id" : "hvd_82455",
+        "name" : "阳翟县",
+        "transcribed" : "Yangzhai Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

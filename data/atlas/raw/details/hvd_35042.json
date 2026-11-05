@@ -1,0 +1,76 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35042",
+  "sys_id" : "hvd_35042",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "合浦郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "合浦郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hepu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "23",
+    "begin rule" : "4",
+    "end" : "217",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "21.91326",
+    "longitude" : "109.47007",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西浦北县南旧州村",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "合浦郡（23-217年）编写者：张修桂
+
+西汉更始元年（23年），以桓合郡复名1。领徐闻，高凉，临允，朱卢，合浦，临允等县。郡治合浦县，治所即今广西浦北县南旧州村。辖境主体在广东，北界为高明、云浮、罗定、信宜诸县的北界和防城、钦州、灵山、浦北的北界，东界以台山县西界为界，并横贯鹤山县中部，西界广西十万大山及今国界，南界包括雷州半岛，以及广西容县、北流、陆川、博白地区2。建安八年（203年），置交州，郡属之。建安二十三年（218年），分郁林郡南部（今横县地区）来属，境域稍有扩大3。
+————————————————————
+1，《汉书》卷28上?地理志?合浦郡：“武帝元鼎六年开。莽曰桓合。属交州。”“县五：徐闻，高凉，临允，朱卢，合浦。”（北京，中华书局，1962年，6册，1594页）。见本图集统一考证。
+2，据所领县故址及其后政区变迁和《一统志》广东广西各县沿革，辖境主体在广东，北界为高明、云浮、罗定、信宜诸县的北界和防城、钦州、灵山、浦北的北界，东界以台山县西界为界，并横贯鹤山县中部，西界广西十万大山及今国界，南界包括雷州半岛，以及广西容县、北流、陆川、博白地区。
+3，《宋书》卷38州郡4?宁普太守：“《晋太康地志》，武帝太康七年改合浦属国都尉立。《广州记》，汉献帝建安二十三年，吴分郁林立，治平山县。《吴录》，孙休永安三年，分合浦立为合浦北部都尉，领平山、兴道、宁普三县；又云晋分平山为始定，宁普为涧阳，未详孰是。《永初郡国》有安广，无始定县。何、徐并无此郡。领县六。”（中华书局，1974年，4册，1202页）。
+据此，作汉献帝建安二十三年，分郁林郡南部属合浦郡。吴孙休永安三年，分合浦立为合浦北部都尉，领平山、兴道、宁普三县。
+《后汉书》郡国志卷23?合浦郡?高凉县注：“建安二十五年，孙权立高梁郡。” （北京，中华书局，1965年，12册，3531页）。高梁，《晋书》作高凉。
+《晋志》交州下“建安八年，张津为刺史，士燮为交趾太守，共表立为州，乃拜津未交州目。”（北京，中华书局，1974年，2册，465页）。",
+  "source uri" : ""
+}

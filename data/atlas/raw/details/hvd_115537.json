@@ -1,0 +1,81 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115537",
+  "sys_id" : "hvd_115537",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "涼州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "凉州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Liang Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "region"
+  },
+  "temporal" : {
+    "begin" : "14",
+    "begin rule" : "3",
+    "end" : "959",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.92692",
+    "longitude" : "102.63470",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "14",
+        "end_year" : "23",
+        "child id" : "hvd_70184",
+        "name" : "安桓县",
+        "transcribed" : "Anhuan Xian"
+      },
+      {
+        "begin_year" : "823",
+        "end_year" : "959",
+        "child id" : "hvd_70517",
+        "name" : "番和县",
+        "transcribed" : "Fanhe Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

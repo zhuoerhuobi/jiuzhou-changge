@@ -1,0 +1,305 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_122555",
+  "sys_id" : "hvd_122555",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安寧州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安宁州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anning Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.86255",
+    "longitude" : "102.40486",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南安宁县治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120366",
+        "name" : "云南府",
+        "transcribed" : "Yunnan Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158295",
+        "name" : "东山村",
+        "transcribed" : "Dongshancun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158296",
+        "name" : "中所",
+        "transcribed" : "Zhongsuo"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158288",
+        "name" : "九度",
+        "transcribed" : "Jiudu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158279",
+        "name" : "争箐",
+        "transcribed" : "Zhengqing"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158212",
+        "name" : "关山场",
+        "transcribed" : "Guanshanchang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158307",
+        "name" : "十里铺",
+        "transcribed" : "Shilipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158293",
+        "name" : "双村",
+        "transcribed" : "Shuangcun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158300",
+        "name" : "吴里坝",
+        "transcribed" : "Wuliba"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158301",
+        "name" : "大陡山",
+        "transcribed" : "Dadoushan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158308",
+        "name" : "天井",
+        "transcribed" : "Tianjing"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158291",
+        "name" : "小箐口",
+        "transcribed" : "Xiaoqingkou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158302",
+        "name" : "小营村",
+        "transcribed" : "Xiaoyingcun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158305",
+        "name" : "招坝",
+        "transcribed" : "Zhaoba"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158294",
+        "name" : "摩所营",
+        "transcribed" : "Mosuoying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158289",
+        "name" : "权甫",
+        "transcribed" : "Quanfu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158299",
+        "name" : "杨兴庄",
+        "transcribed" : "Yangxingzhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158297",
+        "name" : "枧槽营",
+        "transcribed" : "Caoying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158304",
+        "name" : "桃园哨",
+        "transcribed" : "Taoyuanshao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158285",
+        "name" : "海湾",
+        "transcribed" : "Haiwan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158306",
+        "name" : "温水",
+        "transcribed" : "Wenshui"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158225",
+        "name" : "甸东",
+        "transcribed" : "Diandong"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158290",
+        "name" : "白泥田",
+        "transcribed" : "Bainitian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158298",
+        "name" : "石庄",
+        "transcribed" : "Shizhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158278",
+        "name" : "笔架山",
+        "transcribed" : "Bijiashan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158284",
+        "name" : "红墙院",
+        "transcribed" : "Hongqiangyuan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158286",
+        "name" : "艾家营",
+        "transcribed" : "Aijiaying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158280",
+        "name" : "茶花箐",
+        "transcribed" : "Chahuaqing"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158281",
+        "name" : "街牌小村",
+        "transcribed" : "Jiepaixiaocun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158215",
+        "name" : "读书铺",
+        "transcribed" : "Dushupu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158283",
+        "name" : "连汪箐",
+        "transcribed" : "Lianwangqing"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158277",
+        "name" : "青龙",
+        "transcribed" : "Qinglong"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158292",
+        "name" : "马厂",
+        "transcribed" : "Machang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_158303",
+        "name" : "龙洞",
+        "transcribed" : "Longdong"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

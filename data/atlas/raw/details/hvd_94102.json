@@ -1,0 +1,184 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_94102",
+  "sys_id" : "hvd_94102",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河中府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河中府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hezhong Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "960",
+    "begin rule" : "4",
+    "end" : "1127",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.83513",
+    "longitude" : "110.33231",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今山西永济县西南蒲州镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "960",
+        "end year" : "1058",
+        "parent id" : "hvd_111912",
+        "name" : "河东路",
+        "transcribed" : "Hedong Lu"
+      },
+      {
+        "begin year" : "1059",
+        "end year" : "1127",
+        "parent id" : "hvd_111912",
+        "name" : "河东路",
+        "transcribed" : "Hedong Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "979",
+        "end_year" : "1127",
+        "child id" : "hvd_95477",
+        "name" : "万泉县",
+        "transcribed" : "Wanquan Xian"
+      },
+      {
+        "begin_year" : "1128",
+        "end_year" : "1265",
+        "child id" : "hvd_95477",
+        "name" : "万泉县",
+        "transcribed" : "Wanquan Xian"
+      },
+      {
+        "begin_year" : "760",
+        "end_year" : "959",
+        "child id" : "hvd_95473",
+        "name" : "宝鼎县",
+        "transcribed" : "Baoding Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1010",
+        "child id" : "hvd_95473",
+        "name" : "宝鼎县",
+        "transcribed" : "Baoding Xian"
+      },
+      {
+        "begin_year" : "1120",
+        "end_year" : "1127",
+        "child id" : "hvd_95232",
+        "name" : "河津县",
+        "transcribed" : "Hejin Xian"
+      },
+      {
+        "begin_year" : "1011",
+        "end_year" : "1127",
+        "child id" : "hvd_95474",
+        "name" : "荣河县",
+        "transcribed" : "Ronghe Xian"
+      },
+      {
+        "begin_year" : "837",
+        "end_year" : "959",
+        "child id" : "hvd_95445",
+        "name" : "襄陵县",
+        "transcribed" : "Xiangling Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "978",
+        "child id" : "hvd_95445",
+        "name" : "襄陵县",
+        "transcribed" : "Xiangling Xian"
+      },
+      {
+        "begin_year" : "891",
+        "end_year" : "959",
+        "child id" : "hvd_95231",
+        "name" : "龙门县",
+        "transcribed" : "Longmen Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1119",
+        "child id" : "hvd_95231",
+        "name" : "龙门县",
+        "transcribed" : "Longmen Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "河中府（960年 ～1127年）治所和界线（编写者：王尚义 陈一风）
+
+北宋初（960年）河中府属县襄陵县改隶晋州①，辖区缩小，大中祥符四年（1011年）改寳鼎县为荣河县，熈宁三年（1070年）省河西县，六年（1073年）省永乐县并入河东，宣和二年（1120年）改龙门为河津县。自此河中府领县七：河东、荣河、虞乡、万泉、临晋、河津、猗氏②。治所仍在河东县，即今永济县西南蒲州镇③。金天?六年（1128年）河中府更为蒲州④。
+注：
+①《钦定大清一统志》卷九十九?平阳府?建置沿革
+襄陵县，“太和元年又改属河中府，五代因之，宋初属晋州，后属平阳府，金因之，元属晋宁路，明属平阳府”
+《新唐书》卷四十三?志第二十九?地理三?河中府
+“河中府河东郡，…县十三，……河东， 河西， 临晋， 解，猗氏， 虞乡， 永乐，安邑，宝鼎，襄陵，稷山， 万泉，龙门。”
+《宋史》卷八十七?地理志
+河中府，“县七：河东、临晋、猗氏、虞乡、万泉、龙门、荣河”。
+②《元丰九域志》卷三?陕西路
+河中府“县七大中祥符四年改寳鼎县为荣河，隶庆成军。熈宁元年废军，以荣河县隶府，即县治置军使；三年省河西县，六年省永乐县并入河东。河东、临晋、猗氏、虞乡、万泉、龙门、荣河”
+（中华书局P106，1984年）
+《钦定大清一统志》卷一百十八?绛州
+河津县，“大顺二年改属河中府，五代及宋初因之，宣和二年（1120年）改曰河津”。 
+《宋史》卷八十七?地理志
+河中府，“县七：河东、临晋、猗氏、虞乡、万泉、龙门、荣河”。
+③《读史方舆纪要》卷四十一?山西?蒲州
+“古蒲坂，舜都也。春秋时属魏。……秦属河东郡，两汉、魏、晋皆因之。……金曰蒲州。天德初，复曰河中府”。
+《中国文物地图集（山西分册）》?下??运城市?永济市
+蒲州故城遗址，“蒲州镇西厢村西南约1千米……据清光绪《山西通志》载，蒲州古城，历史上称蒲坂”。
+（中国地图出版社P1040， 2006年。）
+④《金史》卷二十六?地理志 
+河中府，“天?六年降为蒲州，置防御使，天徳元年升为河中府……县七：河东、荥河、虞乡、万泉、临晋、河津、猗氏”。
+
+河中府界线
+
+其时河中府的辖境相当于今天河津、万荣、临猗、永济四县以及芮城县西部。北界即今河津县樊村镇北西硙口①。南界即今永济县南黄河岸②。东界即今运城市泓芝驿镇张岳村③。西以黄河为界④。东南界即今芮城县古仁乡杜村⑤。
+注：
+①北界：光绪《山西通志》卷二十六?府州厅县考?河津县：“县境……北至平阳府乡宁县界西硙口三十五里”（中华书局P2429，1990年）1995年《山西省地图集》河津县樊村镇北有“西硙口”，当是。
+②南界：光绪《山西通志》卷二十六?府州厅县考?永济县：“县境……南至同州府华阴县界黄河岸”（ 中华书局P2364，1990年）
+③东界：光绪《山西通志》卷二十六?府州厅县考?猗氏县：“县境……东                至解州安邑县界张岳村。（中华书局P2378，1990年）1995年《山西省地图集》运城市泓芝驿镇西南有“张岳”村，当是。
+④西界：光绪《山西通志》卷二十六?府州厅县考?荣河县：“县境……西至黄河岸二里。”（中华书局P2388，1990年）
+⑤东南界：光绪《山西通志》卷二?府州厅县图上?永济县：东南有“杜村”。 （中华书局P158，1990年） 1995年《山西省地图集》芮城县古仁乡有“杜村”，当是。",
+  "source uri" : ""
+}

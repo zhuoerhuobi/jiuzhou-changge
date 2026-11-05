@@ -1,0 +1,81 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115022",
+  "sys_id" : "hvd_115022",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安鄉郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安乡郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anxiang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "557",
+    "begin rule" : "3",
+    "end" : "757",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.81286",
+    "longitude" : "108.37360",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "557",
+        "end_year" : "582",
+        "child id" : "hvd_44517",
+        "name" : "安乡县",
+        "transcribed" : "Anxiang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_70126",
+        "name" : "枹罕县",
+        "transcribed" : "Fuhan Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,177 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32457",
+  "sys_id" : "hvd_32457",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "池州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "池州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chizhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1361",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.65466",
+    "longitude" : "117.48183",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今安徽池州市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1361",
+        "end year" : "1367",
+        "parent id" : "hvd_30040",
+        "name" : "江南行省",
+        "transcribed" : "Jiangnan Xings"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1377",
+        "parent id" : "hvd_30029",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1378",
+        "end year" : "1402",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1403",
+        "end year" : "1424",
+        "parent id" : "hvd_30031",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1425",
+        "end year" : "1440",
+        "parent id" : "hvd_30032",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1441",
+        "end year" : "1644",
+        "parent id" : "hvd_30033",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1759",
+        "parent id" : "hvd_30304",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      },
+      {
+        "begin year" : "1760",
+        "end year" : "1911",
+        "parent id" : "hvd_30305",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1361",
+        "end_year" : "1911",
+        "child id" : "hvd_41362",
+        "name" : "东流县",
+        "transcribed" : "Dongliu Xian"
+      },
+      {
+        "begin_year" : "1361",
+        "end_year" : "1911",
+        "child id" : "hvd_41363",
+        "name" : "建德县",
+        "transcribed" : "Jiande Xian"
+      },
+      {
+        "begin_year" : "1361",
+        "end_year" : "1911",
+        "child id" : "hvd_41352",
+        "name" : "石埭县",
+        "transcribed" : "Shidi Xian"
+      },
+      {
+        "begin_year" : "1361",
+        "end_year" : "1911",
+        "child id" : "hvd_41344",
+        "name" : "贵池县",
+        "transcribed" : "Guichi Xian"
+      },
+      {
+        "begin_year" : "1361",
+        "end_year" : "1911",
+        "child id" : "hvd_41360",
+        "name" : "铜陵县",
+        "transcribed" : "Tongling Xian"
+      },
+      {
+        "begin_year" : "1361",
+        "end_year" : "1911",
+        "child id" : "hvd_41346",
+        "name" : "青阳县",
+        "transcribed" : "Qingyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32456",
+        "name" : "池州路",
+        "transcribed" : "Chizhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>池州府（1361—1911年）治所（邹逸麟编写）<br><br>元至正二十一年（1361年）朱元璋改为池州府。①明清因之。②1912年裁府留县，属安徽省。③<br><br><br>①《明史》卷40《地理志一》：池州府：“元池州路，属江浙行省江东道。太祖辛丑年八月曰九华府。寻曰池州府。领县六：……贵池，倚。……青阳……铜陵……石埭……建德……东流。”（第4册，926页）辛丑为为元至正二十一年（1361年）。《明太祖实隶》卷9辛丑八月癸卯：“改池州路为九华府，以刘行任为知府。寻改为池州府。”可知为同年改复，不计。<br>②《清嘉庆一统志》第40册，卷118《池州府一建置沿革》：池州府：“明曰池州府，直隶南京。本朝初属江南布政使司。康熙六年分属安徽省。领县六：贵池，附郭。……青阳……铜陵……石埭……建德……东流。”《清史稿》卷59《地理志六》：池州府领县六：贵池、青阳、铜陵、石埭、建德、东流。（第8册，2012—2013页）<br>③内政部编《中华民国行政区划简表》，23页。商务印书馆，1947年。<br><br><br>池州府（1361—1911年）界线：<br><br>东界:参见宁国府（1367——1911年）西界。石埭县南界，参见徽州府（1367—1911年）祁门县北界。北界以大江为界。铜陵县与繁昌县以荻港河为界。①东流县西界包有今江西彭泽县东北马当镇。其下界线同今。②东至县西、南、东界与今同。③<br><br>①《清嘉庆一统志》第40册，卷118《池州府山川》：“大江自江西彭泽县流入，经东流县西，与安庆府望江县、怀宁二县接界；又东经贵池县北，又东经铜陵县西，与安庆府桐城县及庐州府无为州分界。；又东入太平府繁昌县界。……《东流县志》：自彭泽县马当山东北四十里至香口，又三十五里至县西，又三十里至吉阳，又东北四十五里至奔湾雁汊，又四十里至黄湓河口接贵池县界。”香口，明《嘉靖池州府志》卷1《舆地篇乡镇》：“东流，香口镇在县南。”当即今安徽东至县西香口镇，濒大江。黄湓河口，即今安徽贵池县西与东至县接界处黄湓。则此段界线与今同。康熙《贵池县志》卷1《舆地》：“大江，其界，上接东流，下抵铜陵，南北以中流为界。”乾隆《铜陵县志》卷1：“大江在县西里许，自大通河南岸贵池县界，下抵繁昌县界，计一百二十里。”“北至荻港抵太平府繁昌县境。”<br>②乾隆《东流县志》卷1疆域：“南西七十里马当巡司彭泽界。”今江西彭泽县东北濒江有马当镇，清时地属东流县。参见光绪〈江南安徽全图〉。又据该图黄栗树属东流县，则此段界同今。<br>③据道光《建德县志》卷首《县境图》建德县西境、东境皆以山脉为界，南界有铁炉等地，与江西鄱阳石门镇分界，光绪《江南安徽全图》、今东至县南界全同。④⑤⑥⑦⑧，</body></html>",
+  "source uri" : ""
+}

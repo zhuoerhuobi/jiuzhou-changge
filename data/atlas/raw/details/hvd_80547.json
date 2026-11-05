@@ -1,0 +1,87 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80547",
+  "sys_id" : "hvd_80547",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "騰沖府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "腾冲府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Tengchong Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "937",
+    "begin rule" : "2",
+    "end" : "1273",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.05579",
+    "longitude" : "98.50229",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省腾冲县西郊西山坝",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "937",
+        "end_year" : "1273",
+        "child id" : "hvd_45392",
+        "name" : "干赖赕",
+        "transcribed" : "Ganlai Tan"
+      },
+      {
+        "begin_year" : "1274",
+        "end_year" : "1276",
+        "child id" : "hvd_45392",
+        "name" : "干赖赕",
+        "transcribed" : "Ganlai Tan"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "腾冲府（937－1273年）（陆韧编写）
+    
+宋大理改南诏软化府置，属宋大理政权①。治今云南腾冲县西郊西山坝②， 1253年归附蒙元，至元十一年（1274年）改藤越州③。
+
+    ①《大元混一方舆胜览》卷中《云南等处行中书省·腾冲府》沿革记载：“古越赕也，又名腾越，今讹为雕窝。蒙氏立软化府。段氏改腾冲府。”（《宋元地理丛刊》。郭声波整理，成都，四川大学出版社，2003年，上册，477页）。《元史》卷61《地理四·云南诸路行中书省》：“腾冲府，在永昌之西，即越赕地。唐置羁縻郡。蒙氏九世孙异牟寻取越赕，逐诸蛮有其地，为软化府。其後白蛮徙居之，改腾冲府。”（中华书局1976年校点本，第五册，1480页）。顾祖禹：《读史方舆纪要》卷118《云南六》：“腾越州，……唐为羁縻州地，贞元中南诏异牟寻逐诸蛮置软化府，后白蛮徙居之，改腾冲府。大理因之。”（北京，中华书局，十册，5192页）。上述记载虽各有差异，但基本上可判断宋大理时期置腾冲府。
+    ②《大元混一方舆胜览》卷中《云南等处行中书省·腾冲府》沿革记载：“古越赕也，又名腾越，今讹为雕窝。蒙氏立软化府。段氏改腾冲府。”（《宋元地理丛刊》。郭声波整理，成都，四川大学出版社，2003年，上册，477页）。其府治在今腾冲，腾冲地理位置和名称古今未变。
+    ③《元史》卷61《地理四·云南诸路行中书省》：“腾冲府，……蒙氏九世孙异牟寻取越赕，逐诸蛮有其地，为软化府。其後白蛮徙居之，改腾冲府。元宪宗三年，府酋高救内附。至元十一年，改藤越州，又立藤越县。”（中华书局1976年校点本，第五册，1480页）。故元宪宗三年（1253年）大理腾冲府酋高救内附，至元十一年（1274年）改置为藤越州。",
+  "source uri" : ""
+}

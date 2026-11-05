@@ -1,0 +1,122 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_45770",
+  "sys_id" : "hvd_45770",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "荊門州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "荆门州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jingmen Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1380",
+    "begin rule" : "5",
+    "end" : "1790",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.02873",
+    "longitude" : "112.19842",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今湖北荆门市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1380",
+        "end year" : "1530",
+        "parent id" : "hvd_105030",
+        "name" : "荆州府",
+        "transcribed" : "Jingzhou Fu"
+      },
+      {
+        "begin year" : "1531",
+        "end year" : "1645",
+        "parent id" : "hvd_105017",
+        "name" : "承天府",
+        "transcribed" : "Chengtian Fu"
+      },
+      {
+        "begin year" : "1646",
+        "end year" : "1762",
+        "parent id" : "hvd_105018",
+        "name" : "安陆府",
+        "transcribed" : "Anlu Fu"
+      },
+      {
+        "begin year" : "1646",
+        "end year" : "1762",
+        "parent id" : "hvd_34307",
+        "name" : "安陆府",
+        "transcribed" : "Anlu Fu"
+      },
+      {
+        "begin year" : "1763",
+        "end year" : "1790",
+        "parent id" : "hvd_34307",
+        "name" : "安陆府",
+        "transcribed" : "Anlu Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1380",
+        "end_year" : "1790",
+        "child id" : "hvd_45780",
+        "name" : "当阳县",
+        "transcribed" : "Dangyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_45769",
+        "name" : "荆门县",
+        "transcribed" : "Jingmen Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "荆门州（1380年——1790年）
+
+明洪武十三年（1380年）五月升荆门县置。属荆州府。（1）治所在今湖北荆门市。（2）嘉靖十年（1531年）八月改属承天府。（3）清顺治三年（1646年）属安陆府。乾隆五十六年（1791年）升为直隶州。（4）
+
+注：
+（1）《明史》卷44《地理志五•湖广》承天府荆门州：“元治长林县，属荆湖北道宣慰司。洪武九年（1376年）四月改为县，省长林县入焉，属荆州府。十三年五月复为州，仍属荆州府。嘉靖十年八月来属。”（北京，中华书局，1974年，4册，1077页）当作明洪武十三年（1380年）五月升县为州，属荆州府。
+（2）《读史方舆纪要》卷77《湖广三•荆门州》长林废县：“今州治。”（4册，3278页）按：长林县本荆门州治。据牛汉平《明代政区沿革综表•湖广省总表》荆门州：治所即今湖北省荆门市。（北京，中国地图出版社，1997年，135页）
+（3）《明史》卷44《地理志五•湖广》承天府荆门州：“元治长林县，属荆湖北道宣慰司。洪武九年（1376年）四月改为县，省长林县入焉，属荆州府。十三年五月复为州，仍属荆州府。嘉靖十年八月来属。”（北京，中华书局，1974年，4册，1077页）
+（4）《世宗实录》卷23顺治三年（1646年）十月丙子：“改湖广承天府为安陆府。”（《清实录》，北京，中华书局，1985年，3册237页）清《嘉庆一统志》卷352《湖北》荆门直隶州：“国朝初属安陆府。乾隆五十六年（1791年）升直隶州。”（《四部丛刊续编》，商务印书馆，1934年，130册，1页）《世宗实录》卷72雍正六年八月已丑“将归州升为直隶，裁施州、大田二卫所归并为县，……从之。”",
+  "source uri" : ""
+}

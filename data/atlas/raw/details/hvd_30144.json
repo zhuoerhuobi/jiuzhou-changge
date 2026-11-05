@@ -1,0 +1,177 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_30144",
+  "sys_id" : "hvd_30144",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "江西省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "江西省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jiangxi Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1645",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.67490",
+    "longitude" : "115.89772",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江西南昌市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32539",
+        "name" : "临江府",
+        "transcribed" : "Linjiang Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32608",
+        "name" : "九江府",
+        "transcribed" : "Jiujiang Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32552",
+        "name" : "南安府",
+        "transcribed" : "Nanan Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32632",
+        "name" : "南康府",
+        "transcribed" : "Nankang Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32593",
+        "name" : "南昌府",
+        "transcribed" : "Nanchang Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32549",
+        "name" : "吉安府",
+        "transcribed" : "Jian Fu"
+      },
+      {
+        "begin_year" : "1754",
+        "end_year" : "1911",
+        "child id" : "hvd_32578",
+        "name" : "宁都州",
+        "transcribed" : "Ningdu Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32624",
+        "name" : "广信府",
+        "transcribed" : "Guangxin Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32524",
+        "name" : "建昌府",
+        "transcribed" : "Jianchang Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32536",
+        "name" : "抚州府",
+        "transcribed" : "Fuzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32628",
+        "name" : "瑞州府",
+        "transcribed" : "Ruizhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32573",
+        "name" : "袁州府",
+        "transcribed" : "Yuanzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32567",
+        "name" : "赣州府",
+        "transcribed" : "ganzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32621",
+        "name" : "饶州府",
+        "transcribed" : "Raozhou Fu"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_30143",
+        "name" : "江西布政使司",
+        "transcribed" : "Jiangxi Buzhen"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>江西省（1645年—1911年）治所和界线<br><br>清顺治二年（1645年）改江西等处承宣布政使司置，治南昌府（即今江西南昌市）。（1）领南昌、饶州、广信、南康、九江、建昌、抚州、临江、瑞州、袁州、吉安、赣州、南安十三府。乾隆十九年升宁都县为宁都直隶州，又属之。（2）1912年撤府，省辖道县。（3）<br><br>注：<br>（1）《世祖实录》卷21顺治二年（1645年）九月丁丑，招抚江南大学士洪承畴奏报：“江西南昌、南康、九江……及江西徽、宁等府俱平。”又清《嘉庆一统志》卷307《江西统部?建置沿革》:“洪武九年置江西等处承宣布政使司，治南昌府（即今江西南昌市）。本朝因之，为江西省。”（《四部丛刊续编》，商务印书馆，1934年，113册，2页）按：姑作顺治二年（1645年）改江西等处承宣布政使司为江西省。<br>（2）《清史稿》卷66《地理志十三?江西》江西省：凡领府十三，直隶州一。有南昌、饶州、广信、南康、九江、建昌、抚州、临江、瑞州、袁州、吉安、赣州、南安十三府。乾隆十九年升宁都县为宁都直隶州，又属之。（北京，中华书局，1977年，8册，2153——2167页）<br>（3）郑宝恒《民国时期政区沿革?前言》：清朝的行政区划实行省、府（直隶州、直隶厅）、县（散州、散厅）三级制。“辛亥革命后，1912年开始撤道，废府（包括州、厅）存并县工作”。（武汉，湖北教育出版社，2000年，2页）按：1912年始，江西省下辖道县。</body></html>",
+  "source uri" : ""
+}

@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_44305",
+  "sys_id" : "hvd_44305",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "都康州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "都康州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dukang Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "972",
+    "begin rule" : "1",
+    "end" : "1130",
+    "end rule" : "1"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.11033",
+    "longitude" : "107.10910",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西天等县西北都康乡东四里",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "972",
+        "end year" : "1130",
+        "parent id" : "hvd_115348",
+        "name" : "横山寨",
+        "transcribed" : "Hengshanzhai"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "都康州（972-1130年）<br><br>宋开宝五年（972年）置，属横山寨（1）。治所在今广西天等县西北都康乡东四里（2）。绍兴元年（1131年）迁治（3）。<br><br>注：<br>（1）《明史》卷45·地理6·都康州：“元属田州路。洪武二年属田州府，后为夷僚所据。建文元年复置，直隶布政司。”（中华书局，1974年，4册，1165页）。<br>《嘉庆一统志》卷473·镇安府·建置沿革：都康土州，“宋置都康州，属横山寨。元属田州路。明洪武间，为夷僚所据，建文元年复置，直隶广西布政使司。本朝康熙三年，属思恩府，雍正七年改属镇安府。”（《四部丛刊续编》，商务印书馆，1934年，177册）。<br>《寰宇记》《九域志》《宋史地理志》不载，从《中国历史地图集》宋图，姑作宋开宝五年置。<br>（2）《嘉庆一统志》卷473·镇安府·古迹：都康故州，“在今都康土州东。《土夷考》，宋时有冯氏世袭知州。明洪武初，夷僚作乱…。新志，宋州治在今州东四里，旧有土垣。祥兴中，向武、龙英二州侵占，因还治于隆满山下，即今治。”（《四部丛刊续编》，商务印书馆，1934年，177册）。清都康土州治所即今广西天等县西北都康乡。作南宋绍兴元年以前治所在今都康乡东四里，绍兴元年以后治所即今都康乡。<br>（3）见注（2）。",
+  "source uri" : ""
+}

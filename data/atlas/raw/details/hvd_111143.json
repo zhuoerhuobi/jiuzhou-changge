@@ -1,0 +1,79 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_111143",
+  "sys_id" : "hvd_111143",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安樂郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安樂郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anle Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "3",
+    "end" : "754",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "22.84840",
+    "longitude" : "109.54908",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广西玉林市、贵港市和横县之间",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "754",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_110942",
+        "name" : "岩州",
+        "transcribed" : "Yan Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

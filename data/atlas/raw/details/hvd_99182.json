@@ -1,0 +1,72 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99182",
+  "sys_id" : "hvd_99182",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "定番州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "定番州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dingfan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1586",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.13876",
+    "longitude" : "106.65624",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省惠水县城和平镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "定番州（1586——1911年）（马琦编写）
+明万历十四年（1596年）置，属贵阳府①。治今贵州省惠水县城和平镇②。领金筑安抚司，上马桥、大龙番、小龙番、程番、方番、韦番、卧龙番、洪番、小程番、卢番、罗番、金石番、卢山、木瓜、大华、麻响十六长官司。清代领大塘、长寨州判二。程番、大龙番、小龙番、韦番、罗番、木瓜司、麻向、卢番、金石番长官司九。民初废州置定番县③。
+
+①《明史》卷46《地理七?贵州》贵阳府载：“定番州，元程番武胜军安抚司。洪武五年罢。成化十二年七月置程番府，领金筑安抚司，上马桥、大龙番、小龙番、程番、方番、韦番、卧龙番、洪番、小程番、卢番、罗番、金石番、卢山、木瓜、大华、麻向十六长官司。隆庆二年六月移府入布政司城。万历十四年三月置州。”（中华书局标点本，1974年版，第四册，第1199页）。
+②《嘉庆重修大清一统志》卷500《贵阳府?城池》：“定番州城，周三里有奇，门四，明成化十三年建，本朝乾隆七年修。”（四部丛刊本）柴兴仪主编《中华人民共和国地名词典? 贵州省》记载1913年废州，改置定番县，1941年更名惠水县（商务印书馆，1994年，第337页）。可见，自定番州治至民国初定番县治、惠水县治一脉相承，并无迁徙，故今贵州省惠水县城和平镇即定番州治。
+③《清史稿》卷75《地理二十三?贵州》记载：“定番州，难。府南百里。定广协副将驻。……东北：程番关。大塘、长寨州判二。附郭程番司长官一。东南：大龙番、小龙番司长官一。南：韦番、罗番司长官一。西南：木瓜司正副长官一，麻向司长官一。东北：卢番司长官一。西：牛路、木官土舍一。又东：金石番司。南方番、卢山、洪番、卧龙番，西大华，西北上马桥、小程番七司，裁。”（中华书局标点本，1976年版，第九册，第2353-2354页）。柴兴仪主编《中华人民共和国地名词典?贵州省》记载1913年废州，改置定番县，1941年更名惠水县（商务印书馆，1994年，第337页）。",
+  "source uri" : ""
+}

@@ -1,0 +1,131 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87850",
+  "sys_id" : "hvd_87850",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "博陵郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "博陵郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Boling Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.52006",
+    "longitude" : "114.97504",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北定州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "757",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_44757",
+        "name" : "唐县",
+        "transcribed" : "Tang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_44818",
+        "name" : "安喜县",
+        "transcribed" : "Anxi Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_44820",
+        "name" : "恒阳县",
+        "transcribed" : "Hengyang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_45008",
+        "name" : "新乐县",
+        "transcribed" : "Xinle Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_44764",
+        "name" : "望都县",
+        "transcribed" : "Wangdu Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_44823",
+        "name" : "深泽县",
+        "transcribed" : "Shenze Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_44999",
+        "name" : "陉邑县",
+        "transcribed" : "Xingyi Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87849",
+        "name" : "定州",
+        "transcribed" : "Ding Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "博陵郡（742-757）
+天宝元年（742年）改定州置。⑴治安喜县（今河北定州市）。乾元元年（758年）复为定州。
+
+⑴《旧唐书》卷39《地理二》，北京，中华书局，1975年，第5册，第1510页。",
+  "source uri" : ""
+}

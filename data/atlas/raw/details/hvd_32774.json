@@ -1,0 +1,212 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32774",
+  "sys_id" : "hvd_32774",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "辰州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "辰州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chenzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1364",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.45819",
+    "longitude" : "110.39697",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南沅陵县驻地",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1364",
+        "end year" : "1375",
+        "parent id" : "hvd_30169",
+        "name" : "湖广等处行省",
+        "transcribed" : "Huguangdengchu"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30163",
+        "name" : "湖广布政使司",
+        "transcribed" : "Huguang Buzhen"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30325",
+        "name" : "湖广省",
+        "transcribed" : "Huguang Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1911",
+        "parent id" : "hvd_30161",
+        "name" : "湖南省",
+        "transcribed" : "Hunan Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1704",
+        "end_year" : "1795",
+        "child id" : "hvd_41811",
+        "name" : "乾州厅",
+        "transcribed" : "Qianzhou Ting"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1728",
+        "child id" : "hvd_42039",
+        "name" : "保靖厅",
+        "transcribed" : "Baojing Ting"
+      },
+      {
+        "begin_year" : "1705",
+        "end_year" : "1708",
+        "child id" : "hvd_41809",
+        "name" : "凤凰厅",
+        "transcribed" : "Fenghuang Ting"
+      },
+      {
+        "begin_year" : "1709",
+        "end_year" : "1795",
+        "child id" : "hvd_41810",
+        "name" : "凤凰厅",
+        "transcribed" : "Fenghuang Ting"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1728",
+        "child id" : "hvd_42059",
+        "name" : "南渭州",
+        "transcribed" : "Nanwei Zhou"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1670",
+        "child id" : "hvd_41800",
+        "name" : "卢溪县",
+        "transcribed" : "Luxi Xian"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1726",
+        "child id" : "hvd_42063",
+        "name" : "施溶州",
+        "transcribed" : "Shirong Zhou"
+      },
+      {
+        "begin_year" : "1730",
+        "end_year" : "1795",
+        "child id" : "hvd_41812",
+        "name" : "永绥厅",
+        "transcribed" : "Yongsui Ting"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1728",
+        "child id" : "hvd_42037",
+        "name" : "永顺厅",
+        "transcribed" : "Yongshun Ting"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1729",
+        "child id" : "hvd_42135",
+        "name" : "沅州",
+        "transcribed" : "Yuan Zhou"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1911",
+        "child id" : "hvd_41796",
+        "name" : "沅陵县",
+        "transcribed" : "Yuanling Xian"
+      },
+      {
+        "begin_year" : "1671",
+        "end_year" : "1911",
+        "child id" : "hvd_41801",
+        "name" : "泸溪县",
+        "transcribed" : "Luxi Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1911",
+        "child id" : "hvd_41808",
+        "name" : "溆浦县",
+        "transcribed" : "Xupu Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1911",
+        "child id" : "hvd_41807",
+        "name" : "辰溪县",
+        "transcribed" : "Chenxi Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1729",
+        "child id" : "hvd_42080",
+        "name" : "麻阳县",
+        "transcribed" : "mayang Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1729",
+        "child id" : "hvd_42078",
+        "name" : "黔阳县",
+        "transcribed" : "Qianyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32773",
+        "name" : "辰州路",
+        "transcribed" : "Chenzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>辰州府（1364—1911年）治所<br><br>元至正二十四年（1364年）朱元璋降辰州路置。⑴治沅陵县（今湖南沅陵县驻地沅陵镇）。领沅陵、辰溪、卢溪、溆浦。明洪武九年四月甲午（1376.4.11）降沅州府为沅州散州，与其原领之黔阳、麻阳二县一并来属。⑵辖境扩大。其后辖境屡有变化，治所至清末未变。<br><br>⑴《明史》卷44《地理五》：“辰州府，元辰州路，属湖广行省。太祖甲辰年为府。”（北京，中华书局1974年点校本，4册，第1092页）<br>⑵《明太祖实录》卷105：洪武九年四月甲午，“改沅州府为沅州，隶辰州府，革所属卢阳县。”（台湾中研院历语所校印本，第3册，第1758页）</body></html>",
+  "source uri" : ""
+}

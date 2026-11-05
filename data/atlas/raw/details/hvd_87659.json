@@ -1,0 +1,101 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87659",
+  "sys_id" : "hvd_87659",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安肅軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安肃军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ansu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "1004",
+    "begin rule" : "4",
+    "end" : "1124",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.01944",
+    "longitude" : "115.65739",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北徐水县驻地安肃镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1004",
+        "end year" : "1072",
+        "parent id" : "hvd_111909",
+        "name" : "河北东路",
+        "transcribed" : "Hebeidong Lu"
+      },
+      {
+        "begin year" : "1073",
+        "end year" : "1124",
+        "parent id" : "hvd_111909",
+        "name" : "河北东路",
+        "transcribed" : "Hebeidong Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1004",
+        "end_year" : "1124",
+        "child id" : "hvd_44749",
+        "name" : "安肃县",
+        "transcribed" : "Ansu Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_44748",
+        "name" : "静戎县",
+        "transcribed" : "Jingrong Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安肃军（1004-1124）
+北宋景德元年（1004年）以静戎军改名。⑴治安肃县（今河北徐水县驻地安肃镇）。⑵宣和七年（1125年）废。⑶
+
+⑴《元丰九域志》卷2《河北路》，中华书局，第87页。
+《宋史》卷86《地理二》，中华书局，第7册，第2130页。
+⑵嘉庆《清一统志》卷12《保定府一》：“安肃县……宋太平兴国六年，以遂城县置威虏军，又以梁门口砦置静戎军，并置静戎县为治。景德元年改威虏为广信、静戎为安肃。宣和七年，废安肃军为安肃县，寻复为军，仍治安肃县。金天会七年改广信军为遂州、安肃军为徐州，俱属河北东路。天德三年改徐州为安肃州徐郡军。……泰和四年废遂州为遂城县，属保州。贞祐二年复置遂州。元至元二年省遂州入安肃州，后复置遂州，俱属保定路。明初 省遂州入安肃州。洪武六年降安肃州为县，属保定府。本朝因之。”（第6册，第3页）
+河北省地方志编纂委员会《河北省志?建置志》；河北人民出版社1993年，第133页。
+⑶《宋会要辑稿》方域五之三四：“安肃军，太平兴国六年以易州宥戎镇地置静戎军。景德元年改。宣和七年升为军，隶保州。安肃县，六年以遂城县三乡为静戎县，景德元年改。”（第8册，第7400页上）
+按：《宋会要辑稿》记载疑有误。据《宋史?地理志》记载，当是宣和七年废为县，据《宋会要辑稿》，安肃县当是并入保州。",
+  "source uri" : ""
+}

@@ -1,0 +1,200 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115352",
+  "sys_id" : "hvd_115352",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "弘農郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "弘农郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hongnong Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-206",
+    "begin rule" : "3",
+    "end" : "606",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.65502",
+    "longitude" : "110.92898",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "31",
+        "end_year" : "38",
+        "child id" : "hvd_71250",
+        "name" : "上洛侯国",
+        "transcribed" : "Shangluo HouGu"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "24",
+        "child id" : "hvd_82744",
+        "name" : "丹水县",
+        "transcribed" : "Danshui Xian"
+      },
+      {
+        "begin_year" : "39",
+        "end_year" : "439",
+        "child id" : "hvd_70324",
+        "name" : "华阴县",
+        "transcribed" : "Huayin Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "265",
+        "child id" : "hvd_83180",
+        "name" : "卢氏县",
+        "transcribed" : "Lushi Xian"
+      },
+      {
+        "begin_year" : "426",
+        "end_year" : "486",
+        "child id" : "hvd_83180",
+        "name" : "卢氏县",
+        "transcribed" : "Lushi Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "38",
+        "child id" : "hvd_71245",
+        "name" : "商县",
+        "transcribed" : "Shang Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "539",
+        "child id" : "hvd_82871",
+        "name" : "宜阳县",
+        "transcribed" : "Yiyang Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "486",
+        "child id" : "hvd_83053",
+        "name" : "弘农县",
+        "transcribed" : "Hongnong Xian"
+      },
+      {
+        "begin_year" : "558",
+        "end_year" : "582",
+        "child id" : "hvd_83055",
+        "name" : "弘农县",
+        "transcribed" : "Hongnong Xian"
+      },
+      {
+        "begin_year" : "1",
+        "end_year" : "13",
+        "child id" : "hvd_82916",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "264",
+        "child id" : "hvd_82916",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "25",
+        "end_year" : "316",
+        "child id" : "hvd_70628",
+        "name" : "湖县",
+        "transcribed" : "Hu Xian"
+      },
+      {
+        "begin_year" : "39",
+        "end_year" : "425",
+        "child id" : "hvd_83069",
+        "name" : "湖县",
+        "transcribed" : "Hu Xian"
+      },
+      {
+        "begin_year" : "426",
+        "end_year" : "486",
+        "child id" : "hvd_83070",
+        "name" : "湖城县",
+        "transcribed" : "Hucheng Xian"
+      },
+      {
+        "begin_year" : "605",
+        "end_year" : "606",
+        "child id" : "hvd_82947",
+        "name" : "长渊县",
+        "transcribed" : "Changyuan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "219",
+        "child id" : "hvd_82936",
+        "name" : "陆浑县",
+        "transcribed" : "Luhun Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "425",
+        "child id" : "hvd_83046",
+        "name" : "陕县",
+        "transcribed" : "Shan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "189",
+        "child id" : "hvd_82921",
+        "name" : "黾池县",
+        "transcribed" : "Minchi Xian"
+      },
+      {
+        "begin_year" : "190",
+        "end_year" : "539",
+        "child id" : "hvd_82922",
+        "name" : "黾池县",
+        "transcribed" : "Minchi Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

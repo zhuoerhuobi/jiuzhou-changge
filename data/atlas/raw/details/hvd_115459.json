@@ -1,0 +1,102 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115459",
+  "sys_id" : "hvd_115459",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "金州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "金州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jin Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "3",
+    "end" : "1558",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.70456",
+    "longitude" : "109.01698",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1146",
+        "end_year" : "1274",
+        "child id" : "hvd_45965",
+        "name" : "上津县",
+        "transcribed" : "Shangjin Xian"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1558",
+        "child id" : "hvd_71241",
+        "name" : "汉阴县",
+        "transcribed" : "Hanyin Xian"
+      },
+      {
+        "begin_year" : "805",
+        "end_year" : "1263",
+        "child id" : "hvd_71220",
+        "name" : "石泉县",
+        "transcribed" : "Shiquan Xian"
+      },
+      {
+        "begin_year" : "1372",
+        "end_year" : "1558",
+        "child id" : "hvd_71221",
+        "name" : "石泉县",
+        "transcribed" : "Shiquan Xian"
+      },
+      {
+        "begin_year" : "1073",
+        "end_year" : "1085",
+        "child id" : "hvd_71154",
+        "name" : "西城县",
+        "transcribed" : "Xicheng Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

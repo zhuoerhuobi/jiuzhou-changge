@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35505",
+  "sys_id" : "hvd_35505",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "奉議州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "奉议州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fengyi Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1374",
+    "begin rule" : "4",
+    "end" : "1526",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.72279",
+    "longitude" : "106.89191",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西田阳县西南旧城村",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "奉议州（1374-1526年）编写者：张修桂
+
+明洪武七年（1374年）置1。治所即今广西田阳县西南旧城村。辖境相当今广西田阳县南部和田东县南部2。嘉靖六年（1527年），降为散州，往属思恩府3。
+————————————————————
+1，《明史》卷45?地理6?思恩军民府：奉议州，“元直隶广西两江道。洪武五年省入来安府。七年二月复置，直隶行省。二十八年复废，寻复置，直隶布政司。嘉靖六年二月来属。东有旧城，今治本砦林村也，洪武初迁于此。”（中华书局，1974年，4册，1161页）。
+牛平汉《明代政区沿革综表》广西省?附：奉议直隶州：原为来安府地。洪武七年二月，于原奉议州地东南置直隶州，嘉靖六年二月，降为散州，往属思恩府。（中国地图出版社，1997年，190页）。
+2，据《一统志》广西各县沿革，并参考《中国历史地图集》明、清图广西界线、光绪《广西舆地图》，辖境相当今广西田阳县南部和田东县南部。
+3，见注1。",
+  "source uri" : ""
+}

@@ -1,0 +1,221 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87977",
+  "sys_id" : "hvd_87977",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "磁州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "磁州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ci Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1220",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.35904",
+    "longitude" : "114.37424",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北磁县驻地磁州镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1220",
+        "end year" : "1235",
+        "parent id" : "hvd_88386",
+        "name" : "真定路",
+        "transcribed" : "Zhending Lu"
+      },
+      {
+        "begin year" : "1252",
+        "end year" : "1277",
+        "parent id" : "hvd_87896",
+        "name" : "洺磁路",
+        "transcribed" : "Mingcilu"
+      },
+      {
+        "begin year" : "1278",
+        "end year" : "1367",
+        "parent id" : "hvd_87897",
+        "name" : "广平路",
+        "transcribed" : "Guangpinglu"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1368",
+        "parent id" : "hvd_87897",
+        "name" : "广平路",
+        "transcribed" : "Guangpinglu"
+      },
+      {
+        "begin year" : "1369",
+        "end year" : "1725",
+        "parent id" : "hvd_84001",
+        "name" : "彰德府",
+        "transcribed" : "Zhangde Fu"
+      },
+      {
+        "begin year" : "1726",
+        "end year" : "1730",
+        "parent id" : "hvd_87901",
+        "name" : "广平府",
+        "transcribed" : "Guangping Fu"
+      },
+      {
+        "begin year" : "1726",
+        "end year" : "1730",
+        "parent id" : "hvd_87902",
+        "name" : "广平府",
+        "transcribed" : "Guangping Fu"
+      },
+      {
+        "begin year" : "1731",
+        "end year" : "1911",
+        "parent id" : "hvd_87902",
+        "name" : "广平府",
+        "transcribed" : "Guangping Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1266",
+        "end_year" : "1367",
+        "child id" : "hvd_44843",
+        "name" : "成安县",
+        "transcribed" : "Chengan Xian"
+      },
+      {
+        "begin_year" : "916",
+        "end_year" : "1219",
+        "child id" : "hvd_82229",
+        "name" : "武安县",
+        "transcribed" : "Wuan Xian"
+      },
+      {
+        "begin_year" : "1220",
+        "end_year" : "1264",
+        "child id" : "hvd_82229",
+        "name" : "武安县",
+        "transcribed" : "Wuan Xian"
+      },
+      {
+        "begin_year" : "1266",
+        "end_year" : "1327",
+        "child id" : "hvd_82230",
+        "name" : "武安县",
+        "transcribed" : "Wuan Xian"
+      },
+      {
+        "begin_year" : "1334",
+        "end_year" : "1365",
+        "child id" : "hvd_82231",
+        "name" : "武安县",
+        "transcribed" : "Wuan Xian"
+      },
+      {
+        "begin_year" : "1386",
+        "end_year" : "1725",
+        "child id" : "hvd_82232",
+        "name" : "武安县",
+        "transcribed" : "Wuan Xian"
+      },
+      {
+        "begin_year" : "1225",
+        "end_year" : "1265",
+        "child id" : "hvd_82241",
+        "name" : "涉县",
+        "transcribed" : "She Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1725",
+        "child id" : "hvd_82243",
+        "name" : "涉县",
+        "transcribed" : "She Xian"
+      },
+      {
+        "begin_year" : "917",
+        "end_year" : "1219",
+        "child id" : "hvd_87978",
+        "name" : "滏阳县",
+        "transcribed" : "Fuyang Xian"
+      },
+      {
+        "begin_year" : "1220",
+        "end_year" : "1368",
+        "child id" : "hvd_87978",
+        "name" : "滏阳县",
+        "transcribed" : "Fuyang Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "1219",
+        "child id" : "hvd_44847",
+        "name" : "邯郸县",
+        "transcribed" : "Handan Xian"
+      },
+      {
+        "begin_year" : "1220",
+        "end_year" : "1367",
+        "child id" : "hvd_44847",
+        "name" : "邯郸县",
+        "transcribed" : "Handan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87976",
+        "name" : "磁州",
+        "transcribed" : "Ci Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "磁州（1220-1911年）
+蒙古太祖年间改属真定路。⑴治滏阳县（今河北磁县驻地磁州镇）。太宗八年（1236年）属邢洺路。宪宗二年（1252年）属洺磁路。至元十五年（1278年）属广平路。⑵明洪武二年四月甲戌（1369年5月16日）改属河南彰德府。⑶清雍正四年四月丁亥（1726年5月26日）改隶直隶省广平府。⑷至清末未变。⑸
+
+⑴《元史》卷58《地理一》：“磁州，……元太祖十年，升为滏源军节度，隶真定路。”（第5册，1359页）
+按：元升真定府为真定路的时间，似无明确的记载。据《元史》卷58《地理一》磁州下云：“元太祖十年，升为滏源军节度，隶真定路。”（第5册，1359页）又《元史》卷1《太祖纪》：太祖十五年秋，“木华黎徇地至真定，武仙出降。”（第1册，第21页），是真定府在太祖十五年秋才入蒙古，《地理志》的记载似有问题。现暂以太祖十五年为改真定府为路的年份，待详考。
+⑵《元史》卷58《地理一》；第5册，1359页。
+按：据《元史》本纪，蒙古兵是在太祖八年克磁州，太祖十五年秋才占领真定府，《元史》卷1《太祖纪》：太祖十五年秋，“木华黎徇地至真定，武仙出降。”（第1册，第21页）因此，当是太祖十五年才改真定府为路。太祖十年只是升为节度，并未隶真定路。太祖十五年时才隶真定路。
+⑶《明太祖实录》卷41：“以广平府磁州及武安县隶彰德府，……并滏阳县于磁州，改……广平府之威州俱为县。”（《明实录》，第2册，818页）
+⑷《世宗实录》卷43雍正四年四月丁亥：“九卿议复怡亲王允祥疏，言滏阳河发源河南磁州，州民拦河筑坝，致直属之邯郸、永年诸县争水。讦讼事关两省，文移动经岁月，请将磁州改属广平府，滏阳一河全归直隶统辖。应如所请。从之。”（中华书局，《清实录》，第7册，第637页。）
+⑸《职官录》（清宣统三年冬季）直隶；台湾文海出版社有限公司《近代中国史料丛刊》影印本，第669页。",
+  "source uri" : ""
+}

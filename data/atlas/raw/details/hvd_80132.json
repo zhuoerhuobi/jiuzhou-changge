@@ -1,0 +1,71 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80132",
+  "sys_id" : "hvd_80132",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣夷州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广夷州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guangyi Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "937",
+    "begin rule" : "2",
+    "end" : "1253",
+    "end rule" : "2"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.81414",
+    "longitude" : "99.32390",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省昌宁县西部的广益",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "广夷州（937－1253年）（陆韧编写）
+
+宋大理时置，治在今昌宁县西部的广益①。
+
+    ① 万历《云南通志》卷二《地理志》记：“施甸长官司，唐为银生府北境，宋段氏置广夷州，元为石甸长官司，隶金齿路。”（1931年重印本）。则大理时曾设广夷州，始置时间不详，故以段氏大理立国的937年为设置年代。今昌宁县西部，靠近保山、施甸三县交界处的广益，即大理时的广夷州所在（尤中、朱惠荣主编：《西南历史地名考索》，云南大学历史系情报资料室1982年油印本，上册，18页）。广益，今名广邑。其他文献不见记载，故以宋大理国的兴废时间为广夷州的置废时间。",
+  "source uri" : ""
+}

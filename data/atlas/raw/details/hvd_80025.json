@@ -1,0 +1,75 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80025",
+  "sys_id" : "hvd_80025",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "寶山州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "宝山州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Baoshan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1279",
+    "begin rule" : "4",
+    "end" : "1658",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.80469",
+    "longitude" : "99.83675",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省丽江县宝山石头城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "宝山州（1279－1658年）（陆韧编写）
+    
+元至元十六年（1279年）置，属丽江路①。1381年地入明②。明朝因之，属丽江府③。治今丽江县宝山石头城④。1659年地属清，裁州归府⑤。
+
+    ①《元史》卷61《地理志四·丽江路军民宣抚司条》：“宝山州，……至元十四年，以大匮七处立宝山县，十六年升为州。”（中华书局校点本，1976年，第五册，1465页）。
+    ②《明太祖洪武实录》卷142：“洪武十五年二月，甲寅，以云南平，诏天下。”（（台湾）中央研究院历史语言研究所1962年校印本，第四册，2232页）。云南始入明。
+    ③《明史》卷46《地理置七·云南条》：“丽江军民府，元丽江路宣抚司。洪武十五年三月为府。三十年十一月升军民府。领州四。东南距布政司千二百四十里。……宝山州，西南有阿那山，南有金沙江。西距府二百四十里。”（中华书局1974年郑天挺等校点本，第四册，1186页）。
+    ④丽江县宝山石头城，距丽江县城大研镇68公里，金沙江西岸，元、明宝山州治此，因名宝山，今为云南省文物保护单位。（朱惠荣主编：《中华人民共和国地名词典·云南省》，商务印书馆，1994年，438页。国家文物局主编：《中国文物地图集·云南分册》云南科技出版社2001年，270页。）
+    ⑤《清史稿》卷5《世祖本纪二》：“（顺治）十六年春正月，……庚子，多尼克云南，以捷闻。”（中华书局1977年标点本，第二册，154页）。故顺治十六年（1659年）云南地入清。倪蜕《滇云历年传》卷10顺治十六年（1659年）设丽江府，“裁丽江所属通安、宝山、兰州、巨津四州，临西一县，统归府治。”（李埏校点，云南大学出版社，1991年，517页）。是故，顺治十六年（1659年）裁宝山州，地为府管。",
+  "source uri" : ""
+}

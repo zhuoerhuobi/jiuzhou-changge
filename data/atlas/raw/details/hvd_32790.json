@@ -1,0 +1,149 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32790",
+  "sys_id" : "hvd_32790",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "寶慶府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "宝庆府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Baoqing Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.24932",
+    "longitude" : "111.47494",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南省邵阳市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1375",
+        "parent id" : "hvd_30169",
+        "name" : "湖广等处行省",
+        "transcribed" : "Huguangdengchu"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30163",
+        "name" : "湖广布政使司",
+        "transcribed" : "Huguang Buzhen"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30325",
+        "name" : "湖广省",
+        "transcribed" : "Huguang Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1911",
+        "parent id" : "hvd_30161",
+        "name" : "湖南省",
+        "transcribed" : "Hunan Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1503",
+        "end_year" : "1737",
+        "child id" : "hvd_42022",
+        "name" : "城步县",
+        "transcribed" : "Chengbu Xian"
+      },
+      {
+        "begin_year" : "1742",
+        "end_year" : "1911",
+        "child id" : "hvd_42022",
+        "name" : "城步县",
+        "transcribed" : "Chengbu Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42120",
+        "name" : "新化县",
+        "transcribed" : "Xianhua Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1450",
+        "child id" : "hvd_42029",
+        "name" : "新宁县",
+        "transcribed" : "Xinning Xian"
+      },
+      {
+        "begin_year" : "1451",
+        "end_year" : "1911",
+        "child id" : "hvd_42113",
+        "name" : "新宁县",
+        "transcribed" : "Xinning Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1911",
+        "child id" : "hvd_42026",
+        "name" : "武冈州",
+        "transcribed" : "Wugang Zhou"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42021",
+        "name" : "邵阳县",
+        "transcribed" : "Shaoyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32789",
+        "name" : "宝庆路",
+        "transcribed" : "Baoqing Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>宝庆府（1368-1911年）治所<br><br>明洪武元年（1368年）改宝庆路置。⑴领邵阳、新化二县。治邵阳县（今湖南省邵阳市城区）。属湖广行省。明洪武九年四月甲午（1376.4.29）降武冈府为武冈散州，与所领新宁县来属。⑵辖境扩大。此后辖境屡有变化，但治所治清末未变。<br><br>⑴《明史》卷44《地理五》：“宝庆府，元宝庆路，属湖南道宣慰司。洪武元年为府。”（中华书局1974年点校本，4册，第1091页）<br>⑵《明太祖实录》卷105：洪武九年四月甲午，“改武冈府为武冈州，隶宝庆府。革所属武冈县。”（台湾中研院历语所校印本，第3册，第1757页）</body></html>",
+  "source uri" : ""
+}

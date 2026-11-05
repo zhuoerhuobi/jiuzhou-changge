@@ -1,0 +1,93 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80077",
+  "sys_id" : "hvd_80077",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鄧川州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "邓川州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dengchuan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1641",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.97593",
+    "longitude" : "100.07986",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省洱源县邓川镇新州",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1274",
+        "end_year" : "1640",
+        "child id" : "hvd_45367",
+        "name" : "浪穹县",
+        "transcribed" : "Langqiong Xian"
+      },
+      {
+        "begin_year" : "1384",
+        "end_year" : "1643",
+        "child id" : "hvd_45367",
+        "name" : "浪穹县",
+        "transcribed" : "Langqiong Xian"
+      },
+      {
+        "begin_year" : "1641",
+        "end_year" : "1643",
+        "child id" : "hvd_45367",
+        "name" : "浪穹县",
+        "transcribed" : "Langqiong Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "邓川州（1641－1911年）治所（陆韧编写）
+
+邓川州属大理府，明末崇祯十四年（1641年）迁治于今云南省洱源县邓川镇新州，清朝因之①。1912年废州改县②。
+  
+    ①《寰宇通志·云南承宣布政使司》大理府建置沿革条记载“国朝洪武初讨平之，置大理府，领州三，县三，长官司一。……邓川州。”（《玄览堂丛书续集》，第77册）。隆武《重修邓川州志》卷一《地理志·州治》记载邓川州治：“崇祯十四年，知州敖浤贞迁于邓川驿前，城之。” 嘉庆《清一统志》卷478《云南统部·大理府·建置沿革》记载：“邓川州，在府北九十里。”同卷“城池”记载：“邓川州城，周三里，门三，有池。明崇祯十三年筑土城。本朝雍正九年重修，乾隆二十五年又修。”（《四部丛刊续编》，商务印书馆，1934年，43册）。因明代崇祯十四年（1641年）将邓川州治迁移到邓川驿前新筑城，故有新州之名，在今洱源县邓川镇的新州。
+    ②内政部编：《中华民国行政区域简表》：“邓川县，旧邓川州。民国二年四月改县。”（商务印书馆1947年，97页）。",
+  "source uri" : ""
+}

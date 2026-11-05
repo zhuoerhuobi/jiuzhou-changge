@@ -1,0 +1,205 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33051",
+  "sys_id" : "hvd_33051",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "惠州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "惠州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huizhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.09031",
+    "longitude" : "114.38943",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广东省惠州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1368",
+        "parent id" : "hvd_30142",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      },
+      {
+        "begin year" : "1369",
+        "end year" : "1375",
+        "parent id" : "hvd_30166",
+        "name" : "广东等处行省",
+        "transcribed" : "Guangdongdengc"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30165",
+        "name" : "广东布政使司",
+        "transcribed" : "Guangdong Buzh"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30326",
+        "name" : "广东省",
+        "transcribed" : "Guangdong Shen"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1369",
+        "end_year" : "1732",
+        "child id" : "hvd_42582",
+        "name" : "兴宁县",
+        "transcribed" : "Xingning Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42171",
+        "name" : "博罗县",
+        "transcribed" : "Boluo Xian"
+      },
+      {
+        "begin_year" : "1518",
+        "end_year" : "1911",
+        "child id" : "hvd_42192",
+        "name" : "和平县",
+        "transcribed" : "Heping Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1577",
+        "child id" : "hvd_42167",
+        "name" : "归善县",
+        "transcribed" : "Guishan Xian"
+      },
+      {
+        "begin_year" : "1578",
+        "end_year" : "1911",
+        "child id" : "hvd_42168",
+        "name" : "归善县",
+        "transcribed" : "Guishan Xian"
+      },
+      {
+        "begin_year" : "1569",
+        "end_year" : "1911",
+        "child id" : "hvd_42179",
+        "name" : "永安县",
+        "transcribed" : "Yong'an Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42190",
+        "name" : "河源县",
+        "transcribed" : "Heyuan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42180",
+        "name" : "海丰县",
+        "transcribed" : "Haifeng Xian"
+      },
+      {
+        "begin_year" : "1633",
+        "end_year" : "1911",
+        "child id" : "hvd_42189",
+        "name" : "连平州",
+        "transcribed" : "Lianping Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1732",
+        "child id" : "hvd_42587",
+        "name" : "长乐县",
+        "transcribed" : "Changle Xian"
+      },
+      {
+        "begin_year" : "1569",
+        "end_year" : "1571",
+        "child id" : "hvd_42176",
+        "name" : "长宁县",
+        "transcribed" : "Changning Xian"
+      },
+      {
+        "begin_year" : "1572",
+        "end_year" : "1572",
+        "child id" : "hvd_42177",
+        "name" : "长宁县",
+        "transcribed" : "Changning Xian"
+      },
+      {
+        "begin_year" : "1573",
+        "end_year" : "1911",
+        "child id" : "hvd_42178",
+        "name" : "长宁县",
+        "transcribed" : "Changning Xian"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1911",
+        "child id" : "hvd_42183",
+        "name" : "陆丰县",
+        "transcribed" : "Lufeng Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_42188",
+        "name" : "龙川县",
+        "transcribed" : "Longchuan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33050",
+        "name" : "惠州路",
+        "transcribed" : "Huizhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

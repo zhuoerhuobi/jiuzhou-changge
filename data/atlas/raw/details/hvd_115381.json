@@ -1,0 +1,137 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115381",
+  "sys_id" : "hvd_115381",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "懷州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "怀州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huai Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "607",
+    "begin rule" : "3",
+    "end" : "1282",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.08930",
+    "longitude" : "112.93699",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "607",
+        "end_year" : "613",
+        "child id" : "hvd_82480",
+        "name" : "修武县",
+        "transcribed" : "Xiuwu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1072",
+        "child id" : "hvd_82483",
+        "name" : "修武县",
+        "transcribed" : "Xiuwu Xian"
+      },
+      {
+        "begin_year" : "1086",
+        "end_year" : "1127",
+        "child id" : "hvd_82484",
+        "name" : "修武县",
+        "transcribed" : "Xiuwu Xian"
+      },
+      {
+        "begin_year" : "1151",
+        "end_year" : "1231",
+        "child id" : "hvd_82484",
+        "name" : "修武县",
+        "transcribed" : "Xiuwu Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1266",
+        "child id" : "hvd_82484",
+        "name" : "修武县",
+        "transcribed" : "Xiuwu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1127",
+        "child id" : "hvd_82492",
+        "name" : "武德县",
+        "transcribed" : "Wude Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1127",
+        "child id" : "hvd_82488",
+        "name" : "河内县",
+        "transcribed" : "Henei Xian"
+      },
+      {
+        "begin_year" : "1151",
+        "end_year" : "1256",
+        "child id" : "hvd_82488",
+        "name" : "河内县",
+        "transcribed" : "Henei Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1025",
+        "child id" : "hvd_82263",
+        "name" : "获嘉县",
+        "transcribed" : "Huojia Xian"
+      },
+      {
+        "begin_year" : "1271",
+        "end_year" : "1282",
+        "child id" : "hvd_44458",
+        "name" : "金堂县",
+        "transcribed" : "Jintang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

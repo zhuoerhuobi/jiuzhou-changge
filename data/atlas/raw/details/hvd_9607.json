@@ -1,0 +1,396 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_9607",
+  "sys_id" : "hvd_9607",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "德安府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "德安府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "De'an Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1820",
+    "begin rule" : "9",
+    "end" : "1820",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.26371",
+    "longitude" : "113.68892",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖北安陆县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1820",
+        "end year" : "1820",
+        "parent id" : "hvd_25005",
+        "name" : "湖北",
+        "transcribed" : "Hubei"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18380",
+        "name" : "万家店",
+        "transcribed" : "Wanjiadian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18379",
+        "name" : "三里店",
+        "transcribed" : "Sanlidian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18384",
+        "name" : "两河口",
+        "transcribed" : "Lianghekou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18378",
+        "name" : "义堂镇",
+        "transcribed" : "Yitangzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_642",
+        "name" : "云梦县",
+        "transcribed" : "Yunmeng Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18388",
+        "name" : "云潭",
+        "transcribed" : "Yuntan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18381",
+        "name" : "五里墩",
+        "transcribed" : "Wuliduan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18428",
+        "name" : "光化",
+        "transcribed" : "Guanghua"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18517",
+        "name" : "兴安镇",
+        "transcribed" : "Xing'anzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18313",
+        "name" : "出山镇",
+        "transcribed" : "Chushanzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18389",
+        "name" : "刘店",
+        "transcribed" : "Liudian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18314",
+        "name" : "合河店",
+        "transcribed" : "Hehedian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18397",
+        "name" : "吴家店",
+        "transcribed" : "Wujiadian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18393",
+        "name" : "唐县镇",
+        "transcribed" : "Tangxianzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18394",
+        "name" : "均川店",
+        "transcribed" : "Junchuandian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18395",
+        "name" : "塔儿湾",
+        "transcribed" : "Ta'erwan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18407",
+        "name" : "孟家畈",
+        "transcribed" : "Mengjiafan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18392",
+        "name" : "安居镇",
+        "transcribed" : "Anjuzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_644",
+        "name" : "安陆县",
+        "transcribed" : "Anlu Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18645",
+        "name" : "崎山镇",
+        "transcribed" : "Qishanzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18383",
+        "name" : "平里市",
+        "transcribed" : "Pinglishi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18418",
+        "name" : "广水",
+        "transcribed" : "Guangshui"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_661",
+        "name" : "应城县",
+        "transcribed" : "Yingcheng Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_645",
+        "name" : "应山县",
+        "transcribed" : "Yingshan Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18403",
+        "name" : "李店",
+        "transcribed" : "Lidian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18402",
+        "name" : "杨家河",
+        "transcribed" : "Yangjiahe"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18371",
+        "name" : "杨家集",
+        "transcribed" : "Yangjiaji"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18404",
+        "name" : "梅丘镇",
+        "transcribed" : "Meiqiuzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18390",
+        "name" : "洛阳店",
+        "transcribed" : "Luoyangdian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18391",
+        "name" : "淅河店",
+        "transcribed" : "Xihedian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18405",
+        "name" : "牛心寨",
+        "transcribed" : "Niuxinzhai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18646",
+        "name" : "王家庙",
+        "transcribed" : "Wangjiamiao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18400",
+        "name" : "环潭",
+        "transcribed" : "Huantan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18316",
+        "name" : "界牌口",
+        "transcribed" : "Jiepaikou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18315",
+        "name" : "祝林总",
+        "transcribed" : "Zhulinzong"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18406",
+        "name" : "胡金店",
+        "transcribed" : "Hujindian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18365",
+        "name" : "茅茨畈",
+        "transcribed" : "Maocifan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18529",
+        "name" : "锦家墩",
+        "transcribed" : "Jinjiaduan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18355",
+        "name" : "长冈店",
+        "transcribed" : "Changgangdian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18385",
+        "name" : "长岭冈",
+        "transcribed" : "Changlinggang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18513",
+        "name" : "长江埠",
+        "transcribed" : "Changjiangbu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_643",
+        "name" : "随州",
+        "transcribed" : "Sui Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18519",
+        "name" : "隔蒲潭镇",
+        "transcribed" : "Geputanzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18399",
+        "name" : "马坪港",
+        "transcribed" : "Mapinggang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18386",
+        "name" : "高城总",
+        "transcribed" : "Gaochengzong"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18387",
+        "name" : "高窍镇",
+        "transcribed" : "Gaoqiaozhen"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,205 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_30015",
+  "sys_id" : "hvd_30015",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "浙江省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "浙江省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Zhejiang Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1645",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.29412",
+    "longitude" : "120.16862",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "浙江省杭州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32164",
+        "name" : "严州府",
+        "transcribed" : "Yanzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32155",
+        "name" : "台州府",
+        "transcribed" : "Taizhou Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120198",
+        "name" : "台州府",
+        "transcribed" : "Taizhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32081",
+        "name" : "嘉兴府",
+        "transcribed" : "Jiaxing Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32160",
+        "name" : "处州府",
+        "transcribed" : "Chuzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32205",
+        "name" : "宁波府",
+        "transcribed" : "Ningpo Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120195",
+        "name" : "宁波府",
+        "transcribed" : "Ningbo Fu"
+      },
+      {
+        "begin_year" : "1841",
+        "end_year" : "1911",
+        "child id" : "hvd_32163",
+        "name" : "定海厅",
+        "transcribed" : "Dinghai Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120200",
+        "name" : "定海厅",
+        "transcribed" : "Dinghai Ting"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32337",
+        "name" : "杭州府",
+        "transcribed" : "Hangzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32231",
+        "name" : "温州府",
+        "transcribed" : "Wenzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32342",
+        "name" : "湖州府",
+        "transcribed" : "Huzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32185",
+        "name" : "绍兴府",
+        "transcribed" : "Shaoxing Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120199",
+        "name" : "绍兴府",
+        "transcribed" : "Shaoxing Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32159",
+        "name" : "衢州府",
+        "transcribed" : "Quzhou Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120197",
+        "name" : "衢州府",
+        "transcribed" : "Quzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32165",
+        "name" : "金华府",
+        "transcribed" : "Jinhua Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120196",
+        "name" : "金华府",
+        "transcribed" : "Jinhua Fu"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_30037",
+        "name" : "浙江布政使司",
+        "transcribed" : "Zhejiang Buzhe"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>浙江省（1644-1911年）界线和治所<br><br>清袭明制，为浙江省，领十一府：杭州府、严州府、绍兴府、宁波府、台州府、金华府、衢州府、处州府、温州府、嘉兴府、湖州府，省会杭州府1。道光二十三年，宁波府定海县升为直隶厅，领十一府一厅2。1912年，中华民国成立，浙江省隶之，撤府废厅改县3。<br>————————————————<br>1，《嘉庆一统志》卷281·浙江统部：“洪武元年，置浙江行省处于杭州，九年，改为浙江等处承宣布政使司。本朝因之，为浙江省。雍正六年，设温台玉环厅同知。共领府十一，厅一：杭州府、嘉兴府、湖州府，宁波府、绍兴府、台州府、金华府、衢州府、严州府、温州府、处州府、玉环厅。”（《四部丛刊续编》，商务印书馆，1934年，100册）按：据实录玉环厅属温州府，非直隶厅。<br>2，牛平汉《清代政区沿革综表》浙江省·定海直隶厅（北京，中国地图出版社，1990年，140页）。<br>3，中华民国成立，撤府废厅改县。（内政部编《中华民国行政区域简表》，1947年，16页）。<br>郑宝恒《民国时期政区沿革》：1912年1月1日，中华民国临时政府成立，浙江省为属省之一。（湖北教育出版社，2000年，1页）。</body></html>",
+  "source uri" : ""
+}

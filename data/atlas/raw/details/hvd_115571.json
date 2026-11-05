@@ -1,0 +1,130 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115571",
+  "sys_id" : "hvd_115571",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "靈州都督府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "灵州都督府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ling Zhoududufu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "624",
+    "begin rule" : "3",
+    "end" : "974",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.02121",
+    "longitude" : "106.28983",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "624",
+        "end_year" : "629",
+        "child id" : "hvd_70531",
+        "name" : "回乐县",
+        "transcribed" : "Huile Xian"
+      },
+      {
+        "begin_year" : "639",
+        "end_year" : "741",
+        "child id" : "hvd_70531",
+        "name" : "回乐县",
+        "transcribed" : "Huile Xian"
+      },
+      {
+        "begin_year" : "705",
+        "end_year" : "741",
+        "child id" : "hvd_70537",
+        "name" : "安静县",
+        "transcribed" : "Anjing Xian"
+      },
+      {
+        "begin_year" : "624",
+        "end_year" : "705",
+        "child id" : "hvd_70536",
+        "name" : "弘静县",
+        "transcribed" : "Hongjing Xian"
+      },
+      {
+        "begin_year" : "624",
+        "end_year" : "741",
+        "child id" : "hvd_70530",
+        "name" : "怀远县",
+        "transcribed" : "Huaiyuan Xian"
+      },
+      {
+        "begin_year" : "705",
+        "end_year" : "974",
+        "child id" : "hvd_70541",
+        "name" : "温池县",
+        "transcribed" : "Wenchi Xian"
+      },
+      {
+        "begin_year" : "624",
+        "end_year" : "741",
+        "child id" : "hvd_70535",
+        "name" : "灵武县",
+        "transcribed" : "Lingwu Xian"
+      },
+      {
+        "begin_year" : "635",
+        "end_year" : "705",
+        "child id" : "hvd_70539",
+        "name" : "鸣沙县",
+        "transcribed" : "Mingsha Xian"
+      },
+      {
+        "begin_year" : "705",
+        "end_year" : "741",
+        "child id" : "hvd_70540",
+        "name" : "鸣沙县",
+        "transcribed" : "Mingsha Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

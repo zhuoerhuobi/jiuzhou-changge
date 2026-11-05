@@ -1,0 +1,81 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115646",
+  "sys_id" : "hvd_115646",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "南陽府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "南阳府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Nanyang Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "3",
+    "end" : "1273",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.00168",
+    "longitude" : "112.53547",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1271",
+        "end_year" : "1273",
+        "child id" : "hvd_83180",
+        "name" : "卢氏县",
+        "transcribed" : "Lushi Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_82639",
+        "name" : "向城县",
+        "transcribed" : "Xiangcheng Xia"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

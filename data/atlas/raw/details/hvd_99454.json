@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99454",
+  "sys_id" : "hvd_99454",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "費州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "费州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fei Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "630",
+    "begin rule" : "4",
+    "end" : "906",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.94015",
+    "longitude" : "108.24183",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省思南县城思唐镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "费州（630——906年）（马琦编写）
+唐贞观四年（630年）以思州涪川、扶阳二县置，属江南道①。治今贵州省思南县城思唐镇②。同年割黔州之万资、相永二县来属。贞观八年（634年）又割思州之多田、城乐来属。贞观十一年（637年）废相永、万资二县。天宝元年（742年）复为涪川郡。乾元元年（758年）复为费州。旧领县四③。唐末废④。辖区相当于今贵州省思南县、凤岗县、德江县地⑤。
+
+①《旧唐书》卷40《地理三?江南道》费州载：“ 隋黔安郡之涪川县。贞观四年，分思州之涪川、扶阳二县置费州。”（中华书局标点本，1975年版，第五册，第1627页）。
+②费州治涪川县。县以涪水为名，涪水即今乌江，涪川县治应在今乌江边。按谭其骧编《中国历史地图集》标于今贵州省思南县城思唐镇，甚是。（《中国历史地图集》图59-60《唐?黔中道》，中国地图出版社，1982年版，第五册）
+③《旧唐书》卷40《地理三?江南道》费州载：“隋黔安郡之涪川县。贞观四年，分思州之涪川、扶阳二县置费州。其年，割黔州之万资、相永二县来属。八年，又割思州之多田、城乐来属。十一年，废相永、万资二县。天宝元年，复为涪川郡。乾元元年，复为费州。旧领县四。”（中华书局标点本，1975年版，第五册，第1627页）。
+④费州废于何时，史籍不载。按夷州、播州等均在唐末为夷占据，费州可能亦废于此时。
+⑤费州所辖四县分别在今思南县城思唐镇、思南县鹦鹉溪镇、德江县复兴乡等地，故辖区相当于今贵州省思南县、凤岗县、德江县地。",
+  "source uri" : ""
+}

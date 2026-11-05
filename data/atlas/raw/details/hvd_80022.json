@@ -1,0 +1,87 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80022",
+  "sys_id" : "hvd_80022",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "褒州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "褒州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bao Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "621",
+    "begin rule" : "4",
+    "end" : "1252",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.66344",
+    "longitude" : "101.55950",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省大姚县溪木小村",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "624",
+        "end_year" : "749",
+        "child id" : "hvd_45550",
+        "name" : "乐强县",
+        "transcribed" : "Liaoqiang Xian"
+      },
+      {
+        "begin_year" : "624",
+        "end_year" : "749",
+        "child id" : "hvd_45549",
+        "name" : "杨彼县",
+        "transcribed" : "Yangbi Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "褒州（621— 1252）治所：(周琼编写)
+  
+武德四年（621年），大理国段氏时沿设，隶弄栋府（1）。治今大姚县溪木小村（2）。蒙古宪宗三年（1253年），忽必烈攻灭大理，郡废（3）。
+
+    （1）《旧唐书》卷41《地理志四?剑南道》：“裒州，下，武德四年（621年）置。领县二，与州同置。扬彼，强乐。”（北京：中华书局1975年5月版，第5册，第1696页）《嘉庆重修一统志?楚雄府?古迹》：“废裒州，南接姚州，县二，杨波、强乐。”（丛刊13卷，588页，按，此处扬彼县误为杨波县。）大理元亨二年（1186年）所立的姚安《嵇肃明帝碑》有“褒州阳派郡”的记载（中华人民共和国方志丛书《云南省志》卷62《文物志》，昆明：云南人民出版社2004年3月版，第396、398页）尤中、朱惠荣《西南历史地名考索》（下）考曰：“说明大理时演习唐初设置，设有褒州。”（云南大学历史系情报资料室编印本，第411页）又，《新唐书?地理志》：“裒州，武德七年置。本弄栋地，南接姚州。县二：杨彼，乐强。”（北京：北京：中华书局2005年3月版，第4册，第1140页）所记设置时间为武德七年（624年），比旧《唐书》晚三年。姑采旧《唐书》所记，有待确考。
+    （2）因文献无确切记载，惟《嘉庆重修一统志?楚雄府?古迹》：“废褒州，在姚州北。”（丛刊13卷588页）朱惠荣主编《中华人民共和国地名词典?云南省?大姚县》：“唐代置褒州，……治所在溪木小村。”（北京：商务印书馆1994年，第162页）
+    （3）南宋宝祐元年即元宪宗三年，公元1253年，是年，忽必烈攻灭大理，收大理八府四郡三十七部。《元史》卷61《地理四?云南诸路行中书省》：“元世祖征大理，凡收府八，……郡四，部三十有七。”（北京：中华书局，1976年4月第1版，第5册，第1457页）。元世祖灭大理为1253年，所收八府郡中，弄栋其一，褒州县亦废。",
+  "source uri" : ""
+}

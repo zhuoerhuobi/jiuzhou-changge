@@ -1,0 +1,200 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_34307",
+  "sys_id" : "hvd_34307",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安陸府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安陆府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anlu Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1646",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.16983",
+    "longitude" : "112.58926",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今湖北钟祥县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1646",
+        "end_year" : "1790",
+        "child id" : "hvd_43568",
+        "name" : "京山县",
+        "transcribed" : "Jingshan Xian"
+      },
+      {
+        "begin_year" : "1646",
+        "end_year" : "1762",
+        "child id" : "hvd_43568",
+        "name" : "京山县",
+        "transcribed" : "Jingshan Xian"
+      },
+      {
+        "begin_year" : "1763",
+        "end_year" : "1911",
+        "child id" : "hvd_43568",
+        "name" : "京山县",
+        "transcribed" : "Jingshan Xian"
+      },
+      {
+        "begin_year" : "1791",
+        "end_year" : "1911",
+        "child id" : "hvd_43568",
+        "name" : "京山县",
+        "transcribed" : "Jingshan Xian"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1790",
+        "child id" : "hvd_43601",
+        "name" : "天门县",
+        "transcribed" : "Tianmen Xian"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1762",
+        "child id" : "hvd_43601",
+        "name" : "天门县",
+        "transcribed" : "Tianmen Xian"
+      },
+      {
+        "begin_year" : "1763",
+        "end_year" : "1911",
+        "child id" : "hvd_43601",
+        "name" : "天门县",
+        "transcribed" : "Tianmen Xian"
+      },
+      {
+        "begin_year" : "1791",
+        "end_year" : "1911",
+        "child id" : "hvd_43601",
+        "name" : "天门县",
+        "transcribed" : "Tianmen Xian"
+      },
+      {
+        "begin_year" : "1646",
+        "end_year" : "1725",
+        "child id" : "hvd_43600",
+        "name" : "景陵县",
+        "transcribed" : "Jingling Xian"
+      },
+      {
+        "begin_year" : "1646",
+        "end_year" : "1762",
+        "child id" : "hvd_43588",
+        "name" : "潜江县",
+        "transcribed" : "Qianjiang Xian"
+      },
+      {
+        "begin_year" : "1646",
+        "end_year" : "1790",
+        "child id" : "hvd_43588",
+        "name" : "潜江县",
+        "transcribed" : "Qianjiang Xian"
+      },
+      {
+        "begin_year" : "1763",
+        "end_year" : "1911",
+        "child id" : "hvd_43588",
+        "name" : "潜江县",
+        "transcribed" : "Qianjiang Xian"
+      },
+      {
+        "begin_year" : "1791",
+        "end_year" : "1911",
+        "child id" : "hvd_43588",
+        "name" : "潜江县",
+        "transcribed" : "Qianjiang Xian"
+      },
+      {
+        "begin_year" : "1646",
+        "end_year" : "1762",
+        "child id" : "hvd_45770",
+        "name" : "荆门州",
+        "transcribed" : "Jingmen Zhou"
+      },
+      {
+        "begin_year" : "1763",
+        "end_year" : "1790",
+        "child id" : "hvd_45770",
+        "name" : "荆门州",
+        "transcribed" : "Jingmen Zhou"
+      },
+      {
+        "begin_year" : "1646",
+        "end_year" : "1790",
+        "child id" : "hvd_43572",
+        "name" : "钟祥县",
+        "transcribed" : "Zhongxiang Xia"
+      },
+      {
+        "begin_year" : "1646",
+        "end_year" : "1762",
+        "child id" : "hvd_43572",
+        "name" : "钟祥县",
+        "transcribed" : "Zhongxiang Xia"
+      },
+      {
+        "begin_year" : "1763",
+        "end_year" : "1911",
+        "child id" : "hvd_43572",
+        "name" : "钟祥县",
+        "transcribed" : "Zhongxiang Xia"
+      },
+      {
+        "begin_year" : "1791",
+        "end_year" : "1911",
+        "child id" : "hvd_43572",
+        "name" : "钟祥县",
+        "transcribed" : "Zhongxiang Xia"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安陆府（1646年—1911年）治所（钱林书编写）<br><br>清顺治三年（1646年）改承天府置。属湖广布政司。（1）治钟祥县（今湖北钟祥县），领钟祥、京山、潜江、景陵（天门）、当阳县及沔阳、荆门州。康熙六年（1667年）七月属湖北省。（2）乾隆二十八年（1763年）沔阳州改属汉阳府。乾隆五十六年（1791年）分荆门州及当阳县另置荆门直隶州。治所位置其间一直未变。<br>注：<br>（1）《嘉庆一统志》卷342《安陆府-建置沿革》：明承天府，属湖广布政司。“本朝改为安陆府。”（《四部丛刊续编》，商务印书馆，1934年，126册，2页）《清史稿》卷67《地理志十四-湖北》安陆府：“明，承天府，属湖广布政司。顺治三年（1646年）更名。”（北京，中华书局，1977年，8册，2174页）<br>（2）《圣祖实录》卷23谓：康熙六年（1667年）七月甲寅：“将河南等十一省，俱留布政使各一员，停其左右布政使之名。至江南、陕西、湖广三省，俱有布政使各二员，驻札各处分理，亦应停其左右布政使之名，照驻札地名称布政使。”（《清实录》，北京，中华书局，1985年，4册，315页）按：当时有湖北布政司（湖北省），安陆府应改属湖北省。而《嘉庆一统志》卷342《安陆府-建置沿革》：明承天府。“本朝改为安陆府，康熙三年（1664年）属湖北省。”治钟祥县。领钟祥、京山、潜江、景陵（天门）、当阳县及沔阳、荆门州。（《四部丛刊续编》，商务印书馆，1934年，126册，2页）与之不同。",
+  "source uri" : ""
+}

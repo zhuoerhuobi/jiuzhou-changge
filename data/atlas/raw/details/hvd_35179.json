@@ -1,0 +1,81 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35179",
+  "sys_id" : "hvd_35179",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "蒼梧郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "苍梧郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Cangwu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.48690",
+    "longitude" : "111.30857",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西梧州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_44148",
+        "name" : "苍梧县",
+        "transcribed" : "Cangwu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "苍梧郡（742-757年）编写者：张修桂
+
+唐天宝元年（742年），以梧州更名1。领苍梧、孟陵、戎城等县。州治苍梧县，治所即今广西梧州市。辖境相当今苍梧市和苍梧县地区2。乾元元年（758年），复为梧州3。
+————————————————————
+1，《旧唐书》卷41?地理4?梧州：“隋苍梧郡。武德四年，平萧铣置梧州，领苍梧、豪静、开江三县。贞观八年，割滕州之孟陵，贺州之绥越来属。十三年废豪静。天宝元年，改为苍梧郡。乾元元年，复为梧州也。”（中华书局，1975年，5册，1728页）。
+《唐书》卷43上?地理7上：梧州，“武德四年，以静州之苍梧、豪静、开江置。…县三：苍梧，贞观八年以贺州之绥越来属，十二年省静豪，其后又省绥越，而开江复隶富川；戎城，本隶滕州，永徽中来属，光化四年马殷表以隶桂州；孟陵，本猛陵，隶滕州，萧铣置，贞观八年来属，更名，光化中，马殷表以隶桂州。”富州，“本静州龙平郡，武德四年，以始安郡之龙平、静豪，苍梧郡之苍梧置，贞观八年更名。县三：龙平，武德四年析置博劳、归化、安乐、开江四县，寻以苍梧、豪静、开江隶梧州，九年省安乐、归化、博劳；思勤，天宝后置；马江，本开江，后隶梧州，又隶柳州，长庆三年更名。”（中华书局，1975年，5册，1106页）。
+2，据所领县故址及其后政区变迁和《一统志》广西各县沿革，并参考光绪《广西舆地图》，辖境相当今广西苍梧市和苍梧县地区。
+3，见注1。",
+  "source uri" : ""
+}

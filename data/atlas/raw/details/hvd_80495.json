@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80495",
+  "sys_id" : "hvd_80495",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "勝鄉郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "胜乡郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Sheng Xiang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "748",
+    "begin rule" : "3",
+    "end" : "1256",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.38211",
+    "longitude" : "99.45359",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省永平县花桥",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "胜乡郡（748年－1256年）（陆韧编写）
+
+唐南诏置①。大理国时期因之，属永昌府②。治所文献无载，疑与汉博南县治同点，在今云南省永平县花桥③。蒙元宪宗七年（1257年）改永平千户④。
+
+    ①《元史》卷61《地理四?云南诸路行中书省》永昌府记载：“永平。下。县在府东，鹿沧江之东，即汉博平县。唐蒙氏改胜乡郡，属永昌。至元十一年，改永平县，隶永昌府。”（中华书局校点本，1976年，第五册，1480页）。说明胜乡郡是唐时南诏所置，属永昌。樊绰《云南志》卷六《云南城镇第六》记载：“永昌城，古哀牢地。……开元以已前，闭绝与六诏不通。盛罗皮始置柘俞城，阁罗凤已后，渐就柔服。”（木芹《云南志补注》，云南人民出版社，1995年，87－88页）。说明南诏立国前盛罗皮时期（景云元年至开元十六年，710－728年）已经开始经营永昌地，建立了柘俞城为据点。但是势力并不稳固。直至阁罗凤统治南诏时（748－779年）时，永昌才“渐就柔服”，南诏设永昌节度统领南诏西部地区。姑拟以阁罗凤袭继南诏王位，完全控制永昌地区作为胜乡郡设置时间。
+    ②《大元混一方舆胜览》卷中《云南等处行中书省?大理金齿等处宣慰司都元帅府?永昌府》记载：“永平县，汉为博南县，蒙氏号胜乡郡。”（《宋元地理丛刊》。郭声波整理，成都，四川大学出版社，2003年，上册，477页）。万历《云南通志》卷二《地理志》永平县：“唐蒙氏置胜乡郡，宋大理段氏因之，元初废郡立永平千户所。”（1931年重印本）。
+    ③胜乡郡治所，文献无载。然《元混一方舆胜览》与《元史?地理志》均记载南诏、大理时的胜乡郡“汉为博南县”。（  中华书局校点本，1976年，第五册1480页）。朱惠荣主编《中华人民共和国地名词典?云南省》今永平县城老街镇条称：“自元代始历为县治”（商务印书馆，1994年，372页）。说明元以前老街镇尚不是汉的博南县和南诏、大理的胜乡郡治所。由于胜乡郡与博南县有承袭关系，姑以博南县治今花桥镇为胜乡郡治。
+    ④《元史》卷61《地理四?云南诸路行中书省》永昌府条记载：“元宪宗七年，分永昌之永平立千户。”（中华书局校点本，1976年，第五册，1479页）。万历《云南通志》卷二《地理志》永平县：“唐蒙氏置胜乡郡，宋大理段氏因之，元初废郡立永平千户所。”（1931年重印本）。",
+  "source uri" : ""
+}

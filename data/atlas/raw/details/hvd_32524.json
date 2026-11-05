@@ -1,0 +1,128 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32524",
+  "sys_id" : "hvd_32524",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "建昌府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "建昌府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jianchang Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1362",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.55972",
+    "longitude" : "116.62745",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江西南城县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1362",
+        "end year" : "1375",
+        "parent id" : "hvd_30142",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30143",
+        "name" : "江西布政使司",
+        "transcribed" : "Jiangxi Buzhen"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30144",
+        "name" : "江西省",
+        "transcribed" : "Jiangxi Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1370",
+        "end_year" : "1911",
+        "child id" : "hvd_40987",
+        "name" : "南丰县",
+        "transcribed" : "Nanfeng Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40982",
+        "name" : "南城县",
+        "transcribed" : "Nancheng Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40988",
+        "name" : "广昌县",
+        "transcribed" : "Guangchang Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40983",
+        "name" : "新城县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "1578",
+        "end_year" : "1911",
+        "child id" : "hvd_40989",
+        "name" : "泸溪县",
+        "transcribed" : "Luxi Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32523",
+        "name" : "建昌路",
+        "transcribed" : "Jianchang Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>建昌府（1362-1911年）治所（钱林书编写）<br><br>元至正二十二年(1362年）改建昌路置，治南城县（即今江西南城县）。领有南城、新城、广昌县，（1）明洪武三年（1370年）南丰州降为县，隶建昌府，（2）建昌府辖区扩大。明万历六年增领泸溪县。辖境未变。此后至清末不变。<br><br>注：<br>（1）《明史》卷43《地理志四·江西》建昌府：“元建昌路，属江西行省。太祖壬寅年（元至正二十二年，即1362年）正月为肇庆府，寻为建昌府。”治南城县（即今江西南城县）。领有南城、新城、广昌县。（北京，中华书局，1974年，4册，1060页）《明实录》（一）《明太祖实录》卷10：壬寅乙卯，“改抚州路为临川府，建昌路为肇庆府，未几皆复其旧。”（台湾，中央研究院历史语言研究所校印,125页)而李贤等撰《大明一统志》卷53《江西·建昌府·建置沿革》“肇庆府”作“肇昌府”，（西安，三秦出版社，1990年，832页）与之异。按：据《明太祖实录》，乙卯月建昌路改为肇庆府，又复为建昌府。则肇庆府或肇昌府存在时间不足一月，故图上不见。而顾祖禹《读史方舆纪要》卷86《江西·建昌府》：“明初改肇昌府。时龙凤七年，建昌归附，即元至正二十一年（1361年）也，明年改肇昌府。旋曰建昌府”。（北京，中华书局，1955年，4册，3625页）与之异。<br>（2）《明史》卷43《地理志四·江西》建昌府南丰县：“元南丰州，直隶江西行省。洪武初，降为县。”（北京，中华书局，1974年，4册，1060页）明王玺、程三省等纂修《南丰县志》（一）卷1《封域志·沿革》：“国朝南丰县，初仍为州。洪武三年（1370年）改为南丰县，隶建昌府。”（《中国方志丛书》，台湾成文出版社,据明万历十四年刊本影印，1989年，824册，37页）</body></html>",
+  "source uri" : ""
+}

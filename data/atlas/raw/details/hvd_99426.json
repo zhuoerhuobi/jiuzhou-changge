@@ -1,0 +1,86 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99426",
+  "sys_id" : "hvd_99426",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "蠻州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "蛮州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Man Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "672",
+    "begin rule" : "4",
+    "end" : "906",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.05886",
+    "longitude" : "106.96738",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省开阳县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "805",
+        "end_year" : "906",
+        "child id" : "hvd_43872",
+        "name" : "永定县",
+        "transcribed" : "Yongding Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "972",
+        "child id" : "hvd_43872",
+        "name" : "永定县",
+        "transcribed" : "Yongding Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "蛮州（672－906年）（陆韧编写）
+  唐咸亨三年（672年）所置羁縻州，属黔州都督府，领巴江县①。约在今贵州省开阳县②。唐末废③。
+
+①《旧唐书》卷197《南蛮西南蛮》说：“贞元十三年正月，西南蕃大酋长、正议大夫、检校蛮州长史、继袭蛮州刺史、资阳郡开国公、赐紫金鱼袋宋鼎，左右大首领、朝散大夫、前检校邛州刺史、赐紫金鱼袋谢汕，左右大首领、继袭摄蛮州巴江县令、赐紫金鱼袋宋万传。”（中华书局1975年校点本，第一六册，5275页）。《新唐书》卷43下《地理七下》记黔州都督府所领羁縻州说：“蔿州 劳州 羲州 福州 犍州 邦州 清州 峨州 蛮州县一：巴江。……咸亨三年，昆明十四姓率户二万内属分置。”（中华书局1975年校点本，第四 册，1143页）。据此，蛮州当设于咸亨三年（672年）。
+    ②蛮州的地理位置，文献无确切记载。《新唐书》卷222下《南蛮传下?昆明蛮》：“龙朔三年，矩州刺史谢法成招慰比楼等七千户内附。总章三年，置禄州、汤望州。咸亨三年，昆明十四姓率户二万内附，析其地为殷州、揔州、敦州，以安辑之。殷州居戎州西北，揔州居西南，敦州居南，远不过五百余里，近三百里。其后又置盘、麻等四十一州，皆以首领为刺史。”（中华书局1975年校点本，第二十册，6318—6319页）。上述所记各羁縻州位置大多当在今云南东北与贵州交界处。周春元等编著《贵州古代史》说：“蛮州治领巴江（一作香）一县，为今开阳。”（贵州人民出版社，1982年，117页）。史继忠主编《贵州通史》第1卷《远古至元代的贵州》考说同(当代中国出版社，2002年，297页)。今采谭其骧主编：《中国历史地图集》第五册《唐时期?黔中道》（图59－60）蛮州在今贵州省开阳县作不定点注记（中国地图出版社，1982年）。
+    ③唐以后文献无蛮州记载，故唐末废。",
+  "source uri" : ""
+}

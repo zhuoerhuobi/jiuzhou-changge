@@ -1,0 +1,73 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80677",
+  "sys_id" : "hvd_80677",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "秀山郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "秀山郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Xiushan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "937",
+    "begin rule" : "2",
+    "end" : "1255",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.10607",
+    "longitude" : "102.75561",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省通海县城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "秀山郡（937—1255）治所：(周琼编写)
+
+后晋天福二年（937年）大理段氏改通海郡置，辖境约当今通海县以南、红河哈尼族彝族自治州大部分及越南部分地区（1）。治今云南通海县城（2）。元宪宗六年（即南宋宝祐四年，1256年）废（3）。
+
+    （1）《元史》卷61《地理志四?临安路》：“临安路，下。唐隶嶲州，天宝末没於南诏。蒙氏立都督府二，其一曰通海郡，段氏改为秀山郡，阿邛部蛮居之。”（北京：中华书局1976年，第5册，第1476页）段氏改通海郡为秀山郡的具体时间史籍无载，姑以后晋天福二年，即大理建国的时间，公元937年为秀山郡设置时间。史为乐主编《中国历史地名大辞典》（上）“秀山郡”记：“辖境约当今通海县以南、红河哈尼族彝族自治州大部分及越南部分地区。”（北京：中国社会科学出版社2005年版，第1278页）
+    （2）朱惠荣主编《中华人民共和国地名词典?云南省?通海县》记：“唐代名通海镇，南诏置通海城，为通海郡都督治所，取通到海上之意。……宋大理时东不东部通海都督改置秀山郡。”（北京：商务印书馆1994年10月版，第189-190页）史为乐主编《中国历史地名大辞典》（上）“通海城”记：“宋大理置，治所即今云南通海县。”（北京：中国社会科学出版社2005年版，第1278页）
+    （3）《元史》卷61《地理志四?临安路》：“临安路，下。……蒙氏立都督府二，其一曰通海郡，段氏改为秀山郡，……元宪宗六年内附，以本部为万户。”（北京：中华书局1976年，第5册，第1476页）",
+  "source uri" : ""
+}

@@ -1,0 +1,177 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32337",
+  "sys_id" : "hvd_32337",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "杭州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "杭州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hangzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1366",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.29412",
+    "longitude" : "120.16862",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今浙江杭州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1366",
+        "end year" : "1367",
+        "parent id" : "hvd_30040",
+        "name" : "江南行省",
+        "transcribed" : "Jiangnan Xings"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1375",
+        "parent id" : "hvd_30036",
+        "name" : "浙江行省",
+        "transcribed" : "Zhejiang Xings"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30037",
+        "name" : "浙江布政使司",
+        "transcribed" : "Zhejiang Buzhe"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30015",
+        "name" : "浙江省",
+        "transcribed" : "Zhejiang Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40098",
+        "name" : "临安县",
+        "transcribed" : "Lin'an Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40081",
+        "name" : "仁和县",
+        "transcribed" : "Renhe Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40085",
+        "name" : "余杭县",
+        "transcribed" : "Yuhang Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40092",
+        "name" : "富阳县",
+        "transcribed" : "Fuyang Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40123",
+        "name" : "新城县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40100",
+        "name" : "於潜县",
+        "transcribed" : "Yuqian Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40110",
+        "name" : "昌化县",
+        "transcribed" : "Changhua Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1772",
+        "child id" : "hvd_40117",
+        "name" : "海宁县",
+        "transcribed" : "Haining Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1368",
+        "child id" : "hvd_40116",
+        "name" : "海宁州",
+        "transcribed" : "Haining Zhou"
+      },
+      {
+        "begin_year" : "1773",
+        "end_year" : "1911",
+        "child id" : "hvd_40118",
+        "name" : "海宁州",
+        "transcribed" : "Haining Zhou"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40079",
+        "name" : "钱塘县",
+        "transcribed" : "Qiantang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32338",
+        "name" : "杭州路",
+        "transcribed" : "Hangzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>杭州府（1366-1911年）治所<br><br>元至正二十六年（1366年）朱元璋改杭州路为杭州府。①领县九：钱塘、仁和、海宁（元为州，洪武二年降为县）、富阳、余杭、临安、於潜、新城、昌化。②清代因之。③1912年废府留县，属浙江省。④<br><br>①《明史》卷44《地理志五》：“杭州府，元杭州路，属江浙行省。太祖丙午年十一月为府。”（第4册，1101页）丙午年即元至正二十六年（1366年）<br>②《明史》卷44《地理志五》：领县九：钱塘、仁和、海宁（元海宁州，洪武二年降为县）、富阳、余杭、临安、於潜、新城、昌化。（第4册，1101—1102页）<br>③《清嘉庆一统志》第100册，卷283《杭州府一·建置沿革》：“明初改杭州府。为浙江布政司治。本朝因之，领州一县八：钱塘，附郭，……仁和，附郭，……海宁州……乾隆三十八年升为州。……富阳，……余杭，……临安，……於潜，……新城，……昌化。”《清史稿》卷65《地理志十二》杭州府领州县同。（第8册，2129——2130页）<br>④内政部编《中华民国行政区划简表》16页，商务印书馆，1947年。</body></html>",
+  "source uri" : ""
+}

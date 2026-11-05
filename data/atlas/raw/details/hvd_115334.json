@@ -1,0 +1,312 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115334",
+  "sys_id" : "hvd_115334",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河南郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河南郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Henan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "9",
+    "begin rule" : "3",
+    "end" : "1043",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.72786",
+    "longitude" : "112.58592",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "417",
+        "end_year" : "533",
+        "child id" : "hvd_82873",
+        "name" : "东垣县",
+        "transcribed" : "Dongyuan Xian"
+      },
+      {
+        "begin_year" : "22",
+        "end_year" : "38",
+        "child id" : "hvd_44356",
+        "name" : "中牟县",
+        "transcribed" : "Zhongmou Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82396",
+        "name" : "中牟县",
+        "transcribed" : "Zhongmou Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82846",
+        "name" : "偃师县",
+        "transcribed" : "Yanshi Xian"
+      },
+      {
+        "begin_year" : "713",
+        "end_year" : "1043",
+        "child id" : "hvd_82847",
+        "name" : "偃师县",
+        "transcribed" : "Yanshi Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82523",
+        "name" : "卷县",
+        "transcribed" : "Juan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82531",
+        "name" : "原武县",
+        "transcribed" : "Yuanwu Xian"
+      },
+      {
+        "begin_year" : "489",
+        "end_year" : "533",
+        "child id" : "hvd_82903",
+        "name" : "堙阳县",
+        "transcribed" : "Yinyang Xian"
+      },
+      {
+        "begin_year" : "555",
+        "end_year" : "569",
+        "child id" : "hvd_45655",
+        "name" : "安养县",
+        "transcribed" : "Anyang Xian"
+      },
+      {
+        "begin_year" : "535",
+        "end_year" : "579",
+        "child id" : "hvd_82831",
+        "name" : "宜迁县",
+        "transcribed" : "Yiqian Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82874",
+        "name" : "巩县",
+        "transcribed" : "Gong Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "29",
+        "child id" : "hvd_82885",
+        "name" : "平县",
+        "transcribed" : "Ping Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82879",
+        "name" : "平阴县",
+        "transcribed" : "Pingyin Xian"
+      },
+      {
+        "begin_year" : "22",
+        "end_year" : "38",
+        "child id" : "hvd_44320",
+        "name" : "开封县",
+        "transcribed" : "Kaifeng Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82439",
+        "name" : "成皋县",
+        "transcribed" : "Chenggao Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "316",
+        "child id" : "hvd_82439",
+        "name" : "成皋县",
+        "transcribed" : "Chenggao Xian"
+      },
+      {
+        "begin_year" : "321",
+        "end_year" : "385",
+        "child id" : "hvd_82439",
+        "name" : "成皋县",
+        "transcribed" : "Chenggao Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "487",
+        "child id" : "hvd_82916",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82841",
+        "name" : "新成县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82461",
+        "name" : "新郑县",
+        "transcribed" : "Xinzheng Xian"
+      },
+      {
+        "begin_year" : "555",
+        "end_year" : "556",
+        "child id" : "hvd_45658",
+        "name" : "樊城县",
+        "transcribed" : "Fancheng Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82830",
+        "name" : "河南县",
+        "transcribed" : "Henan Xian"
+      },
+      {
+        "begin_year" : "580",
+        "end_year" : "582",
+        "child id" : "hvd_82832",
+        "name" : "河南县",
+        "transcribed" : "Henan Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "421",
+        "child id" : "hvd_82880",
+        "name" : "河阴县",
+        "transcribed" : "Heyin Xian"
+      },
+      {
+        "begin_year" : "505",
+        "end_year" : "538",
+        "child id" : "hvd_82881",
+        "name" : "河阴县",
+        "transcribed" : "Heyin Xian"
+      },
+      {
+        "begin_year" : "545",
+        "end_year" : "578",
+        "child id" : "hvd_82925",
+        "name" : "渑池县",
+        "transcribed" : "Shengchi Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82852",
+        "name" : "缑氏县",
+        "transcribed" : "Goushi Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "492",
+        "child id" : "hvd_82852",
+        "name" : "缑氏县",
+        "transcribed" : "Goushi Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82465",
+        "name" : "苑陵县",
+        "transcribed" : "Yuanling Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82843",
+        "name" : "谷城县",
+        "transcribed" : "Gucheng Xian"
+      },
+      {
+        "begin_year" : "522",
+        "end_year" : "525",
+        "child id" : "hvd_82894",
+        "name" : "阳城县",
+        "transcribed" : "Yangcheng Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82525",
+        "name" : "阳武县",
+        "transcribed" : "Yangwu Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "538",
+        "child id" : "hvd_82455",
+        "name" : "阳翟县",
+        "transcribed" : "Yangzhai Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_82828",
+        "name" : "雒阳县",
+        "transcribed" : "Luoyang Xian"
+      },
+      {
+        "begin_year" : "467",
+        "end_year" : "494",
+        "child id" : "hvd_82902",
+        "name" : "颍阳县",
+        "transcribed" : "Yingyang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

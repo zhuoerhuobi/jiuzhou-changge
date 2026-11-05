@@ -1,0 +1,426 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87649",
+  "sys_id" : "hvd_87649",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "保定府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "保定府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Baoding  Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1735",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.85570",
+    "longitude" : "115.50209",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北保定市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1735",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1373",
+        "end_year" : "1734",
+        "child id" : "hvd_44753",
+        "name" : "博野县",
+        "transcribed" : "Boye Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44753",
+        "name" : "博野县",
+        "transcribed" : "Boye Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44753",
+        "name" : "博野县",
+        "transcribed" : "Boye Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1734",
+        "child id" : "hvd_44762",
+        "name" : "唐县",
+        "transcribed" : "Tang Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44762",
+        "name" : "唐县",
+        "transcribed" : "Tang Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1734",
+        "child id" : "hvd_87745",
+        "name" : "安州",
+        "transcribed" : "An Zhou"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_87745",
+        "name" : "安州",
+        "transcribed" : "An Zhou"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_87745",
+        "name" : "安州",
+        "transcribed" : "An Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1734",
+        "child id" : "hvd_44750",
+        "name" : "安肃县",
+        "transcribed" : "Ansu Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44750",
+        "name" : "安肃县",
+        "transcribed" : "Ansu Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44750",
+        "name" : "安肃县",
+        "transcribed" : "Ansu Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1734",
+        "child id" : "hvd_44773",
+        "name" : "完县",
+        "transcribed" : "Wan Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44773",
+        "name" : "完县",
+        "transcribed" : "Wan Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44773",
+        "name" : "完县",
+        "transcribed" : "Wan Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1734",
+        "child id" : "hvd_87673",
+        "name" : "定兴县",
+        "transcribed" : "Dingxing Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_87673",
+        "name" : "定兴县",
+        "transcribed" : "Dingxing Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_87673",
+        "name" : "定兴县",
+        "transcribed" : "Dingxing Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1734",
+        "child id" : "hvd_44795",
+        "name" : "容城县",
+        "transcribed" : "Rongcheng Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44795",
+        "name" : "容城县",
+        "transcribed" : "Rongcheng Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44795",
+        "name" : "容城县",
+        "transcribed" : "Rongcheng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1734",
+        "child id" : "hvd_44765",
+        "name" : "庆都县",
+        "transcribed" : "Qingdu Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1746",
+        "child id" : "hvd_44765",
+        "name" : "庆都县",
+        "transcribed" : "Qingdu Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1746",
+        "child id" : "hvd_44765",
+        "name" : "庆都县",
+        "transcribed" : "Qingdu Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1734",
+        "child id" : "hvd_44755",
+        "name" : "新城县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44755",
+        "name" : "新城县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1831",
+        "child id" : "hvd_44786",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "1747",
+        "end_year" : "1911",
+        "child id" : "hvd_44766",
+        "name" : "望都县",
+        "transcribed" : "Wangdu Xian"
+      },
+      {
+        "begin_year" : "1622",
+        "end_year" : "1734",
+        "child id" : "hvd_44783",
+        "name" : "束鹿县",
+        "transcribed" : "Shulu Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44783",
+        "name" : "束鹿县",
+        "transcribed" : "Shulu Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_87732",
+        "name" : "束鹿县",
+        "transcribed" : "Shulu Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44783",
+        "name" : "束鹿县",
+        "transcribed" : "Shulu Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1734",
+        "child id" : "hvd_44743",
+        "name" : "清苑县",
+        "transcribed" : "Qingyuan Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_44743",
+        "name" : "清苑县",
+        "transcribed" : "Qingyuan Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44743",
+        "name" : "清苑县",
+        "transcribed" : "Qingyuan Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1734",
+        "child id" : "hvd_44747",
+        "name" : "满城县",
+        "transcribed" : "Mancheng Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44747",
+        "name" : "满城县",
+        "transcribed" : "Mancheng Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44747",
+        "name" : "满城县",
+        "transcribed" : "Mancheng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1734",
+        "child id" : "hvd_87725",
+        "name" : "祁州",
+        "transcribed" : "Qi Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_87725",
+        "name" : "祁州",
+        "transcribed" : "Qi Zhou"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_87725",
+        "name" : "祁州",
+        "transcribed" : "Qi Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1734",
+        "child id" : "hvd_44774",
+        "name" : "蠡县",
+        "transcribed" : "Li Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44774",
+        "name" : "蠡县",
+        "transcribed" : "Li Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44774",
+        "name" : "蠡县",
+        "transcribed" : "Li Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1734",
+        "child id" : "hvd_44775",
+        "name" : "雄县",
+        "transcribed" : "Xiong Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44775",
+        "name" : "雄县",
+        "transcribed" : "Xiong Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44775",
+        "name" : "雄县",
+        "transcribed" : "Xiong Xian"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1734",
+        "child id" : "hvd_44789",
+        "name" : "高阳县",
+        "transcribed" : "Gaoyang Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_44789",
+        "name" : "高阳县",
+        "transcribed" : "Gaoyang Xian"
+      },
+      {
+        "begin_year" : "1735",
+        "end_year" : "1911",
+        "child id" : "hvd_44789",
+        "name" : "高阳县",
+        "transcribed" : "Gaoyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87648",
+        "name" : "保定府",
+        "transcribed" : "Baoding  Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "保定府（1735-1911年）
+清雍正十二年三月甲辰（1734年5月1日）析深泽县往属于定州直隶州，⑴辖境缩小。宣统三年（1911年）领清苑、满城、安肃、定兴、新城、唐、博野、望都、容城、完、蠡、雄、祁州、束鹿、安阳、安州等州、县。⑵
+
+⑴《世宗实录》卷142雍正十二年三月甲辰：“改直隶晋州及州属之无极、蒿城二县、定州属之新乐县俱仍隶正定府管辖。分保定府属之深泽县隶定州管辖。添设正定府平山县洪子店巡检一员。从直隶总督李卫请也。”（中华书局，《清实录》，第8册，第784页）
+⑵《职官录》（清宣统三年冬季）直隶省；台湾文海出版社有限公司《近代中国史料丛刊》影印本，第636页。",
+  "source uri" : ""
+}

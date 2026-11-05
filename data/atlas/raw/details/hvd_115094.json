@@ -1,0 +1,172 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115094",
+  "sys_id" : "hvd_115094",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "常山郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "常山郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changshan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-202",
+    "begin rule" : "3",
+    "end" : "757",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.92814",
+    "longitude" : "114.33982",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "220",
+        "end_year" : "317",
+        "child id" : "hvd_87096",
+        "name" : "上曲阳县",
+        "transcribed" : "Shangquyang Xi"
+      },
+      {
+        "begin_year" : "79",
+        "end_year" : "89",
+        "child id" : "hvd_87236",
+        "name" : "九门县",
+        "transcribed" : "Jiumen Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "317",
+        "child id" : "hvd_87236",
+        "name" : "九门县",
+        "transcribed" : "Jiumen Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "25",
+        "child id" : "hvd_87093",
+        "name" : "井陉县",
+        "transcribed" : "Jingjing Xian"
+      },
+      {
+        "begin_year" : "123",
+        "end_year" : "317",
+        "child id" : "hvd_87093",
+        "name" : "井陉县",
+        "transcribed" : "Jingjing Xian"
+      },
+      {
+        "begin_year" : "79",
+        "end_year" : "89",
+        "child id" : "hvd_87217",
+        "name" : "元氏县",
+        "transcribed" : "Yuanshi Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "317",
+        "child id" : "hvd_87244",
+        "name" : "南行唐县",
+        "transcribed" : "Nanhangtang Xi"
+      },
+      {
+        "begin_year" : "79",
+        "end_year" : "89",
+        "child id" : "hvd_87233",
+        "name" : "平棘县",
+        "transcribed" : "Pingji Xian"
+      },
+      {
+        "begin_year" : "79",
+        "end_year" : "89",
+        "child id" : "hvd_87220",
+        "name" : "房子县",
+        "transcribed" : "Fangzi Xian"
+      },
+      {
+        "begin_year" : "79",
+        "end_year" : "89",
+        "child id" : "hvd_87231",
+        "name" : "栾城县",
+        "transcribed" : "Luancheng Xian"
+      },
+      {
+        "begin_year" : "79",
+        "end_year" : "89",
+        "child id" : "hvd_88410",
+        "name" : "真定县",
+        "transcribed" : "Zhending Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_44966",
+        "name" : "真定县",
+        "transcribed" : "Zhending Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "317",
+        "child id" : "hvd_87091",
+        "name" : "石邑县",
+        "transcribed" : "Shiyi Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "22",
+        "child id" : "hvd_87241",
+        "name" : "蒲吾县",
+        "transcribed" : "Puwu Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "23",
+        "child id" : "hvd_87241",
+        "name" : "蒲吾县",
+        "transcribed" : "Puwu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

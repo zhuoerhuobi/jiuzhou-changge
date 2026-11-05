@@ -1,0 +1,144 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115126",
+  "sys_id" : "hvd_115126",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "磁州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "磁州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ci Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "590",
+    "begin rule" : "3",
+    "end" : "1072",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.35904",
+    "longitude" : "114.37425",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "590",
+        "end_year" : "605",
+        "child id" : "hvd_87979",
+        "name" : "临水县",
+        "transcribed" : "Linshui Xian"
+      },
+      {
+        "begin_year" : "765",
+        "end_year" : "905",
+        "child id" : "hvd_87980",
+        "name" : "昭义县",
+        "transcribed" : "Zhaoyi Xian"
+      },
+      {
+        "begin_year" : "916",
+        "end_year" : "975",
+        "child id" : "hvd_87980",
+        "name" : "昭义县",
+        "transcribed" : "Zhaoyi Xian"
+      },
+      {
+        "begin_year" : "976",
+        "end_year" : "1072",
+        "child id" : "hvd_87981",
+        "name" : "昭德县",
+        "transcribed" : "Zhaode Xian"
+      },
+      {
+        "begin_year" : "590",
+        "end_year" : "605",
+        "child id" : "hvd_82229",
+        "name" : "武安县",
+        "transcribed" : "Wuan Xian"
+      },
+      {
+        "begin_year" : "765",
+        "end_year" : "905",
+        "child id" : "hvd_82229",
+        "name" : "武安县",
+        "transcribed" : "Wuan Xian"
+      },
+      {
+        "begin_year" : "590",
+        "end_year" : "595",
+        "child id" : "hvd_82239",
+        "name" : "涉县",
+        "transcribed" : "She Xian"
+      },
+      {
+        "begin_year" : "590",
+        "end_year" : "605",
+        "child id" : "hvd_87978",
+        "name" : "滏阳县",
+        "transcribed" : "Fuyang Xian"
+      },
+      {
+        "begin_year" : "765",
+        "end_year" : "905",
+        "child id" : "hvd_87978",
+        "name" : "滏阳县",
+        "transcribed" : "Fuyang Xian"
+      },
+      {
+        "begin_year" : "590",
+        "end_year" : "605",
+        "child id" : "hvd_82233",
+        "name" : "阳邑县",
+        "transcribed" : "Yangyi Xian"
+      },
+      {
+        "begin_year" : "596",
+        "end_year" : "605",
+        "child id" : "hvd_44845",
+        "name" : "陟乡县",
+        "transcribed" : "Xiang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

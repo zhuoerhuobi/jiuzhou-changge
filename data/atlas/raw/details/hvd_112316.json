@@ -1,0 +1,123 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112316",
+  "sys_id" : "hvd_112316",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "定襄郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "定襄郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dingxiang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "50",
+    "begin rule" : "3",
+    "end" : "215",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.93468",
+    "longitude" : "112.32733",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "山西省右玉县西",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "50",
+        "end year" : "190",
+        "parent id" : "hvd_113654",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      },
+      {
+        "begin year" : "50",
+        "end year" : "195",
+        "parent id" : "hvd_113656",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      },
+      {
+        "begin year" : "191",
+        "end year" : "215",
+        "parent id" : "hvd_113656",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      },
+      {
+        "begin year" : "196",
+        "end year" : "215",
+        "parent id" : "hvd_113656",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "23",
+        "end_year" : "49",
+        "child id" : "hvd_95550",
+        "name" : "中陵县",
+        "transcribed" : "Zhongling Xian"
+      },
+      {
+        "begin_year" : "50",
+        "end_year" : "212",
+        "child id" : "hvd_95550",
+        "name" : "中陵县",
+        "transcribed" : "Zhongling Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "49",
+        "child id" : "hvd_95553",
+        "name" : "善无县",
+        "transcribed" : "Shanwu Xian"
+      },
+      {
+        "begin_year" : "50",
+        "end_year" : "212",
+        "child id" : "hvd_95553",
+        "name" : "善无县",
+        "transcribed" : "Shanwu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

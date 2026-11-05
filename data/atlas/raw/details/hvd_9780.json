@@ -1,0 +1,347 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_9780",
+  "sys_id" : "hvd_9780",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安慶府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安庆府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anqing Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1820",
+    "begin rule" : "9",
+    "end" : "1820",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.51229",
+    "longitude" : "117.03468",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽安庆市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1820",
+        "end year" : "1820",
+        "parent id" : "hvd_25018",
+        "name" : "安徽",
+        "transcribed" : "Anhui"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22938",
+        "name" : "三桥镇",
+        "transcribed" : "Sanqiaozhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22939",
+        "name" : "下仓埠",
+        "transcribed" : "Xiacangbu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22942",
+        "name" : "二郎河",
+        "transcribed" : "Erlanghe"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22963",
+        "name" : "六百丈",
+        "transcribed" : "Liubaizhang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22943",
+        "name" : "十里铺",
+        "transcribed" : "Shilipu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22944",
+        "name" : "华阳镇",
+        "transcribed" : "Huayangzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22940",
+        "name" : "后部",
+        "transcribed" : "Houbu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22895",
+        "name" : "吕亭驿",
+        "transcribed" : "Lvtingyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22894",
+        "name" : "大关",
+        "transcribed" : "Daguan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1681",
+        "name" : "太湖县",
+        "transcribed" : "Taihu Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22897",
+        "name" : "孔城",
+        "transcribed" : "Kongcheng"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_23099",
+        "name" : "官庄山",
+        "transcribed" : "Guanzhuangshan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1721",
+        "name" : "宿松县",
+        "transcribed" : "Susong Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22951",
+        "name" : "小池驿",
+        "transcribed" : "Xiaochiyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22936",
+        "name" : "弥陀寺",
+        "transcribed" : "Mituosi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1684",
+        "name" : "怀宁县",
+        "transcribed" : "Huaining Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22947",
+        "name" : "挂车河",
+        "transcribed" : "Guachehe"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22900",
+        "name" : "新仓",
+        "transcribed" : "Xincang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_23095",
+        "name" : "新店",
+        "transcribed" : "Xindian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1682",
+        "name" : "望江县",
+        "transcribed" : "Wangjiang Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22972",
+        "name" : "枞阳上镇",
+        "transcribed" : "Congyangshangzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22973",
+        "name" : "枞阳下镇",
+        "transcribed" : "Congyangxiazhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22952",
+        "name" : "枫香驿",
+        "transcribed" : "Fengxiangyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1712",
+        "name" : "桐城县",
+        "transcribed" : "Tongcheng Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22953",
+        "name" : "水吼岭",
+        "transcribed" : "Shuihouling"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_23116",
+        "name" : "污池",
+        "transcribed" : "Wuchi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1680",
+        "name" : "潜山县",
+        "transcribed" : "Qianshan Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22937",
+        "name" : "白沙镇",
+        "transcribed" : "Baishazhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22955",
+        "name" : "石牌",
+        "transcribed" : "Shipai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22971",
+        "name" : "练潭镇",
+        "transcribed" : "Liantanzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22975",
+        "name" : "老州头",
+        "transcribed" : "Laozhoutou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22945",
+        "name" : "荆桥",
+        "transcribed" : "Jingqiao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22957",
+        "name" : "路灌口",
+        "transcribed" : "Luguankou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22962",
+        "name" : "长枫岭",
+        "transcribed" : "Changfengling"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22946",
+        "name" : "陶冲驿",
+        "transcribed" : "Taochongyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22958",
+        "name" : "青草塥",
+        "transcribed" : "Qingcaoge"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22941",
+        "name" : "高河埠",
+        "transcribed" : "Gaohebu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_23103",
+        "name" : "黄家铺",
+        "transcribed" : "Huangjiapu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22950",
+        "name" : "黄泥港",
+        "transcribed" : "Huangnigang"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

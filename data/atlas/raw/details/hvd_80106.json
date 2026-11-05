@@ -1,0 +1,73 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80106",
+  "sys_id" : "hvd_80106",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鳳羽郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "凤羽郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fengyu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "937",
+    "begin rule" : "2",
+    "end" : "1252",
+    "end rule" : "2"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.98778",
+    "longitude" : "99.92885",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省洱源县南二十六里凤羽",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "凤羽郡（937－1252年）治所（陆韧编写）
+    
+大理国时期置，属大理首府地区①。治今云南洱源县南二十六里凤羽②。元代为凤羽县③。
+
+    ①《大元混一方舆胜览》卷中《云南等处行中书省·大理路》载：“邓川州，县名：浪穹、凤羽。沿革：蒙氏为邓川逻。一名德源城，又谓之邓赕。浪穹为宁北睑，凤羽，号凤羽郡。”（郭声波整理本，四川大学出版社，2003年，上册，479页）。说明大理国时期曾设有凤羽郡。置废时间不详，此以大理国兴亡（937－1253）为凤羽郡存在的时间。凤羽郡属大理国时期的大理首府地区。顾祖禹：《读史方舆纪要》卷117《云南五·大理府》浪穹县记载：“凤羽废县，县西南四十里。蒙氏所置，以凤羽山为名。”（中华书局，2005年，第十册，5164页）。其称“蒙氏所置”，当为大理国前期已设置。参见方国瑜：《中国西南历史地理考释》（中华书局，1987年，上册，647页）。
+    ②《大元混一方舆胜览》卷中《云南等处行中书省·大理路》载：“凤羽，号凤羽郡。景致：凤羽山。蒙细罗时，凤止此山。”（郭声波整理本，四川大学出版社，2003年版，上册，479页）。嘉庆《清一统志》卷478《云南统部·大理府·山川》：“凤羽山，在浪穹县西南三十里，旧名鸟吊山。……《明统志》：凤羽山，旧名罗浮山。相传蒙氏细奴逻兴时，有凤翔于此，故名。”（《四部丛刊续编》，商务印书馆，1934年，43册）。故凤羽郡因凤羽山得名。凤羽山在浪穹（今洱源县治）西南三十里。大理时期的凤羽郡，元代为凤羽县，明代并入浪穹县，并置凤羽巡检司。顾祖禹《读史方舆纪要》卷117《云南五·大理府》浪穹县记载：“凤羽废县，县西南四十里。蒙氏所置，以凤羽山为名。或曰元时亦尝置县，属邓川州，旋废。今为凤羽乡，有巡检司戍守。”（中华书局，2005年版，第十册，5164页）。今仍名凤羽，为洱源县凤羽镇政府驻地。
+    ③ 《大元混一方舆胜览》卷中《云南等处行中书省·大理路》载：“邓川州，县名：浪穹、凤羽。沿革：蒙氏为邓川逻。一名德源城，又谓之邓赕。浪穹为宁北睑，凤羽，号凤羽郡。”（郭声波整理本，四川大学出版社，2003年版，上册，478页）。表明元初于大理凤羽郡地置凤羽县。",
+  "source uri" : ""
+}

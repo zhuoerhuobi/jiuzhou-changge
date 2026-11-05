@@ -1,0 +1,209 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87830",
+  "sys_id" : "hvd_87830",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "澶州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "澶州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "988",
+    "begin rule" : "4",
+    "end" : "1105",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.68114",
+    "longitude" : "115.03487",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河南濮阳县东南三里",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "988",
+        "end year" : "988",
+        "parent id" : "hvd_111871",
+        "name" : "河北东路",
+        "transcribed" : "Hebeidong Lu"
+      },
+      {
+        "begin year" : "988",
+        "end year" : "1072",
+        "parent id" : "hvd_111909",
+        "name" : "河北东路",
+        "transcribed" : "Hebeidong Lu"
+      },
+      {
+        "begin year" : "989",
+        "end year" : "1105",
+        "parent id" : "hvd_111909",
+        "name" : "河北东路",
+        "transcribed" : "Hebeidong Lu"
+      },
+      {
+        "begin year" : "1073",
+        "end year" : "1105",
+        "parent id" : "hvd_111909",
+        "name" : "河北东路",
+        "transcribed" : "Hebeidong Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "987",
+        "end_year" : "987",
+        "child id" : "hvd_82344",
+        "name" : "卫南县",
+        "transcribed" : "Weinan Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "1105",
+        "child id" : "hvd_82344",
+        "name" : "卫南县",
+        "transcribed" : "Weinan Xian"
+      },
+      {
+        "begin_year" : "772",
+        "end_year" : "987",
+        "child id" : "hvd_87809",
+        "name" : "清丰县",
+        "transcribed" : "Qingfeng Xian"
+      },
+      {
+        "begin_year" : "938",
+        "end_year" : "1043",
+        "child id" : "hvd_87809",
+        "name" : "清丰县",
+        "transcribed" : "Qingfeng Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "1043",
+        "child id" : "hvd_87809",
+        "name" : "清丰县",
+        "transcribed" : "Qingfeng Xian"
+      },
+      {
+        "begin_year" : "1044",
+        "end_year" : "1063",
+        "child id" : "hvd_44811",
+        "name" : "清丰县",
+        "transcribed" : "Qingfeng Xian"
+      },
+      {
+        "begin_year" : "939",
+        "end_year" : "987",
+        "child id" : "hvd_87835",
+        "name" : "濮阳县",
+        "transcribed" : "Puyang Xian"
+      },
+      {
+        "begin_year" : "944",
+        "end_year" : "1076",
+        "child id" : "hvd_87835",
+        "name" : "濮阳县",
+        "transcribed" : "Puyang Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "1076",
+        "child id" : "hvd_87835",
+        "name" : "濮阳县",
+        "transcribed" : "Puyang Xian"
+      },
+      {
+        "begin_year" : "987",
+        "end_year" : "987",
+        "child id" : "hvd_82345",
+        "name" : "韦城县",
+        "transcribed" : "Weicheng Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "1071",
+        "child id" : "hvd_82345",
+        "name" : "韦城县",
+        "transcribed" : "Weicheng Xian"
+      },
+      {
+        "begin_year" : "938",
+        "end_year" : "987",
+        "child id" : "hvd_44812",
+        "name" : "顿丘县",
+        "transcribed" : "Dunqiu Xian"
+      },
+      {
+        "begin_year" : "944",
+        "end_year" : "1072",
+        "child id" : "hvd_44812",
+        "name" : "顿丘县",
+        "transcribed" : "Dunqiu Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "1072",
+        "child id" : "hvd_44812",
+        "name" : "顿丘县",
+        "transcribed" : "Dunqiu Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "1072",
+        "child id" : "hvd_82313",
+        "name" : "顿丘县",
+        "transcribed" : "Dunqiu Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87829",
+        "name" : "澶州",
+        "transcribed" : "Chan Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "澶州（988-1105）
+北宋端拱元年（988）析黎阳县属通利军，⑴辖境缩小。崇宁五年（1106年）升为开德府。⑵
+
+⑴《元丰九域志》卷2《河北路》，中华书局，第64页。
+⑵《宋史》卷86《地理二》，中华书局，第7册，第2122页。",
+  "source uri" : ""
+}

@@ -1,0 +1,332 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88187",
+  "sys_id" : "hvd_88187",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "北平府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "北平府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Beiping Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1375",
+    "begin rule" : "4",
+    "end" : "1402",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.93143",
+    "longitude" : "116.36800",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今北京内城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1370",
+        "end_year" : "1374",
+        "child id" : "hvd_88211",
+        "name" : "东安县",
+        "transcribed" : "Dongan Xian"
+      },
+      {
+        "begin_year" : "1372",
+        "end_year" : "1402",
+        "child id" : "hvd_88211",
+        "name" : "东安县",
+        "transcribed" : "Dongan Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88211",
+        "name" : "东安县",
+        "transcribed" : "Dongan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88318",
+        "name" : "丰润县",
+        "transcribed" : "Fengrun Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88318",
+        "name" : "丰润县",
+        "transcribed" : "Fengrun Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88318",
+        "name" : "丰润县",
+        "transcribed" : "Fengrun Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1402",
+        "child id" : "hvd_88205",
+        "name" : "保定县",
+        "transcribed" : "Baoding Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1374",
+        "child id" : "hvd_88207",
+        "name" : "固安县",
+        "transcribed" : "Guan Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88207",
+        "name" : "固安县",
+        "transcribed" : "Guan Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88207",
+        "name" : "固安县",
+        "transcribed" : "Guan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88203",
+        "name" : "大城县",
+        "transcribed" : "Dacheng Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88203",
+        "name" : "大城县",
+        "transcribed" : "Dacheng Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88203",
+        "name" : "大城县",
+        "transcribed" : "Dacheng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88197",
+        "name" : "宝坻县",
+        "transcribed" : "Baodi Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1376",
+        "child id" : "hvd_88197",
+        "name" : "宝坻县",
+        "transcribed" : "Baodi Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1376",
+        "child id" : "hvd_88197",
+        "name" : "宝坻县",
+        "transcribed" : "Baodi Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88202",
+        "name" : "文安县",
+        "transcribed" : "Wenan Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88202",
+        "name" : "文安县",
+        "transcribed" : "Wenan Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88202",
+        "name" : "文安县",
+        "transcribed" : "Wenan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88208",
+        "name" : "永清县",
+        "transcribed" : "Yongqing Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88208",
+        "name" : "永清县",
+        "transcribed" : "Yongqing Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88208",
+        "name" : "永清县",
+        "transcribed" : "Yongqing Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88193",
+        "name" : "涿州",
+        "transcribed" : "Zhuo Zhou"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88193",
+        "name" : "涿州",
+        "transcribed" : "Zhuo Zhou"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88193",
+        "name" : "涿州",
+        "transcribed" : "Zhuo Zhou"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88317",
+        "name" : "玉田县",
+        "transcribed" : "Yutian Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88317",
+        "name" : "玉田县",
+        "transcribed" : "Yutian Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88317",
+        "name" : "玉田县",
+        "transcribed" : "Yutian Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88212",
+        "name" : "蓟州",
+        "transcribed" : "Ji Zhou"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88212",
+        "name" : "蓟州",
+        "transcribed" : "Ji Zhou"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88212",
+        "name" : "蓟州",
+        "transcribed" : "Ji Zhou"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1374",
+        "child id" : "hvd_88200",
+        "name" : "霸州",
+        "transcribed" : "Ba Zhou"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1402",
+        "child id" : "hvd_88200",
+        "name" : "霸州",
+        "transcribed" : "Ba Zhou"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1402",
+        "child id" : "hvd_88200",
+        "name" : "霸州",
+        "transcribed" : "Ba Zhou"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1376",
+        "child id" : "hvd_44923",
+        "name" : "静海县",
+        "transcribed" : "Jinghai Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1402",
+        "child id" : "hvd_88199",
+        "name" : "香河县",
+        "transcribed" : "Xianghe Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_88186",
+        "name" : "北平府",
+        "transcribed" : "Beiping Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "北平府（1375-1402）
+明洪武八年（1375年）四月，静海县来属，⑴辖境扩大。治所在北京内城。⑵洪武十年（1377年）二月裁香河、平谷二县。⑶洪武十三年（1380）十一月，复置香河、平谷二县，新置怀柔县。⑷洪武十四年（1381年）二月降漷州为县。⑸永乐元年（1403年）正月，改为顺天府。⑹
+
+⑴《明史》卷40，中华书局，第4册，第892页。
+⑵牛平汉：《明代政区沿革综表》，中国地图出版社，1997年，第7页。
+⑶明《太祖实录》卷111，洪武十年二月己未，《明实录》，第？册，。
+⑷明《太祖实录》卷134，洪武十三年十一月庚戌，《明实录》，第？册，。
+⑸明《太祖实录》卷135，洪武十四年二月己未，《明实录》，第？册，。
+⑹明《太宗实录》卷17，永乐元年二月庚戌，《明实录》，第？册，。",
+  "source uri" : ""
+}

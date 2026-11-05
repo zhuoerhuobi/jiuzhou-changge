@@ -1,0 +1,128 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_84002",
+  "sys_id" : "hvd_84002",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "懷慶府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "怀庆府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huaiqing Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.08930",
+    "longitude" : "112.93699",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河南沁阳市市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1643",
+        "parent id" : "hvd_112053",
+        "name" : "河南布政使司",
+        "transcribed" : "Henan Buzhengshisi"
+      },
+      {
+        "begin year" : "1644",
+        "end year" : "1911",
+        "parent id" : "hvd_112094",
+        "name" : "河南省",
+        "transcribed" : "Henan Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82484",
+        "name" : "修武县",
+        "transcribed" : "Xiuwu Xian"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_82534",
+        "name" : "原武县",
+        "transcribed" : "Yuanwu Xian"
+      },
+      {
+        "begin_year" : "1377",
+        "end_year" : "1911",
+        "child id" : "hvd_82518",
+        "name" : "孟县",
+        "transcribed" : "Meng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82488",
+        "name" : "河内县",
+        "transcribed" : "Henei Xian"
+      },
+      {
+        "begin_year" : "1377",
+        "end_year" : "1911",
+        "child id" : "hvd_82522",
+        "name" : "温县",
+        "transcribed" : "Wen Xian"
+      },
+      {
+        "begin_year" : "1784",
+        "end_year" : "1911",
+        "child id" : "hvd_82528",
+        "name" : "阳武县",
+        "transcribed" : "Yangwu Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_84022",
+        "name" : "怀庆路",
+        "transcribed" : "Huaiqing Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "怀庆府（1368---1911）           治今河南沁阳市市治（释文待补）",
+  "source uri" : ""
+}

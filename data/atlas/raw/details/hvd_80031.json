@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80031",
+  "sys_id" : "hvd_80031",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "賓川州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "宾川州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Binchuan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1493",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.83027",
+    "longitude" : "100.57784",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省宾川县州城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "宾川州（1493－1912年）治所（陆韧编写）
+
+明弘治六年（1493年）置，属大理府①，治所在今云南省宾川县州城，与大罗卫同治②。清朝因之③。1913年改为宾川县④。
+
+   ①《明史》卷46《地理七》“大理府”记载：“宾川州，弘治六年四月析赵州及太和、云南二县地置，西距府百里。”（中华书局标点本，1974年版，第四册，1185页）。正德《云南志》卷3《大理府》记载：“宾川州，在府治东一百二十里。本汉叶榆县地，蛮名宾居川。唐为姚州之境。蒙氏为太和赵（贝佥）地。元为太和赵州云南之境。本朝因之。弘治七年，以铁索箐夷寇劫掠乡村，始割太和县九里、赵州一里、云南县二里，与宾居川置宾川州以治之。编户一十二里。”（方国瑜主编：《云南史料丛刊》第六卷，云南大学出版社，2000年，136页）。
+   ②正德《云南志》卷3《大理府》记载：“宾川州治，弘治七年，知州胡伯定建。内有吏目厅。”又说：“大罗卫，在宾川州治右，弘治七年指挥张淮建。”（《云南史料丛刊》第六卷，云南大学出版社，2000年，139页）。顾炎武《肇域志·云南·大理府》记：“宾川州，府东一百里。一作一百二十。州与大罗卫同城。枕钟英山，弘治七年筑，卜筑之初，掘地得石碑，有古刻‘大罗城’三字，莫考其始，因以名城，亦以名卫。地迩贼巢，防守为要。”（上海古籍出版社，2004年，第四册，2338页）。顾祖禹：《读史方舆纪要》卷117《云南五·大理府》：“大罗卫，在宾川州治东钟英山下。州境旧为荒原，弘治中置州及卫，得古碑曰‘大罗城’，因以名卫。”（《云南史料丛刊》第五卷，云南大学出版社，1998年，772页）。今宾川县州城，在钟英山西麓，因明弘治七年（1494年）筑宾川州治城，因名州城。
+    ③嘉庆《清一统志》卷478《云南统部·大理府》记载：“宾川州，……明弘治七年始置宾川州，属大理府。本朝因之。”（《四部丛刊续编》，商务印书馆，1934年，43册。）
+    ④内政部编：《中华民国行政区域简表》：“宾川县，旧宾川州，民国二年四月改县。”（上海，商务印书馆，1947年，97页）。",
+  "source uri" : ""
+}

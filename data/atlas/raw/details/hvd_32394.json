@@ -1,0 +1,226 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32394",
+  "sys_id" : "hvd_32394",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "常州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "常州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1357",
+    "begin rule" : "6",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.78278",
+    "longitude" : "119.95230",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今江苏常州市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1357",
+        "end year" : "1367",
+        "parent id" : "hvd_30040",
+        "name" : "江南行省",
+        "transcribed" : "Jiangnan Xings"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1377",
+        "parent id" : "hvd_30029",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1378",
+        "end year" : "1402",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1403",
+        "end year" : "1424",
+        "parent id" : "hvd_30031",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1425",
+        "end year" : "1440",
+        "parent id" : "hvd_30032",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1441",
+        "end year" : "1644",
+        "parent id" : "hvd_30033",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1911",
+        "parent id" : "hvd_30035",
+        "name" : "江苏省",
+        "transcribed" : "Jiangsu Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1357",
+        "end_year" : "1357",
+        "child id" : "hvd_40453",
+        "name" : "京临县",
+        "transcribed" : "Jinglin Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40474",
+        "name" : "宜兴县",
+        "transcribed" : "Yixing Xian"
+      },
+      {
+        "begin_year" : "1357",
+        "end_year" : "1357",
+        "child id" : "hvd_40471",
+        "name" : "宜兴州",
+        "transcribed" : "Yixing Zhou"
+      },
+      {
+        "begin_year" : "1359",
+        "end_year" : "1368",
+        "child id" : "hvd_40473",
+        "name" : "宜兴州",
+        "transcribed" : "Yixing Zhou"
+      },
+      {
+        "begin_year" : "1358",
+        "end_year" : "1358",
+        "child id" : "hvd_40472",
+        "name" : "建宁州",
+        "transcribed" : "Jianning Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40447",
+        "name" : "无锡县",
+        "transcribed" : "Wuxi Xian"
+      },
+      {
+        "begin_year" : "1357",
+        "end_year" : "1368",
+        "child id" : "hvd_40446",
+        "name" : "无锡州",
+        "transcribed" : "Wuxi Zhou"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40459",
+        "name" : "武进县",
+        "transcribed" : "Wujin Xian"
+      },
+      {
+        "begin_year" : "1357",
+        "end_year" : "1361",
+        "child id" : "hvd_40458",
+        "name" : "永定县",
+        "transcribed" : "Yongding Xian"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1911",
+        "child id" : "hvd_40436",
+        "name" : "江阴县",
+        "transcribed" : "Jiangyin Xian"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_40475",
+        "name" : "荆溪县",
+        "transcribed" : "jingxi Xian"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_40448",
+        "name" : "金匮县",
+        "transcribed" : "Jingui Xian"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_40460",
+        "name" : "阳湖县",
+        "transcribed" : "Yanghu Xian"
+      },
+      {
+        "begin_year" : "1471",
+        "end_year" : "1911",
+        "child id" : "hvd_40437",
+        "name" : "靖江县",
+        "transcribed" : "Jingjiang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32392",
+        "name" : "常州路",
+        "transcribed" : "Changzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>常州府（1357-1911年）治所<br><br>元至正十七年三月丁亥（1357.4.2），朱元璋改常州路为长春府。三月已丑（1357.4.4）改长春府为常州府，⑴治永定县（即今江苏常州市区。至正二十二年六月改名武进县）、京临县。辖宜兴州、无锡州、京临县、永定县。元至正二十七年（吴元年，1367年）朱元璋降江阴直隶州为县，来属府，⑵府境扩大。此后至清末界线不变，<br><br>⑴《明实录·太祖实录》卷5：三月丁亥，“改常州路为长春府。”“己丑，复改长春府为常州府、晋陵县为京临县、武进县为永定县。寻以京临并入永定。”（台湾，中央研究院历史语言研究所校印本，第1册，52页）<br>⑵《明实录·太祖实录》卷23：四月“壬申，改江阴州为县，隶常州府。”（台湾，中央研究院历史语言研究所校印本，第1册，336页）</body></html>",
+  "source uri" : ""
+}

@@ -1,0 +1,156 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33401",
+  "sys_id" : "hvd_33401",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "東海郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "东海郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Donghai Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "58",
+    "begin rule" : "4",
+    "end" : "211",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.64131",
+    "longitude" : "118.30271",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "山东郯城县西北",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "58",
+        "end year" : "211",
+        "parent id" : "hvd_113655",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "58",
+        "end_year" : "71",
+        "child id" : "hvd_42821",
+        "name" : "下邳县",
+        "transcribed" : "Xiapi Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "71",
+        "child id" : "hvd_45219",
+        "name" : "兰陵县",
+        "transcribed" : "Lanling Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "197",
+        "child id" : "hvd_42901",
+        "name" : "利城县",
+        "transcribed" : "Licheng Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "211",
+        "child id" : "hvd_42913",
+        "name" : "厚丘县",
+        "transcribed" : "Houqiu Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "71",
+        "child id" : "hvd_42852",
+        "name" : "司吾侯国",
+        "transcribed" : "Siwu Houguo"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "71",
+        "child id" : "hvd_45224",
+        "name" : "承县",
+        "transcribed" : "Cheng Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "71",
+        "child id" : "hvd_42877",
+        "name" : "曲阳县",
+        "transcribed" : "Quyang Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "211",
+        "child id" : "hvd_42869",
+        "name" : "朐县",
+        "transcribed" : "Qu Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "197",
+        "child id" : "hvd_42896",
+        "name" : "祝其县",
+        "transcribed" : "Zhuqi Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "71",
+        "child id" : "hvd_42829",
+        "name" : "良成县",
+        "transcribed" : "Liangcheng Xian"
+      },
+      {
+        "begin_year" : "80",
+        "end_year" : "197",
+        "child id" : "hvd_42888",
+        "name" : "赣榆县",
+        "transcribed" : "Ganyu Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33400",
+        "name" : "东海国",
+        "transcribed" : "Donghai Guo"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>东海郡（58-211年）治所<br><br>东汉永平元年（58年）东海国复为东海郡，鲁、驺、蕃、薛、卞、汶阳仍还归鲁国（1）。东海郡治郯县（今山东郯城县西北），领郯、兰陵、戚、朐、襄贲、昌虑、承、阴平、利城、合乡、祝其、厚丘、开阳、临沂、缯、即丘、南城、费、下邳、曲阳、司吾、良成二十二县。永平十五年（72年）以郡之下邳、曲阳、司吾、良成四县置下邳国。东汉建安十七年（212年）改东海郡为东海国（2）。<br><br>注：<br>（1）李晓杰《东汉政区地理》第四章第二节《鲁国、东海郡（国）（含利城、昌虑二郡）沿革》：永平元年（58年），东海恭王强薨，其子政嗣位，“即将东海郡收归朝廷，而仅让刘政食鲁郡六县而已，同时易旬为鲁。如此，则东海重为汉郡。”（济南市，山东教育出版社，1999年，72页）<br>（2）《后汉书》卷9《献帝帝纪》：建安十七年，“立皇子敦为东海王。”（北京，中华书局，1965年，2册，386页）即改东海郡为东海国。<br>注：</body></html>",
+  "source uri" : ""
+}

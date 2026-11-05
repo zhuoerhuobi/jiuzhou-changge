@@ -1,0 +1,123 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_116095",
+  "sys_id" : "hvd_116095",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "應天府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "应天府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Yingtianfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1006",
+    "begin rule" : "3",
+    "end" : "1129",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.44766",
+    "longitude" : "115.64607",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1006",
+        "end_year" : "1129",
+        "child id" : "hvd_82111",
+        "name" : "下邑县",
+        "transcribed" : "Xiayi Xian"
+      },
+      {
+        "begin_year" : "1006",
+        "end_year" : "1104",
+        "child id" : "hvd_82086",
+        "name" : "宁陵县",
+        "transcribed" : "Ningling Xian"
+      },
+      {
+        "begin_year" : "1006",
+        "end_year" : "1013",
+        "child id" : "hvd_82073",
+        "name" : "宋城县",
+        "transcribed" : "Songcheng Xian"
+      },
+      {
+        "begin_year" : "1006",
+        "end_year" : "1104",
+        "child id" : "hvd_82169",
+        "name" : "柘城县",
+        "transcribed" : "Zhecheng Xian"
+      },
+      {
+        "begin_year" : "1110",
+        "end_year" : "1113",
+        "child id" : "hvd_82169",
+        "name" : "柘城县",
+        "transcribed" : "Zhecheng Xian"
+      },
+      {
+        "begin_year" : "1120",
+        "end_year" : "1123",
+        "child id" : "hvd_82169",
+        "name" : "柘城县",
+        "transcribed" : "Zhecheng Xian"
+      },
+      {
+        "begin_year" : "1006",
+        "end_year" : "1129",
+        "child id" : "hvd_82152",
+        "name" : "虞城县",
+        "transcribed" : "Yucheng Xian"
+      },
+      {
+        "begin_year" : "1006",
+        "end_year" : "1129",
+        "child id" : "hvd_82079",
+        "name" : "谷熟县",
+        "transcribed" : "Gushu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

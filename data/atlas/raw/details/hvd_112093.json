@@ -1,0 +1,88 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112093",
+  "sys_id" : "hvd_112093",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "直隸省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "直隶省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Zhili Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1669",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.85570",
+    "longitude" : "115.50209",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河北省保定市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1669",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1723",
+        "end_year" : "1733",
+        "child id" : "hvd_87866",
+        "name" : "定州直隶州",
+        "transcribed" : "Dingzhou Zhili"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_87867",
+        "name" : "定州直隶州",
+        "transcribed" : "Dingzhou Zhili"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

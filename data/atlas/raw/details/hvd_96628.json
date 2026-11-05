@@ -1,0 +1,249 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_96628",
+  "sys_id" : "hvd_96628",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "成都府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "成都府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chengdu Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1371",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.65038",
+    "longitude" : "104.07800",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "四川省成都市市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1371",
+        "end year" : "1375",
+        "parent id" : "hvd_112061",
+        "name" : "四川布政使司",
+        "transcribed" : "Sichuanbuzhengshisi"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1643",
+        "parent id" : "hvd_112061",
+        "name" : "四川布政使司",
+        "transcribed" : "Sichuanbuzhengshisi"
+      },
+      {
+        "begin year" : "1644",
+        "end year" : "1644",
+        "parent id" : "hvd_112105",
+        "name" : "四川省",
+        "transcribed" : "Sichuan Sheng"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_112105",
+        "name" : "四川省",
+        "transcribed" : "Sichuan Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_44425",
+        "name" : "什邡县",
+        "transcribed" : "Shifang Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1669",
+        "child id" : "hvd_44395",
+        "name" : "华阳县",
+        "transcribed" : "Huayang Xian"
+      },
+      {
+        "begin_year" : "1727",
+        "end_year" : "1911",
+        "child id" : "hvd_44396",
+        "name" : "华阳县",
+        "transcribed" : "Huayang Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1370",
+        "child id" : "hvd_44404",
+        "name" : "双流县",
+        "transcribed" : "Shuangliu Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1376",
+        "child id" : "hvd_44404",
+        "name" : "双流县",
+        "transcribed" : "Shuangliu Xian"
+      },
+      {
+        "begin_year" : "1381",
+        "end_year" : "1661",
+        "child id" : "hvd_44405",
+        "name" : "双流县",
+        "transcribed" : "Shuangliu Xian"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1911",
+        "child id" : "hvd_44406",
+        "name" : "双流县",
+        "transcribed" : "Shuangliu Xian"
+      },
+      {
+        "begin_year" : "1377",
+        "end_year" : "1667",
+        "child id" : "hvd_44441",
+        "name" : "彭县",
+        "transcribed" : "Peng Xian"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1911",
+        "child id" : "hvd_44442",
+        "name" : "彭县",
+        "transcribed" : "Peng Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1911",
+        "child id" : "hvd_44394",
+        "name" : "成都县",
+        "transcribed" : "Chengdu Xian"
+      },
+      {
+        "begin_year" : "1727",
+        "end_year" : "1911",
+        "child id" : "hvd_44415",
+        "name" : "新津县",
+        "transcribed" : "Xinjin Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1370",
+        "child id" : "hvd_44450",
+        "name" : "新繁县",
+        "transcribed" : "Xinfan Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1376",
+        "child id" : "hvd_44450",
+        "name" : "新繁县",
+        "transcribed" : "Xinfan Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_44451",
+        "name" : "新繁县",
+        "transcribed" : "Xinfan Xian"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1911",
+        "child id" : "hvd_44418",
+        "name" : "新都县",
+        "transcribed" : "Xindu Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1911",
+        "child id" : "hvd_44457",
+        "name" : "温江县",
+        "transcribed" : "Wenjiang Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1512",
+        "child id" : "hvd_44473",
+        "name" : "简县",
+        "transcribed" : "Jian Xian"
+      },
+      {
+        "begin_year" : "1513",
+        "end_year" : "1911",
+        "child id" : "hvd_44474",
+        "name" : "简州",
+        "transcribed" : "Jian Zhou"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1370",
+        "child id" : "hvd_44398",
+        "name" : "郫县",
+        "transcribed" : "Pi Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1911",
+        "child id" : "hvd_44398",
+        "name" : "郫县",
+        "transcribed" : "Pi Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1376",
+        "child id" : "hvd_44458",
+        "name" : "金堂县",
+        "transcribed" : "Jintang Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_44458",
+        "name" : "金堂县",
+        "transcribed" : "Jintang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "成都府（1371---1911）           治今四川省成都市市治（释文待补）",
+  "source uri" : ""
+}

@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80325",
+  "sys_id" : "hvd_80325",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "麻州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "麻州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ma Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "648",
+    "begin rule" : "4",
+    "end" : "756",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.21884",
+    "longitude" : "104.10641",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省宣威县治榕城镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "麻州（648——756年）治所（陈庆江编写）
+
+唐贞观二十二年（648年）置，隶戎州都督府（1），治所在今云南宣威县治榕城镇（2）。至德二年（757年）废（3）。
+
+
+     （1）《新唐书》卷43《地理七下》剑南道“诸蛮州九十二”之一为麻州，隶戎州都督府，注谓：“贞观二十二年（648年）析郎州置”。（版本）。
+     （2）按上所引《新唐书?地理志》，麻州为析郎州所置，则其地与郎州毗邻。郎州即南宁州，治今云南曲靖市治西北。《太平寰宇记》载：南宁州“在（戎）州西南二千六百五十三里”，麻州“在（戎）州西南二千四百八十里”。（版本）。据此，麻州比南宁州距戎州近一百七十多里。《道光云南通志》卷    谓：“宣威州，唐为麻州地，旧志以为盘州者非”。（版本）。其说可从，麻州治约在今宣威县治榕城镇一带。
+    （3）郭声波认为麻州存在至至德元年（756年），可从。（见郭声波《唐朝南宁州都督府建置沿革新考》，载《历史地理》第十九辑，上海人民出版社，2003年6月）。",
+  "source uri" : ""
+}

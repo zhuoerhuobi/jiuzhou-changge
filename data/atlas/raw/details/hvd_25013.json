@@ -1,0 +1,249 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_25013",
+  "sys_id" : "hvd_25013",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "四川",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "四川",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Sichuan",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1820",
+    "begin rule" : "9",
+    "end" : "1820",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.65038",
+    "longitude" : "104.07800",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "四川成都市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9706",
+        "name" : "保宁府",
+        "transcribed" : "Baoning Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9721",
+        "name" : "叙州府",
+        "transcribed" : "Xuzhou Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9722",
+        "name" : "叙永厅",
+        "transcribed" : "Xuyong Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9717",
+        "name" : "嘉定府",
+        "transcribed" : "Jiading Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9709",
+        "name" : "夔州府",
+        "transcribed" : "Kuizhou Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9702",
+        "name" : "太平厅",
+        "transcribed" : "Taiping Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9725",
+        "name" : "宁远府",
+        "transcribed" : "Ningyuan Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9715",
+        "name" : "忠州",
+        "transcribed" : "Zhong Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9710",
+        "name" : "懋功厅",
+        "transcribed" : "Maogong Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9713",
+        "name" : "成都府",
+        "transcribed" : "Chengdu Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9704",
+        "name" : "杂谷厅",
+        "transcribed" : "Zagu Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9700",
+        "name" : "松潘厅",
+        "transcribed" : "Songpan Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9723",
+        "name" : "泸州",
+        "transcribed" : "Lu Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9707",
+        "name" : "潼川府",
+        "transcribed" : "Tongchuan Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9712",
+        "name" : "眉州",
+        "transcribed" : "Mei Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9720",
+        "name" : "石砫厅",
+        "transcribed" : "Shizhu Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9708",
+        "name" : "绥定府",
+        "transcribed" : "Suiding Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9705",
+        "name" : "绵州",
+        "transcribed" : "Mian Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9703",
+        "name" : "茂州",
+        "transcribed" : "Mao Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9718",
+        "name" : "资州",
+        "transcribed" : "Zi Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9711",
+        "name" : "邛州",
+        "transcribed" : "Qiong Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9724",
+        "name" : "酉阳州",
+        "transcribed" : "Youyang Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9719",
+        "name" : "重庆府",
+        "transcribed" : "Zhongqing Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9716",
+        "name" : "雅州府",
+        "transcribed" : "Yazhou Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9714",
+        "name" : "顺庆府",
+        "transcribed" : "Shunqing Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9701",
+        "name" : "龙安府",
+        "transcribed" : "Long'an Fu"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

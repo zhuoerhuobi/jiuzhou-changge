@@ -1,0 +1,72 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99428",
+  "sys_id" : "hvd_99428",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "令州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "令州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ling Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "672",
+    "begin rule" : "4",
+    "end" : "1278",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.19482",
+    "longitude" : "106.37186",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省长顺县广顺镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "令州（672－1278年）（陆韧编写）
+令州，一作今州，唐咸亨三年（672年）置，为黔州都督府所属羁縻州①。在今贵州省长顺县广顺镇②。两宋属夔州路黔州所领诸羁縻州，宋末废③。
+
+①《新唐书》卷43下《地理七?下》记载黔州都督府羁縻州说：“ 鸾州 令州 那州 晖州 都州 总州，咸亨三年，昆明十四姓率户二万内属分置。”（中华书局1975年校点本，第 四册，1143页）。
+②令州的地理位置，文献无确切记载。周春元等编著《贵州古代史》说：“令（一作今）州，在今广顺。”（贵州人民出版社，1982年，117页）。史继忠主编《贵州通史》第1卷《远古至元代的贵州》认为在今贵州长顺县广顺镇(当代中国出版社，2002年，297页)。今采谭其骧主编：《中国历史地图集》第五册《唐时期?黔中道》（图59－60）令州在今贵州省长顺县广顺镇定点（中国地图出版社，1982年）。
+    ③《宋史》卷89《地理志五?夔州路》记载：“绍庆府，下，本黔州，……羁縻州四十九。……令州、……南渡后，羁縻州五十六。”（中华书局1985年校点本，第七册，2226——2227页）。宋以后无令州记载，当废。",
+  "source uri" : ""
+}

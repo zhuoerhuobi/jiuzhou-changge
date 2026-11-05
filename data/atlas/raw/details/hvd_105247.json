@@ -1,0 +1,102 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_105247",
+  "sys_id" : "hvd_105247",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "秭归县",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "巴东郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Badong Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.99962",
+    "longitude" : "110.69416",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今湖北秭归县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_45830",
+        "name" : "兴山县",
+        "transcribed" : "Xingshan Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_45839",
+        "name" : "巴东县",
+        "transcribed" : "Badong Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_45811",
+        "name" : "秭归县",
+        "transcribed" : "Gui Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_105248",
+        "name" : "归州",
+        "transcribed" : "Gui Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "巴东郡（742年——757年）
+
+唐天宝元年（742年）改归州置。治秭归县，（1）即今湖北省秭归县。（2）领有秭归、巴东、兴山县。（3）至德二载（757年）属荆南节度使。（4）乾元元年（758年），复改为归州。（5）
+
+注：
+（1）《旧唐书》卷39《地理志二•山南东道》归州：唐武德二年（619年）置归州。“天宝元年（742年），改为巴东郡。”治秭归县。（北京，中华书局，1975年，5册，1555页）
+（2）《水经》：江水“又东出江关，入南郡界。又东过巫县南，盐水从县东南流注之。又东过秭归县之南。”《注》：“县城东北，依山即坂，周迴二里，高一丈五尺，南临大江。”杨守敬云：汉置县，属南郡。即今归州治。（《水经注疏》，南京，江苏古籍出版社，1989年，下册，2828——2836页）清《嘉庆一统志》卷350《宜昌府•古迹》秭归故城：“今归州治。”（《四部丛刊续编》，商务印书馆，1934年，130册，16页）据牛汉平《清代政区沿革综表•湖北省总表》，宜昌府归州即今湖北省秭归县。（北京，中国地图出版社，1990年，239页）按：故县治当即今湖北秭归县。
+（3）《旧唐书》卷39《地理志二•山南东道》归州：领有秭归、巴东、兴山县。（北京，中华书局，1975年，5册，1554、1555页）
+（4）《新唐书》卷67《方镇表四》至德二载（757年）：“置荆南节度使。亦曰荆澧节度，领荆、澧、……峡、忠、万、归十州，治荆州。”（北京，中华书局，1975年，6册，1870页）
+（5）《旧唐书》卷39《地理志二•山南东道》归州：唐武德二年置归州。“天宝元年，改为巴东郡。乾元元年（758年），复为归州。”（北京，中华书局，1975年，5册，1555页）",
+  "source uri" : ""
+}

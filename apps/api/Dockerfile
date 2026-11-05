@@ -7,7 +7,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     UV_COMPILE_BYTECODE=1 \
     UV_LINK_MODE=copy \
     PATH="/app/apps/api/.venv/bin:$PATH" \
-    SOURCE_REGISTER_PATH=/app/data/sources.json
+    SOURCE_REGISTER_PATH=/app/data/sources.json \
+    ATLAS_DATA_PATH=/app/data/atlas/places.json
 
 WORKDIR /app/apps/api
 COPY apps/api/pyproject.toml apps/api/uv.lock ./
@@ -15,6 +16,7 @@ RUN uv sync --frozen --no-dev
 
 COPY apps/api/jiuzhou_api ./jiuzhou_api
 COPY data/sources.json /app/data/sources.json
+COPY data/atlas/places.json /app/data/atlas/places.json
 
 RUN useradd --create-home --uid 10001 jiuzhou
 USER jiuzhou

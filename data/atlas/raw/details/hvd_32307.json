@@ -1,0 +1,121 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32307",
+  "sys_id" : "hvd_32307",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "丹陽郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "丹阳郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Danyang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.20649",
+    "longitude" : "119.44429",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今江苏镇江市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "757",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40570",
+        "name" : "丹徒县",
+        "transcribed" : "Dantu Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40576",
+        "name" : "丹阳县",
+        "transcribed" : "Danyang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "756",
+        "child id" : "hvd_40533",
+        "name" : "句容县",
+        "transcribed" : "Jurong Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40578",
+        "name" : "延陵县",
+        "transcribed" : "Yanling Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "756",
+        "child id" : "hvd_40544",
+        "name" : "江宁县",
+        "transcribed" : "Jiangning Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40595",
+        "name" : "金坛县",
+        "transcribed" : "Jintan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32314",
+        "name" : "润州",
+        "transcribed" : "Run Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>丹阳郡（742年-757年）治所<br><br>唐天宝元年（742年）改润州为丹阳郡，治丹徒县，领丹徒、丹阳、延陵、句容、江宁、金坛六县（1）。至德元年（756年）为江南东道节度使治（2）。二年割江宁县置江宁郡，丹阳郡领丹徒、丹阳、延陵、句容、金坛五县，辖境缩小。乾元元年（758年）改为润州（3）。<br><br>注：<br>（1）（3）《旧唐书》卷40《地理志三》，北京，中华书局，1975年，5册，1583—1585页。<br>（2）吴廷燮《唐方镇年表》卷5《浙西》，北京，中华书局，1980年，2册，742页。</body></html>",
+  "source uri" : ""
+}

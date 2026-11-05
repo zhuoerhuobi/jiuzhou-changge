@@ -1,0 +1,207 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115217",
+  "sys_id" : "hvd_115217",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鳳翔府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "凤翔府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fengxiangfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "-687",
+    "begin rule" : "3",
+    "end" : "1911",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.52252",
+    "longitude" : "107.38592",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "757",
+        "end_year" : "757",
+        "child id" : "hvd_70925",
+        "name" : "凤翔县",
+        "transcribed" : "Fengxiang Xian"
+      },
+      {
+        "begin_year" : "1179",
+        "end_year" : "1911",
+        "child id" : "hvd_70896",
+        "name" : "凤翔县",
+        "transcribed" : "Fengxiang Xian"
+      },
+      {
+        "begin_year" : "762",
+        "end_year" : "1178",
+        "child id" : "hvd_70895",
+        "name" : "天兴县",
+        "transcribed" : "Tianxing Xian"
+      },
+      {
+        "begin_year" : "1072",
+        "end_year" : "1117",
+        "child id" : "hvd_70265",
+        "name" : "好畤县",
+        "transcribed" : "Haozhi Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "1911",
+        "child id" : "hvd_70926",
+        "name" : "宝鸡县",
+        "transcribed" : "Baoji Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "1911",
+        "child id" : "hvd_70907",
+        "name" : "岐山县",
+        "transcribed" : "Qishan Xian"
+      },
+      {
+        "begin_year" : "633",
+        "end_year" : "633",
+        "child id" : "hvd_70910",
+        "name" : "岐阳县",
+        "transcribed" : "Qiyang Xian"
+      },
+      {
+        "begin_year" : "634",
+        "end_year" : "646",
+        "child id" : "hvd_70911",
+        "name" : "岐阳县",
+        "transcribed" : "Qiyang Xian"
+      },
+      {
+        "begin_year" : "654",
+        "end_year" : "807",
+        "child id" : "hvd_70912",
+        "name" : "岐阳县",
+        "transcribed" : "Qiyang Xian"
+      },
+      {
+        "begin_year" : "924",
+        "end_year" : "929",
+        "child id" : "hvd_70250",
+        "name" : "武功县",
+        "transcribed" : "Wugong Xian"
+      },
+      {
+        "begin_year" : "1559",
+        "end_year" : "1911",
+        "child id" : "hvd_71289",
+        "name" : "汧阳县",
+        "transcribed" : "Qianyang Xian"
+      },
+      {
+        "begin_year" : "547",
+        "end_year" : "582",
+        "child id" : "hvd_70915",
+        "name" : "洛邑县",
+        "transcribed" : "Luoyi Xian"
+      },
+      {
+        "begin_year" : "901",
+        "end_year" : "1264",
+        "child id" : "hvd_70789",
+        "name" : "盩厔县",
+        "transcribed" : "Zhouzhi Xian"
+      },
+      {
+        "begin_year" : "-687",
+        "end_year" : "24",
+        "child id" : "hvd_70914",
+        "name" : "虢县",
+        "transcribed" : "Guo Xian"
+      },
+      {
+        "begin_year" : "606",
+        "end_year" : "633",
+        "child id" : "hvd_70916",
+        "name" : "虢县",
+        "transcribed" : "Guo Xian"
+      },
+      {
+        "begin_year" : "691",
+        "end_year" : "741",
+        "child id" : "hvd_70917",
+        "name" : "虢县",
+        "transcribed" : "Guo Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "1278",
+        "child id" : "hvd_70917",
+        "name" : "虢县",
+        "transcribed" : "Guo Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "1215",
+        "child id" : "hvd_70938",
+        "name" : "郿县",
+        "transcribed" : "Mei Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_70940",
+        "name" : "郿县",
+        "transcribed" : "Mei Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "1911",
+        "child id" : "hvd_70949",
+        "name" : "麟游县",
+        "transcribed" : "Linyou Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

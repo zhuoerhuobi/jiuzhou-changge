@@ -1,0 +1,121 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_45816",
+  "sys_id" : "hvd_45816",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "歸州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "归州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Gui Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1380",
+    "begin rule" : "5",
+    "end" : "1560",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.98400",
+    "longitude" : "110.69025",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今湖北秭归县东南、长江南岸旧州河",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1380",
+        "end year" : "1530",
+        "parent id" : "hvd_105030",
+        "name" : "荆州府",
+        "transcribed" : "Jingzhou Fu"
+      },
+      {
+        "begin year" : "1380",
+        "end year" : "1530",
+        "parent id" : "hvd_34315",
+        "name" : "荆州府",
+        "transcribed" : "Jingzhou Fu"
+      },
+      {
+        "begin year" : "1531",
+        "end year" : "1724",
+        "parent id" : "hvd_105031",
+        "name" : "荆州府",
+        "transcribed" : "Jingzhou Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1380",
+        "end_year" : "1443",
+        "child id" : "hvd_45833",
+        "name" : "兴山县",
+        "transcribed" : "Xingshan Xian"
+      },
+      {
+        "begin_year" : "1471",
+        "end_year" : "1471",
+        "child id" : "hvd_45834",
+        "name" : "兴山县",
+        "transcribed" : "Xingshan Xian"
+      },
+      {
+        "begin_year" : "1490",
+        "end_year" : "1560",
+        "child id" : "hvd_45835",
+        "name" : "兴山县",
+        "transcribed" : "Xingshan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_45815",
+        "name" : "长宁县",
+        "transcribed" : "Changning Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "归州（1380年——1560年）
+
+明洪武十三年（1380年）五月改长宁县置。曾领有兴山、巴东二县。属荆州府。（1）治所在今湖北秭归县东南、长江南岸旧州河。（2）嘉靖四十年（1561年）迁治江北旧治。（3）
+
+注：
+（1）《明史》卷44《地理志五•湖广》荆州府归州：“元治秭归县，直隶湖广行省。洪武九年四月废州入秭归县，属夷陵州。十年（1377年）二月改县名长宁。十三年（1380年）五月复改县为归州。”领有兴山、巴东二县。（北京，中华书局，1974年，4册1082、1083页）
+（2）《明史》卷44《地理志五•湖广》荆州府归州：“元治秭归县，直隶湖广行省。……旧治江北，后治白沙南浦。洪武初，徙治丹阳。四年（1371年）徙长宁，在江南楚王台下。”（北京，中华书局，1974年，4册1082页）据秭归县地名领导小组《湖北省秭归县地名志》谓：旧州河，“古时，归州故城在该村后坡上，于嘉靖年间迁到江北，村地处长江边，故名。”（1982年9月，218页）按：所谓江南楚王台，当在此附近。故作明洪武四年（1371年）迁治今湖北秭归县东南、长江南岸旧州河。《湖北省地图册》，湖北省测绘局，1990年，127——128页）归州本治秭归县，也当治此。而清《嘉庆一统志》卷350《宜昌府•古迹》夔子城：“在归州东。”并引《名胜志》曰：“有楚王台在山上，今为长安千户所。城内楚王井及得胜门外洗马池，皆古迹也。”（《四部丛刊续编》，商务印书馆，1934年，130册，18页）又牛汉平《明代政区沿革综表•湖广省总表》，荆州府秭归县，洪武四年（1371年）徙治于今秭归县。（北京，中国地图出版社，1997年，134页）均在长江之北，疑非是。
+（3）《明史》卷44《地理志五•湖广》荆州府归州：“元治秭归县，直隶湖广行省。……（洪武）十三年五月复改县为归州。旧治江北，后治白沙南浦。洪武初，徙治丹阳。四年（1371年）徙长宁，在江南楚王台下。嘉靖四十年（1561年）复还江北旧治。”（北京，中华书局，1974年，4册1082页）",
+  "source uri" : ""
+}

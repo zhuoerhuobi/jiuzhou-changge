@@ -1,0 +1,95 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112789",
+  "sys_id" : "hvd_112789",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "漢中郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "汉中郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hanzhong Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-312",
+    "begin rule" : "3",
+    "end" : "-207",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.07648",
+    "longitude" : "107.03519",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "陕西汉中市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-312",
+        "end year" : "-222",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-221",
+        "end year" : "-207",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-312",
+        "end_year" : "-207",
+        "child id" : "hvd_71144",
+        "name" : "西城县",
+        "transcribed" : "Xicheng Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "214",
+        "child id" : "hvd_71144",
+        "name" : "西城县",
+        "transcribed" : "Xicheng Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

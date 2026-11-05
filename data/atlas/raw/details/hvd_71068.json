@@ -1,0 +1,83 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_71068",
+  "sys_id" : "hvd_71068",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鳳州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "凤州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Feng Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "995",
+    "begin rule" : "4",
+    "end" : "1239",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.94525",
+    "longitude" : "106.62294",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今陕西凤县东北凤州",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "995",
+        "end year" : "1239",
+        "parent id" : "hvd_115716",
+        "name" : "秦凤路",
+        "transcribed" : "Qinfenglu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_71067",
+        "name" : "凤州",
+        "transcribed" : "Feng Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "凤州（995—1239）
+至道元年（995），两当县移治广乡镇。（1）
+
+注：
+（1）、《宋史》卷87志40地理三：“凤州，下，河池郡，团练。本防御，乾德元年，降为团练。崇宁户三万七千七百九十六，口六万一千一百四十五。贡蜜、蜡烛。县三：梁泉，上。河池，紧。开宝五年，移治固镇。有水银务。两当。上。至道元年，移治广乡镇。监一：开宝。建隆三年，于两当县置银冶。开宝五年，升为监。治平元年罢置官，以监隶两当县，元丰六年废。”（中华书局，1977年，第2156页）",
+  "source uri" : ""
+}

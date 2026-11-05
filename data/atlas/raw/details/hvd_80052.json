@@ -1,0 +1,122 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80052",
+  "sys_id" : "hvd_80052",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "楚雄府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "楚雄府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chuxiong Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1382",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.03307",
+    "longitude" : "101.54286",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省楚雄市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1770",
+        "end_year" : "1911",
+        "child id" : "hvd_45566",
+        "name" : "大姚县",
+        "transcribed" : "Dayao Xian"
+      },
+      {
+        "begin_year" : "1389",
+        "end_year" : "1728",
+        "child id" : "hvd_45403",
+        "name" : "定边县",
+        "transcribed" : "Dingbian Xian"
+      },
+      {
+        "begin_year" : "1382",
+        "end_year" : "1390",
+        "child id" : "hvd_45583",
+        "name" : "定远县",
+        "transcribed" : "Dingyuan Xian"
+      },
+      {
+        "begin_year" : "1391",
+        "end_year" : "1911",
+        "child id" : "hvd_45584",
+        "name" : "定远县",
+        "transcribed" : "Dingyuan Xian"
+      },
+      {
+        "begin_year" : "1382",
+        "end_year" : "1668",
+        "child id" : "hvd_45581",
+        "name" : "崿嘉县",
+        "transcribed" : "Ejia Xian"
+      },
+      {
+        "begin_year" : "1659",
+        "end_year" : "1911",
+        "child id" : "hvd_45579",
+        "name" : "广通县",
+        "transcribed" : "Guangtong Xian"
+      },
+      {
+        "begin_year" : "1382",
+        "end_year" : "1911",
+        "child id" : "hvd_45592",
+        "name" : "楚雄县",
+        "transcribed" : "Chuxiong Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "楚雄府（1382—1912年）治所：（周琼编写）
+
+明洪武十五年（1382）二月，地入云南，废元威楚路，置楚雄府，属云南布政司，辖境约当今楚雄彝族自治州南部；清代属云南府迤西道，辖境约当今楚雄彝族自治州大部地（1）。治楚雄县，即今楚雄市（2）。1913年废。
+
+    （1）《明太祖实录》卷142：“洪武十五年二月，甲寅，以云南平，诏天下。”《明太祖实录》卷143：“洪武十五年闰二月……己未，……更置云南布政司所属府、州、县，为府五十有二 ：……楚雄……。”《明史》卷46《志》第22《地理志七?云南》记“楚雄府，元威楚开南路，洪武十五年三月改为楚雄府。领州二，县五。”（北京：中华书局1974年，第4册，第1180页）顾炎武《肇域志?云南?楚雄府》：“楚雄府，……本朝洪武十五年，改为楚雄府。”（王文楚校点本，上海古籍出版社2004年版。）史为乐主编《中国历史地名大辞典》（下）：“楚雄府，明洪武十五（1382）年废威楚路置，属云南布政司，……辖境约当今楚雄彝族自治州南部。清代属云南府，辖境约当今楚雄彝族自治州大部地。”（北京：中国社会科学出版社2005年，第2677页）《清史稿》卷74《志》第49《地理志二十一?云南条?楚雄府》记“楚雄府：冲。隶迤西道。明领州二，县五。康熙八年，省嘉入南安。雍正七年，省定边改隶蒙化府。乾隆三十五年，裁姚安府，以所辖姚州及大姚县来隶。……领州三，县四。”（北京：中华书局1977年，第9册，第2329页）顾炎武《肇域志?云南?楚雄府》：“楚雄府，……本朝洪武十五年，改为楚雄府。”
+    （2）史为乐主编《中国历史地名大辞典》（下）：“楚雄府，……治所在楚雄县（今云南楚雄市）。”（北京：中国社会科学出版社2005年，第2677页）
+    （3）史为乐主编《中国历史地名大辞典》（下）：“楚雄府，……1913年废。”（北京：中国社会科学出版社2005年，第2677页）朱惠荣主编《中华人民共和国地名词典?云南省?楚雄市》：“1913年废府存县，隶滇中道。”（北京：商务印书馆1994年，第147页）",
+  "source uri" : ""
+}

@@ -1,0 +1,268 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87254",
+  "sys_id" : "hvd_87254",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "清河郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "清河郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Qinghe Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-221",
+    "begin rule" : "0",
+    "end" : "-148",
+    "end rule" : "0"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.04480",
+    "longitude" : "115.68916",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北清河县葛仙庄镇东南",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-221",
+        "end year" : "-207",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-206",
+        "end year" : "-202",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-201",
+        "end year" : "-200",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-199",
+        "end year" : "25",
+        "parent id" : "hvd_115587",
+        "name" : "陇州",
+        "transcribed" : "Long Zhou"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-198",
+        "end_year" : "-148",
+        "child id" : "hvd_87267",
+        "name" : "东武城县",
+        "transcribed" : "Dongwucheng Xi"
+      },
+      {
+        "begin_year" : "-154",
+        "end_year" : "-147",
+        "child id" : "hvd_87267",
+        "name" : "东武城县",
+        "transcribed" : "Dongwucheng Xi"
+      },
+      {
+        "begin_year" : "-147",
+        "end_year" : "-147",
+        "child id" : "hvd_87267",
+        "name" : "东武城县",
+        "transcribed" : "Dongwucheng Xi"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-148",
+        "child id" : "hvd_87268",
+        "name" : "信成县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "-154",
+        "end_year" : "-147",
+        "child id" : "hvd_87268",
+        "name" : "信成县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "-147",
+        "end_year" : "-147",
+        "child id" : "hvd_87268",
+        "name" : "信成县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-148",
+        "child id" : "hvd_87274",
+        "name" : "复阳县",
+        "transcribed" : "Fuyang Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87265",
+        "name" : "清阳县",
+        "transcribed" : "Qingyang Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-148",
+        "child id" : "hvd_87265",
+        "name" : "清阳县",
+        "transcribed" : "Qingyang Xian"
+      },
+      {
+        "begin_year" : "-154",
+        "end_year" : "-147",
+        "child id" : "hvd_87265",
+        "name" : "清阳县",
+        "transcribed" : "Qingyang Xian"
+      },
+      {
+        "begin_year" : "-147",
+        "end_year" : "-147",
+        "child id" : "hvd_87265",
+        "name" : "清阳县",
+        "transcribed" : "Qingyang Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-148",
+        "child id" : "hvd_45157",
+        "name" : "绎幕县",
+        "transcribed" : "Yimu Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-1",
+        "child id" : "hvd_45157",
+        "name" : "绎幕县",
+        "transcribed" : "Yimu Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-67",
+        "child id" : "hvd_45157",
+        "name" : "绎幕县",
+        "transcribed" : "Yimu Xian"
+      },
+      {
+        "begin_year" : "-154",
+        "end_year" : "13",
+        "child id" : "hvd_45157",
+        "name" : "绎幕县",
+        "transcribed" : "Yimu Xian"
+      },
+      {
+        "begin_year" : "-147",
+        "end_year" : "13",
+        "child id" : "hvd_45157",
+        "name" : "绎幕县",
+        "transcribed" : "Yimu Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-148",
+        "child id" : "hvd_87270",
+        "name" : "缭县",
+        "transcribed" : "Liao Xian"
+      },
+      {
+        "begin_year" : "-154",
+        "end_year" : "-147",
+        "child id" : "hvd_87270",
+        "name" : "缭县",
+        "transcribed" : "Liao Xian"
+      },
+      {
+        "begin_year" : "-147",
+        "end_year" : "-147",
+        "child id" : "hvd_87270",
+        "name" : "缭县",
+        "transcribed" : "Liao Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-148",
+        "child id" : "hvd_87269",
+        "name" : "芯题县",
+        "transcribed" : "Xinti Xian"
+      },
+      {
+        "begin_year" : "-154",
+        "end_year" : "-147",
+        "child id" : "hvd_87269",
+        "name" : "芯题县",
+        "transcribed" : "Xinti Xian"
+      },
+      {
+        "begin_year" : "-147",
+        "end_year" : "-147",
+        "child id" : "hvd_87269",
+        "name" : "芯题县",
+        "transcribed" : "Xinti Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-175",
+        "child id" : "hvd_45337",
+        "name" : "贝丘县",
+        "transcribed" : "Beiqiu Xian"
+      },
+      {
+        "begin_year" : "-104",
+        "end_year" : "-148",
+        "child id" : "hvd_45149",
+        "name" : "鄃侯国",
+        "transcribed" : "Shu Houguo"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "清河郡（前221年-前148年）
+秦郡。⑴疑治清阳县（今河北清河县葛仙庄镇东南）。西汉治清阳县。⑵汉景帝中元三年（前147年）为清河国。⑶
+
+⑴后晓荣：《秦代政区地理》：“秦清河郡原为赵地。秦一统天下后，分巨鹿郡部分地设置清河郡。辖境相当于河北东南部和山东西北部。郡治不明，或因汉清河郡治清阳，今河北清河县。”（社会科学文献出版社2009年版，第359页。）
+⑵河北省地方志编纂委员会编：《河北省志》第2卷《建置志》，河北人民出版社，1993年，第23页。
+⑶《汉书》卷14《诸侯王表》，第2册，第417页。",
+  "source uri" : ""
+}

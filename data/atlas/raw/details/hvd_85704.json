@@ -1,0 +1,87 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_85704",
+  "sys_id" : "hvd_85704",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "東平州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "东平州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dongping Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1374",
+    "begin rule" : "4",
+    "end" : "1729",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.91034",
+    "longitude" : "116.29917",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今山东东平县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1374",
+        "end_year" : "1374",
+        "child id" : "hvd_45307",
+        "name" : "东阿县",
+        "transcribed" : "Dong'a Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1729",
+        "child id" : "hvd_45306",
+        "name" : "东阿县",
+        "transcribed" : "Dong'a Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "东平州  明洪武七年（1374年）——清雍正六年（1729年）
+     明洪武七年（1376年）降东平府为东平州，省附郭须城县入，属济宁州，十八年（1385年）改属兖州府，领汶上、东阿、平阴、阳谷、寿张五县（1）。治今东平县（2）。清雍正七年（1730年）升为直隶州（3）。
+
+注：
+    （1）《明史》卷四十一《地理志二》：兖州府东平州，“太祖吴元年为府。七年十一月降为州，属济宁府，以州治须城县省入。十八年改属。领汶上、东阿、平阴、阳谷、寿张五县。”（北京，中华书局，1974年，4册，941、943—944页）
+    （2）牛平汉《明代政区沿革综表》：“东平州，元为东平路，属中书省。吴元年（1367年）改为府。洪武七年十一月（1374年12月）降为散州，来属济宁府，裁附郭须城县入。十八年来属。今山东省泰安市。”（北京，中国地图出版社，1997年，88页）
+    （3）牛平汉《清代政区沿革综表》：东平州，“雍正七年十二月（1730年）升为直隶州，析兖州府属之东阿、平阴、寿张、阳谷四县来属。十三年七月（1735年）降为散州，与所领之东阿、平阴二县一并往属泰安府，阳谷、寿张二县还属于兖州府。”（北京，中国地图出版社，1990年，190页）",
+  "source uri" : ""
+}

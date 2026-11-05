@@ -1,0 +1,158 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32033",
+  "sys_id" : "hvd_32033",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "邵武軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "邵武军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Shaowu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "980",
+    "begin rule" : "4",
+    "end" : "1275",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.33769",
+    "longitude" : "117.48340",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "福建省邵武市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "980",
+        "end year" : "984",
+        "parent id" : "hvd_30020",
+        "name" : "两浙西南路",
+        "transcribed" : "Liangzhexinan Lu"
+      },
+      {
+        "begin year" : "985",
+        "end year" : "1022",
+        "parent id" : "hvd_30000",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1023",
+        "end year" : "1125",
+        "parent id" : "hvd_30001",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1126",
+        "end year" : "1127",
+        "parent id" : "hvd_30002",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1128",
+        "end year" : "1131",
+        "parent id" : "hvd_30003",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1132",
+        "end year" : "1132",
+        "parent id" : "hvd_30004",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1133",
+        "end year" : "1133",
+        "parent id" : "hvd_30005",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1134",
+        "end year" : "1275",
+        "parent id" : "hvd_30006",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "981",
+        "end_year" : "1275",
+        "child id" : "hvd_40273",
+        "name" : "光泽县",
+        "transcribed" : "Guangze Xian"
+      },
+      {
+        "begin_year" : "980",
+        "end_year" : "1275",
+        "child id" : "hvd_40277",
+        "name" : "建宁县",
+        "transcribed" : "Jianning Xian"
+      },
+      {
+        "begin_year" : "980",
+        "end_year" : "1085",
+        "child id" : "hvd_40278",
+        "name" : "归化县",
+        "transcribed" : "Guihua Xian"
+      },
+      {
+        "begin_year" : "1086",
+        "end_year" : "1275",
+        "child id" : "hvd_40279",
+        "name" : "泰宁县",
+        "transcribed" : "Taining Xian"
+      },
+      {
+        "begin_year" : "980",
+        "end_year" : "1275",
+        "child id" : "hvd_40272",
+        "name" : "邵武县",
+        "transcribed" : "Shaowu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>邵武军（980-1275年）界线和治所<br><br>太平兴国五年（980年），以建州邵武县置军，并割建州之归化、建宁二县隶之1。属两浙西南路，雍熙二年（985年），属福建路2。治所邵武县，即今福建邵武市；初领县三：邵武、归化（元祐元年改为泰宁）、建宁；太平兴国六年，析邵武县置光泽县，领县四3。辖境相当今福建省邵武市和光泽、泰宁、建宁诸县境域和明溪县沂州一带村落4。元至元十三年（1276年），改为邵武路5。<br>————————————————————<br>1，《太平寰宇记》卷101·江南东道十三·邵武军：“本建州邵武县地。皇朝太平兴国五年…于县置军，…并割建州之归化、建宁二县来属。领县四：邵武、光泽、归化、建宁。”“光泽县，本邵武县地，皇朝太平兴国六年割邵武之光泽、金凤二乡于县西八十里地名财演镇立光泽县。”（金陵书局，光绪八年刊本，19册）。<br>2，《元丰九域志》卷9·福建路：“太平兴国元年为两浙西南路，雍熙二年改福建路。州六、军二、县四十五。”（北京，中华书局，1984年，上册，399页）。《续资治通鉴长编》卷19·太平兴国三年五月丙戌：以“刑部郎中杨克让充两浙西南路转运使，宗正丞赵齐副之；词部郎中刘保勋充两浙东北路转运使，右拾遗郑骧副之。”（北京，中华书局，1979年，3册，428页）。《舆地纪胜》卷128·福建路·建宁府·府沿革：“自显德已后则尚属南唐，而开宝八年平江南始属本朝。初属江南转运使，其后隶两浙南路（钱氏纳土之后），寻以隶福建路（国朝《会要》在雍熙二年）。”（北京，中华书局，1992年，4册，3691页）。<br>3，《舆地纪胜》卷134·福建路·邵武军·军沿革：“邵武县，皇朝升为邵武军（国朝《会要》及《九域志》并云在太平兴国五年以建州邵武县建军，…《图经》一位在太平兴国四年，不同。象之谨按：《长编》云：太平兴国四年十一月辛卯，以建州邵武县为邵武军，当从《长编》）。仍割建之二县来属，又添置光泽县隶焉。今领县四，治邵武。”县沿革：邵武县，倚郭；光泽县，太平兴国六年以邵武财演镇置；泰宁，国朝《会要》云：太平兴国五年，自建州隶邵武军，元祐元年以归化县改名；建宁，国朝《会要》云：太平兴国五年，自建州来隶。（北京，中华书局，1992年，4册，3829-3833页）。<br>4，宋太平兴国五年以后，邵武军所辖境域为元代邵武路路、明初邵武府所沿袭，境域未见变迁记载。辖境相当今福建省邵武市和光泽、泰宁、建宁诸县境域和明溪县沂州一带村落。具体资料，参见邵武路（1276-1367年）条：元邵武路境域，即明、清邵武府境域，唯有泰宁县南部沂州一带村落，在成化七年割隶汀州府归化县，其余未见变化记载。<br>《明史》卷45·地理六·福建·邵武府·邵武县：东南有水口，东有挐口，南有同巡，东北有杨坊；光泽县：北有云际岭，西北有杉岭、杉关在其上、与江西南昌县接界，杉关东有大寺寨，西北（当为西南之误）有黄土关；泰宁县：西北有大杉岭；建宁县：北有百丈岭，西有里心保。（北京，中华书局，1974年，4册，1128页）。《嘉庆一统志》卷432·邵武府一：“邵武府，在福建省治西北六百七十里，东西距二百六十里，南北距一百八十里，东至延平府顺昌县界一百二十里，西至江西建昌府新城县界一百四十里，南至延平府将乐县界一百十里，北至建宁府建阳县界七十里，东南至将乐县界一百四十里，西南至汀州府宁化县界三百四十里，东北至建阳县界六十里，西北至建昌府新城县界一百六十里。”关隘：“杉关，在光泽县西北七十里杉岭上。”“铁牛关，在光泽县西北一百二十里大和山上。”“黄土隘，在邵武县西南一百二十里黄土岭。”“水口巡司，在邵武县东南一百六十里。”“朱口寨，在泰宁县东三十里。”（《四部丛刊续编》，商务印书馆，1934年，160册）。1943年《明溪县志》卷2·地理志·沿革：“明成化六年，当道以清流之明溪镇巡检司，去县遥远，民梗难治，为请于朝：割宁化之柳杨、下觉里，清流之归上、归下里，延平府沙县之沙阳里，将乐之兴善、中和里，置归化县。而邵武府泰宁之沂州一带村落，亦附于下觉里而并入归邑版图中。及成化八年，方始划拨完成。…民国二十九年，复奉命将县东之严前、吉口一带乡村划归新设之三元县管辖。此明邑沿革之大略情形也。”（台湾，成文出版社《中国方志丛书》华南地方·第235号，39-40页）。<br>据此，元邵武路境域，相当今福建邵武市和光泽、泰宁、建宁诸县境域和明溪县沂州一带村落。<br><br>5，《元史》卷62·地理五·福建道宣慰使司·邵武路：“宋置邵武军。元至元十三年，为邵武路。”（北京，中华书局，1974年，2册，1506页）。</body></html>",
+  "source uri" : ""
+}

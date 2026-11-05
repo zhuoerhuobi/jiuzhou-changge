@@ -1,0 +1,149 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_116044",
+  "sys_id" : "hvd_116044",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "延安府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "延安府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Yan'anfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "960",
+    "begin rule" : "3",
+    "end" : "1911",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.59181",
+    "longitude" : "109.46991",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1280",
+        "end_year" : "1911",
+        "child id" : "hvd_70369",
+        "name" : "保安县",
+        "transcribed" : "Baoan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_70365",
+        "name" : "安塞县",
+        "transcribed" : "Ansai Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_70368",
+        "name" : "安定县",
+        "transcribed" : "Anding Xian"
+      },
+      {
+        "begin_year" : "1736",
+        "end_year" : "1911",
+        "child id" : "hvd_70382",
+        "name" : "定边县",
+        "transcribed" : "Dingbian Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1724",
+        "child id" : "hvd_70232",
+        "name" : "宜君县",
+        "transcribed" : "Yi Jun Xian"
+      },
+      {
+        "begin_year" : "1562",
+        "end_year" : "1724",
+        "child id" : "hvd_70272",
+        "name" : "清涧县",
+        "transcribed" : "Qingjian Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1279",
+        "child id" : "hvd_70238",
+        "name" : "甘泉县",
+        "transcribed" : "Ganquan Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1911",
+        "child id" : "hvd_70367",
+        "name" : "甘泉县",
+        "transcribed" : "Ganquan Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1911",
+        "child id" : "hvd_70361",
+        "name" : "肤施县",
+        "transcribed" : "Fushi Xian"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1379",
+        "child id" : "hvd_70399",
+        "name" : "葭县",
+        "transcribed" : "Jia Xian"
+      },
+      {
+        "begin_year" : "1736",
+        "end_year" : "1911",
+        "child id" : "hvd_70383",
+        "name" : "靖边县",
+        "transcribed" : "Jingbian Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_116047",
+        "name" : "延州总管府",
+        "transcribed" : "Yan Zhouzongguanfu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

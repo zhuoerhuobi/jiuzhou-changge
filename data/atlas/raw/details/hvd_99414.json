@@ -1,0 +1,72 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99414",
+  "sys_id" : "hvd_99414",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "薑州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "姜州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jiang Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "618",
+    "begin rule" : "4",
+    "end" : "1278",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.59498",
+    "longitude" : "107.97314",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省凯里附近",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "姜州（618－1278年）（陆韧编写）
+    唐置羁縻，属黔州都督府①。治所在今贵州省凯里附近②。两宋属夔州路黔州所领诸羁縻州，宋末废③。
+
+①《旧唐书》卷40《地理志三?江南道?江南西道》记载：“黔州下都督府……天宝元年，改黔州为黔中郡，依旧都督施、夷、播、思、费、珍、溱、商九州。又领充、明、劳、羲、福、犍、邦、琰、清、庄、峨、蛮、牂、鼓、儒、琳、鸾、令、那、晖、郝、总、敦、侯、晃、柯、樊、稜、添、普宁、功、亮、茂龙、延、训、卿、双、整、悬、抚水、矩、思源、逸、殷、南平、勋、姜、袭等五十州。”（中华书局1975年校点本，第五册，1620页）。姜州设置时间不详，今以唐初（武德元年，618年）为设置时间。
+②姜州的地理位置，文献无确切记载。史为乐主编：《中国历史地名大辞典》说姜州“治所在今贵州省凯里”（中国社会科学出版社，2005年，1961页）。谭其骧主编：《中国历史地图集》第五册《唐时期?黔中道》（图59-60）姜州在今贵州省凯里点（地图出版社，1982年）。
+    ③《宋史》卷89《地理志五?夔州路》记载：“羁縻州四十九：……姜州、……南渡后，羁縻州五十六。”（中华书局1977年校点本，第七册，2226-2227页）。据此，晃州为两宋属夔州路黔州所领诸羁縻州。宋以后无姜州记载，当废。",
+  "source uri" : ""
+}

@@ -1,0 +1,382 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115385",
+  "sys_id" : "hvd_115385",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "淮陽郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "淮阳郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huaiyang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-201",
+    "begin rule" : "3",
+    "end" : "758",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.50412",
+    "longitude" : "119.10261",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82007",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82007",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82007",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82007",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "10",
+        "end_year" : "13",
+        "child id" : "hvd_82007",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_44340",
+        "name" : "圉县",
+        "transcribed" : "Yu Xian"
+      },
+      {
+        "begin_year" : "-168",
+        "end_year" : "-156",
+        "child id" : "hvd_44340",
+        "name" : "圉县",
+        "transcribed" : "Yu Xian"
+      },
+      {
+        "begin_year" : "9",
+        "end_year" : "13",
+        "child id" : "hvd_44340",
+        "name" : "圉县",
+        "transcribed" : "Yu Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82099",
+        "name" : "宁平县",
+        "transcribed" : "Ningping Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82099",
+        "name" : "宁平县",
+        "transcribed" : "Ningping Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82099",
+        "name" : "宁平县",
+        "transcribed" : "Ningping Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82099",
+        "name" : "宁平县",
+        "transcribed" : "Ningping Xian"
+      },
+      {
+        "begin_year" : "10",
+        "end_year" : "13",
+        "child id" : "hvd_82099",
+        "name" : "宁平县",
+        "transcribed" : "Ningping Xian"
+      },
+      {
+        "begin_year" : "756",
+        "end_year" : "758",
+        "child id" : "hvd_82005",
+        "name" : "宛丘县",
+        "transcribed" : "Wanqiu Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82058",
+        "name" : "扶沟县",
+        "transcribed" : "Fugou Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82058",
+        "name" : "扶沟县",
+        "transcribed" : "Fugou Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82058",
+        "name" : "扶沟县",
+        "transcribed" : "Fugou Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82058",
+        "name" : "扶沟县",
+        "transcribed" : "Fugou Xian"
+      },
+      {
+        "begin_year" : "10",
+        "end_year" : "13",
+        "child id" : "hvd_82058",
+        "name" : "扶沟县",
+        "transcribed" : "Fugou Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82008",
+        "name" : "新平县",
+        "transcribed" : "Xinping Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82008",
+        "name" : "新平县",
+        "transcribed" : "Xinping Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82008",
+        "name" : "新平县",
+        "transcribed" : "Xinping Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82008",
+        "name" : "新平县",
+        "transcribed" : "Xinping Xian"
+      },
+      {
+        "begin_year" : "10",
+        "end_year" : "13",
+        "child id" : "hvd_82008",
+        "name" : "新平县",
+        "transcribed" : "Xinping Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82167",
+        "name" : "柘县",
+        "transcribed" : "Zhe Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82167",
+        "name" : "柘县",
+        "transcribed" : "Zhe Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82167",
+        "name" : "柘县",
+        "transcribed" : "Zhe Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82167",
+        "name" : "柘县",
+        "transcribed" : "Zhe Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82089",
+        "name" : "苦县",
+        "transcribed" : "Ku Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82089",
+        "name" : "苦县",
+        "transcribed" : "Ku Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82089",
+        "name" : "苦县",
+        "transcribed" : "Ku Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82089",
+        "name" : "苦县",
+        "transcribed" : "Ku Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82028",
+        "name" : "长平县",
+        "transcribed" : "Changping Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82028",
+        "name" : "长平县",
+        "transcribed" : "Changping Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82028",
+        "name" : "长平县",
+        "transcribed" : "Changping Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82028",
+        "name" : "长平县",
+        "transcribed" : "Changping Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82053",
+        "name" : "阳夏县",
+        "transcribed" : "Yangjia Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82053",
+        "name" : "阳夏县",
+        "transcribed" : "Yangjia Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82053",
+        "name" : "阳夏县",
+        "transcribed" : "Yangjia Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82053",
+        "name" : "阳夏县",
+        "transcribed" : "Yangjia Xian"
+      },
+      {
+        "begin_year" : "556",
+        "end_year" : "582",
+        "child id" : "hvd_82054",
+        "name" : "阳夏县",
+        "transcribed" : "Yangjia Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "-197",
+        "child id" : "hvd_82001",
+        "name" : "陈县",
+        "transcribed" : "Chen Xian"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_82001",
+        "name" : "陈县",
+        "transcribed" : "Chen Xian"
+      },
+      {
+        "begin_year" : "-180",
+        "end_year" : "-177",
+        "child id" : "hvd_82001",
+        "name" : "陈县",
+        "transcribed" : "Chen Xian"
+      },
+      {
+        "begin_year" : "-169",
+        "end_year" : "-156",
+        "child id" : "hvd_82001",
+        "name" : "陈县",
+        "transcribed" : "Chen Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

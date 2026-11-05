@@ -1,0 +1,102 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115595",
+  "sys_id" : "hvd_115595",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "欒州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "栾州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Luan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "618",
+    "begin rule" : "3",
+    "end" : "1072",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.88578",
+    "longitude" : "114.65270",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "621",
+        "end_year" : "741",
+        "child id" : "hvd_44989",
+        "name" : "元氏县",
+        "transcribed" : "Yuanshi Xian"
+      },
+      {
+        "begin_year" : "618",
+        "end_year" : "620",
+        "child id" : "hvd_44962",
+        "name" : "廮陶县",
+        "transcribed" : "Yingtao Xian"
+      },
+      {
+        "begin_year" : "618",
+        "end_year" : "620",
+        "child id" : "hvd_44980",
+        "name" : "栾城县",
+        "transcribed" : "Luancheng Xian"
+      },
+      {
+        "begin_year" : "621",
+        "end_year" : "741",
+        "child id" : "hvd_44991",
+        "name" : "赞皇县",
+        "transcribed" : "Zanhuang Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1072",
+        "child id" : "hvd_44991",
+        "name" : "赞皇县",
+        "transcribed" : "Zanhuang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

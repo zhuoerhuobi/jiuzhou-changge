@@ -1,0 +1,109 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115338",
+  "sys_id" : "hvd_115338",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河西郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河西郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hexi Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-190",
+    "begin rule" : "3",
+    "end" : "757",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.77930",
+    "longitude" : "110.11311",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "484",
+        "end_year" : "577",
+        "child id" : "hvd_95149",
+        "name" : "介休县",
+        "transcribed" : "Jiexiu Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_95148",
+        "name" : "介休县",
+        "transcribed" : "Jiexiu Xian"
+      },
+      {
+        "begin_year" : "-190",
+        "end_year" : "199",
+        "child id" : "hvd_70434",
+        "name" : "圜阳县",
+        "transcribed" : "Huanyang Xian"
+      },
+      {
+        "begin_year" : "-190",
+        "end_year" : "13",
+        "child id" : "hvd_70433",
+        "name" : "圜阴县",
+        "transcribed" : "Huanyin Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "199",
+        "child id" : "hvd_70414",
+        "name" : "圜阴县",
+        "transcribed" : "Huanyin Xian"
+      },
+      {
+        "begin_year" : "-190",
+        "end_year" : "29",
+        "child id" : "hvd_70435",
+        "name" : "鸿门县",
+        "transcribed" : "Hongmen Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

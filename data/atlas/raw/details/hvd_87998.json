@@ -1,0 +1,122 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87998",
+  "sys_id" : "hvd_87998",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河間府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河间府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hejian Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1377",
+    "begin rule" : "4",
+    "end" : "1724",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.43570",
+    "longitude" : "116.08553",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北河间县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1644",
+        "end year" : "1724",
+        "parent id" : "hvd_116192",
+        "name" : "直隶",
+        "transcribed" : "Zhili"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1380",
+        "end_year" : "1724",
+        "child id" : "hvd_44874",
+        "name" : "交河县",
+        "transcribed" : "Jiaohe Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1658",
+        "child id" : "hvd_44920",
+        "name" : "兴济县",
+        "transcribed" : "Xingji Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1376",
+        "child id" : "hvd_44918",
+        "name" : "青县",
+        "transcribed" : "Qing Xian"
+      },
+      {
+        "begin_year" : "1377",
+        "end_year" : "1724",
+        "child id" : "hvd_44918",
+        "name" : "青县",
+        "transcribed" : "Qing Xian"
+      },
+      {
+        "begin_year" : "1377",
+        "end_year" : "1724",
+        "child id" : "hvd_44923",
+        "name" : "静海县",
+        "transcribed" : "Jinghai Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87997",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "河间府（1377-1724年）
+明洪武十年（1377年）五月，静海县复属河间府，⑴辖境扩大。洪武后，领州2县16：河间、献县、阜城、肃宁、任丘、交河、青县、兴济、静海、宁津等10县和景州（领吴桥、东光、故城3县）、沧州（领南皮、盐山、庆云3县）。⑵清顺治十六年（1659年）裁兴济县。康熙年间领州2、县15：河间、献、阜城、肃宁、任丘、交河、青、静海、宁津等9县和景州（领吴桥、东光、故城3县）、沧州（领南皮、盐山、庆云3县）。⑶雍正三年三月乙巳（1725年4月19日）裁天津卫置天津州，⑷来属，辖境扩大。同年九月甲子（11月4日）升天津州为直隶州，以青、静海三县往属，⑸辖境缩小。
+
+⑴《明史》卷40《地理一》：“八年四月改属北平府。十年五月来属。”（北京，中华书局，第4册，第892页）
+⑵李贤等撰《大明一统志》卷二《河间府》；三秦出版社，1990年影印本，38-39页。
+《明史》卷40《地理一》；北京，中华书局，第4册，891-892页。
+⑶康熙《清会典》卷十八《州县一》。
+⑷《世宗实录》卷30雍正三年三月乙巳：“改天津卫为州，设立知州一员，改卫经历为吏目，教授为学正。……从直隶总督李维钧请也。”（中华书局，《清实录》，第7册，第450页）
+⑸《世宗实录》卷36雍正三年9月甲子：“升直隶河间府所属天津州为直隶州，管辖武清、青县、静海三县。从长芦盐政御史莽鹄立请也。”（中华书局，《清实录》，第7册，第545页）",
+  "source uri" : ""
+}

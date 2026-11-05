@@ -1,0 +1,88 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80206",
+  "sys_id" : "hvd_80206",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "靖州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "靖州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jing Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "618",
+    "begin rule" : "4",
+    "end" : "764",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.54767",
+    "longitude" : "103.75361",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省昭通市靖安乡人民政府驻地洪家营",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "618",
+        "end_year" : "764",
+        "child id" : "hvd_45470",
+        "name" : "分协县",
+        "transcribed" : "Fenxie Xian"
+      },
+      {
+        "begin_year" : "618",
+        "end_year" : "764",
+        "child id" : "hvd_45469",
+        "name" : "靖川县",
+        "transcribed" : "Jingchuan Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "靖州（618——764年）治所（陈庆江编写）
+
+唐武德元年（618年）分协州置（1），治靖川县，领靖川、分协二县（2）。永泰元年（765年）废（3）。
+
+
+    （1）	唐置靖州，但《旧唐书?地理志》缺载。《新唐书》卷43《地理七下》载：“靖州：析协州置。县二：靖川，分协”。（版本）。《资治通鉴》卷216《唐纪三十二?玄宗下之上》：天宝十年（751年）四月，鲜于仲通征南诏，“将兵八万分二道出戎、巂州，至曲州、靖州”。胡三省注谓：“靖州，隋属协州，古夜郎地，武德初分协州置靖州”。（版本）。依此可知，唐初置靖州，至天宝后期仍存。置州具体时间，史无明载。但协州重置于武德元年（618年），分协州置靖州当在此时。
+    （2）	《新唐书》卷43《地理七下》靖州：“县二：靖川，分协”。（版本）。按《新唐书?地理志》体例，首县为附郭县。
+    （3）	唐在今云南设置之政区，后皆为南诏所并，但时间先后不一。开元年间，南诏政权建立，然初时只据有今滇西之地，以后辖境才逐步拓展。《资治通鉴》卷216《唐纪三十二?玄宗下之上》：天宝十年（752年）四月，鲜于仲通征南诏，“将兵八万分二道出戎、巂州，至曲州、靖州”。（版本）。据此，靖州至天宝后期仍存。又，《南诏德化碑》说：南诏赞普钟十二年（唐广德元年，公元763年）冬，南诏王“次昆川，审形势。言山河可以作藩屏，川陆可以养人民。十四年（唐永泰元年，公元765年）春，命长男凤迦异于昆川置拓东城，居二诏，佐镇抚。于是威慑步头，恩收曲、靖，颁告所及，翕然俯从”。（见《云南史料丛刊》，1998年5月第一版，第二卷，第380～381页）。昆川即今滇池坝子，拓东城为今昆明城的前身。由碑文可知，南诏建拓东城和“收曲、靖”乃为差相前后之事，很可能在同一年，姑定“收曲、靖”时间为永泰元年（765年）。南诏攻取唐所立政区之地后，原政区系统皆不存，靖州亦当如此。",
+  "source uri" : ""
+}

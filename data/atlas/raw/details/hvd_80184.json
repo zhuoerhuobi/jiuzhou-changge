@@ -1,0 +1,75 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80184",
+  "sys_id" : "hvd_80184",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "劍川州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "剑川州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jianchuan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1390",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.53096",
+    "longitude" : "99.89874",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省剑川县城金华镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "剑川州（1390－1912年）（陆韧编写）
+
+洪武二十三年（1390年）迁治于今云南省剑川县城金华镇①。仍属鹤庆军民府②。1659年地入清③，清初因之。乾隆三十五年（1770年）改属丽江府④。1912年4月废州改县⑤。
+
+    ①明人卫炳《剑川州治记》：“（洪武）二十三年，州判赵谚良迁治于柳龙充。”（天启《滇志》卷20 《艺文志》第十一之三，古永继校注，第673页）。嘉庆《清一统志》卷485《云南统部·丽江府·城池》记：“剑川州城，周三里，门四，池深五尺。明洪武中筑，崇祯中甃以砖，本朝康熙中修，雍正七年、乾隆十九年累修。”学校条说：“剑川州学，在州治南，洪武二十三年建。……金华书院，在剑川州西门外金华山，明隆庆间建。”（《四部丛刊续编》，商务印书馆，1934年，43册）。今剑川县城金华镇仍存明隆庆年间建州学建筑明伦堂，檐下有“剑川州历代科举题名”。（国家文物局主编：《中国文物地图集·云南分册》，云南科技出版社，2001年，241页）。
+    ②《明史》卷46《地理七》：“鹤庆军民府，……领州二。剑川州，元剑川县。洪武十五年三月因之。十七年正月升为州。”（中华书局1974年郑天挺等校点本，第四册，1185页）。
+    ③《清史稿》卷5《世祖本纪二》：“（顺治）十六年春正月庚子，多尼克云南，以捷闻。”（中华书局1977年标点本，第二册，154页）。故剑川地于顺治十六年（1659年）始归清朝。
+    ④嘉庆《清一统志》卷485《云南统部·丽江府·建置沿革》记载：“剑川州，……明洪武十七年升为州，属鹤庆府。本朝初因之。乾隆三十五年，属丽江府。”（《四部丛刊续编》，商务印书馆，1934年，43册）。
+    ⑤内政部编：《中华民国行政区域简表》：“剑川县，旧剑川州。民国二年四月改县。”（上海，商务印书馆，1947年，97页）。",
+  "source uri" : ""
+}

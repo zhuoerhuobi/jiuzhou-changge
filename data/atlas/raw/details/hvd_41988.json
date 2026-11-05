@@ -1,0 +1,79 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_41988",
+  "sys_id" : "hvd_41988",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "道州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "道州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dao Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1376",
+    "begin rule" : "0",
+    "end" : "1911",
+    "end rule" : "0"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.53136",
+    "longitude" : "111.59088",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南道县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1376",
+        "end year" : "1911",
+        "parent id" : "hvd_32772",
+        "name" : "永州府",
+        "transcribed" : "Yongzhou Fu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_41999",
+        "name" : "营道县",
+        "transcribed" : "Yingdao Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>道州（1376-1911年）治所（傅林祥编写）<br><br>明洪武九年四月甲午（1376.4.29）降道州府置，⑴原道州府附郭县营道县并入。治所即今湖南道县。领宁远、江华、永明3县，崇祯十二年（1639）增领新田县。⑵属永州府。清康熙后无属领，至清末未变。⑶<br><br>⑴《明太祖实录》卷105：洪武九年四月甲午，“改道州府为道州，隶永州府。革所属营道县。”（台湾中研院历语所校印本，第3册，第1757页）<br>⑵《明史》卷44《地理五》道州领宁远、江华、永明、新田4县；中华书局1974年点校本，4册，第1091页。<br>⑶《职官录》（清宣统三年冬季）湖南省；台湾文海出版社有限公司《近代中国史料丛刊》影印本，第1148页。</body></html>",
+  "source uri" : ""
+}

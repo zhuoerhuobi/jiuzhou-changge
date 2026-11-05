@@ -1,0 +1,261 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_30326",
+  "sys_id" : "hvd_30326",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣東省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广东省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guangdong Shen",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1645",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.13462",
+    "longitude" : "113.25607",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广东广州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1811",
+        "end_year" : "1911",
+        "child id" : "hvd_33045",
+        "name" : "佛岗厅",
+        "transcribed" : "Fogang Ting"
+      },
+      {
+        "begin_year" : "1806",
+        "end_year" : "1810",
+        "child id" : "hvd_33042",
+        "name" : "南雄州",
+        "transcribed" : "Nanxiong Zhou"
+      },
+      {
+        "begin_year" : "1812",
+        "end_year" : "1911",
+        "child id" : "hvd_33044",
+        "name" : "南雄州",
+        "transcribed" : "Nanxiong Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1805",
+        "child id" : "hvd_33041",
+        "name" : "南雄府",
+        "transcribed" : "Nanxiong Fu"
+      },
+      {
+        "begin_year" : "1811",
+        "end_year" : "1811",
+        "child id" : "hvd_33043",
+        "name" : "南雄府",
+        "transcribed" : "Nanxiong Fu"
+      },
+      {
+        "begin_year" : "1733",
+        "end_year" : "1805",
+        "child id" : "hvd_33060",
+        "name" : "嘉应州",
+        "transcribed" : "Jiaying Zhou"
+      },
+      {
+        "begin_year" : "1811",
+        "end_year" : "1911",
+        "child id" : "hvd_33062",
+        "name" : "嘉应州",
+        "transcribed" : "Jiaying Zhou"
+      },
+      {
+        "begin_year" : "1806",
+        "end_year" : "1810",
+        "child id" : "hvd_33061",
+        "name" : "嘉应府",
+        "transcribed" : "Jiaying Fu"
+      },
+      {
+        "begin_year" : "1905",
+        "end_year" : "1911",
+        "child id" : "hvd_33071",
+        "name" : "崖州",
+        "transcribed" : "Ya Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33047",
+        "name" : "广州府",
+        "transcribed" : "Guangzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33011",
+        "name" : "廉州府",
+        "transcribed" : "Lianzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33051",
+        "name" : "惠州府",
+        "transcribed" : "Huizhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33057",
+        "name" : "潮州府",
+        "transcribed" : "Chaozhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33070",
+        "name" : "琼州府",
+        "transcribed" : "Qiongzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33058",
+        "name" : "罗定州",
+        "transcribed" : "Luoding Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33025",
+        "name" : "肇庆府",
+        "transcribed" : "Zhaoqing Fu"
+      },
+      {
+        "begin_year" : "1869",
+        "end_year" : "1911",
+        "child id" : "hvd_33059",
+        "name" : "赤溪厅",
+        "transcribed" : "Chixi Ting"
+      },
+      {
+        "begin_year" : "1816",
+        "end_year" : "1911",
+        "child id" : "hvd_33033",
+        "name" : "连山厅",
+        "transcribed" : "Lianshan Ting"
+      },
+      {
+        "begin_year" : "1727",
+        "end_year" : "1911",
+        "child id" : "hvd_33032",
+        "name" : "连州",
+        "transcribed" : "Lian Zhou"
+      },
+      {
+        "begin_year" : "1889",
+        "end_year" : "1911",
+        "child id" : "hvd_33015",
+        "name" : "钦州",
+        "transcribed" : "Qin Zhou"
+      },
+      {
+        "begin_year" : "1870",
+        "end_year" : "1905",
+        "child id" : "hvd_33027",
+        "name" : "阳江厅",
+        "transcribed" : "Yangjiang Ting"
+      },
+      {
+        "begin_year" : "1867",
+        "end_year" : "1869",
+        "child id" : "hvd_33026",
+        "name" : "阳江州",
+        "transcribed" : "Yangjiang Zhou"
+      },
+      {
+        "begin_year" : "1906",
+        "end_year" : "1911",
+        "child id" : "hvd_33028",
+        "name" : "阳江州",
+        "transcribed" : "Yangjiang Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33019",
+        "name" : "雷州府",
+        "transcribed" : "Leizhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33039",
+        "name" : "韶州府",
+        "transcribed" : "Shaozhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_33004",
+        "name" : "高州府",
+        "transcribed" : "Gaozhou Fu"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_30165",
+        "name" : "广东布政使司",
+        "transcribed" : "Guangdong Buzh"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>广东省（1645年—1911年）治所和界线<br><br>明嘉靖四十二年（1563年），江西赣州府平远县还属潮州府置。治广州府（今广东广州市）。（1）领有广州、肇庆、韶州、南雄、惠州、潮州、高州、雷州、琼州、廉州等府。万历五年（1577年）又增领罗定直隶州。清顺治二年（1645年）平定江南，统一改称省。清雍正五年（1727年）增领连州直隶州（2）清雍正十年（1732年）福建漳州府诏安县所属云、青二澳来置南澳厅来属潮州府（，南澳厅为海防厅，不另画出）。（3）宣统元年（1909年）析肇庆府开建县部分地往属广西平乐府（不另画出）。（4）1911年废府，广东省领县。<br><br>注：<br>（1）《明史》卷45《地理志六》广东：洪武二年置广东等处行中书省，“九年（1376年）六月，改行中书省为承宣布政使司，”简称广东，治广州府（今广东广州市）。又卷45《地理志六?潮州府》平远县：“嘉靖四十一年（1562年）五月以程乡县豪居都之林子营置，析福建之武平、上杭，江西之安远，惠州府之兴宁四县地益之，属江西赣州府。四十二年（1563年）正月还三县割地，止以兴宁程乡地置县，来属。”（北京，中华书局，1974年，4册，1142页）<br>（2）《明史》卷45《地理志六》广东领广州、肇庆、韶州、南雄、惠州、潮州、高州、雷州、琼州、廉州、等府及罗定直隶州。（北京，中，1974年，4册，1133—1147页）清《嘉庆一统志》卷440《广东统部?建置沿革》：明改置广东等处承宣布政使司，统十府一州。本朝因之为广东省。雍正五年（1727年）升连州为直隶州。《四部丛刊续编》，商务印书馆，1934年，163册，4页）<br>（3）《清史稿》卷72《地理志十九?潮州府》南澳厅：“本南澳镇地。分四澳，云、青二澳隶闽之诏安，隆、深二澳隶粤之饶平。雍正十年（1732年）置海防同知，为南澳厅治，隆、深来属。”（北京，中华书局，1977年，9册，2283页）<br>（4）牛平汉《清代政区沿革综表》广东省肇庆府：析肇庆府开建县部分地往属广西平乐府。（档?《宣统元年十二月十八日朱批民政部会奏折》）（北京，中国地图出版社。1990年，266页）</body></html>",
+  "source uri" : ""
+}

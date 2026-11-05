@@ -1,0 +1,90 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87948",
+  "sys_id" : "hvd_87948",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "恩州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "恩州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "En Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1048",
+    "begin rule" : "4",
+    "end" : "1122",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.07303",
+    "longitude" : "115.62411",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北清河县驻地西城关乡",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1048",
+        "end year" : "1072",
+        "parent id" : "hvd_111909",
+        "name" : "河北东路",
+        "transcribed" : "Hebeidong Lu"
+      },
+      {
+        "begin year" : "1073",
+        "end year" : "1122",
+        "parent id" : "hvd_111909",
+        "name" : "河北东路",
+        "transcribed" : "Hebeidong Lu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_34001",
+        "name" : "恩州",
+        "transcribed" : "En Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "恩州（1048-1122）
+北宋庆历八年（1048年）以贝州改名。治清河县（今河北清河县驻地西城关乡）。至和元年1054年）省漳南县为镇入历亭县，熙宁四年（1071年）省清阳县入清河县。辖清河、武城、历亭三县。⑴金移治历亭县。⑵
+
+⑴《元丰九域志》卷2《河北路》，中华书局，第72页。
+⑵按：《金史?地理下》（第2册，第628页）只云金代恩州治历亭县，未言何时迁。因金兵于天辅六年克大名府，暂作天会元年（1123年）迁治，待详考。",
+  "source uri" : ""
+}

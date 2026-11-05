@@ -1,0 +1,184 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115141",
+  "sys_id" : "hvd_115141",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "代郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "代郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dai Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "14",
+    "begin rule" : "3",
+    "end" : "606",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.89156",
+    "longitude" : "114.67670",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "40",
+        "end_year" : "220",
+        "child id" : "hvd_87432",
+        "name" : "东安阳县",
+        "transcribed" : "Donganyang Xia"
+      },
+      {
+        "begin_year" : "40",
+        "end_year" : "219",
+        "child id" : "hvd_87421",
+        "name" : "代县",
+        "transcribed" : "Dai Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "264",
+        "child id" : "hvd_87421",
+        "name" : "代县",
+        "transcribed" : "Dai Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "317",
+        "child id" : "hvd_87421",
+        "name" : "代县",
+        "transcribed" : "Dai Xian"
+      },
+      {
+        "begin_year" : "97",
+        "end_year" : "264",
+        "child id" : "hvd_95010",
+        "name" : "北平邑县",
+        "transcribed" : "Beipingyi Xian"
+      },
+      {
+        "begin_year" : "386",
+        "end_year" : "534",
+        "child id" : "hvd_95554",
+        "name" : "善无县",
+        "transcribed" : "Shanwu Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "317",
+        "child id" : "hvd_87428",
+        "name" : "广昌县",
+        "transcribed" : "Guangchang Xia"
+      },
+      {
+        "begin_year" : "40",
+        "end_year" : "219",
+        "child id" : "hvd_87425",
+        "name" : "当城县",
+        "transcribed" : "Dangcheng Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "264",
+        "child id" : "hvd_87425",
+        "name" : "当城县",
+        "transcribed" : "Dangcheng Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "317",
+        "child id" : "hvd_87425",
+        "name" : "当城县",
+        "transcribed" : "Dangcheng Xian"
+      },
+      {
+        "begin_year" : "40",
+        "end_year" : "220",
+        "child id" : "hvd_87424",
+        "name" : "桑干县",
+        "transcribed" : "Sanggan Xian"
+      },
+      {
+        "begin_year" : "495",
+        "end_year" : "535",
+        "child id" : "hvd_95562",
+        "name" : "武周县",
+        "transcribed" : "Wuzhou Xian"
+      },
+      {
+        "begin_year" : "606",
+        "end_year" : "606",
+        "child id" : "hvd_95528",
+        "name" : "鄯阳县",
+        "transcribed" : "Shanyang Xian"
+      },
+      {
+        "begin_year" : "40",
+        "end_year" : "220",
+        "child id" : "hvd_87433",
+        "name" : "马城县",
+        "transcribed" : "Macheng Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "532",
+        "child id" : "hvd_95076",
+        "name" : "高柳县",
+        "transcribed" : "Gaoliu Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_95105",
+        "name" : "鲁盾县",
+        "transcribed" : "Ludun Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87415",
+        "name" : "代郡",
+        "transcribed" : "Dai Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

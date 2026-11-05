@@ -1,0 +1,155 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_70862",
+  "sys_id" : "hvd_70862",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "邠州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "邠州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bin Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1115",
+    "begin rule" : "4",
+    "end" : "1724",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.03966",
+    "longitude" : "108.07799",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今陕西彬县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1115",
+        "end year" : "1724",
+        "parent id" : "hvd_115732",
+        "name" : "庆原路",
+        "transcribed" : "Qingyuanlu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1115",
+        "end_year" : "1269",
+        "child id" : "hvd_70212",
+        "name" : "三水县",
+        "transcribed" : "Sanshui Xian"
+      },
+      {
+        "begin_year" : "1477",
+        "end_year" : "1724",
+        "child id" : "hvd_70213",
+        "name" : "三水县",
+        "transcribed" : "Sanshui Xian"
+      },
+      {
+        "begin_year" : "1115",
+        "end_year" : "1234",
+        "child id" : "hvd_70220",
+        "name" : "宜禄县",
+        "transcribed" : "Yilu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1114",
+        "child id" : "hvd_70206",
+        "name" : "新平县",
+        "transcribed" : "Xinping Xian"
+      },
+      {
+        "begin_year" : "759",
+        "end_year" : "1382",
+        "child id" : "hvd_70206",
+        "name" : "新平县",
+        "transcribed" : "Xinping Xian"
+      },
+      {
+        "begin_year" : "1115",
+        "end_year" : "1382",
+        "child id" : "hvd_70206",
+        "name" : "新平县",
+        "transcribed" : "Xinping Xian"
+      },
+      {
+        "begin_year" : "1072",
+        "end_year" : "1114",
+        "child id" : "hvd_70258",
+        "name" : "永寿县",
+        "transcribed" : "Yongshou Xian"
+      },
+      {
+        "begin_year" : "1115",
+        "end_year" : "1117",
+        "child id" : "hvd_70258",
+        "name" : "永寿县",
+        "transcribed" : "Yongshou Xian"
+      },
+      {
+        "begin_year" : "1140",
+        "end_year" : "1267",
+        "child id" : "hvd_70258",
+        "name" : "永寿县",
+        "transcribed" : "Yongshou Xian"
+      },
+      {
+        "begin_year" : "1115",
+        "end_year" : "1724",
+        "child id" : "hvd_70214",
+        "name" : "淳化县",
+        "transcribed" : "Chunhua Xian"
+      },
+      {
+        "begin_year" : "1583",
+        "end_year" : "1724",
+        "child id" : "hvd_70215",
+        "name" : "长武县",
+        "transcribed" : "Changwu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "邠州（1115—1724）
+金代邠州领五县：新平、淳化、宜禄、永寿、三水。（1）
+
+注：
+（1）、《金史》卷26志7地理下： “邠州，中。宋新平郡静难军节度使，国初因之。户四万七千二百九十一。县五、镇三、寨一：新平倚。有泾水、潘水。淳化有仲山、车箱坂。宜禄有泾水、汭水。镇一亭口。永寿宋隶醴州。有高泉山。镇一永寿。旧有邵寨镇，后割隶泾州。寨一常宁。三水有石门山、泾水、罗川水。镇一 清泉。”（中华书局，1975年，第651-652页）",
+  "source uri" : ""
+}

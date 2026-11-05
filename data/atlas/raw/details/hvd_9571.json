@@ -1,0 +1,424 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_9571",
+  "sys_id" : "hvd_9571",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "大定府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "大定府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dading Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1820",
+    "begin rule" : "9",
+    "end" : "1820",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.14703",
+    "longitude" : "105.60608",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "贵州大方县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1820",
+        "end year" : "1820",
+        "parent id" : "hvd_25002",
+        "name" : "贵州",
+        "transcribed" : "Guizhou"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17577",
+        "name" : "七星关",
+        "transcribed" : "Qixingguan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17677",
+        "name" : "三塘",
+        "transcribed" : "Santang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17680",
+        "name" : "二塘铺",
+        "transcribed" : "Ertangpu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17671",
+        "name" : "亥仲",
+        "transcribed" : "Haizhong"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17678",
+        "name" : "六归河铺",
+        "transcribed" : "Liuguihepu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17682",
+        "name" : "务卜塘",
+        "transcribed" : "Wubotang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17674",
+        "name" : "四铺",
+        "transcribed" : "Sipu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17578",
+        "name" : "天生桥",
+        "transcribed" : "Tianshengqiao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17676",
+        "name" : "妈姑",
+        "transcribed" : "Magu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_482",
+        "name" : "威宁州",
+        "transcribed" : "Weining Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17590",
+        "name" : "孙家铺",
+        "transcribed" : "Sunjiapu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17589",
+        "name" : "层台驿",
+        "transcribed" : "Cengtaiyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_484",
+        "name" : "平远州",
+        "transcribed" : "Pingyuan Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17582",
+        "name" : "归化驿",
+        "transcribed" : "Guihuayi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17670",
+        "name" : "归集鼠场",
+        "transcribed" : "Guijishuchang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17675",
+        "name" : "得胜坡",
+        "transcribed" : "Deshengpo"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17588",
+        "name" : "撒喇铺",
+        "transcribed" : "Salapu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17591",
+        "name" : "梨树坪铺",
+        "transcribed" : "Lishupingpu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17692",
+        "name" : "比得鼠场",
+        "transcribed" : "Bideshuchang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_466",
+        "name" : "毕节县",
+        "transcribed" : "Bijie Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_483",
+        "name" : "水城厅",
+        "transcribed" : "Shuicheng Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17579",
+        "name" : "水漕铺",
+        "transcribed" : "Shuicaopu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17683",
+        "name" : "沙窝寨",
+        "transcribed" : "Shawozhai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17586",
+        "name" : "清水铺",
+        "transcribed" : "Qingshuipu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17702",
+        "name" : "滥泥沟铺",
+        "transcribed" : "Lannigoupu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17691",
+        "name" : "熊家场铺",
+        "transcribed" : "Xiongjiachangpu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17689",
+        "name" : "猪场铺",
+        "transcribed" : "Zhuchangpu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17694",
+        "name" : "白泥塘",
+        "transcribed" : "Bainitang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17593",
+        "name" : "石关哨",
+        "transcribed" : "Shiguanshao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17580",
+        "name" : "稻田坝",
+        "transcribed" : "Daotianba"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17595",
+        "name" : "羊场",
+        "transcribed" : "Yangchang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17597",
+        "name" : "羿子关",
+        "transcribed" : "Yiziguan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17685",
+        "name" : "茶店场",
+        "transcribed" : "Chadianchang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17596",
+        "name" : "西溪铺",
+        "transcribed" : "Xixipu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17592",
+        "name" : "观音铺",
+        "transcribed" : "Guanyinpu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17616",
+        "name" : "谷里驿",
+        "transcribed" : "Guliyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17697",
+        "name" : "赵家猪场",
+        "transcribed" : "Zhaojiazhuchang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17583",
+        "name" : "长冲哨",
+        "transcribed" : "Changchongshao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17584",
+        "name" : "长春铺",
+        "transcribed" : "Changchunpu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17587",
+        "name" : "阁鸦驿",
+        "transcribed" : "Geyayi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17681",
+        "name" : "阿戛牛场",
+        "transcribed" : "Ajianiuchang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17672",
+        "name" : "阿札坉",
+        "transcribed" : "Azhatun"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17673",
+        "name" : "陈家沟",
+        "transcribed" : "Chenjiagou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17585",
+        "name" : "高山铺",
+        "transcribed" : "Gaoshanpu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17716",
+        "name" : "鸭池河铺",
+        "transcribed" : "Yachihepu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17856",
+        "name" : "黑石",
+        "transcribed" : "Heishi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17581",
+        "name" : "黑章铺",
+        "transcribed" : "Heizhangpu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_470",
+        "name" : "黔西州",
+        "transcribed" : "Qianxi Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17711",
+        "name" : "龙场",
+        "transcribed" : "Longchang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_17594",
+        "name" : "龙场营",
+        "transcribed" : "Longchangying"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,109 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115576",
+  "sys_id" : "hvd_115576",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "柳州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "柳州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Liu Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "621",
+    "begin rule" : "3",
+    "end" : "1278",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.30999",
+    "longitude" : "109.40440",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1006",
+        "end_year" : "1264",
+        "child id" : "hvd_43803",
+        "name" : "柳城县",
+        "transcribed" : "Liucheng Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1130",
+        "child id" : "hvd_43790",
+        "name" : "洛容县",
+        "transcribed" : "Luorong Xian"
+      },
+      {
+        "begin_year" : "1131",
+        "end_year" : "1278",
+        "child id" : "hvd_43791",
+        "name" : "洛容县",
+        "transcribed" : "Luorong Xian"
+      },
+      {
+        "begin_year" : "621",
+        "end_year" : "623",
+        "child id" : "hvd_43835",
+        "name" : "阳德县",
+        "transcribed" : "Yangde Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1278",
+        "child id" : "hvd_43785",
+        "name" : "马平县",
+        "transcribed" : "Maping Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1005",
+        "child id" : "hvd_43802",
+        "name" : "龙城县",
+        "transcribed" : "Longcheng Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

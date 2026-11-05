@@ -1,0 +1,217 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87780",
+  "sys_id" : "hvd_87780",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "大名府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "大名府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Daming Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1725",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.27553",
+    "longitude" : "115.14652",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北大名县驻地大名镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1725",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1620",
+        "end_year" : "1724",
+        "child id" : "hvd_44815",
+        "name" : "东明县",
+        "transcribed" : "Dongming Xian"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_44815",
+        "name" : "东明县",
+        "transcribed" : "Dongming Xian"
+      },
+      {
+        "begin_year" : "1402",
+        "end_year" : "1724",
+        "child id" : "hvd_44799",
+        "name" : "元城县",
+        "transcribed" : "Yuancheng Xian"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_44799",
+        "name" : "元城县",
+        "transcribed" : "Yuancheng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1724",
+        "child id" : "hvd_87808",
+        "name" : "南乐县",
+        "transcribed" : "Nanle Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1911",
+        "child id" : "hvd_87808",
+        "name" : "南乐县",
+        "transcribed" : "Nanle Xian"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_87808",
+        "name" : "南乐县",
+        "transcribed" : "Nanle Xian"
+      },
+      {
+        "begin_year" : "1758",
+        "end_year" : "1911",
+        "child id" : "hvd_44809",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1724",
+        "child id" : "hvd_87833",
+        "name" : "开州",
+        "transcribed" : "Kai Zhou"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1911",
+        "child id" : "hvd_87833",
+        "name" : "开州",
+        "transcribed" : "Kai Zhou"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_87833",
+        "name" : "开州",
+        "transcribed" : "Kai Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1724",
+        "child id" : "hvd_44811",
+        "name" : "清丰县",
+        "transcribed" : "Qingfeng Xian"
+      },
+      {
+        "begin_year" : "1402",
+        "end_year" : "1911",
+        "child id" : "hvd_44811",
+        "name" : "清丰县",
+        "transcribed" : "Qingfeng Xian"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_44811",
+        "name" : "清丰县",
+        "transcribed" : "Qingfeng Xian"
+      },
+      {
+        "begin_year" : "1723",
+        "end_year" : "1724",
+        "child id" : "hvd_87821",
+        "name" : "长垣县",
+        "transcribed" : "Changyuan Xian"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_87821",
+        "name" : "长垣县",
+        "transcribed" : "Changyuan Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1724",
+        "child id" : "hvd_44796",
+        "name" : "魏县",
+        "transcribed" : "Wei Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1757",
+        "child id" : "hvd_44796",
+        "name" : "魏县",
+        "transcribed" : "Wei Xian"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1757",
+        "child id" : "hvd_44796",
+        "name" : "魏县",
+        "transcribed" : "Wei Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87779",
+        "name" : "大名府",
+        "transcribed" : "Daming Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "大名府（1725——1911年）
+清雍正三年（1725年）六月析内黄、浚、滑等三县往属河南省卫辉府，辖境缩小。⑴乾隆二十三年（1758年）六月裁魏县，并入元城、大名两县。⑵至清末未变，辖州1、县6：大名、元城、南乐、清丰、东明、开州、长垣。⑶
+
+⑴《世宗实录》卷33雍正三年六月丙戌：“直隶大名府属之滑县、浚县、内黄县，为河南漕运所经，地虽接壤，而属则隔省，闻多有呼应不灵之处，以致河南粮艘年年迟迟误。且大名府所属计一州十县，彰德府所属只一州六县，卫辉府所属只六县，若以滑、浚、内黄三县分隶彰德、卫辉，则多寡既均，而于运道得专责成，亦有裨益。著九卿速议具奏。寻议浚、滑为古汲郡地，内黄为唐相州地，本均属河南省，请以浚、滑二县隶卫辉府，内黄县隶彰德府，运道粮艘咸资裨益。从之。”（中华书局，《清实录》，第7册，第508页）
+⑵《高宗实录》卷565乾隆二十三年六月甲戌；中华书局，《清实录》，第16册，第162页
+⑶《职官录》（清宣统三年冬季）直隶；台湾文海出版社有限公司《近代中国史料丛刊》影印本，第669页。",
+  "source uri" : ""
+}

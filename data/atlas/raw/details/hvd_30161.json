@@ -1,0 +1,235 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_30161",
+  "sys_id" : "hvd_30161",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "湖南省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "湖南省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hunan Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1667",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.19820",
+    "longitude" : "112.97813",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南长沙市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1667",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1796",
+        "end_year" : "1911",
+        "child id" : "hvd_32775",
+        "name" : "乾州厅",
+        "transcribed" : "Qianzhou Ting"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1725",
+        "child id" : "hvd_32809",
+        "name" : "保靖州军民宣慰司",
+        "transcribed" : "Baojingzhou Junminxuanweisi"
+      },
+      {
+        "begin_year" : "1796",
+        "end_year" : "1911",
+        "child id" : "hvd_32776",
+        "name" : "凤凰厅",
+        "transcribed" : "Fenghuang Ting"
+      },
+      {
+        "begin_year" : "1894",
+        "end_year" : "1896",
+        "child id" : "hvd_32807",
+        "name" : "南洲厅",
+        "transcribed" : "Nanzhou Ting"
+      },
+      {
+        "begin_year" : "1897",
+        "end_year" : "1911",
+        "child id" : "hvd_32808",
+        "name" : "南洲厅",
+        "transcribed" : "Nanzhou Ting"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32790",
+        "name" : "宝庆府",
+        "transcribed" : "Baoqing Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32757",
+        "name" : "岳州府",
+        "transcribed" : "Yuezhou Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32759",
+        "name" : "常德府",
+        "transcribed" : "Changde Fu"
+      },
+      {
+        "begin_year" : "1817",
+        "end_year" : "1911",
+        "child id" : "hvd_32803",
+        "name" : "晃州厅",
+        "transcribed" : "Huangzhou Ting"
+      },
+      {
+        "begin_year" : "1732",
+        "end_year" : "1911",
+        "child id" : "hvd_32802",
+        "name" : "桂阳州",
+        "transcribed" : "Guiyang Zhou"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32772",
+        "name" : "永州府",
+        "transcribed" : "Yongzhou Fu"
+      },
+      {
+        "begin_year" : "1796",
+        "end_year" : "1801",
+        "child id" : "hvd_32777",
+        "name" : "永绥厅",
+        "transcribed" : "Yongsui Ting"
+      },
+      {
+        "begin_year" : "1802",
+        "end_year" : "1911",
+        "child id" : "hvd_32778",
+        "name" : "永绥厅",
+        "transcribed" : "Yongsui Ting"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1725",
+        "child id" : "hvd_32796",
+        "name" : "永顺军民宣慰司",
+        "transcribed" : "Yongshun Junminxuanweisi"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_32797",
+        "name" : "永顺府",
+        "transcribed" : "Yongshun Fu"
+      },
+      {
+        "begin_year" : "1730",
+        "end_year" : "1735",
+        "child id" : "hvd_32787",
+        "name" : "沅州",
+        "transcribed" : "Yuan Zhou"
+      },
+      {
+        "begin_year" : "1736",
+        "end_year" : "1911",
+        "child id" : "hvd_32788",
+        "name" : "沅州府",
+        "transcribed" : "Yuanzhou Fu"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_32763",
+        "name" : "澧州",
+        "transcribed" : "Li Zhou"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32765",
+        "name" : "衡州府",
+        "transcribed" : "Hengzhou Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32774",
+        "name" : "辰州府",
+        "transcribed" : "Chenzhou Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32768",
+        "name" : "郴州",
+        "transcribed" : "Chen Zhou"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32753",
+        "name" : "长沙府",
+        "transcribed" : "Changsha Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32783",
+        "name" : "靖州",
+        "transcribed" : "Jing Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>湖南省（1667年—1911年）治所<br><br>清康熙六年（1667年）改湖广右布政使司为湖南布政使司置，治长沙府（今湖南长沙市）。（1）领有长沙、衡州、永州、宝庆、辰州、常德、岳州府，郴、靖州直隶州，永顺、保靖宣慰司。（2）雍正四年（1726年）析靖州直隶州天柱县往属贵州（省）黎平府。（3）1913年废府，省领县。<br><br>注：<br>（1）清《圣祖实录》卷11康熙六年（1667年）：七月甲寅，“应将河南等十一省，俱留布政使各一员，停左右布政使之名。至江南、陕西、湖广三省，俱有布政使各二人，驻札各处分理，亦应停其左右布政使之名，照驻札地名称布政使。”（北京，中华书局，1985年，4册，315页）而《清会典事例?户部一?疆理》湖北省：“康熙三年（1664年），湖广分省。”（北京，中华书局影印，2册，937页）清《嘉庆一统志》卷353《湖南统部?建置沿革》：明属湖广布政使司，“本朝康熙三年（1664年），分置湖南布政使司，为湖南省，是年移偏沅巡抚驻长沙府。”《四部丛刊续编》，商务印书馆，1934年，131册，2页）按：当康熙三年分湖广布政使司为左右布政使司，六年改右布政使司为湖南布政使司，始称湖南省。治长沙府（今湖南长沙市）。<br>（2）《清史稿》卷68《地理志十五》湖南领有长沙、衡州、永州、宝庆、辰州、常德、岳州府，郴、靖直隶州，永顺、保靖宣慰司。（北京，中华书局，1977年，9册，2186——2205页）<br>（3）《世宗实录》卷43雍正四年（1726年）四月戊寅：“查湖南天柱县与贵州黎平府接壤，应改隶贵州。”（北京，中华书局，1985年，7册，633页）按：天柱县，本属湖南省靖州直隶州。</body></html>",
+  "source uri" : ""
+}

@@ -1,0 +1,177 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_30012",
+  "sys_id" : "hvd_30012",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "福建省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "福建省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fujian Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1645",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.07395",
+    "longitude" : "119.32158",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "福建省福州市老城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32111",
+        "name" : "兴化府",
+        "transcribed" : "Xinghua Fu"
+      },
+      {
+        "begin_year" : "1876",
+        "end_year" : "1886",
+        "child id" : "hvd_32028",
+        "name" : "台北府",
+        "transcribed" : "Taibei Fu"
+      },
+      {
+        "begin_year" : "1684",
+        "end_year" : "1886",
+        "child id" : "hvd_32025",
+        "name" : "台湾府",
+        "transcribed" : "Taiwan Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32131",
+        "name" : "延平府",
+        "transcribed" : "Yanping Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32103",
+        "name" : "建宁府",
+        "transcribed" : "Jianning Fu"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_32020",
+        "name" : "永春州",
+        "transcribed" : "Yongchun Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32123",
+        "name" : "汀州府",
+        "transcribed" : "Tingzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32094",
+        "name" : "泉州府",
+        "transcribed" : "Quanzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32139",
+        "name" : "漳州府",
+        "transcribed" : "Zhangzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1733",
+        "child id" : "hvd_32110",
+        "name" : "福宁州",
+        "transcribed" : "Funing Zhou"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_32019",
+        "name" : "福宁府",
+        "transcribed" : "Funing Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32116",
+        "name" : "福州府",
+        "transcribed" : "Fuzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_32021",
+        "name" : "邵武府",
+        "transcribed" : "Shaowu Fu"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_32101",
+        "name" : "龙岩州",
+        "transcribed" : "Longyan Zhou"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_30019",
+        "name" : "福建布政使司",
+        "transcribed" : "Fujian Buzheng"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>福建省（1644-1911年）治所<br><br>明福建布政使司，清朝因袭，即为福建省1。福建省治福州府，即今福建福州市；领府八：福州、建宁、泉州、兴化、邵武、延平、汀州、漳州；州一：福宁2。至清末，福建省治所不变。<br>————————————————————<br>1，《嘉庆一统志》卷424·福建统部·建置沿革：“明洪武二年，置福建行中书省。九年，改置福建承宣布政使司，统八府，一州。本朝因之，为福建省。”（《四部丛刊续编》，商务印书馆，1934年，162册）。<br>2，乾隆十七年《重修台湾县志》卷1·疆域志·沿革：“国朝顺治十八年夏五月，郑芝龙子成功入台湾，冬十有二月红毛归国。康熙元年春正月，成功改台湾城为安平镇，赤嵌城为承天府（即今邑治），南北路设县二：曰天兴，曰万年，总曰东都。”（台湾，成文出版社《中国方志丛书》台湾地区第9号，1册，167-168页）。1965年台湾林熊祥等《台湾省通志稿》卷首中·近代史迹·三：“郑经既袭位，仍保金厦二岛，至永历十七年，清廷使郑氏降将施琅，略取金、厦。经不支，退保铜山屿，翌年尽弃大陆，仅保台湾。…八月改东都为东宁。升天兴、万年二县为州。于南北两路及澎湖，各置安抚司。”（台湾，成文出版社《中国方志丛书》台湾地区第64号，1册，130-131页）。</body></html>",
+  "source uri" : ""
+}

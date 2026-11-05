@@ -1,0 +1,67 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_120008",
+  "sys_id" : "hvd_120008",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "浙江",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "浙江",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Zhejiang",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.29412",
+    "longitude" : "120.16862",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "浙江杭州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>浙江省数据（1911年）<br><br>浙江省的村镇聚落数据依据《浙江全省舆图并水陆道里记》（光绪二十年（1894年），（民国四年石印本））。由于早期地图存在投影和定位精度问题，不能依据地图图像直接数字化。CHGIS项目使用转移定位法，对聚落位置作重新定位，重新定位的基础数字地图是采用中华人民共和国国家测绘局制作的“1:100万中国数字地图（国际版，1990年时点）（简称ArcChina）”。重新定位的主要依据是地名的延续性，《浙江全省舆图并水陆道里记》中标示的许多村镇聚落在ArcChina的聚落数据（RESPT层）中，都有相同的名称，即同一个地点。此外，参照聚落与河流的位置关系，以及临近聚落之间的相对方位关系，最后确定浙江省1911年聚落的定位。1911年县界走向的主要依据有两个，1）村镇聚落，聚落归属关系在《浙江全省舆图并水陆道里记》中已有明确标示，定位后的1911年聚落位置可以与ArcChina的县界数据（CNTY层）作比较（其中杭州、湖州、嘉兴、严州等四府中的县界参考CHGIS数据中1820年的县界），2）参考界县与河流及山脉等自然要素的相对关系，确定1911年县界在ArcChina底图上的位置，如果相同，则使用CNTY层数据，如果不相同，依据以上关系重新绘制。县级以上聚落、府界、省界依据CHGIS项目福建地区地名考释绘制。《浙江全省舆图并水陆道里记》是1894年前政区设置。参考CHGIS数据中1911年县级以上聚落数据，同时参考《中国新舆图》（商务印书馆，民国二年（1913年））的政区设置和府界走向，对村镇聚落归属情况作了校对。</body></html>",
+  "source uri" : ""
+}

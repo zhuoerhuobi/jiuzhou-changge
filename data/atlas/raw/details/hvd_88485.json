@@ -1,0 +1,176 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88485",
+  "sys_id" : "hvd_88485",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "承德府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "承德府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chengde Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1778",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "40.96579",
+    "longitude" : "117.91985",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北承德市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1778",
+        "end year" : "1911",
+        "parent id" : "hvd_116192",
+        "name" : "直隶",
+        "transcribed" : "Zhili"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1778",
+        "end_year" : "1911",
+        "child id" : "hvd_88490",
+        "name" : "丰宁县",
+        "transcribed" : "Fengning Xian"
+      },
+      {
+        "begin_year" : "1732",
+        "end_year" : "1777",
+        "child id" : "hvd_88499",
+        "name" : "多伦诺尔厅",
+        "transcribed" : "Duolunnuoer Ti"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1911",
+        "child id" : "hvd_88499",
+        "name" : "多伦诺尔厅",
+        "transcribed" : "Duolunnuoer Ti"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1911",
+        "child id" : "hvd_88488",
+        "name" : "平泉州",
+        "transcribed" : "Pingquan Zhou"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1902",
+        "child id" : "hvd_88492",
+        "name" : "建昌县",
+        "transcribed" : "Jianchang Xian"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1777",
+        "child id" : "hvd_88497",
+        "name" : "张家口厅",
+        "transcribed" : "Zhangjiakou Ti"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1911",
+        "child id" : "hvd_88497",
+        "name" : "张家口厅",
+        "transcribed" : "Zhangjiakou Ti"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1902",
+        "child id" : "hvd_88502",
+        "name" : "朝阳县",
+        "transcribed" : "Chaoyang Xian"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1911",
+        "child id" : "hvd_88494",
+        "name" : "滦平县",
+        "transcribed" : "Luanping Xian"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1777",
+        "child id" : "hvd_88498",
+        "name" : "独石口厅",
+        "transcribed" : "Dushikou Ting"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1911",
+        "child id" : "hvd_88498",
+        "name" : "独石口厅",
+        "transcribed" : "Dushikou Ting"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1907",
+        "child id" : "hvd_88508",
+        "name" : "赤峰县",
+        "transcribed" : "Chifeng Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_88483",
+        "name" : "热河厅",
+        "transcribed" : "Rehe Ting"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "承德府（1778—1911）
+清乾隆四十三年（1778年）二月废热河地区诸厅，置府县。⑴治所在今河北承德市区。⑵有亲辖地，下辖平泉州和滦平、丰宁、朝阳、建昌、赤峰等县。光绪三年（1877）增领围场厅，⑶辖境扩大。光绪二十九年（1903年）析置朝阳府，⑷辖境缩小。光绪三十一年（1905年）十二月，围场厅往属宣化府，⑸辖境缩小。光绪三十四年（1908年）析赤峰县为直隶州。⑹宣统元年（1909年）十二月，析置隆化县。⑺宣统三年（1911年）闰六月，围场厅来属。⑻至清末，承德府辖平泉州、围场厅及滦平、隆化、丰宁三县。
+
+⑴《高宗实录》卷1048，乾隆四十三年正月乙亥，《清实录》，第22册，第10页下。
+又：卷1050，乾隆四十三年二月甲午，《清实录》第22册，第27页下。
+《热河志》卷55：“本朝初，内属。雍正元年，设热河厅。十一年，改设承德州。乾隆七年，罢州，仍设热河厅。四十三年，改设今府。此承德府本境之建置沿革也。”
+《热河志》卷83：“先是，雍正元年于热河等处设理事同知一员，掌旗民事务。十一年，设承德州，以知州専理民务，以同知专理旗务，遇有旗民交关之事则彼此会同办理。乾隆七年，裁承德州知州，即以热河同知移驻州署，仍统理旗民。四十三年，改为承德府知府。其喀喇河屯厅改为滦平县，四旗厅改为丰宁县，八沟厅改为平泉州，塔子沟厅改为建昌县，乌兰哈达厅改为赤峰县，三座塔厅改为朝阳县，俱隶府治。”
+⑵《河北省志?地理志》，河北人民出版社，1993年，第177页。
+⑶《德宗实录》卷52，光绪三年六月癸丑，《清实录》，第？册，。
+⑷《德宗实录》卷514，光绪二十九年四月甲午，《清实录》，第58册，第792页。
+⑸《光绪三十一年十二月二十七日朱批袁世凯奏折》，转引自牛平汉：《清代政区沿革综表》，第8页。
+⑹《德宗实录》卷585，光绪三十三年十二月戊寅，《清实录》，第59册，第731页。
+⑺《清朝续文献通考》卷135。
+⑻《宣统政纪》卷57，宣统三年闰六月辛丑，《清实录》，第60册，第1017页下。",
+  "source uri" : ""
+}

@@ -1,0 +1,191 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32549",
+  "sys_id" : "hvd_32549",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "吉安府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "吉安府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jian Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1362",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.10324",
+    "longitude" : "114.97128",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江西吉安市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1362",
+        "end year" : "1375",
+        "parent id" : "hvd_30142",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30143",
+        "name" : "江西布政使司",
+        "transcribed" : "Jiangxi Buzhen"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30144",
+        "name" : "江西省",
+        "transcribed" : "Jiangxi Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40921",
+        "name" : "万安县",
+        "transcribed" : "Wanan Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40897",
+        "name" : "吉水县",
+        "transcribed" : "Jishui Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1368",
+        "child id" : "hvd_40896",
+        "name" : "吉水州",
+        "transcribed" : "Jishui Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40894",
+        "name" : "太和县",
+        "transcribed" : "Taihe Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1368",
+        "child id" : "hvd_40893",
+        "name" : "太和州",
+        "transcribed" : "Taihe Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40913",
+        "name" : "安福县",
+        "transcribed" : "Anfu Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1368",
+        "child id" : "hvd_40912",
+        "name" : "安福州",
+        "transcribed" : "Anfu Zhou"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40888",
+        "name" : "庐陵县",
+        "transcribed" : "Luling Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40928",
+        "name" : "永宁县",
+        "transcribed" : "Yongning Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40926",
+        "name" : "永新县",
+        "transcribed" : "Yongxin Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1368",
+        "child id" : "hvd_40925",
+        "name" : "永新州",
+        "transcribed" : "Yongxin Zhou"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40901",
+        "name" : "永豐县",
+        "transcribed" : "Yong Xian"
+      },
+      {
+        "begin_year" : "1743",
+        "end_year" : "1911",
+        "child id" : "hvd_40929",
+        "name" : "莲花厅",
+        "transcribed" : "Lianhua Ting"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40917",
+        "name" : "龙泉县",
+        "transcribed" : "Longquan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32548",
+        "name" : "吉安路",
+        "transcribed" : "Jian Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>吉安府（1362-1911年）治所和界线（钱林书编写）<br><br>元至正二十二年（1362年）改吉安路置，治庐陵县（今江西吉安市）。领有廬陵、泰和（原太和州，洪武二年改）、吉水（原吉水州，洪武二年改）、永丰、安福（原安福州，洪武二年改）、龙泉、万安、永新（原永新州，洪武二年改）、永宁九县。（1）清乾隆八年（1743年）增领莲花厅。（2）1912年府废。（3）<br><br>注：<br>（1）《明史》卷43《地理志四·江西》吉安府：“元吉安路，属江西行省。太祖壬寅年（元至正二十二年，即1362年）为府。治廬陵县。领有廬陵、泰和（原太和州，洪武二年改）、吉水（原吉水州，洪武二年改）、永丰、安福（原安福州，洪武二年改）、龙泉、万安、永新（原永新州，洪武二年改）、永宁九县。（北京，中华书局，1974年，4册，1062、1063页）。而顾祖禹《读史方舆纪要》卷87《江西·吉安府》：元“元贞初，改吉安路。明朝洪武元年（1368年），改曰吉安府”。（北京，中华书局，1955年，4册，3650页）与之异。<br>（2）清李其昌纂修《莲花厅志》（一）卷2《舆地志·沿革》：乾隆八年（1743年）置莲花厅。建厅之初，割永新县安仁乡等二十个都及割安福县昆弟乡等十二个都分置为砻西、上西二乡属之。（《中国方志丛书》，台湾成文出版社,据清乾隆二十五年刊本影印，1989年，883册，332——335页）《清史稿》卷66《地理志十三·江西》：吉安府沿明制领有廬陵等九县，又增领莲花厅。（北京，中华书局，1977年，8册，2164、2165页）<br>（3）郑宝恒《民国时期政区沿革·北京政府时期》江西省廬陵道：“廬陵县，本旧吉安府附廓首县，1912年10月裁府留县。”（武汉，湖北教育出版社，2000年，72页）<br><br>吉安府界线（1362年——1911年）：<br><br>东界：即永丰县东界，相当今永丰县东界。明、清永丰县东北均有视田，即今视田。应同今界。（1）永丰县东南界应有今宁都县西北界的南林、沪溪等地，故其界应在今界外。（2）<br><br>注：<br>（1）《明史》卷43《地理志四·江西》吉安府永丰县：“东北有视田巡检司，后废。”（北京，中华书局，1974年，4册，1062页）。清曾国藩等修《江西全省舆图》（二）卷7《永丰县图》，县治东北界也有视田。（《中国方志丛书》，台湾成文出版社,据清同治七年刊本影印，102册，598页）当即今江西永丰县东北界上视田。（《江西省地图集》南昌，江西省测绘局，1988年，58页）按：东北界，当同今界。<br>（2）江西宁都县志编纂委员会《宁都县志·大事记》：1956年2月15日，“经江西省人民委员会批准，将永丰县沙溪区所属南林、沪溪两个乡划归宁都县管辖。”（1986年，40页）按：此二乡在今宁都县西北界，当时应属永丰县，故与今界不同。（见江西宁都县志编纂委员会《宁都县志》第一编第三章中的《宁都州六乡舆图》）<br><br><br>南界：即永丰、庐陵、泰和、万安、龙泉等县南界或东界，也相当今永丰、吉安、泰和、万安、遂川等县南界或东界。与清赣州府（1754年——1911年）及明、清南安府（1365年——1911年）北界完全同。清赣州府（1754年——1911年）北界：即兴国县北界，相当今兴国县北界。其界上有大乌山、小乌山等，（1）大多同今界，（2）也有不同今界。（3）明、清南安府（1365年——1911年）北界：即南康西北界、上猶县北界，相当今南康西北界、上犹县北界。其界上有高塘、瑞坑、五指峰、轿子顶，（4）即今南康县北界上高塘、瑞坑，上犹县西北界上五指峰、轿子顶，（5）故此界同今。但南康县西北界上有一段应在今界北。（6）<br><br>注：<br>（1）清孔兴浙等修《兴国县志》（一）之《绘图》，县北界有大乌山、小乌山。（《中国方志丛书》，台湾成文出版社,据清乾隆十五年刊本影印，1989年，937册，2页）清《嘉庆一统志》卷330《赣州府一·山川》大乌山：“在兴国县北一百三十三里，高二十余里。”（《四部丛刊续编》，商务印书馆，1934年，121册，10页）<br>（2）清曾国藩等修《江西全省舆图》（二）卷9《兴国县图》，县治北界上有大乌山（《中国方志丛书》，台湾成文出版社,据清同治七年刊本影印，102册，806页）即今兴国县北界上大乌山。（《江西省地图集》南昌，江西省测绘局，1988年，64页）按：当同今界。<br>（3）今兴国县东北南坑一带，明、清时不应属赣州府。《江西全省舆图》（二）卷7《永丰县图》，县治南界有南坑圩，（102册，598页），当即今兴国县东北部南坑，（《江西省地图集》南昌，江西省测绘局，1988年，64页）按：故明、清赣州府北界不应有南坑等地。又《中国历史地图集》明、清图，把赣州府北界画在吉安府明德水（今狐江）源头南，误。据清《嘉庆一统志》卷327《吉安府一·山川》",
+  "source uri" : ""
+}

@@ -1,0 +1,21 @@
+{
+    "system" : "CHGIS - Harvard University & Fudan University",
+    "memo" : "Results for query matching key '%' and year '-221' and data source 'CHGIS' and feature type 'fu'",
+    "count of displayed results" : "1",
+    "count of total results" : "1",
+    "placenames" : [
+      {
+        "sys_id" : "hvd_115217",
+        "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115217",
+        "name" : "凤翔府",
+        "transcription" : "Fengxiangfu",
+        "years" : "-687 ~ 1911",
+        "parent sys_id" : "",
+        "parent name" : "",
+        "feature type" : "府 (fu)",
+        "object type" : "POINT",
+        "xy coordinates" : "107.38592, 34.52252",
+        "data source" : "CHGIS"
+      }
+    ]
+}

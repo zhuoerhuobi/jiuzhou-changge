@@ -1,0 +1,221 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_9779",
+  "sys_id" : "hvd_9779",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "池州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "池州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chizhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1820",
+    "begin rule" : "9",
+    "end" : "1820",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.65466",
+    "longitude" : "117.48183",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽贵池市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1820",
+        "end year" : "1820",
+        "parent id" : "hvd_25018",
+        "name" : "安徽",
+        "transcribed" : "Anhui"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22959",
+        "name" : "七都",
+        "transcribed" : "Qidu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22960",
+        "name" : "上清溪镇",
+        "transcribed" : "Shangqingxizhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1679",
+        "name" : "东流县",
+        "transcribed" : "Dongliu Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22961",
+        "name" : "五溪桥",
+        "transcribed" : "Wuxiqiao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22948",
+        "name" : "吉阳镇",
+        "transcribed" : "Jiyangzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22969",
+        "name" : "夏村",
+        "transcribed" : "Xiacun"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22968",
+        "name" : "大通镇",
+        "transcribed" : "Datongzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1683",
+        "name" : "建德县",
+        "transcribed" : "Jiande Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22970",
+        "name" : "张溪镇",
+        "transcribed" : "Zhangxizhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22974",
+        "name" : "殷家汇",
+        "transcribed" : "Yinjiahui"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_23115",
+        "name" : "永丰镇",
+        "transcribed" : "Yongfengzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_23133",
+        "name" : "池口镇",
+        "transcribed" : "Chikouzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1686",
+        "name" : "石埭县",
+        "transcribed" : "Shidai Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1685",
+        "name" : "贵池县",
+        "transcribed" : "Guichi Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1687",
+        "name" : "铜陵县",
+        "transcribed" : "Tongling Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22964",
+        "name" : "陵阳镇",
+        "transcribed" : "Lingyangzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_23117",
+        "name" : "青山桥",
+        "transcribed" : "Qingshanqiao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_1688",
+        "name" : "青阳县",
+        "transcribed" : "Qingyang Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22956",
+        "name" : "香口镇",
+        "transcribed" : "Xiangkouzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22918",
+        "name" : "黄浒镇",
+        "transcribed" : "Huanghuzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22949",
+        "name" : "黄石矶",
+        "transcribed" : "Huangshiji"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

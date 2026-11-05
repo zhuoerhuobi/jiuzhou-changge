@@ -1,0 +1,79 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_41774",
+  "sys_id" : "hvd_41774",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "茶陵州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "茶陵州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chaling Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1482",
+    "begin rule" : "0",
+    "end" : "1911",
+    "end rule" : "0"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.80198",
+    "longitude" : "113.55217",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南省茶陵县治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1482",
+        "end year" : "1911",
+        "parent id" : "hvd_32753",
+        "name" : "长沙府",
+        "transcribed" : "Changsha Fu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_41773",
+        "name" : "茶陵县",
+        "transcribed" : "Chaling Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>茶陵州（1482-1911年）治所（傅林祥编写）<br><br>明成化十八年十月丁丑（1482.11.22）升茶陵县置。⑴属长沙府。治所即今湖南省茶陵县驻地城关镇。至清末未变。⑵<br><br>⑴《明宪宗实录》卷233：成化十八年十月“丁丑，升湖广茶陵县为州。巡抚都御史马驯奏茶陵卫官军恃强虐民，县官职卑，莫敢与抗。乞升县为州。吏部覆奏，从之。”（台湾中研院历语所校印本，第26册，第3971页）<br>一作成化十九年。嘉靖《茶陵州志》卷上《郡谱第一》：“成化十九年复为州，以地居茶山之阴，故曰茶。《尔雅》曰大阜曰陵。”（上海书店，《天一阁藏明代方志选刊续编》，第63册，第847页）<br>⑵《职官录》（清宣统三年冬季）湖南省；台湾文海出版社有限公司《近代中国史料丛刊》影印本，第1133页。</body></html>",
+  "source uri" : ""
+}

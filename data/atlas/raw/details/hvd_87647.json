@@ -1,0 +1,256 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87647",
+  "sys_id" : "hvd_87647",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "保定府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "保定府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Baoding  Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1369",
+    "begin rule" : "4",
+    "end" : "1733",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.85570",
+    "longitude" : "115.50209",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北保定市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1369",
+        "end year" : "1376",
+        "parent id" : "hvd_112036",
+        "name" : "北平行省",
+        "transcribed" : "Beiping Xingsheng"
+      },
+      {
+        "begin year" : "1377",
+        "end year" : "1733",
+        "parent id" : "hvd_112036",
+        "name" : "北平行省",
+        "transcribed" : "Beiping Xingsheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1373",
+        "end_year" : "1733",
+        "child id" : "hvd_44753",
+        "name" : "博野县",
+        "transcribed" : "Boye Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1379",
+        "child id" : "hvd_44784",
+        "name" : "安县",
+        "transcribed" : "An Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1733",
+        "child id" : "hvd_87745",
+        "name" : "安州",
+        "transcribed" : "An Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1733",
+        "child id" : "hvd_44750",
+        "name" : "安肃县",
+        "transcribed" : "Ansu Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1733",
+        "child id" : "hvd_44773",
+        "name" : "完县",
+        "transcribed" : "Wan Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1733",
+        "child id" : "hvd_87673",
+        "name" : "定兴县",
+        "transcribed" : "Dingxing Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1733",
+        "child id" : "hvd_44795",
+        "name" : "容城县",
+        "transcribed" : "Rongcheng Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1733",
+        "child id" : "hvd_44755",
+        "name" : "新城县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1373",
+        "child id" : "hvd_44785",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1733",
+        "child id" : "hvd_44786",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1368",
+        "child id" : "hvd_88287",
+        "name" : "易州",
+        "transcribed" : "Yi Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1733",
+        "child id" : "hvd_88287",
+        "name" : "易州",
+        "transcribed" : "Yi Zhou"
+      },
+      {
+        "begin_year" : "1622",
+        "end_year" : "1733",
+        "child id" : "hvd_44783",
+        "name" : "束鹿县",
+        "transcribed" : "Shulu Xian"
+      },
+      {
+        "begin_year" : "1622",
+        "end_year" : "1733",
+        "child id" : "hvd_87732",
+        "name" : "束鹿县",
+        "transcribed" : "Shulu Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1733",
+        "child id" : "hvd_44747",
+        "name" : "满城县",
+        "transcribed" : "Mancheng Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1733",
+        "child id" : "hvd_44774",
+        "name" : "蠡县",
+        "transcribed" : "Li Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1373",
+        "child id" : "hvd_87710",
+        "name" : "蠡州",
+        "transcribed" : "Li Zhou"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1368",
+        "child id" : "hvd_44752",
+        "name" : "遂县",
+        "transcribed" : "Sui Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1374",
+        "child id" : "hvd_44752",
+        "name" : "遂县",
+        "transcribed" : "Sui Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1733",
+        "child id" : "hvd_44775",
+        "name" : "雄县",
+        "transcribed" : "Xiong Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1373",
+        "child id" : "hvd_87715",
+        "name" : "雄州",
+        "transcribed" : "Xiong Zhou"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1374",
+        "child id" : "hvd_44788",
+        "name" : "高阳县",
+        "transcribed" : "Gaoyang Xian"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1733",
+        "child id" : "hvd_44789",
+        "name" : "高阳县",
+        "transcribed" : "Gaoyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87646",
+        "name" : "保定府",
+        "transcribed" : "Baoding  Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "保定府（1369-1733年）
+明洪武二年（1369年）析曲阳、行唐二县往属真定府属之定州，⑴辖境缩小。三月癸丑（1369年4月20日）属北平行省。⑵七月已亥（1369年8月4日）以真定府蠡州来属，⑶辖境扩大。后隶北平布政司及京师洪武后辖州3县17：清苑、满城、安肃、定兴、新城、唐县、博野、庆都、容城、完县、蠡县、雄县等12县及祁州（领深泽、束鹿2县）、安州（领高阳、新安2县）、易州（领涞水县）3州。⑷清康熙时因之。⑸雍正十一年十一月甲辰（1734年1月1日），析易州、涞水等州县置易州直隶州，⑹辖境缩小。
+
+⑴《明史》卷40《地理一》：“行唐，府北。元属保定路。洪武二年属定州，正统十三年十月直隶真定府。”“曲阳，州西北。元属保定路。洪武二年来属。”（北京，中华书局，第4册，第894页）
+⑵《明太祖实录》卷40：“癸丑，置北平、广西二行省，以山东参政盛原辅为北平参政，中书参政刘惟敬为广西参政。广西州县先隶湖广，及北平之真定等府州县隶山东、河南省者，皆复其旧，凡北平所辖府八、州三十七、县百三十六、长芦盐运司一。”（《明实录》，第2册，811页）
+⑶《明太祖实录》卷43：“割真定府蠡州隶保定府。”（《明实录》，第2册，852页）
+⑷李贤等撰《大明一统志》卷二《保定府》；三秦出版社，1990年影印本，26-27页。
+《明史》卷40《地理一》；北京，中华书局，第4册，888-890页。
+⑸康熙《清会典》卷18《州县一》。
+⑹《世宗实录》卷137雍正十一年十一月甲辰：“升直隶保定府属易州为直隶州，以保定府之涞水及山西省之广昌二县隶之。从直隶总督李卫请也。”（中华书局，《清实录》，第8册，第753页）",
+  "source uri" : ""
+}

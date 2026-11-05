@@ -1,0 +1,121 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_111142",
+  "sys_id" : "hvd_111142",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "定川郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "定川郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dingchuan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "754",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "22.63210",
+    "longitude" : "110.14588",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广西玉林市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "754",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "754",
+        "child id" : "hvd_44253",
+        "name" : "南流县",
+        "transcribed" : "Nanliu Xian"
+      },
+      {
+        "begin_year" : "755",
+        "end_year" : "757",
+        "child id" : "hvd_44253",
+        "name" : "南流县",
+        "transcribed" : "Nanliu Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "754",
+        "child id" : "hvd_44256",
+        "name" : "宕川县",
+        "transcribed" : "Chuan Xian"
+      },
+      {
+        "begin_year" : "755",
+        "end_year" : "757",
+        "child id" : "hvd_44256",
+        "name" : "宕川县",
+        "transcribed" : "Chuan Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "754",
+        "child id" : "hvd_44255",
+        "name" : "定川县",
+        "transcribed" : "Dingchuan Xian"
+      },
+      {
+        "begin_year" : "755",
+        "end_year" : "757",
+        "child id" : "hvd_44255",
+        "name" : "定川县",
+        "transcribed" : "Dingchuan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_35275",
+        "name" : "牢州",
+        "transcribed" : "Lao Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

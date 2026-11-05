@@ -1,0 +1,100 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115342",
+  "sys_id" : "hvd_115342",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "He Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "region"
+  },
+  "temporal" : {
+    "begin" : "333",
+    "begin rule" : "3",
+    "end" : "1378",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.49667",
+    "longitude" : "102.98101",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "1073",
+        "child id" : "hvd_70127",
+        "name" : "凤林县",
+        "transcribed" : "Fenglin Xian"
+      },
+      {
+        "begin_year" : "333",
+        "end_year" : "385",
+        "child id" : "hvd_70126",
+        "name" : "枹罕县",
+        "transcribed" : "Fuhan Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "763",
+        "child id" : "hvd_70126",
+        "name" : "枹罕县",
+        "transcribed" : "Fuhan Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1378",
+        "child id" : "hvd_70082",
+        "name" : "洮州千户所",
+        "transcribed" : "Taozhou  Qianh"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_116017",
+        "name" : "兴晋郡",
+        "transcribed" : "Xingjin Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

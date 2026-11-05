@@ -1,0 +1,73 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80568",
+  "sys_id" : "hvd_80568",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "通海郡都督府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "通海郡都督府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Tonghai Jundudu Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "738",
+    "begin rule" : "3",
+    "end" : "936",
+    "end rule" : "2"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.10607",
+    "longitude" : "102.75561",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省通海县城秀山镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "通海郡都督府（738—936）治所：(周琼编写)
+
+唐开元二十六年（738年）南诏置，辖境约当今通海县以南、红河哈尼族彝族自治州、文山壮族苗族自治州大部及越南部分地区（1）。治通海城，即今云南通海县城秀山镇（2）。后晋天福二年（937年）大理段氏时废（3）。
+
+    （1）《新唐书》卷222《南蛮传上?南诏传上》记：“有二都督：会川、通海。”（北京：中华书局1975年2月版，第20册，第6269页）《元史》卷61《志》13《地理志四?临安路》记：“临安路，下。唐隶嶲州，天宝末没於南诏。蒙氏立都督府二，其一曰通海郡，段氏改为秀山郡，阿邛部蛮居之。”（北京：中华书局1976年4月版，第5册，第1476页）《明史》卷313《云南土司列传一?临安列传》：“临安，古句町国。……天宝末，南诏蒙氏于此置通海郡。”（北京：中华书局1974年，第27册，第8096页）顾炎武撰《肇域志?云南?临安府》记：“南诏于此置通海郡都督府。”（上海古籍出版社，2004年，第四册，2341页）史为乐主编《中国历史地名大辞典》（下）记：“通海郡都督府，唐南诏置，……辖境约当今通海县以南、红河哈尼族彝族自治州、文山壮族苗族自治州大部及越南部分地区。”（北京：中国社会科学出版社2005年版，第2257页）
+    （2）朱惠荣主编《中华人民共和国地名词典?云南省?通海县》记：“唐代名通海镇，南诏置通海城，为通海郡都督治所，取通到海上之意。”“秀山镇”记：“通海县辖镇，县人民政府驻地，在县境中部偏东，通海坝子南缘，……历为通海县治。”（北京：商务印书馆1994年10月版，第189、190页）史为乐主编《中国历史地名大辞典》（下）“通海城”记：“唐南诏置，为通海都督驻地，即今云南通海县。”“通海郡都督府”记：“治所在通海城（即今云南通海县）。”（北京：中国社会科学出版社2005年版，第2257页）
+    （3）《元史》卷61《地理志四?临安路》：“唐隶嶲州，天宝末没於南诏。蒙氏立都督府二，其一曰通海郡，段氏改为秀山郡，阿邛部蛮居之。”（北京：中华书局1976年，第5册，第1476页）段氏改通海郡为秀山郡的具体时间史籍无载，姑以后晋天福二年，即大理建国的时间，公元937年为通海郡废置的时间。",
+  "source uri" : ""
+}

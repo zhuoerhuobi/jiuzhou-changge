@@ -1,0 +1,410 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_120345",
+  "sys_id" : "hvd_120345",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "朝陽府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "朝阳府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chaoyang Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "41.58008",
+    "longitude" : "120.45078",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "辽宁朝阳市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120009",
+        "name" : "直隶",
+        "transcribed" : "Zhili"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153159",
+        "name" : "三宝营",
+        "transcribed" : "Sanbaoying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153169",
+        "name" : "三道梁",
+        "transcribed" : "Sandaoliang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153165",
+        "name" : "上长稿",
+        "transcribed" : "Shangchanggao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153152",
+        "name" : "东乌良东台",
+        "transcribed" : "Dongwuliangdongtai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153279",
+        "name" : "九关台门",
+        "transcribed" : "Jiuguantaimen"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153133",
+        "name" : "二十家子",
+        "transcribed" : "Ershijiazi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153252",
+        "name" : "二塞",
+        "transcribed" : "Ersai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153248",
+        "name" : "于喇嘛子",
+        "transcribed" : "Yulamazi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153146",
+        "name" : "五家子",
+        "transcribed" : "Wujiazi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153149",
+        "name" : "他拉稿",
+        "transcribed" : "Talagao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153136",
+        "name" : "六家子",
+        "transcribed" : "Liujiazi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153150",
+        "name" : "兴隆沟",
+        "transcribed" : "Xinglonggou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153158",
+        "name" : "凉水河",
+        "transcribed" : "Liangshuihe"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153249",
+        "name" : "北官营",
+        "transcribed" : "Beiguanying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153168",
+        "name" : "十八里台",
+        "transcribed" : "Shibalitai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153139",
+        "name" : "双庙",
+        "transcribed" : "Shuangmiao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153144",
+        "name" : "召都巴",
+        "transcribed" : "Zhaoduba"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153145",
+        "name" : "哈尔脑",
+        "transcribed" : "Haernao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153124",
+        "name" : "嘎岔",
+        "transcribed" : "Gacha"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153161",
+        "name" : "大乌兰",
+        "transcribed" : "Dawulan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153137",
+        "name" : "大屯",
+        "transcribed" : "Datun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153131",
+        "name" : "大庙",
+        "transcribed" : "Damiao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153142",
+        "name" : "寡妇营",
+        "transcribed" : "Guafuying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153157",
+        "name" : "巴土营",
+        "transcribed" : "Batuying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122288",
+        "name" : "建平县",
+        "transcribed" : "Jianping Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122284",
+        "name" : "建昌县",
+        "transcribed" : "Jianchang Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153135",
+        "name" : "新台门",
+        "transcribed" : "Xintaimen"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153160",
+        "name" : "朝阳寺",
+        "transcribed" : "Chaoyangsi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153132",
+        "name" : "木匠营",
+        "transcribed" : "Mujiangying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153126",
+        "name" : "木头城",
+        "transcribed" : "Mutoucheng"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153138",
+        "name" : "松子岭门",
+        "transcribed" : "Songzilingmen"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153143",
+        "name" : "桃花吐",
+        "transcribed" : "Taohuatu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153123",
+        "name" : "榆树林",
+        "transcribed" : "Yushulin"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153127",
+        "name" : "永来店",
+        "transcribed" : "Yonglaidian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153148",
+        "name" : "波洛赤",
+        "transcribed" : "Boluochi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153154",
+        "name" : "炮手营",
+        "transcribed" : "Paoshouying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153155",
+        "name" : "章京营",
+        "transcribed" : "Zhangjingying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122289",
+        "name" : "绥东县",
+        "transcribed" : "Suidong Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153134",
+        "name" : "缸窑岭",
+        "transcribed" : "Gangyaoling"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153140",
+        "name" : "羊山",
+        "transcribed" : "Yangshan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153151",
+        "name" : "蒙古营",
+        "transcribed" : "Mengguying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153153",
+        "name" : "西乌良东台",
+        "transcribed" : "Xiwuliangdongtai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153122",
+        "name" : "西大营",
+        "transcribed" : "Xidaying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153125",
+        "name" : "西平房",
+        "transcribed" : "Xipingfang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153156",
+        "name" : "长板营",
+        "transcribed" : "Changbanying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122292",
+        "name" : "阜新县",
+        "transcribed" : "Fuxin Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153141",
+        "name" : "黑牛营",
+        "transcribed" : "Heiniuying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153130",
+        "name" : "龙王庙",
+        "transcribed" : "Longwangmiao"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>直隶省数据（1911年）<br><br>直隶省的聚落数据依据《畿辅舆地全图》（光绪十年（1884年）刻本）和《畿辅舆图》（光绪年间）⑴。由于早期地图存在投影和定位精度问题，不能依据地图图像直接数字化。CHGIS项目使用转移定位法，对聚落位置作重新定位，重新定位的基础数字地图是采用中华人民共和国国家测绘局制作的“1:100万中国数字地图（国际版，1990年时点）（简称ArcChina）”。重新定位的主要依据是地名的延续性，《畿辅舆地全图》中标示的许多聚落在ArcChina的聚落数据（RESPT层）中，都有相同的名称，即同一个地点。此外，参照聚落与河流的位置关系，以及临近聚落之间的相对方位关系，最后确定直隶省1911年聚落的定位。1911年县界走向的主要依据有两个，1）聚落，聚落归属关系在《畿辅舆地全图》中已有明确标示，定位后的1911年聚落位置可以与ArcChina的县界数据（CNTY层）作比较，2）参考界县与河流及山脉等自然要素的相对关系，确定1911年县界在ArcChina底图上的位置，如果相同，则使用CNTY层数据，如果不相同，依据以上关系重新绘制。府级界线据县级界线合并而成，省级界线处理方法相同。《畿辅舆地全图》代表1884年前的政区设置，参考《清代政区沿革综表》（牛平汉主编，中国地图出版社出版，1990年）直隶政区变化情况，同时参考《中国新舆图》（商务印书馆，民国二年（1913年））的政区设置和府界走向，对政区设置情况作了校对。<br><br>⑴《畿辅舆图》（成文出版社影印本题为《畿辅舆地全图》）。该图分幅与《畿辅舆地全图》相同，但图面质量比《畿辅舆地全图》差，而图后的图说比《畿辅舆地全图》详细。《畿辅舆地全图》是《畿辅通志》的舆图部分，成于光绪十年。《畿辅舆图》估计应是光绪年间编修会典时，依照会典馆体例，在《畿辅舆地全图》基础上重新编绘的地图，只是文字作了修补。</body></html>",
+  "source uri" : ""
+}

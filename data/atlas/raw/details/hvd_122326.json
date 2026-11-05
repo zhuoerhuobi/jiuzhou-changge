@@ -1,0 +1,291 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_122326",
+  "sys_id" : "hvd_122326",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "賓州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "宾州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bin Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.24382",
+    "longitude" : "108.82837",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广西壮族自治区宾阳县新宾",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120349",
+        "name" : "思恩府",
+        "transcribed" : "Si'en Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154178",
+        "name" : "丁桥塘墟",
+        "transcribed" : "Dingqiaotangxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154176",
+        "name" : "三塘墟",
+        "transcribed" : "Santangxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154192",
+        "name" : "三王墟",
+        "transcribed" : "Sanwangxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154188",
+        "name" : "古城",
+        "transcribed" : "Gucheng"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154186",
+        "name" : "古辣墟",
+        "transcribed" : "Gulaxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154177",
+        "name" : "大仙墟",
+        "transcribed" : "Daxianxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154200",
+        "name" : "大吉",
+        "transcribed" : "Daji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154184",
+        "name" : "大平",
+        "transcribed" : "Daping"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154179",
+        "name" : "太守乡墟",
+        "transcribed" : "Taishouxiangxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154201",
+        "name" : "廖平墟",
+        "transcribed" : "Liaopingxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154203",
+        "name" : "新桥",
+        "transcribed" : "Xinqiao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154198",
+        "name" : "梁村墟",
+        "transcribed" : "Liangcunxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154174",
+        "name" : "欧村墟",
+        "transcribed" : "Oucunxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154197",
+        "name" : "欧阳",
+        "transcribed" : "Ouyang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154189",
+        "name" : "武陵墟",
+        "transcribed" : "Wulingxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154187",
+        "name" : "沙江",
+        "transcribed" : "Shajiang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154193",
+        "name" : "王灵塘墟",
+        "transcribed" : "Wanglingtangxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154180",
+        "name" : "老河田墟",
+        "transcribed" : "Laohetianxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154173",
+        "name" : "芦墟",
+        "transcribed" : "Luxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154185",
+        "name" : "西安",
+        "transcribed" : "Xi'an"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154175",
+        "name" : "邹墟壁",
+        "transcribed" : "Zouxubi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154194",
+        "name" : "长塘",
+        "transcribed" : "Changtang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154202",
+        "name" : "陶邓墟",
+        "transcribed" : "Taodengxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154181",
+        "name" : "马岭墟",
+        "transcribed" : "Malingxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154191",
+        "name" : "马榄墟",
+        "transcribed" : "Malanxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154190",
+        "name" : "马王墟",
+        "transcribed" : "Mawangxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154199",
+        "name" : "马罗",
+        "transcribed" : "Maluo"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154182",
+        "name" : "高田墟",
+        "transcribed" : "Gaotianxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154183",
+        "name" : "麻墟",
+        "transcribed" : "Maxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154196",
+        "name" : "黄茶墟",
+        "transcribed" : "Huangchaxu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_154195",
+        "name" : "黎塘墟",
+        "transcribed" : "Litangxu"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

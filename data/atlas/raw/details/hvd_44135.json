@@ -1,0 +1,81 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_44135",
+  "sys_id" : "hvd_44135",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "龍州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "龙州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Long Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "711",
+    "begin rule" : "2",
+    "end" : "1300",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "22.52632",
+    "longitude" : "106.77722",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西龙州县北武德乡",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "711",
+        "end year" : "959",
+        "parent id" : "hvd_116105",
+        "name" : "邕州都督府",
+        "transcribed" : "Yong Zhoududufu"
+      },
+      {
+        "begin year" : "960",
+        "end year" : "1300",
+        "parent id" : "hvd_115701",
+        "name" : "迁隆洞",
+        "transcribed" : "Qianlongdong"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "龙州（711-1300年）<br><br>唐景云二年（711年）置，属属邕州都督府，宋属左江道迁隆峒（1）。治所即今广西龙州县北武德乡（2）。元大德五年（1301年）迁治，并升为万户府（3）。<br><br>注：<br>（1）《明史》卷45·地理6·龙州：“元龙州万户府。洪武二年七月仍为州，属太平府。九年六月直隶布政司。”（中华书局，1974年，4册，1166页）。<br>《嘉庆一统志》卷472·太平府·建置沿革：龙州厅，“唐置羁縻龙州，属安南都户府。宋属左江道。元大德中升为万户府。明洪武初复为龙州，属太平府，九年直隶广西布政司。本朝改属太平府，雍正三年罢龙州，析其地为下龙司、上龙司，设土巡检。七年，裁下龙司。以太平通判驻防，乾隆五十六年改同知。”（《四部丛刊续编》，商务印书馆，1934年，177册）。<br>《唐书》《寰宇记》《九域志》《宋史地理志》不载，从《中国历史地图集》唐图，姑作景云二年（711年）置，属属邕州都督府，宋属左江道迁隆峒。<br>（2）《明统志》卷85龙州：“龙州旧城，在州城东北一百里，元初筑，大德间迁于龙江，故址尚存”。《嘉庆一统志》卷472·太平府·古迹：龙州故城：“大德中，迁治龙江，为今州治”。按清龙州，即今龙州县；今龙州县北有“旧州”，当即元大德前之故治（详见1916年《中国舆图》邕宁幅），相当今武德乡。<br>（3）见注（1）。",
+  "source uri" : ""
+}

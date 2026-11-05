@@ -1,0 +1,109 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_34417",
+  "sys_id" : "hvd_34417",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安陸郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安陆郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anlu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.26371",
+    "longitude" : "113.68892",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今湖北省安陆市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_43605",
+        "name" : "云梦县",
+        "transcribed" : "Yunmeng Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_43673",
+        "name" : "吉阳县",
+        "transcribed" : "Jiyang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_43473",
+        "name" : "孝昌县",
+        "transcribed" : "Xiaochang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_43603",
+        "name" : "安陆县",
+        "transcribed" : "Anlu Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_43613",
+        "name" : "应城县",
+        "transcribed" : "Yingcheng Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_43662",
+        "name" : "应山县",
+        "transcribed" : "Yingshan Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安陆郡（742年—757年）治所和界线（钱林书编写）<br><br>唐天宝元年（742年）改安州属置。（1）治安陆县，即今湖北省安陆市。领有安陆、孝昌、云梦、应城、吉阳、应山县。（2）乾元元年（758年）复改为安州。（3）<br><br>注：<br>（1）《旧唐书》卷40《地理志三-淮南道》安州：武德四年置安州。“天宝元年（742年），改为安陆郡。”（北京，中华书局，1975年，5册，1581页）<br>（2）《旧唐书》卷40《地理志三-淮南道》安州治安陆县，领安陆、孝昌、云梦、应城、吉阳、应山县。（北京，中华书局，1975年，5册，1581、1852页）《新唐书》卷41《地理志五-淮南道》安州下所领同。（北京，中华书局，1975年，4册，1055页）据《读史方舆纪要》卷77《湖广三-德安府》附廓安陆县：“晋为江夏郡治，刘宋以后为安陆郡治，梁为南司州治，自是州郡皆治此。”又在郧城下曰：“今府城。……郧城，即安陆之别名矣。”（北京，中华书局，1955年，4册，3293、3294页）据牛汉平《明代政区沿革综表-湖广省总表》，德安府安陆为附郭县，治所即今湖北安陆市。（北京，中国地图出版社，1997年，132页）当安陆县治即今湖北安陆市。<br>（3）《旧唐书》卷40《地理志三-淮南道》安州：武德四年置安州。天宝元年改为安陆郡。“乾元元年（758年）复为安州。”（北京，中华书局，1975年，5册，1581页）",
+  "source uri" : ""
+}

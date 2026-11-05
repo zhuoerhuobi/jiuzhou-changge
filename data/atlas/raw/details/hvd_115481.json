@@ -1,0 +1,109 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115481",
+  "sys_id" : "hvd_115481",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "景州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "景州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jing Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "580",
+    "begin rule" : "3",
+    "end" : "1072",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.88456",
+    "longitude" : "116.53282",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "786",
+        "end_year" : "820",
+        "child id" : "hvd_88053",
+        "name" : "东光县",
+        "transcribed" : "Dongguang Xian"
+      },
+      {
+        "begin_year" : "822",
+        "end_year" : "829",
+        "child id" : "hvd_88053",
+        "name" : "东光县",
+        "transcribed" : "Dongguang Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1072",
+        "child id" : "hvd_44927",
+        "name" : "临津县",
+        "transcribed" : "Linjin Xian"
+      },
+      {
+        "begin_year" : "786",
+        "end_year" : "820",
+        "child id" : "hvd_44877",
+        "name" : "弓高县",
+        "transcribed" : "Gonggao Xian"
+      },
+      {
+        "begin_year" : "822",
+        "end_year" : "829",
+        "child id" : "hvd_44877",
+        "name" : "弓高县",
+        "transcribed" : "Gonggao Xian"
+      },
+      {
+        "begin_year" : "580",
+        "end_year" : "606",
+        "child id" : "hvd_44937",
+        "name" : "长芦县",
+        "transcribed" : "Changlu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

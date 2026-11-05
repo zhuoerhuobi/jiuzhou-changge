@@ -1,0 +1,142 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87865",
+  "sys_id" : "hvd_87865",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "定州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "定州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ding Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1369",
+    "begin rule" : "4",
+    "end" : "1722",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.52006",
+    "longitude" : "114.97504",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北定州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1369",
+        "end year" : "1722",
+        "parent id" : "hvd_88396",
+        "name" : "真定府",
+        "transcribed" : "Zhending Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1368",
+        "end_year" : "1368",
+        "child id" : "hvd_44818",
+        "name" : "安喜县",
+        "transcribed" : "Anxi Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1369",
+        "child id" : "hvd_44818",
+        "name" : "安喜县",
+        "transcribed" : "Anxi Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1722",
+        "child id" : "hvd_45008",
+        "name" : "新乐县",
+        "transcribed" : "Xinle Xian"
+      },
+      {
+        "begin_year" : "1723",
+        "end_year" : "1733",
+        "child id" : "hvd_45008",
+        "name" : "新乐县",
+        "transcribed" : "Xinle Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1373",
+        "child id" : "hvd_45002",
+        "name" : "无极县",
+        "transcribed" : "Wuji Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1722",
+        "child id" : "hvd_44822",
+        "name" : "曲阳县",
+        "transcribed" : "Quyang Xian"
+      },
+      {
+        "begin_year" : "1723",
+        "end_year" : "1911",
+        "child id" : "hvd_44822",
+        "name" : "曲阳县",
+        "transcribed" : "Quyang Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1447",
+        "child id" : "hvd_44985",
+        "name" : "行唐县",
+        "transcribed" : "Xingtang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87864",
+        "name" : "中山府",
+        "transcribed" : "Zhongshan Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "定州（1369-1722）
+明洪武二年正月癸亥（1369年2月14日）改中山府置，属真定府。⑴治安喜县（今河北定州市驻地），洪武三年安喜县省入。⑵洪武四年至七年间增领无极县。行唐县于正统十三年直属真定府。此后辖新乐、曲阳两县。清康熙时仍属真定府。⑶雍正元年（1723年）属正定府。⑷雍正二年六月丙申（1724年8月13日）升为直隶州。⑸
+
+⑴《明太祖实录》卷38：“改中山府为定州，隶真定府。复以真定府隶山东。”（《明实录》，第2册，780页）
+⑵《明史》卷40《地理一》：“三年以州治安喜县省入。”（北京，中华书局，第4册，第894页）
+⑶康熙《清会典》卷十八《州县一》。
+⑷光绪《清会典事例》卷152《疆理》；中华书局，第2册，第925页。
+⑸《世宗实录》卷21雍正二年六月丙申：“户部等衙门议复直隶巡抚李维钧疏言，直隶正定府管辖三十二州县，知府实有鞭长不及之虞，请改设直隶州分辖，将南宫、新河、枣强、武邑、衡水五县分隶冀州，柏乡、隆平、高邑、临城、宁晋五县分隶赵州，武强、饶阳、安平三县分隶深州，无极、藁城二县分隶晋州，曲阳、新乐二县分隶定州，直隶知州照知府之例，稽查各县钱粮案件。其五州钱粮仓库等项，令直隶守道不时委员盘查，均应如所请。从之。”（中华书局，《清实录》，第7册，第347页）",
+  "source uri" : ""
+}

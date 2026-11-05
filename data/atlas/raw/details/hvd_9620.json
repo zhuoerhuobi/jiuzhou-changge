@@ -1,0 +1,228 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_9620",
+  "sys_id" : "hvd_9620",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "辰州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "辰州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chenzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1820",
+    "begin rule" : "9",
+    "end" : "1820",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.45819",
+    "longitude" : "110.39697",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南沅陵县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1820",
+        "end year" : "1820",
+        "parent id" : "hvd_25006",
+        "name" : "湖南",
+        "transcribed" : "Hunan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18724",
+        "name" : "乌宿",
+        "transcribed" : "Wusu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18723",
+        "name" : "北溶",
+        "transcribed" : "Beirong"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18788",
+        "name" : "山塘",
+        "transcribed" : "Shantang"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18789",
+        "name" : "斜滩集",
+        "transcribed" : "Xietanji"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18730",
+        "name" : "明溪寨",
+        "transcribed" : "Mingxizhai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18791",
+        "name" : "桶溪隘",
+        "transcribed" : "Tongxi'ai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_696",
+        "name" : "沅陵县",
+        "transcribed" : "Yuanling Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_697",
+        "name" : "泸溪县",
+        "transcribed" : "Luxi Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18726",
+        "name" : "浦市",
+        "transcribed" : "Pushi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18784",
+        "name" : "渡口镇",
+        "transcribed" : "Dukouzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_713",
+        "name" : "溆浦县",
+        "transcribed" : "Xupu Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18731",
+        "name" : "界亭",
+        "transcribed" : "Jie Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18733",
+        "name" : "船溪",
+        "transcribed" : "Chuanxi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18727",
+        "name" : "荔溪",
+        "transcribed" : "Lixi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_698",
+        "name" : "辰溪县",
+        "transcribed" : "Chenxi Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18734",
+        "name" : "辰阳驿",
+        "transcribed" : "Chenyangyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18732",
+        "name" : "镇安堡",
+        "transcribed" : "Zhen'anbao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18725",
+        "name" : "院场坪",
+        "transcribed" : "Yuanchangping"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18728",
+        "name" : "马底",
+        "transcribed" : "Madi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18787",
+        "name" : "黄溪口",
+        "transcribed" : "Huangxikou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18972",
+        "name" : "龙潭",
+        "transcribed" : "Longtan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18793",
+        "name" : "龙门",
+        "transcribed" : "Longmen"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

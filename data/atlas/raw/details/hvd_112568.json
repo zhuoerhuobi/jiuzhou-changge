@@ -1,0 +1,151 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112568",
+  "sys_id" : "hvd_112568",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "陳郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "陈郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chen Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-224",
+    "begin rule" : "3",
+    "end" : "-203",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.73398",
+    "longitude" : "114.88245",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河南淮阳县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-224",
+        "end year" : "-207",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-206",
+        "end year" : "-203",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-224",
+        "end_year" : "-203",
+        "child id" : "hvd_83032",
+        "name" : "召陵县",
+        "transcribed" : "Zhaoling Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-203",
+        "child id" : "hvd_82576",
+        "name" : "期思县",
+        "transcribed" : "Qisi Xian"
+      },
+      {
+        "begin_year" : "-224",
+        "end_year" : "-203",
+        "child id" : "hvd_82167",
+        "name" : "柘县",
+        "transcribed" : "Zhe Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "-202",
+        "child id" : "hvd_82167",
+        "name" : "柘县",
+        "transcribed" : "Zhe Xian"
+      },
+      {
+        "begin_year" : "-224",
+        "end_year" : "-203",
+        "child id" : "hvd_82089",
+        "name" : "苦县",
+        "transcribed" : "Ku Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "-202",
+        "child id" : "hvd_82089",
+        "name" : "苦县",
+        "transcribed" : "Ku Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-203",
+        "child id" : "hvd_82053",
+        "name" : "阳夏县",
+        "transcribed" : "Yangjia Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "-202",
+        "child id" : "hvd_82053",
+        "name" : "阳夏县",
+        "transcribed" : "Yangjia Xian"
+      },
+      {
+        "begin_year" : "-224",
+        "end_year" : "-203",
+        "child id" : "hvd_82001",
+        "name" : "陈县",
+        "transcribed" : "Chen Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "-202",
+        "child id" : "hvd_82001",
+        "name" : "陈县",
+        "transcribed" : "Chen Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,142 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_86002",
+  "sys_id" : "hvd_86002",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "東昌府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "东昌府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dongchang Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.44774",
+    "longitude" : "115.98869",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "山东聊城市市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1643",
+        "parent id" : "hvd_112058",
+        "name" : "山东布政使司",
+        "transcribed" : "Shandong Buzhengshisi"
+      },
+      {
+        "begin year" : "1644",
+        "end year" : "1911",
+        "parent id" : "hvd_112102",
+        "name" : "山东省",
+        "transcribed" : "Shandong Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1370",
+        "end_year" : "1911",
+        "child id" : "hvd_45349",
+        "name" : "冠县",
+        "transcribed" : "Guan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1369",
+        "child id" : "hvd_45328",
+        "name" : "博平县",
+        "transcribed" : "Boping Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1911",
+        "child id" : "hvd_45329",
+        "name" : "博平县",
+        "transcribed" : "Boping Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1775",
+        "child id" : "hvd_45156",
+        "name" : "夏津县",
+        "transcribed" : "Xiajin Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_45313",
+        "name" : "聊城县",
+        "transcribed" : "Liaocheng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_45336",
+        "name" : "茌平县",
+        "transcribed" : "Chiping Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_45344",
+        "name" : "莘县",
+        "transcribed" : "Shen Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1370",
+        "child id" : "hvd_45351",
+        "name" : "馆陶县",
+        "transcribed" : "Guantao Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_86024",
+        "name" : "东昌路",
+        "transcribed" : "Dongchang Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "东昌府（1368---1911）           治今山东聊城市市治（释文待补）",
+  "source uri" : ""
+}

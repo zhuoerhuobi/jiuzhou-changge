@@ -1,0 +1,179 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_120015",
+  "sys_id" : "hvd_120015",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "甘肅",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "甘肃",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Gansu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.04703",
+    "longitude" : "103.84714",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "甘肃兰州市市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120323",
+        "name" : "兰州府",
+        "transcribed" : "Lanzhou Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120322",
+        "name" : "凉州府",
+        "transcribed" : "Liangzhou Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120324",
+        "name" : "化平川厅",
+        "transcribed" : "Huapingchuan Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120315",
+        "name" : "固原州",
+        "transcribed" : "Guyuan Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120314",
+        "name" : "宁夏府",
+        "transcribed" : "Ningxia Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120310",
+        "name" : "安西州",
+        "transcribed" : "Anxi  Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120319",
+        "name" : "巩昌府",
+        "transcribed" : "Gongchang Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120318",
+        "name" : "平凉府",
+        "transcribed" : "Pingliang Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120316",
+        "name" : "庆阳府",
+        "transcribed" : "Qingyang Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120317",
+        "name" : "泾州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120311",
+        "name" : "甘州府",
+        "transcribed" : "Ganzhou Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_195015",
+        "name" : "甘肃",
+        "transcribed" : "Gansu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120320",
+        "name" : "秦州",
+        "transcribed" : "Qin Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120321",
+        "name" : "肃州",
+        "transcribed" : "Su Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120312",
+        "name" : "西宁府",
+        "transcribed" : "Xi'ning Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120313",
+        "name" : "阶州",
+        "transcribed" : "Jie Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

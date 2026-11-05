@@ -1,0 +1,123 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87745",
+  "sys_id" : "hvd_87745",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "An Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1380",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.87537",
+    "longitude" : "115.81755",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北安新县驻地西南安州镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1380",
+        "end year" : "1733",
+        "parent id" : "hvd_87647",
+        "name" : "保定府",
+        "transcribed" : "Baoding  Fu"
+      },
+      {
+        "begin year" : "1380",
+        "end year" : "1734",
+        "parent id" : "hvd_87649",
+        "name" : "保定府",
+        "transcribed" : "Baoding  Fu"
+      },
+      {
+        "begin year" : "1734",
+        "end year" : "1911",
+        "parent id" : "hvd_87649",
+        "name" : "保定府",
+        "transcribed" : "Baoding  Fu"
+      },
+      {
+        "begin year" : "1735",
+        "end year" : "1911",
+        "parent id" : "hvd_87649",
+        "name" : "保定府",
+        "transcribed" : "Baoding  Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1380",
+        "end_year" : "1725",
+        "child id" : "hvd_44786",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1725",
+        "child id" : "hvd_44789",
+        "name" : "高阳县",
+        "transcribed" : "Gaoyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_44784",
+        "name" : "安县",
+        "transcribed" : "An Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安州（1380-1911）
+明洪武十三年十一月庚戌（1380年12月20日）升安县为安州。⑴治所即今河北省安新县西南安州镇。⑵属保定府，领新安、高阳二县。⑶清康熙时因之。⑷雍正间不辖县。清末仍属保定府。⑸
+
+⑴《明太祖实录》卷134：“北平保定府安县为安州。复置……保定府满城、容城、高阳、新安四县。”（《明实录》，第3册，2130页）
+李贤等撰《大明一统志》卷2《保定府》：“本朝洪武七年降为县，以葛城省入。十四年复为州。”（三秦出版社，1990年影印本，27页）
+弘治《保定郡志》卷1《建置沿革》：“洪武元年归附。七年改州为县，属本府。十四年复为安州，领高阳、新安二县。”（《天一阁藏明代方志选刊》本，第4册）
+《明史》卷40《地理一》：“安州，洪武二年七月以州治葛城县省入。七年降为县。十三年十一月复升为州。”（北京，中华书局，4册，890页）⑵河北省地方志编纂委员会编《河北省志》第2卷《建置志》：“州治今安新县西南安州镇。”（河北人民出版社，1993年，161页）
+⑶李贤等撰《大明一统志》卷2《保定府》；三秦出版社，1990年影印本，27页。
+⑷康熙《清会典》卷18《州县一》。
+⑸《职官录》（清宣统三年冬季）直隶省；台湾文海出版社有限公司《近代中国史料丛刊》影印本，第640页。",
+  "source uri" : ""
+}

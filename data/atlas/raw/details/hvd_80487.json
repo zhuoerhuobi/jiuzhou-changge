@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80487",
+  "sys_id" : "hvd_80487",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "善闡府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "善阐府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Shanchan Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "825",
+    "begin rule" : "4",
+    "end" : "1096",
+    "end rule" : "2"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.04591",
+    "longitude" : "102.71035",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省昆明市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "善阐府（825——1096年）治所（陈庆江编写）
+
+唐南诏劝丰祐（文献又作“券丰佑”）保合元年（825年）改拓东城为善阐府，隶拓东节度（1），治所在今云南昆明市（2）。宋大理中宗天授元年（1097）年，大理国废拓东节度，善阐府升为一级政区（3）。
+
+
+    （1）《新唐书》卷222上《南诏上》说：“王都羊苴咩城，别都曰善阐府”。（北京，中华书局，1975年，第二十册，第6267页）。《元史》卷61《地理四》云南中庆路下叙曰：“阁罗凤叛，取姚州，其子凤伽异增筑城曰柘东，六世孙券丰祐改曰善阐”。（北京，中华书局，1976年，第五册，第1457页）。另，《新唐书》卷222中《南诏下》载：唐僖宗乾符四年（827年）邕州节度使辛谠“遣幕府徐云虔摄使者往觇。到善阐府……”。（北京，中华书局，1975年，第二十册，第6291页）。据以上，南诏置有善阐府，置府时间为劝丰祐时。劝丰祐于南诏保合元年（825）即位，两年之后即有唐使至善阐府，则其置立或在劝丰祐即位之年。善阐府由拓东城改置，与拓东节度同治，隶拓东节度。
+   （2）善阐府由拓东城改置而来，府城即原拓东城城池，在今云南昆明市昆明城城区。
+   （3）南诏以节度统辖府、郡、城、赕等。方国瑜认为，“至大理后期始废节度、都督，而以府、郡统部、赕”。（《中国西南历史地理考释》，中华书局，1987年10月第一版，上册，第632页）。兹取方国瑜先生之说。而大理国前后期，以高氏大中国为分，公元1096年，高氏还位于段正淳，自此即为大理国的后期。拓东节度废后，善阐府仍存，但其升为大理国一级政区。",
+  "source uri" : ""
+}

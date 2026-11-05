@@ -1,0 +1,73 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99097",
+  "sys_id" : "hvd_99097",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "功州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "功州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Gong Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "641",
+    "begin rule" : "4",
+    "end" : "906",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.15971",
+    "longitude" : "106.45728",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省修文、息烽之间",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "功州（641－906年）（陆韧编写）
+    唐贞观十五年（641年）所置羁縻州，属黔州都督府①。约在今贵州省修文、息烽之间②。唐末废③。
+按：暂定位于凉井附近。
+
+①《新唐书》卷43下《地理七?下》记黔州都督府所领羁縻州说：“候州、晃州、樊州、棱州、添州、普宁州、功州、亮州、茂龙州、延州、训州、卿州，贞观十五年置。”（中华书局1975年校点本，第四册，1144页）。
+②功州的地理位置，文献无确切记载。《新唐书》卷222下《南蛮传下?昆明蛮》：“龙朔三年，矩州刺史谢法成招慰比楼等七千户内附。总章三年，置禄州、汤望州。咸亨三年，昆明十四姓率户二万内附，析其地为殷州、揔州、敦州，以安辑之。殷州居戎州西北，揔州居西南，敦州居南，远不过五百余里，近三百里。其后又置盘、麻等四十一州，皆以首领为刺史。”（中华书局1975年校点本，第二〇册，6318—6319页）。上述所记各羁縻州位置大多当在今云南东北与贵州交界处。周春元等编著《贵州古代史》认为在今贵州省修文东北（贵州人民出版社，1982年，117页）。史继忠主编《贵州通史》第1卷《远古至元代的贵州》考在今贵州省修文、息峰之间(当代中国出版社，2002年，297页)。今采谭其骧主编：《中国历史地图集》第五册《唐时期?黔中道》（图59－60）功州在今贵州省修文县东北和息烽县南作不定点注记（中国地图出版社，1982年）。
+③唐以后文献无功州记载，故唐末废。",
+  "source uri" : ""
+}

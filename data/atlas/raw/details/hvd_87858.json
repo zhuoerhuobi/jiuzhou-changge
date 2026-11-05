@@ -1,0 +1,230 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87858",
+  "sys_id" : "hvd_87858",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "定州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "定州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ding Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1004",
+    "begin rule" : "4",
+    "end" : "1112",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.52006",
+    "longitude" : "114.97504",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北定州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1004",
+        "end year" : "1072",
+        "parent id" : "hvd_111910",
+        "name" : "河北西路",
+        "transcribed" : "Hebeixi Lu"
+      },
+      {
+        "begin year" : "1073",
+        "end year" : "1112",
+        "parent id" : "hvd_111910",
+        "name" : "河北西路",
+        "transcribed" : "Hebeixi Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "960",
+        "end_year" : "1003",
+        "child id" : "hvd_44770",
+        "name" : "北平县",
+        "transcribed" : "Beiping Xian"
+      },
+      {
+        "begin_year" : "987",
+        "end_year" : "1112",
+        "child id" : "hvd_44770",
+        "name" : "北平县",
+        "transcribed" : "Beiping Xian"
+      },
+      {
+        "begin_year" : "1004",
+        "end_year" : "1112",
+        "child id" : "hvd_44770",
+        "name" : "北平县",
+        "transcribed" : "Beiping Xian"
+      },
+      {
+        "begin_year" : "947",
+        "end_year" : "1003",
+        "child id" : "hvd_44761",
+        "name" : "唐县",
+        "transcribed" : "Tang Xian"
+      },
+      {
+        "begin_year" : "951",
+        "end_year" : "1112",
+        "child id" : "hvd_44761",
+        "name" : "唐县",
+        "transcribed" : "Tang Xian"
+      },
+      {
+        "begin_year" : "1004",
+        "end_year" : "1112",
+        "child id" : "hvd_44761",
+        "name" : "唐县",
+        "transcribed" : "Tang Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1003",
+        "child id" : "hvd_44818",
+        "name" : "安喜县",
+        "transcribed" : "Anxi Xian"
+      },
+      {
+        "begin_year" : "768",
+        "end_year" : "1112",
+        "child id" : "hvd_44818",
+        "name" : "安喜县",
+        "transcribed" : "Anxi Xian"
+      },
+      {
+        "begin_year" : "1004",
+        "end_year" : "1112",
+        "child id" : "hvd_44818",
+        "name" : "安喜县",
+        "transcribed" : "Anxi Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1003",
+        "child id" : "hvd_45008",
+        "name" : "新乐县",
+        "transcribed" : "Xinle Xian"
+      },
+      {
+        "begin_year" : "768",
+        "end_year" : "1112",
+        "child id" : "hvd_45008",
+        "name" : "新乐县",
+        "transcribed" : "Xinle Xian"
+      },
+      {
+        "begin_year" : "1004",
+        "end_year" : "1112",
+        "child id" : "hvd_45008",
+        "name" : "新乐县",
+        "transcribed" : "Xinle Xian"
+      },
+      {
+        "begin_year" : "1004",
+        "end_year" : "1112",
+        "child id" : "hvd_45001",
+        "name" : "无极县",
+        "transcribed" : "Wuji Xian"
+      },
+      {
+        "begin_year" : "820",
+        "end_year" : "1003",
+        "child id" : "hvd_44821",
+        "name" : "曲阳县",
+        "transcribed" : "Quyang Xian"
+      },
+      {
+        "begin_year" : "893",
+        "end_year" : "1112",
+        "child id" : "hvd_44821",
+        "name" : "曲阳县",
+        "transcribed" : "Quyang Xian"
+      },
+      {
+        "begin_year" : "1004",
+        "end_year" : "1112",
+        "child id" : "hvd_44821",
+        "name" : "曲阳县",
+        "transcribed" : "Quyang Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1003",
+        "child id" : "hvd_44764",
+        "name" : "望都县",
+        "transcribed" : "Wangdu Xian"
+      },
+      {
+        "begin_year" : "768",
+        "end_year" : "1112",
+        "child id" : "hvd_44764",
+        "name" : "望都县",
+        "transcribed" : "Wangdu Xian"
+      },
+      {
+        "begin_year" : "1004",
+        "end_year" : "1112",
+        "child id" : "hvd_44764",
+        "name" : "望都县",
+        "transcribed" : "Wangdu Xian"
+      },
+      {
+        "begin_year" : "1004",
+        "end_year" : "1039",
+        "child id" : "hvd_87872",
+        "name" : "陉邑县",
+        "transcribed" : "Jingyi Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87857",
+        "name" : "定州",
+        "transcribed" : "Ding Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "定州（1004-1112）
+北宋景德元年（1004年）蒲阴县改属祁州，祁州无极县来属，界线调整。政和三年（1113年）改为中山府。⑴
+
+⑴《元丰九域志》卷2《河北路》，第79页。
+《宋史》卷86《地理二》，中华书局，第7册，第2127页。",
+  "source uri" : ""
+}

@@ -1,0 +1,296 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33314",
+  "sys_id" : "hvd_33314",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "淮安府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "淮安府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huaian Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1366",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.50279",
+    "longitude" : "119.14111",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江苏淮安市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1366",
+        "end year" : "1367",
+        "parent id" : "hvd_30313",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1377",
+        "parent id" : "hvd_30029",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1378",
+        "end year" : "1402",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1403",
+        "end year" : "1424",
+        "parent id" : "hvd_30031",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1425",
+        "end year" : "1440",
+        "parent id" : "hvd_30032",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1441",
+        "end year" : "1644",
+        "parent id" : "hvd_30033",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1911",
+        "parent id" : "hvd_30035",
+        "name" : "江苏省",
+        "transcribed" : "Jiangsu Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1366",
+        "end_year" : "1366",
+        "child id" : "hvd_43296",
+        "name" : "临淮县",
+        "transcribed" : "Linhuai Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1366",
+        "child id" : "hvd_43267",
+        "name" : "五河县",
+        "transcribed" : "Wuhe Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1366",
+        "child id" : "hvd_43266",
+        "name" : "天长县",
+        "transcribed" : "Tianchang Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_42924",
+        "name" : "安东县",
+        "transcribed" : "Andong Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1368",
+        "child id" : "hvd_42923",
+        "name" : "安东州",
+        "transcribed" : "Andong Zhou"
+      },
+      {
+        "begin_year" : "1382",
+        "end_year" : "1723",
+        "child id" : "hvd_42841",
+        "name" : "宿迁县",
+        "transcribed" : "Suqian Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_42766",
+        "name" : "山阳县",
+        "transcribed" : "Shanyang Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1367",
+        "child id" : "hvd_42872",
+        "name" : "朐山县",
+        "transcribed" : "Qushan Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1367",
+        "child id" : "hvd_42926",
+        "name" : "桃园县",
+        "transcribed" : "Taoyuan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42927",
+        "name" : "桃源县",
+        "transcribed" : "Taoyuan Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1723",
+        "child id" : "hvd_42898",
+        "name" : "沭阳县",
+        "transcribed" : "Shuyang Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1366",
+        "child id" : "hvd_43404",
+        "name" : "泗州",
+        "transcribed" : "Si Zhou"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1642",
+        "child id" : "hvd_42769",
+        "name" : "清河县",
+        "transcribed" : "Qinghe Xian"
+      },
+      {
+        "begin_year" : "1643",
+        "end_year" : "1644",
+        "child id" : "hvd_42770",
+        "name" : "清河县",
+        "transcribed" : "Qinghe Xian"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1759",
+        "child id" : "hvd_42771",
+        "name" : "清河县",
+        "transcribed" : "Qinghe Xian"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_42772",
+        "name" : "清河县",
+        "transcribed" : "Qinghe Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_42743",
+        "name" : "盐城县",
+        "transcribed" : "Yancheng Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1366",
+        "child id" : "hvd_43293",
+        "name" : "盱眙县",
+        "transcribed" : "Xuyi Xian"
+      },
+      {
+        "begin_year" : "1382",
+        "end_year" : "1723",
+        "child id" : "hvd_42867",
+        "name" : "睢宁县",
+        "transcribed" : "Suining Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1366",
+        "child id" : "hvd_43239",
+        "name" : "虹县",
+        "transcribed" : "Hong Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1723",
+        "child id" : "hvd_42893",
+        "name" : "赣榆县",
+        "transcribed" : "Ganyu Xian"
+      },
+      {
+        "begin_year" : "1382",
+        "end_year" : "1689",
+        "child id" : "hvd_42825",
+        "name" : "邳州",
+        "transcribed" : "Pi Zhou"
+      },
+      {
+        "begin_year" : "1690",
+        "end_year" : "1723",
+        "child id" : "hvd_42826",
+        "name" : "邳州",
+        "transcribed" : "PiZhou"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1911",
+        "child id" : "hvd_42918",
+        "name" : "阜宁县",
+        "transcribed" : "Funing Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33313",
+        "name" : "淮安路",
+        "transcribed" : "Huaian Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>淮安府（1366-1911年）治所<br><br>元至正二十六年（1366年）朱元璋改淮安路为淮安府，治山阳县（今江苏淮安市），直领山阳、清河、盐城、桃园四县，州三：海宁州及其领朐山、沭阳、赣榆三县，泗州及其领临淮、虹县、五河、盱眙、天长五县，安东州（1）。属河南行省。吴元年（1367年）以泗州及其所领盱眙、天长、临淮、五河、虹县五县属临濠府。此后，淮安府界线多有变化，但至清末治所位置一直未变。<br><br><br>注：<br>（1）《元史》卷59《地理志二》，北京，中华书局，1976年，5册，1415——1417页。《明史》卷40《地理志四》，北京，中华书局，1974年，913——916页。<br>（2）牛平汉《明代政区沿革综表》：“元为淮安路，属河南行省。”（北京，中国地图出版社，1997年，24页）</body></html>",
+  "source uri" : ""
+}

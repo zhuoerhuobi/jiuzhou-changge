@@ -1,0 +1,158 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_120116",
+  "sys_id" : "hvd_120116",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "長沙府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "长沙府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changsha Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.19820",
+    "longitude" : "112.97813",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南长沙市市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120006",
+        "name" : "湖南",
+        "transcribed" : "Hunan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121189",
+        "name" : "善化县",
+        "transcribed" : "Shanhua Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121194",
+        "name" : "宁乡县",
+        "transcribed" : "Ningxiang Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121199",
+        "name" : "安化县",
+        "transcribed" : "Anhua Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121196",
+        "name" : "攸县",
+        "transcribed" : "You Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121191",
+        "name" : "浏阳县",
+        "transcribed" : "Liuyang Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121198",
+        "name" : "湘乡县",
+        "transcribed" : "Xiangxiang Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121193",
+        "name" : "湘潭县",
+        "transcribed" : "Xiangtan Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121190",
+        "name" : "湘阴县",
+        "transcribed" : "Xiangyin Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121195",
+        "name" : "益阳县",
+        "transcribed" : "Yiyang Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121197",
+        "name" : "茶陵州",
+        "transcribed" : "Chaling Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121192",
+        "name" : "醴陵县",
+        "transcribed" : "Liling Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_121188",
+        "name" : "长沙县",
+        "transcribed" : "Changsha Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>湖南省数据（1911年）<br><br>湖南省的聚落数据依据《湖南全省舆地图》（光绪丙申年（1896年）石印本）。由于早期地图存在投影和定位精度问题，不能依据地图图像直接数字化。CHGIS项目使用转移定位法，对聚落位置作重新定位，重新定位的基础数字地图是采用中华人民共和国国家测绘局制作的“1:100万中国数字地图（国际版，1990年时点）（简称ArcChina）”。重新定位的主要依据是地名的延续性，《湖南全省舆地图》中标示的许多聚落在ArcChina的聚落数据（RESPT层）中，都有相同的名称，即同一个地点。此外，参照聚落与河流的位置关系，以及临近聚落之间的相对方位关系，最后确定湖南省1911年聚落的定位。1911年县界走向的主要依据有两个，1）聚落，聚落归属关系在《湖南全省舆地图》中已有明确标示，定位后的1911年聚落位置可以与ArcChina的县界数据（CNTY层）作比较，2）参考界县与河流及山脉等自然要素的相对关系，确定1911年县界在ArcChina底图上的位置，如果相同，则使用CNTY层数据，如果不相同，依据以上关系重新绘制。府级界线据县级界线合并而成，省级界线处理方法相同。《湖南全省舆地图》代表1896年前的政区设置，参考《清代政区沿革综表》（牛平汉主编，中国地图出版社出版，1990年）湖南政区变化情况，同时参考《中国新舆图》（商务印书馆，民国二年（1913年））的政区设置和府界走向，对政区设置情况作了校对。</body></html>",
+  "source uri" : ""
+}

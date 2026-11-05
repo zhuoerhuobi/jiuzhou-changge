@@ -1,0 +1,100 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_111128",
+  "sys_id" : "hvd_111128",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安城郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安城郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ancheng Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "754",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.18870",
+    "longitude" : "108.83554",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广西宾阳县南古城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "754",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "754",
+        "child id" : "hvd_44060",
+        "name" : "安城县",
+        "transcribed" : "Ancheng Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "754",
+        "child id" : "hvd_44057",
+        "name" : "领方县",
+        "transcribed" : "Lingfang Xian"
+      },
+      {
+        "begin_year" : "755",
+        "end_year" : "756",
+        "child id" : "hvd_44057",
+        "name" : "领方县",
+        "transcribed" : "Lingfang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_110921",
+        "name" : "宾州",
+        "transcribed" : "Bin Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

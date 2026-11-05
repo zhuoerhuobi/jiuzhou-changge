@@ -1,0 +1,141 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_82556",
+  "sys_id" : "hvd_82556",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "光州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "光州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guang Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.13030",
+    "longitude" : "115.04458",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河南潢川",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1723",
+        "parent id" : "hvd_84007",
+        "name" : "汝宁府",
+        "transcribed" : "Runing Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1161",
+        "end_year" : "1723",
+        "child id" : "hvd_82560",
+        "name" : "光山县",
+        "transcribed" : "Guangshan Xian"
+      },
+      {
+        "begin_year" : "1161",
+        "end_year" : "1367",
+        "child id" : "hvd_82560",
+        "name" : "光山县",
+        "transcribed" : "Guangshan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82560",
+        "name" : "光山县",
+        "transcribed" : "Guangshan Xian"
+      },
+      {
+        "begin_year" : "1475",
+        "end_year" : "1723",
+        "child id" : "hvd_82603",
+        "name" : "商城县",
+        "transcribed" : "Shangcheng Xia"
+      },
+      {
+        "begin_year" : "1161",
+        "end_year" : "1723",
+        "child id" : "hvd_82583",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "1161",
+        "end_year" : "1367",
+        "child id" : "hvd_82583",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_82583",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1723",
+        "child id" : "hvd_82590",
+        "name" : "息县",
+        "transcribed" : "Xi Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_82555",
+        "name" : "定城县",
+        "transcribed" : "Dingcheng Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "光州           1368--1911年          今河南潢川
+明洪武元年（1368年）省州治定城县入州，属汝宁府（1）。清雍正二年（1724年）升为直隶州（2），1913年废州为潢川县，即今河南潢川（3）。
+
+注：
+（1）《明史》卷42《地理志三》：河南汝宁府，光州，洪武初，以州治定城县省入。（北京，中华书局，1974年，4册，987页）洪武初，未见具体年份者，均作元年。
+（2）光绪25年（1899年）《清会典事例》卷152《户部?疆理》。北京，中华书局，1991年，2册，930-1页。
+（3）《中国近现代政区沿革表》，福建省地图出版社，1987年，125页。",
+  "source uri" : ""
+}

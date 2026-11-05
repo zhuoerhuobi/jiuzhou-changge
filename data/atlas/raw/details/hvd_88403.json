@@ -1,0 +1,170 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88403",
+  "sys_id" : "hvd_88403",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "晉州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "晋州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jin Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1261",
+    "begin rule" : "4",
+    "end" : "1723",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.03249",
+    "longitude" : "115.03542",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北晋县驻地晋州镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1261",
+        "end year" : "1367",
+        "parent id" : "hvd_87863",
+        "name" : "中山府",
+        "transcribed" : "Zhongshan Fu"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1368",
+        "parent id" : "hvd_88395",
+        "name" : "真定府",
+        "transcribed" : "Zhending Fu"
+      },
+      {
+        "begin year" : "1369",
+        "end year" : "1723",
+        "parent id" : "hvd_88395",
+        "name" : "真定府",
+        "transcribed" : "Zhending Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1086",
+        "end_year" : "1260",
+        "child id" : "hvd_95466",
+        "name" : "和川县",
+        "transcribed" : "Hechuan Xian"
+      },
+      {
+        "begin_year" : "1116",
+        "end_year" : "1266",
+        "child id" : "hvd_95466",
+        "name" : "和川县",
+        "transcribed" : "Hechuan Xian"
+      },
+      {
+        "begin_year" : "1261",
+        "end_year" : "1266",
+        "child id" : "hvd_95466",
+        "name" : "和川县",
+        "transcribed" : "Hechuan Xian"
+      },
+      {
+        "begin_year" : "1261",
+        "end_year" : "1723",
+        "child id" : "hvd_44891",
+        "name" : "安平县",
+        "transcribed" : "Anping Xian"
+      },
+      {
+        "begin_year" : "1261",
+        "end_year" : "1723",
+        "child id" : "hvd_44888",
+        "name" : "武强县",
+        "transcribed" : "Wuqiang Xian"
+      },
+      {
+        "begin_year" : "1218",
+        "end_year" : "1260",
+        "child id" : "hvd_95587",
+        "name" : "祁县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "1238",
+        "end_year" : "1304",
+        "child id" : "hvd_95587",
+        "name" : "祁县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "1261",
+        "end_year" : "1304",
+        "child id" : "hvd_95587",
+        "name" : "祁县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "1261",
+        "end_year" : "1723",
+        "child id" : "hvd_44890",
+        "name" : "饶阳县",
+        "transcribed" : "Raoyang Xian"
+      },
+      {
+        "begin_year" : "1261",
+        "end_year" : "1368",
+        "child id" : "hvd_44995",
+        "name" : "鼓城县",
+        "transcribed" : "Gucheng Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_88402",
+        "name" : "鼓城等处军民万户府",
+        "transcribed" : "Guchengdengchu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "晋州（1261-1723年）
+蒙古中统二年（1261年）改鼓城等处军民万户府置。⑴治鼓城县（今河北晋县驻地晋州镇）。⑵领鼓城、饶阳、安平、武强等4县。明洪武二年（1369年）二月，州治鼓城县并入。⑶领安平、饶阳、武强三县。属真定府。⑷清雍正二年六月丙申（1724年8月13日）改为晋州直隶州。⑸
+
+⑴《元史》卷58《地理一》：“晋州，唐、宋皆为鼓城县。元太祖十年，改晋州。太宗十年，立鼓城等处军民万户（所）[府]。中统二年，复为晋州。”（第5册，1358页）
+⑵河北省地方志编纂委员会编《河北省志》第2卷《建置志》，河北人民出版社，1993年，154页。
+⑶《明史》卷40《地理一》：“冀州，洪武二年以州治鼓城县省入。”（北京，中华书局，第4册，第895页）
+⑷李贤等撰《大明一统志》卷3《真定府》；三秦出版社，1990年影印本，第50页。
+⑸《世宗实录》卷21雍正二年六月丙申：“户部等衙门议复直隶巡抚李维钧疏言，直隶正定府管辖三十二州县，知府实有鞭长不及之虞，请改设直隶州分辖，将南宫、新河、枣强、武邑、衡水五县分隶冀州，柏乡、隆平、高邑、临城、宁晋五县分隶赵州，武强、饶阳、安平三县分隶深州，无极、藁城二县分隶晋州，曲阳、新乐二县分隶定州，直隶知州照知府之例，稽查各县钱粮案件。其五州钱粮仓库等项，令直隶守道不时委员盘查，均应如所请。从之。”（中华书局，《清实录》，第7册，第347页）",
+  "source uri" : ""
+}

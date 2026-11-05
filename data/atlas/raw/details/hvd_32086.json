@@ -1,0 +1,135 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32086",
+  "sys_id" : "hvd_32086",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "長樂郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "长乐郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changle Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.07395",
+    "longitude" : "119.32158",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "福建省福州市老城区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "757",
+        "parent id" : "hvd_30011",
+        "name" : "福建经略使",
+        "transcribed" : "Fujian Jinglue"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40174",
+        "name" : "侯官县",
+        "transcribed" : "Houguan Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40205",
+        "name" : "古田县",
+        "transcribed" : "Gutian Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40318",
+        "name" : "尤溪县",
+        "transcribed" : "Youxi Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40191",
+        "name" : "福唐县",
+        "transcribed" : "Futang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40200",
+        "name" : "连江县",
+        "transcribed" : "Lianjiang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40183",
+        "name" : "长乐县",
+        "transcribed" : "Changle Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40227",
+        "name" : "长溪县",
+        "transcribed" : "Changxi Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_40168",
+        "name" : "闽县",
+        "transcribed" : "Min Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32084",
+        "name" : "福州",
+        "transcribed" : "Fu Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>长乐郡（742-757年）界线和治所<br><br>唐天宝元年（742年），以福州改置，为福州都督府治，兼福建经略使治1。郡治闽县，即今福建福州市；领县八：闽县、侯官、长乐、福唐、连江、长溪、古田、尤溪2。辖境相当今福建省福州市区、福清市和闽侯县、连江县、永泰县、闽清县、罗源县、长乐县、古田县、屏南县、平潭县，以及宁德市、霞浦县、福安县、福鼎县、柘荣县、尤溪县、大田县、德化县等市县地和周宁县洋溪以南地区、寿宁县斜滩溪下游地区3。乾元元年（758年），复改为福州4。<br>——————————————————————<br>1，《新唐书》卷41·地理五·福州长乐郡:“景云二年曰闽州，开元十三年更州名，天宝元年更郡名。”（北京，中华书局，1975年，4册，1064页）。《舆地纪胜》卷128·福州：“隶江南东道（《长乐志》云，正观初隶岭南道，天宝元年隶江南东道。）改为长乐郡（天宝元年）。复为福州（乾元元年）。”（北京，中华书局，1992年，4册，3640页）。《旧唐书》卷40·地理三·江南东道·福州中都督府：“开元十三年，改（闽州）为福州，依旧都督府，仍置经略使。”“旧属岭南道，天宝初，改属江南东道，寻改为长乐郡。乾元元年，复为福州都督府。”（北京，中华书局，1975年，5册，1598页）。<br>2，《元和郡县图志》卷29·江南道五·福州：管县九：首县“闽：平陈，郡废，县改曰原丰。十二年改曰闽。皇朝因之。”“侯官县：武德六年于锦州西北三十一里置，八年废。长安二年重置，贞元五年观察使郑叔则奏移于州郭。”“长乐县：本隋闽县地，武德六年分置长乐县。”“福唐县：圣历二年析长乐县东南界置万安县，天宝元年改名福唐。”“连江县：本汉冶县地，晋分立温麻县。武德六年移于连江之北，改为连江县。”“长溪县：长安二年割晋温麻旧县北四乡置长溪县。”“尤溪县：开元二十九年开山洞置。”“古田县：开元二十九年开山洞置。”（北京，中华书局，1983年，下册，715-717页）。<br>3，唐天宝元年以后，长乐郡境域，基本为宋代福州、元代福州路、明初福州府所沿袭，境域未见变迁记载。据《嘉庆一统志》卷425福建省福州府沿革记载，辖境相当今福建省福州市区、福清市和闽侯县、连江县、永泰县、闽清县、罗源县、长乐县、古田县、屏南县、平潭县，以及宁德市、霞浦县、福安县、福鼎县、柘荣县等市县地和周宁县洋溪以南地区、寿宁县斜滩溪下游地区。（《四部丛刊续编》，商务印书馆，1934年，154册）。具体资料，参见元代“福州路（1278-1367年）”条。所不同者，此时福州境域尚包括尤溪县、大田县和德化县。据《嘉庆一统志》卷438·永春州·建置沿革·大田县：“唐以后为尤溪县地。”（《四部丛刊续编》，商务印书馆，1934年，162册）。《太平寰宇记》卷102·江南东道十四·泉州·德化县：“元属福州，伪命日置。庚戌年归属当州。”（金陵书局，光绪八年刊本，20册）。据此，此时福州境域除上述范围之外，当包括今尤溪、大田和德化三县。<br>4，参见注1。</body></html>",
+  "source uri" : ""
+}

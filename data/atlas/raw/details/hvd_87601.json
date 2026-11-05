@@ -1,0 +1,199 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87601",
+  "sys_id" : "hvd_87601",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河間郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河间郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hejian Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-221",
+    "begin rule" : "0",
+    "end" : "-179",
+    "end rule" : "0"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.14454",
+    "longitude" : "116.21298",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北献县乐寿镇东南河城街村南",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-221",
+        "end year" : "-204",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-203",
+        "end year" : "-202",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-203",
+        "end year" : "-200",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-201",
+        "end year" : "-179",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-199",
+        "end year" : "-179",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87288",
+        "name" : "中邑县",
+        "transcribed" : "Zhongyi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87277",
+        "name" : "乐成县",
+        "transcribed" : "Lecheng Xian"
+      },
+      {
+        "begin_year" : "-203",
+        "end_year" : "-179",
+        "child id" : "hvd_87613",
+        "name" : "候井县",
+        "transcribed" : "Houjing Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87074",
+        "name" : "南皮县",
+        "transcribed" : "Nanpi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87062",
+        "name" : "安平县",
+        "transcribed" : "Anping Xian"
+      },
+      {
+        "begin_year" : "-203",
+        "end_year" : "-179",
+        "child id" : "hvd_87617",
+        "name" : "弓高县",
+        "transcribed" : "Gonggao Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87287",
+        "name" : "文安县",
+        "transcribed" : "Wenan Xian"
+      },
+      {
+        "begin_year" : "-203",
+        "end_year" : "-179",
+        "child id" : "hvd_87614",
+        "name" : "武隧县",
+        "transcribed" : "Wusui Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87281",
+        "name" : "章武县",
+        "transcribed" : "Zhangwu Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-203",
+        "child id" : "hvd_87324",
+        "name" : "鄚县",
+        "transcribed" : "Mao Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-179",
+        "child id" : "hvd_87360",
+        "name" : "阿武县",
+        "transcribed" : "Awu Xian"
+      },
+      {
+        "begin_year" : "-178",
+        "end_year" : "-125",
+        "child id" : "hvd_87360",
+        "name" : "阿武县",
+        "transcribed" : "Awu Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87284",
+        "name" : "高阳县",
+        "transcribed" : "Gaoyang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "河间郡（前221-前179年）
+秦郡，约治乐成县。⑴一说约汉高帝九年（前198年）置。治乐成县（今河北献县乐寿镇东南河城街村南）。⑶汉文帝二年（前178年）封为河间国。⑷
+
+⑴后晓荣：《秦代政区地理》：“秦河间郡原为赵地，秦统一后，重新区划疆理，分巨鹿郡部分地而设置。郡治不详，《汉志》河间国属县乐成，或许秦河间郡治也为此县。”（社会科学文献出版社2009年版，第362页。）
+⑵周振鹤：《西汉政区地理》，第85页。
+⑶河北省地方志编纂委员会编：《河北省志》第2卷《建置志》，河北人民出版社，1993年，第25页。
+⑷《汉书》卷28下《地理志下》，第6册，第1634页。",
+  "source uri" : ""
+}

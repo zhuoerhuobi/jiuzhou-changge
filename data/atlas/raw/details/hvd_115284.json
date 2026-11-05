@@ -1,0 +1,144 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115284",
+  "sys_id" : "hvd_115284",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣漢郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广汉郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guanghan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-206",
+    "begin rule" : "3",
+    "end" : "597",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.63843",
+    "longitude" : "105.15763",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "23",
+        "end_year" : "265",
+        "child id" : "hvd_44422",
+        "name" : "什邡县",
+        "transcribed" : "Shifang Xian"
+      },
+      {
+        "begin_year" : "306",
+        "end_year" : "556",
+        "child id" : "hvd_44422",
+        "name" : "什邡县",
+        "transcribed" : "Shifang Xian"
+      },
+      {
+        "begin_year" : "554",
+        "end_year" : "582",
+        "child id" : "hvd_82684",
+        "name" : "平氏县",
+        "transcribed" : "Pingshi Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "265",
+        "child id" : "hvd_44416",
+        "name" : "新都县",
+        "transcribed" : "Xindu Xian"
+      },
+      {
+        "begin_year" : "283",
+        "end_year" : "501",
+        "child id" : "hvd_44416",
+        "name" : "新都县",
+        "transcribed" : "Xindu Xian"
+      },
+      {
+        "begin_year" : "552",
+        "end_year" : "582",
+        "child id" : "hvd_44416",
+        "name" : "新都县",
+        "transcribed" : "Xindu Xian"
+      },
+      {
+        "begin_year" : "557",
+        "end_year" : "560",
+        "child id" : "hvd_44423",
+        "name" : "方亭县",
+        "transcribed" : "Fangting Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "216",
+        "child id" : "hvd_44598",
+        "name" : "白水县",
+        "transcribed" : "Baishui Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "216",
+        "child id" : "hvd_44586",
+        "name" : "葭明县",
+        "transcribed" : "Xiaming Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "218",
+        "child id" : "hvd_71084",
+        "name" : "葭萌县",
+        "transcribed" : "Jiameng Xian"
+      },
+      {
+        "begin_year" : "285",
+        "end_year" : "597",
+        "child id" : "hvd_44428",
+        "name" : "雒县",
+        "transcribed" : "Luo Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

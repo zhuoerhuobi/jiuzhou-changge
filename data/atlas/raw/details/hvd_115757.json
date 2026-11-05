@@ -1,0 +1,95 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115757",
+  "sys_id" : "hvd_115757",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "三川郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "三川郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Sanchuan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-298",
+    "begin rule" : "3",
+    "end" : "-206",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.72786",
+    "longitude" : "112.58592",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "249",
+        "end_year" : "-206",
+        "child id" : "hvd_82874",
+        "name" : "巩县",
+        "transcribed" : "Gong Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "-206",
+        "child id" : "hvd_82916",
+        "name" : "新安县",
+        "transcribed" : "Xinan Xian"
+      },
+      {
+        "begin_year" : "-298",
+        "end_year" : "-206",
+        "child id" : "hvd_82759",
+        "name" : "析县",
+        "transcribed" : "Xi Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "-206",
+        "child id" : "hvd_82936",
+        "name" : "陆浑县",
+        "transcribed" : "Luhun Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

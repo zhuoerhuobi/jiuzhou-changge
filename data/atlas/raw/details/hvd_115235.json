@@ -1,0 +1,102 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115235",
+  "sys_id" : "hvd_115235",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "涪州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "涪州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fu Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "3",
+    "end" : "1667",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "29.70278",
+    "longitude" : "107.39096",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1119",
+        "end_year" : "1130",
+        "child id" : "hvd_44692",
+        "name" : "枳县",
+        "transcribed" : "Zhi Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1667",
+        "child id" : "hvd_44694",
+        "name" : "武隆县",
+        "transcribed" : "Wulong Xian"
+      },
+      {
+        "begin_year" : "1131",
+        "end_year" : "1376",
+        "child id" : "hvd_44693",
+        "name" : "武龙县",
+        "transcribed" : "Wulong Xian"
+      },
+      {
+        "begin_year" : "1071",
+        "end_year" : "1074",
+        "child id" : "hvd_44700",
+        "name" : "隆化县",
+        "transcribed" : "Longhua Xian"
+      },
+      {
+        "begin_year" : "1070",
+        "end_year" : "1070",
+        "child id" : "hvd_44699",
+        "name" : "隆化寨",
+        "transcribed" : "Longhuazhai"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

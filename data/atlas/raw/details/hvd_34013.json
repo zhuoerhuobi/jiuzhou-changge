@@ -1,0 +1,128 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_34013",
+  "sys_id" : "hvd_34013",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "萬安軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "万安军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Wanan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "1073",
+    "begin rule" : "4",
+    "end" : "1135",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "18.80062",
+    "longitude" : "110.40747",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "海南省万宁县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1073",
+        "end year" : "1108",
+        "parent id" : "hvd_30182",
+        "name" : "广南西路",
+        "transcribed" : "Guangnanxi Lu"
+      },
+      {
+        "begin year" : "1109",
+        "end year" : "1109",
+        "parent id" : "hvd_30183",
+        "name" : "广西黔南路",
+        "transcribed" : "Guangxiqiannan Lu"
+      },
+      {
+        "begin year" : "1110",
+        "end year" : "1135",
+        "parent id" : "hvd_30184",
+        "name" : "广南西路",
+        "transcribed" : "Guangnanxi Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1073",
+        "end_year" : "1073",
+        "child id" : "hvd_42488",
+        "name" : "万宁县",
+        "transcribed" : "Wanning Xian"
+      },
+      {
+        "begin_year" : "1074",
+        "end_year" : "1135",
+        "child id" : "hvd_42489",
+        "name" : "万宁县",
+        "transcribed" : "Wanning Xian"
+      },
+      {
+        "begin_year" : "1109",
+        "end_year" : "1135",
+        "child id" : "hvd_42465",
+        "name" : "乐会县",
+        "transcribed" : "Lehui Xian"
+      },
+      {
+        "begin_year" : "1073",
+        "end_year" : "1073",
+        "child id" : "hvd_42495",
+        "name" : "陵水县",
+        "transcribed" : "Lingshui Xian"
+      },
+      {
+        "begin_year" : "1080",
+        "end_year" : "1135",
+        "child id" : "hvd_42496",
+        "name" : "陵水县",
+        "transcribed" : "Lingshui Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_34018",
+        "name" : "万安州",
+        "transcribed" : "Wanan Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>万安军（1073-1135年）治所<br><br>宋熙宁六年（1073年），改万安州为万安军，废陵水县为镇入万宁县，属广南西路（1）。军治万宁县，治所即今海南省万宁县。元丰三年（1080年）复置陵水县。辖境相当今海南省万宁县（万泉河流域除外），通什市（毛道地区除外），陵水县，以及保宁县毛感、三道以北地区（2）。大观三年（1109年）割琼州乐会县来属，辖境扩大。绍兴六年（1136年）废军为县，改属琼州（3）。<br><br>————————————————————<br>（1），《宋史》卷90?地理六?广南西路?万安军：“旧万安州，万安郡。熙宁七年，废为军。绍兴六年，废军为万宁县，以军事兼知县事，隶琼州。十三年，复为军。县二：万宁，后复名万安；陵水，熙宁七年为镇，元丰三年复，绍兴六年隶琼州，十三年复来隶。”（北京，中华书局，1977年，7册，2246页）。<br>按：《舆地纪胜》据《会要》作熙宁六年废为万安军，与昌化军、朱崖军同年。从之。<br>（2），所领二县，据宣统元年《广东舆地全图》，辖境相当今海南省万宁县（万泉河流域除外），通什市（毛道地区除外），陵水县，以及保宁县（青出岭以北地区）。<br>（3），《宋史》卷90?地理六?广南西路?南宁军：“旧昌化军，同下州。本儋州，熙宁六年，废州为军。绍兴六年，废昌化、万安、吉阳三军为县，隶琼州。十三年，为军使。十四年复为军，以属县还隶本军。”（北京，中华书局，1977年，7册，2245页）。</body></html>",
+  "source uri" : ""
+}

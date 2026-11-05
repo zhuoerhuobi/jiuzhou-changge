@@ -1,0 +1,81 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35252",
+  "sys_id" : "hvd_35252",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "白州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "白州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bai Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "974",
+    "begin rule" : "4",
+    "end" : "1110",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "22.27587",
+    "longitude" : "109.97141",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西博白县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "974",
+        "end_year" : "1110",
+        "child id" : "hvd_44250",
+        "name" : "博白县",
+        "transcribed" : "Bobai Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "白州（974-1110年）编写者：张修桂
+
+宋开宝七年（974年）析廉州博白县复置1。州治博白县，治所即今广西博白县。辖境相当今广西博白县地区2。政和元年（1111年）废入郁林州3。
+————————————————————
+1，《舆地纪胜》卷111?广南西路?郁林州：开宝五年废白州，以南昌、周罗、建宁入博白。七年复置白州。绍兴六年废白州，以博白县来属。博白县：“开宝五年废白州，以博白县隶廉州，七年复置白州，政和元年再废白州，以县来隶，三年复置州，绍兴六年诏废白州为博白县来隶。”（北京，中华书局，1992年，4册，3499页）。
+《宋史》卷90?地理6?郁林州：“开宝中废郁平、兴德二县。州初治兴业，至道二年徙今治。政和元年废白州，博白来隶。三年复置白州，以博白还旧隶。南渡后废白州，以博白来隶。县二：南流，旧隶牢州，州废来隶，又以废牢州之定川、宕川，党州容山、怀义、抚康、善牢入焉。兴业，以废郁平、兴德入焉。”（中华书局，1977年，7册，2244页）。
+2，据所领县故址及其后政区变迁和《一统志》广西各县沿革，并参考光绪《广西舆地图》，辖境相当今广西博白县地区。
+3，见注1。",
+  "source uri" : ""
+}

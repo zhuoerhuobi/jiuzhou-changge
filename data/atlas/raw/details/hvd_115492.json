@@ -1,0 +1,235 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115492",
+  "sys_id" : "hvd_115492",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "巨鹿郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "巨鹿郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Julu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-198",
+    "begin rule" : "3",
+    "end" : "617",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.92403",
+    "longitude" : "114.87450",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-198",
+        "end_year" : "-155",
+        "child id" : "hvd_87178",
+        "name" : "下曲阳县",
+        "transcribed" : "Xiaquyang Xian"
+      },
+      {
+        "begin_year" : "-144",
+        "end_year" : "-1",
+        "child id" : "hvd_87188",
+        "name" : "堂阳县",
+        "transcribed" : "Tangyang Xian"
+      },
+      {
+        "begin_year" : "-144",
+        "end_year" : "-35",
+        "child id" : "hvd_87188",
+        "name" : "堂阳县",
+        "transcribed" : "Tangyang Xian"
+      },
+      {
+        "begin_year" : "-144",
+        "end_year" : "-123",
+        "child id" : "hvd_87188",
+        "name" : "堂阳县",
+        "transcribed" : "Tangyang Xian"
+      },
+      {
+        "begin_year" : "-124",
+        "end_year" : "25",
+        "child id" : "hvd_87188",
+        "name" : "堂阳县",
+        "transcribed" : "Tangyang Xian"
+      },
+      {
+        "begin_year" : "-122",
+        "end_year" : "25",
+        "child id" : "hvd_87188",
+        "name" : "堂阳县",
+        "transcribed" : "Tangyang Xian"
+      },
+      {
+        "begin_year" : "-154",
+        "end_year" : "-149",
+        "child id" : "hvd_87067",
+        "name" : "宋子侯国",
+        "transcribed" : "Songzi Houguo"
+      },
+      {
+        "begin_year" : "-148",
+        "end_year" : "-1",
+        "child id" : "hvd_87068",
+        "name" : "宋子县",
+        "transcribed" : "Songzi Xian"
+      },
+      {
+        "begin_year" : "-148",
+        "end_year" : "-123",
+        "child id" : "hvd_87068",
+        "name" : "宋子县",
+        "transcribed" : "Songzi Xian"
+      },
+      {
+        "begin_year" : "-148",
+        "end_year" : "-35",
+        "child id" : "hvd_87068",
+        "name" : "宋子县",
+        "transcribed" : "Songzi Xian"
+      },
+      {
+        "begin_year" : "-124",
+        "end_year" : "13",
+        "child id" : "hvd_87068",
+        "name" : "宋子县",
+        "transcribed" : "Songzi Xian"
+      },
+      {
+        "begin_year" : "-122",
+        "end_year" : "13",
+        "child id" : "hvd_87068",
+        "name" : "宋子县",
+        "transcribed" : "Songzi Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-155",
+        "child id" : "hvd_87051",
+        "name" : "巨鹿县",
+        "transcribed" : "Julu Xian"
+      },
+      {
+        "begin_year" : "-198",
+        "end_year" : "-155",
+        "child id" : "hvd_87061",
+        "name" : "廮陶县",
+        "transcribed" : "Yingtao Xian"
+      },
+      {
+        "begin_year" : "617",
+        "end_year" : "617",
+        "child id" : "hvd_45006",
+        "name" : "稾城县",
+        "transcribed" : "Gaocheng Xian"
+      },
+      {
+        "begin_year" : "-144",
+        "end_year" : "-123",
+        "child id" : "hvd_87189",
+        "name" : "经县",
+        "transcribed" : "Jing Xian"
+      },
+      {
+        "begin_year" : "-144",
+        "end_year" : "-35",
+        "child id" : "hvd_87189",
+        "name" : "经县",
+        "transcribed" : "Jing Xian"
+      },
+      {
+        "begin_year" : "-144",
+        "end_year" : "-1",
+        "child id" : "hvd_87189",
+        "name" : "经县",
+        "transcribed" : "Jing Xian"
+      },
+      {
+        "begin_year" : "-124",
+        "end_year" : "-123",
+        "child id" : "hvd_87189",
+        "name" : "经县",
+        "transcribed" : "Jing Xian"
+      },
+      {
+        "begin_year" : "-126",
+        "end_year" : "-1",
+        "child id" : "hvd_87058",
+        "name" : "象氏侯国",
+        "transcribed" : "Xiangshi Hougu"
+      },
+      {
+        "begin_year" : "-126",
+        "end_year" : "-35",
+        "child id" : "hvd_87058",
+        "name" : "象氏侯国",
+        "transcribed" : "Xiangshi Hougu"
+      },
+      {
+        "begin_year" : "-126",
+        "end_year" : "-123",
+        "child id" : "hvd_87058",
+        "name" : "象氏侯国",
+        "transcribed" : "Xiangshi Hougu"
+      },
+      {
+        "begin_year" : "-124",
+        "end_year" : "13",
+        "child id" : "hvd_87058",
+        "name" : "象氏侯国",
+        "transcribed" : "Xiangshi Hougu"
+      },
+      {
+        "begin_year" : "-122",
+        "end_year" : "13",
+        "child id" : "hvd_87058",
+        "name" : "象氏侯国",
+        "transcribed" : "Xiangshi Hougu"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,254 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33047",
+  "sys_id" : "hvd_33047",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guangzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.13462",
+    "longitude" : "113.25607",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广东省广州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1368",
+        "parent id" : "hvd_30142",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      },
+      {
+        "begin year" : "1369",
+        "end year" : "1375",
+        "parent id" : "hvd_30166",
+        "name" : "广东等处行省",
+        "transcribed" : "Guangdongdengc"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30165",
+        "name" : "广东布政使司",
+        "transcribed" : "Guangdong Buzh"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30326",
+        "name" : "广东省",
+        "transcribed" : "Guangdong Shen"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1526",
+        "end_year" : "1911",
+        "child id" : "hvd_42227",
+        "name" : "三水县",
+        "transcribed" : "Sanshui Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42205",
+        "name" : "东莞县",
+        "transcribed" : "Dongguan Xian"
+      },
+      {
+        "begin_year" : "1489",
+        "end_year" : "1495",
+        "child id" : "hvd_42208",
+        "name" : "从化县",
+        "transcribed" : "Conghua Xian"
+      },
+      {
+        "begin_year" : "1496",
+        "end_year" : "1911",
+        "child id" : "hvd_42209",
+        "name" : "从化县",
+        "transcribed" : "Conghua Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42197",
+        "name" : "南海县",
+        "transcribed" : "Nanhai Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42214",
+        "name" : "增城县",
+        "transcribed" : "Zengcheng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42218",
+        "name" : "新会县",
+        "transcribed" : "Xinhui Xian"
+      },
+      {
+        "begin_year" : "1498",
+        "end_year" : "1911",
+        "child id" : "hvd_42228",
+        "name" : "新宁县",
+        "transcribed" : "Xinning Xian"
+      },
+      {
+        "begin_year" : "1573",
+        "end_year" : "1666",
+        "child id" : "hvd_42206",
+        "name" : "新安县",
+        "transcribed" : "Xin'an Xian"
+      },
+      {
+        "begin_year" : "1669",
+        "end_year" : "1911",
+        "child id" : "hvd_42207",
+        "name" : "新安县",
+        "transcribed" : "Xin'an Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42232",
+        "name" : "清远县",
+        "transcribed" : "Qingyuan Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42199",
+        "name" : "番禺县",
+        "transcribed" : "Fanyu Xian"
+      },
+      {
+        "begin_year" : "1685",
+        "end_year" : "1911",
+        "child id" : "hvd_42211",
+        "name" : "花县",
+        "transcribed" : "Hua Xian"
+      },
+      {
+        "begin_year" : "1381",
+        "end_year" : "1402",
+        "child id" : "hvd_42612",
+        "name" : "连山县",
+        "transcribed" : "Lianshan Xian"
+      },
+      {
+        "begin_year" : "1403",
+        "end_year" : "1461",
+        "child id" : "hvd_42613",
+        "name" : "连山县",
+        "transcribed" : "Lianshan Xian"
+      },
+      {
+        "begin_year" : "1462",
+        "end_year" : "1726",
+        "child id" : "hvd_42614",
+        "name" : "连山县",
+        "transcribed" : "Lianshan Xian"
+      },
+      {
+        "begin_year" : "1381",
+        "end_year" : "1726",
+        "child id" : "hvd_42620",
+        "name" : "连州",
+        "transcribed" : "Lian Zhou"
+      },
+      {
+        "begin_year" : "1381",
+        "end_year" : "1726",
+        "child id" : "hvd_42603",
+        "name" : "阳山县",
+        "transcribed" : "Yangshan Xian"
+      },
+      {
+        "begin_year" : "1452",
+        "end_year" : "1911",
+        "child id" : "hvd_42202",
+        "name" : "顺德县",
+        "transcribed" : "Shunde Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_42226",
+        "name" : "香山县",
+        "transcribed" : "Xiangshan Xian"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1731",
+        "child id" : "hvd_42351",
+        "name" : "鹤山县",
+        "transcribed" : "Heshan Xian"
+      },
+      {
+        "begin_year" : "1493",
+        "end_year" : "1911",
+        "child id" : "hvd_42210",
+        "name" : "龙门县",
+        "transcribed" : "Longmen Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33046",
+        "name" : "广州路",
+        "transcribed" : "Guangzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,228 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_121480",
+  "sys_id" : "hvd_121480",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "An Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.87537",
+    "longitude" : "115.81755",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河北安新县安州镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120154",
+        "name" : "保定府",
+        "transcribed" : "Baoding Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135169",
+        "name" : "七级",
+        "transcribed" : "Qiji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135159",
+        "name" : "三台",
+        "transcribed" : "Santai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135151",
+        "name" : "中六里",
+        "transcribed" : "Zhongliuli"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135154",
+        "name" : "于家庄",
+        "transcribed" : "Yujiazhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135163",
+        "name" : "北青村",
+        "transcribed" : "Beiqingcun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135170",
+        "name" : "午门村",
+        "transcribed" : "Wumencun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135153",
+        "name" : "南河村",
+        "transcribed" : "Nanhecun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135164",
+        "name" : "南青村",
+        "transcribed" : "Nanqingcun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135157",
+        "name" : "同口村",
+        "transcribed" : "Tongkoucun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135156",
+        "name" : "向阳村",
+        "transcribed" : "Xiangyangcun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135171",
+        "name" : "坨上铺",
+        "transcribed" : "Tuoshangpu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135152",
+        "name" : "大阳村",
+        "transcribed" : "Dayangcun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135160",
+        "name" : "寨里村",
+        "transcribed" : "Zhailicun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135161",
+        "name" : "小营村",
+        "transcribed" : "Xiaoyingcun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135162",
+        "name" : "张村",
+        "transcribed" : "Zhangcun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135167",
+        "name" : "板桥铺",
+        "transcribed" : "Banqiaopu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135168",
+        "name" : "牛角庄",
+        "transcribed" : "Niujiaozhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135158",
+        "name" : "王寨",
+        "transcribed" : "Wangzhai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135166",
+        "name" : "苏果庄",
+        "transcribed" : "Suguozhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135172",
+        "name" : "闭大口",
+        "transcribed" : "Bidakou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135165",
+        "name" : "陶口村",
+        "transcribed" : "Taokoucun"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_135155",
+        "name" : "韩堡村",
+        "transcribed" : "Hanbaocun"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>直隶省数据（1911年）<br><br>直隶省的聚落数据依据《畿辅舆地全图》（光绪十年（1884年）刻本）和《畿辅舆图》（光绪年间）⑴。由于早期地图存在投影和定位精度问题，不能依据地图图像直接数字化。CHGIS项目使用转移定位法，对聚落位置作重新定位，重新定位的基础数字地图是采用中华人民共和国国家测绘局制作的“1:100万中国数字地图（国际版，1990年时点）（简称ArcChina）”。重新定位的主要依据是地名的延续性，《畿辅舆地全图》中标示的许多聚落在ArcChina的聚落数据（RESPT层）中，都有相同的名称，即同一个地点。此外，参照聚落与河流的位置关系，以及临近聚落之间的相对方位关系，最后确定直隶省1911年聚落的定位。1911年县界走向的主要依据有两个，1）聚落，聚落归属关系在《畿辅舆地全图》中已有明确标示，定位后的1911年聚落位置可以与ArcChina的县界数据（CNTY层）作比较，2）参考界县与河流及山脉等自然要素的相对关系，确定1911年县界在ArcChina底图上的位置，如果相同，则使用CNTY层数据，如果不相同，依据以上关系重新绘制。府级界线据县级界线合并而成，省级界线处理方法相同。《畿辅舆地全图》代表1884年前的政区设置，参考《清代政区沿革综表》（牛平汉主编，中国地图出版社出版，1990年）直隶政区变化情况，同时参考《中国新舆图》（商务印书馆，民国二年（1913年））的政区设置和府界走向，对政区设置情况作了校对。<br><br>⑴《畿辅舆图》（成文出版社影印本题为《畿辅舆地全图》）。该图分幅与《畿辅舆地全图》相同，但图面质量比《畿辅舆地全图》差，而图后的图说比《畿辅舆地全图》详细。《畿辅舆地全图》是《畿辅通志》的舆图部分，成于光绪十年。《畿辅舆图》估计应是光绪年间编修会典时，依照会典馆体例，在《畿辅舆地全图》基础上重新编绘的地图，只是文字作了修补。</body></html>",
+  "source uri" : ""
+}

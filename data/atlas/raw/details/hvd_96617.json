@@ -1,0 +1,270 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_96617",
+  "sys_id" : "hvd_96617",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "保寧府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "保宁府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Baoning Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1279",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.58314",
+    "longitude" : "105.96947",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "四川省阆中县县治保宁镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1279",
+        "end year" : "1302",
+        "parent id" : "hvd_112028",
+        "name" : "四川行省",
+        "transcribed" : "Sichuan Xingsheng"
+      },
+      {
+        "begin year" : "1303",
+        "end year" : "1367",
+        "parent id" : "hvd_112028",
+        "name" : "四川行省",
+        "transcribed" : "Sichuan Xingsheng"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1375",
+        "parent id" : "hvd_112061",
+        "name" : "四川布政使司",
+        "transcribed" : "Sichuanbuzhengshisi"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1643",
+        "parent id" : "hvd_112061",
+        "name" : "四川布政使司",
+        "transcribed" : "Sichuanbuzhengshisi"
+      },
+      {
+        "begin year" : "1644",
+        "end year" : "1644",
+        "parent id" : "hvd_112105",
+        "name" : "四川省",
+        "transcribed" : "Sichuan Sheng"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_112105",
+        "name" : "四川省",
+        "transcribed" : "Sichuan Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1276",
+        "end_year" : "1278",
+        "child id" : "hvd_44572",
+        "name" : "南部县",
+        "transcribed" : "Nanbu Xian"
+      },
+      {
+        "begin_year" : "1279",
+        "end_year" : "1282",
+        "child id" : "hvd_44572",
+        "name" : "南部县",
+        "transcribed" : "Nanbu Xian"
+      },
+      {
+        "begin_year" : "1297",
+        "end_year" : "1376",
+        "child id" : "hvd_44572",
+        "name" : "南部县",
+        "transcribed" : "Nanbu Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_44573",
+        "name" : "南部县",
+        "transcribed" : "Nanbu Xian"
+      },
+      {
+        "begin_year" : "1276",
+        "end_year" : "1278",
+        "child id" : "hvd_44579",
+        "name" : "奉国县",
+        "transcribed" : "Fengguo Xian"
+      },
+      {
+        "begin_year" : "1279",
+        "end_year" : "1282",
+        "child id" : "hvd_44579",
+        "name" : "奉国县",
+        "transcribed" : "Fengguo Xian"
+      },
+      {
+        "begin_year" : "1389",
+        "end_year" : "1911",
+        "child id" : "hvd_44592",
+        "name" : "广元县",
+        "transcribed" : "Guangyuan Xian"
+      },
+      {
+        "begin_year" : "1276",
+        "end_year" : "1278",
+        "child id" : "hvd_44574",
+        "name" : "新井县",
+        "transcribed" : "Xinjing Xian"
+      },
+      {
+        "begin_year" : "1279",
+        "end_year" : "1282",
+        "child id" : "hvd_44574",
+        "name" : "新井县",
+        "transcribed" : "Xinjing Xian"
+      },
+      {
+        "begin_year" : "1276",
+        "end_year" : "1278",
+        "child id" : "hvd_44576",
+        "name" : "新政县",
+        "transcribed" : "Xinzheng Xian"
+      },
+      {
+        "begin_year" : "1279",
+        "end_year" : "1282",
+        "child id" : "hvd_44576",
+        "name" : "新政县",
+        "transcribed" : "Xinzheng Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_44597",
+        "name" : "昭化县",
+        "transcribed" : "Zhaohua Xian"
+      },
+      {
+        "begin_year" : "1276",
+        "end_year" : "1278",
+        "child id" : "hvd_44581",
+        "name" : "苍溪县",
+        "transcribed" : "Cangxi Xian"
+      },
+      {
+        "begin_year" : "1279",
+        "end_year" : "1282",
+        "child id" : "hvd_44581",
+        "name" : "苍溪县",
+        "transcribed" : "Cangxi Xian"
+      },
+      {
+        "begin_year" : "1297",
+        "end_year" : "1376",
+        "child id" : "hvd_44581",
+        "name" : "苍溪县",
+        "transcribed" : "Cangxi Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_44582",
+        "name" : "苍溪县",
+        "transcribed" : "Cangxi Xian"
+      },
+      {
+        "begin_year" : "1276",
+        "end_year" : "1278",
+        "child id" : "hvd_44578",
+        "name" : "西水县",
+        "transcribed" : "Xishui Xian"
+      },
+      {
+        "begin_year" : "1279",
+        "end_year" : "1282",
+        "child id" : "hvd_44578",
+        "name" : "西水县",
+        "transcribed" : "Xishui Xian"
+      },
+      {
+        "begin_year" : "1344",
+        "end_year" : "1387",
+        "child id" : "hvd_44613",
+        "name" : "通江县",
+        "transcribed" : "Tongjiang Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_44614",
+        "name" : "通江县",
+        "transcribed" : "Tongjiang Xian"
+      },
+      {
+        "begin_year" : "1276",
+        "end_year" : "1278",
+        "child id" : "hvd_44560",
+        "name" : "阆中县",
+        "transcribed" : "Langzhong Xian"
+      },
+      {
+        "begin_year" : "1279",
+        "end_year" : "1282",
+        "child id" : "hvd_44560",
+        "name" : "阆中县",
+        "transcribed" : "Langzhong Xian"
+      },
+      {
+        "begin_year" : "1297",
+        "end_year" : "1911",
+        "child id" : "hvd_44560",
+        "name" : "阆中县",
+        "transcribed" : "Langzhong Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "保宁府（1279---1911）           治今四川省阆中县县治保宁镇（释文待补）",
+  "source uri" : ""
+}

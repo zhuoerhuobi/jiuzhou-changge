@@ -1,0 +1,72 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88500",
+  "sys_id" : "hvd_88500",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "朝陽府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "朝阳府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chaoyang Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1903",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "41.58008",
+    "longitude" : "120.45078",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今辽宁朝阳市城区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "朝阳府（1903-1911）
+清光绪二十九年（1903年）析承德府地置。⑴治所即今辽宁朝阳市。⑵领建昌、阜新、建平三县。光绪三十三年（1907年）十二月增领绥东县。⑶至清末未变。
+
+⑴《德宗实录》卷514，光绪二十九年四月甲午：“改热河朝阳县为朝阳府，并添设阜新、建平、隆化三县，从热河都统锡良请也。”（《清实录》，第58册，第792页下）
+⑵牛平汉：《清代政区沿革综表》，第31页。
+⑶《德宗实录》卷585，光绪三十三年十二月戊寅，《清实录》，第59册，第731页上。",
+  "source uri" : ""
+}

@@ -1,0 +1,263 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115311",
+  "sys_id" : "hvd_115311",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "漢中府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "汉中府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hanzhongfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "934",
+    "begin rule" : "3",
+    "end" : "1911",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.07649",
+    "longitude" : "107.03519",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1374",
+        "end_year" : "1911",
+        "child id" : "hvd_71071",
+        "name" : "凤县",
+        "transcribed" : "Feng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_70987",
+        "name" : "南郑县",
+        "transcribed" : "Nanzheng Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1643",
+        "child id" : "hvd_71005",
+        "name" : "城固县",
+        "transcribed" : "Chenggu Xian"
+      },
+      {
+        "begin_year" : "1485",
+        "end_year" : "1911",
+        "child id" : "hvd_71100",
+        "name" : "宁羌州",
+        "transcribed" : "Ningqiang Zhou"
+      },
+      {
+        "begin_year" : "1802",
+        "end_year" : "1911",
+        "child id" : "hvd_71141",
+        "name" : "定远厅",
+        "transcribed" : "Dingyuan Ting"
+      },
+      {
+        "begin_year" : "1372",
+        "end_year" : "1376",
+        "child id" : "hvd_71161",
+        "name" : "平利县",
+        "transcribed" : "Pingli Xian"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1594",
+        "child id" : "hvd_71162",
+        "name" : "平利县",
+        "transcribed" : "Pingli Xian"
+      },
+      {
+        "begin_year" : "1559",
+        "end_year" : "1582",
+        "child id" : "hvd_71241",
+        "name" : "汉阴县",
+        "transcribed" : "Hanyin Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1376",
+        "child id" : "hvd_71108",
+        "name" : "沔县",
+        "transcribed" : "Mian Xian"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1483",
+        "child id" : "hvd_71109",
+        "name" : "沔县",
+        "transcribed" : "Mian Xian"
+      },
+      {
+        "begin_year" : "1559",
+        "end_year" : "1911",
+        "child id" : "hvd_71109",
+        "name" : "沔县",
+        "transcribed" : "Mian Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1373",
+        "child id" : "hvd_71107",
+        "name" : "沔州",
+        "transcribed" : "Mian Zhou"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1911",
+        "child id" : "hvd_71021",
+        "name" : "洋县",
+        "transcribed" : "Yang Xian"
+      },
+      {
+        "begin_year" : "1372",
+        "end_year" : "1475",
+        "child id" : "hvd_71178",
+        "name" : "洵阳县",
+        "transcribed" : "Xunyang Xian"
+      },
+      {
+        "begin_year" : "1476",
+        "end_year" : "1595",
+        "child id" : "hvd_71179",
+        "name" : "洵阳县",
+        "transcribed" : "Xunyang Xian"
+      },
+      {
+        "begin_year" : "1765",
+        "end_year" : "1911",
+        "child id" : "hvd_71142",
+        "name" : "留坝厅",
+        "transcribed" : "Liuba Ting"
+      },
+      {
+        "begin_year" : "1283",
+        "end_year" : "1369",
+        "child id" : "hvd_71138",
+        "name" : "略阳县",
+        "transcribed" : "Lveyang Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1377",
+        "child id" : "hvd_71138",
+        "name" : "略阳县",
+        "transcribed" : "Lveyang Xian"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1484",
+        "child id" : "hvd_71139",
+        "name" : "略阳县",
+        "transcribed" : "Lveyang Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_71139",
+        "name" : "略阳县",
+        "transcribed" : "Lveyang Xian"
+      },
+      {
+        "begin_year" : "1477",
+        "end_year" : "1594",
+        "child id" : "hvd_71208",
+        "name" : "白河",
+        "transcribed" : "Baihe"
+      },
+      {
+        "begin_year" : "1559",
+        "end_year" : "1582",
+        "child id" : "hvd_71221",
+        "name" : "石泉县",
+        "transcribed" : "Shiquan Xian"
+      },
+      {
+        "begin_year" : "1202",
+        "end_year" : "1376",
+        "child id" : "hvd_70997",
+        "name" : "褒城县",
+        "transcribed" : "Baocheng Xian"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1643",
+        "child id" : "hvd_70998",
+        "name" : "褒城县",
+        "transcribed" : "Baocheng Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_70998",
+        "name" : "褒城县",
+        "transcribed" : "Baocheng Xian"
+      },
+      {
+        "begin_year" : "1377",
+        "end_year" : "1377",
+        "child id" : "hvd_71034",
+        "name" : "西乡县",
+        "transcribed" : "Xixiang Xian"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1801",
+        "child id" : "hvd_71035",
+        "name" : "西乡县",
+        "transcribed" : "Xixiang Xian"
+      },
+      {
+        "begin_year" : "1802",
+        "end_year" : "1911",
+        "child id" : "hvd_71036",
+        "name" : "西乡县",
+        "transcribed" : "Xixiang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

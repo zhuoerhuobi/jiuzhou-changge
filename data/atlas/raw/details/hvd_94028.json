@@ -1,0 +1,118 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_94028",
+  "sys_id" : "hvd_94028",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "汾州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "汾州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fen Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1376",
+    "begin rule" : "4",
+    "end" : "1594",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.26340",
+    "longitude" : "111.77903",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今山西汾阳市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1376",
+        "end year" : "1594",
+        "parent id" : "hvd_112103",
+        "name" : "山西省",
+        "transcribed" : "Shanxi Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1265",
+        "end_year" : "1375",
+        "child id" : "hvd_95148",
+        "name" : "介休县",
+        "transcribed" : "Jiexiu Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1594",
+        "child id" : "hvd_95148",
+        "name" : "介休县",
+        "transcribed" : "Jiexiu Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1375",
+        "child id" : "hvd_95174",
+        "name" : "平遥县",
+        "transcribed" : "Pingyao Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1594",
+        "child id" : "hvd_95174",
+        "name" : "平遥县",
+        "transcribed" : "Pingyao Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "汾州（1376-1594年）治所和界线（王尚义、王杰瑜编写）
+
+洪武九年（1376年）汾州直隶山西承宣布政使司，孝义、平遥、介休3县改隶汾州直隶州，辖区缩小①。明万历二十三年（1595），改汾州为汾州府。治所在今汾阳市①。领汾阳、孝义、平遥、介休、石楼、临县、宁乡、永宁七州县。
+
+注：
+①《明史》卷四十一《志》第十七?地理二?山西
+太原府元冀宁路，属河东山西道宣慰司。洪武元年十二月改为太原府，领州五，县二十：阳曲、太原、榆次、太谷、祁、徐沟、清源、交城、文水、寿阳、盂、静乐、河曲。
+平定州，领县一：乐平。
+忻州，县一：定襄。
+代州，洪，领县三：五台、繁峙、崞。
+岢岚州，领县二：岚、兴。
+保德州。
+又汾州府，元汾州，属冀宁路。洪武九年直隶布政司。万历二十三年五月升为府。领州一，县七。
+永宁州，元石州，属冀宁路。洪武初，以州治离石县省入。隆庆元年更名。万历二十三年五月来属。领县一。宁乡州南。
+临，府西北。元临州，属冀宁路。洪武二年降为县。万历二十三年五月来属。
+（中华书局P958～961，1974年。）
+②《明史?地理二》汾州府：“万历二十三年五月升为府。领州一，县七。东西距离布政司二百里。”即汾阳、孝义、平遥、介休、石楼、临、永宁州、宁乡。（中华书局1974年4月第1版，卷四十一，965—966页）",
+  "source uri" : ""
+}

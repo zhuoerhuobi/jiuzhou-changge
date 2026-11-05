@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_42868",
+  "sys_id" : "hvd_42868",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "高郵州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "高邮州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Gaoyou Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.79071",
+    "longitude" : "119.43733",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江苏高邮县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1911",
+        "parent id" : "hvd_33309",
+        "name" : "扬州府",
+        "transcribed" : "Yangzhou Fu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>高邮州（1368-1911年）治所（王文楚编写）<br><br>明洪武元年（1368年）降高邮府为高邮州，属扬州府（1）。治今江苏高邮市（2）。清因之（3）。民国元年（1912年）改为高邮县（4）。<br><br>注：<br>（1）《明史》卷40《地理志一》，北京，中华书局，1974年，4册，917页。<br>（2）牛平汉《明代政区沿革综表》，北京，中国地图出版社出版，1997年，36页。<br>（3)清《嘉庆一统志》卷96《扬州府·建置沿革》，《四部丛刊续编》，商务印书馆，1934年，32册，4页。<br>（4）《中华民国行政区域简表》：高邮县，“旧高邮州，民国元年（1912年）一月改县。”（内政部编，商务印书馆印行，1947年，12页）</body></html>",
+  "source uri" : ""
+}

@@ -1,0 +1,114 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112511",
+  "sys_id" : "hvd_112511",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "東海郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "东海郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Donghai Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "58",
+    "begin rule" : "3",
+    "end" : "211",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.62110",
+    "longitude" : "118.33465",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "山东郯城县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "58",
+        "end year" : "211",
+        "parent id" : "hvd_113655",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "58",
+        "end_year" : "197",
+        "child id" : "hvd_45297",
+        "name" : "合乡县",
+        "transcribed" : "Hexiang Xian"
+      },
+      {
+        "begin_year" : "206",
+        "end_year" : "211",
+        "child id" : "hvd_45297",
+        "name" : "合乡县",
+        "transcribed" : "Hexiang Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "205",
+        "child id" : "hvd_45216",
+        "name" : "戚县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "58",
+        "end_year" : "197",
+        "child id" : "hvd_45213",
+        "name" : "昌虑县",
+        "transcribed" : "Changlv Xian"
+      },
+      {
+        "begin_year" : "206",
+        "end_year" : "211",
+        "child id" : "hvd_45213",
+        "name" : "昌虑县",
+        "transcribed" : "Changlv Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_112510",
+        "name" : "东海国",
+        "transcribed" : "Donghai Guo"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

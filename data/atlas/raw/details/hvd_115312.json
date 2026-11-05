@@ -1,0 +1,207 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115312",
+  "sys_id" : "hvd_115312",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "漢中郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "汉中郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hanzhong Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-325",
+    "begin rule" : "3",
+    "end" : "959",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.02875",
+    "longitude" : "107.08756",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "23",
+        "end_year" : "199",
+        "child id" : "hvd_45934",
+        "name" : "上庸县",
+        "transcribed" : "Shangyong Xian"
+      },
+      {
+        "begin_year" : "554",
+        "end_year" : "580",
+        "child id" : "hvd_70984",
+        "name" : "光义县",
+        "transcribed" : "Guangyi Xian"
+      },
+      {
+        "begin_year" : "267",
+        "end_year" : "419",
+        "child id" : "hvd_71006",
+        "name" : "兴道县",
+        "transcribed" : "Xingdao Xian"
+      },
+      {
+        "begin_year" : "219",
+        "end_year" : "280",
+        "child id" : "hvd_71022",
+        "name" : "南乡县",
+        "transcribed" : "Nanxiang Xian"
+      },
+      {
+        "begin_year" : "619",
+        "end_year" : "619",
+        "child id" : "hvd_71001",
+        "name" : "唐固县",
+        "transcribed" : "Tanggu Xian"
+      },
+      {
+        "begin_year" : "620",
+        "end_year" : "625",
+        "child id" : "hvd_71002",
+        "name" : "唐固县",
+        "transcribed" : "Tanggu Xian"
+      },
+      {
+        "begin_year" : "626",
+        "end_year" : "627",
+        "child id" : "hvd_71003",
+        "name" : "唐固县",
+        "transcribed" : "Tanggu Xian"
+      },
+      {
+        "begin_year" : "629",
+        "end_year" : "959",
+        "child id" : "hvd_71005",
+        "name" : "城固县",
+        "transcribed" : "Chenggu Xian"
+      },
+      {
+        "begin_year" : "-325",
+        "end_year" : "499",
+        "child id" : "hvd_70999",
+        "name" : "成固县",
+        "transcribed" : "Chenggu Xian"
+      },
+      {
+        "begin_year" : "-312",
+        "end_year" : "13",
+        "child id" : "hvd_45921",
+        "name" : "房陵县",
+        "transcribed" : "Fangling Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "199",
+        "child id" : "hvd_45921",
+        "name" : "房陵县",
+        "transcribed" : "Fangling Xian"
+      },
+      {
+        "begin_year" : "215",
+        "end_year" : "218",
+        "child id" : "hvd_45921",
+        "name" : "房陵县",
+        "transcribed" : "Fangling Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "13",
+        "child id" : "hvd_45948",
+        "name" : "武陵县",
+        "transcribed" : "Wuling Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "29",
+        "child id" : "hvd_45948",
+        "name" : "武陵县",
+        "transcribed" : "Wuling Xian"
+      },
+      {
+        "begin_year" : "411",
+        "end_year" : "432",
+        "child id" : "hvd_70991",
+        "name" : "苞中县",
+        "transcribed" : "Baozhong Xian"
+      },
+      {
+        "begin_year" : "281",
+        "end_year" : "504",
+        "child id" : "hvd_71023",
+        "name" : "西乡县",
+        "transcribed" : "Xixiang Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "214",
+        "child id" : "hvd_71194",
+        "name" : "锡县",
+        "transcribed" : "Xi Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_71193",
+        "name" : "锡治县",
+        "transcribed" : "Xizhi Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "13",
+        "child id" : "hvd_45959",
+        "name" : "长利县",
+        "transcribed" : "Changli Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "29",
+        "child id" : "hvd_45959",
+        "name" : "长利县",
+        "transcribed" : "Changli Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

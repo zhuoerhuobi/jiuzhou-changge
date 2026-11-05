@@ -1,0 +1,98 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87639",
+  "sys_id" : "hvd_87639",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "保州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "保州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bao Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "981",
+    "begin rule" : "4",
+    "end" : "1124",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.85570",
+    "longitude" : "115.50209",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北保定市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "981",
+        "end year" : "1072",
+        "parent id" : "hvd_111910",
+        "name" : "河北西路",
+        "transcribed" : "Hebeixi Lu"
+      },
+      {
+        "begin year" : "1073",
+        "end year" : "1124",
+        "parent id" : "hvd_111910",
+        "name" : "河北西路",
+        "transcribed" : "Hebeixi Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "981",
+        "end_year" : "1124",
+        "child id" : "hvd_44742",
+        "name" : "保塞县",
+        "transcribed" : "Baosai Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_44741",
+        "name" : "清苑县",
+        "transcribed" : "Qingyuan Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "保州（981年-1124年）
+北宋太平兴国六年（981年）六月置。⑴治保塞县（今河北保定市区）。⑵隶河北西路。宣和七年（1125年）安肃县、博野县来隶，⑵辖境扩大。
+
+⑴《元丰九域志》卷2《河北路》，中华书局，第86页。
+⑵《宋会要辑稿》方域五之三四：“安肃军，太平兴国六年以易州宥戎镇地置静戎军。景德元年改。宣和七年升为军，隶保州。安肃县，六年以遂城县三乡为静戎县，景德元年改。”（第8册，第7400页上）
+按：据《宋史?地理志》记载，当是宣和七年废安肃军。据《宋会要辑稿》，安肃县当是并入保州。",
+  "source uri" : ""
+}

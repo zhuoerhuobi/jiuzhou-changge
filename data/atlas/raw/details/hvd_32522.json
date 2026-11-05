@@ -1,0 +1,142 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32522",
+  "sys_id" : "hvd_32522",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "建昌軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "建昌军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jianchang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "979",
+    "begin rule" : "4",
+    "end" : "1276",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.55972",
+    "longitude" : "116.62745",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江西南城县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "979",
+        "end year" : "996",
+        "parent id" : "hvd_30137",
+        "name" : "江南西路",
+        "transcribed" : "Jiangnanxi Lu"
+      },
+      {
+        "begin year" : "997",
+        "end year" : "1019",
+        "parent id" : "hvd_30042",
+        "name" : "江南路",
+        "transcribed" : "Jiangnan Lu"
+      },
+      {
+        "begin year" : "1020",
+        "end year" : "1129",
+        "parent id" : "hvd_30138",
+        "name" : "江南西路",
+        "transcribed" : "Jiangnanxi Lu"
+      },
+      {
+        "begin year" : "1130",
+        "end year" : "1130",
+        "parent id" : "hvd_30044",
+        "name" : "江南路",
+        "transcribed" : "Jiangnan Lu"
+      },
+      {
+        "begin year" : "1131",
+        "end year" : "1133",
+        "parent id" : "hvd_30045",
+        "name" : "江南东路",
+        "transcribed" : "Jiangnandong Lu"
+      },
+      {
+        "begin year" : "1134",
+        "end year" : "1276",
+        "parent id" : "hvd_30139",
+        "name" : "江南西路",
+        "transcribed" : "Jiangnanxi Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "991",
+        "end_year" : "1276",
+        "child id" : "hvd_40986",
+        "name" : "南丰县",
+        "transcribed" : "Nanfeng Xian"
+      },
+      {
+        "begin_year" : "979",
+        "end_year" : "1276",
+        "child id" : "hvd_40982",
+        "name" : "南城县",
+        "transcribed" : "Nancheng Xian"
+      },
+      {
+        "begin_year" : "1138",
+        "end_year" : "1276",
+        "child id" : "hvd_40988",
+        "name" : "广昌县",
+        "transcribed" : "Guangchang Xian"
+      },
+      {
+        "begin_year" : "1138",
+        "end_year" : "1276",
+        "child id" : "hvd_40983",
+        "name" : "新城县",
+        "transcribed" : "Xincheng Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32521",
+        "name" : "建武军",
+        "transcribed" : "Jianwu Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>建昌军（979-1276年）治所（钱林书编写）<br><br>北宋太平兴国四年（979年）改建武军置，治南城县（今江西南城县）。领南城县。（1）淳化二年（991年）抚州南丰县来隶建昌军，辖区扩大。南宋绍兴八年（1138年）增领新城、广昌县。（2）元至元十四年（1277年），改为建昌路。（3）<br><br>注：<br>（1）《太平寰宇记》卷110《江南西道八·建昌军》建昌军：“理南城县。本抚州南城县，开宝二年（969年），伪唐置建武军。皇朝太平兴国四年（979年）改为建昌军。领县一：南城。”（金陵书局，光绪八年刊本，21册，9页）<br>（2）《宋史》卷88《江南西路·建昌军》：领南城、南丰县。“南渡后，增县二：新城，绍兴八年（1138年），析南城五乡置。广昌，绍兴八年，析南丰南境三乡置。”而南城县下曰：“淳化二年（991年），自抚州来隶。”（北京，中华书局，1977年，7册，2192页）按：南城县早已为建昌军治，不能淳化二年才从抚州来隶。据《元丰九域志》，此乃南丰县下注文，错简于此。<br>（3）《元史》卷62《江西等处行中书省》建昌路：宋为建昌军，“元至元十四年（1277年），改建昌路总管府。”（北京，中华书局，1976年，5册，1514页）</body></html>",
+  "source uri" : ""
+}

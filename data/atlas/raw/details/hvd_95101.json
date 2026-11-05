@@ -1,0 +1,122 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_95101",
+  "sys_id" : "hvd_95101",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "代州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "代州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dai Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1375",
+    "begin rule" : "4",
+    "end" : "1723",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.06039",
+    "longitude" : "112.94904",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今山西代县县城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1375",
+        "end year" : "1723",
+        "parent id" : "hvd_94021",
+        "name" : "太原府",
+        "transcribed" : "Taiyuan Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1375",
+        "end_year" : "1723",
+        "child id" : "hvd_95133",
+        "name" : "五台县",
+        "transcribed" : "Wutai Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1723",
+        "child id" : "hvd_95117",
+        "name" : "崞县",
+        "transcribed" : "Guo Xian"
+      },
+      {
+        "begin_year" : "1375",
+        "end_year" : "1574",
+        "child id" : "hvd_95111",
+        "name" : "繁峙县",
+        "transcribed" : "Fanzhi Xian"
+      },
+      {
+        "begin_year" : "1467",
+        "end_year" : "1586",
+        "child id" : "hvd_95112",
+        "name" : "繁峙县",
+        "transcribed" : "Fanzhi Xian"
+      },
+      {
+        "begin_year" : "1587",
+        "end_year" : "1723",
+        "child id" : "hvd_95113",
+        "name" : "繁峙县",
+        "transcribed" : "Fanzhi Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "代州（1374～1723年）
+
+明洪武八年（1375年），改代县为代州，属太原府。治所在今代县县城①。清雍正二年（1724年），代州升为直隶州②。
+
+注：
+①《大清一统志》卷一百十四
+代州，“明洪武三年废为代县，八年复曰代州，属太原府。本朝因之，雍正二年升为直隶州，属山西省。”领县三：五台、繁峙、崞县。
+雍正《山西通志》卷五《沿革三》
+代州，“明洪武二年改为县，八年复为州，隶太原府。国朝因之，雍正二年改为直隶州。统五台、繁峙、崞三县。”
+按：《大清一统志》云：明洪武三年，代州废为代县。恐误。
+②《清史稿》卷六十《志》三十五?地理七
+代州直隶州：冲，繁，难。“雁平道驻。明，太原府属州。雍正二年升，仍所领。”领县三。五台难。崞冲。繁峙简。（中华书局2039～2040，1977年）
+《清世宗实录》卷之十九
+雍正二年。甲辰。闰四月。己卯。户部等衙门议覆。山西巡抚诺岷疏言、晋省太原、平阳二府。地方辽远。请改设直隶州分辖。定襄、静乐二县、分隶忻州。五台、繁峙、崞县三县、分隶代州。",
+  "source uri" : ""
+}

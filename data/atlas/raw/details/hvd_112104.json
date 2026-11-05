@@ -1,0 +1,95 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112104",
+  "sys_id" : "hvd_112104",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "陝西省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "陕西省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Shanxi Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1644",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.24642",
+    "longitude" : "108.90698",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "陕西省西安市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1644",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_70856",
+        "name" : "乾州直隶州",
+        "transcribed" : "Qian Zhou Zhil"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1734",
+        "child id" : "hvd_70842",
+        "name" : "耀州直隶州",
+        "transcribed" : "Yaozhou Zhiliz"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_70863",
+        "name" : "邠州直隶州",
+        "transcribed" : "Bin Zhou Zhili"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

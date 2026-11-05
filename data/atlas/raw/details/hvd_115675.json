@@ -1,0 +1,123 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115675",
+  "sys_id" : "hvd_115675",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "平陽府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "平阳府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Pingyang Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "632",
+    "begin rule" : "3",
+    "end" : "1304",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.07804",
+    "longitude" : "111.51543",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "979",
+        "end_year" : "1233",
+        "child id" : "hvd_95421",
+        "name" : "临汾县",
+        "transcribed" : "Linfen Xian"
+      },
+      {
+        "begin_year" : "979",
+        "end_year" : "1265",
+        "child id" : "hvd_95464",
+        "name" : "冀氏县",
+        "transcribed" : "Jishi Xian"
+      },
+      {
+        "begin_year" : "632",
+        "end_year" : "1233",
+        "child id" : "hvd_95459",
+        "name" : "岳阳县",
+        "transcribed" : "Yueyang Xian"
+      },
+      {
+        "begin_year" : "1220",
+        "end_year" : "1304",
+        "child id" : "hvd_95385",
+        "name" : "忠孝县",
+        "transcribed" : "Zhongxiao Xian"
+      },
+      {
+        "begin_year" : "982",
+        "end_year" : "1233",
+        "child id" : "hvd_95384",
+        "name" : "汾西县",
+        "transcribed" : "Fenxi Xian"
+      },
+      {
+        "begin_year" : "982",
+        "end_year" : "1233",
+        "child id" : "hvd_95393",
+        "name" : "洪洞县",
+        "transcribed" : "Hongdong Xian"
+      },
+      {
+        "begin_year" : "984",
+        "end_year" : "1022",
+        "child id" : "hvd_95445",
+        "name" : "襄陵县",
+        "transcribed" : "Xiangling Xian"
+      },
+      {
+        "begin_year" : "984",
+        "end_year" : "1233",
+        "child id" : "hvd_95446",
+        "name" : "襄陵县",
+        "transcribed" : "Xiangling Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

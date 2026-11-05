@@ -1,0 +1,247 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32850",
+  "sys_id" : "hvd_32850",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "辰州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "辰州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chen Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "758",
+    "begin rule" : "4",
+    "end" : "1276",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.45819",
+    "longitude" : "110.39697",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南沅陵县驻地",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "758",
+        "end year" : "761",
+        "parent id" : "hvd_30214",
+        "name" : "黔中采访处置经略使",
+        "transcribed" : "Qianzhong Caif"
+      },
+      {
+        "begin year" : "762",
+        "end year" : "762",
+        "parent id" : "hvd_30215",
+        "name" : "黔中观察使",
+        "transcribed" : "Qianzhong Guan"
+      },
+      {
+        "begin year" : "763",
+        "end year" : "768",
+        "parent id" : "hvd_30216",
+        "name" : "黔中采访处置经略使",
+        "transcribed" : "Qianzhong Caif"
+      },
+      {
+        "begin year" : "769",
+        "end year" : "776",
+        "parent id" : "hvd_30217",
+        "name" : "辰溪巫锦业五州都团练守",
+        "transcribed" : "Chenxiwujinyew"
+      },
+      {
+        "begin year" : "777",
+        "end year" : "784",
+        "parent id" : "hvd_30218",
+        "name" : "黔州经略招讨观察使",
+        "transcribed" : "Qianzhou Jingl"
+      },
+      {
+        "begin year" : "785",
+        "end year" : "786",
+        "parent id" : "hvd_30219",
+        "name" : "黔州观察使",
+        "transcribed" : "Qianzhou Guanc"
+      },
+      {
+        "begin year" : "787",
+        "end year" : "889",
+        "parent id" : "hvd_30220",
+        "name" : "黔州观察使",
+        "transcribed" : "Qianzhou Guanc"
+      },
+      {
+        "begin year" : "890",
+        "end year" : "902",
+        "parent id" : "hvd_30221",
+        "name" : "武泰军节度使",
+        "transcribed" : "Wutaijun Jiedu"
+      },
+      {
+        "begin year" : "903",
+        "end year" : "906",
+        "parent id" : "hvd_30222",
+        "name" : "武泰军节度使",
+        "transcribed" : "Wutaijun Jiedu"
+      },
+      {
+        "begin year" : "907",
+        "end year" : "964",
+        "parent id" : "hvd_30223",
+        "name" : "武泰军节度使",
+        "transcribed" : "Wutaijun Jiedushi"
+      },
+      {
+        "begin year" : "979",
+        "end year" : "984",
+        "parent id" : "hvd_30171",
+        "name" : "荆湖北路",
+        "transcribed" : "Jinghubei Lu"
+      },
+      {
+        "begin year" : "985",
+        "end year" : "998",
+        "parent id" : "hvd_30172",
+        "name" : "荆湖路",
+        "transcribed" : "Jinghu Lu"
+      },
+      {
+        "begin year" : "999",
+        "end year" : "1130",
+        "parent id" : "hvd_30174",
+        "name" : "荆湖北路",
+        "transcribed" : "Jinghubei Lu"
+      },
+      {
+        "begin year" : "1131",
+        "end year" : "1131",
+        "parent id" : "hvd_30176",
+        "name" : "荆湖西路",
+        "transcribed" : "Jinghuxi Lu"
+      },
+      {
+        "begin year" : "1132",
+        "end year" : "1135",
+        "parent id" : "hvd_30178",
+        "name" : "荆湖北路",
+        "transcribed" : "Jinghubei Lu"
+      },
+      {
+        "begin year" : "1136",
+        "end year" : "1274",
+        "parent id" : "hvd_30179",
+        "name" : "荆湖北路",
+        "transcribed" : "Jinghubei Lu"
+      },
+      {
+        "begin year" : "1275",
+        "end year" : "1275",
+        "parent id" : "hvd_30164",
+        "name" : "荆湖等路行省",
+        "transcribed" : "Jinghudenglu X"
+      },
+      {
+        "begin year" : "1276",
+        "end year" : "1276",
+        "parent id" : "hvd_30167",
+        "name" : "潭州行省",
+        "transcribed" : "Tanzhou Xingsh"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "758",
+        "end_year" : "1276",
+        "child id" : "hvd_41800",
+        "name" : "卢溪县",
+        "transcribed" : "Luxi Xian"
+      },
+      {
+        "begin_year" : "982",
+        "end_year" : "1073",
+        "child id" : "hvd_42084",
+        "name" : "招谕县",
+        "transcribed" : "Zhaoyu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1276",
+        "child id" : "hvd_41796",
+        "name" : "沅陵县",
+        "transcribed" : "Yuanling Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1276",
+        "child id" : "hvd_41808",
+        "name" : "溆浦县",
+        "transcribed" : "Xupu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1276",
+        "child id" : "hvd_41807",
+        "name" : "辰溪县",
+        "transcribed" : "Chenxi Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "1072",
+        "child id" : "hvd_42079",
+        "name" : "麻阳县",
+        "transcribed" : "mayang Xian"
+      },
+      {
+        "begin_year" : "1073",
+        "end_year" : "1073",
+        "child id" : "hvd_42080",
+        "name" : "麻阳县",
+        "transcribed" : "mayang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32849",
+        "name" : "卢溪郡",
+        "transcribed" : "Luxi Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>辰州（758—1276年）治所<br><br>唐乾元元年（758）复改卢溪郡为辰州。⑴治沅陵县（在今湖南沅陵县驻地沅江镇）。辖沅陵、卢溪、溆浦、麻阳、辰溪5县。五代地属楚，后属周行蓬。⑵北宋乾德二年（964），地入北宋，辖境扩大。⑶元初改置为辰州路。<br><br><br>⑴晋·刘昫：《旧唐书》卷40《地理三》：“天宝元年，改为卢溪郡。乾元元年，复为辰州。取溪名。”（北京，中华书局，1975年，第5册，第1621页）<br>⑵北宋·欧阳修：《新五代史》卷60《职方考》；中华书局，1974年校点本，第3册，第733页。<br>⑶五代时，溪州等地已为少数民族政权所控制。入宋后，这些区域已属辰州管辖，故辖境扩大。</body></html>",
+  "source uri" : ""
+}

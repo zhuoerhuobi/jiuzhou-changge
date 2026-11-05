@@ -1,0 +1,205 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33354",
+  "sys_id" : "hvd_33354",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "楚州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "楚州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chu Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "758",
+    "begin rule" : "4",
+    "end" : "1226",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.50279",
+    "longitude" : "119.14111",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江苏淮安市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "976",
+        "end year" : "996",
+        "parent id" : "hvd_30314",
+        "name" : "淮南东路",
+        "transcribed" : "Huainandong Lu"
+      },
+      {
+        "begin year" : "997",
+        "end year" : "1071",
+        "parent id" : "hvd_30316",
+        "name" : "淮南路",
+        "transcribed" : "Huainan Lu"
+      },
+      {
+        "begin year" : "1072",
+        "end year" : "1077",
+        "parent id" : "hvd_30317",
+        "name" : "淮南东路",
+        "transcribed" : "Huainandong Lu"
+      },
+      {
+        "begin year" : "1078",
+        "end year" : "1126",
+        "parent id" : "hvd_30319",
+        "name" : "淮南路",
+        "transcribed" : "Huainan Lu"
+      },
+      {
+        "begin year" : "1127",
+        "end year" : "1226",
+        "parent id" : "hvd_30324",
+        "name" : "淮南东路",
+        "transcribed" : "Huainandong Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "758",
+        "end_year" : "761",
+        "child id" : "hvd_42723",
+        "name" : "安宜县",
+        "transcribed" : "Anyi Xian"
+      },
+      {
+        "begin_year" : "762",
+        "end_year" : "1226",
+        "child id" : "hvd_42724",
+        "name" : "宝应县",
+        "transcribed" : "Baoying Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1226",
+        "child id" : "hvd_42764",
+        "name" : "山阳县",
+        "transcribed" : "Shanyang Xian"
+      },
+      {
+        "begin_year" : "1072",
+        "end_year" : "1129",
+        "child id" : "hvd_42774",
+        "name" : "涟水县",
+        "transcribed" : "Lianshui Xian"
+      },
+      {
+        "begin_year" : "1135",
+        "end_year" : "1141",
+        "child id" : "hvd_42774",
+        "name" : "涟水县",
+        "transcribed" : "Lianshui Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1134",
+        "child id" : "hvd_42749",
+        "name" : "淮阴县",
+        "transcribed" : "Huaiyin Xian"
+      },
+      {
+        "begin_year" : "1136",
+        "end_year" : "1213",
+        "child id" : "hvd_42750",
+        "name" : "淮阴县",
+        "transcribed" : "Huaiyin Xian"
+      },
+      {
+        "begin_year" : "1214",
+        "end_year" : "1214",
+        "child id" : "hvd_42751",
+        "name" : "淮阴县",
+        "transcribed" : "Huaiyin Xian"
+      },
+      {
+        "begin_year" : "1215",
+        "end_year" : "1226",
+        "child id" : "hvd_42752",
+        "name" : "淮阴县",
+        "transcribed" : "Huaiyin Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "936",
+        "child id" : "hvd_42743",
+        "name" : "盐城县",
+        "transcribed" : "Yancheng Xian"
+      },
+      {
+        "begin_year" : "976",
+        "end_year" : "1130",
+        "child id" : "hvd_42743",
+        "name" : "盐城县",
+        "transcribed" : "Yancheng Xian"
+      },
+      {
+        "begin_year" : "1133",
+        "end_year" : "1226",
+        "child id" : "hvd_42743",
+        "name" : "盐城县",
+        "transcribed" : "Yancheng Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "780",
+        "child id" : "hvd_43292",
+        "name" : "盱眙县",
+        "transcribed" : "Xuyi Xian"
+      },
+      {
+        "begin_year" : "937",
+        "end_year" : "962",
+        "child id" : "hvd_43292",
+        "name" : "盱眙县",
+        "transcribed" : "Xuyi Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33353",
+        "name" : "淮阴郡",
+        "transcribed" : "Huaiyin Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>楚州（758年—1226年）治所<br><br>乾元元年（758年），复为楚州，治山阳县（1）（江苏淮安市）。宝庆三年（1227年）升宝应县为宝应州，并改楚州为淮安军（2）。<br><br>注：<br>（1）《旧唐书地理志》楚州“天宝元年，改为淮阴郡，乾元元年，复为楚州。”<br>（2）《方舆胜览》卷46：淮安军，山阳、盐城、淮阴，“宝庆以逆（李）全之乱，降为淮安军，今领县三，治山阳。”（北京，中华书局，2003年，中册，819页）《宋史》卷477《李全传》：宝庆三年，“始欲轻淮而重江，楚州不复建阃，就以帅杨绍云兼制置，改楚州名淮安军。”（北京，中华书局，1977年，39册，13837页）则楚州改为淮安军，在宝庆三年。《宋史》卷88《地理志四·淮南东路》：楚州山阳县，“绍定元年（1228年），升淮安军。”（同上引书，7册，2179页）记年差一年。</body></html>",
+  "source uri" : ""
+}

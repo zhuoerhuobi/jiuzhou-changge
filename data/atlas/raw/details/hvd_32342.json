@@ -1,0 +1,177 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32342",
+  "sys_id" : "hvd_32342",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "湖州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "湖州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1366",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.86496",
+    "longitude" : "120.09931",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今浙江湖州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1366",
+        "end year" : "1367",
+        "parent id" : "hvd_30040",
+        "name" : "江南行省",
+        "transcribed" : "Jiangnan Xings"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1377",
+        "parent id" : "hvd_30029",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1378",
+        "end year" : "1380",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1381",
+        "end year" : "1644",
+        "parent id" : "hvd_30037",
+        "name" : "浙江布政使司",
+        "transcribed" : "Zhejiang Buzhe"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30015",
+        "name" : "浙江省",
+        "transcribed" : "Zhejiang Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40127",
+        "name" : "乌程县",
+        "transcribed" : "Wucheng Xian"
+      },
+      {
+        "begin_year" : "1487",
+        "end_year" : "1911",
+        "child id" : "hvd_40155",
+        "name" : "孝丰县",
+        "transcribed" : "Xiaofeng Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1505",
+        "child id" : "hvd_40152",
+        "name" : "安吉县",
+        "transcribed" : "Anji Xian"
+      },
+      {
+        "begin_year" : "1773",
+        "end_year" : "1911",
+        "child id" : "hvd_40154",
+        "name" : "安吉县",
+        "transcribed" : "Anji Xian"
+      },
+      {
+        "begin_year" : "1506",
+        "end_year" : "1772",
+        "child id" : "hvd_40153",
+        "name" : "安吉州",
+        "transcribed" : "Anji Zhou"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40128",
+        "name" : "归安县",
+        "transcribed" : "Gui'an Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40158",
+        "name" : "德清县",
+        "transcribed" : "Deqing Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1911",
+        "child id" : "hvd_40135",
+        "name" : "武康县",
+        "transcribed" : "Wukang Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40144",
+        "name" : "长兴县",
+        "transcribed" : "Changxing Xian"
+      },
+      {
+        "begin_year" : "1366",
+        "end_year" : "1368",
+        "child id" : "hvd_40143",
+        "name" : "长兴州",
+        "transcribed" : "Changxing Zhou"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32343",
+        "name" : "湖州路",
+        "transcribed" : "Huzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>湖州府（1366-1911年）界线和治所<br><br>元至正二十六年（1366年）朱元璋改湖州路为湖州府。领县五、州一：乌程（附郭）、归安（附郭）、德清、武康、安吉、长兴州。①明成化二十三年（1487年）析安吉县九乡地置孝丰县。②正德元年（1506年）十一月升安吉为州。二年孝丰改属安吉州。自后明一代湖州府领州一、县六：乌程、归安、长兴、德清、武康、安吉州、孝丰。③清乾隆三十八年（1773年）降安吉州为安吉县。孝丰县属湖州府。④清嘉庆二十五年（1820年）湖州府辖乌程、归安、长兴、德清、武康、安吉、孝丰七县。⑤直至清末沿袭不改。1912年废府。⑥<br><br>①《明史》卷44《地理志五》：“湖州府，元湖州路，属江浙行省。太祖丙午年十一月为府，直隶京师。十四年（1381年），改隶浙江。”（第4册，1105页）太祖指朱元璋，丙午年即至正二十六年（1366年）。领州一、县六：乌程、归安、长兴、德清、武康、安吉州、孝丰。“长兴，元长兴州。太祖丁酉三月改名长安州，壬寅年复曰长兴。洪武二年降为县”（1106页）丁酉年为至正十七年，1357年，壬寅年为至正二十二年，1362年。洪武二年为1369年。<br>②《明史》卷44《地理志五》：湖州府安吉州：“孝丰县，州西南。成化二十三年析安吉县地置，属府。正德二年改属州。”（第4册，1106页）《明孝宗实录》卷6，成化二十三年十一月甲辰“开设浙江湖州府孝丰县，割安吉之九乡及长兴之三乡隶之。”（台湾中央研究院历史语研究所校印，第28册，104页）同治《孝丰县志》卷1《沿革》弘治元年（1488年）知府王珣奏请，弘治二年（1489年）正式设县。其引《王珣添设孝丰县疏》：“臣珣谨奏为添设县分保全地方事。据本府安吉县孝丰、天目、鱼池、灵奕、广召、浮玉、移风、太平、金石等九乡粮耆里老杨济渊等各告本乡僻居深山，道路险阻，不通舟楫。人民有老死山林不见官府者。凡遇催科，动辄不服，以致钱粮逋负数多，一遇年荒，抢掠乡村，时常为患，甚非细故。切照本乡地方原有城郭一所，俗名旧县，基址见存，告乞转达，照旧添设一县，分管便益等因到府。臣看得本县一十六都九十五里地方广阔，山路崎岖，强梗难制，恃险使然。……臣又看得长兴县一十五乡二百六十四里内顺零、晏子、荆溪三乡一十七里，亦在深山，相离长兴县颇远，去安吉甚近，况有前年亦尝聚啸。若不通为处置，又恐贻患将来。伏望圣明轸念地方，俯顺民情，乞敕该衙门计议合无，将安吉县等九乡五十余里添设一县，就取彼处相应地名，改称县号，照例选官置吏，分符治理。其长兴县顺零、晏子、荆溪三乡割附安吉县就近管辖。庶使山野小民，得近官府，日染月濡，自然顺服，钱粮易办，地方无虞。缘系添设县分以保地方事理，未敢擅便。谨具奏闻，伏候敕旨。”按同书卷3乡区辖仅九乡，无顺零、晏子、荆溪三乡。新编《安吉县志》第二章行政区划第一节清代以前，明代安吉县辖十乡有顺零、晏子、荆溪三乡，孝丰县辖九乡。（第7页。浙江人民出版社，1994年）可知当年设孝丰县时仅割安吉县九乡，长兴三乡割属安吉，而非属孝丰。《明实录》误。<br>③《明史》卷44《地理志五》：湖州府安吉州：“孝丰县，州西南。成化二十三年析安吉县地置，属府。正德二年改属州。”（第4册，1106页）同书卷湖州府领州一、县六：乌程、归安、长兴、德清、武康、安吉州、孝丰。<br>④《清嘉庆一统志》第103册，卷289《湖州府一·建置沿革》：“安吉县……明正德元年，升为安吉州，属湖州府。本朝乾隆三十八年改为县。”“孝丰县……明成化二十三年始分安吉县地置孝丰县。正德二年属安吉州。本朝属湖州府。”<br>⑤《清嘉庆一统志》第103册，卷289《湖州府一·建置沿革》：“府共领县七：乌程、归安、长兴、德清、武康、安吉、孝丰。”相当今浙江湖州市及其所辖长兴、安吉、德清三县地。<br>⑥内政部编《中华民国行政区划简表》，16页，商务印书馆，1947年。<br><br><br>湖州府（1366——1911年）界线<br><br>其北界以太湖中大雷山、小雷山与与苏州吴县分界。①其东以乌程县乌镇与嘉兴府桐乡县青墩镇分界。②其东南为德清县全境，并包有今桐乡县西南之大麻镇及海卸村。③其南以德清县塘栖镇、界头山与今余杭市接界。④又南以德清县粽子岭、马头关与余杭县分界。⑤又南，安吉县有独松关与余杭市接界。⑥其西南以安吉县孔夫关、唐舍关与安徽宁国市接界。⑦其西北以长兴县三州山与安徽广德、江苏宜兴接界。⑧其北在长兴县北有悬脚岭与宜兴分界。⑨湖州府府界自元末至1911年没有变化，相当今浙江湖州市及其所辖长兴、安吉、德清三县地。<br><br>①《清嘉庆一统志》第103册，卷289《湖州府一·山川》：“小雷山，在乌程县北三十六里太湖中。大雷山在长兴县东北太湖中。《旧志》：大雷山在县北四十里，为洞庭之西山，属长兴。小雷山在县东六十里，为洞庭之东山，属乌程。”乾隆《乌程县志》卷2山川：“小雷山",
+  "source uri" : ""
+}

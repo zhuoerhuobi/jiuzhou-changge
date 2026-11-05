@@ -1,0 +1,249 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88072",
+  "sys_id" : "hvd_88072",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "冀州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "冀州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ji Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1238",
+    "begin rule" : "4",
+    "end" : "1723",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.56598",
+    "longitude" : "115.56381",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北冀县驻地冀州镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1238",
+        "end year" : "1240",
+        "parent id" : "hvd_88388",
+        "name" : "真定路",
+        "transcribed" : "Zhending Lu"
+      },
+      {
+        "begin year" : "1238",
+        "end year" : "1283",
+        "parent id" : "hvd_88394",
+        "name" : "真定路",
+        "transcribed" : "Zhending Lu"
+      },
+      {
+        "begin year" : "1241",
+        "end year" : "1367",
+        "parent id" : "hvd_88394",
+        "name" : "真定路",
+        "transcribed" : "Zhending Lu"
+      },
+      {
+        "begin year" : "1284",
+        "end year" : "1367",
+        "parent id" : "hvd_88394",
+        "name" : "真定路",
+        "transcribed" : "Zhending Lu"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1368",
+        "parent id" : "hvd_88395",
+        "name" : "真定府",
+        "transcribed" : "Zhending Fu"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1368",
+        "parent id" : "hvd_88396",
+        "name" : "真定府",
+        "transcribed" : "Zhending Fu"
+      },
+      {
+        "begin year" : "1369",
+        "end year" : "1722",
+        "parent id" : "hvd_88396",
+        "name" : "真定府",
+        "transcribed" : "Zhending Fu"
+      },
+      {
+        "begin year" : "1723",
+        "end year" : "1723",
+        "parent id" : "hvd_88397",
+        "name" : "正定府",
+        "transcribed" : "Zhengding Fu"
+      },
+      {
+        "begin year" : "1724",
+        "end year" : "1911",
+        "parent id" : "hvd_88073",
+        "name" : "冀州直隶州",
+        "transcribed" : "Jizhou Zhilizh"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "758",
+        "end_year" : "1237",
+        "child id" : "hvd_88076",
+        "name" : "信都县",
+        "transcribed" : "Xindou Xian"
+      },
+      {
+        "begin_year" : "990",
+        "end_year" : "1263",
+        "child id" : "hvd_88076",
+        "name" : "信都县",
+        "transcribed" : "Xindou Xian"
+      },
+      {
+        "begin_year" : "1238",
+        "end_year" : "1263",
+        "child id" : "hvd_88076",
+        "name" : "信都县",
+        "transcribed" : "Xindou Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1368",
+        "child id" : "hvd_44879",
+        "name" : "信都县",
+        "transcribed" : "Xindu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1237",
+        "child id" : "hvd_88082",
+        "name" : "南宫县",
+        "transcribed" : "Nangong Xian"
+      },
+      {
+        "begin_year" : "990",
+        "end_year" : "1479",
+        "child id" : "hvd_88082",
+        "name" : "南宫县",
+        "transcribed" : "Nangong Xian"
+      },
+      {
+        "begin_year" : "1238",
+        "end_year" : "1479",
+        "child id" : "hvd_88082",
+        "name" : "南宫县",
+        "transcribed" : "Nangong Xian"
+      },
+      {
+        "begin_year" : "1480",
+        "end_year" : "1723",
+        "child id" : "hvd_44880",
+        "name" : "南宫县",
+        "transcribed" : "Nangong Xian"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_44880",
+        "name" : "南宫县",
+        "transcribed" : "Nangong Xian"
+      },
+      {
+        "begin_year" : "1232",
+        "end_year" : "1237",
+        "child id" : "hvd_44882",
+        "name" : "新河县",
+        "transcribed" : "Xinhe Xian"
+      },
+      {
+        "begin_year" : "1235",
+        "end_year" : "1289",
+        "child id" : "hvd_44882",
+        "name" : "新河县",
+        "transcribed" : "Xinhe Xian"
+      },
+      {
+        "begin_year" : "1238",
+        "end_year" : "1289",
+        "child id" : "hvd_44882",
+        "name" : "新河县",
+        "transcribed" : "Xinhe Xian"
+      },
+      {
+        "begin_year" : "1290",
+        "end_year" : "1723",
+        "child id" : "hvd_44883",
+        "name" : "新河县",
+        "transcribed" : "Xinhe Xian"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_44883",
+        "name" : "新河县",
+        "transcribed" : "Xinhe Xian"
+      },
+      {
+        "begin_year" : "1238",
+        "end_year" : "1723",
+        "child id" : "hvd_88089",
+        "name" : "枣强县",
+        "transcribed" : "Zaoqiang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_88071",
+        "name" : "冀州",
+        "transcribed" : "Ji Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "冀州（1238-1723）
+约蒙古太宗十年（1238年）属真定路。⑴治信都县（今河北冀县驻地冀州镇）。辖信都、南宫、枣强、武邑、新河等县。⑵明洪武元年属真定府。⑶洪武二年（1369年）二月，州治信都县并入。⑷领南宫、新河、枣强、武邑四县。⑸清雍正元年（1723年）属正定府。⑹雍正二年六月丙申（1724年8月13日）改为冀州直隶州。⑺
+
+⑴《元史》卷58《地理一》：“又以冀、深、晋、蠡四州来属。”（第5册，1356页）
+⑵《元史》卷58《地理一》；中华书局，第5册，1357页。
+⑶李贤等撰《大明一统志》卷3《真定府》：“元改真定路。本朝改为真定府，直隶京师。”（三秦出版社，1990年影印本，49页）
+⑷《明史》卷40《地理一》：“冀州，洪武二年以州治信都县省入。”（北京，中华书局，第4册，第894页）
+⑸李贤等撰《大明一统志》卷3《真定府》；三秦出版社，1990年影印本，第51页。
+⑹光绪《清会典事例》卷152《疆理》；中华书局，第2册，第925页。
+⑺《世宗实录》卷21雍正二年六月丙申：“户部等衙门议复直隶巡抚李维钧疏言，直隶正定府管辖三十二州县，知府实有鞭长不及之虞，请改设直隶州分辖，将南宫、新河、枣强、武邑、衡水五县分隶冀州，柏乡、隆平、高邑、临城、宁晋五县分隶赵州，武强、饶阳、安平三县分隶深州，无极、藁城二县分隶晋州，曲阳、新乐二县分隶定州，直隶知州照知府之例，稽查各县钱粮案件。其五州钱粮仓库等项，令直隶守道不时委员盘查，均应如所请。从之。”（中华书局，《清实录》，第7册，第347页）",
+  "source uri" : ""
+}

@@ -1,0 +1,263 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_120340",
+  "sys_id" : "hvd_120340",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "承德府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "承德府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chengde Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "40.96579",
+    "longitude" : "117.91985",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河北承德市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120009",
+        "name" : "直隶",
+        "transcribed" : "Zhili"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153077",
+        "name" : "三沟",
+        "transcribed" : "Sangou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153281",
+        "name" : "三道沟",
+        "transcribed" : "Sandaogou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153084",
+        "name" : "上板城",
+        "transcribed" : "Shangbancheng"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153082",
+        "name" : "下板城",
+        "transcribed" : "Xiabancheng"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153095",
+        "name" : "两家",
+        "transcribed" : "Liangjia"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122293",
+        "name" : "丰宁县",
+        "transcribed" : "Fengning Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153078",
+        "name" : "二沟",
+        "transcribed" : "Ergou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153280",
+        "name" : "二道营",
+        "transcribed" : "Erdaoying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153076",
+        "name" : "六沟",
+        "transcribed" : "Liugou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122287",
+        "name" : "围场厅",
+        "transcribed" : "Weichang Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153087",
+        "name" : "大窝铺",
+        "transcribed" : "Dawopu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153079",
+        "name" : "头沟",
+        "transcribed" : "Tougou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153090",
+        "name" : "小白旗",
+        "transcribed" : "Xiaobaiqi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122294",
+        "name" : "平泉州",
+        "transcribed" : "Pingquan Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153089",
+        "name" : "新杖子",
+        "transcribed" : "Xinzhangzi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153081",
+        "name" : "水泉",
+        "transcribed" : "Shuiquan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122283",
+        "name" : "滦平县",
+        "transcribed" : "Luanping Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153080",
+        "name" : "红石峦",
+        "transcribed" : "Hongshiluan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153085",
+        "name" : "老爷庙",
+        "transcribed" : "Laoyemiao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153086",
+        "name" : "转角房子",
+        "transcribed" : "Zhuanjiaofangzi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153093",
+        "name" : "避暑山庄",
+        "transcribed" : "Bishushanzhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153083",
+        "name" : "郭家杖子",
+        "transcribed" : "Guojiazhangzi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_122286",
+        "name" : "隆化县",
+        "transcribed" : "Longhua Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153094",
+        "name" : "雹神庙",
+        "transcribed" : "Baoshenmiao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153092",
+        "name" : "鞍匠营",
+        "transcribed" : "Anjiangying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153088",
+        "name" : "高台子",
+        "transcribed" : "Gaotaizi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_153091",
+        "name" : "黑沟",
+        "transcribed" : "Heigou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>直隶省数据（1911年）<br><br>直隶省的聚落数据依据《畿辅舆地全图》（光绪十年（1884年）刻本）和《畿辅舆图》（光绪年间）⑴。由于早期地图存在投影和定位精度问题，不能依据地图图像直接数字化。CHGIS项目使用转移定位法，对聚落位置作重新定位，重新定位的基础数字地图是采用中华人民共和国国家测绘局制作的“1:100万中国数字地图（国际版，1990年时点）（简称ArcChina）”。重新定位的主要依据是地名的延续性，《畿辅舆地全图》中标示的许多聚落在ArcChina的聚落数据（RESPT层）中，都有相同的名称，即同一个地点。此外，参照聚落与河流的位置关系，以及临近聚落之间的相对方位关系，最后确定直隶省1911年聚落的定位。1911年县界走向的主要依据有两个，1）聚落，聚落归属关系在《畿辅舆地全图》中已有明确标示，定位后的1911年聚落位置可以与ArcChina的县界数据（CNTY层）作比较，2）参考界县与河流及山脉等自然要素的相对关系，确定1911年县界在ArcChina底图上的位置，如果相同，则使用CNTY层数据，如果不相同，依据以上关系重新绘制。府级界线据县级界线合并而成，省级界线处理方法相同。《畿辅舆地全图》代表1884年前的政区设置，参考《清代政区沿革综表》（牛平汉主编，中国地图出版社出版，1990年）直隶政区变化情况，同时参考《中国新舆图》（商务印书馆，民国二年（1913年））的政区设置和府界走向，对政区设置情况作了校对。<br><br>⑴《畿辅舆图》（成文出版社影印本题为《畿辅舆地全图》）。该图分幅与《畿辅舆地全图》相同，但图面质量比《畿辅舆地全图》差，而图后的图说比《畿辅舆地全图》详细。《畿辅舆地全图》是《畿辅通志》的舆图部分，成于光绪十年。《畿辅舆图》估计应是光绪年间编修会典时，依照会典馆体例，在《畿辅舆地全图》基础上重新编绘的地图，只是文字作了修补。</body></html>",
+  "source uri" : ""
+}

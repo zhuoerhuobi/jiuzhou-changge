@@ -1,0 +1,177 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33415",
+  "sys_id" : "hvd_33415",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣陵郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广陵郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guangling Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "67",
+    "begin rule" : "4",
+    "end" : "195",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.39127",
+    "longitude" : "119.43719",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江苏扬州市区内西北蜀冈",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "67",
+        "end year" : "195",
+        "parent id" : "hvd_113655",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_43263",
+        "name" : "东阳县",
+        "transcribed" : "Dongyang Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "71",
+        "child id" : "hvd_42837",
+        "name" : "叴犹县",
+        "transcribed" : "Qiuyou Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_40556",
+        "name" : "堂邑县",
+        "transcribed" : "Tangyi Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42737",
+        "name" : "射阳县",
+        "transcribed" : "Sheyang Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42695",
+        "name" : "平安县",
+        "transcribed" : "Ping'an Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42687",
+        "name" : "广陵县",
+        "transcribed" : "Guangling Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42681",
+        "name" : "江都县",
+        "transcribed" : "Jiangdu Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42917",
+        "name" : "海西县",
+        "transcribed" : "Haixi Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42702",
+        "name" : "海陵县",
+        "transcribed" : "Hailing Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42844",
+        "name" : "淩县",
+        "transcribed" : "Ling Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42746",
+        "name" : "淮阴县",
+        "transcribed" : "Huaiyin Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42739",
+        "name" : "盐渎县",
+        "transcribed" : "Yandu Xian"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42698",
+        "name" : "舆国",
+        "transcribed" : "Yu Guo"
+      },
+      {
+        "begin_year" : "67",
+        "end_year" : "195",
+        "child id" : "hvd_42714",
+        "name" : "高邮县",
+        "transcribed" : "Gaoyou Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33414",
+        "name" : "广陵国",
+        "transcribed" : "Guangling Guo"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>广陵郡（67-195年）治所<br><br>永平十年（67年）广陵国复为广陵郡（1），治广陵县（江苏扬州市区内西北蜀冈）。建安元年（196年）郡移治射阳县（2）。<br><br>注：<br>（1）《后汉书》卷2《明帝纪》：永平元年（58年），“徙山阳王荆为广陵王，遣就国。”即广陵郡为国。同书又载：永平十年，：“广陵王荆有罪，自杀，国除。”（北京，中华书局，1965年，1册，99页）同书卷42《广陵思王荆传》：明宗时，“徙封广陵王，遣之国。”（同上引书，5册，1448页）同书又载：永平十年，“广陵王荆有罪，自杀，国除。”（同上引书，1册，113页）即国除为郡。<br>（2）《三国志》卷7《魏志·陈登传》引《先贤行状》：“太祖以登为广陵太守，令阴合众以图吕布，…太祖到下邳，登率郡兵为军先驱。”（北京，中华书局，1975年，1册，230页）同书卷46《吴志·孙策传》引《江表传》：“广陵太守陈登治射阳。”（同上引书，5册，1111页）按《三国志》卷1《魏志·武帝纪》：建安元年，“吕布袭刘备，取下邳。”建安三年，东征布，”进至下邳。”（司上引书，1册，14、16页）据此，广陵郡移治射阳县在建安元年。</body></html>",
+  "source uri" : ""
+}

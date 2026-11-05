@@ -1,0 +1,179 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_25002",
+  "sys_id" : "hvd_25002",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "貴州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "贵州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guizhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1820",
+    "begin rule" : "9",
+    "end" : "1820",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.58078",
+    "longitude" : "106.70911",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "贵州贵阳市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9569",
+        "name" : "仁怀厅",
+        "transcribed" : "Renhuai Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9584",
+        "name" : "兴义府",
+        "transcribed" : "Xingyi Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9571",
+        "name" : "大定府",
+        "transcribed" : "Dading Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9578",
+        "name" : "安顺府",
+        "transcribed" : "Anshun Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9580",
+        "name" : "平越州",
+        "transcribed" : "Pingyue Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9574",
+        "name" : "思南府",
+        "transcribed" : "Sinan Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9573",
+        "name" : "思州府",
+        "transcribed" : "Sizhou Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9583",
+        "name" : "普安厅",
+        "transcribed" : "Pu'an Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9570",
+        "name" : "松桃厅",
+        "transcribed" : "Songtao Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9575",
+        "name" : "石阡府",
+        "transcribed" : "Shiqian Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9579",
+        "name" : "贵阳府",
+        "transcribed" : "Guiyang Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9572",
+        "name" : "遵义府",
+        "transcribed" : "Zunyi Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9581",
+        "name" : "都匀府",
+        "transcribed" : "Duyun Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9577",
+        "name" : "铜仁府",
+        "transcribed" : "Tongren Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9576",
+        "name" : "镇远府",
+        "transcribed" : "Zhenyuan Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9582",
+        "name" : "黎平府",
+        "transcribed" : "Liping Fu"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

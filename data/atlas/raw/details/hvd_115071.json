@@ -1,0 +1,102 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115071",
+  "sys_id" : "hvd_115071",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "勃海郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "勃海郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bohai Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-206",
+    "begin rule" : "3",
+    "end" : "605",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.26528",
+    "longitude" : "116.93561",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "172",
+        "end_year" : "317",
+        "child id" : "hvd_87076",
+        "name" : "南皮县",
+        "transcribed" : "Nanpi Xian"
+      },
+      {
+        "begin_year" : "581",
+        "end_year" : "605",
+        "child id" : "hvd_88244",
+        "name" : "南皮县",
+        "transcribed" : "Nanpi Xian"
+      },
+      {
+        "begin_year" : "550",
+        "end_year" : "597",
+        "child id" : "hvd_88240",
+        "name" : "浮阳县",
+        "transcribed" : "Fuyang Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "22",
+        "child id" : "hvd_87281",
+        "name" : "章武县",
+        "transcribed" : "Zhangwu Xian"
+      },
+      {
+        "begin_year" : "252",
+        "end_year" : "264",
+        "child id" : "hvd_87283",
+        "name" : "章武县",
+        "transcribed" : "Zhangwu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

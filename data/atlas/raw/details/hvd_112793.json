@@ -1,0 +1,95 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112793",
+  "sys_id" : "hvd_112793",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "漢中郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "汉中郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hanzhong Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "24",
+    "begin rule" : "3",
+    "end" : "184",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.07648",
+    "longitude" : "107.03519",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "陕西汉中市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "24",
+        "end year" : "184",
+        "parent id" : "hvd_113654",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-201",
+        "end_year" : "23",
+        "child id" : "hvd_71164",
+        "name" : "旬阳县",
+        "transcribed" : "Xunyang Xian"
+      },
+      {
+        "begin_year" : "-111",
+        "end_year" : "24",
+        "child id" : "hvd_71164",
+        "name" : "旬阳县",
+        "transcribed" : "Xunyang Xian"
+      },
+      {
+        "begin_year" : "24",
+        "end_year" : "24",
+        "child id" : "hvd_71164",
+        "name" : "旬阳县",
+        "transcribed" : "Xunyang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

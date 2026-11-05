@@ -1,0 +1,77 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99397",
+  "sys_id" : "hvd_99397",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安順府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安顺府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anshun Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1602",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.24324",
+    "longitude" : "105.92786",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省安顺市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_99029",
+        "name" : "安顺州",
+        "transcribed" : "Anshun Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安顺府（1602——1911年）（马琦编写）
+明万历三十年（1602年）升安顺州为安顺府，属贵州布政司。领镇宁、永宁、普安三州，十二营、康佐、慕役、顶营、宁谷、西堡六长官司①。辖境约今安顺市、镇宁县、关岭县、普安县等地区。治今贵州省安顺市区②。清顺治十八年（1661年）置普安县来属，康熙十年（1671年）置普定县来属，康熙二十三年（1684年）裁十二营司，康熙二十六年（1687年）置安平县、清镇县、安南县、南笼厅来属，康熙五十四年（1715年）裁西堡、宁谷二司。雍正五年（1727年）裁康佐司。雍正八年（1730年）析普安州、安南县、普安县往属南笼府，同年置归化厅，雍正九年（1731年）置郎岱厅来属。至清末领永宁、镇宁二州，普定、安平、清镇三县，郎岱、归化二厅，顶营、慕役二司③。辖境约今安顺市、普定县、平坝县、紫云县、镇宁县、关岭县及六盘水市六枝部分地区。
+
+①《明史》卷46《地理志七?贵州》安顺府载：“安顺军民府，元安顺州，属普定路。洪武十五年三月属普定府。十八年直隶云南布政司。二十五年八月属四川普定卫。正统三年八月直隶贵州布政司。成化中，徙州治普定卫城。万历三十年九月升安顺军民府。领州三，长官司六。”（中华书局标点本，1974年版，第四册，1201页）。
+②《嘉庆重修大清一统志》卷501《安顺府》：“安顺府城，……明洪武五年建，本朝康熙九年修，乾隆十四年、三十六年重修，普定县附郭。”（四部丛刊本）。今安顺市西秀区旧州镇，即明安顺州治。内政部编《中华民国行政区域简表》：“安顺县，旧安顺府直辖地方民国二年九月改县。”（上海，商务印书馆，1947年，107页）。安顺县后来升市，安顺府治即今贵州省安顺市区。
+③《清史稿》卷75《地理志二十二?贵州》安顺府记载：“安顺府：冲，繁，难。旧隶贵西道。提督驻。顺治初，沿明制，为军民府。康熙二十六年，裁“军民”字。东北距省治百八十里。广三百十里，袤百六十里。……领厅二，州二，县三。”（中华书局标点本，1976年版，第九册，2354页）。",
+  "source uri" : ""
+}

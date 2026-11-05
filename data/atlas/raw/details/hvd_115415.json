@@ -1,0 +1,291 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115415",
+  "sys_id" : "hvd_115415",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "濟南郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "济南郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jinan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-187",
+    "begin rule" : "3",
+    "end" : "585",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.78702",
+    "longitude" : "117.42096",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-187",
+        "end_year" : "-179",
+        "child id" : "hvd_45020",
+        "name" : "东平陵县",
+        "transcribed" : "Dongpingling X"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45020",
+        "name" : "东平陵县",
+        "transcribed" : "Dongpingling X"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "423",
+        "child id" : "hvd_45020",
+        "name" : "东平陵县",
+        "transcribed" : "Dongpingling X"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45032",
+        "name" : "东朝阳县",
+        "transcribed" : "Dongchaoyang X"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "419",
+        "child id" : "hvd_45032",
+        "name" : "东朝阳县",
+        "transcribed" : "Dongchaoyang X"
+      },
+      {
+        "begin_year" : "556",
+        "end_year" : "582",
+        "child id" : "hvd_45096",
+        "name" : "临邑县",
+        "transcribed" : "Linyi Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45118",
+        "name" : "于陵县",
+        "transcribed" : "Yuling Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "422",
+        "child id" : "hvd_45118",
+        "name" : "于陵县",
+        "transcribed" : "Yuling Xian"
+      },
+      {
+        "begin_year" : "557",
+        "end_year" : "585",
+        "child id" : "hvd_45051",
+        "name" : "卫国县",
+        "transcribed" : "Weiguo Xian"
+      },
+      {
+        "begin_year" : "-187",
+        "end_year" : "-179",
+        "child id" : "hvd_45022",
+        "name" : "历城县",
+        "transcribed" : "Licheng Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45022",
+        "name" : "历城县",
+        "transcribed" : "Licheng Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "582",
+        "child id" : "hvd_45022",
+        "name" : "历城县",
+        "transcribed" : "Licheng Xian"
+      },
+      {
+        "begin_year" : "-187",
+        "end_year" : "-179",
+        "child id" : "hvd_45023",
+        "name" : "台县",
+        "transcribed" : "Tai Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45113",
+        "name" : "台县",
+        "transcribed" : "Tai Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45049",
+        "name" : "土鼓县",
+        "transcribed" : "Tugu Xian"
+      },
+      {
+        "begin_year" : "420",
+        "end_year" : "555",
+        "child id" : "hvd_45050",
+        "name" : "土鼓县",
+        "transcribed" : "Tugu Xian"
+      },
+      {
+        "begin_year" : "556",
+        "end_year" : "582",
+        "child id" : "hvd_45129",
+        "name" : "山茌县",
+        "transcribed" : "Shan Xian"
+      },
+      {
+        "begin_year" : "424",
+        "end_year" : "555",
+        "child id" : "hvd_45021",
+        "name" : "平陵县",
+        "transcribed" : "Pingling Xian"
+      },
+      {
+        "begin_year" : "420",
+        "end_year" : "555",
+        "child id" : "hvd_45114",
+        "name" : "朝阳县",
+        "transcribed" : "Chaoyang Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45038",
+        "name" : "梁邹县",
+        "transcribed" : "Liangzou Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45122",
+        "name" : "漯阴县",
+        "transcribed" : "Leiyin Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "408",
+        "child id" : "hvd_45122",
+        "name" : "漯阴县",
+        "transcribed" : "Leiyin Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45121",
+        "name" : "祝阿县",
+        "transcribed" : "Zhua Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "423",
+        "child id" : "hvd_45121",
+        "name" : "祝阿县",
+        "transcribed" : "Zhua Xian"
+      },
+      {
+        "begin_year" : "579",
+        "end_year" : "582",
+        "child id" : "hvd_45084",
+        "name" : "祝阿县",
+        "transcribed" : "Zhu'a Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45028",
+        "name" : "菅县",
+        "transcribed" : "Jian Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "315",
+        "child id" : "hvd_45028",
+        "name" : "菅县",
+        "transcribed" : "Jian Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45076",
+        "name" : "著县",
+        "transcribed" : "Zhu Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "555",
+        "child id" : "hvd_45076",
+        "name" : "著县",
+        "transcribed" : "Zhu Xian"
+      },
+      {
+        "begin_year" : "420",
+        "end_year" : "555",
+        "child id" : "hvd_45057",
+        "name" : "逢陵县",
+        "transcribed" : "Fengling Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "245",
+        "child id" : "hvd_45036",
+        "name" : "邹平县",
+        "transcribed" : "Zouping Xian"
+      },
+      {
+        "begin_year" : "265",
+        "end_year" : "312",
+        "child id" : "hvd_45036",
+        "name" : "邹平县",
+        "transcribed" : "Zouping Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

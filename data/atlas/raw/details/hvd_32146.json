@@ -1,0 +1,149 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32146",
+  "sys_id" : "hvd_32146",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "興化軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "兴化军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Xinghua Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "983",
+    "begin rule" : "4",
+    "end" : "1276",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.43395",
+    "longitude" : "119.01110",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "福建省莆田市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "983",
+        "end year" : "984",
+        "parent id" : "hvd_30020",
+        "name" : "两浙西南路",
+        "transcribed" : "Liangzhexinan Lu"
+      },
+      {
+        "begin year" : "985",
+        "end year" : "1022",
+        "parent id" : "hvd_30000",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1023",
+        "end year" : "1125",
+        "parent id" : "hvd_30001",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1126",
+        "end year" : "1127",
+        "parent id" : "hvd_30002",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1128",
+        "end year" : "1131",
+        "parent id" : "hvd_30003",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1132",
+        "end year" : "1132",
+        "parent id" : "hvd_30004",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1133",
+        "end year" : "1133",
+        "parent id" : "hvd_30005",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      },
+      {
+        "begin year" : "1134",
+        "end year" : "1276",
+        "parent id" : "hvd_30006",
+        "name" : "福建路",
+        "transcribed" : "Fujian Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "983",
+        "end_year" : "1276",
+        "child id" : "hvd_40300",
+        "name" : "仙游县",
+        "transcribed" : "Xianyou Xian"
+      },
+      {
+        "begin_year" : "983",
+        "end_year" : "1276",
+        "child id" : "hvd_40301",
+        "name" : "兴化县",
+        "transcribed" : "Xinghua Xian"
+      },
+      {
+        "begin_year" : "983",
+        "end_year" : "1276",
+        "child id" : "hvd_40298",
+        "name" : "莆田县",
+        "transcribed" : "Putian Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32113",
+        "name" : "兴化军",
+        "transcribed" : "Xinghua Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>兴化军（983-1276年）治所<br>宋太平兴国八年（983年），迁州治于莆田县1。属两浙南路，雍熙二年（985年），属福建路2。治所莆田县，即今福建莆田市；领县三：兴化、莆田、仙游3。辖境相当今福建省莆田市和仙游县境域4。元至元十四年（1277年），改为兴化路5。<br>————————————————————<br>1，《太平寰宇记》卷102·江南东道十四·兴化军：“本泉州莆田县地。皇朝太平兴国四年，于泉州游洋镇置兴化军，以游洋百丈镇共六里人户，仍析莆田二里人户，置兴化县，兵戈莆田、仙游等县以属焉。至八年，以游洋镇地不当要冲，移于莆田县为军理。”“领县三：莆田、仙游、兴化。”（金陵书局，光绪八年刊本，20册）。<br>2，《舆地纪胜》卷128·福建路·建宁府·府沿革：“自显德已后则尚属南唐，而开宝八年平江南始属本朝。初属江南转运使，其后隶两浙南路（钱氏纳土之后），寻以隶福建路（国朝《会要》在雍熙二年）。”泉州·州沿革“国朝太祖时，洪进请命于朝（《陈洪进传》云：太祖取荆湖，洪进大惧，请命于朝，乃改清源军为平海军，拜洪进为节度使）。洪进纳土（《长编》太平兴国二年四月，陈洪进以漳、泉二州归于有司），隶福建路，升为望郡。”（北京，中华书局，1992年，4册，3691，3727-3728页）。<br>3，《舆地纪胜》卷135·福建路·兴化军领县三：莆田县，倚郭；仙游县；兴化县。（北京，中华书局，1992年，4册，3853-3854页）。<br>4，宋太平兴国八年以后兴化军境域，为元代兴化路、明初兴化府所沿袭，境域未见变迁，辖境相当今福建省莆田市和仙游县境域。具体资料，参见兴化路（1277-1367年）条：元兴化路辖境包括兴化、莆田、仙游三县。明正统十三年兴化县废后，县地分属莆田、仙游二县。《明史》卷45·地理六·兴化府：“元兴化路，属福建道宣慰司。洪武元年为府。领县二：莆田，倚，西北有兴化县，正统十三年四月省；仙游。”（北京，中华书局，1974年，4册，1123-1124页）。元至明初，所领县数虽有不同，但境域不变。元兴化路境域，即明洪武元年以后的兴化府境域。<br>《明史》卷45·地理六·兴化府·莆田县：海中有湄州屿，又有南日山，西北有兴化县，正统十三年四月省，东北有迎仙寨。仙游县：南有枫亭市。<br>《嘉庆一统志》卷427·兴化府·古迹：“兴化故城，在仙游县东北。《府志》，游洋镇在县东北八十里万山中。元皇庆元年，迁于莆田县界湘溪。明正统十三年省，分其西北永贵乡寻阳、兴建、福兴、来苏四里为兴泰里，属仙游县。”“兴化废县，在莆田县西北八十里湘溪村。宋初置县，在今仙游县界。元皇庆初移治于此，名曰新县。明正统十三年省。分其南长乐、武化二乡，崇仁、安化、清源东西中五里，为广业里，属莆田。”（《四部丛刊续编》，商务印书馆，1934年，155册）。<br>《嘉庆一统志》卷425·兴化府：“兴化府，在福建省治南二百四十里，东西距二百十里，南北距八十五里，东至大海九十里，西至永春州界一百二十里，南至大海四十里，北至福州府福清县界四十五里，东南至大海一百里，西南至泉州府惠安县界六十里。”关隘：“陈潼关，在仙游县南，接惠安县界。”“迎仙寨，在莆田县东北四十里江口鼓楼山。”“枫亭，在仙游县东南五十里，东南去惠安县五十里。”“兴泰里，在仙游县东北八十里。”“大洋寨，在莆田县西北八十里万山中。”：“白岭寨，在仙游仙溪四十里，路通永春、德化。”“广桥寨，在仙游县西南二十里，路当晋江南安、安息之冲。其南为南关寨（按：今为南山寨）。”“磨石寨，在仙游县西北五十里磨石岭，蒋捍寨，在县西北五十五里。”“潭边市，在现有县西三十五里。”（《四部丛刊续编》，商务印书馆，1934年，155册）。据此并核对相关地名，兴化府界与今相关诸市县境域相当，未见伸缩变化记载，作同今处理。参见《中国历史地图集》第七册·元明时期·福建幅（北京，中国地图出版社，1982年，27-28，70-71页），第八册·清时期·福建幅（北京，中国地图出版社，1987年，42-43页），《福建省地图集》福建政区幅（福州，福建省地图集编委会，1962年，3-4页）。<br><br>5，《元史》卷62·地理五·福建道宣慰使司·兴化路：“宋置太平军，又改兴化军，先治兴化，后迁莆田。元至元十四年，升兴化路。”（北京，中华书局，1974年，2册，1505页）。</body></html>",
+  "source uri" : ""
+}

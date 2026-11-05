@@ -1,0 +1,198 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33057",
+  "sys_id" : "hvd_33057",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "潮州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "潮州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chaozhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1369",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.66771",
+    "longitude" : "116.63666",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广东省潮州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1369",
+        "end year" : "1375",
+        "parent id" : "hvd_30166",
+        "name" : "广东等处行省",
+        "transcribed" : "Guangdongdengc"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30165",
+        "name" : "广东布政使司",
+        "transcribed" : "Guangdong Buzh"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30326",
+        "name" : "广东省",
+        "transcribed" : "Guangdong Shen"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1738",
+        "end_year" : "1911",
+        "child id" : "hvd_42161",
+        "name" : "丰顺县",
+        "transcribed" : "Fengshun Xian"
+      },
+      {
+        "begin_year" : "1526",
+        "end_year" : "1911",
+        "child id" : "hvd_42155",
+        "name" : "大埔县",
+        "transcribed" : "Dapu Xian"
+      },
+      {
+        "begin_year" : "1563",
+        "end_year" : "1732",
+        "child id" : "hvd_42588",
+        "name" : "平远县",
+        "transcribed" : "Pingyuan Xian"
+      },
+      {
+        "begin_year" : "1524",
+        "end_year" : "1911",
+        "child id" : "hvd_42152",
+        "name" : "惠来县",
+        "transcribed" : "Huilai Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_42149",
+        "name" : "揭阳县",
+        "transcribed" : "Jieyang Xian"
+      },
+      {
+        "begin_year" : "1582",
+        "end_year" : "1585",
+        "child id" : "hvd_42159",
+        "name" : "普宁县",
+        "transcribed" : "Puning Xian"
+      },
+      {
+        "begin_year" : "1586",
+        "end_year" : "1911",
+        "child id" : "hvd_42160",
+        "name" : "普宁县",
+        "transcribed" : "Puning Xian"
+      },
+      {
+        "begin_year" : "1563",
+        "end_year" : "1581",
+        "child id" : "hvd_42158",
+        "name" : "普安县",
+        "transcribed" : "Pu'an Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_42142",
+        "name" : "海阳县",
+        "transcribed" : "Haiyang Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_42146",
+        "name" : "潮阳县",
+        "transcribed" : "Chaoyang Xian"
+      },
+      {
+        "begin_year" : "1563",
+        "end_year" : "1665",
+        "child id" : "hvd_42156",
+        "name" : "澄海县",
+        "transcribed" : "Chenghai Xian"
+      },
+      {
+        "begin_year" : "1669",
+        "end_year" : "1911",
+        "child id" : "hvd_42157",
+        "name" : "澄海县",
+        "transcribed" : "Chenghai Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1732",
+        "child id" : "hvd_42576",
+        "name" : "程乡县",
+        "transcribed" : "Chengxiang Xian"
+      },
+      {
+        "begin_year" : "1633",
+        "end_year" : "1732",
+        "child id" : "hvd_42589",
+        "name" : "镇平县",
+        "transcribed" : "Zhenping Xian"
+      },
+      {
+        "begin_year" : "1476",
+        "end_year" : "1911",
+        "child id" : "hvd_42150",
+        "name" : "饶平县",
+        "transcribed" : "Raoping Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33056",
+        "name" : "潮州路",
+        "transcribed" : "Chaozhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,93 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115494",
+  "sys_id" : "hvd_115494",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鈞州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "钧州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jun Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1184",
+    "begin rule" : "3",
+    "end" : "1637",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.16249",
+    "longitude" : "113.46706",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1265",
+        "end_year" : "1574",
+        "child id" : "hvd_82460",
+        "name" : "密县",
+        "transcribed" : "Mi Xian"
+      },
+      {
+        "begin_year" : "1184",
+        "end_year" : "1570",
+        "child id" : "hvd_82462",
+        "name" : "新郑县",
+        "transcribed" : "Xinzheng Xian"
+      },
+      {
+        "begin_year" : "1184",
+        "end_year" : "1637",
+        "child id" : "hvd_82455",
+        "name" : "阳翟县",
+        "transcribed" : "Yangzhai Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_116102",
+        "name" : "颍顺州",
+        "transcribed" : "Yingshun Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

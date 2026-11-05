@@ -1,0 +1,185 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88043",
+  "sys_id" : "hvd_88043",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "景州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "景州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jing Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1265",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.68801",
+    "longitude" : "116.25810",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北景县驻地景州镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1265",
+        "end year" : "1367",
+        "parent id" : "hvd_87995",
+        "name" : "河间路",
+        "transcribed" : "Hejianlu"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1374",
+        "parent id" : "hvd_87996",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1729",
+        "parent id" : "hvd_88001",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin year" : "1375",
+        "end year" : "1911",
+        "parent id" : "hvd_88001",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin year" : "1730",
+        "end year" : "1911",
+        "parent id" : "hvd_88001",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1235",
+        "end_year" : "1264",
+        "child id" : "hvd_88053",
+        "name" : "东光县",
+        "transcribed" : "Dongguang Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1373",
+        "child id" : "hvd_88053",
+        "name" : "东光县",
+        "transcribed" : "Dongguang Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1728",
+        "child id" : "hvd_44878",
+        "name" : "东光县",
+        "transcribed" : "Dongguang Xian"
+      },
+      {
+        "begin_year" : "1235",
+        "end_year" : "1264",
+        "child id" : "hvd_88049",
+        "name" : "吴桥县",
+        "transcribed" : "Wuqiao Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1911",
+        "child id" : "hvd_88049",
+        "name" : "吴桥县",
+        "transcribed" : "Wuqiao Xian"
+      },
+      {
+        "begin_year" : "1220",
+        "end_year" : "1264",
+        "child id" : "hvd_44876",
+        "name" : "故城县",
+        "transcribed" : "Gucheng Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1728",
+        "child id" : "hvd_44876",
+        "name" : "故城县",
+        "transcribed" : "Gucheng Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1367",
+        "child id" : "hvd_44875",
+        "name" : "蓨县",
+        "transcribed" : "San Xian"
+      },
+      {
+        "begin_year" : "1234",
+        "end_year" : "1264",
+        "child id" : "hvd_44865",
+        "name" : "阜城县",
+        "transcribed" : "Fucheng Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1373",
+        "child id" : "hvd_44865",
+        "name" : "阜城县",
+        "transcribed" : "Fucheng Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_88045",
+        "name" : "元州",
+        "transcribed" : "Yuan Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "景州（1265-1911）
+蒙元至元二年（1265年）以观州改名。⑴治蓨县（今河北景县驻地景州镇）。⑵属河间路，辖蓨县、故城、阜城、东光、吴桥等县。明洪武元年（1368年）蓨县省入，属河间府，领吴桥、东光、故城3县。⑶清雍正间不领县。清末仍属河间府。⑷
+
+⑴《元史》卷58《地理一》；中华书局，第5册，第1364页。
+⑵嘉庆《清一统志》卷21《河间府一》：“元初升为元州，后复为蓨县。至元二年，自东光移景州来治，属河间路。”（第8册，第4页）
+河北省地方志编纂委员会编《河北省志》第2卷《建置志》：“世祖至元二年（1265年）州治由东光移于此，即今景县景州镇。”（河北人民出版社，1993年，第155页）
+⑶李贤等撰《大明一统志》卷2《河间府》；三秦出版社，1990年影印本，42页。
+《明史》卷40《地理一》河间府景州条；北京，中华书局，第4册，892页。
+⑷《职官录》（清宣统三年冬季）直隶省；台湾文海出版社有限公司《近代中国史料丛刊》影印本，第650页）",
+  "source uri" : ""
+}

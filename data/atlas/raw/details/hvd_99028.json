@@ -1,0 +1,72 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99028",
+  "sys_id" : "hvd_99028",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安順州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安顺州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anshun Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1383",
+    "begin rule" : "4",
+    "end" : "1531",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.25364",
+    "longitude" : "106.13946",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省安顺市西秀区旧州镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安顺州（1383——1531年）（马琦编写）
+明洪武十六年（1383年）改置，属普定府①。治今贵州省安顺市西秀区旧州镇②。领长官司二：宁谷、西堡。洪武十八年（1385年）直隶云南布政司。洪武二十五年（1392年）八月属四川普定卫。正统三年（1438年）八月直隶贵州布政司。嘉靖十一年（1532年），徙州治于普定卫城③。
+
+①《大明一统志》卷88《贵州布政司》：“安顺州  元置习安州，属云南普定路，本朝洪武十六年改安顺州，属普定府，……正统三年始改属贵州布政司，亲领十四寨及领长官司二。”（四库全书本）。《读史方舆纪要》卷121《贵州二?安顺军民府》记载：“安顺军民府，……元置习安州，属云南普定路，明朝洪武十六年改安顺州，属普定府。……正统三年改隶贵州布政司，万历三十年升为安顺军民府。”（中国古代地理总志丛刊，中华书局，第十一册，5263页）。
+②《嘉庆重修大清一统志》卷501《安顺府》：“安顺故城，在府城东南，明洪武十五年建州治。”（四部丛刊本）今安顺市西秀区旧州镇，即明安顺州治。
+③《读史方舆纪要》卷121《贵州二?安顺军民府》引《名胜志》：“嘉靖中州移治普定卫城内。”（中国古代地理总志丛刊，中华书局，第十一册，5263页）。嘉靖十一年，永宁州移治关索所城、镇宁州移治安庄卫城，推测安顺州可能亦于嘉庆十一年（1532年）此时移治普定卫城。",
+  "source uri" : ""
+}

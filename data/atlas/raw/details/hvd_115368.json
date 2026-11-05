@@ -1,0 +1,179 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115368",
+  "sys_id" : "hvd_115368",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "華州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "华州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hua Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "699",
+    "begin rule" : "3",
+    "end" : "1724",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.51963",
+    "longitude" : "109.75989",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "758",
+        "end_year" : "759",
+        "child id" : "hvd_70801",
+        "name" : "下邽县",
+        "transcribed" : "Xiagui Xian"
+      },
+      {
+        "begin_year" : "762",
+        "end_year" : "959",
+        "child id" : "hvd_70801",
+        "name" : "下邽县",
+        "transcribed" : "Xiagui Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1233",
+        "child id" : "hvd_70801",
+        "name" : "下邽县",
+        "transcribed" : "Xiagui Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "759",
+        "child id" : "hvd_70327",
+        "name" : "华阴县",
+        "transcribed" : "Huayin Xian"
+      },
+      {
+        "begin_year" : "762",
+        "end_year" : "782",
+        "child id" : "hvd_70329",
+        "name" : "华阴县",
+        "transcribed" : "Huayin Xian"
+      },
+      {
+        "begin_year" : "906",
+        "end_year" : "906",
+        "child id" : "hvd_70329",
+        "name" : "华阴县",
+        "transcribed" : "Huayin Xian"
+      },
+      {
+        "begin_year" : "954",
+        "end_year" : "959",
+        "child id" : "hvd_70329",
+        "name" : "华阴县",
+        "transcribed" : "Huayin Xian"
+      },
+      {
+        "begin_year" : "906",
+        "end_year" : "959",
+        "child id" : "hvd_70667",
+        "name" : "栎阳县",
+        "transcribed" : "Liyang Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1476",
+        "child id" : "hvd_71287",
+        "name" : "洛南县",
+        "transcribed" : "Luonan Xian"
+      },
+      {
+        "begin_year" : "958",
+        "end_year" : "1114",
+        "child id" : "hvd_70794",
+        "name" : "渭南县",
+        "transcribed" : "Weinan Xian"
+      },
+      {
+        "begin_year" : "699",
+        "end_year" : "701",
+        "child id" : "hvd_70348",
+        "name" : "潼津县",
+        "transcribed" : "Tongjin Xian"
+      },
+      {
+        "begin_year" : "1020",
+        "end_year" : "1724",
+        "child id" : "hvd_70337",
+        "name" : "蒲城县",
+        "transcribed" : "Pucheng Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "759",
+        "child id" : "hvd_70322",
+        "name" : "郑县",
+        "transcribed" : "Zheng Xian"
+      },
+      {
+        "begin_year" : "762",
+        "end_year" : "782",
+        "child id" : "hvd_70322",
+        "name" : "郑县",
+        "transcribed" : "Zheng Xian"
+      },
+      {
+        "begin_year" : "906",
+        "end_year" : "906",
+        "child id" : "hvd_70322",
+        "name" : "郑县",
+        "transcribed" : "Zheng Xian"
+      },
+      {
+        "begin_year" : "954",
+        "end_year" : "959",
+        "child id" : "hvd_70322",
+        "name" : "郑县",
+        "transcribed" : "Zheng Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

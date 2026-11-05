@@ -1,0 +1,228 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_96622",
+  "sys_id" : "hvd_96622",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "重慶府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "重庆府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chongqing Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1371",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "29.56124",
+    "longitude" : "106.55652",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "四川省重庆市渝中区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1371",
+        "end year" : "1375",
+        "parent id" : "hvd_112061",
+        "name" : "四川布政使司",
+        "transcribed" : "Sichuanbuzhengshisi"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1643",
+        "parent id" : "hvd_112061",
+        "name" : "四川布政使司",
+        "transcribed" : "Sichuanbuzhengshisi"
+      },
+      {
+        "begin year" : "1644",
+        "end year" : "1644",
+        "parent id" : "hvd_112105",
+        "name" : "四川省",
+        "transcribed" : "Sichuan Sheng"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_112105",
+        "name" : "四川省",
+        "transcribed" : "Sichuan Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_44702",
+        "name" : "南川县",
+        "transcribed" : "Nanchuan Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1733",
+        "child id" : "hvd_44546",
+        "name" : "垫江县",
+        "transcribed" : "Dianjiang Xian"
+      },
+      {
+        "begin_year" : "1482",
+        "end_year" : "1666",
+        "child id" : "hvd_44721",
+        "name" : "壁山县",
+        "transcribed" : "Bishan Xian"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1911",
+        "child id" : "hvd_44722",
+        "name" : "壁山县",
+        "transcribed" : "Bishan Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1661",
+        "child id" : "hvd_44718",
+        "name" : "大足县",
+        "transcribed" : "Dazu Xian"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1911",
+        "child id" : "hvd_44719",
+        "name" : "大足县",
+        "transcribed" : "Dazu Xian"
+      },
+      {
+        "begin_year" : "1481",
+        "end_year" : "1661",
+        "child id" : "hvd_44729",
+        "name" : "安居县",
+        "transcribed" : "Anju Xian"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1911",
+        "child id" : "hvd_44688",
+        "name" : "定远县",
+        "transcribed" : "Dingyuan Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1911",
+        "child id" : "hvd_44668",
+        "name" : "巴县",
+        "transcribed" : "Ba Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1376",
+        "child id" : "hvd_45915",
+        "name" : "建始县",
+        "transcribed" : "Jianshi Xian"
+      },
+      {
+        "begin_year" : "1377",
+        "end_year" : "1733",
+        "child id" : "hvd_44538",
+        "name" : "忠州",
+        "transcribed" : "Zhong Zhou"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1370",
+        "child id" : "hvd_44715",
+        "name" : "昌宁县",
+        "transcribed" : "Changning Xian"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1373",
+        "child id" : "hvd_44715",
+        "name" : "昌宁县",
+        "transcribed" : "Changning Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1911",
+        "child id" : "hvd_44709",
+        "name" : "永川县",
+        "transcribed" : "Yongchuan Xian"
+      },
+      {
+        "begin_year" : "1754",
+        "end_year" : "1911",
+        "child id" : "hvd_44738",
+        "name" : "江北厅",
+        "transcribed" : "Jiangbei Ting"
+      },
+      {
+        "begin_year" : "1371",
+        "end_year" : "1911",
+        "child id" : "hvd_44666",
+        "name" : "江津县",
+        "transcribed" : "Jiangjin Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1911",
+        "child id" : "hvd_44714",
+        "name" : "荣昌县",
+        "transcribed" : "Rongchang Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1733",
+        "child id" : "hvd_44542",
+        "name" : "酆都县",
+        "transcribed" : "Fengdu Xian"
+      },
+      {
+        "begin_year" : "1721",
+        "end_year" : "1911",
+        "child id" : "hvd_44727",
+        "name" : "铜梁县",
+        "transcribed" : "Tongliang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "重庆府（1371---1911）           治今四川省重庆市渝中区（释文待补）",
+  "source uri" : ""
+}

@@ -1,0 +1,238 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87077",
+  "sys_id" : "hvd_87077",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "恒山郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "恒山郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hengshan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-221",
+    "begin rule" : "0",
+    "end" : "188",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.10120",
+    "longitude" : "114.53077",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北石家庄市郊东古城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-221",
+        "end year" : "-207",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-206",
+        "end year" : "-202",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-206",
+        "end year" : "-200",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-201",
+        "end year" : "-188",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-199",
+        "end year" : "-188",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87094",
+        "name" : "上曲阳县",
+        "transcribed" : "Shangquyang Xi"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "188",
+        "child id" : "hvd_87089",
+        "name" : "东垣县",
+        "transcribed" : "Dongyuan Xian"
+      },
+      {
+        "begin_year" : "189",
+        "end_year" : "197",
+        "child id" : "hvd_87089",
+        "name" : "东垣县",
+        "transcribed" : "Dongyuan Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87234",
+        "name" : "九门县",
+        "transcribed" : "Jiumen Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87093",
+        "name" : "井陉县",
+        "transcribed" : "Jingjing Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87215",
+        "name" : "元氏县",
+        "transcribed" : "Yuanshi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87251",
+        "name" : "北平县",
+        "transcribed" : "Beiping Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87242",
+        "name" : "南行唐县",
+        "transcribed" : "Nanhangtang Xi"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87248",
+        "name" : "唐县",
+        "transcribed" : "Tang Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-204",
+        "child id" : "hvd_87210",
+        "name" : "奴卢县",
+        "transcribed" : "Nulu Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87237",
+        "name" : "宁寿县",
+        "transcribed" : "Ningshou Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87224",
+        "name" : "安国县",
+        "transcribed" : "Anguo Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87228",
+        "name" : "封斯县",
+        "transcribed" : "Fengsi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87218",
+        "name" : "房子县",
+        "transcribed" : "Fangzi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87227",
+        "name" : "新处县",
+        "transcribed" : "Xinchu Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87245",
+        "name" : "望都县",
+        "transcribed" : "Wangdou Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87090",
+        "name" : "石邑县",
+        "transcribed" : "Shiyi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87101",
+        "name" : "苦陉县",
+        "transcribed" : "Kujing Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "恒山郡（前221-前188年）
+秦郡。⑴治东垣县（今河北石家庄市郊东古城）⑵约辖东垣、石邑、奴卢、乐阴、上曲阳、宜安、寿陵、元氏、房子、苦陉、安国、新处、封斯、九门、平台、井陉、宁寿、南行唐、望都、唐县、北平、曲逆等县。⑶汉高帝四年（前203年）属赵国。⑷高后元年（前187年），改封为恒山国。⑸
+
+⑴后晓荣：《秦代政区地理》：“秦恒山郡原为赵地，秦兼并天下后，分邯郸郡而置。其南至设防鄗县，与邯郸郡为界；西至井陉与太原郡为界；北隔恒山与代郡为邻。”（社会科学文献出版社2009年版，第351页）
+⑵《史记正义》卷9：“《括地志》云：常山故城，在恒州真定縣南八里，本漢東垣邑也。”
+《明一统志》卷3：“東垣城，在府城南八里。舊東垣城，漢髙帝改為真定。”
+《河北省志》第2卷《建置志》：“治今石家庄市郊东古城。”（河北人民出版社，第18页）
+⑶后晓荣：《秦代政区地理》，社会科学文献出版社2009年版，第351-359页。
+⑷《汉书》卷8《高祖纪》，第1册，第45页。
+又卷13《异姓诸侯五表》，中华书局，第2册，第366页。
+⑸《汉书》卷3《高后纪》，第1册，第96页。",
+  "source uri" : ""
+}

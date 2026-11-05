@@ -1,0 +1,247 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_30035",
+  "sys_id" : "hvd_30035",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "江蘇省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "江苏省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jiangsu Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1667",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.31271",
+    "longitude" : "120.61862",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江苏省苏州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1667",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_32082",
+        "name" : "太仓州",
+        "transcribed" : "Taicang Zhou"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32394",
+        "name" : "常州府",
+        "transcribed" : "Changzhou Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1732",
+        "child id" : "hvd_33321",
+        "name" : "徐州",
+        "transcribed" : "Xu Zhou"
+      },
+      {
+        "begin_year" : "1733",
+        "end_year" : "1911",
+        "child id" : "hvd_33322",
+        "name" : "徐州府",
+        "transcribed" : "Xuzhou Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9631",
+        "name" : "徐州府",
+        "transcribed" : "Xuzhou Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_33309",
+        "name" : "扬州府",
+        "transcribed" : "Yangzhou Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9634",
+        "name" : "扬州府",
+        "transcribed" : "Yangzhou Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32439",
+        "name" : "松江府",
+        "transcribed" : "Songjiang Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32285",
+        "name" : "江宁府",
+        "transcribed" : "Jiangning Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_33323",
+        "name" : "海州",
+        "transcribed" : "Hai Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9633",
+        "name" : "海州",
+        "transcribed" : "Hai Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120101",
+        "name" : "海州",
+        "transcribed" : "Hai Zhou"
+      },
+      {
+        "begin_year" : "1768",
+        "end_year" : "1911",
+        "child id" : "hvd_33311",
+        "name" : "海门厅",
+        "transcribed" : "Haimen Ting"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9636",
+        "name" : "海门厅",
+        "transcribed" : "Haimen Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120104",
+        "name" : "海门厅",
+        "transcribed" : "Haimen Ting"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_33314",
+        "name" : "淮安府",
+        "transcribed" : "Huaian Fu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9632",
+        "name" : "淮安府",
+        "transcribed" : "Huai'an Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120163",
+        "name" : "淮安府",
+        "transcribed" : "Huai'an Fu"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32432",
+        "name" : "苏州府",
+        "transcribed" : "Suzhou Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_33310",
+        "name" : "通州",
+        "transcribed" : "Tong Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_9635",
+        "name" : "通州",
+        "transcribed" : "Tong Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120103",
+        "name" : "通州",
+        "transcribed" : "Tong Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1732",
+        "child id" : "hvd_33320",
+        "name" : "邳州",
+        "transcribed" : "Pi Zhou"
+      },
+      {
+        "begin_year" : "1667",
+        "end_year" : "1911",
+        "child id" : "hvd_32296",
+        "name" : "镇江府",
+        "transcribed" : "Zhenjiang Fu"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>江苏省（1667-1911年）界线和治所<br><br>清康熙六年（1667年），改江南省右布政使司为江苏布政使司1。治苏州府，领江宁、苏州、松江、常州、镇江、淮安、扬州七府和徐州一直隶州2。乾隆二十五年，增设江宁布政使司，治江宁府3。1912年，中华民国成立，江苏省隶之，撤府废州改县4。<br>——————————————————————<br>1，《嘉庆一统志》卷72·江苏统部：“明初，定鼎建康，改集宁路曰应天府，建为京师。尝置江南行省，旋省。永乐二年改建北京以为行在，正统六年定北京为京师，以应天府为南京。直隶府六：苏州、松江、常州、镇江、扬州、淮安；州一：徐州。本朝改置江南省，治江宁府。顺治十八年，分属左右布政使司。淮安、扬州二府，徐州一州属左布政使司，江宁、苏州、松江、常州、镇江五府属右布政使司。康熙六年改为江苏省。”（《四部丛刊续编》，商务印书馆，1934年，24册）。<br>2，乾隆《江南通志》卷四，江南省右布政使司领江宁、苏州、松江、常州、镇江、淮安、扬州府七府和徐州一直隶州，治苏州府。转引自牛平汉《清代政区沿革综表》江苏省。（北京，中国地图出版社，1990年，120页）。<br>3，《嘉庆一统志》卷73·江宁府：“乾隆二十五年，增设江宁布政使司，府为司治。”（《四部丛刊续编》，商务印书馆，1934年，24册）。<br>4，中华民国成立，撤府废厅改县。（内政部编《中华民国行政区域简表》，1947年，10页）。<br>郑宝恒《民国时期政区沿革》：1912年1月1日，中华民国临时政府成立，江苏省为属省之一。（湖北教育出版社，2000年，1页）。</body></html>",
+  "source uri" : ""
+}

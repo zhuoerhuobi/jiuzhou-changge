@@ -1,0 +1,73 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80146",
+  "sys_id" : "hvd_80146",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河陽郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河阳郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Heyang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "765",
+    "begin rule" : "4",
+    "end" : "1096",
+    "end rule" : "2"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.66531",
+    "longitude" : "102.90039",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省澄江县抚仙湖北澄江坝子中",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "河阳郡（765——1096年）治所（陈庆江编写）
+
+唐南诏赞普钟十四年（765年）置，隶拓东节度（1）。治所在今云南澄江县抚仙湖北澄江坝子中，具体地点无考（2）。宋大理国中宗天授元年（1097年），改为罗伽部（3）。
+
+    （1）《元史》卷61《地理四》云南行省澄江路：“南诏蒙氏为河阳郡”。（北京，中华书局，1976年，第五册，第1469页）。《大元混一方舆胜览》说：澄江路，“蒙氏为河阳郡”。（郭声波整理《大元混一方舆胜览》，四川大学出版社，2003年7月版，上册，第468页）。《嘉庆重修一统志》卷481澄江府建置沿革：府境“天宝末没于蛮，后南诏取其地，置河阳郡”。（《四部丛刊续编·史部》，上海涵芬楼影印清史馆藏进呈写本，第二十八册）。另，方国瑜认为，南诏时不应有河阳郡（《中国西南历史地理考释》，中华书局，1987年10月第一版，上册，第630页），不取。河阳郡置于天宝末以后，具体时间史无明载。按《南诏德化碑》，南诏赞普钟十四年（唐永泰元年，公元765年）春置拓东城，“居二诏，佐镇抚。于是威慑步头，恩收曲、靖，颁告所及，翕然俯从”。（见《云南史料丛刊》，1998年5月第一版，第二卷，第380～381页）。河阳郡的设置，当不早于此时，姑定于南诏赞普钟十四年（765年）。南诏置拓东节度统辖今滇中、滇东广大地区，河阳郡隶于拓东节度。
+    （2）河阳郡元代改置为澄江路，明清为澄江府。澄江路、澄江府治皆在今抚仙湖北澄江坝子中。河阳郡治地史无记载，惟《元史》卷61《地理四》云南行省澄江路载：“今夷中名其地曰罗伽甸……至段氏，麽、些蛮之裔复居此甸，号罗伽部”。（北京，中华书局，1976年，第五册，第1469页）。所说罗伽甸应即今澄江坝子，河阳郡治当位于坝子中，惟具体地点无从考证。
+    （3）《元史》卷61《地理四》云南行省澄江路载：河阳郡“至段氏，麽、些蛮之裔复居此甸，号罗伽部”。（北京，中华书局，1976年，第五册，第1469页）。方国瑜认为，元代文献中称段氏者，“则限于大理后期之事”。（《中国西南历史地理考释》，中华书局，1987年10月第一版，上册，第631页）。大理国后期始于中宗天授元年（1097年）。河阳郡改为罗伽部的具体时间，史无记载，姑定于大理国中宗天授元年（1097年）。",
+  "source uri" : ""
+}

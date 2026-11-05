@@ -1,0 +1,104 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_95048",
+  "sys_id" : "hvd_95048",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "渾源州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "浑源州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hunyuan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1214",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.69633",
+    "longitude" : "113.68490",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今山西浑源县城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1369",
+        "end year" : "1911",
+        "parent id" : "hvd_115139",
+        "name" : "大同府",
+        "transcribed" : "Datongfu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1247",
+        "end_year" : "1266",
+        "child id" : "hvd_95046",
+        "name" : "恒阴县",
+        "transcribed" : "Hengyin Xian"
+      },
+      {
+        "begin_year" : "937",
+        "end_year" : "1213",
+        "child id" : "hvd_95045",
+        "name" : "浑源县",
+        "transcribed" : "Hunyuan Xian"
+      },
+      {
+        "begin_year" : "1214",
+        "end_year" : "1246",
+        "child id" : "hvd_95045",
+        "name" : "浑源县",
+        "transcribed" : "Hunyuan Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "浑源州（1214～1911年）治所。编写者：王尚义、王杰瑜
+
+金贞祐二月（1214年）五月置，属西京路，领浑源一县，治今浑源县城①。元至元二十五年（1288年）属大同路，不领县②。明、清属大同府③。民国元年（1912年）废。
+
+注：
+①《金史》卷二十四《志》第五?地理上?西京路 应州，下，彰国军节度使。县三：金城、山阴、浑源。浑源，“晋县，贞祐二年五月升为浑源州”。（中华书局P564，1975年。）
+《大清一统志》卷一百九?大同府?古迹浑源州，“金贞祐二年于县置浑源州。元至元四年省浑源县入州，属大同路。”
+②《元史》卷五十八《志》第十?地理一大同路，上。“唐为北恒州，又为云州，又改云中郡。辽为西京大同府。金改总管府。元初置警巡院。至元二十五年，改西京为大同路”。领司一、县五、州八。州领四县。浑源州。下。唐为浑源县，隶应州。金升为州，仍置县在郭下，并置司候司。元至元四年，省入州。（中华书局P1375～1377，1976年。）
+③《明史》卷四十一《志》第十七?地理二?山西大同府，“元大同路，属河东山西道宣慰司”。洪武二年为府。领州四，县七。浑源州，“南有恒山，即北岳也，与北直曲阳县界”。西北距府百三十里。（中华书局P969，1974年。）
+《清史稿》卷六十《志》三十五?地理七?山西大同府：“初因明制，领州四，县七。雍正中，增阳高、天镇，改朔及马邑隶朔平，蔚及黄昌分隶直隶宣化、易州”。领州二，县七。浑源州，“难。府东南百二十里。顺治十六年，安东中、前二所省”。（中华书局P2037，1977年。）",
+  "source uri" : ""
+}

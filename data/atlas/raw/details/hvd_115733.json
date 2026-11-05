@@ -1,0 +1,242 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115733",
+  "sys_id" : "hvd_115733",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "慶遠府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "庆远府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Qingyuanfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "670",
+    "begin rule" : "3",
+    "end" : "1911",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.49073",
+    "longitude" : "108.65588",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1297",
+        "end_year" : "1911",
+        "child id" : "hvd_44016",
+        "name" : "东兰土州",
+        "transcribed" : "Donglan Tuzhou"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1911",
+        "child id" : "hvd_44013",
+        "name" : "东兰州",
+        "transcribed" : "Donglan Zhou"
+      },
+      {
+        "begin_year" : "1395",
+        "end_year" : "1440",
+        "child id" : "hvd_44025",
+        "name" : "南丹卫",
+        "transcribed" : "Nandan Wei"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1293",
+        "child id" : "hvd_44023",
+        "name" : "南丹州",
+        "transcribed" : "Nandan Zhou"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1394",
+        "child id" : "hvd_44024",
+        "name" : "南丹州",
+        "transcribed" : "Nandan Zhou"
+      },
+      {
+        "begin_year" : "1445",
+        "end_year" : "1911",
+        "child id" : "hvd_44026",
+        "name" : "南丹州",
+        "transcribed" : "Nandan Zhou"
+      },
+      {
+        "begin_year" : "1237",
+        "end_year" : "1278",
+        "child id" : "hvd_43972",
+        "name" : "天河县",
+        "transcribed" : "Tianhe Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1441",
+        "child id" : "hvd_43974",
+        "name" : "天河县",
+        "transcribed" : "Tianhe Xian"
+      },
+      {
+        "begin_year" : "1591",
+        "end_year" : "1911",
+        "child id" : "hvd_43977",
+        "name" : "天河县",
+        "transcribed" : "Tianhe Xian"
+      },
+      {
+        "begin_year" : "670",
+        "end_year" : "1278",
+        "child id" : "hvd_44011",
+        "name" : "安化州",
+        "transcribed" : "Anhua Zhou"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1911",
+        "child id" : "hvd_43965",
+        "name" : "宜山县",
+        "transcribed" : "Yishan Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1911",
+        "child id" : "hvd_44028",
+        "name" : "忻城县",
+        "transcribed" : "Xincheng Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1423",
+        "child id" : "hvd_43998",
+        "name" : "思恩县",
+        "transcribed" : "Si'en Xian"
+      },
+      {
+        "begin_year" : "1424",
+        "end_year" : "1471",
+        "child id" : "hvd_43999",
+        "name" : "思恩县",
+        "transcribed" : "Si'en Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_44000",
+        "name" : "思恩县",
+        "transcribed" : "Si'en Xian"
+      },
+      {
+        "begin_year" : "1492",
+        "end_year" : "1911",
+        "child id" : "hvd_44040",
+        "name" : "永定司",
+        "transcribed" : "Yongding Si"
+      },
+      {
+        "begin_year" : "1652",
+        "end_year" : "1911",
+        "child id" : "hvd_44042",
+        "name" : "永顺副司",
+        "transcribed" : "Yongshun Fusi"
+      },
+      {
+        "begin_year" : "1492",
+        "end_year" : "1911",
+        "child id" : "hvd_44039",
+        "name" : "永顺司",
+        "transcribed" : "Yongshun Si"
+      },
+      {
+        "begin_year" : "1504",
+        "end_year" : "1911",
+        "child id" : "hvd_43982",
+        "name" : "河池州",
+        "transcribed" : "Hechi Zhou"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1296",
+        "child id" : "hvd_43983",
+        "name" : "温泉州",
+        "transcribed" : "Wenquan Zhou"
+      },
+      {
+        "begin_year" : "1388",
+        "end_year" : "1425",
+        "child id" : "hvd_44091",
+        "name" : "程县",
+        "transcribed" : "Cheng Xian"
+      },
+      {
+        "begin_year" : "1384",
+        "end_year" : "1446",
+        "child id" : "hvd_44043",
+        "name" : "荔波县",
+        "transcribed" : "Libo Xian"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1296",
+        "child id" : "hvd_43985",
+        "name" : "蕃州",
+        "transcribed" : "Fan Zhou"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_44020",
+        "name" : "那地州",
+        "transcribed" : "Nadi Zhou"
+      },
+      {
+        "begin_year" : "1265",
+        "end_year" : "1296",
+        "child id" : "hvd_44009",
+        "name" : "镇宁州",
+        "transcribed" : "Zhenning Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

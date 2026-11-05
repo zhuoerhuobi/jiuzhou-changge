@@ -1,0 +1,88 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115546",
+  "sys_id" : "hvd_115546",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "梁州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "梁州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Liang Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "730",
+    "begin rule" : "3",
+    "end" : "1270",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.07615",
+    "longitude" : "107.04581",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_71093",
+        "name" : "三泉县",
+        "transcribed" : "Sanquan Xian"
+      },
+      {
+        "begin_year" : "759",
+        "end_year" : "783",
+        "child id" : "hvd_70985",
+        "name" : "南郑县",
+        "transcribed" : "Nanzheng Xian"
+      },
+      {
+        "begin_year" : "730",
+        "end_year" : "824",
+        "child id" : "hvd_71091",
+        "name" : "金牛县",
+        "transcribed" : "Jinniu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

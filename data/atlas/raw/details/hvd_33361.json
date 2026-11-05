@@ -1,0 +1,107 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33361",
+  "sys_id" : "hvd_33361",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "東海郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "东海郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Donghai Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.58221",
+    "longitude" : "119.12601",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江苏连云港市南海州",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "757",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_42887",
+        "name" : "东海县",
+        "transcribed" : "Donghai Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_42892",
+        "name" : "怀仁县",
+        "transcribed" : "Huairen Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_42872",
+        "name" : "朐山县",
+        "transcribed" : "Qushan Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_42898",
+        "name" : "沭阳县",
+        "transcribed" : "Shuyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33359",
+        "name" : "海州",
+        "transcribed" : "Hai Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>广州（452年——452年）界线<br><br>南朝宋永初元年（420年）增领临漳郡置。（1）治番禺（今广东广州市）。（2）领有南海、苍梧、高凉、东官、晋康、新宁、义安、新会、临漳等郡。文帝时又增领宋康、绥建、海昌、宋熙（曾名宋隆）、乐昌等郡（3）。文帝元嘉二十九年（452年）始兴郡、临贺郡改属广州，三十年（453年）此二郡有属湘州（4）泰始七年（471年）临漳郡改属越州。（5）<br><br>注：<br>（1）《宋书》卷38《州郡志四》越州刺史：“明帝泰始七年（471年）立。”又在临漳太守下曰：“先属广州。”（北京，中华书局，1974年，4册，1208页）按：姑作南朝宋武帝永初元年（420年）置临漳郡（见临漳郡考），属广州。又据《南齐书》卷14《州郡志上》越州：“镇临漳郡，本合浦北界也。”（北京，中华书局，1972年，1册，267页）姑作分合浦置临漳郡属广州。<br>（2）《宋书》卷38《州郡志四》交州刺史：东汉建安“十六年，徙治南海番禺县。及分为广州，治番禺，交州还治龙编。（北京，中华书局，1974年，4册，1204页）按：故作三国吴永安七年（264年）分置广州，治番禺县（今广东广州市）。<br>（3）《宋书》卷38《州郡志四》广州刺史：领有南海、苍梧、晋康、新宁、永平、郁林、桂林、高凉、新会、东官、义安、宋康（文帝元嘉九年立）、绥建（文帝元嘉十三年立）、海昌（文帝元嘉十六年立）、宋熙（文帝元嘉十八年立，曾名宋隆）、宁浦、晋兴、乐昌等郡。（北京，中华书局，1974年，4册，1190——1203页）又《宋书》卷38《州郡志四》越州刺史：“明帝泰始七年（471年）立。”又在临漳太守下曰：“先属广州。”（北京，中华书局，1974年，4册，1208页）按：姑作南朝宋武帝永初元年（420年）置临漳郡（见临漳郡考），属广州。<br>（4）《宋书》卷37：“始兴郡…宋文帝元嘉二十九年度广州，三十年复度湘州。”“临贺郡…宋文帝元嘉二十九年度广州，三十年复度湘州。”<br>（5）《宋书》卷38《州郡志四》越州刺史：“明帝泰始七年（471年）立。”又在临漳太守下曰：“先属广州。”（北京，中华书局，1974年，4册，1208页）按：当作泰始七年（471年）临漳郡改属越州。</body></html>",
+  "source uri" : ""
+}

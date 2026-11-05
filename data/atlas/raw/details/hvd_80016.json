@@ -1,0 +1,73 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80016",
+  "sys_id" : "hvd_80016",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "白鹿郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "白鹿郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bailu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "937",
+    "begin rule" : "2",
+    "end" : "1270",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.03267",
+    "longitude" : "101.48791",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省楚雄市西",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "白鹿郡（937—1270年）治所：（周琼编写）
+
+后晋天福二年（937年）改石桑郡置，又号威楚部，属威楚府（1）。治所在今楚雄市西（2）。元至十二年（1271年）废（3）。
+
+    （1）白鹿郡改置时间史籍无载，刘应李原编、詹友谅改编《大元混一方舆胜览》卷中《云南等处行中书省?威楚路》（上）：“县名，威楚，……蒙氏立石桑郡，段氏改白鹿郡，又号威楚部。”（郭声波整理本，成都：四川大学出版社2003年，第456页）据此，姑以大理段氏立国时间，即段思平建立大理政权的时间——后晋天福二年（937年）十二月，为石桑郡改白鹿郡的时间。史为乐主编《中国历史地名大辞典》（上）：“白鹿郡，宋大理改石桑郡置，属威楚府。”（北京：中国社会科学出版社2005年，第800页）
+    （2）史为乐主编《中国历史地名大辞典》（上）：“白鹿郡，……治所在今云南楚雄市西。”（北京：中国社会科学出版社2005年，第800页）
+    （3）白鹿郡废止时间史籍无载，仅史为乐主编《中国历史地名大辞典》（上）：“白鹿郡，……元代废。”（北京：中国社会科学出版社2005年，第800页）刘应李原编、詹友谅改编《大元混一方舆胜览》卷中《云南等处行中书省?威楚路》（上）：“县名，威楚，……段氏改白鹿郡，……归附后，立总管府。”（郭声波整理本，成都：四川大学出版社2003年，第456页）《元史》卷61《志》第13《地理志四?威楚开南等路》：“威楚开南等路，下。……元宪宗三年征大理，平之。六年，立威楚万户。至元八年，改威楚路，置总管府。领县二、州四。”据此，以元至元八年（1271年）为白鹿郡废止时间。",
+  "source uri" : ""
+}

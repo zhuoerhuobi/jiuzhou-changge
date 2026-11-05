@@ -1,0 +1,88 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_95277",
+  "sys_id" : "hvd_95277",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "解州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "解州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jie Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1723",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.91178",
+    "longitude" : "110.85544",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今山西运城县西南解州",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_95276",
+        "name" : "解县",
+        "transcribed" : "Jie Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "解州（1368-1723）
+
+明洪武元年（1368年）解县省入解州①。治所即今山西运城县西南解州②。雍正二年（1724年）升为直隶州③。
+
+注：
+①《明史》卷四十一?地理志?平阳府 解州，“洪武初以州治解县省入”。
+
+②《钦定大清一统志》卷一百十七?解州
+解县故城，“今州治，后魏……分置南解县在今虞乡县界。隋大业九年自绥化故城移虞乡县于此。唐改为解县，隶河中府，在府东北四十五里。五代汉于县置解州。明初省县入州”。
+王仲荦《北周地理志》 卷九?河北上?河东郡
+虞乡县，“隋唐解县，即今山西运城县西南解州”。
+（中华书局P778， 1980年）
+
+③光绪《山西通志》卷二十七?府州厅县考五?解州
+ “雍正二年，升为直隶州，析平阳府之安邑、夏县、平陆、芮城、垣曲来属。”（中华书局P2394，1990年）
+《清史稿》卷六十?地理七?山西
+“解州直隶州：……雍正二年升，割闻喜易其垣曲，寻并隶绛。”",
+  "source uri" : ""
+}

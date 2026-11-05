@@ -1,0 +1,478 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32819",
+  "sys_id" : "hvd_32819",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "長沙郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "长沙郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changsha Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "37",
+    "begin rule" : "4",
+    "end" : "588",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.19820",
+    "longitude" : "112.97813",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南长沙市城区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "37",
+        "end year" : "187",
+        "parent id" : "hvd_113654",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      },
+      {
+        "begin year" : "188",
+        "end year" : "189",
+        "parent id" : "hvd_30252",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "190",
+        "end year" : "208",
+        "parent id" : "hvd_30253",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "209",
+        "end year" : "218",
+        "parent id" : "hvd_30254",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "219",
+        "end year" : "306",
+        "parent id" : "hvd_30255",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "307",
+        "end year" : "327",
+        "parent id" : "hvd_30298",
+        "name" : "湘州",
+        "transcribed" : "Xiang Zhou"
+      },
+      {
+        "begin year" : "328",
+        "end year" : "328",
+        "parent id" : "hvd_30260",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "329",
+        "end year" : "329",
+        "parent id" : "hvd_30261",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "330",
+        "end year" : "344",
+        "parent id" : "hvd_30262",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "345",
+        "end year" : "351",
+        "parent id" : "hvd_30263",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "352",
+        "end year" : "376",
+        "parent id" : "hvd_30264",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "377",
+        "end year" : "385",
+        "parent id" : "hvd_30265",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "386",
+        "end year" : "411",
+        "parent id" : "hvd_30266",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "412",
+        "end year" : "415",
+        "parent id" : "hvd_30299",
+        "name" : "湘州",
+        "transcribed" : "Xiang Zhou"
+      },
+      {
+        "begin year" : "416",
+        "end year" : "421",
+        "parent id" : "hvd_30266",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "422",
+        "end year" : "430",
+        "parent id" : "hvd_30300",
+        "name" : "湘州",
+        "transcribed" : "Xiang Zhou"
+      },
+      {
+        "begin year" : "431",
+        "end year" : "438",
+        "parent id" : "hvd_30266",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "439",
+        "end year" : "451",
+        "parent id" : "hvd_30301",
+        "name" : "湘州",
+        "transcribed" : "Xiang Zhou"
+      },
+      {
+        "begin year" : "452",
+        "end year" : "452",
+        "parent id" : "hvd_30266",
+        "name" : "荆州",
+        "transcribed" : "Jing Zhou"
+      },
+      {
+        "begin year" : "453",
+        "end year" : "588",
+        "parent id" : "hvd_30303",
+        "name" : "湘州",
+        "transcribed" : "Xiang Zhou"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "23",
+        "end_year" : "334",
+        "child id" : "hvd_43441",
+        "name" : "下隽县",
+        "transcribed" : "Xiajuan Xian"
+      },
+      {
+        "begin_year" : "335",
+        "end_year" : "438",
+        "child id" : "hvd_43441",
+        "name" : "下隽县",
+        "transcribed" : "Xiajuan Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "588",
+        "child id" : "hvd_41716",
+        "name" : "临湘县",
+        "transcribed" : "Linxiang Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "256",
+        "child id" : "hvd_41843",
+        "name" : "临烝县",
+        "transcribed" : "Lin Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "209",
+        "child id" : "hvd_41729",
+        "name" : "刘阳县",
+        "transcribed" : "Liuyang Xian"
+      },
+      {
+        "begin_year" : "222",
+        "end_year" : "279",
+        "child id" : "hvd_41729",
+        "name" : "刘阳县",
+        "transcribed" : "Liuyang Xian"
+      },
+      {
+        "begin_year" : "222",
+        "end_year" : "538",
+        "child id" : "hvd_42094",
+        "name" : "吴昌县",
+        "transcribed" : "Wuchang Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "266",
+        "child id" : "hvd_40934",
+        "name" : "安城县",
+        "transcribed" : "Ancheng Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "95",
+        "child id" : "hvd_40905",
+        "name" : "安平县",
+        "transcribed" : "Anping Xian"
+      },
+      {
+        "begin_year" : "222",
+        "end_year" : "438",
+        "child id" : "hvd_42100",
+        "name" : "巴陵县",
+        "transcribed" : "Baling Xian"
+      },
+      {
+        "begin_year" : "96",
+        "end_year" : "221",
+        "child id" : "hvd_40906",
+        "name" : "平都侯国",
+        "transcribed" : "Pingdu Houguo"
+      },
+      {
+        "begin_year" : "222",
+        "end_year" : "266",
+        "child id" : "hvd_40907",
+        "name" : "平都县",
+        "transcribed" : "Pingdu Xian"
+      },
+      {
+        "begin_year" : "222",
+        "end_year" : "270",
+        "child id" : "hvd_41782",
+        "name" : "建宁县",
+        "transcribed" : "Jianning Xian"
+      },
+      {
+        "begin_year" : "270",
+        "end_year" : "588",
+        "child id" : "hvd_41783",
+        "name" : "建宁县",
+        "transcribed" : "Jianning Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "478",
+        "child id" : "hvd_41761",
+        "name" : "攸县",
+        "transcribed" : "You Xian"
+      },
+      {
+        "begin_year" : "222",
+        "end_year" : "256",
+        "child id" : "hvd_41787",
+        "name" : "新阳县",
+        "transcribed" : "Xinyang Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "167",
+        "child id" : "hvd_42013",
+        "name" : "昭陵县",
+        "transcribed" : "Zhaoling Xian"
+      },
+      {
+        "begin_year" : "147",
+        "end_year" : "209",
+        "child id" : "hvd_42093",
+        "name" : "汉昌县",
+        "transcribed" : "Hanchang Xian"
+      },
+      {
+        "begin_year" : "280",
+        "end_year" : "588",
+        "child id" : "hvd_41730",
+        "name" : "浏阳县",
+        "transcribed" : "Liuyang Xian"
+      },
+      {
+        "begin_year" : "125",
+        "end_year" : "195",
+        "child id" : "hvd_41778",
+        "name" : "湘南侯国",
+        "transcribed" : "Xiangnan Houguo"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "124",
+        "child id" : "hvd_41777",
+        "name" : "湘南县",
+        "transcribed" : "Xiangnan Xian"
+      },
+      {
+        "begin_year" : "195",
+        "end_year" : "256",
+        "child id" : "hvd_41779",
+        "name" : "湘南县",
+        "transcribed" : "Xiangnan Xian"
+      },
+      {
+        "begin_year" : "474",
+        "end_year" : "530",
+        "child id" : "hvd_41748",
+        "name" : "湘阴县",
+        "transcribed" : "Xiangyin Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "221",
+        "child id" : "hvd_41755",
+        "name" : "益阳县",
+        "transcribed" : "Yiyang Xian"
+      },
+      {
+        "begin_year" : "222",
+        "end_year" : "256",
+        "child id" : "hvd_41756",
+        "name" : "益阳县",
+        "transcribed" : "Yiyang Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "530",
+        "child id" : "hvd_41775",
+        "name" : "罗县",
+        "transcribed" : "Luo Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "256",
+        "child id" : "hvd_41770",
+        "name" : "茶陵县",
+        "transcribed" : "Chaling Xian"
+      },
+      {
+        "begin_year" : "223",
+        "end_year" : "256",
+        "child id" : "hvd_43427",
+        "name" : "蒲圻县",
+        "transcribed" : "Puqi Xian"
+      },
+      {
+        "begin_year" : "223",
+        "end_year" : "266",
+        "child id" : "hvd_43427",
+        "name" : "蒲圻县",
+        "transcribed" : "Puqi Xian"
+      },
+      {
+        "begin_year" : "257",
+        "end_year" : "279",
+        "child id" : "hvd_43427",
+        "name" : "蒲圻县",
+        "transcribed" : "Puqi Xian"
+      },
+      {
+        "begin_year" : "267",
+        "end_year" : "279",
+        "child id" : "hvd_43427",
+        "name" : "蒲圻县",
+        "transcribed" : "Puqi Xian"
+      },
+      {
+        "begin_year" : "280",
+        "end_year" : "298",
+        "child id" : "hvd_43428",
+        "name" : "蒲圻县",
+        "transcribed" : "Puqi Xian"
+      },
+      {
+        "begin_year" : "280",
+        "end_year" : "334",
+        "child id" : "hvd_43428",
+        "name" : "蒲圻县",
+        "transcribed" : "Puqi Xian"
+      },
+      {
+        "begin_year" : "299",
+        "end_year" : "438",
+        "child id" : "hvd_43428",
+        "name" : "蒲圻县",
+        "transcribed" : "Puqi Xian"
+      },
+      {
+        "begin_year" : "335",
+        "end_year" : "438",
+        "child id" : "hvd_43428",
+        "name" : "蒲圻县",
+        "transcribed" : "Puqi Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "256",
+        "child id" : "hvd_41776",
+        "name" : "连道县",
+        "transcribed" : "Liandao Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "256",
+        "child id" : "hvd_41877",
+        "name" : "酃县",
+        "transcribed" : "Ling Xian"
+      },
+      {
+        "begin_year" : "37",
+        "end_year" : "588",
+        "child id" : "hvd_41725",
+        "name" : "醴陵县",
+        "transcribed" : "Ling Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32818",
+        "name" : "长沙国",
+        "transcribed" : "Changsha Guo"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>长沙郡（37-588年）治所<br><br>东汉建武十三年（公元37年）二月，长沙国除，改置长沙郡。⑴先后治临湘侯国、临湘县（均在今湖南长沙市老城区）。⑵领临湘、攸、茶陵、安城、酃、连道、昭陵、益阳、下雋、罗、醴陵、容陵等县和湘南侯国。⑶约桓、灵时增领汉昌县。⑷约桓帝建和二年（148年）后，昭陵县往属零陵郡。其后辖境屡有变化，但治所未变。隋开皇九年（589）平陈，改置潭州，辖境扩大，辖长沙、衡山、益阳、邵阳等县。⑸<br><br>⑴《后汉书·光武帝传》：建武十三年二月，“丙辰，诏曰：‘长沙王兴、真定王得、河间王邵、中山王茂、皆袭爵为王，不应经义。其以兴为临湘侯。”（北京，中华书局，1册，61页）<br>李晓杰，《东汉政区地理》：“《后汉书·光武帝纪》载，建武十三年，以长沙王兴袭爵为王，不应经义，降为临湘侯。知是年之前，长沙为国，此后除为汉郡。”（山东教育出版社，211页）<br>⑵《续汉书·郡国志》长沙郡首县为临湘（《后汉书》，北京，中华书局，12册，3485页）。<br>按：据注⑴，长沙王刘兴在建武十三年（公元37年）被降为临湘侯，当是改临湘县为临湘侯国。《续汉书·郡国志》未云长沙郡治所有变化，当是建武十三年仍治临湘侯国。<br>⑶据《续汉书·郡国志》。<br>⑷李晓杰，《东汉政区地理》：“至东汉后期，又增置汉昌县。宋本《寰于记》卷一一三岳州平江县下云：‘本汉罗县地，后汉分其地为汉昌县。’该县始置之年，史无确载，然仍可约略推知。《隶释》卷四《周憬碑阴》有‘长水汉昌寋秪字宣节’之记载，此碑立于熹平三年。钱大昭据此以为汉昌县必桓、灵时置，其说可从。”（山东教育出版社，212页）<br>⑸《隋书》卷31《地理下》：“长沙郡。旧置湘州，平陈置潭州总管府，大业初废。”（北京，中华书局，3册，895页）</body></html>",
+  "source uri" : ""
+}

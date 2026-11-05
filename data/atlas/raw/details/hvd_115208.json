@@ -1,0 +1,116 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115208",
+  "sys_id" : "hvd_115208",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "范陽郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "范阳郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fanyang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-194",
+    "begin rule" : "3",
+    "end" : "223",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "40.04387",
+    "longitude" : "117.40182",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "220",
+        "end_year" : "223",
+        "child id" : "hvd_87538",
+        "name" : "北新城县",
+        "transcribed" : "Beixincheng Xi"
+      },
+      {
+        "begin_year" : "-194",
+        "end_year" : "-188",
+        "child id" : "hvd_44340",
+        "name" : "圉县",
+        "transcribed" : "Yu Xian"
+      },
+      {
+        "begin_year" : "215",
+        "end_year" : "223",
+        "child id" : "hvd_87301",
+        "name" : "容城县",
+        "transcribed" : "Rongcheng Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "223",
+        "child id" : "hvd_87318",
+        "name" : "故安县",
+        "transcribed" : "Guan Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "223",
+        "child id" : "hvd_87308",
+        "name" : "方城县",
+        "transcribed" : "Fangcheng Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "223",
+        "child id" : "hvd_87307",
+        "name" : "涿县",
+        "transcribed" : "Zhuo Xian"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "223",
+        "child id" : "hvd_87316",
+        "name" : "逎县",
+        "transcribed" : "Qiu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,88 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115156",
+  "sys_id" : "hvd_115156",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "迪化州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "迪化州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dihua Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1773",
+    "begin rule" : "3",
+    "end" : "1885",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "43.79072",
+    "longitude" : "87.60407",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1773",
+        "end_year" : "1885",
+        "child id" : "hvd_70484",
+        "name" : "昌吉县",
+        "transcribed" : "Changji Xian"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1885",
+        "child id" : "hvd_70486",
+        "name" : "绥来县",
+        "transcribed" : "Suilai Xian"
+      },
+      {
+        "begin_year" : "1777",
+        "end_year" : "1885",
+        "child id" : "hvd_70485",
+        "name" : "阜康县",
+        "transcribed" : "Fukang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

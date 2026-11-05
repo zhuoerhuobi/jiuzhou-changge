@@ -1,0 +1,214 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_9600",
+  "sys_id" : "hvd_9600",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "陳州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "陈州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chenzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1820",
+    "begin rule" : "9",
+    "end" : "1820",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.73398",
+    "longitude" : "114.88245",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河南淮阳县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1820",
+        "end year" : "1820",
+        "parent id" : "hvd_25004",
+        "name" : "河南",
+        "transcribed" : "Henan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18168",
+        "name" : "冯唐集",
+        "transcribed" : "Fengtangji"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18169",
+        "name" : "南顿镇",
+        "transcribed" : "Nandunzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18120",
+        "name" : "吕家潭镇",
+        "transcribed" : "Lvjiatanzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18170",
+        "name" : "周家口集",
+        "transcribed" : "Zhoujiakouji"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_599",
+        "name" : "商水县",
+        "transcribed" : "Shangshui Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_578",
+        "name" : "太康县",
+        "transcribed" : "Taikang Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18121",
+        "name" : "崔桥镇",
+        "transcribed" : "Cuiqiaozhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18176",
+        "name" : "常社镇",
+        "transcribed" : "Changshezhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_577",
+        "name" : "扶沟县",
+        "transcribed" : "Fugou Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18177",
+        "name" : "李家方口集",
+        "transcribed" : "Lijiafangkouji"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18183",
+        "name" : "槐店镇",
+        "transcribed" : "Huaidianzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_605",
+        "name" : "沈丘县",
+        "transcribed" : "Shenqiu Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_601",
+        "name" : "淮宁县",
+        "transcribed" : "Huaining Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18172",
+        "name" : "清河驿",
+        "transcribed" : "Qingheyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18182",
+        "name" : "纸店镇",
+        "transcribed" : "Zhidianzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18175",
+        "name" : "苑寨",
+        "transcribed" : "Yuanzhai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_603",
+        "name" : "西华县",
+        "transcribed" : "Xihua Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_604",
+        "name" : "项城县",
+        "transcribed" : "Xiangcheng Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18122",
+        "name" : "马厂集",
+        "transcribed" : "Machangji"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_18185",
+        "name" : "鲁台集",
+        "transcribed" : "Lutaiji"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

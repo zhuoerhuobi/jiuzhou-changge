@@ -1,0 +1,193 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115853",
+  "sys_id" : "hvd_115853",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "太原郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "太原郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Taiyuan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-247",
+    "begin rule" : "3",
+    "end" : "1217",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.72863",
+    "longitude" : "112.38794",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-247",
+        "end_year" : "264",
+        "child id" : "hvd_95168",
+        "name" : "中都县",
+        "transcribed" : "Zhongdu Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "617",
+        "child id" : "hvd_95376",
+        "name" : "乐平县",
+        "transcribed" : "Leping Xian"
+      },
+      {
+        "begin_year" : "448",
+        "end_year" : "589",
+        "child id" : "hvd_95605",
+        "name" : "受阳县",
+        "transcribed" : "Shouyang Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "617",
+        "child id" : "hvd_95300",
+        "name" : "和顺县",
+        "transcribed" : "Heshun Xian"
+      },
+      {
+        "begin_year" : "433",
+        "end_year" : "525",
+        "child id" : "hvd_45132",
+        "name" : "太原县",
+        "transcribed" : "Taiyuan Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "617",
+        "child id" : "hvd_95594",
+        "name" : "太谷县",
+        "transcribed" : "Taigu Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "617",
+        "child id" : "hvd_95297",
+        "name" : "平城县",
+        "transcribed" : "Pingcheng Xian"
+      },
+      {
+        "begin_year" : "1189",
+        "end_year" : "1217",
+        "child id" : "hvd_95625",
+        "name" : "徐沟县",
+        "transcribed" : "Xugou Xian"
+      },
+      {
+        "begin_year" : "590",
+        "end_year" : "619",
+        "child id" : "hvd_95606",
+        "name" : "文水县",
+        "transcribed" : "Wenshui Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "617",
+        "child id" : "hvd_95649",
+        "name" : "榆次县",
+        "transcribed" : "Yuci Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "395",
+        "child id" : "hvd_95627",
+        "name" : "盂县",
+        "transcribed" : "Yu Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "617",
+        "child id" : "hvd_95371",
+        "name" : "石艾县",
+        "transcribed" : "Shiai Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "-132",
+        "child id" : "hvd_95582",
+        "name" : "祁县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "617",
+        "child id" : "hvd_95587",
+        "name" : "祁县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "264",
+        "child id" : "hvd_95134",
+        "name" : "虑虒县",
+        "transcribed" : "Lvti Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "264",
+        "child id" : "hvd_95145",
+        "name" : "邬县",
+        "transcribed" : "Wu Xian"
+      },
+      {
+        "begin_year" : "417",
+        "end_year" : "447",
+        "child id" : "hvd_95600",
+        "name" : "长安县",
+        "transcribed" : "Changan Xian"
+      },
+      {
+        "begin_year" : "215",
+        "end_year" : "264",
+        "child id" : "hvd_95629",
+        "name" : "阳曲县",
+        "transcribed" : "Yangqu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

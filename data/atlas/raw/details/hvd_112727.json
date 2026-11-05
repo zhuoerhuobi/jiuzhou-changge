@@ -1,0 +1,151 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112727",
+  "sys_id" : "hvd_112727",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "隴西郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "陇西郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Longxi Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-279",
+    "begin rule" : "3",
+    "end" : "-115",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.37915",
+    "longitude" : "103.85794",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "甘肃临洮县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-279",
+        "end year" : "-200",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "-199",
+        "end year" : "-115",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-221",
+        "end_year" : "-115",
+        "child id" : "hvd_70079",
+        "name" : "临洮县",
+        "transcribed" : "Lintao Xian"
+      },
+      {
+        "begin_year" : "-114",
+        "end_year" : "13",
+        "child id" : "hvd_70079",
+        "name" : "临洮县",
+        "transcribed" : "Lintao Xian"
+      },
+      {
+        "begin_year" : "-246",
+        "end_year" : "-202",
+        "child id" : "hvd_71055",
+        "name" : "故道县",
+        "transcribed" : "Gudao Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-115",
+        "child id" : "hvd_70112",
+        "name" : "狄道县",
+        "transcribed" : "Didao Xian"
+      },
+      {
+        "begin_year" : "-114",
+        "end_year" : "13",
+        "child id" : "hvd_70112",
+        "name" : "狄道县",
+        "transcribed" : "Didao Xian"
+      },
+      {
+        "begin_year" : "-205",
+        "end_year" : "-115",
+        "child id" : "hvd_70007",
+        "name" : "襄武县",
+        "transcribed" : "Xiangwu Xian"
+      },
+      {
+        "begin_year" : "-114",
+        "end_year" : "13",
+        "child id" : "hvd_70007",
+        "name" : "襄武县",
+        "transcribed" : "Xiangwu Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-115",
+        "child id" : "hvd_70060",
+        "name" : "西县",
+        "transcribed" : "Xi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-115",
+        "child id" : "hvd_70117",
+        "name" : "首阳县",
+        "transcribed" : "Shouyang Xian"
+      },
+      {
+        "begin_year" : "-114",
+        "end_year" : "551",
+        "child id" : "hvd_70117",
+        "name" : "首阳县",
+        "transcribed" : "Shouyang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

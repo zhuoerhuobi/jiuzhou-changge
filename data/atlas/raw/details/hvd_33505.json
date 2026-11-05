@@ -1,0 +1,177 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33505",
+  "sys_id" : "hvd_33505",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安慶府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安庆府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anqing Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1362",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.51229",
+    "longitude" : "117.03468",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽安庆市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1362",
+        "end year" : "1367",
+        "parent id" : "hvd_30040",
+        "name" : "江南行省",
+        "transcribed" : "Jiangnan Xings"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1377",
+        "parent id" : "hvd_30029",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1378",
+        "end year" : "1402",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1403",
+        "end year" : "1424",
+        "parent id" : "hvd_30031",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1425",
+        "end year" : "1440",
+        "parent id" : "hvd_30032",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1441",
+        "end year" : "1644",
+        "parent id" : "hvd_30033",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1759",
+        "parent id" : "hvd_30304",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      },
+      {
+        "begin year" : "1760",
+        "end year" : "1911",
+        "parent id" : "hvd_30305",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_43008",
+        "name" : "太湖县",
+        "transcribed" : "Taihu Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_43381",
+        "name" : "宿松县",
+        "transcribed" : "Susong Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_43004",
+        "name" : "怀宁县",
+        "transcribed" : "Huaining Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_43020",
+        "name" : "望江县",
+        "transcribed" : "Wangjiang Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_43027",
+        "name" : "桐城县",
+        "transcribed" : "Tongcheng Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_43002",
+        "name" : "潜山县",
+        "transcribed" : "Qianshan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33504",
+        "name" : "宁江府",
+        "transcribed" : "Ningjiang Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>静海军节度使（939—977年）界线和治所<br><br>五代晋天福四年（939年）升温州置，治温州（今浙江温州市）。领温州。（1）北宋太平兴国三年（978年）地入宋，废。（2）<br><br><br>注：<br>（1）《旧五代史》卷78《晋书·高祖纪第四》天福四年（939年）五月辛亥：“置静海军于温州，从钱元瓘之请也。”（北京，中华书局，1976年，4册，1028页）按：当治温州（今浙江温州市），领温州。<br>（2）宋李燾《续资治通鉴长编》卷19太平兴国三年（978年）：五月丁亥，“徙封钱俶为淮海国王。”吴越国废，地入宋。（北京，中华书局，1979年，3册，428页）</body></html>",
+  "source uri" : ""
+}

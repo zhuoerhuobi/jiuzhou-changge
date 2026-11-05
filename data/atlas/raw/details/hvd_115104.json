@@ -1,0 +1,249 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115104",
+  "sys_id" : "hvd_115104",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "成都府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "成都府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chengdufu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "663",
+    "begin rule" : "3",
+    "end" : "1259",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.65039",
+    "longitude" : "104.07800",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "907",
+        "end_year" : "964",
+        "child id" : "hvd_44424",
+        "name" : "什邡县",
+        "transcribed" : "Shifang Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "980",
+        "child id" : "hvd_44395",
+        "name" : "华阳县",
+        "transcribed" : "Huayang Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "993",
+        "child id" : "hvd_44395",
+        "name" : "华阳县",
+        "transcribed" : "Huayang Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1235",
+        "child id" : "hvd_44395",
+        "name" : "华阳县",
+        "transcribed" : "Huayang Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "980",
+        "child id" : "hvd_44404",
+        "name" : "双流县",
+        "transcribed" : "Shuangliu Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "993",
+        "child id" : "hvd_44404",
+        "name" : "双流县",
+        "transcribed" : "Shuangliu Xian"
+      },
+      {
+        "begin_year" : "663",
+        "end_year" : "980",
+        "child id" : "hvd_44403",
+        "name" : "广都县",
+        "transcribed" : "Guangdu Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "993",
+        "child id" : "hvd_44403",
+        "name" : "广都县",
+        "transcribed" : "Guangdu Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1235",
+        "child id" : "hvd_44403",
+        "name" : "广都县",
+        "transcribed" : "Guangdu Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "980",
+        "child id" : "hvd_44394",
+        "name" : "成都县",
+        "transcribed" : "Chengdu Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "993",
+        "child id" : "hvd_44394",
+        "name" : "成都县",
+        "transcribed" : "Chengdu Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1235",
+        "child id" : "hvd_44394",
+        "name" : "成都县",
+        "transcribed" : "Chengdu Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "980",
+        "child id" : "hvd_44450",
+        "name" : "新繁县",
+        "transcribed" : "Xinfan Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "993",
+        "child id" : "hvd_44450",
+        "name" : "新繁县",
+        "transcribed" : "Xinfan Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "980",
+        "child id" : "hvd_44418",
+        "name" : "新都县",
+        "transcribed" : "Xindu Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "993",
+        "child id" : "hvd_44418",
+        "name" : "新都县",
+        "transcribed" : "Xindu Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1235",
+        "child id" : "hvd_44418",
+        "name" : "新都县",
+        "transcribed" : "Xindu Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "980",
+        "child id" : "hvd_44457",
+        "name" : "温江县",
+        "transcribed" : "Wenjiang Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "993",
+        "child id" : "hvd_44457",
+        "name" : "温江县",
+        "transcribed" : "Wenjiang Xian"
+      },
+      {
+        "begin_year" : "1060",
+        "end_year" : "1259",
+        "child id" : "hvd_44457",
+        "name" : "温江县",
+        "transcribed" : "Wenjiang Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "1025",
+        "child id" : "hvd_44435",
+        "name" : "灵池县",
+        "transcribed" : "Lingchi Xian"
+      },
+      {
+        "begin_year" : "1026",
+        "end_year" : "1235",
+        "child id" : "hvd_44436",
+        "name" : "灵泉县",
+        "transcribed" : "Lingquan Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "1071",
+        "child id" : "hvd_44437",
+        "name" : "犀浦县",
+        "transcribed" : "Xipu Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "757",
+        "child id" : "hvd_44397",
+        "name" : "蜀县",
+        "transcribed" : "Shu Xian"
+      },
+      {
+        "begin_year" : "757",
+        "end_year" : "980",
+        "child id" : "hvd_44398",
+        "name" : "郫县",
+        "transcribed" : "Pi Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "993",
+        "child id" : "hvd_44398",
+        "name" : "郫县",
+        "transcribed" : "Pi Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

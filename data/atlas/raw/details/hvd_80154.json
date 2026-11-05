@@ -1,0 +1,75 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80154",
+  "sys_id" : "hvd_80154",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鶴慶軍民府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "鹤庆军民府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Heqingjunmin Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1398",
+    "begin rule" : "5",
+    "end" : "1698",
+    "end rule" : "2"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.55942",
+    "longitude" : "100.17928",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省鹤庆县城鹤城镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "鹤庆军民府（1398－1698年）治所（陆韧编写）
+    
+洪武三十一年（1398年）升鹤庆府为鹤庆军民府①。1659年地入清②，清初因之③。康熙三十八年（1699年）废顺州，以顺州地入永北府，疆界缩小④。治今鹤庆县城鹤城镇⑤。
+
+    ①《明史》卷46《地理志七·云南条》：“鹤庆军民府，元鹤庆路。洪武十五年三月为府。三十年十一月升军民府。领州二：剑川州，……顺州。”（中华书局1974年郑天挺等校点本，第四册，1185页）。景泰《云南图经志书》卷5《鹤庆军民府·建置沿革》：“今洪武十五年改为鹤庆府，三十一年又改为鹤庆军民府，领州二，曰剑川，曰顺州。”（李春龙、刘景毛校注本，昆明，云南民族出版社，2002年，302页）。
+    ②《清史稿》卷5《世祖本纪二》：“（顺治）十六年春正月庚子，多尼克云南，以捷闻。”（中华书局标点本，1977年，第二册，154页）。鹤庆地始入清。
+    ③嘉庆《清一统志》卷485《云南统部·丽江府·建置沿革》：“鹤庆州，……明洪武中，改为鹤庆府。本朝初因之。”（《四部丛刊续编》，商务印书馆，1934年，43册）。
+    ④《清史稿》卷74《地理志二十一·云南·永北直隶厅》：“（康熙）三十八年，又以鹤庆府属故顺州地入焉。”（中华书局标点本，1977年，第九册，2334页）。顺州于康熙三十八废，其地属永北府。
+    ⑤顾祖禹：《读史方舆纪要》卷117《鹤庆军民府》记：“鹤州城，今府治。宋时大理所筑，元置鹤州于此。明初废。洪武十五年，因旧址列山为守，永乐初甃以砖石。”（北京，中华书局，2005年，第十册，5169页）。嘉庆《清一统志》卷485《云南统部·丽江府·城池》：“鹤庆州城，明洪武十五年因旧址筑，永乐中甃以砖。本朝康熙中修，雍正七年、乾隆十六年累修。”（《四部丛刊续编》，商务印书馆，1934年，43册）。在今鹤庆县城鹤城镇。",
+  "source uri" : ""
+}

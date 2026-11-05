@@ -1,0 +1,155 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87001",
+  "sys_id" : "hvd_87001",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "邯鄲郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "邯郸郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Handan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-221",
+    "begin rule" : "4",
+    "end" : "-204",
+    "end rule" : "0"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.59348",
+    "longitude" : "114.47204",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北邯郸市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-221",
+        "end year" : "-207",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-206",
+        "end year" : "-204",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-221",
+        "end_year" : "-204",
+        "child id" : "hvd_87011",
+        "name" : "信都县",
+        "transcribed" : "Xindou Xian"
+      },
+      {
+        "begin_year" : "-203",
+        "end_year" : "207",
+        "child id" : "hvd_87011",
+        "name" : "信都县",
+        "transcribed" : "Xindou Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87159",
+        "name" : "广平县",
+        "transcribed" : "Guangping Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-204",
+        "child id" : "hvd_87036",
+        "name" : "易阳县",
+        "transcribed" : "Yiyang Xian"
+      },
+      {
+        "begin_year" : "-203",
+        "end_year" : "-202",
+        "child id" : "hvd_87036",
+        "name" : "易阳县",
+        "transcribed" : "Yiyang Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87013",
+        "name" : "柏人县",
+        "transcribed" : "Bairen Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-204",
+        "child id" : "hvd_87160",
+        "name" : "武始县",
+        "transcribed" : "Wushi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87019",
+        "name" : "鄗县",
+        "transcribed" : "Hao Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-207",
+        "child id" : "hvd_87155",
+        "name" : "魏县",
+        "transcribed" : "Wei Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "邯郸郡（前221年-前204）
+秦王嬴政十九年（前228年）置。⑴治邯郸县（今河北邯郸市）。⑵约辖邯郸、邺县、武安、信都、鄗县等县。汉高帝四年（前203年）改为赵国。⑶
+
+⑴《史记》卷73《王翦传》：始皇“十八年，翦将攻赵。岁余，遂拔赵，赵王降，尽定赵地为郡。”（第7册，第2338页）
+《汉书》卷28下《地理志下》：“赵国，故秦邯郸郡，高帝四年为赵国，景帝三年复为邯郸郡，五年复故。莽曰桓亭。属冀州。”（中华书局，第6册，第1630页）
+《元和郡县志》卷19：“本卫地也，后属晋。七国时为赵都，赵敬侯自立晋阳，始都邯郸。至幽王迁降秦，遂灭赵，以为邯郸郡。邯，山名也；单，尽也，城郭从邑，故单字加邑。”（《四库全书》本）
+后晓荣：《秦代政区地理》：“秦邯郸郡原为赵地，公元前228年秦灭赵后设郡，初名赵郡，后因赵都邯郸而名。《汉志》赵国，‘故秦邯郸郡’。辖境相当于今河北省抵河以南，河南省浚县以北，山东省冠县以西地区。”（社会科学文献出版社2009年版，第341页）
+⑵《汉书》卷28下《地理志下》：“邯郸，堵山，牛首水所出，东入白渠。赵敬侯自中牟徙此。张晏曰：邯郸山在东城下。单，尽也。城郭从邑，故加邑云。”（中华书局，第6册，第1631页）
+《畿辅通志》卷54：“邯郸旧城，在今邯郸县西南。《名胜志》：旧城在今治西南八里，俗呼为赵王城，世传赵敬侯自中牟徙都居此。《舆城记》：邯郸城大数十里。今县城及故城皆是。”
+史念海《秦县考》有邯郸县（《禹贡》第7卷第6、7合期，第316页）
+河北省地方志编纂委员会：《河北省志?建置志》：“秦嬴政十九年（前228年）置，为邯郸郡附廓县。治今邯郸市。”（河北人民出版社1993年版，第17页）
+⑶《汉书》卷28下《地理志下》：“赵国，故秦邯郸郡，高帝四年为赵国，景帝三年复为邯郸郡，五年复故。莽曰桓亭。属冀州。”（中华书局，第6册，第1630页）",
+  "source uri" : ""
+}

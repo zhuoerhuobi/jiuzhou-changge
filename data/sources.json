@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "chgis-tgaz",
+    "title": "CHGIS · Temporal Gazetteer",
+    "creators": ["CHGIS, Harvard University"],
+    "sourceType": "dataset",
+    "url": "https://chgis.hudci.org/tgw/",
+    "coverage": "历史行政地名、坐标与存续年份；本项目按7个代表年份及4种行政类别取样，详见地图数据集覆盖说明。",
+    "createdAt": "2026-11-05T09:01:55Z",
+    "updatedAt": "2026-11-05T09:01:55Z",
+    "rights": {
+      "termsUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "notes": "API 响应标注 CC BY-NC 4.0；保留每条来源链接与本次原始响应。"
+    }
+  },
+  {
+    "id": "natural-earth-50m",
+    "title": "Natural Earth 1:50m physical vectors",
+    "creators": ["Natural Earth"],
+    "sourceType": "dataset",
+    "url": "https://www.naturalearthdata.com/",
+    "coverage": "现代陆地、河流和湖泊参考底图；不含历史疆域和古河道。",
+    "createdAt": "2026-11-05T09:01:55Z",
+    "updatedAt": "2026-11-05T09:01:55Z",
+    "rights": {
+      "termsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "notes": "Public domain；固定来源版本记录于 apps/web/public/atlas/sources.json。"
+    }
+  }
+]

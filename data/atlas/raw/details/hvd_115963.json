@@ -1,0 +1,86 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115963",
+  "sys_id" : "hvd_115963",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "西涼府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "西凉府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Xiliangfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "960",
+    "begin rule" : "3",
+    "end" : "1277",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.92692",
+    "longitude" : "102.63470",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "960",
+        "end_year" : "1005",
+        "child id" : "hvd_70517",
+        "name" : "番和县",
+        "transcribed" : "Fanhe Xian"
+      },
+      {
+        "begin_year" : "1227",
+        "end_year" : "1277",
+        "child id" : "hvd_70517",
+        "name" : "番和县",
+        "transcribed" : "Fanhe Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_115537",
+        "name" : "凉州",
+        "transcribed" : "Liang Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

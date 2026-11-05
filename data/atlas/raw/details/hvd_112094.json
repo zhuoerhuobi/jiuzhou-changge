@@ -1,0 +1,200 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112094",
+  "sys_id" : "hvd_112094",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "河南省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "河南省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Henan Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1644",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.78548",
+    "longitude" : "114.34333",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河南省开封市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1644",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_84011",
+        "name" : "光州",
+        "transcribed" : "Guang Zhou"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_84005",
+        "name" : "南阳府",
+        "transcribed" : "Nanyang Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_84003",
+        "name" : "卫辉府",
+        "transcribed" : "Weihui Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_84008",
+        "name" : "开封府",
+        "transcribed" : "Kaifeng Fu"
+      },
+      {
+        "begin_year" : "1545",
+        "end_year" : "1911",
+        "child id" : "hvd_84009",
+        "name" : "归德府",
+        "transcribed" : "Guide Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_84001",
+        "name" : "彰德府",
+        "transcribed" : "Zhangde Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_84002",
+        "name" : "怀庆府",
+        "transcribed" : "Huaiqing Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_84007",
+        "name" : "汝宁府",
+        "transcribed" : "Runing Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_84013",
+        "name" : "汝州",
+        "transcribed" : "Ru Zhou"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_84004",
+        "name" : "河南府",
+        "transcribed" : "Henan Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1734",
+        "child id" : "hvd_84020",
+        "name" : "禹州",
+        "transcribed" : "Yu Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1733",
+        "child id" : "hvd_84018",
+        "name" : "许州",
+        "transcribed" : "Xu Zhou"
+      },
+      {
+        "begin_year" : "1742",
+        "end_year" : "1911",
+        "child id" : "hvd_84012",
+        "name" : "许州",
+        "transcribed" : "Xu Zhou"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1741",
+        "child id" : "hvd_84017",
+        "name" : "许州府",
+        "transcribed" : "Xuzhou Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1734",
+        "child id" : "hvd_84019",
+        "name" : "郑州",
+        "transcribed" : "Zheng Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1733",
+        "child id" : "hvd_84016",
+        "name" : "陈州",
+        "transcribed" : "Chenzhou Fu"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_84006",
+        "name" : "陈州府",
+        "transcribed" : "Chenzhou Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_84010",
+        "name" : "陕州",
+        "transcribed" : "Shan Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

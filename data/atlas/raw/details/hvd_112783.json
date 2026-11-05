@@ -1,0 +1,107 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112783",
+  "sys_id" : "hvd_112783",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣漢郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广汉郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guanghan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "24",
+    "begin rule" : "3",
+    "end" : "114",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.63843",
+    "longitude" : "105.15763",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "四川梓潼县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "24",
+        "end year" : "114",
+        "parent id" : "hvd_113654",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "23",
+        "end_year" : "23",
+        "child id" : "hvd_44428",
+        "name" : "雒县",
+        "transcribed" : "Luo Xian"
+      },
+      {
+        "begin_year" : "24",
+        "end_year" : "24",
+        "child id" : "hvd_44428",
+        "name" : "雒县",
+        "transcribed" : "Luo Xian"
+      },
+      {
+        "begin_year" : "36",
+        "end_year" : "114",
+        "child id" : "hvd_44428",
+        "name" : "雒县",
+        "transcribed" : "Luo Xian"
+      },
+      {
+        "begin_year" : "115",
+        "end_year" : "265",
+        "child id" : "hvd_44428",
+        "name" : "雒县",
+        "transcribed" : "Luo Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_112782",
+        "name" : "就都郡",
+        "transcribed" : "Jiudu Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

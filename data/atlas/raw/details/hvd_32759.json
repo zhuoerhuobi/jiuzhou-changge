@@ -1,0 +1,177 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32759",
+  "sys_id" : "hvd_32759",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "常德府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "常德府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changde Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1364",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "29.03481",
+    "longitude" : "111.69130",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南省常德市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1364",
+        "end year" : "1375",
+        "parent id" : "hvd_30169",
+        "name" : "湖广等处行省",
+        "transcribed" : "Huguangdengchu"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30163",
+        "name" : "湖广布政使司",
+        "transcribed" : "Huguang Buzhen"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30325",
+        "name" : "湖广省",
+        "transcribed" : "Huguang Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1911",
+        "parent id" : "hvd_30161",
+        "name" : "湖南省",
+        "transcribed" : "Hunan Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1376",
+        "end_year" : "1396",
+        "child id" : "hvd_41934",
+        "name" : "安乡县",
+        "transcribed" : "Anxiang Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1396",
+        "child id" : "hvd_41940",
+        "name" : "慈利县",
+        "transcribed" : "Cili Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_41917",
+        "name" : "桃源县",
+        "transcribed" : "Taoyuan Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1368",
+        "child id" : "hvd_41916",
+        "name" : "桃源州",
+        "transcribed" : "Taoyuan Zhou"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1911",
+        "child id" : "hvd_41918",
+        "name" : "武陵县",
+        "transcribed" : "Wuling Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1376",
+        "child id" : "hvd_41923",
+        "name" : "沅江县",
+        "transcribed" : "Yuanjiang Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_41924",
+        "name" : "沅江县",
+        "transcribed" : "Yuanjiang Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1396",
+        "child id" : "hvd_42114",
+        "name" : "澧州",
+        "transcribed" : "Li Zhou"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1396",
+        "child id" : "hvd_41948",
+        "name" : "石门县",
+        "transcribed" : "Shimen Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1911",
+        "child id" : "hvd_41914",
+        "name" : "龙阳县",
+        "transcribed" : "Longyang Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1369",
+        "child id" : "hvd_41913",
+        "name" : "龙阳州",
+        "transcribed" : "Longyang Zhou"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32758",
+        "name" : "常德路",
+        "transcribed" : "Changde Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>常德府（1364-1911年）治所<br><br>元至正二十四年（1364年）朱元璋改常德路为常德府。⑴属湖广等处承宣布政使司。领武陵县及桃源州、龙阳州（领沅江县）。明洪武二年（1369年）降桃源州为县。⑵洪武三年三月甲辰（1370.4.11）降龙阳州为县。⑶洪武九年四月甲午（1376.4.29）降澧州府为散州，与原领之安乡、石门、慈利三县一并来属，辖境扩大。其后辖境又有变化，但治所至清末未变⑷。<br><br>⑴《明史》卷44《地理五》：“常德府，元常德路，属湖广行省。太祖甲辰年为府。”（中华书局1974年点校本，4册，第1087页）<br>《大明清类天文分野之书》卷19：“元至元十二年置常德府安抚司，十四年改为常德路。本朝甲辰年改路为府。”<br>嘉靖《常德府志》卷1《地里志》：“皇明复为常德府。国初甲辰年复为府，属湖广等处承宣布政使司，分隶湖北道。领县四。洪武初，拨澧州安乡、慈利、石门隶之。领一州七县。洪武三十年以所拨州县隶岳州府，领县仍旧。”（上海古籍书店，《天一阁藏明代方志选刊》，第56册，7页）<br>⑵《明史》卷44《地理五》：“桃源，府西。元桃源州。洪武二年降为县。”（中华书局1974年点校本，4册，第1087页）<br>一作洪武三年降为县。顾祖禹：《读史方舆纪要》卷80《湖广六》：“桃源县，……明洪武三年复为县。”（北京，中华书局，第4册，3438页）<br>⑶《明太祖实录》卷50：洪武三年三月甲辰，“湖广之龙阳州、湘潭州、常宁州、攸州俱为县”。（台湾中研院历语所校印本，第2册，第979页）<br>《明史》卷44《地理五》：“龙阳，府东，省南。元龙阳州。洪武三年三月降为县。”（中华书局1974年点校本，4册，第1087页）<br>一作洪武九年降为县。顾祖禹：《读史方舆纪要》卷80《湖广六》：“龙阳县，……明洪武九年复为县。”（北京，中华书局，第4册，3439页）<br>⑷《职官录》（清宣统三年冬季）湖南省。（台湾文海出版社有限公司《近代中国史料丛刊》影印本，第1142页）</body></html>",
+  "source uri" : ""
+}

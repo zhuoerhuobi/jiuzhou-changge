@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99098",
+  "sys_id" : "hvd_99098",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "矩州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "矩州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ju Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "621",
+    "begin rule" : "4",
+    "end" : "1278",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.58078",
+    "longitude" : "106.70911",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省贵阳市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "矩州（621－1278年）（陆韧编写）
+    唐武德四年（621年）置为下州，无领属，天宝三载（744年）降为羁縻州①，贞观元年至开元二十年（627－732年）属江南道黔州都督府，此后属黔中道②。治今贵州省贵阳市③。两宋为夔州路黔州所领牂矩等羁縻州④。元代无矩州记载，当于南宋末废⑤。
+
+    ①《新唐书》卷43下《地理七?下》记载黔州都督府说：“初，牂、琰、庄、充、应、矩六州皆为下州，开元中降牂、琰、庄为羁縻，天宝三载又降充、应、矩为羁縻。……矩州武德四年置。”（中华书局1975年校点本，第四册，1143页）。《旧唐书》卷40《地理三?江南道》记载：“黔州下都督府……今督思、辰、施、牢、费、夷、巫、应、播、充、庄、牂、琰、池、矩十五州。”（中华书局1975年校点本，第五册，1620页）。
+②《新唐书》卷37《地理一》：“太宗元年，始命并省，又因山川形便，分天下为十道：一曰关内，二曰河南，三曰河东，四曰河北，五曰山南，六曰陇右，七曰淮南，八曰江南，九曰剑南，十曰岭南”，“开元二十一年，又因十道分山南、江南为东、西道，增置黔中道及京畿、都畿，置十五采访使，检察如汉刺史之职。”（中华书局1975年校点本，第四册，960页）。
+③唐代文献无矩州地理位置的明确记载。周春元等编著《贵州古代史》说：“置矩州为下州，地为今贵阳。以州南水方如矩命名”（贵州人民出版社，1982年，117页）。史继忠主编《贵州通史》第1卷《远古至元代的贵州》考说同(当代中国出版社，2002年，298页)。今采谭其骧主编：《中国历史地图集》第五册《唐时期?黔中道》（图59－60）矩州在今贵州省贵阳市定点（中国地图出版社，1982年）。
+④《宋史》卷89《地理志五?夔州路》记载：“羁縻州四十九。南宁州、远州、犍州、清州、蒋州、知（矩）州、蛮州、袭州、峨州、邦州、鹤州、劳州、义州、福州、儒州、令州、郝州、普宁州、缘州、那州、鸾州、丝州、邛州、敷州、晃州、侯州、焚州、添州、瑶州、双城州、训州、乡州、茂龙州、整州、乐善州、抚水州、思元州、逸州、思州、南平州、勋州、姜州，棱州、鸿州、和武州、晖州、亮州、鼓州、悬州。南渡后，羁縻州五十六。”（中华书局1985年校点本，第七册，2226—2227页）。
+⑤元代文献无矩州，当于南宋末（1279年）废。",
+  "source uri" : ""
+}

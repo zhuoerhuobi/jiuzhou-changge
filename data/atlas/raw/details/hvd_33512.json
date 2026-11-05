@@ -1,0 +1,172 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33512",
+  "sys_id" : "hvd_33512",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "和州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "和州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "He Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1367",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.71422",
+    "longitude" : "118.36112",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽和县治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1367",
+        "end year" : "1367",
+        "parent id" : "hvd_30313",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1377",
+        "parent id" : "hvd_30029",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1378",
+        "end year" : "1402",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1403",
+        "end year" : "1424",
+        "parent id" : "hvd_30031",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1425",
+        "end year" : "1440",
+        "parent id" : "hvd_30032",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1441",
+        "end year" : "1644",
+        "parent id" : "hvd_30033",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1759",
+        "parent id" : "hvd_30304",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      },
+      {
+        "begin year" : "1760",
+        "end year" : "1911",
+        "parent id" : "hvd_30305",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1367",
+        "end_year" : "1368",
+        "child id" : "hvd_43111",
+        "name" : "乌江县",
+        "transcribed" : "Wujiang Xian"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1368",
+        "child id" : "hvd_43104",
+        "name" : "历阳县",
+        "transcribed" : "Liyang Xian"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1368",
+        "child id" : "hvd_43108",
+        "name" : "含山县",
+        "transcribed" : "Hanshan Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_43109",
+        "name" : "含山县",
+        "transcribed" : "Hanshan Xian"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1367",
+        "child id" : "hvd_43412",
+        "name" : "和州",
+        "transcribed" : "He Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1373",
+        "child id" : "hvd_43414",
+        "name" : "和州",
+        "transcribed" : "He Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>望海军节度使（907—959年）界线和治所<br><br>五代梁开平元年（907年）置，治明州（今浙江宁波市）。领明州。（1）北宋建隆元年（960年）改为奉国军节度使。（2）<br><br><br>注：<br>（1）宋王存《元丰九域》卷5《两浙路》明州：“唐浙东观察使。梁置望海军。”（北京，中华书局，1984年，上册，213页）按：所置年带未详，当作五代梁开平元年（907年）。当治明州（今浙江宁波市）。领明州。<br>（2）钱俨《吴越备史》卷四建隆元年（960年）四月：“敕陞明州为奉国军，授王弟弘亿金紫光禄大夫、检校太保、充本军节度使。”（《四部丛刊续编》史部，上海，上海书店，1984年，15册，15页）而宋王存《元丰九域》卷5《两浙路》明州：“唐浙东观察使。梁置望海军。皇朝建隆二年（961年）改奉国军节度”。（北京，中华书局，1984年，上册，213页）与之小异。</body></html>",
+  "source uri" : ""
+}

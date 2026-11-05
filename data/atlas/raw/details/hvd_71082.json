@@ -1,0 +1,76 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_71082",
+  "sys_id" : "hvd_71082",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "徽州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "徽州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hui Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1382",
+    "begin rule" : "4",
+    "end" : "1728",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.77755",
+    "longitude" : "106.08667",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今甘肃徽县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_71081",
+        "name" : "徽县",
+        "transcribed" : "Hui Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "徽州（1382—1728）
+洪武十五年（1382），复升徽县为州，复设两当县来属，州属鞏昌府。（1）
+
+注：
+（1）、《明史》卷42志18地理三：“徽州元属巩昌总帅府。洪武十年六月降为县，属府，后复升为州。东南有铁山。南有嘉陵江，又有河池水流入焉。又南有虞关巡检司。西南有小河关。西北距府四百八十里。领县一。两当州东。洪武十年六月省入徽县，后复置，属州。南有嘉陵江。”（中华书局，1974年，第1008页）",
+  "source uri" : ""
+}

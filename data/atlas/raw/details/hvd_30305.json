@@ -1,0 +1,170 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_30305",
+  "sys_id" : "hvd_30305",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安徽省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安徽省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anhui Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1760",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.51229",
+    "longitude" : "117.03468",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽安庆市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1760",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_33488",
+        "name" : "六安州",
+        "transcribed" : "Liuan Zhou"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_33521",
+        "name" : "凤阳府",
+        "transcribed" : "Fengyang Fu"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_33512",
+        "name" : "和州",
+        "transcribed" : "He Zhou"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_32460",
+        "name" : "太平府",
+        "transcribed" : "Taiping Fu"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_32480",
+        "name" : "宁国府",
+        "transcribed" : "Ningguo Fu"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_33505",
+        "name" : "安庆府",
+        "transcribed" : "Anqing Fu"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_32464",
+        "name" : "广德州",
+        "transcribed" : "Guangde Zhou"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_33487",
+        "name" : "庐州府",
+        "transcribed" : "Luzhou Fu"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_32454",
+        "name" : "徽州府",
+        "transcribed" : "Huizhou Fu"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_32457",
+        "name" : "池州府",
+        "transcribed" : "Chizhou Fu"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_33336",
+        "name" : "泗州",
+        "transcribed" : "Si Zhou"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_33532",
+        "name" : "滁州",
+        "transcribed" : "Chu Zhou"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1911",
+        "child id" : "hvd_33461",
+        "name" : "颍州府",
+        "transcribed" : "Yingzhou Fu"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_30304",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>安徽省（1760--1911年）治所<br><br>清乾隆二十五年（1760年）安徽布政使自江宁府（今南京市）还治安庆府（今安庆市）（1）。辖安庆、徽州、宁国、池州、太平、庐州、凤阳、颍州八府，和、滁、广德、泗、六安五直隶州（2），至清末不变（3）。<br><br>注：<br>（1）《清嘉庆一统志》卷108《安徽统部》：“乾隆二十五年，以安徽布政使自江宁还治安庆。”（商务印书馆，1934年，《四部丛刊续编》，36册，3页。）《清史稿》卷116《职官志三》略同。（北京，中华书局，1977年，12册，3347页。）<br>（2）《清会典事例》卷152《户部一?疆理》。北京，中华书局，1991年，2册，933页。《清嘉庆一统志》卷108《安徽统部》。<br>（3）赵泉澄《清代地理沿革表》。北京，中华书局，1955年，68-70页。</body></html>",
+  "source uri" : ""
+}

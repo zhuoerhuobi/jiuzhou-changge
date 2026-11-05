@@ -1,0 +1,115 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_94043",
+  "sys_id" : "hvd_94043",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "霍州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "霍州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huo Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1370",
+    "begin rule" : "4",
+    "end" : "1771",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.56382",
+    "longitude" : "111.72808",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今山西霍州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1370",
+        "end year" : "1771",
+        "parent id" : "hvd_112103",
+        "name" : "山西省",
+        "transcribed" : "Shanxi Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1218",
+        "end_year" : "1369",
+        "child id" : "hvd_95223",
+        "name" : "灵石县",
+        "transcribed" : "Lingshi Xian"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1594",
+        "child id" : "hvd_95223",
+        "name" : "灵石县",
+        "transcribed" : "Lingshi Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1771",
+        "child id" : "hvd_95226",
+        "name" : "赵城县",
+        "transcribed" : "Zhaocheng Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "霍州（1370～1771年）治所和界线（王尚义、王杰瑜编写）
+
+明洪武三年（1370年）霍州属县赵城割出，辖区缩小，自此霍州领灵石一县①②。治所在今霍州市。
+
+注：
+①《元史》卷五十八?第十?地理一?晋宁路
+霍州“金改霍州，元因之。领三县：霍邑、赵城、灵石。”
+明成化《山西通志》卷一?建置沿革?霍州
+ “领县一。灵石县。”（中华书局P9，1998年版）
+②《明一统志》卷二十?霍州
+“金升霍州。元仍旧。本朝以霍邑县省入，编户二十里。”
+《明史》卷四十一?志第十七?地理二?平阳府
+“赵城 府北。元属霍州。洪武三年改属。”
+ 
+界线
+其时霍州辖境相当于今天霍州市和灵石县，北界即今介休县义棠镇①。南界即今霍州辛置镇北益昌村②。东界即今灵石县静升镇东的介旌村③。西界即今汾西县僧念镇④。
+注：
+①北界：明成化《山西通志》卷二?疆域?灵石县：“北抵介休县义棠村”（中华书局P35，1998年）1995年《山西省地图集》介休县有“义棠镇”，当是。
+②南界：明成化《山西通志》卷二?疆域?霍州：“南抵赵城县益昌村”（中华书局P35，1998年）1995年《山西省地图集》霍州辛置镇北有“北益昌”村，当是。
+③东界：光绪《山西通志》卷三?府州厅县图下?灵石县：东有“介旌里”。（中华书局P348，1990年）1995年《山西省地图集》灵石县静升镇东有“介旌”村，当是。
+④西界：光绪《山西通志》卷二七?府州厅县考五?霍州： “本州岛境：……西至平阳汾西县界僧念村三十里”（中华书局P151，1990年）1995年《山西省地图集》汾西县有“僧念镇”，当是。",
+  "source uri" : ""
+}

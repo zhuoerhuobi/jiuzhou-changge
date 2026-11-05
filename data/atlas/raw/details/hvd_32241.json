@@ -1,0 +1,198 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32241",
+  "sys_id" : "hvd_32241",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "處州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "处州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chu Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "907",
+    "begin rule" : "4",
+    "end" : "1275",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.44873",
+    "longitude" : "119.91301",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今浙江丽水市老城区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "907",
+        "end year" : "977",
+        "parent id" : "hvd_30089",
+        "name" : "镇东军节度使",
+        "transcribed" : "Zhendong Jiedushi"
+      },
+      {
+        "begin year" : "978",
+        "end year" : "984",
+        "parent id" : "hvd_30046",
+        "name" : "两浙东北路",
+        "transcribed" : "Liangzhedongbei Lu"
+      },
+      {
+        "begin year" : "985",
+        "end year" : "1075",
+        "parent id" : "hvd_30047",
+        "name" : "两浙路",
+        "transcribed" : "Liangzhe Lu"
+      },
+      {
+        "begin year" : "1076",
+        "end year" : "1076",
+        "parent id" : "hvd_30051",
+        "name" : "两浙东路",
+        "transcribed" : "Liangzhedong Lu"
+      },
+      {
+        "begin year" : "1077",
+        "end year" : "1130",
+        "parent id" : "hvd_30049",
+        "name" : "两浙路",
+        "transcribed" : "Liangzhe Lu"
+      },
+      {
+        "begin year" : "1131",
+        "end year" : "1275",
+        "parent id" : "hvd_30052",
+        "name" : "两浙东路",
+        "transcribed" : "Liangzhedong Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "907",
+        "end_year" : "1275",
+        "child id" : "hvd_40602",
+        "name" : "丽水县",
+        "transcribed" : "Lishui Xian"
+      },
+      {
+        "begin_year" : "1121",
+        "end_year" : "1130",
+        "child id" : "hvd_40605",
+        "name" : "剑川县",
+        "transcribed" : "Jianchuan Xian"
+      },
+      {
+        "begin_year" : "1195",
+        "end_year" : "1275",
+        "child id" : "hvd_40608",
+        "name" : "庆元县",
+        "transcribed" : "Qingyuan Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "909",
+        "child id" : "hvd_40612",
+        "name" : "松阳县",
+        "transcribed" : "Songyang Xian"
+      },
+      {
+        "begin_year" : "999",
+        "end_year" : "1275",
+        "child id" : "hvd_40615",
+        "name" : "松阳县",
+        "transcribed" : "Songyang Xian"
+      },
+      {
+        "begin_year" : "939",
+        "end_year" : "998",
+        "child id" : "hvd_40614",
+        "name" : "白龙县",
+        "transcribed" : "Bailong Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "1275",
+        "child id" : "hvd_40597",
+        "name" : "缙云县",
+        "transcribed" : "Jinyun Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "1275",
+        "child id" : "hvd_40620",
+        "name" : "遂昌县",
+        "transcribed" : "Suichang Xian"
+      },
+      {
+        "begin_year" : "910",
+        "end_year" : "938",
+        "child id" : "hvd_40613",
+        "name" : "长松县",
+        "transcribed" : "Changsong Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "1275",
+        "child id" : "hvd_40607",
+        "name" : "青田县",
+        "transcribed" : "Qingtian Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "1120",
+        "child id" : "hvd_40604",
+        "name" : "龙泉县",
+        "transcribed" : "Longquan Xian"
+      },
+      {
+        "begin_year" : "1131",
+        "end_year" : "1275",
+        "child id" : "hvd_40606",
+        "name" : "龙泉县",
+        "transcribed" : "Longquan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32357",
+        "name" : "处州",
+        "transcribed" : "Chu Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>漳州（786-944年）治所<br><br>贞元二年（786年），州县同时迁治于今漳州市，仍为漳州治所1。后晋开运元年（944年）属殷国，二年（945年）属南唐，改名南州2。<br>————————————————————<br>1，《元和郡县图志》卷29·江南道五·漳州：“乾元二年，缘李澳川有瘴，遂权移州于龙溪县置，即今州理是也。”（北京，中华书局，1983年，下册，721页）。《新唐书》卷41·地理五·漳州：“开元四年徙治李澳川，乾元二年徙治龙溪。”（北京，中华书局，1975年，4册，1066页）。据此，作乾元二年（759年）漳州迁治今漳州市南十里的龙溪古县。<br>龙溪故县何时迁今漳州市，各书均不载。《舆地纪胜》卷131·福建路·漳州·州沿革：“初置于漳浦县南八十里，后迁治李澳川，旧属岭南道，后改隶江南东道，改漳浦郡（天宝元年），复为漳州（乾元元年），迁治龙溪，今州理是也（《唐志》在乾元二年。《图经》云，兴元二年，刺史柳少安请迁治龙溪，正元二年，敕从之。年月小有不同）。”（北京，中华书局，1992年，4册，3762页）。今据此作县治与州治同时在贞元二年迁于今漳州市。<br>2，《舆地纪胜》卷130·泉州：“留从効杀绍颇迎王继勋为泉州刺史，附于南唐，而留从効遂据漳泉二州（《通鉴》后晋齐王开运二年，泉州王继勋以漳泉二州降于唐。乾佑二年，唐置清源军于泉州，以从効为节度使。）卷131·漳州：“从効遂据漳泉二州，又改漳州为南州（《通鉴》后晋开运二年）。”（北京，中华书局，1992年，4册，3726-3727，3763页）。</body></html>",
+  "source uri" : ""
+}

@@ -1,0 +1,81 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115221",
+  "sys_id" : "hvd_115221",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鳳州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "凤州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Feng Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "region"
+  },
+  "temporal" : {
+    "begin" : "265",
+    "begin rule" : "3",
+    "end" : "1644",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.94525",
+    "longitude" : "106.62294",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "618",
+        "end_year" : "741",
+        "child id" : "hvd_71076",
+        "name" : "梁泉县",
+        "transcribed" : "Liangquan Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "617",
+        "child id" : "hvd_71062",
+        "name" : "河池郡",
+        "transcribed" : "Hechi Jun"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

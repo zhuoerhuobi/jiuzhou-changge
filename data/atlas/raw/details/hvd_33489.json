@@ -1,0 +1,165 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33489",
+  "sys_id" : "hvd_33489",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "無為軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "无为军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Wuwei Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "978",
+    "begin rule" : "4",
+    "end" : "1276",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.29852",
+    "longitude" : "117.91132",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽无为县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "978",
+        "end year" : "996",
+        "parent id" : "hvd_30315",
+        "name" : "淮南西路",
+        "transcribed" : "Huainanxi Lu"
+      },
+      {
+        "begin year" : "997",
+        "end year" : "1071",
+        "parent id" : "hvd_30316",
+        "name" : "淮南路",
+        "transcribed" : "Huainan Lu"
+      },
+      {
+        "begin year" : "1072",
+        "end year" : "1077",
+        "parent id" : "hvd_30318",
+        "name" : "淮南西路",
+        "transcribed" : "Huainanxi Lu"
+      },
+      {
+        "begin year" : "1078",
+        "end year" : "1126",
+        "parent id" : "hvd_30319",
+        "name" : "淮南路",
+        "transcribed" : "Huainan Lu"
+      },
+      {
+        "begin year" : "1127",
+        "end year" : "1127",
+        "parent id" : "hvd_30320",
+        "name" : "淮南西路",
+        "transcribed" : "Huainanxi Lu"
+      },
+      {
+        "begin year" : "1128",
+        "end year" : "1165",
+        "parent id" : "hvd_30321",
+        "name" : "淮南西路",
+        "transcribed" : "Huainanxi Lu"
+      },
+      {
+        "begin year" : "1166",
+        "end year" : "1168",
+        "parent id" : "hvd_30322",
+        "name" : "淮南西路",
+        "transcribed" : "Huainanxi Lu"
+      },
+      {
+        "begin year" : "1169",
+        "end year" : "1275",
+        "parent id" : "hvd_30323",
+        "name" : "淮南西路",
+        "transcribed" : "Huainanxi Lu"
+      },
+      {
+        "begin year" : "1276",
+        "end year" : "1276",
+        "parent id" : "hvd_30027",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "978",
+        "end_year" : "1134",
+        "child id" : "hvd_43036",
+        "name" : "巢县",
+        "transcribed" : "Chao Xian"
+      },
+      {
+        "begin_year" : "1136",
+        "end_year" : "1140",
+        "child id" : "hvd_43037",
+        "name" : "巢县",
+        "transcribed" : "Chao Xian"
+      },
+      {
+        "begin_year" : "1142",
+        "end_year" : "1261",
+        "child id" : "hvd_43037",
+        "name" : "巢县",
+        "transcribed" : "Chao Xian"
+      },
+      {
+        "begin_year" : "978",
+        "end_year" : "1276",
+        "child id" : "hvd_43382",
+        "name" : "庐江县",
+        "transcribed" : "Lujiang Xian"
+      },
+      {
+        "begin_year" : "1070",
+        "end_year" : "1276",
+        "child id" : "hvd_43044",
+        "name" : "无为县",
+        "transcribed" : "Wuwei Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>无为军（978—1276年）治所<br><br>宋太平兴国三年（978年）于巢县无为镇置无为军（治今安徽无为县），领巢、庐江二县。熙宁三年（1070年）于镇置无为县，为郭下。①南宋绍兴十一年（1141年）巢县属庐州。军界始变。1277年改名为无为路。<br><br>①《太平寰宇记》卷126：“无为军。本庐州巢县之无为镇，即曹操征孙权筑城于此攻吴元功，因号无为，城临濡须水上壖也，寻为无为监，为江淮之要津。皇朝太平兴国三年改为无为军，在巢县南六十里。”（光绪金陵书局本）《宋史》卷88《地理志四》：“无为军，同下州。太平兴国三年，以庐州巢县无为镇建为军，以巢、庐江二县来属。建炎二年入于金，寻复。景定三年升巢县为镇巢军。……县三：无为，熙宁三年析巢、庐江二县地置县。巢，至道二年移治郭下。绍兴五年废，六年复。十一年隶庐州，十二年复来属。景定三年升为军，属沿江制置使司。庐江。”（第7册，2185页）按：巢县下“至道二年移治郭下”句，不解。《舆地广记》为政和年间制度，无此语。《清嘉庆一统志》亦无此语。疑为衍文，不理。</body></html>",
+  "source uri" : ""
+}

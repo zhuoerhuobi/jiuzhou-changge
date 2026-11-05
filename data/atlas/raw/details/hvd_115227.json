@@ -1,0 +1,102 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115227",
+  "sys_id" : "hvd_115227",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鄜州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "鄜州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fu Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "3",
+    "end" : "1724",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.54635",
+    "longitude" : "109.24882",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1269",
+        "end_year" : "1724",
+        "child id" : "hvd_70225",
+        "name" : "中部县",
+        "transcribed" : "Zhongbu Xian"
+      },
+      {
+        "begin_year" : "1269",
+        "end_year" : "1367",
+        "child id" : "hvd_70232",
+        "name" : "宜君县",
+        "transcribed" : "Yi Jun Xian"
+      },
+      {
+        "begin_year" : "909",
+        "end_year" : "922",
+        "child id" : "hvd_70241",
+        "name" : "昭化县",
+        "transcribed" : "Zhaohua Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "959",
+        "child id" : "hvd_70238",
+        "name" : "甘泉县",
+        "transcribed" : "Ganquan Xian"
+      },
+      {
+        "begin_year" : "923",
+        "end_year" : "1266",
+        "child id" : "hvd_70242",
+        "name" : "鄜城县",
+        "transcribed" : "Lucheng Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

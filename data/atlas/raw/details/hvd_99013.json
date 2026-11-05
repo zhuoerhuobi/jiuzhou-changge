@@ -1,0 +1,72 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_99013",
+  "sys_id" : "hvd_99013",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安順州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安顺州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Anshun Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1278",
+    "begin rule" : "4",
+    "end" : "1464",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.25364",
+    "longitude" : "106.13946",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今贵州省安顺东南的旧州",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安顺州（1278－1464年）（陆韧编写）
+    元至元十五年（1278年）置，属普定府，至元二十七年（1290年）普定府改罗甸宣慰司，大德七年（1303年）罗甸宣慰司改普定路，安顺州均属之①。明洪武十五年（1382年）三月属普定府，洪武十八年（1385年）直隶云南布政司，洪武二十五年（1392年）属普定卫，成化年间治所迁徙②。治所在今贵州省安顺东南的旧州③。
+
+    ①《元史》卷61《地理志四?云南行省》：“普定路，本普里部，归附後改普定府。至元二十七年，初斡罗思、吕国瑞入贿丞相桑哥及要束木等，请创罗甸宣慰司。……大德七年，改为路。”（中华书局1976年校点本，第五册，1470页）。（明）沈庠修，赵瓒纂：弘治《贵州图经新志》卷十四《普定卫军民指挥使司?建置沿革》：“……寻改普定府，隶云南行省，领安顺、永宁、镇宁、习安四州。大德七年改普定路。”（北京图书馆藏明弘治间刊刻传抄本影印本）。《明史》卷46《地理志七?贵州》：“ 安顺军民府，元安顺州，属普定路。”“西堡长官司……元置习安州于山下，属普定路，洪武十五年三月属普定府，后废。”“镇宁州元至正十一年四月以火烘夷地置，属普定路。”“永宁州元以打罕夷地置，属普定路。洪武十五年三月属普定府。”（中华书局1974年郑天挺等校点本，第四册，1201-1202页）。
+②《明史》卷46《地理志七?贵州》：“ 安顺军民府元安顺州，属普定路。洪武十五年三月属普定府。十八年直隶云南布政司。二十五年八月属四川普定卫。正统三年八月直隶贵州布政司。成化中，徙州治普定卫城。”（中华书局1974年郑天挺等校点本，第四册，1201页）。安顺州治所迁徙时间无确切记载，今以成化元年（1465年）为迁治时间。
+③《明史》卷46《地理志七?贵州》：“ 安顺军民府，元安顺州，属普定路……成化中，徙州治普定卫城。”（中华书局1974年郑天挺等校点本，第四册，1201页）。嘉庆《大清一统志》卷501《贵州统部?安顺府?古迹》记载：“安顺故城，在府城东南。……正统中，土通判阿窝，复于普定卫城西南建屋，与流官居。”（《四部丛刊续编》，商务印书馆，1934年，29册）。《贵州通志》建置沿革说“元安顺州，在今安顺复东南二十里，今曰旧州。”今贵州省安顺市东南仍又旧州地名，即元代和明中叶前的安顺州治。",
+  "source uri" : ""
+}

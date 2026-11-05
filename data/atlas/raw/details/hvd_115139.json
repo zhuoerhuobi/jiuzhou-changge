@@ -1,0 +1,235 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115139",
+  "sys_id" : "hvd_115139",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "大同府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "大同府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Datongfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "936",
+    "begin rule" : "3",
+    "end" : "1911",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "40.09284",
+    "longitude" : "113.29639",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1125",
+        "end_year" : "1264",
+        "child id" : "hvd_95024",
+        "name" : "云中县",
+        "transcribed" : "Yunzhong Xian"
+      },
+      {
+        "begin_year" : "1214",
+        "end_year" : "1287",
+        "child id" : "hvd_95038",
+        "name" : "云州",
+        "transcribed" : "Yun Zhou"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1724",
+        "child id" : "hvd_95556",
+        "name" : "右玉卫",
+        "transcribed" : "Youyu Wei"
+      },
+      {
+        "begin_year" : "1045",
+        "end_year" : "1215",
+        "child id" : "hvd_95011",
+        "name" : "大同县",
+        "transcribed" : "Datong Xian"
+      },
+      {
+        "begin_year" : "1044",
+        "end_year" : "1233",
+        "child id" : "hvd_95063",
+        "name" : "天成县",
+        "transcribed" : "Tiancheng Xian"
+      },
+      {
+        "begin_year" : "1651",
+        "end_year" : "1724",
+        "child id" : "hvd_95066",
+        "name" : "天镇卫",
+        "transcribed" : "Tianzhen Wei"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_95067",
+        "name" : "天镇县",
+        "transcribed" : "Tianzhen Xian"
+      },
+      {
+        "begin_year" : "1168",
+        "end_year" : "1215",
+        "child id" : "hvd_95023",
+        "name" : "宣宁县",
+        "transcribed" : "Xuanning Xian"
+      },
+      {
+        "begin_year" : "1730",
+        "end_year" : "1911",
+        "child id" : "hvd_95059",
+        "name" : "山阴县",
+        "transcribed" : "Shanyin Xian"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1724",
+        "child id" : "hvd_95565",
+        "name" : "左云卫",
+        "transcribed" : "Zuoyun Wei"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1724",
+        "child id" : "hvd_95525",
+        "name" : "平鲁卫",
+        "transcribed" : "Pinglu Wei"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_95027",
+        "name" : "广灵县",
+        "transcribed" : "Guangling Xian"
+      },
+      {
+        "begin_year" : "1730",
+        "end_year" : "1911",
+        "child id" : "hvd_95090",
+        "name" : "应州",
+        "transcribed" : "Ying Zhou"
+      },
+      {
+        "begin_year" : "936",
+        "end_year" : "1213",
+        "child id" : "hvd_95036",
+        "name" : "怀仁县",
+        "transcribed" : "Huairen Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_95037",
+        "name" : "怀仁县",
+        "transcribed" : "Huairen Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1726",
+        "child id" : "hvd_95529",
+        "name" : "朔州",
+        "transcribed" : "Shuo Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_95048",
+        "name" : "浑源州",
+        "transcribed" : "Hunyuan Zhou"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_95054",
+        "name" : "灵丘县",
+        "transcribed" : "Lingqiu Xian"
+      },
+      {
+        "begin_year" : "1167",
+        "end_year" : "1264",
+        "child id" : "hvd_95081",
+        "name" : "白登县",
+        "transcribed" : "Baideng Xian"
+      },
+      {
+        "begin_year" : "1266",
+        "end_year" : "1287",
+        "child id" : "hvd_95083",
+        "name" : "白登县",
+        "transcribed" : "Baideng Xian"
+      },
+      {
+        "begin_year" : "936",
+        "end_year" : "1166",
+        "child id" : "hvd_95080",
+        "name" : "长青县",
+        "transcribed" : "Changqing Xian"
+      },
+      {
+        "begin_year" : "1646",
+        "end_year" : "1647",
+        "child id" : "hvd_95072",
+        "name" : "阳高卫",
+        "transcribed" : "Yanggao Wei"
+      },
+      {
+        "begin_year" : "1651",
+        "end_year" : "1724",
+        "child id" : "hvd_95073",
+        "name" : "阳高卫",
+        "transcribed" : "Yanggao Wei"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_95074",
+        "name" : "阳高县",
+        "transcribed" : "Yanggao Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

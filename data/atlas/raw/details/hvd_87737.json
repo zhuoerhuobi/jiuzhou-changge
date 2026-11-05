@@ -1,0 +1,93 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87737",
+  "sys_id" : "hvd_87737",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "順安軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "顺安军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Shunan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "997",
+    "begin rule" : "4",
+    "end" : "1128",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.68215",
+    "longitude" : "115.91990",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北高阳县驻地高阳镇东旧城镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "997",
+        "end year" : "1128",
+        "parent id" : "hvd_115322",
+        "name" : "河北西路",
+        "transcribed" : "Hebeixi Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1077",
+        "end_year" : "1128",
+        "child id" : "hvd_44787",
+        "name" : "高阳县",
+        "transcribed" : "Gaoyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87736",
+        "name" : "顺安军",
+        "transcribed" : "Shunan Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "顺安军（997-1128）
+北宋至道三年（997年），高阳县来属，⑴辖境扩大。治高阳县⑵（今河北高阳县驻地高阳镇东旧城镇）。⑶属河北西路。金天会七年（1129年）升为安州。⑷
+
+⑴《元丰九域志》卷2《河北路》，中华书局，第89页。
+⑵按：《金史?地理志》安州、《通志》卷40均言顺安军治高阳县，当是高阳县来隶时迁治。
+⑶嘉庆《清一统志》卷14《保定府三》：“高阳故城在今高阳县东。……《寰宇记》：县在瀛州西北七十里。旧志：明洪武三年河溢，县始迁丰家口，即今治，东去古城二十五里。”（第6册，第7页）
+河北省地方志编纂委员会《河北省志?建置志》；河北人民出版社1993年，第133页。
+⑷《金史》卷24《地理上》，中华书局，第2册，第577页。",
+  "source uri" : ""
+}

@@ -1,0 +1,422 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112105",
+  "sys_id" : "hvd_112105",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "四川省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "四川省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Sichuan Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1645",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.65039",
+    "longitude" : "104.07800",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "四川省成都市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96617",
+        "name" : "保宁府",
+        "transcribed" : "Baoning Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96617",
+        "name" : "保宁府",
+        "transcribed" : "Baoning Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96620",
+        "name" : "叙州府",
+        "transcribed" : "Xuzhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96620",
+        "name" : "叙州府",
+        "transcribed" : "Xuzhou Fu"
+      },
+      {
+        "begin_year" : "1730",
+        "end_year" : "1907",
+        "child id" : "hvd_96634",
+        "name" : "叙永厅",
+        "transcribed" : "Xuyong Ting"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96636",
+        "name" : "嘉定州",
+        "transcribed" : "JIading Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1733",
+        "child id" : "hvd_96636",
+        "name" : "嘉定州",
+        "transcribed" : "JIading Fu"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_96621",
+        "name" : "嘉定府",
+        "transcribed" : "JIading Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96614",
+        "name" : "夔州府",
+        "transcribed" : "Kuizhou Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96614",
+        "name" : "夔州府",
+        "transcribed" : "Kuizhou Fu"
+      },
+      {
+        "begin_year" : "1801",
+        "end_year" : "1821",
+        "child id" : "hvd_96640",
+        "name" : "太平厅",
+        "transcribed" : "Taiping Ting"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1911",
+        "child id" : "hvd_96623",
+        "name" : "宁远府",
+        "transcribed" : "Ningyuan Fu"
+      },
+      {
+        "begin_year" : "1733",
+        "end_year" : "1911",
+        "child id" : "hvd_96603",
+        "name" : "忠州",
+        "transcribed" : "Zhong Zhou"
+      },
+      {
+        "begin_year" : "1783",
+        "end_year" : "1911",
+        "child id" : "hvd_96613",
+        "name" : "懋功厅",
+        "transcribed" : "Maogong Ting"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96628",
+        "name" : "成都府",
+        "transcribed" : "Chengdu Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96628",
+        "name" : "成都府",
+        "transcribed" : "Chengdu Fu"
+      },
+      {
+        "begin_year" : "1760",
+        "end_year" : "1800",
+        "child id" : "hvd_96629",
+        "name" : "杂谷厅",
+        "transcribed" : "Zagu Ting"
+      },
+      {
+        "begin_year" : "1761",
+        "end_year" : "1911",
+        "child id" : "hvd_96605",
+        "name" : "松潘厅",
+        "transcribed" : "Songpan Ting"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96607",
+        "name" : "泸州",
+        "transcribed" : "Lu Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96607",
+        "name" : "泸州",
+        "transcribed" : "Lu Zhou"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96633",
+        "name" : "潼川州",
+        "transcribed" : "Tongchuan Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1733",
+        "child id" : "hvd_96633",
+        "name" : "潼川州",
+        "transcribed" : "Tongchuan Fu"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_96619",
+        "name" : "潼川府",
+        "transcribed" : "Tongchuan Fu"
+      },
+      {
+        "begin_year" : "1801",
+        "end_year" : "1911",
+        "child id" : "hvd_96612",
+        "name" : "理番厅",
+        "transcribed" : "Lifan Ting"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96609",
+        "name" : "眉州",
+        "transcribed" : "Mei Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96609",
+        "name" : "眉州",
+        "transcribed" : "Mei Zhou"
+      },
+      {
+        "begin_year" : "1762",
+        "end_year" : "1911",
+        "child id" : "hvd_96601",
+        "name" : "石砫厅",
+        "transcribed" : "Shizhu Ting"
+      },
+      {
+        "begin_year" : "1801",
+        "end_year" : "1911",
+        "child id" : "hvd_96615",
+        "name" : "绥定府",
+        "transcribed" : "Suiding Fu"
+      },
+      {
+        "begin_year" : "1727",
+        "end_year" : "1911",
+        "child id" : "hvd_96604",
+        "name" : "绵州",
+        "transcribed" : "Mian Zhou"
+      },
+      {
+        "begin_year" : "1776",
+        "end_year" : "1782",
+        "child id" : "hvd_96630",
+        "name" : "美诺厅",
+        "transcribed" : "Meinuo Ting"
+      },
+      {
+        "begin_year" : "1727",
+        "end_year" : "1911",
+        "child id" : "hvd_96611",
+        "name" : "茂州",
+        "transcribed" : "Mao Zhou"
+      },
+      {
+        "begin_year" : "1727",
+        "end_year" : "1911",
+        "child id" : "hvd_96608",
+        "name" : "资州",
+        "transcribed" : "Zi Zhou"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1800",
+        "child id" : "hvd_96632",
+        "name" : "达州",
+        "transcribed" : "Da Zhou"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96610",
+        "name" : "邛州",
+        "transcribed" : "Qiong Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96610",
+        "name" : "邛州",
+        "transcribed" : "Qiong Zhou"
+      },
+      {
+        "begin_year" : "1736",
+        "end_year" : "1911",
+        "child id" : "hvd_96602",
+        "name" : "酉阳州",
+        "transcribed" : "Youyang Zhou"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96622",
+        "name" : "重庆府",
+        "transcribed" : "Chongqing Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96622",
+        "name" : "重庆府",
+        "transcribed" : "Chongqing Fu"
+      },
+      {
+        "begin_year" : "1776",
+        "end_year" : "1779",
+        "child id" : "hvd_96638",
+        "name" : "阿尔古州",
+        "transcribed" : "Aergu Zhou"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96635",
+        "name" : "雅州",
+        "transcribed" : "Ya Zhou"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1728",
+        "child id" : "hvd_96635",
+        "name" : "雅州",
+        "transcribed" : "Ya Zhou"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_96624",
+        "name" : "雅州府",
+        "transcribed" : "Yazhou Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96616",
+        "name" : "顺庆府",
+        "transcribed" : "Shunqing Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96616",
+        "name" : "顺庆府",
+        "transcribed" : "Shunqing Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96639",
+        "name" : "马湖府",
+        "transcribed" : "Mahu Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1727",
+        "child id" : "hvd_96639",
+        "name" : "马湖府",
+        "transcribed" : "Mahu Fu"
+      },
+      {
+        "begin_year" : "1733",
+        "end_year" : "1735",
+        "child id" : "hvd_96631",
+        "name" : "黔彭厅",
+        "transcribed" : "Qianpeng Zhou"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1644",
+        "child id" : "hvd_96618",
+        "name" : "龙安府",
+        "transcribed" : "Long'an Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1911",
+        "child id" : "hvd_96618",
+        "name" : "龙安府",
+        "transcribed" : "Long'an Fu"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_112061",
+        "name" : "四川布政使司",
+        "transcribed" : "Sichuanbuzhengshisi"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

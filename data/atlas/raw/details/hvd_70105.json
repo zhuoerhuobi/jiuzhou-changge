@@ -1,0 +1,77 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_70105",
+  "sys_id" : "hvd_70105",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "狄道州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "狄道州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Didao Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1738",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.37915",
+    "longitude" : "103.85794",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今甘肃临洮县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1738",
+        "end year" : "1911",
+        "parent id" : "hvd_115516",
+        "name" : "兰州府",
+        "transcribed" : "Lan Zhoufu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "狄道州（1738——1911） 
+清乾隆三年（1738 年），移临洮府治于兰州，改狄道县为州，属兰州府①。治所在今甘肃省临洮县②。
+①《嘉庆重修一统志》卷252?兰州府?建置沿革条：“乾隆三年移临洮府治兰州，改曰兰州府，置皋兰县，升狄道县为州。”（《四部丛刊续编》，商务印书馆，1934 年，2314 册）
+②牛平汉《清代政区沿革综表》，中国地图出版社1990 年版，第464 页。",
+  "source uri" : ""
+}

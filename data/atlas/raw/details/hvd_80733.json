@@ -1,0 +1,71 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80733",
+  "sys_id" : "hvd_80733",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "銀生府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "银生府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Yinsheng Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "937",
+    "begin rule" : "2",
+    "end" : "1093",
+    "end rule" : "2"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "24.31488",
+    "longitude" : "100.90345",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省景东县县城南三十里开南",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "银生府（937－1093年）治所（陆韧编写）
+    
+宋大理前期置，治开南城，在今云南省景东县县城南三十里开南，属银生节度，后为金齿、白蛮攻陷，移治楚威，寻废①
+
+①《元史》卷61《地理四·云南诸路行中书省》：“开南州，……至蒙氏兴，立银生府，後为金齿、白蛮所陷，移府治於威楚，开南遂为生蛮所据。自南诏至段氏，皆为徼外荒僻之地。”又说：“蒙氏立二都督、六节度，银生节度即今路也。”（中华书局标点本，1976年版，第五册，1460，1461页）。方国瑜考证《元史·地理志》称“蒙氏”为大理国前期（937－1093年），“段氏”为大理后期（1094－1253年）。故宋大理前期（937－1093年）银生节度仍存，南诏开南城在银生节度境内。（方国瑜著《中国西南历史地理考释》上册，中华书局，1987年，625，631－633页）。据此，南诏后期的银生节度地区在宋大理前期曾置为银生府，治所当在开南城，今景东县城南三十里开南。后为金齿、白蛮攻陷，治城“开南遂为生蛮所据”，故移治威楚。在反映大理后期的史料中未见银生府记载，故疑移治后即废。因移治时间不详，拟以大理前后期分界的1093年为银生府移治及废的时间。",
+  "source uri" : ""
+}

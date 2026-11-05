@@ -1,0 +1,205 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32567",
+  "sys_id" : "hvd_32567",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "贛州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "赣州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "ganzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1365",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.84700",
+    "longitude" : "114.93248",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江西赣州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1365",
+        "end year" : "1375",
+        "parent id" : "hvd_30142",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30143",
+        "name" : "江西布政使司",
+        "transcribed" : "Jiangxi Buzhen"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30144",
+        "name" : "江西省",
+        "transcribed" : "Jiangxi Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40845",
+        "name" : "会昌县",
+        "transcribed" : "Huichang Xian"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1368",
+        "child id" : "hvd_40844",
+        "name" : "会昌州",
+        "transcribed" : "Huichang Zhou"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1911",
+        "child id" : "hvd_40841",
+        "name" : "信丰县",
+        "transcribed" : "Xinfeng Xian"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1911",
+        "child id" : "hvd_40842",
+        "name" : "兴国县",
+        "transcribed" : "Xingguo Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1753",
+        "child id" : "hvd_40868",
+        "name" : "宁都县",
+        "transcribed" : "Ningdu Xian"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1368",
+        "child id" : "hvd_40867",
+        "name" : "宁都州",
+        "transcribed" : "Ningdu Zhou"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1911",
+        "child id" : "hvd_40849",
+        "name" : "安远县",
+        "transcribed" : "Anyuan Xian"
+      },
+      {
+        "begin_year" : "1773",
+        "end_year" : "1911",
+        "child id" : "hvd_40856",
+        "name" : "定南厅",
+        "transcribed" : "Dingnan Ting"
+      },
+      {
+        "begin_year" : "1569",
+        "end_year" : "1772",
+        "child id" : "hvd_40855",
+        "name" : "定南县",
+        "transcribed" : "Dingnan Xian"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1753",
+        "child id" : "hvd_40859",
+        "name" : "瑞金县",
+        "transcribed" : "Ruijin Xian"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1753",
+        "child id" : "hvd_40860",
+        "name" : "石城县",
+        "transcribed" : "Shicheng Xian"
+      },
+      {
+        "begin_year" : "1903",
+        "end_year" : "1911",
+        "child id" : "hvd_40869",
+        "name" : "虔南厅",
+        "transcribed" : "Nan Ting"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1911",
+        "child id" : "hvd_40834",
+        "name" : "赣县",
+        "transcribed" : "Gan Xian"
+      },
+      {
+        "begin_year" : "1576",
+        "end_year" : "1911",
+        "child id" : "hvd_40850",
+        "name" : "长宁县",
+        "transcribed" : "Changning Xian"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1911",
+        "child id" : "hvd_40839",
+        "name" : "雩都县",
+        "transcribed" : "Du Xian"
+      },
+      {
+        "begin_year" : "1365",
+        "end_year" : "1911",
+        "child id" : "hvd_40854",
+        "name" : "龙南县",
+        "transcribed" : "Longnan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32566",
+        "name" : "赣州路",
+        "transcribed" : "ganzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>赣州府（1365-1911年）治所（钱林书编写）<br><br>元至正二十五年（1365年）改赣州路置，治赣县(即今江西赣州市)。(1)属江西等处行中书省。明洪武九年（1376年）改属江西承宣布政使司。清属江西省。（2）领有赣县、雩都、信丰、兴国、会昌州（明洪武二年改为县）、安远、龙南、石城、宁都州（明洪武二年改为县）、瑞金等县。明隆庆三年增领定南县，万历四年又增领长宁县。（3）至清末未改。<br><br>注：<br>（1）《明史》卷43《地理志四·江西》赣州府：“元赣州路，属江西行省。太祖乙巳年（元至正二十五年，即1365年）为府”，治赣县。（北京，中华书局，1974年，4册，1064页）而明余文龙修《赣州府志》（一）卷1《舆地志·沿革》赣州府：“洪武二年（1369年），改赣州路为府。”（《中国方志丛书》，台湾成文出版社,据明天启元年刊本影印，1989年，960册，5页）与之异。<br>（2）《明史》卷43《地理志四》江西：“元置江西等处行中书省。太祖壬寅年（1362年）正月因之。……九年（1376年）六月改行中书省为承宣布政使司”。领有赣州府。（北京，中华书局，1974年，4册，1053、1064页）《清史稿》卷66《地理志十三》:江西省领赣州府。(北京，中华书局，1977年，8册，2153、2165页）<br>（3）《明史》卷43《地理志四·江西》：赣州府领有赣、雩都、信丰、兴国、会昌、安远、龙南、石城、宁都、瑞金等县。明隆庆三年增领定南县，万历四年又增领长宁县。（北京，中华书局，1974年，4册，1064——1066页）</body></html>",
+  "source uri" : ""
+}

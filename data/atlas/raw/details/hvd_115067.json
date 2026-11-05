@@ -1,0 +1,95 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115067",
+  "sys_id" : "hvd_115067",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "邠州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "邠州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bin Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "region"
+  },
+  "temporal" : {
+    "begin" : "548",
+    "begin rule" : "3",
+    "end" : "964",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.03966",
+    "longitude" : "108.07799",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "763",
+        "end_year" : "808",
+        "child id" : "hvd_70211",
+        "name" : "三水县",
+        "transcribed" : "Sanshui Xian"
+      },
+      {
+        "begin_year" : "809",
+        "end_year" : "959",
+        "child id" : "hvd_70212",
+        "name" : "三水县",
+        "transcribed" : "Sanshui Xian"
+      },
+      {
+        "begin_year" : "548",
+        "end_year" : "578",
+        "child id" : "hvd_70253",
+        "name" : "广寿县",
+        "transcribed" : "Guangshou Xian"
+      },
+      {
+        "begin_year" : "785",
+        "end_year" : "964",
+        "child id" : "hvd_70258",
+        "name" : "永寿县",
+        "transcribed" : "Yongshou Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

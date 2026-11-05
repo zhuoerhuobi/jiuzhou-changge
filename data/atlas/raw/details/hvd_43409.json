@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_43409",
+  "sys_id" : "hvd_43409",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "亳州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "亳州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bo Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1735",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.87929",
+    "longitude" : "115.77090",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽亳州市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1735",
+        "end year" : "1911",
+        "parent id" : "hvd_33461",
+        "name" : "颍州府",
+        "transcribed" : "Yingzhou Fu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>亳州（1735—1911年）<br><br>明弘治九年（1496年）复升亳县为州，属凤阳府。①即今安徽亳州市治。②清初因之。雍正二年（1724年）升为直隶州。十三年（1735年）改属颍州府。③1912年改为亳县。④<br><br>①《明史》卷40《地理志一》：“亳州，元属归德府。洪武初以州治谯县省入，寻降为县，属归德州。六年属颍州。弘治九年十月复升为州。”（第4册，915页）《明孝宗实录》卷118弘治九年十月癸卯“升直隶凤阳府亳县为亳州。”<br>②《清嘉庆一统志》第43册，卷128《颍州府一?古迹》：“谯县故城，今亳州治。”即今安徽亳州市治。<br>③《清嘉庆一统志》第43册，卷128《颍州府一?建置沿革》：“明洪武初以谯县省入，寻降为县，属归德府。六年属颍州。弘治九年复为州，属凤阳府。本朝雍正二年升为直隶州。十三年改属颍州府。”<br>④内政部《中华民国行政区划表》24页，商务印书馆，1947年。</body></html>",
+  "source uri" : ""
+}

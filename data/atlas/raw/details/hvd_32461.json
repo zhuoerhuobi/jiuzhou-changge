@@ -1,0 +1,123 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32461",
+  "sys_id" : "hvd_32461",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣德軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广德军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guangde Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "979",
+    "begin rule" : "4",
+    "end" : "1276",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.89469",
+    "longitude" : "119.42019",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今安徽广德县治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "979",
+        "end year" : "996",
+        "parent id" : "hvd_30041",
+        "name" : "江南东路",
+        "transcribed" : "Jiangnandong Lu"
+      },
+      {
+        "begin year" : "997",
+        "end year" : "1019",
+        "parent id" : "hvd_30042",
+        "name" : "江南路",
+        "transcribed" : "Jiangnan Lu"
+      },
+      {
+        "begin year" : "1020",
+        "end year" : "1129",
+        "parent id" : "hvd_30043",
+        "name" : "江南东路",
+        "transcribed" : "Jiangnandong Lu"
+      },
+      {
+        "begin year" : "1130",
+        "end year" : "1130",
+        "parent id" : "hvd_30044",
+        "name" : "江南路",
+        "transcribed" : "Jiangnan Lu"
+      },
+      {
+        "begin year" : "1131",
+        "end year" : "1275",
+        "parent id" : "hvd_30045",
+        "name" : "江南东路",
+        "transcribed" : "Jiangnandong Lu"
+      },
+      {
+        "begin year" : "1276",
+        "end year" : "1276",
+        "parent id" : "hvd_30027",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "979",
+        "end_year" : "1276",
+        "child id" : "hvd_41358",
+        "name" : "广德县",
+        "transcribed" : "Guangde Xian"
+      },
+      {
+        "begin_year" : "988",
+        "end_year" : "1276",
+        "child id" : "hvd_41359",
+        "name" : "建平县",
+        "transcribed" : "Jianping Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>广德军（979—1276年）治所和界线（邹逸麟编写）<br><br>宋太平国四年（979年）于广德县置广德军。治广德县。领县一：广德。端拱元年（988年）以广德县郎步镇建为建平县，隶之。领二县：广德、建平。①元至元十四年（1277年）改为广德路。②<br><br><br>①《太平寰宇记》卷103广德军：“本宣州广德县。伪唐保大八年改为广德制置。皇朝太平兴国四年建为军，管广德一县。”《舆地纪胜》卷24《江南东路》：广德军“五代伪唐改为广德制置（《寰宇记》在保大八年）。皇朝平江南地，归版图（开宝八年）。寻建为广德军（《国朝会要》太平兴国四年置广德军），属江南路（《舆地广记》）后以广德县之郎步镇置建平县以隶焉（《国朝会要》在端拱元年）。今领县二，治广德。广德县：……《国朝会要》云：太平兴国四年自宣州来隶为军治。则五代南唐虽为广德制置，而尚隶宣州，如今之军使也。建平县，《国朝会要》云：本宣州广德县之郎步镇。端拱元年以镇为县来隶。《寰宇记》止领一县。是时尚未置建平县也。”《宋史》卷88《地理志四》：“广德军。同下州。太平兴国四年以宣州广德县为军。……县二：广德，望。开宝末，自江宁府隶宣州。建平。望。端拱元年以郎步镇为县，来隶。”（第7册，2186页）<br>②《元史》卷62《地理志五》：广德路：“宋为广德军。元至元十四年升为路。……县二：广德，中。倚郭。建平，中。”（第5册，1503页）<br><br>广德军（979—1276年）界线：同广德直隶州（1371—1911年）界线。</body></html>",
+  "source uri" : ""
+}

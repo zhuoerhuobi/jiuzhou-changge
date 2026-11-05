@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_44293",
+  "sys_id" : "hvd_44293",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "奉議州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "奉议州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fengyi Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "972",
+    "begin rule" : "1",
+    "end" : "1371",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.71261",
+    "longitude" : "106.92746",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西田阳县东南东邦村",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "972",
+        "end year" : "1276",
+        "parent id" : "hvd_116129",
+        "name" : "右江镇安军民宣",
+        "transcribed" : "Youjiangzhen'an Junminxuan"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "奉议州（972-1371年）<br><br>宋开宝五年（972年）置，属右江镇安军民宣抚司，元直隶广西两江道（1）。治所即今广西田阳县东南东邦村（2）。明洪武五年（1372年）废入来安府（3）。<br><br>注：<br>（1）《明史》卷45·地理6·思恩军民府：“元思恩州，属田州路。洪武二年属田州府。后属云南广西府。永乐二年八月直隶广西布政司。正统四年十月升为府，六年十一月升军民府。领州二，县二。”奉议州：“元直隶广西两江道。洪武五年省入来安府。七年复置，直隶行省。二十八年复废，寻复置，直隶布政司。嘉靖六年二月来属。”（中华书局，1974年，4册，1161页）。<br>《嘉庆一统志》卷472·太平府·建置沿革：奉议州，“宋置奉议州。元因之。明洪武五年省入来安府，七年复置。二十八年改为奉议卫，寻罢卫复置州，直隶广西布政司。嘉靖间改属思恩府。本朝雍正七年改设流官州判，属镇安府。”（《四部丛刊续编》，商务印书馆，1934年，177册）。<br>《寰宇记》《九域志》《宋史地理志》不载，从《中国历史地图集》宋图，姑作宋开宝五年置。<br>（2）《读史方舆纪要》卷111·奉议州：“奉议旧城，州东十五里。宋置州治此。元大德中始筑此城。明朝洪武初迁州治于柴林村，即今治也。”（中华书局，2005年，10册，4980页）。<br>《嘉庆一统志》卷473·镇安府·古迹：“奉议州故城，在今奉议州东南。…旧城在州东南十五里。元大德间筑，洪武初迁于此。石林村道遗址尚存。…旧志，有故州治，在今州东南五十里右江东岸，垢例城头。”（《四部丛刊续编》，商务印书馆，1934年，177册）。参见光绪图，作明洪武五年废州当年迁治，此前，治所在今广西田阳县东南东邦村。洪武五年迁今治，治所即今田阳县西南旧城村。<br>（3）见注（1）。",
+  "source uri" : ""
+}

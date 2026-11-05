@@ -1,0 +1,109 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115851",
+  "sys_id" : "hvd_115851",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "太原府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "太原府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Taiyuanfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "618",
+    "begin rule" : "3",
+    "end" : "1261",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.87375",
+    "longitude" : "112.56483",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1261",
+        "end_year" : "1261",
+        "child id" : "hvd_95158",
+        "name" : "临泉县",
+        "transcribed" : "Linquan Xian"
+      },
+      {
+        "begin_year" : "618",
+        "end_year" : "690",
+        "child id" : "hvd_95569",
+        "name" : "交城县",
+        "transcribed" : "Jiaocheng Xian"
+      },
+      {
+        "begin_year" : "691",
+        "end_year" : "1233",
+        "child id" : "hvd_95570",
+        "name" : "交城县",
+        "transcribed" : "Jiaocheng Xian"
+      },
+      {
+        "begin_year" : "1232",
+        "end_year" : "1260",
+        "child id" : "hvd_95617",
+        "name" : "兴州",
+        "transcribed" : "Xing Zhou"
+      },
+      {
+        "begin_year" : "1261",
+        "end_year" : "1261",
+        "child id" : "hvd_95618",
+        "name" : "合河县",
+        "transcribed" : "Hehe Xian"
+      },
+      {
+        "begin_year" : "1220",
+        "end_year" : "1233",
+        "child id" : "hvd_95378",
+        "name" : "臬州",
+        "transcribed" : "Nie Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

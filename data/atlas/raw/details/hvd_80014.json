@@ -1,0 +1,213 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80014",
+  "sys_id" : "hvd_80014",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "An Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "738",
+    "begin rule" : "2",
+    "end" : "901",
+    "end rule" : "2"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.03307",
+    "longitude" : "101.54286",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省楚雄市境",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "758",
+        "end_year" : "901",
+        "child id" : "hvd_43605",
+        "name" : "云梦县",
+        "transcribed" : "Yunmeng Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "976",
+        "child id" : "hvd_43605",
+        "name" : "云梦县",
+        "transcribed" : "Yunmeng Xian"
+      },
+      {
+        "begin_year" : "763",
+        "end_year" : "1068",
+        "child id" : "hvd_43605",
+        "name" : "云梦县",
+        "transcribed" : "Yunmeng Xian"
+      },
+      {
+        "begin_year" : "902",
+        "end_year" : "1068",
+        "child id" : "hvd_43605",
+        "name" : "云梦县",
+        "transcribed" : "Yunmeng Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "957",
+        "child id" : "hvd_43673",
+        "name" : "吉阳县",
+        "transcribed" : "Jiyang Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "901",
+        "child id" : "hvd_43673",
+        "name" : "吉阳县",
+        "transcribed" : "Jiyang Xian"
+      },
+      {
+        "begin_year" : "763",
+        "end_year" : "969",
+        "child id" : "hvd_43673",
+        "name" : "吉阳县",
+        "transcribed" : "Jiyang Xian"
+      },
+      {
+        "begin_year" : "902",
+        "end_year" : "969",
+        "child id" : "hvd_43673",
+        "name" : "吉阳县",
+        "transcribed" : "Jiyang Xian"
+      },
+      {
+        "begin_year" : "738",
+        "end_year" : "901",
+        "child id" : "hvd_45586",
+        "name" : "威楚县",
+        "transcribed" : "Weichu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "762",
+        "child id" : "hvd_43473",
+        "name" : "孝昌县",
+        "transcribed" : "Xiaochang Xian"
+      },
+      {
+        "begin_year" : "781",
+        "end_year" : "807",
+        "child id" : "hvd_43473",
+        "name" : "孝昌县",
+        "transcribed" : "Xiaochang Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1085",
+        "child id" : "hvd_43603",
+        "name" : "安陆县",
+        "transcribed" : "Anlu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "901",
+        "child id" : "hvd_43603",
+        "name" : "安陆县",
+        "transcribed" : "Anlu Xian"
+      },
+      {
+        "begin_year" : "763",
+        "end_year" : "1117",
+        "child id" : "hvd_43603",
+        "name" : "安陆县",
+        "transcribed" : "Anlu Xian"
+      },
+      {
+        "begin_year" : "902",
+        "end_year" : "1117",
+        "child id" : "hvd_43603",
+        "name" : "安陆县",
+        "transcribed" : "Anlu Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "807",
+        "child id" : "hvd_43613",
+        "name" : "应城县",
+        "transcribed" : "Yingcheng Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "901",
+        "child id" : "hvd_43662",
+        "name" : "应山县",
+        "transcribed" : "Yingshan Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1085",
+        "child id" : "hvd_43662",
+        "name" : "应山县",
+        "transcribed" : "Yingshan Xian"
+      },
+      {
+        "begin_year" : "763",
+        "end_year" : "1118",
+        "child id" : "hvd_43662",
+        "name" : "应山县",
+        "transcribed" : "Yingshan Xian"
+      },
+      {
+        "begin_year" : "902",
+        "end_year" : "1118",
+        "child id" : "hvd_43662",
+        "name" : "应山县",
+        "transcribed" : "Yingshan Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安州（738—901年）治所：（周琼编写）
+
+唐开元二十六年（738年）南诏蒙氏置，领威楚县（1）。地约在今楚雄市境，治所文献无载，故无考（2）。唐天复二年（南诏中兴五年，公元902年）废（3）。
+
+    （1）顾祖禹撰《读史方舆纪要》卷116《云南四?楚雄府》：“楚雄县，附廓，南诏时属安州威楚县。后为爨蛮所据。”（贺次君、施和金校点本，北京：中华书局2005年，第10册，第5128页）《嘉庆重修一统志?楚雄府》：“唐时南诏置安州及威楚县，后为爨蛮所据。”（丛刊13卷，581页）因南诏置安州时间史籍无载，姑以南诏建国时间，即皮罗阁开元二十六年（738年）被封为云南王的时间为安州建立的时间。
+    （2）《读史方舆纪要?云南四》：“楚雄县，附廓，南诏时属安州威楚县。后为爨蛮所据。”（顾祖禹撰，贺次君、施和金校点《读史方舆纪要》卷116《云南四?楚雄府》，北京：中华书局2005年，第10册，第5128页）《嘉庆重修一统志?楚雄府》：“唐时南诏置安州及威楚县，后为爨蛮所据。”（丛刊13卷，581页）。据此，安州地约在今楚雄市境，治所文献无载，故无考。
+    （3）顾祖禹撰《读史方舆纪要》卷116《云南四?楚雄府》：“楚雄县，附廓，南诏时属安州威楚县。后为爨蛮所据。”（贺次君、施和金校点本，北京：中华书局2005年3月版，第10册，第5128页）废置时间因无其他史料记载，姑以南诏灭亡（902年）为安州废止时间。",
+  "source uri" : ""
+}

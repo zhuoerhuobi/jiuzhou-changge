@@ -1,0 +1,242 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_34305",
+  "sys_id" : "hvd_34305",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "黃州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "黄州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huangzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1364",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.44699",
+    "longitude" : "114.86549",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今湖北黄州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1376",
+        "end_year" : "1376",
+        "child id" : "hvd_43476",
+        "name" : "孝感县",
+        "transcribed" : "Xiaogan Xian"
+      },
+      {
+        "begin_year" : "1664",
+        "end_year" : "1728",
+        "child id" : "hvd_43553",
+        "name" : "广济县",
+        "transcribed" : "Guangji Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43553",
+        "name" : "广济县",
+        "transcribed" : "Guangji Xian"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1728",
+        "child id" : "hvd_43527",
+        "name" : "罗田县",
+        "transcribed" : "Luotian Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43527",
+        "name" : "罗田县",
+        "transcribed" : "Luotian Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1728",
+        "child id" : "hvd_43549",
+        "name" : "蕲州",
+        "transcribed" : "Qi Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1375",
+        "child id" : "hvd_43549",
+        "name" : "蕲州",
+        "transcribed" : "Qi Zhou"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1911",
+        "child id" : "hvd_43549",
+        "name" : "蕲州",
+        "transcribed" : "Qi Zhou"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43549",
+        "name" : "蕲州",
+        "transcribed" : "Qi Zhou"
+      },
+      {
+        "begin_year" : "1378",
+        "end_year" : "1728",
+        "child id" : "hvd_43519",
+        "name" : "蕲水县",
+        "transcribed" : "Shui Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43519",
+        "name" : "蕲水县",
+        "transcribed" : "Shui Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1375",
+        "child id" : "hvd_43533",
+        "name" : "麻城县",
+        "transcribed" : "Macheng Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1728",
+        "child id" : "hvd_43533",
+        "name" : "麻城县",
+        "transcribed" : "Macheng Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1911",
+        "child id" : "hvd_43533",
+        "name" : "麻城县",
+        "transcribed" : "Macheng Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43533",
+        "name" : "麻城县",
+        "transcribed" : "Macheng Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1375",
+        "child id" : "hvd_43510",
+        "name" : "黄冈县",
+        "transcribed" : "Huanggang Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1728",
+        "child id" : "hvd_43510",
+        "name" : "黄冈县",
+        "transcribed" : "Huanggang Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1911",
+        "child id" : "hvd_43510",
+        "name" : "黄冈县",
+        "transcribed" : "Huanggang Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43510",
+        "name" : "黄冈县",
+        "transcribed" : "Huanggang Xian"
+      },
+      {
+        "begin_year" : "1563",
+        "end_year" : "1728",
+        "child id" : "hvd_43515",
+        "name" : "黄安县",
+        "transcribed" : "Huang'an Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43515",
+        "name" : "黄安县",
+        "transcribed" : "Huang'an Xian"
+      },
+      {
+        "begin_year" : "1664",
+        "end_year" : "1728",
+        "child id" : "hvd_43559",
+        "name" : "黄梅县",
+        "transcribed" : "Huangmei Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43559",
+        "name" : "黄梅县",
+        "transcribed" : "Huangmei Xian"
+      },
+      {
+        "begin_year" : "1364",
+        "end_year" : "1375",
+        "child id" : "hvd_43481",
+        "name" : "黄陂县",
+        "transcribed" : "Huang Xian"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1728",
+        "child id" : "hvd_43481",
+        "name" : "黄陂县",
+        "transcribed" : "Huang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "黄州府（1364年—1911年）治所（钱林书编写）<br><br>元至正二十四年（1364年）改黄州路置。属湖广行省。治黄冈县（今湖北黄州市）。（1）领有黄冈、麻城、黄陂县。（2）明洪武九年（1376年）增领蕲州等地。雍正七年（1729年）黄陂县改属汉阳府，辖区缩小。治所位置一直未变。<br><br>注：<br>（1）《明史》卷44《地理志五-湖广》黄州府：“元黄州路，属河南江北行省。太祖甲辰年（元至正二十四年，即1364年）为府，属湖广行省。”治黄冈县（今湖北黄州市）。（北京，中华书局，1974年，4册、1074页）牛汉平《明代政区沿革综表-湖广省总表》黄州府黄冈县，治所即今湖北省黄州市。（北京，中国地图出版社，1997年，129页）<br>（2）《明史》卷44《地理志五-湖广》黄州府：太祖甲辰年为府，属湖广行省。领有黄冈、麻城、黄陂县。（北京，中华书局，1974年，4册、1074、1075页）。",
+  "source uri" : ""
+}

@@ -1,0 +1,180 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88384",
+  "sys_id" : "hvd_88384",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "真定府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "真定府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Zhending Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1023",
+    "begin rule" : "4",
+    "end" : "1128",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.14011",
+    "longitude" : "114.56364",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北正定县驻地正定镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1023",
+        "end year" : "1128",
+        "parent id" : "hvd_115322",
+        "name" : "河北西路",
+        "transcribed" : "Hebeixi Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1023",
+        "end_year" : "1072",
+        "child id" : "hvd_44973",
+        "name" : "井陉县",
+        "transcribed" : "Jingxing Xian"
+      },
+      {
+        "begin_year" : "1075",
+        "end_year" : "1128",
+        "child id" : "hvd_44974",
+        "name" : "井陉县",
+        "transcribed" : "Jingxing Xian"
+      },
+      {
+        "begin_year" : "1023",
+        "end_year" : "1128",
+        "child id" : "hvd_44989",
+        "name" : "元氏县",
+        "transcribed" : "Yuanshi Xian"
+      },
+      {
+        "begin_year" : "1075",
+        "end_year" : "1075",
+        "child id" : "hvd_88436",
+        "name" : "北砦",
+        "transcribed" : "Bei Zhai"
+      },
+      {
+        "begin_year" : "1023",
+        "end_year" : "1128",
+        "child id" : "hvd_44988",
+        "name" : "平山县",
+        "transcribed" : "Pingshan Xian"
+      },
+      {
+        "begin_year" : "1023",
+        "end_year" : "1128",
+        "child id" : "hvd_44980",
+        "name" : "栾城县",
+        "transcribed" : "Luancheng Xian"
+      },
+      {
+        "begin_year" : "1030",
+        "end_year" : "1075",
+        "child id" : "hvd_88449",
+        "name" : "灵寿县",
+        "transcribed" : "Lingshou Xian"
+      },
+      {
+        "begin_year" : "1087",
+        "end_year" : "1128",
+        "child id" : "hvd_44986",
+        "name" : "灵寿县",
+        "transcribed" : "Lingshou Xian"
+      },
+      {
+        "begin_year" : "1023",
+        "end_year" : "1128",
+        "child id" : "hvd_44966",
+        "name" : "真定县",
+        "transcribed" : "Zhending Xian"
+      },
+      {
+        "begin_year" : "1024",
+        "end_year" : "1128",
+        "child id" : "hvd_45006",
+        "name" : "稾城县",
+        "transcribed" : "Gaocheng Xian"
+      },
+      {
+        "begin_year" : "1129",
+        "end_year" : "1233",
+        "child id" : "hvd_45006",
+        "name" : "稾城县",
+        "transcribed" : "Gaocheng Xian"
+      },
+      {
+        "begin_year" : "1030",
+        "end_year" : "1128",
+        "child id" : "hvd_88421",
+        "name" : "获鹿县",
+        "transcribed" : "Huolu Xian"
+      },
+      {
+        "begin_year" : "1023",
+        "end_year" : "1128",
+        "child id" : "hvd_44985",
+        "name" : "行唐县",
+        "transcribed" : "Xingtang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_88383",
+        "name" : "镇州",
+        "transcribed" : "Zhen Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "真定府（1023-1128）
+约北宋天圣前后改镇州置。⑴治真定县（今河北正定县驻地正定镇）。辖真定、藁城、栾城、元氏、井陉、获鹿、平山、行唐、灵寿等县。⑵庆历八年（1048年）为真定府路安抚使治所。⑶金太宗天会四年（1126年）属金。⑷金天会七年（1129年）析井陉县置威州，⑸辖境缩小。
+
+⑴按：镇州何时改为真定府，尚未见史料有明确记载。
+镇州在五代时已经被改为过真定府，故《旧五代史》记作“镇州真定府”，后又改为镇州。
+因《宋史》为元代人所撰，已是后代记载，而且也没有明确的记载，故《宋史》中有关人物传中的“知真定”、“知镇州”之类的记载不予采用。
+检宋代人编的《续资治通鉴长编》（电子版《四库全书》），最早的“真定府”记载见于景德二年（1004年），但此后仍多为镇州，偶见真定府，一直至卷八十后。卷107天圣七年（1029）又见“真定府”记载，此后多见真定府，少见镇州。故暂作仁宗天圣元年（1023）改置。待详考。
+⑵《元丰九域志》卷二《河北路》，中华书局，第77页。
+⑶《宋史》卷86《地理二》，中华书局，第7册，第2126页。
+⑷《金史》卷3《太宗纪》：天会四年九月“辛未，宗望破宋种师闵军于井陉，取天威军，克真定，杀其守李邈。”（中华书局，第1册，第55页）
+⑸《金史》卷25《地理中》，中华书局，第2册，第603页。",
+  "source uri" : ""
+}

@@ -1,0 +1,145 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87778",
+  "sys_id" : "hvd_87778",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "大名府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "大名府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Daming Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1373",
+    "begin rule" : "4",
+    "end" : "1401",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.30969",
+    "longitude" : "115.21836",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北大名县东北",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1373",
+        "end year" : "1401",
+        "parent id" : "hvd_113644",
+        "name" : "明",
+        "transcribed" : "Ming"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1368",
+        "end_year" : "1372",
+        "child id" : "hvd_44798",
+        "name" : "元城县",
+        "transcribed" : "Yuancheng Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1401",
+        "child id" : "hvd_44798",
+        "name" : "元城县",
+        "transcribed" : "Yuancheng Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1401",
+        "child id" : "hvd_82246",
+        "name" : "内黄县",
+        "transcribed" : "Neihuang Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1372",
+        "child id" : "hvd_44806",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1376",
+        "child id" : "hvd_44806",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1382",
+        "end_year" : "1401",
+        "child id" : "hvd_44807",
+        "name" : "大名县",
+        "transcribed" : "Daming Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1401",
+        "child id" : "hvd_44811",
+        "name" : "清丰县",
+        "transcribed" : "Qingfeng Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1401",
+        "child id" : "hvd_82322",
+        "name" : "滑县",
+        "transcribed" : "Hua Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87777",
+        "name" : "大名府",
+        "transcribed" : "Daming Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "大名府（1373-1401年）
+明洪武六年九月丙辰（1373年10月4日）析清河县往属广平府，⑴辖境变化。洪武七年三月丁丑（1374年4月26日）降滑州为滑县，与其原领之内黄县与开州属之清丰县一并直属府。⑵十年五月戊寅（1377年6月6日）裁大名、东明二县，其地分入魏、长垣二县。⑶十五年二月庚午（1382年3月5日）复置大名县。⑷建文四年（1402年）迁旧治西艾家口新城。⑸
+
+⑴《明太祖实录》卷85：“丙辰，以大名府清河县隶广平府。”（《明实录》，第3册，1514页）
+⑵《明太祖实录》卷88：“丁丑，以滑州内黄县、开州清丰县俱隶大名府，寻改滑州为滑县。”（《明实录》，第3册，1559页）
+⑶《明太祖实录》卷112：“大名府开州析东明县二乡入长垣县，并大名县入魏县。”（《明实录》，第3册，1559页）
+⑷《明史》卷40《地理一》：“大名……洪武十年五月省入魏县。十五年二月复置。”（北京，中华书局，第4册，第898页）
+⑸正德《大名府志》卷1《沿革》：洪武“三十四年秋，城废。徙治艾家口，是为新城。”又《城池》：“大名府，土方城，周九里，高三丈，池深阔视之。洪武三十四年九月，都指挥吴成营筑，有体仁、乐义、崇礼、端智四门。”又卷5《署舍》：“大名府署在城东南。先在旧城，为元总管府。国初因之。洪武三年知府柳思贤重建。三十四年，水。明年，徙今治。”又《学校》：“大名府儒学……国朝洪武初葺之。三十四年，水，复废。明年，随府治徙此。”又《大名府重修庙学记》：“国朝洪武中，因其故址而创建之，其制亦简且累。永乐改元之初，沦于河水，人弗适于有居，乃徙于今府治之东。”
+按：据上引，当是明建文三年（1401年，即洪武三十四年）秋卫河大水，冲毁府城。此后即在旧城东八里艾家口建新城，至1402年新城、新府舍、新儒学均建成，迁治于新城。
+一说洪武三十一年（1398年）迁治。
+《明史》卷40《地理一》：“元城，倚。故城在东，洪武三十一年圮于卫河，徙此。”（北京，中华书局，第4册，第898页）",
+  "source uri" : ""
+}

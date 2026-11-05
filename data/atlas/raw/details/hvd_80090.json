@@ -1,0 +1,83 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80090",
+  "sys_id" : "hvd_80090",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "東川府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "东川府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dongchuan Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1393",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.42056",
+    "longitude" : "103.29464",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南会泽县治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1727",
+        "end_year" : "1727",
+        "child id" : "hvd_45451",
+        "name" : "会泽县",
+        "transcribed" : "Huize Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "东川府（1393——1912年）治所（陈庆江编写）
+
+明初置东川府，属云南布政司，洪武二十一年（1388年）废罢，二十六年（1393年）复置，属四川布政司（1）。治所即今云南会泽县治（2）。清雍正四年（1726年）复属云南（3）。雍正五年（1727年）置会泽县属之，六年（1728年）移县为附郭，嘉庆十九年（1814年）置巧家厅属之（4）。1913年废罢（5）。
+
+
+    （1）《明史》卷43《地理四》东川军民府：原属云南布政司，洪武十七年（1384年）“改属四川布政司。二十一年（1388年）六月废。二十六年（1393年）五月复置。” （中华书局1974年4月第一版，1987年11月湖北第三次印刷，第四册，第1040页）。
+   （2）《明史》卷43《地理四》东川军民府：“西南有马鞍山，府旧治在焉。寻移治万额山之南。”（中华书局1974年4月第一版，1987年11月湖北第三次印刷，第四册，第1040页）。《读史方舆纪要》卷73《四川八》东川军民府：“万额山，府治北二里。”（上海书店出版社，1998年第一版，第493页）。《嘉庆重修一统志》卷489“东川府山川”：万额山“在县西北三里。” （《四部丛刊续编?史部》，上海涵芬楼影印清史馆藏进呈写本，第43册）。所说县指会泽县，其雍正五年（1727）置，第二年移为东川府附郭县。据此，明移治后的东川府治即清代的东川府和会泽县治，而会泽县治相沿发展至今。移治时间史无明载，当为复置府之时。因治所城池前后有变化，故《读史方舆纪要》和《嘉庆重修一统志》所载治所和山之间的里距、方位有异。近编《会泽县志》卷16第一章《县城》第一节《城池》亦谓：“明洪武十四年（1381）开置东川土府，设府治于马鞍山麓……寻移至万额山南，即今县城所在地。”（云南人民出版社，1993年7月第一版，第333页）。
+    （3）《清史稿》卷74《地理二十一》东川府：“雍正四年（1726年）改隶云南。”（中华书局，1976年7月第一版，第九册，第2238页）。
+    （4）《清史稿》卷74《地理二十一》：东川府领会泽县和巧家厅，“（雍正）五年（1727年）置会泽县”，“六年（1728年）移县附郭”，巧家厅“嘉庆十九年（1814年）析会泽县地置。”（ 中华书局，1976年7月第一版，第九册，第2238、2239页）。
+    （5）（暂缺）。",
+  "source uri" : ""
+}

@@ -1,0 +1,184 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32454",
+  "sys_id" : "hvd_32454",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "徽州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "徽州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Huizhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1367",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "29.86577",
+    "longitude" : "118.43394",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今安徽歙县（徽城镇）治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1367",
+        "end year" : "1367",
+        "parent id" : "hvd_30040",
+        "name" : "江南行省",
+        "transcribed" : "Jiangnan Xings"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1377",
+        "parent id" : "hvd_30029",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1378",
+        "end year" : "1402",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1403",
+        "end year" : "1424",
+        "parent id" : "hvd_30031",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1425",
+        "end year" : "1440",
+        "parent id" : "hvd_30032",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1441",
+        "end year" : "1644",
+        "parent id" : "hvd_30033",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1759",
+        "parent id" : "hvd_30304",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      },
+      {
+        "begin year" : "1760",
+        "end year" : "1911",
+        "parent id" : "hvd_30305",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1367",
+        "end_year" : "1911",
+        "child id" : "hvd_41329",
+        "name" : "休宁县",
+        "transcribed" : "Xiuning Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_41334",
+        "name" : "婺源县",
+        "transcribed" : "Wuyuan Xian"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1367",
+        "child id" : "hvd_41333",
+        "name" : "婺源州",
+        "transcribed" : "Wuyuan Zhou"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1911",
+        "child id" : "hvd_41320",
+        "name" : "歙县",
+        "transcribed" : "She Xian"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1911",
+        "child id" : "hvd_41330",
+        "name" : "祁门县",
+        "transcribed" : "Qimen Xian"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1911",
+        "child id" : "hvd_41335",
+        "name" : "绩溪县",
+        "transcribed" : "Jixi Xian"
+      },
+      {
+        "begin_year" : "1367",
+        "end_year" : "1911",
+        "child id" : "hvd_41324",
+        "name" : "黟县",
+        "transcribed" : "Yi Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32453",
+        "name" : "兴安府",
+        "transcribed" : "Xing'an Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>徽州府（1367—1911年）治所和界线（邹逸麟编写）<br><br>朱元璋吴元年（1367年）改兴安府为徽州府。①治歙县。领县五、州一：歙、休宁、婺源、祁门、黟、绩溪、婺源州。洪武二年正月降婺源州为县。②清因之。③1912年裁府留县，属安徽省。④<br><br><br>①《明史》卷40《地理志一》：“徽州府，元徽州路，属江浙行省。太祖丁酉年七月曰兴安府。吴元年曰徽州府。”（第4册，928页）丁酉年为至正十七年（1357年）。吴元年为至正二十七年（1367年）<br>②《明史》卷40《地理志一》：徽州府“领县六：……歙，倚。……休宁……婺源，…府西南。元婺源州。洪武二年正月降为县。……祁门……黟……绩溪。”（第4册，929页）<br>③《清嘉庆一统志》第37册，卷112《徽州府一建置沿革》：“吴元年，改徽州府。直隶南京。七朝初，属江南布政使司。康熙六年，分属安徽省。领县六：歙，附郭。……休宁……婺源……祁门……黟……绩溪。”<br>④内政部编《中华民国行政区划简表》，23页。商务印书馆，1947年。<br><br><br>徽州府（1367—1911年）界线：<br><br>北界：自东向西，绩溪县北境以今丛山关、汪家店一线为界。①歙县北境以黄柏山为界，黄山属歙县境。②体宁县北界休宁河上游一块土地应属休宁，清时休宁县北与太平、歙县、黟县三县接界。③黟县北界自黟县中部三府尖西经五溪山、宏潭南、厢口南一线。④祁门县北界止于大洪岭一线。⑤祁门县西境以潘村、良禾口、良禾仓、倒湖与江西分界，古今同。⑥婺源县西、南境以石耳山、[山历]崌山、率山（今鄣公山）为界，古今同。⑦歙县、休宁、婺源三县东界，均以山脉为界，古今同。⑧，<br><br><br>①绩溪县北界：《清嘉庆一统志》39册，卷115《宁国府一山川》：“笼丛山，在宁国县西南一百三十里。其南属绩溪县界。峻壁崇关，宣歙扼塞处也。”《清嘉庆一统志》39册，卷116《宁国府二关隘》：“丛山关，在宁国县西南一百三十里笼丛山。与徽州府绩溪县分界。”嘉庆《绩溪县志》卷1《舆地志疆域》：“北至丛山关三十里界宁国府宁国县。”今《安徽省地图册》（福建地图出社，1984年）绩溪县东北有龙丛、丛山关，为当时绩溪、宁国两县分界处。又据光绪《江南安徽全图》绩溪县北界汪家店与宁国县分界。今《安徽省地图册》（中国地图出版社，2002年）绩溪县东北有汪家店（家朋镇西北），则此处县界清代与今不同。又据光绪《江南安徽全图》，今绩溪县东北金沙镇属宁国县境。则此处界线也与清代不同。是清代绩溪县北界应自龙丛、龙丛山东北经汪家店一线。其余界线与今同。<br>②歙县北界：《清嘉庆一统志》37册，卷112《徽州府一山川》：“黄蘖（音bo）山，在歙县北九十里，……接绩溪县界。”今图有黄柏山，在歙县北接绩溪县界，当是。（《安徽省地图册》中国地图出版社，2002年）“黄山，在歙县西北，与宁国府太平县接界。”是黄山在清时属歙县境。今参阅《江南安徽全图》绘歙县北界。<br>③休宁县北界：据《江南安徽全国》休宁县北与太平、歙县、黟县三县接界。今图仅与歙、黟二县接界。今休宁河上游一块在黟县境内的土地，清时应属休宁县，然则休宁与三县接界。<br>④黟县北界：《清嘉庆一统志》37册，卷112《徽州府一山川》：“五溪山，在黟县北六十里。”“牛泉山，《寰宇记》：在黟县北五十七里。……《旧志》高九百余仞，东接宁国府太平县界。”今《安徽省地图册》（福建地图出版社，1984年）黟县北境有“五溪山”地名。《清嘉庆一统志》39册，卷116《宁国府二古迹》：“宏潭巡司，在太平县西南一百二十里。明洪武间置。嘉靖中，以其僻隘，移于郭村岩前。当徽池二府之冲。”宏潭，今在黟县北二十公里处，清时属太平县。道光续修《黟县志》卷2《地理疆域》：“西北至宁国府太平县厢口界六十里。”今黟县西北二十公里处有厢口，见《安徽省地图册》，中国地图出版社，2002年版。清时为黟县与太平县分界处。当时黟县与太平县分界，应在今黟县中部从三府尖西经五溪山、宏潭南、厢口南一线。<br>⑤祁门县北界：同治《祁门县志》卷3疆域：“七都图二：……长培，县北三十里，由此二十里至大洪岭汛地，距县治五十里，与石埭西接界。”同治《祁门县志》卷4舆地志：“大共山，……《淳熙新安志》：高六十仞，与太平分界。《府志》：山联石埭，是为北镇。”今《安徽省地图册》（福建地图出版社，1984年）今祁门县北有大洪岭林场。此当为清时祁门县与石埭县分界处。<br>⑥祁门县西界：同治《祁门县志》卷3疆域：“二十一都，……潘村，县西一百里。由坑口西里许抵界牌石浮梁界，由潘村下五里抵浮梁界，距治一百五里。以上见道光志。”今《安徽省地图册》（福建地图出版社，1984年）今祁门县西近江西界处有磻村，当是。同治《祁门县志》卷3疆域：“二十二都图，……良禾口，县西一百十五里。与浮梁接界。长滩，县西一百三十里。由此斜至良禾",
+  "source uri" : ""
+}

@@ -1,6 +1,12 @@
 # 数据契约
 
-当前可执行定义位于 `apps/api/jiuzhou_api/domain.py`。Pydantic 校验输入，JSON 字段使用 camelCase；Python 字段使用 snake_case。这里是应用数据契约，尚无数据库表、迁移或历史对象查询接口。
+长期知识模型草稿位于 `apps/api/jiuzhou_api/domain.py`。当前地图使用 `apps/api/jiuzhou_api/atlas.py` 中的独立地点记录，先跑通获取与查询；不依赖草稿中的审核、主张或权限字段。JSON 字段使用 camelCase，Python 字段使用 snake_case，尚无数据库表或迁移。
+
+## 当前地图记录
+
+`data/atlas/places.json` 保存 dataset 和 places。每条地点记录包含 CHGIS 原始 id、name、romanizedName、kind、level、startYear/endYear、longitude/latitude、sourceUrl，以及可选 parentName/note。年份为无零年的带符号整数，筛选条件是 `startYear <= year <= endYear`。
+
+dataset 保存来源、归属、实际记录数量、年份范围、采集年份 queryYears 和覆盖说明 coverage。原始响应单独存入 `data/atlas/raw/`，可以重跑导入。地图不会把同名同坐标的不同历史记录自动合并，也不会补造缺失的年代或坐标。
 
 ## 核心关系
 
@@ -53,8 +59,9 @@ Tour → 分步关联实体与主张
 | 方法与路径 | 返回内容 |
 | --- | --- |
 | GET /api/health | API 存活状态，不检查数据库 |
-| GET /api/v1/overview | 项目阶段、未发布版本标记、历史条目零计数、来源登记数和六模块目录 |
-| GET /api/v1/sources | 从 data/sources.json 校验后读取的来源登记列表，初始为空 |
+| GET /api/v1/overview | 当前数据集 ID、实际地点与来源数、模块状态 |
+| GET /api/v1/atlas | 地图数据集信息与全部已导入的地点记录，供前端按年份/名称筛选 |
+| GET /api/v1/sources | 从 data/sources.json 读取的来源登记列表 |
 | GET /docs | FastAPI 交互式接口文档 |
 
-未实现历史对象 CRUD、正式发布、检索、导览或数据库读写。Pydantic 历史模型当前保存在代码中，未被这些元数据接口完整暴露至 OpenAPI；下一步根据真实样例确定写入契约与数据库迁移。
+未实现历史对象写入接口、事件人物检索、导览或数据库读写。长期知识模型仍为草稿；实际地图记录已由 atlas 接口暴露至 OpenAPI。

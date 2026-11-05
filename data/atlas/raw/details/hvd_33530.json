@@ -1,0 +1,163 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33530",
+  "sys_id" : "hvd_33530",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "滁州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "滁州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chu Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "758",
+    "begin rule" : "4",
+    "end" : "1277",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.31699",
+    "longitude" : "118.30416",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽滁州市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "976",
+        "end year" : "996",
+        "parent id" : "hvd_30314",
+        "name" : "淮南东路",
+        "transcribed" : "Huainandong Lu"
+      },
+      {
+        "begin year" : "997",
+        "end year" : "1071",
+        "parent id" : "hvd_30316",
+        "name" : "淮南路",
+        "transcribed" : "Huainan Lu"
+      },
+      {
+        "begin year" : "1072",
+        "end year" : "1077",
+        "parent id" : "hvd_30317",
+        "name" : "淮南东路",
+        "transcribed" : "Huainandong Lu"
+      },
+      {
+        "begin year" : "1078",
+        "end year" : "1126",
+        "parent id" : "hvd_30319",
+        "name" : "淮南路",
+        "transcribed" : "Huainan Lu"
+      },
+      {
+        "begin year" : "1127",
+        "end year" : "1275",
+        "parent id" : "hvd_30324",
+        "name" : "淮南东路",
+        "transcribed" : "Huainandong Lu"
+      },
+      {
+        "begin year" : "1276",
+        "end year" : "1277",
+        "parent id" : "hvd_30027",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "758",
+        "end_year" : "1277",
+        "child id" : "hvd_43394",
+        "name" : "全椒县",
+        "transcribed" : "Quanjiao Xian"
+      },
+      {
+        "begin_year" : "938",
+        "end_year" : "1134",
+        "child id" : "hvd_43165",
+        "name" : "来安县",
+        "transcribed" : "Lai'an Xian"
+      },
+      {
+        "begin_year" : "1148",
+        "end_year" : "1172",
+        "child id" : "hvd_43166",
+        "name" : "来安县",
+        "transcribed" : "Lai'an Xian"
+      },
+      {
+        "begin_year" : "1175",
+        "end_year" : "1277",
+        "child id" : "hvd_43167",
+        "name" : "来安县",
+        "transcribed" : "Lai'an Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "937",
+        "child id" : "hvd_43164",
+        "name" : "永阳县",
+        "transcribed" : "Yongyang Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1277",
+        "child id" : "hvd_43162",
+        "name" : "清流县",
+        "transcribed" : "Qingliu Xian"
+      },
+      {
+        "begin_year" : "1263",
+        "end_year" : "1277",
+        "child id" : "hvd_43411",
+        "name" : "滁州",
+        "transcribed" : "Chu Zhou"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33529",
+        "name" : "永阳郡",
+        "transcribed" : "Yongyang Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

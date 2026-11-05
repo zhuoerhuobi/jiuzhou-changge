@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35300",
+  "sys_id" : "hvd_35300",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "賓州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "宾州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bin Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1020",
+    "begin rule" : "4",
+    "end" : "1278",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.24382",
+    "longitude" : "108.82837",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西宾阳县北新宾镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "宾州（1020-1278年）编写者：张修桂
+
+宋天禧四年（1020年）改思刚羁縻州为迁江县来属，境域扩大1。领岭方、上林、迁江等县。州治岭方县，治所即今广西宾阳县北新宾镇。辖境相当今广西宾阳县中北部和上林县、合山市境域以及忻城县西南部、来宾县西部、武鸣县东北部地区2。元至元十六年（1279年）改下路总管府3。
+————————————————————
+1，《宋史》卷90?地理六?宾州：“开宝五年废州、琅邪保城二县，以岭方隶邕州，六年，以岭方复置州。”领县三：“岭方；迁江，本邕州羁縻州，天禧四年置；上林，开宝五年自邕州来属，废澄州，止戈、贺水、无虞入焉。”（中华书局，1977年，7册，2243、2254页）。
+《太平寰宇记》卷166?岭南道7?邕州?羁縻州：右江道管思刚州。（金陵书局，光绪八年刊本，30册）。
+2，据所领县故址及其后政区变迁和《一统志》广西各县沿革，并参考光绪《广西舆地图》，辖境相当今广西宾阳县中北部和上林县、合山市境域以及忻城县西南部、来宾县西部、武鸣县东北部地区。
+3，《元史》卷63?地理6?宾州：“元至元十三年，置安抚司。十六年改下路总管府。”领县三：“岭方，倚郭；上林；迁江。”（中华书局，1976年，5册，1535页）。",
+  "source uri" : ""
+}

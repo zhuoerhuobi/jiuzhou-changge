@@ -1,0 +1,86 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87668",
+  "sys_id" : "hvd_87668",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣信軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广信军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guangxin Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "1004",
+    "begin rule" : "4",
+    "end" : "1128",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.04816",
+    "longitude" : "115.53631",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北徐水县驻地安肃镇西遂城乡",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1069",
+        "end_year" : "1128",
+        "child id" : "hvd_44751",
+        "name" : "遂城县",
+        "transcribed" : "Suicheng Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_87667",
+        "name" : "威虏军",
+        "transcribed" : "Weilu Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "广信军（1004-1128）
+北宋景德元年（1004年）以威虏军改名。⑴治遂城县（今河北徐水县驻地安肃镇西遂城乡）。⑵金天会七年（1129年）升为遂州。⑶
+
+⑴《元丰九域志》卷2《河北路》，中华书局，第88页。
+《宋史》卷86《地理二》，中华书局，第7册，第2130页。
+⑵嘉庆《清一统志》卷12《保定府一》：“遂城故城在安肃县西二十五里。战国时燕之武遂也。……旧《志》：废县，今为遂城社。”（第6册，第2页）
+河北省地方志编纂委员会《河北省志?建置志》；河北人民出版社1993年，第133页。
+⑶《金史》卷25《地理中》，中华书局，第2册，第578页。",
+  "source uri" : ""
+}

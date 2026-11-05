@@ -1,0 +1,207 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112484",
+  "sys_id" : "hvd_112484",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "東郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "东郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dong Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-242",
+    "begin rule" : "3",
+    "end" : "-196",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.70515",
+    "longitude" : "115.01371",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河南濮阳县西南",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-242",
+        "end year" : "-207",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-206",
+        "end year" : "-196",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-221",
+        "end_year" : "-196",
+        "child id" : "hvd_45303",
+        "name" : "东阿县",
+        "transcribed" : "Dong'a Xian"
+      },
+      {
+        "begin_year" : "-195",
+        "end_year" : "13",
+        "child id" : "hvd_45303",
+        "name" : "东阿县",
+        "transcribed" : "Dong'a Xian"
+      },
+      {
+        "begin_year" : "-196",
+        "end_year" : "-196",
+        "child id" : "hvd_45324",
+        "name" : "博平县",
+        "transcribed" : "Boping Xian"
+      },
+      {
+        "begin_year" : "-195",
+        "end_year" : "13",
+        "child id" : "hvd_45324",
+        "name" : "博平县",
+        "transcribed" : "Boping Xian"
+      },
+      {
+        "begin_year" : "-196",
+        "end_year" : "-196",
+        "child id" : "hvd_45255",
+        "name" : "张县",
+        "transcribed" : "Zhang Xian"
+      },
+      {
+        "begin_year" : "-196",
+        "end_year" : "-196",
+        "child id" : "hvd_45315",
+        "name" : "清县",
+        "transcribed" : "Qing Xian"
+      },
+      {
+        "begin_year" : "-195",
+        "end_year" : "13",
+        "child id" : "hvd_45315",
+        "name" : "清县",
+        "transcribed" : "Qing Xian"
+      },
+      {
+        "begin_year" : "-242",
+        "end_year" : "-197",
+        "child id" : "hvd_82289",
+        "name" : "燕县",
+        "transcribed" : "Yan Xian"
+      },
+      {
+        "begin_year" : "-242",
+        "end_year" : "-197",
+        "child id" : "hvd_82320",
+        "name" : "白马县",
+        "transcribed" : "Baima Xian"
+      },
+      {
+        "begin_year" : "-196",
+        "end_year" : "-196",
+        "child id" : "hvd_45295",
+        "name" : "聊城县",
+        "transcribed" : "Liaocheng Xian"
+      },
+      {
+        "begin_year" : "-195",
+        "end_year" : "13",
+        "child id" : "hvd_45295",
+        "name" : "聊城县",
+        "transcribed" : "Liaocheng Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-196",
+        "child id" : "hvd_45330",
+        "name" : "茌平县",
+        "transcribed" : "Chiping Xian"
+      },
+      {
+        "begin_year" : "-195",
+        "end_year" : "13",
+        "child id" : "hvd_45330",
+        "name" : "茌平县",
+        "transcribed" : "Chiping Xian"
+      },
+      {
+        "begin_year" : "-242",
+        "end_year" : "-197",
+        "child id" : "hvd_82282",
+        "name" : "酸枣县",
+        "transcribed" : "Suanzao Xian"
+      },
+      {
+        "begin_year" : "-196",
+        "end_year" : "-196",
+        "child id" : "hvd_45339",
+        "name" : "阳平县",
+        "transcribed" : "Yangping Xian"
+      },
+      {
+        "begin_year" : "-195",
+        "end_year" : "13",
+        "child id" : "hvd_45339",
+        "name" : "阳平县",
+        "transcribed" : "Yangping Xian"
+      },
+      {
+        "begin_year" : "-242",
+        "end_year" : "-226",
+        "child id" : "hvd_44326",
+        "name" : "雍丘县",
+        "transcribed" : "Yongqiu Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "-197",
+        "child id" : "hvd_82302",
+        "name" : "顿丘县",
+        "transcribed" : "Dunqiu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

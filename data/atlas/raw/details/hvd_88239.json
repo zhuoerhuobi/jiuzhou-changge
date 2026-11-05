@@ -1,0 +1,164 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_88239",
+  "sys_id" : "hvd_88239",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "滄州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "沧州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Cang Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1369",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "38.30900",
+    "longitude" : "116.86197",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北沧州市驻地",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1369",
+        "end year" : "1374",
+        "parent id" : "hvd_87996",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin year" : "1369",
+        "end year" : "1728",
+        "parent id" : "hvd_88000",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin year" : "1369",
+        "end year" : "1729",
+        "parent id" : "hvd_88000",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin year" : "1375",
+        "end year" : "1730",
+        "parent id" : "hvd_88000",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin year" : "1729",
+        "end year" : "1730",
+        "parent id" : "hvd_88000",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin year" : "1730",
+        "end year" : "1730",
+        "parent id" : "hvd_88001",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "758",
+        "end_year" : "1368",
+        "child id" : "hvd_88244",
+        "name" : "南皮县",
+        "transcribed" : "Nanpi Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1730",
+        "child id" : "hvd_88244",
+        "name" : "南皮县",
+        "transcribed" : "Nanpi Xian"
+      },
+      {
+        "begin_year" : "1373",
+        "end_year" : "1730",
+        "child id" : "hvd_44934",
+        "name" : "庆云县",
+        "transcribed" : "Qingyun Xian"
+      },
+      {
+        "begin_year" : "1268",
+        "end_year" : "1368",
+        "child id" : "hvd_44933",
+        "name" : "无棣县",
+        "transcribed" : "Wu Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1372",
+        "child id" : "hvd_44933",
+        "name" : "无棣县",
+        "transcribed" : "Wu Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1730",
+        "child id" : "hvd_44930",
+        "name" : "盐山县",
+        "transcribed" : "Yanshan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_88238",
+        "name" : "沧州",
+        "transcribed" : "Cang Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "沧州（1369-1911）
+明洪武二年（1369年）由旧治徙治于长芦（今河北沧州市驻地），⑴废清池县。属河间府。洪武六年复设无棣县，永乐初改名庆云县。辖南皮、盐山、庆云3县。清康熙时因之。⑵雍正九年二月丙辰（1731年3月30日）属天津府，⑶不辖县。清末仍属天津府。⑷
+
+⑴《明史》卷40《地理一》河间府沧州：“旧治在东南。洪武二年五月徙于长芦，即今治也。”（北京，中华书局，第4册，892页）
+李贤等撰《大明一统志》卷2《河间府》：“清池废县在沧州东故城内。本汉浮阳县，隋改曰清池，徙沧州治此。今省。”（三秦出版社，1990年影印本，42页）
+河北省地方志编纂委员会编《河北省志》第2卷《建置志》沧州：“元故州，明沿置。州治原在今沧州市东南旧州镇，洪武二年（1369年）五月徙治于长芦，即今沧州市。”（河北人民出版社，1993年，163页）
+⑵康熙《清会典》卷十八《州县一》。
+⑶《世宗实录》卷103雍正九年二月丙辰：“吏部议复：署直隶总督唐执玉疏言，天津直隶州系水陆通衢，五方杂处，事务繁多，办理不易，请升州为府，设知府一员、粮捕通判一员、经历一员、教授一员、训导一员。附郭置天津县，设知县一员、县丞一员、典史一员。改州学正为教谕。此新设一县同该州原辖之青县、静海，及沧州、南皮、盐山、庆云一州三县，统归新升之府管辖。其旧设之河间府海防同知应就近改属天津，天津旧设之州同、吏目，应请裁汰。……均应如所请。从之。寻定天津新升府曰天津。”（中华书局，《清实录》，第8册，第368页）
+⑷《职官录》（清宣统三年冬季）直隶省（台湾文海出版社有限公司《近代中国史料丛刊》影印本，第654页）",
+  "source uri" : ""
+}

@@ -1,0 +1,114 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115029",
+  "sys_id" : "hvd_115029",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "巴州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "巴州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ba Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "607",
+    "begin rule" : "3",
+    "end" : "1643",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "29.37126",
+    "longitude" : "113.09766",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "847",
+        "end_year" : "1071",
+        "child id" : "hvd_44631",
+        "name" : "其章县",
+        "transcribed" : "Qizhang Xian"
+      },
+      {
+        "begin_year" : "607",
+        "end_year" : "757",
+        "child id" : "hvd_44638",
+        "name" : "盘道县",
+        "transcribed" : "Pandao Xian"
+      },
+      {
+        "begin_year" : "823",
+        "end_year" : "965",
+        "child id" : "hvd_44639",
+        "name" : "盘道县",
+        "transcribed" : "Pandao Xian"
+      },
+      {
+        "begin_year" : "1072",
+        "end_year" : "1282",
+        "child id" : "hvd_44612",
+        "name" : "通江县",
+        "transcribed" : "Tongjiang Xian"
+      },
+      {
+        "begin_year" : "1388",
+        "end_year" : "1643",
+        "child id" : "hvd_44614",
+        "name" : "通江县",
+        "transcribed" : "Tongjiang Xian"
+      },
+      {
+        "begin_year" : "1072",
+        "end_year" : "1282",
+        "child id" : "hvd_44624",
+        "name" : "难江县",
+        "transcribed" : "Nanjiang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_113572",
+        "name" : "巴州",
+        "transcribed" : "Ba Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

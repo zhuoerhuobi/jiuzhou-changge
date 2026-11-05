@@ -1,0 +1,79 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_42407",
+  "sys_id" : "hvd_42407",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "化州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "化州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Hua Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1381",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "21.65403",
+    "longitude" : "110.62531",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广东省化州县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1381",
+        "end year" : "1911",
+        "parent id" : "hvd_33004",
+        "name" : "高州府",
+        "transcribed" : "Gaozhou Fu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_42406",
+        "name" : "化县",
+        "transcribed" : "Hua Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>化州（1381-1911年）治所（张修桂编写）<br><br>明洪武十四年（1381年）五月，以化县升州，领吴川、石城二县，属高州府（1）。州治即今广东省化州县（2）。清因之（3）。1911年废州为县（4）。<br><br>————————————————————<br>（1），《明史》45?地理六?广东?高州府?化州：“元化州路，属海北海南道。洪武元年为府。七年十一月降为州，以州治石龙县省入。九年四月又降为县，来属。十四年五月复为州。领县二：吴川、石城。”（北京，中华书局，1974年，4册，1143页）。<br>（2），明清以来化州治所未见迁徙记载，据宣统元年《广东地舆全图》化州图，化州治所即今广东省化州县。（台湾，成文出版社《中国方志丛书》第108号）<br>（3），《嘉庆一统志》卷449?高州府?建置沿革?化州：明“洪武十四年复曰化州，属高州府。本朝因之。”（《四部丛刊续编》，商务印书馆，1934年，168册）。<br>（4），《中华民国行政区划简表》11?广东省：茂名县“旧高州府附郭首县，民国元年裁府留县。”化县，“旧化州，民元改县。”（内政部编，商务印书馆，1947年，77页）。</body></html>",
+  "source uri" : ""
+}

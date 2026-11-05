@@ -1,0 +1,73 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35296",
+  "sys_id" : "hvd_35296",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "安城郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "安城郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ancheng Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.18171",
+    "longitude" : "108.83964",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西宾阳县东南古城村",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "安城郡（742-757年）编写者：张修桂
+
+唐天宝元年（742年），以宾州更名1。领岭方，琅邪，安城等县。州治岭方县，治所即今广西宾阳县东南古城村。辖境相当今广西宾阳县中北部境域2。乾元元年（758年）复为宾州3。
+————————————————————
+1，《旧唐书》卷41?地理4?宾州：“隋郁林郡之岭方县。贞观五年，析南方州之岭方，思干，琅邪；南尹州之安城置宾州。十二年省思干县。天宝元年改为安城郡，至德二年九月改为岭方郡（本图不作处理），乾元元年复为宾州。领县三：岭方，汉县，属郁林郡，武德四年属南方州，贞观五年改为（属）宾州；琅邪，武德四年析岭方县置；保城，梁置安城县，至德二年改为保城也。”（中华书局，1975年，5册，1732页）。
+2，据所领县故址及其后政区变迁和《一统志》广西各县沿革，并参考光绪《广西舆地图》，辖境相当今广西宾阳县中北部境域。
+3，见注1。",
+  "source uri" : ""
+}

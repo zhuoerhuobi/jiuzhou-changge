@@ -1,0 +1,116 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_116021",
+  "sys_id" : "hvd_116021",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "興元府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "兴元府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Xingyuanfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "618",
+    "begin rule" : "3",
+    "end" : "1367",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.07649",
+    "longitude" : "107.03519",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "784",
+        "end_year" : "964",
+        "child id" : "hvd_71093",
+        "name" : "三泉县",
+        "transcribed" : "Sanquan Xian"
+      },
+      {
+        "begin_year" : "907",
+        "end_year" : "948",
+        "child id" : "hvd_71273",
+        "name" : "乾元县",
+        "transcribed" : "Qianyuan Xian"
+      },
+      {
+        "begin_year" : "784",
+        "end_year" : "1133",
+        "child id" : "hvd_70985",
+        "name" : "南郑县",
+        "transcribed" : "Nanzheng Xian"
+      },
+      {
+        "begin_year" : "1134",
+        "end_year" : "1218",
+        "child id" : "hvd_70986",
+        "name" : "南郑县",
+        "transcribed" : "Nanzheng Xian"
+      },
+      {
+        "begin_year" : "1219",
+        "end_year" : "1367",
+        "child id" : "hvd_70987",
+        "name" : "南郑县",
+        "transcribed" : "Nanzheng Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "1264",
+        "child id" : "hvd_71005",
+        "name" : "城固县",
+        "transcribed" : "Chenggu Xian"
+      },
+      {
+        "begin_year" : "997",
+        "end_year" : "1276",
+        "child id" : "hvd_71105",
+        "name" : "西县",
+        "transcribed" : "Xi Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

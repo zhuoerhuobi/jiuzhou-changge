@@ -1,0 +1,387 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33521",
+  "sys_id" : "hvd_33521",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鳳陽府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "凤阳府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fengyang Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1374",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.86535",
+    "longitude" : "117.53774",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽凤阳县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1374",
+        "end year" : "1377",
+        "parent id" : "hvd_30029",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1378",
+        "end year" : "1402",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1403",
+        "end year" : "1424",
+        "parent id" : "hvd_30031",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1425",
+        "end year" : "1440",
+        "parent id" : "hvd_30032",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1441",
+        "end year" : "1644",
+        "parent id" : "hvd_30033",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1759",
+        "parent id" : "hvd_30304",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      },
+      {
+        "begin year" : "1760",
+        "end year" : "1911",
+        "parent id" : "hvd_30305",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1374",
+        "end_year" : "1753",
+        "child id" : "hvd_43077",
+        "name" : "临淮县",
+        "transcribed" : "Linhuai Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1545",
+        "child id" : "hvd_43267",
+        "name" : "五河县",
+        "transcribed" : "Wuhe Xian"
+      },
+      {
+        "begin_year" : "1549",
+        "end_year" : "1723",
+        "child id" : "hvd_43268",
+        "name" : "五河县",
+        "transcribed" : "Wuhe Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1495",
+        "child id" : "hvd_43407",
+        "name" : "亳县",
+        "transcribed" : "Bo Xian"
+      },
+      {
+        "begin_year" : "1496",
+        "end_year" : "1723",
+        "child id" : "hvd_43408",
+        "name" : "亳州",
+        "transcribed" : "Bo Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1374",
+        "child id" : "hvd_83088",
+        "name" : "信阳州",
+        "transcribed" : "Xinyang Zhou"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1388",
+        "child id" : "hvd_43395",
+        "name" : "全椒县",
+        "transcribed" : "Quanjiao Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1381",
+        "child id" : "hvd_43152",
+        "name" : "六安州",
+        "transcribed" : "Liu'an Zhou"
+      },
+      {
+        "begin_year" : "1733",
+        "end_year" : "1864",
+        "child id" : "hvd_43396",
+        "name" : "凤台县",
+        "transcribed" : "Fengtai Xian"
+      },
+      {
+        "begin_year" : "1865",
+        "end_year" : "1911",
+        "child id" : "hvd_43397",
+        "name" : "凤台县",
+        "transcribed" : "Fengtai Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1911",
+        "child id" : "hvd_43399",
+        "name" : "凤阳县",
+        "transcribed" : "Fengyang Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1380",
+        "child id" : "hvd_43353",
+        "name" : "城父县",
+        "transcribed" : "Chengfu Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1723",
+        "child id" : "hvd_43266",
+        "name" : "天长县",
+        "transcribed" : "Tianchang Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1723",
+        "child id" : "hvd_43362",
+        "name" : "太和县",
+        "transcribed" : "Taihe Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1381",
+        "child id" : "hvd_43219",
+        "name" : "安丰县",
+        "transcribed" : "Anfeng Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1911",
+        "child id" : "hvd_43089",
+        "name" : "定远县",
+        "transcribed" : "Dingyuan Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1911",
+        "child id" : "hvd_43207",
+        "name" : "宿州",
+        "transcribed" : "Su Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1381",
+        "child id" : "hvd_42841",
+        "name" : "宿迁县",
+        "transcribed" : "Suqian Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1911",
+        "child id" : "hvd_43158",
+        "name" : "寿州",
+        "transcribed" : "Shou Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1581",
+        "child id" : "hvd_43387",
+        "name" : "怀远县",
+        "transcribed" : "Huaiyuan Xian"
+      },
+      {
+        "begin_year" : "1582",
+        "end_year" : "1911",
+        "child id" : "hvd_43388",
+        "name" : "怀远县",
+        "transcribed" : "Huaiyuan Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1388",
+        "child id" : "hvd_43168",
+        "name" : "来安县",
+        "transcribed" : "Lai'an Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1679",
+        "child id" : "hvd_43403",
+        "name" : "泗州",
+        "transcribed" : "Si Zhou"
+      },
+      {
+        "begin_year" : "1680",
+        "end_year" : "1723",
+        "child id" : "hvd_43405",
+        "name" : "泗州",
+        "transcribed" : "Si Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1388",
+        "child id" : "hvd_43411",
+        "name" : "滁州",
+        "transcribed" : "Chu Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1388",
+        "child id" : "hvd_43163",
+        "name" : "滁州",
+        "transcribed" : "Chu Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1911",
+        "child id" : "hvd_43270",
+        "name" : "灵壁县",
+        "transcribed" : "Lingbi Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1723",
+        "child id" : "hvd_43293",
+        "name" : "盱眙县",
+        "transcribed" : "Xuyi Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1381",
+        "child id" : "hvd_42867",
+        "name" : "睢宁县",
+        "transcribed" : "Suining Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1374",
+        "child id" : "hvd_83089",
+        "name" : "罗山县",
+        "transcribed" : "Luoshan Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1381",
+        "child id" : "hvd_43312",
+        "name" : "英山县",
+        "transcribed" : "Yingshan Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1723",
+        "child id" : "hvd_43372",
+        "name" : "蒙城县",
+        "transcribed" : "Mengcheng Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1776",
+        "child id" : "hvd_43239",
+        "name" : "虹县",
+        "transcribed" : "Hong Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1381",
+        "child id" : "hvd_42825",
+        "name" : "邳州",
+        "transcribed" : "Pi Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1723",
+        "child id" : "hvd_43216",
+        "name" : "霍邱县",
+        "transcribed" : "Huoqiu Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1723",
+        "child id" : "hvd_43333",
+        "name" : "颍上县",
+        "transcribed" : "Yingshang Xian"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1723",
+        "child id" : "hvd_43415",
+        "name" : "颍州",
+        "transcribed" : "Ying Zhou"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33520",
+        "name" : "中立府",
+        "transcribed" : "Zhongli Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>凤阳府（1374—1911年）治所<br><br>明洪武七年（1374年）改中立府为凤阳府。领州六、县十八：凤阳、临淮、怀远、定远、五河、虹、寿州、霍丘、蒙城、泗州、盱眙、天长、宿州、灵璧、颍州、颍上、太和、亳县、六安州、英山、霍山、滁州、全椒、来安（两县洪武十三年分滁州置）。洪武七年（1374年）析临淮县置凤阳县，始为凤阳府治所（今安徽凤阳县）。十五年（1382年）六安州改属庐州府，界线始变。①此后至清末辖境多有变化，而治所未变。<br><br>①《明史》卷40《地理志一》：“凤阳府，元濠州，属安丰路。太祖吴元年升为临濠府。洪武二年九月建中都，置留守司於此。六年九月曰中立府。七年八月曰凤阳府。……领州五、县十三。……凤阳，洪武七年八月析临淮县地置，为府治。十一年又割虹县地益之。临淮，元为钟离，为濠州治。洪武二年九月改曰中立。三年十一月改曰临淮，怀远、定远、五河、虹、寿州、霍丘、蒙城、泗州、盱眙、天长、宿州、灵璧、颍州、颍上、太和、亳州。”（第4册，913页）“庐州府……六安州，洪武四年二月属中都临濠府，以州治六安县省入。十五年改属。……领县二：英山、霍山。”（924页）“滁州，元属扬州路。洪武初，以州治清流县省入。七年属凤阳府。二十二年直隶京师。……领县二：全椒，州南，洪武初省，十三年复置。……来安，州北。洪武初省，十三年复置。”（931页）是凤阳府在洪武七年至二十一年间，先领州六、县十六：凤阳、临淮、怀远、定远、五河、虹、寿州、霍丘、蒙城、泗州、盱眙、天长、颍州、颍上、太和、宿州、灵璧、六安州、英山、霍山、亳县（弘治九年升为州）、滁州。十三年（1380年）后领州六、县十七：凤阳、临淮、怀远、定远、五河、虹、寿州、霍丘、蒙城、泗州、盱眙、天长、颍州、颍上、太和、宿州、灵璧、六安州、英山、霍山、亳县（弘治九年升为州）、滁州、全椒、来安。至洪武十五年（1382年）六安州改属庐州府，界线始发生变化。</body></html>",
+  "source uri" : ""
+}

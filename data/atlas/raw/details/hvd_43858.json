@@ -1,0 +1,86 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_43858",
+  "sys_id" : "hvd_43858",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "橫州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "横州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Heng Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1380",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "22.69296",
+    "longitude" : "109.26704",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西横县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1380",
+        "end_year" : "1397",
+        "child id" : "hvd_43875",
+        "name" : "永淳县",
+        "transcribed" : "Yongchun Xian"
+      },
+      {
+        "begin_year" : "1398",
+        "end_year" : "1911",
+        "child id" : "hvd_43876",
+        "name" : "永淳县",
+        "transcribed" : "Yongchun Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_43857",
+        "name" : "横县",
+        "transcribed" : "Heng Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "横州（1380-1911年）<br><br>明洪武十三年（1380年），以南宁府属横县升为州（1）。治所即今广西横县（2）。1912年改为横县（3）。<br><br>注：<br>（1）《明史》卷45·地理6·南宁府：“元南宁路。洪武元年为府。领州七，县三。”横州：“洪武二年九月以州治宁普县省入，属浔州府。十年五月降为县，来属。十三年十一月复为州，仍置宁普县为州治，县寻废。领县一：永淳，州西，元属横州，洪武十年五月省入横县，十三年十一月复置，属州。”（中华书局，1974年，4册，1159页）。<br>（2）《元和郡县图志》卷38·岭南道5·横州治所宁普县：旧州治在郁江南岸，“至德移于旧州东七里郁江北岸。”（北京，中华书局，1983年，下册，951页）。即今广西横县治。其后未见迁徙记载。<br>（3）《嘉庆一统志》卷471·南宁府·建置沿革：横州，沿袭明朝。（《四部丛刊续编》，商务印书馆，1934年，176册）。<br>（4）《中华民国行政区划简表》12·广西省：横县，“旧横州，民国元年一月改县。”（内政部编，商务印书馆，1947年，85页）。",
+  "source uri" : ""
+}

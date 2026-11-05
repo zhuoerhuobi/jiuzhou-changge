@@ -1,0 +1,172 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112434",
+  "sys_id" : "hvd_112434",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "碭郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "砀郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-225",
+    "begin rule" : "3",
+    "end" : "-203",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.38505",
+    "longitude" : "115.60745",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河南商丘县南",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-225",
+        "end year" : "-207",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-206",
+        "end year" : "-203",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-221",
+        "end_year" : "-203",
+        "child id" : "hvd_44335",
+        "name" : "外黄县",
+        "transcribed" : "Waihuang Xian"
+      },
+      {
+        "begin_year" : "-225",
+        "end_year" : "-203",
+        "child id" : "hvd_44393",
+        "name" : "大梁县",
+        "transcribed" : "Daliang Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-203",
+        "child id" : "hvd_82083",
+        "name" : "宁陵县",
+        "transcribed" : "Ningling Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-203",
+        "child id" : "hvd_44337",
+        "name" : "小黄县",
+        "transcribed" : "Xiaohuang Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-203",
+        "child id" : "hvd_44377",
+        "name" : "济阳县",
+        "transcribed" : "Jiyang Xian"
+      },
+      {
+        "begin_year" : "-225",
+        "end_year" : "-203",
+        "child id" : "hvd_82328",
+        "name" : "甾县",
+        "transcribed" : "Zai Xian"
+      },
+      {
+        "begin_year" : "-225",
+        "end_year" : "-203",
+        "child id" : "hvd_82072",
+        "name" : "睢阳县",
+        "transcribed" : "Suiyang Xian"
+      },
+      {
+        "begin_year" : "-225",
+        "end_year" : "-203",
+        "child id" : "hvd_82142",
+        "name" : "芒县",
+        "transcribed" : "Mang Xian"
+      },
+      {
+        "begin_year" : "-225",
+        "end_year" : "-203",
+        "child id" : "hvd_82080",
+        "name" : "蒙县",
+        "transcribed" : "Meng Xian"
+      },
+      {
+        "begin_year" : "-225",
+        "end_year" : "-203",
+        "child id" : "hvd_82148",
+        "name" : "虞县",
+        "transcribed" : "Yu Xian"
+      },
+      {
+        "begin_year" : "-225",
+        "end_year" : "-203",
+        "child id" : "hvd_82154",
+        "name" : "襄邑县",
+        "transcribed" : "Xiangyi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "-203",
+        "child id" : "hvd_44324",
+        "name" : "陈留县",
+        "transcribed" : "Chenliu Xian"
+      },
+      {
+        "begin_year" : "-225",
+        "end_year" : "-203",
+        "child id" : "hvd_44326",
+        "name" : "雍丘县",
+        "transcribed" : "Yongqiu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

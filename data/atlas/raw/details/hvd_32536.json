@@ -1,0 +1,135 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32536",
+  "sys_id" : "hvd_32536",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "撫州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "抚州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fuzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1362",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "27.98478",
+    "longitude" : "116.35134",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江西临川市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1362",
+        "end year" : "1375",
+        "parent id" : "hvd_30142",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30143",
+        "name" : "江西布政使司",
+        "transcribed" : "Jiangxi Buzhen"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30144",
+        "name" : "江西省",
+        "transcribed" : "Jiangxi Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1512",
+        "end_year" : "1911",
+        "child id" : "hvd_41005",
+        "name" : "东乡县",
+        "transcribed" : "Dongxiang Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40998",
+        "name" : "临川县",
+        "transcribed" : "Linchuan Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_41004",
+        "name" : "乐安县",
+        "transcribed" : "Lean Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_41003",
+        "name" : "宜黄县",
+        "transcribed" : "Yihuang Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_40999",
+        "name" : "崇仁县",
+        "transcribed" : "Chongren Xian"
+      },
+      {
+        "begin_year" : "1362",
+        "end_year" : "1911",
+        "child id" : "hvd_41000",
+        "name" : "金溪县",
+        "transcribed" : "Jinxi Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32535",
+        "name" : "抚州路",
+        "transcribed" : "Fuzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>抚州府（1362-1911年）治所（钱林书编写）<br><br>元至正二十二年(1362年）改抚州路置，治临川县(今江西临川市)。领临川、崇仁、金溪、宜黄、乐安县。明正德七年(1512年)增领东乡县。（1）至清末治所和名称不变<br><br>注:<br>（1）《明史》卷43《地理志四·江西》抚州府：“元抚州路，属江西行省。太祖壬寅年（1362年）正月为临川府，寻曰抚州府。”治临川县(今江西临川市)。领临川、崇仁、金溪、宜黄、乐安、东乡县。并在东乡县下曰：“正德七年(1512年）八月以临川县之孝冈置，析金溪、进贤、余干、安仁四县地益之。”（北京，中华书局，1974年，4册，1061页）按：当正德七年前，抚州府未领有东乡县。《明实录》（一）《明太祖实录》卷10：壬寅年（元至正二十二年即公元1362年）乙卯月，“改抚州路为临川府，建昌路为肇庆府，未几皆复其旧。”（台湾，中央研究院历史语言研究所校印,125页)按：据《明太祖实录》，乙卯月改抚州路为临川府，又复为抚州路。则临川府存在时间不足一月，故图上不见。</body></html>",
+  "source uri" : ""
+}

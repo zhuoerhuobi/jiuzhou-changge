@@ -1,0 +1,73 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35276",
+  "sys_id" : "hvd_35276",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "定川郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "定川郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dingchuan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "22.63210",
+    "longitude" : "110.14588",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西玉林市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "定川郡（742-757年）编写者：张修桂
+
+唐天宝元年（742年），以牢州更名1。领南流、定川、宕川等县。州治南流县，治所即今广西玉林市。辖境相当今广西玉林市南部地区2。乾元元年（758年）复为牢州3。
+————————————————————
+1，《旧唐书》卷41?地理4?牢州：“汉牂柯郡地。武德二年置义州，五年改为智州，贞观十二年改为牢州，天宝元年改为定川郡，乾元元年复为牢州也，旧领县三：南流，武德四年析容州北流县置，属容州，贞观十一年改智州为牢州，以牢石为名。定川、宕川，贞观十一年分南流县置。”（中华书局，1975年，5册，1744页）。
+2，据所领县故址及其后政区变迁和《一统志》广西各县沿革，并参考光绪《广西舆地图》，辖境相当今广西玉林市南部地区。
+3，见注1。",
+  "source uri" : ""
+}

@@ -1,0 +1,536 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_122252",
+  "sys_id" : "hvd_122252",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "狄道州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "狄道州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Didao Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.37915",
+    "longitude" : "103.85794",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "甘肃临洮县县治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120323",
+        "name" : "兰州府",
+        "transcribed" : "Lanzhou Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150930",
+        "name" : "三十里铺",
+        "transcribed" : "Sanshilipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150944",
+        "name" : "三十里铺",
+        "transcribed" : "Sanshilipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150964",
+        "name" : "上包家",
+        "transcribed" : "Shangbaojia"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150965",
+        "name" : "上岔路",
+        "transcribed" : "Shangchalu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150961",
+        "name" : "上打磨",
+        "transcribed" : "Shangdamo"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150935",
+        "name" : "上王家",
+        "transcribed" : "Shangwangjia"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150911",
+        "name" : "下城",
+        "transcribed" : "Xiacheng"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150969",
+        "name" : "下家寨",
+        "transcribed" : "Xiajiazhai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150962",
+        "name" : "东湾",
+        "transcribed" : "Dongwan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150928",
+        "name" : "二十里铺",
+        "transcribed" : "Ershilipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150927",
+        "name" : "二十里铺",
+        "transcribed" : "Ershilipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150949",
+        "name" : "二十里铺",
+        "transcribed" : "Ershilipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150959",
+        "name" : "五胡滩",
+        "transcribed" : "Wuhutan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150936",
+        "name" : "何家川",
+        "transcribed" : "Hejiachuan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150929",
+        "name" : "八里铺",
+        "transcribed" : "Balipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150910",
+        "name" : "包舍口",
+        "transcribed" : "Baoshekou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150926",
+        "name" : "十里铺",
+        "transcribed" : "Shilipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150913",
+        "name" : "口子门",
+        "transcribed" : "Kouzimen"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150942",
+        "name" : "四十里铺",
+        "transcribed" : "Sishilipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150971",
+        "name" : "塌庄",
+        "transcribed" : "Tazhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150945",
+        "name" : "大寨子",
+        "transcribed" : "Dazhaizi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150943",
+        "name" : "大湾",
+        "transcribed" : "Dawan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150907",
+        "name" : "大草滩",
+        "transcribed" : "Dacaotan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150932",
+        "name" : "大营",
+        "transcribed" : "Daying"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150967",
+        "name" : "姚家湾",
+        "transcribed" : "Yaojiawan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150947",
+        "name" : "宋家坪",
+        "transcribed" : "Songjiaping"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150915",
+        "name" : "宗旦",
+        "transcribed" : "Zongdan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150917",
+        "name" : "店子街",
+        "transcribed" : "Dianzijie"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150923",
+        "name" : "张家寺",
+        "transcribed" : "Zhangjiasi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150933",
+        "name" : "张郭家",
+        "transcribed" : "Zhangguojia"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150952",
+        "name" : "当川铺",
+        "transcribed" : "Dangchuanpu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150966",
+        "name" : "斜路坡",
+        "transcribed" : "Xielupo"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150908",
+        "name" : "新寺",
+        "transcribed" : "Xinsi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150931",
+        "name" : "新添铺",
+        "transcribed" : "Xintianpu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150953",
+        "name" : "新路坡",
+        "transcribed" : "Xinlupo"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150956",
+        "name" : "新集儿",
+        "transcribed" : "Xinjier"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150958",
+        "name" : "景家坪",
+        "transcribed" : "Jingjiaping"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150937",
+        "name" : "杜家峡",
+        "transcribed" : "Dujiaxia"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150921",
+        "name" : "河口",
+        "transcribed" : "Hekou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150941",
+        "name" : "沿川子",
+        "transcribed" : "Yanchuanzi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150939",
+        "name" : "泉头",
+        "transcribed" : "Quantou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150925",
+        "name" : "潘家集",
+        "transcribed" : "Panjiaji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150916",
+        "name" : "田家河",
+        "transcribed" : "Tianjiahe"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150918",
+        "name" : "白塔",
+        "transcribed" : "Baita"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150960",
+        "name" : "白家庄",
+        "transcribed" : "Baijiazhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150946",
+        "name" : "白家湾",
+        "transcribed" : "Baijiawan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150919",
+        "name" : "窑店",
+        "transcribed" : "Yaodian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150934",
+        "name" : "红岩子",
+        "transcribed" : "Hongyanzi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150924",
+        "name" : "红道峪桥",
+        "transcribed" : "Hongdaoyuqiao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150957",
+        "name" : "线家滩",
+        "transcribed" : "Xianjiatan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150912",
+        "name" : "罗家磨",
+        "transcribed" : "Luojiamo"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150940",
+        "name" : "羊嘶川",
+        "transcribed" : "Yangsichuan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150968",
+        "name" : "苏家集",
+        "transcribed" : "Sujiaji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150938",
+        "name" : "请客驿",
+        "transcribed" : "Qingkeyi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150948",
+        "name" : "赵家嘴",
+        "transcribed" : "Zhaojiazui"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150922",
+        "name" : "赵家集",
+        "transcribed" : "Zhaojiaji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150951",
+        "name" : "辛家集",
+        "transcribed" : "Xinjiaji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150955",
+        "name" : "郭家坪",
+        "transcribed" : "Guojiaping"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150914",
+        "name" : "郭家河",
+        "transcribed" : "Guojiahe"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150970",
+        "name" : "马儿寨",
+        "transcribed" : "Maerzhai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150954",
+        "name" : "马家集",
+        "transcribed" : "Majiaji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150950",
+        "name" : "高家集",
+        "transcribed" : "Gaojiaji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150963",
+        "name" : "麻湾",
+        "transcribed" : "Mawan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150972",
+        "name" : "黄家堡",
+        "transcribed" : "Huangjiabao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150920",
+        "name" : "黄家窑",
+        "transcribed" : "Huangjiayao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_150909",
+        "name" : "黄香沟",
+        "transcribed" : "Huangxianggou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

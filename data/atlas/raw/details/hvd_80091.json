@@ -1,0 +1,75 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80091",
+  "sys_id" : "hvd_80091",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "東川郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "东川郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dongchuan Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "860",
+    "begin rule" : "3",
+    "end" : "1253",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.36498",
+    "longitude" : "103.25420",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南会泽县金钟镇乌龙村西南马鞍山下",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "东川郡（860——1252年）治所（陈庆江编写）
+
+南诏景庄帝世隆建极元年（860年）置（1），领阿竿路部、阿旁部、夔山部、暴蛮部、卢鹿蛮部等五部落（2）。治所在今云南会泽县金钟镇乌龙村西南马鞍山下（3）。1253年，忽必烈灭大理，郡废（4）。
+
+
+   （1）《大元混一方舆胜览》卷中《云南等处行中书省》东川路：“蒙氏为东川郡。”（郭声波整理，四川大学出版社2003年8月第一版，上册，第466页）。《寰宇通志》卷69“四川布政司”东川府：“南诏蒙世隆置东川郡。”（版本暂缺）。猛世隆为南诏景庄帝，公元860年即位，年号建极。其置东川郡的时间文献无明载，姑定为即位之年。
+   （2）《云南志》卷1《云南界内途程第一》记戎州（今四川宜宾）至拓东城路程，沿途所经部落中有阿竿路、阿旁、暴蛮、卢鹿蛮（木芹《云南志补注》，云南人民出版社1995年12月第一版，第12页），尤中《云南地方沿革史》认为此诸部皆为东川郡所领（云南人民出版社1990年8月第一版，第157页）。
+   （3）《嘉庆重修一统志》卷489“东川府古迹”东川故城：“在会泽县境。《明统志》：地名东川甸……蒙世隆置东川郡，后乌蛮閟畔部强盛，自号閟畔部。至元中置閟畔部军民官，后改东川府。府志：明洪武十四年（1381年），乌蛮路设姑归附，令世守其地，初府治在马鞍山后，寻移治万额山南。”（《四部丛刊续编?史部》，上海涵芬楼影印清史馆藏进呈写本，第43册）。《明史》卷43《地理四》东川军民府：“西南有马鞍山，府旧治在焉。”（中华书局1974年4月第一版，1987年11月湖北第三次印刷，第四册，第1040页）。今会泽县金钟镇乌龙村西南300米处仍有山名马鞍，山下有占地面积1.5平方公里的古城遗址，残存的城墙痕迹隐约可见，它即是《明史?地理志》、《嘉庆重修一统志》所说的府治旧址。南诏、大理之东川郡和元东川路、明初东川府相沿而置，文献未见治所变化之记载，马鞍山下的明初府治当即东川郡治。
+   （4）《元史》卷61《地理四》云南诸路行中书省：“元世祖征大理，凡收府八，善阐其一也，郡四，部三十有七。”（中华书局，1976年4月第一版，第五册，第1457页）。元世祖灭大理为1253年，所收四郡中，东川为其一。",
+  "source uri" : ""
+}

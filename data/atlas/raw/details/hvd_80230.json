@@ -1,0 +1,110 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80230",
+  "sys_id" : "hvd_80230",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "昆州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "昆州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Kun Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "618",
+    "begin rule" : "4",
+    "end" : "764",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.04073",
+    "longitude" : "102.62154",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省昆明市西山区治地马街",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "621",
+        "end_year" : "666",
+        "child id" : "hvd_43832",
+        "name" : "乐沙县",
+        "transcribed" : "Lesha Xian"
+      },
+      {
+        "begin_year" : "618",
+        "end_year" : "754",
+        "child id" : "hvd_45502",
+        "name" : "安宁县",
+        "transcribed" : "Anning Xian"
+      },
+      {
+        "begin_year" : "618",
+        "end_year" : "764",
+        "child id" : "hvd_45501",
+        "name" : "晋宁县",
+        "transcribed" : "Jinning Xian"
+      },
+      {
+        "begin_year" : "618",
+        "end_year" : "764",
+        "child id" : "hvd_45500",
+        "name" : "益宁县",
+        "transcribed" : "Yining Xian"
+      },
+      {
+        "begin_year" : "618",
+        "end_year" : "754",
+        "child id" : "hvd_45503",
+        "name" : "秦臧县",
+        "transcribed" : "Qinzang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "昆州（618——764年）治所（陈庆江编写）
+
+唐武德元年（618年）置，领益宁、晋宁、安宁、秦臧四县，治益宁（1）。武德四年（621年）置南宁州总管府，七年（624年）改都督府，州先后隶之。贞观六年（632年）罢南宁州都督府，以州隶戎州都督府（2）。永泰元年（765年）废（3）。
+
+
+    （1）《新唐书》卷43《地理七下》载：“昆州：本隋置，隋乱废。武德元年（618年）开南中，复置。……县四：益宁、晋宁、安宁、秦臧”。（版本）。《旧唐书》卷41《地理四》亦载：昆州：“武德初招慰置。领县四，与州同置”。（版本）。所列县名同于《新唐书》。
+新旧两唐志皆载昆州首县为益宁，则州治益宁。
+    （2）隋曾置南宁州总管府，然隋末废。《旧唐书》卷41《地理四》载：“武德四年（621年），置（南宁州）总管府。……七年（624年），改为都督。……贞观六年（632年），罢都督”。同书又载：贞观四年（630年），“于（戎）州置都督府”。（版本）。按此，昆州先后隶南宁州总管府、都督府，贞观六年（632年）罢南宁州都督后则属戎州都督府。
+    （3）唐在今云南设置之政区，后皆为南诏所并，但时间先后不一。开元年间，南诏政权建立，然初时只据有今滇西之地，以后辖境才逐步拓展。《南诏德化碑》说：南诏赞普钟十二年（唐广德元年，公元763年）冬，南诏王“次昆川，审形势。言山河可以作藩屏，川陆可以养人民。十四年（唐永泰元年，公元765年）春，命长男凤迦异于昆川置拓东城，居二诏，佐镇抚。于是威慑步头，恩收曲、靖，颁告所及，翕然俯从”。（见《云南史料丛刊》，1998年5月第一版，第二卷，第380～381页）。昆川即今滇池坝子，为唐昆州地域，拓东城为今昆明城的前身。南诏攻取唐所立政区之地后，原政区系统皆不存。昆州之废罢，当不晚于南诏于昆川筑拓东城的永泰元年（765年），甚至可能在南诏王“次昆川”的广德元年（763年）。",
+  "source uri" : ""
+}

@@ -1,0 +1,403 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112103",
+  "sys_id" : "hvd_112103",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "山西省",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "山西省",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Shanxi Sheng",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1644",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.87375",
+    "longitude" : "112.56483",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "山西省太原市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1644",
+        "end year" : "1911",
+        "parent id" : "hvd_113648",
+        "name" : "清",
+        "transcribed" : "Qing"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_94024",
+        "name" : "代州",
+        "transcribed" : "Dai Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_94015",
+        "name" : "保德州",
+        "transcribed" : "Baode Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1729",
+        "child id" : "hvd_94014",
+        "name" : "保德州",
+        "transcribed" : "Baode Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1730",
+        "child id" : "hvd_94054",
+        "name" : "吉州",
+        "transcribed" : "Ji Zhou"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1771",
+        "child id" : "hvd_94055",
+        "name" : "吉州",
+        "transcribed" : "Ji Zhou"
+      },
+      {
+        "begin_year" : "1768",
+        "end_year" : "1883",
+        "child id" : "hvd_94030",
+        "name" : "大同府",
+        "transcribed" : "Datong Fu"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_94021",
+        "name" : "太原府",
+        "transcribed" : "Taiyuan Fu"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1376",
+        "child id" : "hvd_94016",
+        "name" : "太原府",
+        "transcribed" : "Taiyuan Fu"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1594",
+        "child id" : "hvd_94017",
+        "name" : "太原府",
+        "transcribed" : "Taiyuan Fu"
+      },
+      {
+        "begin_year" : "1595",
+        "end_year" : "1723",
+        "child id" : "hvd_94018",
+        "name" : "太原府",
+        "transcribed" : "Taiyuan Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1724",
+        "child id" : "hvd_94026",
+        "name" : "太原府",
+        "transcribed" : "Taiyuan Fu"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1729",
+        "child id" : "hvd_94019",
+        "name" : "太原府",
+        "transcribed" : "Taiyuan Fu"
+      },
+      {
+        "begin_year" : "1730",
+        "end_year" : "1911",
+        "child id" : "hvd_94020",
+        "name" : "太原府",
+        "transcribed" : "Taiyuan Fu"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1911",
+        "child id" : "hvd_94025",
+        "name" : "宁武府",
+        "transcribed" : "Ningwu Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_94022",
+        "name" : "平定州",
+        "transcribed" : "Pingding Zhou"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1594",
+        "child id" : "hvd_94048",
+        "name" : "平阳府",
+        "transcribed" : "Pingyang Fu"
+      },
+      {
+        "begin_year" : "1595",
+        "end_year" : "1611",
+        "child id" : "hvd_94049",
+        "name" : "平阳府",
+        "transcribed" : "Pingyang Fu"
+      },
+      {
+        "begin_year" : "1612",
+        "end_year" : "1614",
+        "child id" : "hvd_94050",
+        "name" : "平阳府",
+        "transcribed" : "Pingyang Fu"
+      },
+      {
+        "begin_year" : "1615",
+        "end_year" : "1723",
+        "child id" : "hvd_94052",
+        "name" : "平阳府",
+        "transcribed" : "Pingyang Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1728",
+        "child id" : "hvd_94053",
+        "name" : "平阳府",
+        "transcribed" : "Pingyang Fu"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1730",
+        "child id" : "hvd_94047",
+        "name" : "平阳府",
+        "transcribed" : "Pingyang Fu"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1771",
+        "child id" : "hvd_94046",
+        "name" : "平阳府",
+        "transcribed" : "Pingyang Fu"
+      },
+      {
+        "begin_year" : "1772",
+        "end_year" : "1911",
+        "child id" : "hvd_94045",
+        "name" : "平阳府",
+        "transcribed" : "Pingyang Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_94023",
+        "name" : "忻州",
+        "transcribed" : "Xin Zhou"
+      },
+      {
+        "begin_year" : "1376",
+        "end_year" : "1594",
+        "child id" : "hvd_94028",
+        "name" : "汾州",
+        "transcribed" : "Fen Zhou"
+      },
+      {
+        "begin_year" : "1595",
+        "end_year" : "1611",
+        "child id" : "hvd_94040",
+        "name" : "汾州府",
+        "transcribed" : "Fenzhou Fu"
+      },
+      {
+        "begin_year" : "1595",
+        "end_year" : "1911",
+        "child id" : "hvd_94027",
+        "name" : "汾州府",
+        "transcribed" : "Fenzhou Fu"
+      },
+      {
+        "begin_year" : "1612",
+        "end_year" : "1614",
+        "child id" : "hvd_94051",
+        "name" : "汾州府",
+        "transcribed" : "Fenzhou Fu"
+      },
+      {
+        "begin_year" : "1615",
+        "end_year" : "1911",
+        "child id" : "hvd_94041",
+        "name" : "汾州府",
+        "transcribed" : "Fenzhou Fu"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1594",
+        "child id" : "hvd_94035",
+        "name" : "沁州",
+        "transcribed" : "Qin Zhou"
+      },
+      {
+        "begin_year" : "1374",
+        "end_year" : "1727",
+        "child id" : "hvd_94063",
+        "name" : "泽州",
+        "transcribed" : "Ze Zhou"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1911",
+        "child id" : "hvd_94062",
+        "name" : "泽州府",
+        "transcribed" : "Zezhou Fu"
+      },
+      {
+        "begin_year" : "1529",
+        "end_year" : "1911",
+        "child id" : "hvd_94066",
+        "name" : "潞安府",
+        "transcribed" : "Luan Fu"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1528",
+        "child id" : "hvd_94067",
+        "name" : "潞州",
+        "transcribed" : "Lu Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1728",
+        "child id" : "hvd_94056",
+        "name" : "绛州",
+        "transcribed" : "Jiang Zhou"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_94057",
+        "name" : "绛州",
+        "transcribed" : "Jiang Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1727",
+        "child id" : "hvd_94060",
+        "name" : "蒲州",
+        "transcribed" : "Pu Zhou"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1911",
+        "child id" : "hvd_94061",
+        "name" : "蒲州府",
+        "transcribed" : "Puzhou Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1728",
+        "child id" : "hvd_94058",
+        "name" : "解州",
+        "transcribed" : "Jie Zhou"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_94059",
+        "name" : "解州",
+        "transcribed" : "Jie Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_94031",
+        "name" : "辽州",
+        "transcribed" : "Liao Zhou"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1611",
+        "child id" : "hvd_94039",
+        "name" : "隰州",
+        "transcribed" : "Xi Zhou"
+      },
+      {
+        "begin_year" : "1612",
+        "end_year" : "1723",
+        "child id" : "hvd_94038",
+        "name" : "隰州",
+        "transcribed" : "Xi Zhou"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1730",
+        "child id" : "hvd_94037",
+        "name" : "隰州",
+        "transcribed" : "Xi Zhou"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1911",
+        "child id" : "hvd_94036",
+        "name" : "隰州",
+        "transcribed" : "Xi Zhou"
+      },
+      {
+        "begin_year" : "1370",
+        "end_year" : "1771",
+        "child id" : "hvd_94043",
+        "name" : "霍州",
+        "transcribed" : "Huo Zhou"
+      },
+      {
+        "begin_year" : "1772",
+        "end_year" : "1911",
+        "child id" : "hvd_94042",
+        "name" : "霍州",
+        "transcribed" : "Huo Zhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

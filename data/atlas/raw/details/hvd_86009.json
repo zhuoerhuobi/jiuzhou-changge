@@ -1,0 +1,86 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_86009",
+  "sys_id" : "hvd_86009",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "登州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "登州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dengzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1376",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.80452",
+    "longitude" : "120.74050",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "山东蓬莱县县治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1376",
+        "end year" : "1643",
+        "parent id" : "hvd_112058",
+        "name" : "山东布政使司",
+        "transcribed" : "Shandong Buzhengshisi"
+      },
+      {
+        "begin year" : "1644",
+        "end year" : "1911",
+        "parent id" : "hvd_112102",
+        "name" : "山东省",
+        "transcribed" : "Shandong Sheng"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_86031",
+        "name" : "登州",
+        "transcribed" : "Deng Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "登州府（1376---1911）           治今山东蓬莱县县治（释文待补）",
+  "source uri" : ""
+}

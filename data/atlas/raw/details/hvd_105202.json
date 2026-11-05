@@ -1,0 +1,94 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_105202",
+  "sys_id" : "hvd_105202",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "江陵县",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "江陵府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jiangling Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1073",
+    "begin rule" : "4",
+    "end" : "1087",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "30.35044",
+    "longitude" : "112.19077",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今湖北江陵县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1073",
+        "end_year" : "1087",
+        "child id" : "hvd_45777",
+        "name" : "当阳县",
+        "transcribed" : "Dangyang Xian"
+      },
+      {
+        "begin_year" : "1073",
+        "end_year" : "1087",
+        "child id" : "hvd_45768",
+        "name" : "长林县",
+        "transcribed" : "Changlin Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_105203",
+        "name" : "江陵府",
+        "transcribed" : "Jiangling Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "江陵府（1073年——1087年）
+
+北宋熙宁六年（1073年）荆门军长林、当阳两县来属，又复州玉沙县来属废入监利县置。属荆湖北路。（1）治江陵县，即今湖北省江陵县。（2）领有江陵、公安、潜江、监利、松滋、石首、枝江（熙宁六年废入松滋，元祐元年复）、建宁（熙宁六年废入石首，元祐元年复置，南渡后废）、长林、当阳县。（3）元祐三年（1088年）分长林、当阳县复置荆门军（4）
+
+注：
+（1）《宋史》卷88《地理志四•荆湖北路》荆门军“开宝五年，长林、当阳两县自江陵来隶。熙宁六年（1073年）废军，县复隶江陵府。”又卷88《地理志四•荆湖北路》江陵府监利县：“至道三年（997年），以玉沙县隶复州。熙宁六年（1073年），废复州，以玉沙县入监利县。”（北京，中华书局，1977年，7册，2198、2193页）宋王象之《舆地纪胜》卷76《荆湖北路•复州》玉沙安县：“熙宁六年（1073年）废为镇，属江陵之监利。”（北京，中华书局，1992年，3册，2058页）按：原玉沙县地改属江陵府之监利县。
+（2）《宋史》卷88《地理志四•荆湖北路》：江陵府治江陵县。（北京，中华书局，1977年，7册，2193页）据顾祖禹《读史方舆纪要》卷78《湖广四•荆州府》江陵县江陵城：今府治。秦时改郢置江陵县于此，为南郡治。汉亦为南郡治，后汉因之。……《城邑考》：郡城相传汉末关羽所筑，晋桓温增修之。明初因旧城改筑，嘉靖九年重修，周十八里有奇。（北京，中华书局，1955年，4册，3333页）据牛汉平《明代政区沿革综表•湖广省总表》，荆州府江陵县治，即今湖北省江陵县。（北京，中国地图出版社，1997年，133页）按：故江陵县治，当即今湖北省江陵县。
+（3）《宋史》卷88《地理志四•荆湖北路》江陵府领县八：江陵、公安、潜江、监利、松滋、石首、枝江（熙宁六年废入松滋，元祐元年复）、建宁（熙宁六年废入石首，元祐元年复置，南渡后废）县。（北京，中华书局，1977年，7册，2193页）现又当领长林、当阳二县。
+（4）《太平寰宇记》卷146《山南东道五》荆门军：“皇朝开宝五年，割荆州之长林县、襄州之故乐乡县合为一县，置于郭下。领县二：长林、当阳。”（北京，中华书局，2007年，6册，2845页）《宋史》卷88《地理志四•荆湖北路》荆门军：开宝五年置，熙宁六年废。“元祐三年（1088年）复为军。……县二：长林、当阳。”（北京，中华书局，1977年，7册，2198页）按：当作北宋元祐三年（1088年）分江陵府长林、当阳县复置荆门军。",
+  "source uri" : ""
+}

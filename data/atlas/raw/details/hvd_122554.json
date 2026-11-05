@@ -1,0 +1,263 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_122554",
+  "sys_id" : "hvd_122554",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "阿迷州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "阿迷州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ami Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.71490",
+    "longitude" : "103.23381",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南开远市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120374",
+        "name" : "临安府",
+        "transcribed" : "Jianshui Xian"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159658",
+        "name" : "中寨",
+        "transcribed" : "Zhongzhai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159700",
+        "name" : "乍黑甸",
+        "transcribed" : "Zhaheidian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159665",
+        "name" : "他期口",
+        "transcribed" : "Taqikou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159668",
+        "name" : "冲坡哨",
+        "transcribed" : "Chongposhao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159655",
+        "name" : "则旧",
+        "transcribed" : "Zejiu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159664",
+        "name" : "呆果",
+        "transcribed" : "Daiguo"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159663",
+        "name" : "地者恩",
+        "transcribed" : "Dizheen"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159893",
+        "name" : "坝心",
+        "transcribed" : "Baxin"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159612",
+        "name" : "大田山",
+        "transcribed" : "Datianshan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159895",
+        "name" : "大舍姑",
+        "transcribed" : "Dashegu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159618",
+        "name" : "安边哨",
+        "transcribed" : "Anbianshao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159654",
+        "name" : "小矣那味",
+        "transcribed" : "Xiaoyinawei"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159666",
+        "name" : "左美",
+        "transcribed" : "Zuomei"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159659",
+        "name" : "平远",
+        "transcribed" : "Pingyuan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159662",
+        "name" : "期不底",
+        "transcribed" : "Qibudi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159657",
+        "name" : "毛家寨",
+        "transcribed" : "Maojiazhai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159894",
+        "name" : "独田",
+        "transcribed" : "Dutian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159660",
+        "name" : "田心",
+        "transcribed" : "Tianxin"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159616",
+        "name" : "红果哨",
+        "transcribed" : "Hongguoshao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159888",
+        "name" : "蒲草",
+        "transcribed" : "Pucao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159667",
+        "name" : "西笛底",
+        "transcribed" : "Xididi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159891",
+        "name" : "路白",
+        "transcribed" : "Lubai"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159617",
+        "name" : "过鲊",
+        "transcribed" : "Guozha"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159656",
+        "name" : "青龙街",
+        "transcribed" : "Qinglongjie"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159613",
+        "name" : "面甸",
+        "transcribed" : "Miandian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159661",
+        "name" : "鲁都克",
+        "transcribed" : "Luduke"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159892",
+        "name" : "麦地坡",
+        "transcribed" : "Maidipo"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

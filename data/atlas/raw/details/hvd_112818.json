@@ -1,0 +1,107 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112818",
+  "sys_id" : "hvd_112818",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "犍為郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "犍为郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jianwei Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "24",
+    "begin rule" : "3",
+    "end" : "107",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.77483",
+    "longitude" : "104.61636",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "四川宜宾市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "24",
+        "end year" : "107",
+        "parent id" : "hvd_113654",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-135",
+        "end_year" : "23",
+        "child id" : "hvd_45449",
+        "name" : "堂琅县",
+        "transcribed" : "Tanglang Xian"
+      },
+      {
+        "begin_year" : "-130",
+        "end_year" : "29",
+        "child id" : "hvd_45449",
+        "name" : "堂琅县",
+        "transcribed" : "Tanglang Xian"
+      },
+      {
+        "begin_year" : "24",
+        "end_year" : "29",
+        "child id" : "hvd_45449",
+        "name" : "堂琅县",
+        "transcribed" : "Tanglang Xian"
+      },
+      {
+        "begin_year" : "24",
+        "end_year" : "29",
+        "child id" : "hvd_45513",
+        "name" : "县",
+        "transcribed" : "LasaXian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_112817",
+        "name" : "西顺郡",
+        "transcribed" : "Xishun Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

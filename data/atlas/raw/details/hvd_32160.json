@@ -1,0 +1,331 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32160",
+  "sys_id" : "hvd_32160",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "處州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "处州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chuzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1360",
+    "begin rule" : "3",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "28.44873",
+    "longitude" : "119.91301",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今浙江丽水市治老城区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1360",
+        "end year" : "1360",
+        "parent id" : "hvd_30039",
+        "name" : "浙江行省",
+        "transcribed" : "ZheJiang Xings"
+      },
+      {
+        "begin year" : "1361",
+        "end year" : "1367",
+        "parent id" : "hvd_30040",
+        "name" : "江南行省",
+        "transcribed" : "Jiangnan Xings"
+      },
+      {
+        "begin year" : "1368",
+        "end year" : "1375",
+        "parent id" : "hvd_30036",
+        "name" : "浙江行省",
+        "transcribed" : "Zhejiang Xings"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30037",
+        "name" : "浙江布政使司",
+        "transcribed" : "Zhejiang Buzhe"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30015",
+        "name" : "浙江省",
+        "transcribed" : "Zhejiang Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1360",
+        "end_year" : "1911",
+        "child id" : "hvd_40602",
+        "name" : "丽水县",
+        "transcribed" : "Lishui Xian"
+      },
+      {
+        "begin_year" : "1452",
+        "end_year" : "1911",
+        "child id" : "hvd_40622",
+        "name" : "云和县",
+        "transcribed" : "Yunhe Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22781",
+        "name" : "保定镇",
+        "transcribed" : "Baodingzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22787",
+        "name" : "坑西隘",
+        "transcribed" : "Kengxi'ai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22784",
+        "name" : "大柘",
+        "transcribed" : "Dazhe"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22771",
+        "name" : "大漈",
+        "transcribed" : "Daji"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22775",
+        "name" : "安仁庄",
+        "transcribed" : "Anrenzhuang"
+      },
+      {
+        "begin_year" : "1452",
+        "end_year" : "1911",
+        "child id" : "hvd_40621",
+        "name" : "宣平县",
+        "transcribed" : "Xuanping Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22789",
+        "name" : "小梅隘",
+        "transcribed" : "Xiaomei'ai"
+      },
+      {
+        "begin_year" : "1360",
+        "end_year" : "1369",
+        "child id" : "hvd_40608",
+        "name" : "庆元县",
+        "transcribed" : "Qingyuan Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1911",
+        "child id" : "hvd_40609",
+        "name" : "庆元县",
+        "transcribed" : "Qingyuan Xian"
+      },
+      {
+        "begin_year" : "1452",
+        "end_year" : "1911",
+        "child id" : "hvd_40598",
+        "name" : "景宁县",
+        "transcribed" : "Jingning Xian"
+      },
+      {
+        "begin_year" : "1360",
+        "end_year" : "1911",
+        "child id" : "hvd_40615",
+        "name" : "松阳县",
+        "transcribed" : "Songyang Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22788",
+        "name" : "查田市",
+        "transcribed" : "Chatianshi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22773",
+        "name" : "梅坳隘",
+        "transcribed" : "Mei'ao'ai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22772",
+        "name" : "梧桐隘",
+        "transcribed" : "Wutong'ai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22774",
+        "name" : "武溪隘",
+        "transcribed" : "Wuxi'ai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22786",
+        "name" : "王村口",
+        "transcribed" : "Wangcunkou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22778",
+        "name" : "石帆",
+        "transcribed" : "Shifan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22785",
+        "name" : "石练",
+        "transcribed" : "Shilian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22780",
+        "name" : "碧湖",
+        "transcribed" : "Bihu"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22776",
+        "name" : "箓桐隘",
+        "transcribed" : "Lutong'ai"
+      },
+      {
+        "begin_year" : "1360",
+        "end_year" : "1911",
+        "child id" : "hvd_40597",
+        "name" : "缙云县",
+        "transcribed" : "Jinyun Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22790",
+        "name" : "芦西隘",
+        "transcribed" : "Luxi'ai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22783",
+        "name" : "贵义岭隘",
+        "transcribed" : "Guiyiling'ai"
+      },
+      {
+        "begin_year" : "1360",
+        "end_year" : "1911",
+        "child id" : "hvd_40620",
+        "name" : "遂昌县",
+        "transcribed" : "Suichang Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22779",
+        "name" : "陶村",
+        "transcribed" : "Taocun"
+      },
+      {
+        "begin_year" : "1360",
+        "end_year" : "1911",
+        "child id" : "hvd_40607",
+        "name" : "青田县",
+        "transcribed" : "Qingtian Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22770",
+        "name" : "青草隘",
+        "transcribed" : "Qingcao'ai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22777",
+        "name" : "黄坛",
+        "transcribed" : "Huangtan"
+      },
+      {
+        "begin_year" : "1360",
+        "end_year" : "1911",
+        "child id" : "hvd_40606",
+        "name" : "龙泉县",
+        "transcribed" : "Longquan Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_22782",
+        "name" : "龙虎坳",
+        "transcribed" : "Longhu'ao"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32162",
+        "name" : "安南府",
+        "transcribed" : "Annan Fu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>处州府(1360年——1911年）治所<br><br>元至正二十年（1360）改安南府置，治丽水县(今浙江丽水市老城区）。（1）属中书分省，至正二十六年（1366）属浙江等处行中书省，洪武九年（1376）六月属浙江承宣布政使司。(2)领丽水、青田、缙雲、松阳、遂昌、龙泉、庆元（1370年省，1380年复置）七县。1452年增领雲和、宣平、景宁三县。(3)明成化七年（1471年）划地入金华府置汤溪县。(4)此后至清末，界线和治所未变。<br><br><br>注:<br>（1）《明史》卷44《地理志五·浙江》浙江：处州府，“太祖己亥年（元至正十九年，即1359年）十一月为安南府，寻曰处州府”，治丽水县。（北京，中华书局，1974年，4册，1114页）按：‘寻’姑作第二年。<br>（2）《明史》卷44《地理志五》浙江：元置江浙等处行中书省“太祖戊戌年（元至正十九年，即1359年）十二月置中书分省。丙午年（元至正二十六年，即1366年）十二月罢分省，置浙江等处行中书省。……（洪武）九年（1376）六月改行中书省为承宣布政使司”。（北京，中华书局，1974年，4册，1114页）<br>（3）《明史》卷44《地理志五·浙江》浙江：处州府（北京，中华书局，1974年，4册，1114、1115页）及《清史稿》卷65《地理志十二·浙江》处州府（北京，中华书局，1977年，8册，2149——2152页）<br>（4）明史》卷44《地理志五·浙江》金华府汤溪县：“成化七年（1471年）正月析兰溪、金华、龙游、遂昌四县地置”。（北京，中华书局，1974年，4册，1113页）</body></html>",
+  "source uri" : ""
+}

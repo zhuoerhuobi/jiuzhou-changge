@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35029",
+  "sys_id" : "hvd_35029",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "蒼梧郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "苍梧郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Cangwu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "23",
+    "begin rule" : "4",
+    "end" : "219",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.48690",
+    "longitude" : "111.30857",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西梧州市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "苍梧郡（23-219年）编写者：张修桂
+
+更始元年（23年），以新广郡复名1。领广信，谢沐，高要，封阳，临贺，端溪，冯乘，富川，荔浦，猛陵等县。郡治广信县，治所即今广西梧州市。辖境主体在广西平南县以东浔江流域北至荔浦，其广东部分东界在连山、西界，怀集中部，封开、德庆、高要诸县的东界；南界在高明、云浮、罗定、信宜诸县北界2。建安二十五年（220年），孙权析合浦郡临允县来属。
+————————————————————
+1，《汉书》卷28上?地理志?苍梧郡：“武帝元鼎六年开。莽曰新广。属交州。”“县十：广信，谢沐，高要，封阳，临贺，端溪，冯乘，富川，荔浦，猛陵。”（北京，中华书局，1962年，6册，1594页）。见本图集统一考证。
+2，据所领县故址及其后政区变迁和《一统志》广东广西各县沿革，辖境主体在广西平南县以东浔江流域北至荔浦，其广东部分东界在连山西界，怀集中部，封开、德庆、高要诸县的东界；南界在高明、云浮、罗定、信宜诸县北界。
+3，《后汉书》郡国志卷23?合浦郡?高凉县注：“建安二十五年，孙权立高梁郡。” （北京，中华书局，1965年，12册，3531页）。高梁，《晋书》作高凉。
+《宋书》卷38?州郡志四?广州刺史：“新宁太守，晋穆帝永和七年，分苍梧立。”今领县十四：“南兴令，何志汉旧县；临允令，汉旧县，属合浦，《晋太康地志》属苍梧。何志，吴度苍梧。…。”（北京，中华书局，1974年，4册，1193页）。按：临允县“吴度苍梧”，作建安二十五年，孙权析合浦立高梁郡同时，析临允县属苍梧郡。",
+  "source uri" : ""
+}

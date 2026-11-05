@@ -1,0 +1,135 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_34011",
+  "sys_id" : "hvd_34011",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "昌化軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "昌化军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changhua Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "1073",
+    "begin rule" : "4",
+    "end" : "1135",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "19.74870",
+    "longitude" : "109.34164",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "海南省儋县西北中和镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1073",
+        "end year" : "1108",
+        "parent id" : "hvd_30182",
+        "name" : "广南西路",
+        "transcribed" : "Guangnanxi Lu"
+      },
+      {
+        "begin year" : "1109",
+        "end year" : "1109",
+        "parent id" : "hvd_30183",
+        "name" : "广西黔南路",
+        "transcribed" : "Guangxiqiannan Lu"
+      },
+      {
+        "begin year" : "1110",
+        "end year" : "1135",
+        "parent id" : "hvd_30184",
+        "name" : "广南西路",
+        "transcribed" : "Guangnanxi Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1081",
+        "end_year" : "1135",
+        "child id" : "hvd_42514",
+        "name" : "威恩县",
+        "transcribed" : "Wei'en Xian"
+      },
+      {
+        "begin_year" : "1073",
+        "end_year" : "1135",
+        "child id" : "hvd_42476",
+        "name" : "宜伦县",
+        "transcribed" : "Yilun Xian"
+      },
+      {
+        "begin_year" : "1107",
+        "end_year" : "1110",
+        "child id" : "hvd_42511",
+        "name" : "延德军",
+        "transcribed" : "Yandejun"
+      },
+      {
+        "begin_year" : "1106",
+        "end_year" : "1106",
+        "child id" : "hvd_42510",
+        "name" : "延德县",
+        "transcribed" : "Yande Xian"
+      },
+      {
+        "begin_year" : "1080",
+        "end_year" : "1135",
+        "child id" : "hvd_42481",
+        "name" : "昌化县",
+        "transcribed" : "Changhua Xian"
+      },
+      {
+        "begin_year" : "1107",
+        "end_year" : "1110",
+        "child id" : "hvd_42512",
+        "name" : "通远县",
+        "transcribed" : "Tongyuan Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_34020",
+        "name" : "儋州",
+        "transcribed" : "Dan Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>昌化军（1073-1135年）治所和界线<br><br>宋熙宁六年（1073年），改儋州为昌化军，废昌化、感恩二县为镇入宜伦，属广南西路（1）。军治宜伦县，治所即今海南省儋县西北中和镇。元丰三年（1080年）复置昌化县、四年复置感恩县，来属。辖境相当今海南省儋县（和庆、兰洋、南丰地区除外）、白沙县、昌江县、东方县，以及乐东县白沙河流域（2）。绍兴六年（1136年）废军为县，改属琼州（3）。<br><br>————————————————————<br>（1），《宋史》卷90?地理六?广南西路?南宁军：“旧昌化军，同下州。本儋州，熙宁六年，废州为军。绍兴六年，废昌化、万安、吉阳三军为县，隶琼州。十三年，为军使。十四年复为军，以属县还隶本军。后改今名。”“县三：宜伦，隋义伦县，太平兴国初改；昌化，熙宁六年省，元丰三年复；感恩，熙宁六年省，元丰四年复。”（北京，中华书局，1977年，7册，2245页）。<br>（2），所领三县，据宣统元年《广东舆地全图》，辖境相当今海南省儋县（和庆、兰洋、南丰地区除外）、白沙县、昌江县、东方县，以及乐东县白沙河流域。<br>（3），见注（1）。</body></html>",
+  "source uri" : ""
+}

@@ -1,0 +1,207 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_122542",
+  "sys_id" : "hvd_122542",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "賓川州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "宾川州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Binchuan Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.83027",
+    "longitude" : "100.57784",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南宾川县牛井镇",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120385",
+        "name" : "大理府",
+        "transcribed" : "Dali Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160251",
+        "name" : "上和",
+        "transcribed" : "Shanghe"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160200",
+        "name" : "双廊",
+        "transcribed" : "Shuanglang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160254",
+        "name" : "吃凉水",
+        "transcribed" : "Chiliangshui"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160263",
+        "name" : "唐古地",
+        "transcribed" : "Tanggudi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160252",
+        "name" : "大湖西",
+        "transcribed" : "Dahuxi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160257",
+        "name" : "大营盘",
+        "transcribed" : "Dayingpan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160255",
+        "name" : "小龙潭",
+        "transcribed" : "Xiaolongtan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160253",
+        "name" : "新庄",
+        "transcribed" : "Xinzhuang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_159445",
+        "name" : "朱苦拉",
+        "transcribed" : "Zhukula"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160225",
+        "name" : "李子园",
+        "transcribed" : "Liziyuan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160250",
+        "name" : "李家井",
+        "transcribed" : "Lijiajing"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160261",
+        "name" : "甸尾",
+        "transcribed" : "Dianwei"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160264",
+        "name" : "皮厂",
+        "transcribed" : "Pichang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160265",
+        "name" : "竹林箐",
+        "transcribed" : "Zhulinqing"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160262",
+        "name" : "蘑菇场",
+        "transcribed" : "Moguchang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160248",
+        "name" : "鸡坪关",
+        "transcribed" : "Jipingguan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160249",
+        "name" : "鸡坪街",
+        "transcribed" : "Jipingjie"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160224",
+        "name" : "龙邑",
+        "transcribed" : "Longyi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_160256",
+        "name" : "龟山村",
+        "transcribed" : "Guishancun"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

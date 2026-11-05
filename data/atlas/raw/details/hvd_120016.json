@@ -1,0 +1,179 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_120016",
+  "sys_id" : "hvd_120016",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "廣西",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "广西",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guangxi",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.28006",
+    "longitude" : "110.28626",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广西壮族自治区桂林市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120358",
+        "name" : "上思厅",
+        "transcribed" : "Shangsi Zhiliting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120356",
+        "name" : "南宁府",
+        "transcribed" : "Nanning Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120357",
+        "name" : "太平府",
+        "transcribed" : "Taiping Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120352",
+        "name" : "平乐府",
+        "transcribed" : "Pingle Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_195016",
+        "name" : "广西",
+        "transcribed" : "Guangxi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120348",
+        "name" : "庆远府",
+        "transcribed" : "Qingyuan Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120359",
+        "name" : "归顺州",
+        "transcribed" : "Guishun Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120349",
+        "name" : "思恩府",
+        "transcribed" : "Si'en Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120347",
+        "name" : "柳州府",
+        "transcribed" : "Liuzhou Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120346",
+        "name" : "桂林府",
+        "transcribed" : "Guilin Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120353",
+        "name" : "梧州府",
+        "transcribed" : "Wuzhou Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120351",
+        "name" : "泗城府",
+        "transcribed" : "Sicheng Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120355",
+        "name" : "浔州府",
+        "transcribed" : "Xunzhou Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120350",
+        "name" : "百色厅",
+        "transcribed" : "Baise Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120354",
+        "name" : "郁林州",
+        "transcribed" : "Yulin Zhilizhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120360",
+        "name" : "镇安府",
+        "transcribed" : "Zhen'an Fu"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

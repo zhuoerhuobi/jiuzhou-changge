@@ -1,0 +1,135 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_33532",
+  "sys_id" : "hvd_33532",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "滁州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "滁州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chu Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1389",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.31699",
+    "longitude" : "118.30416",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽滁州市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1389",
+        "end year" : "1402",
+        "parent id" : "hvd_30030",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1403",
+        "end year" : "1424",
+        "parent id" : "hvd_30031",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1425",
+        "end year" : "1440",
+        "parent id" : "hvd_30032",
+        "name" : "京师",
+        "transcribed" : "Jingshi"
+      },
+      {
+        "begin year" : "1441",
+        "end year" : "1644",
+        "parent id" : "hvd_30033",
+        "name" : "南京",
+        "transcribed" : "Nanjing"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1666",
+        "parent id" : "hvd_30034",
+        "name" : "江南省",
+        "transcribed" : "Jiangnan Sheng"
+      },
+      {
+        "begin year" : "1667",
+        "end year" : "1759",
+        "parent id" : "hvd_30304",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      },
+      {
+        "begin year" : "1760",
+        "end year" : "1911",
+        "parent id" : "hvd_30305",
+        "name" : "安徽省",
+        "transcribed" : "Anhui Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1389",
+        "end_year" : "1911",
+        "child id" : "hvd_43395",
+        "name" : "全椒县",
+        "transcribed" : "Quanjiao Xian"
+      },
+      {
+        "begin_year" : "1389",
+        "end_year" : "1911",
+        "child id" : "hvd_43168",
+        "name" : "来安县",
+        "transcribed" : "Lai'an Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_33531",
+        "name" : "滁州路",
+        "transcribed" : "Chuzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>武胜军节度使（939—977年）界线和治所<br><br>五代晋天福四年（939年）升婺州置，治婺州（今浙江金华市）。领婺州。（1）北宋太平兴国三年（978年）地入宋，废。（2）<br><br><br>注：<br>（1）钱俨《吴越备史》卷二天福四年（939年）九月：“诏敕陞婺州为武胜军，授王兄元懿为节度使。”<br>（《四部丛刊续编》史部，上海，上海书店，1984年，15册，11页）按：当治婺州（今浙金华市），领婺州。<br>（2）宋李燾《续资治通鉴长编》卷19太平兴国三年（978年）：五月丁亥，“徙封钱俶为淮海国王。”吴越国废，地入宋。（北京，中华书局，1979年，3册，428页）</body></html>",
+  "source uri" : ""
+}

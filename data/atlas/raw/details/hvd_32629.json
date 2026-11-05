@@ -1,0 +1,186 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32629",
+  "sys_id" : "hvd_32629",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "南康軍",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "南康军",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Nankang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "军",
+    "alternate name" : "軍",
+    "transcription" : "jun",
+    "English" : "military prefecture"
+  },
+  "temporal" : {
+    "begin" : "982",
+    "begin rule" : "4",
+    "end" : "1353",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "29.45349",
+    "longitude" : "116.04112",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "江西星子县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "982",
+        "end year" : "996",
+        "parent id" : "hvd_30041",
+        "name" : "江南东路",
+        "transcribed" : "Jiangnandong Lu"
+      },
+      {
+        "begin year" : "997",
+        "end year" : "1019",
+        "parent id" : "hvd_30042",
+        "name" : "江南路",
+        "transcribed" : "Jiangnan Lu"
+      },
+      {
+        "begin year" : "1020",
+        "end year" : "1129",
+        "parent id" : "hvd_30043",
+        "name" : "江南东路",
+        "transcribed" : "Jiangnandong Lu"
+      },
+      {
+        "begin year" : "1130",
+        "end year" : "1130",
+        "parent id" : "hvd_30044",
+        "name" : "江南路",
+        "transcribed" : "Jiangnan Lu"
+      },
+      {
+        "begin year" : "1131",
+        "end year" : "1133",
+        "parent id" : "hvd_30139",
+        "name" : "江南西路",
+        "transcribed" : "Jiangnanxi Lu"
+      },
+      {
+        "begin year" : "1134",
+        "end year" : "1275",
+        "parent id" : "hvd_30045",
+        "name" : "江南东路",
+        "transcribed" : "Jiangnandong Lu"
+      },
+      {
+        "begin year" : "1276",
+        "end year" : "1276",
+        "parent id" : "hvd_30027",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      },
+      {
+        "begin year" : "1277",
+        "end year" : "1277",
+        "parent id" : "hvd_30140",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      },
+      {
+        "begin year" : "1278",
+        "end year" : "1278",
+        "parent id" : "hvd_30141",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      },
+      {
+        "begin year" : "1279",
+        "end year" : "1279",
+        "parent id" : "hvd_30306",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      },
+      {
+        "begin year" : "1280",
+        "end year" : "1283",
+        "parent id" : "hvd_30307",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      },
+      {
+        "begin year" : "1284",
+        "end year" : "1284",
+        "parent id" : "hvd_30028",
+        "name" : "江淮行省",
+        "transcribed" : "Jianghuai Xing"
+      },
+      {
+        "begin year" : "1285",
+        "end year" : "1353",
+        "parent id" : "hvd_30142",
+        "name" : "江西行省",
+        "transcribed" : "Jiangxi Xingsh"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "982",
+        "end_year" : "1294",
+        "child id" : "hvd_41137",
+        "name" : "建昌县",
+        "transcribed" : "Jianchang Xian"
+      },
+      {
+        "begin_year" : "1295",
+        "end_year" : "1353",
+        "child id" : "hvd_41138",
+        "name" : "建昌州",
+        "transcribed" : "Jianchangzhou"
+      },
+      {
+        "begin_year" : "982",
+        "end_year" : "1353",
+        "child id" : "hvd_41131",
+        "name" : "星子县",
+        "transcribed" : "Xingzi Xian"
+      },
+      {
+        "begin_year" : "982",
+        "end_year" : "1353",
+        "child id" : "hvd_41133",
+        "name" : "都昌县",
+        "transcribed" : "Duchang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>南康军（982-1353年）治所和界线（赵永复编写）<br><br>北宋太平兴国七年（982年）置南康军，治星子县（1），辖星子、建昌（今永修西北艾城）、都昌（2）三县（3），元至元十四年（1354年）改为南康路。（4）<br>据明、清建制，东都昌接饶州府鄱阳（今波阳）；北都昌、星子、建昌界九江府彭泽、湖口、德化（今九江市）、德安；西建昌、安义邻南昌府武宁、靖安、奉新；南建昌、星子、都昌达南昌府新建、南昌及鄱阳湖。<br>清同治七年《江西全省舆图》卷14南康府：都昌县，东章田渡、黄金山等接鄱阳县，北高塘接彭泽县，西洋桥接湖口县；星子县，积余桥又五里吴障岭、青山又五里、观口接德化县，关王庙接德化、德安；建昌县，北南湖接星子、德安，驿南汛又五里至界牌岭接德安，磨刀岭接德安、武宁，西横岭接靖安，南芦潭接新建；安义县，西珠络接靖安，象口又五里接奉新，南石鼻街为奉新、新建界，东南罗田、东北杨观察接新建（5）。<br>明嘉靖《九江府志》卷1：南抵星子县吴障山；湖口县，南至都昌县土目河界；德安县，南抵建昌县驿南铺（6）。万历《新修南昌府志》卷1《舆地类·疆域》：武宁县，东南抵建昌县磨刀岭界；靖安县，东抵建昌县桐城（7）。<br>上述地名大都可考（8），据上，明、清以来，府界基本不变，但有三处与今不同：一、今九江市庐山区积余桥稍北吴障岭为星子与九江府德化界，以南为星子县地（9）。二、今安义县石鼻为安义、奉新、新建交界地，石鼻、京台、水南、罗田一线以南，原为南昌府新建界，后划入安义（10）。三、今星子县芦潭南、永修县（原建昌）东吴城镇一带，原也属新建（11）。<br><br>注：<br>（1）《宋史》卷88《地理志四》。北京，中华书局，1977年，7册，2188页。《太平寰宇记》卷111《江南西道》南康军下略同。（金陵书局，清光绪八年刊本，14页。）《宋朝事实》卷18作二年。（《丛书集成初编》，3册，295页。）<br>（2）《宋史》卷88《地理志四》南康军都昌：“绍兴七年自江州来隶。”（2188页。）《舆地纪胜》卷25《江南东路》南康军都昌县下云：《南康志》以为五代时属饶州，据乾宁四年、显德七年记，题为江州，是都昌五代亦属江州；又引《国朝会要》太平兴国七年自江州来隶。（北京，中华书局，1992年，2册，1090页。）《宋志》绍兴七年当为太平兴国七年之误。<br>（3）明正德十三年（1518年）析建昌县安义等五乡置安义县。<br>（4）《元史》卷62《地理志五》。北京，中华书局，1976年，5册，1512页。<br>（5）《中国方志丛书》华中地方102号，成文出版社有限公司，3册，1206-1257页。<br>（6）《天一阁藏明代方志选刊》，上海书店，36册，3—6页。<br>（7）《日本藏中国罕见地方志丛刊》，书目文献出版社，1990年，25-41页。<br>（8）《江西省地图册》，上海，中华地图学社，1990年。《江西省地图集》，1988年。其中章田渡作漳田渡，九江市庐山区有青山上。西洋桥、珠络村、杨观察见《江西省地图集》，1963年。下今地见上图者，不另出注。南湖、磨刀岭、横岭，见《永修县地名志》江益、三溪桥、云山垦殖场图，1985年。驿南，见《永修县地名志》江益图，1984年。流芳市附近有土目，见清嘉庆《湖口县志》图。（《稀见中国地方志彚刊》，中国书店，1992年，484页。）《江西全省舆图》卷1南昌府靖安县：茂埠过河即安义桐城。（1册，133页。）今靖安东近安义境有茂埠。（1990年《江西省地图册》）<br>（9）《星子县志》：以吴障岭为界，庐山以南立县，自宋至清，县界没有多变动。1956年，海会、高垄划归庐山管理局。（卷1第二章地理位置。江西南昌，江西人民出版社，1990年，36页。）<br>（10）《安义县志》载，1952年由新建县划入14乡129自然村，其中有石鼻、京台、水南、乔乐、向坊、社坑、石湖等。（卷一第二章行政区划。海南，南海出版公司，1990年，30页。）《江西全省舆图》卷1南昌府新建县有向坊、石鼻街、社坑铺；社坑西五里为奉新县界牌铺（78-9页。）与今县志合。<br>（11）1954年新建县吴城区划入永修，见《永修县志》大事记。（南昌，江西人民出版社，1987年，16页。）</body></html>",
+  "source uri" : ""
+}

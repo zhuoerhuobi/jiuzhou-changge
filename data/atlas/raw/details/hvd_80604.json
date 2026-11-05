@@ -1,0 +1,87 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80604",
+  "sys_id" : "hvd_80604",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "威楚府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "威楚府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Weichu Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "937",
+    "begin rule" : "2",
+    "end" : "1252",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.03307",
+    "longitude" : "101.54286",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省楚雄市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "937",
+        "end_year" : "1252",
+        "child id" : "hvd_45587",
+        "name" : "当箸赕",
+        "transcribed" : "Dangzhu Tan"
+      },
+      {
+        "begin_year" : "1253",
+        "end_year" : "1274",
+        "child id" : "hvd_45587",
+        "name" : "当箸赕",
+        "transcribed" : "Dangzhu Tan"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "威楚府（937—1252年）治所：（周琼编写）
+
+宋大理段氏后晋天福二年（937年）置，辖境约当今楚雄彝族自治州大部及其以南直抵思茅、江城等地（1）。治所在今楚雄市（2）。元宪宗三年（1253年）废（3）。
+
+    （1）威楚府设置的具体时间史籍无载，《元史》卷61《志》第13《地理志四?威楚开南等路》：“威楚开南等路，下。为杂蛮耕牧之地，夷名俄碌，历代无郡邑，後爨酋威楚筑城俄碌琫居之。唐时蒙舍诏阁罗凤合六诏为一，……蒙氏立二都督、六节度，银生节度即今路也及段氏兴，银生隶姚州，又名当筋赕。及高升泰执大理国柄，封其侄子明量於威楚，筑外城，号德江城，传至其裔长寿。”（北京：中华书局1976年，第5册，第1460页）史为乐主编《中国历史地名大辞典》（下）：“威楚府，宋大理置。……辖境约当今云南楚雄彝族自治州大部及其以南直抵思茅、江城。”（北京：中国社会科学出版社2005年，第1847页）据此，姑定设置时间为大理段氏立国时间，即后晋天福二年（937年）。
+    （2）治所文献无载，史为乐主编《中国历史地名大辞典》（下）：“威楚府，宋大理置。治所即今云南楚雄市。”（北京：中国社会科学出版社2005年，第1847页）
+    （3）威楚府废止时间史籍无载，史为乐主编《中国历史地名大辞典》（辖）：“威楚府，宋大理置。……元改威楚路。”（北京：中国社会科学出版社2005年，第1847页）《元史》卷61《志》第13《地理志四?威楚开南等路》：“威楚开南等路，下。为杂蛮耕牧之地，夷名俄碌，历代无郡邑，……蒙氏立二都督、六节度，银生节度即今路也，及段氏兴，银生隶姚州，又名当筋验。及高升泰执大理国柄，封其侄子明量於威楚，筑外城，号德江城，传至其裔长寿。元宪宗三年征大理，平之。”（北京：中华书局1976年，第5册，第1460页）据此可知，威楚府废止时间为元宪宗三年（1253年）。",
+  "source uri" : ""
+}

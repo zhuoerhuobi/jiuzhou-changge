@@ -1,0 +1,115 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_80056",
+  "sys_id" : "hvd_80056",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "從州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "从州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Cong Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "656",
+    "begin rule" : "4",
+    "end" : "765",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.01823",
+    "longitude" : "103.11763",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南省元阳县逢春岭乡人民政府驻地逢春岭",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "656",
+        "end_year" : "765",
+        "child id" : "hvd_45494",
+        "name" : "从花县",
+        "transcribed" : "Conghua Xian"
+      },
+      {
+        "begin_year" : "656",
+        "end_year" : "765",
+        "child id" : "hvd_45499",
+        "name" : "南宁县",
+        "transcribed" : "Nanning Xian"
+      },
+      {
+        "begin_year" : "656",
+        "end_year" : "765",
+        "child id" : "hvd_45495",
+        "name" : "昆池县",
+        "transcribed" : "Kunchi Xian"
+      },
+      {
+        "begin_year" : "656",
+        "end_year" : "765",
+        "child id" : "hvd_45498",
+        "name" : "梯山县",
+        "transcribed" : "Tishan Xian"
+      },
+      {
+        "begin_year" : "656",
+        "end_year" : "765",
+        "child id" : "hvd_45496",
+        "name" : "武安县",
+        "transcribed" : "Wuan Xian"
+      },
+      {
+        "begin_year" : "656",
+        "end_year" : "765",
+        "child id" : "hvd_45497",
+        "name" : "罗林县",
+        "transcribed" : "Luolin Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "从州（656——765年）治所（陈庆江编写）
+
+唐显庆元年（656年）置，隶戎州都督府（1），治所在今元阳县逢春岭乡人民政府驻地逢春岭（2）。永泰二年（766年）废（3）。
+
+    （1）《新唐书》卷43《地理七下》剑南道“诸蛮州九十二”之一为从州，隶戎州都督府。（版本）。《新唐书》卷222《南蛮传》载：显庆元年（656年），和蛮大首领王罗祁率部落归附，“入朝贡方物”。（版本）。方国瑜认为，从州设于今红河州境，而“和蛮即哈尼族，在红河地区，可能设从州即在此时”。（《中国西南历史地理考释》，中华书局，1987年10月第一版，上册，第303页）。郭声波亦考从州置于显庆元年（656年）。（见郭声波《唐朝南宁州都督府建置沿革新考》，载《历史地理》第十九辑，上海人民出版社，2003年6月）。
+    （2）《新唐书》卷43《地理七下》剑南道从州仅注谓：“县六”。（版本）。《太平寰宇记》有从州，“在（戎）州西南二千六百四十二里”。（版本）。方国瑜认为，按《新唐书?地理志》和《太平寰宇记》罗列地名的次序，“品州之后为从州，则二州地界相接，其里程从州远于品州二百四十七里，疑从州在品州之西，即今蒙自县西南地区。以距离考校，州治约在红河以南之逢春里（今元阳县逢春岭乡人民政府驻地逢春岭——引者）附近”。（《中国西南历史地理考释》，中华书局，1987年10月第一版，上册，第303页）。郭声波定从州在今石屏县治西，然无详说。（见郭声波《唐朝南宁州都督府建置沿革新考》，载《历史地理》第十九辑，上海人民出版社，2003年6月）。今暂从方国瑜之说，定从州治于今元阳县逢春岭乡人民政府驻地逢春岭。
+    （3）郭声波认为从州存在至永泰元年（765年），可从。（见郭声波《唐朝南宁州都督府建置沿革新考》，载《历史地理》第十九辑，上海人民出版社，2003年6月）。",
+  "source uri" : ""
+}

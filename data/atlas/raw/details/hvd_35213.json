@@ -1,0 +1,80 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35213",
+  "sys_id" : "hvd_35213",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "龔州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "龚州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Gong Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "972",
+    "begin rule" : "4",
+    "end" : "1110",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.54998",
+    "longitude" : "110.39474",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西平南县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "972",
+        "end_year" : "1056",
+        "child id" : "hvd_44226",
+        "name" : "武郎县",
+        "transcribed" : "Wulang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "龚州（972-1110年）编写者：张修桂
+
+宋开宝五年（972年），废思明州，以州治武郎县来属，境域扩大1。领平南县。州治平南县，治所即今广西平南县。辖境相当今广西平南县和金秀县南部地区2。政和元年（1111年），州废，县改属浔州3。
+————————————————————
+1，《宋史》卷90?地理六?龚州：“开宝五年废阳川、武林、隋建、大同四县（《纪胜》作六年废入平南县）。政和元年州废，隶浔州，三年复。绍兴六年复废，仍隶浔州。县一：平南，开宝五年以思明州之武郎来属，嘉祐二年废武郎县入焉。”（中华书局，1977年，7册，2242页）。
+2，据所领县故址及其后政区变迁和《一统志》广西各县沿革，并参考光绪《广西舆地图》，辖境相当今广西平南县和金秀县南部地区。
+3，见注1。",
+  "source uri" : ""
+}

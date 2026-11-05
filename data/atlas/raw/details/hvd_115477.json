@@ -1,0 +1,102 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115477",
+  "sys_id" : "hvd_115477",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "涇州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "泾州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jing Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "region"
+  },
+  "temporal" : {
+    "begin" : "188",
+    "begin rule" : "3",
+    "end" : "939",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.25615",
+    "longitude" : "107.18606",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "936",
+        "end_year" : "939",
+        "child id" : "hvd_70160",
+        "name" : "平凉县",
+        "transcribed" : "Pingliang Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "784",
+        "child id" : "hvd_70736",
+        "name" : "潘原县",
+        "transcribed" : "Panyuan Xian"
+      },
+      {
+        "begin_year" : "795",
+        "end_year" : "907",
+        "child id" : "hvd_70737",
+        "name" : "潘原县",
+        "transcribed" : "Panyuan Xian"
+      },
+      {
+        "begin_year" : "188",
+        "end_year" : "429",
+        "child id" : "hvd_70735",
+        "name" : "阴盘县",
+        "transcribed" : "Yinpan Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "907",
+        "child id" : "hvd_70735",
+        "name" : "阴盘县",
+        "transcribed" : "Yinpan Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

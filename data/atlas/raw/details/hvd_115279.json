@@ -1,0 +1,163 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115279",
+  "sys_id" : "hvd_115279",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "光州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "光州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Guang Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "583",
+    "begin rule" : "3",
+    "end" : "1367",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "32.13030",
+    "longitude" : "115.04458",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "583",
+        "end_year" : "606",
+        "child id" : "hvd_82564",
+        "name" : "乐安县",
+        "transcribed" : "Lean Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1127",
+        "child id" : "hvd_82565",
+        "name" : "仙居县",
+        "transcribed" : "Xianju Xian"
+      },
+      {
+        "begin_year" : "598",
+        "end_year" : "606",
+        "child id" : "hvd_82558",
+        "name" : "光山县",
+        "transcribed" : "Guangshan Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1157",
+        "child id" : "hvd_82558",
+        "name" : "光山县",
+        "transcribed" : "Guangshan Xian"
+      },
+      {
+        "begin_year" : "960",
+        "end_year" : "996",
+        "child id" : "hvd_82602",
+        "name" : "商城县",
+        "transcribed" : "Shangcheng Xia"
+      },
+      {
+        "begin_year" : "583",
+        "end_year" : "606",
+        "child id" : "hvd_82583",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1157",
+        "child id" : "hvd_82583",
+        "name" : "固始县",
+        "transcribed" : "Gushi Xian"
+      },
+      {
+        "begin_year" : "583",
+        "end_year" : "606",
+        "child id" : "hvd_82555",
+        "name" : "定城县",
+        "transcribed" : "Dingcheng Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "1157",
+        "child id" : "hvd_82555",
+        "name" : "定城县",
+        "transcribed" : "Dingcheng Xian"
+      },
+      {
+        "begin_year" : "1161",
+        "end_year" : "1367",
+        "child id" : "hvd_82555",
+        "name" : "定城县",
+        "transcribed" : "Dingcheng Xian"
+      },
+      {
+        "begin_year" : "584",
+        "end_year" : "606",
+        "child id" : "hvd_82601",
+        "name" : "殷城县",
+        "transcribed" : "Yincheng Xian"
+      },
+      {
+        "begin_year" : "758",
+        "end_year" : "959",
+        "child id" : "hvd_82601",
+        "name" : "殷城县",
+        "transcribed" : "Yincheng Xian"
+      },
+      {
+        "begin_year" : "583",
+        "end_year" : "583",
+        "child id" : "hvd_82600",
+        "name" : "苞信县",
+        "transcribed" : "Baoxin Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_116084",
+        "name" : "弋阳郡",
+        "transcribed" : "Yiyang Jun"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

@@ -1,0 +1,149 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_111180",
+  "sys_id" : "hvd_111180",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "陳留郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "陈留郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Chenliu Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "755",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.78548",
+    "longitude" : "114.34333",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "河南省开封市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "742",
+        "end year" : "755",
+        "parent id" : "hvd_113618",
+        "name" : "唐",
+        "transcribed" : "Tang"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "742",
+        "end_year" : "755",
+        "child id" : "hvd_82325",
+        "name" : "封丘县",
+        "transcribed" : "Fengqiu Xian"
+      },
+      {
+        "begin_year" : "756",
+        "end_year" : "757",
+        "child id" : "hvd_82325",
+        "name" : "封丘县",
+        "transcribed" : "Fengqiu Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "755",
+        "child id" : "hvd_44323",
+        "name" : "开封县",
+        "transcribed" : "Kaifeng Xian"
+      },
+      {
+        "begin_year" : "756",
+        "end_year" : "757",
+        "child id" : "hvd_44323",
+        "name" : "开封县",
+        "transcribed" : "Kaifeng Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "755",
+        "child id" : "hvd_44315",
+        "name" : "浚仪县",
+        "transcribed" : "Junyi Xian"
+      },
+      {
+        "begin_year" : "756",
+        "end_year" : "757",
+        "child id" : "hvd_44315",
+        "name" : "浚仪县",
+        "transcribed" : "Junyi Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "755",
+        "child id" : "hvd_44325",
+        "name" : "陈留县",
+        "transcribed" : "Chenliu Xian"
+      },
+      {
+        "begin_year" : "756",
+        "end_year" : "757",
+        "child id" : "hvd_44325",
+        "name" : "陈留县",
+        "transcribed" : "Chenliu Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "755",
+        "child id" : "hvd_44326",
+        "name" : "雍丘县",
+        "transcribed" : "Yongqiu Xian"
+      },
+      {
+        "begin_year" : "756",
+        "end_year" : "757",
+        "child id" : "hvd_44326",
+        "name" : "雍丘县",
+        "transcribed" : "Yongqiu Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_110961",
+        "name" : "汴州",
+        "transcribed" : "Bian Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

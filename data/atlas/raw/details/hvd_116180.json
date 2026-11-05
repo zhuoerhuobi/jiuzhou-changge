@@ -1,0 +1,123 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_116180",
+  "sys_id" : "hvd_116180",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鎮安府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "镇安府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Zhen'anfu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1052",
+    "begin rule" : "3",
+    "end" : "1911",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.41270",
+    "longitude" : "105.84009",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_44309",
+        "name" : "上映州",
+        "transcribed" : "Shangying Zhou"
+      },
+      {
+        "begin_year" : "1052",
+        "end_year" : "1279",
+        "child id" : "hvd_44310",
+        "name" : "下雷州",
+        "transcribed" : "Xialei Zhou"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_44301",
+        "name" : "向武土州",
+        "transcribed" : "Xiangwu Tuzhou"
+      },
+      {
+        "begin_year" : "1738",
+        "end_year" : "1911",
+        "child id" : "hvd_44292",
+        "name" : "天保县",
+        "transcribed" : "Tianbao Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_44294",
+        "name" : "奉议州",
+        "transcribed" : "Fengyi Zhou"
+      },
+      {
+        "begin_year" : "1766",
+        "end_year" : "1897",
+        "child id" : "hvd_44311",
+        "name" : "小镇安厅",
+        "transcribed" : "Xiaozhen'an Ti"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_44297",
+        "name" : "归顺州",
+        "transcribed" : "Guishun Zhou"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_44307",
+        "name" : "都康土州",
+        "transcribed" : "Dukang Tuzhou"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

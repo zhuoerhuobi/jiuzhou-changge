@@ -1,0 +1,255 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_87415",
+  "sys_id" : "hvd_87415",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "代郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "代郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Dai Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-221",
+    "begin rule" : "0",
+    "end" : "13",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.89156",
+    "longitude" : "114.67670",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今河北蔚县蔚州镇东北代王城",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-221",
+        "end year" : "8",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_87430",
+        "name" : "东安阳县",
+        "transcribed" : "Donganyang Xia"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "8",
+        "child id" : "hvd_87419",
+        "name" : "代县",
+        "transcribed" : "Dai Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_95104",
+        "name" : "卤城县",
+        "transcribed" : "Lucheng Xian"
+      },
+      {
+        "begin_year" : "-212",
+        "end_year" : "13",
+        "child id" : "hvd_95082",
+        "name" : "参合县",
+        "transcribed" : "Canhe Xian"
+      },
+      {
+        "begin_year" : "-199",
+        "end_year" : "51",
+        "child id" : "hvd_95082",
+        "name" : "参合县",
+        "transcribed" : "Canhe Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "51",
+        "child id" : "hvd_95082",
+        "name" : "参合县",
+        "transcribed" : "Canhe Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_95029",
+        "name" : "平舒县",
+        "transcribed" : "Pingshu Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_95017",
+        "name" : "平邑县",
+        "transcribed" : "Pingyi Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "13",
+        "child id" : "hvd_87426",
+        "name" : "广昌县",
+        "transcribed" : "Guangchang Xia"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_95062",
+        "name" : "延陵县",
+        "transcribed" : "Yanling Xian"
+      },
+      {
+        "begin_year" : "-199",
+        "end_year" : "51",
+        "child id" : "hvd_95062",
+        "name" : "延陵县",
+        "transcribed" : "Yanling Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "51",
+        "child id" : "hvd_95062",
+        "name" : "延陵县",
+        "transcribed" : "Yanling Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_87425",
+        "name" : "当城县",
+        "transcribed" : "Dangcheng Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "13",
+        "child id" : "hvd_87422",
+        "name" : "桑干县",
+        "transcribed" : "Sanggan Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_95050",
+        "name" : "灵丘县",
+        "transcribed" : "Lingqiu Xian"
+      },
+      {
+        "begin_year" : "-199",
+        "end_year" : "51",
+        "child id" : "hvd_95050",
+        "name" : "灵丘县",
+        "transcribed" : "Lingqiu Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "51",
+        "child id" : "hvd_95050",
+        "name" : "灵丘县",
+        "transcribed" : "Lingqiu Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "13",
+        "child id" : "hvd_95068",
+        "name" : "狋氏县",
+        "transcribed" : "Yishi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_95033",
+        "name" : "班氏县",
+        "transcribed" : "Banshi Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_95077",
+        "name" : "道人县",
+        "transcribed" : "Daoren Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "13",
+        "child id" : "hvd_87429",
+        "name" : "阳原县",
+        "transcribed" : "Yangyuan Xian"
+      },
+      {
+        "begin_year" : "-201",
+        "end_year" : "13",
+        "child id" : "hvd_87433",
+        "name" : "马城县",
+        "transcribed" : "Macheng Xian"
+      },
+      {
+        "begin_year" : "-221",
+        "end_year" : "13",
+        "child id" : "hvd_95075",
+        "name" : "高柳县",
+        "transcribed" : "Gaoliu Xian"
+      },
+      {
+        "begin_year" : "-199",
+        "end_year" : "212",
+        "child id" : "hvd_95075",
+        "name" : "高柳县",
+        "transcribed" : "Gaoliu Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "212",
+        "child id" : "hvd_95075",
+        "name" : "高柳县",
+        "transcribed" : "Gaoliu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "代郡（前221年-公元13年）
+秦郡。⑴治代县（在今河北蔚县蔚州镇东北代王城）。⑵约领代县、当城、延陵、新平舒、东安阳、原阳、卤城、班氏、参合、高柳等县。西汉时领代、桑乾、道人、当城、高柳、马城、班氏、延陵、狋氏、且如、平邑、阳原、东安阳、参合、平舒、灵丘、广昌、卤城等18县。新莽时改名厌狄郡。⑶
+
+⑴后晓荣：《秦代政区地理》，社会科学文献出版社2009年版，第334页。
+⑵河北省地方志编纂委员会编：《河北省志》第2卷《建置志》，河北人民出版社，1993年，第27页。
+⑶《汉书》卷28下《地理志下》，第6册，第1622页。
+按：据《汉书》卷99中《王莽传中》：天凤元年（14年），“郡县以亭为名者三百六十，以应符命文也”。又曰：郡有内郡、近郡、边郡，“合百二十有五郡。九州之内，县二千二百有三”。（12册，4136—4137页）据此，姑作县在新莽天凤元年（14年）改名。",
+  "source uri" : ""
+}

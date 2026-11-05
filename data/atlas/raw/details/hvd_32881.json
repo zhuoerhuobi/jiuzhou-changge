@@ -1,0 +1,156 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32881",
+  "sys_id" : "hvd_32881",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "鼎州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "鼎州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Ding Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1012",
+    "begin rule" : "4",
+    "end" : "1164",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "29.03481",
+    "longitude" : "111.69130",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "湖南省常德市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1012",
+        "end year" : "1130",
+        "parent id" : "hvd_30174",
+        "name" : "荆湖北路",
+        "transcribed" : "Jinghubei Lu"
+      },
+      {
+        "begin year" : "1131",
+        "end year" : "1131",
+        "parent id" : "hvd_30176",
+        "name" : "荆湖西路",
+        "transcribed" : "Jinghuxi Lu"
+      },
+      {
+        "begin year" : "1132",
+        "end year" : "1135",
+        "parent id" : "hvd_30178",
+        "name" : "荆湖北路",
+        "transcribed" : "Jinghubei Lu"
+      },
+      {
+        "begin year" : "1136",
+        "end year" : "1164",
+        "parent id" : "hvd_30179",
+        "name" : "荆湖北路",
+        "transcribed" : "Jinghubei Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1012",
+        "end_year" : "1164",
+        "child id" : "hvd_41915",
+        "name" : "桃源县",
+        "transcribed" : "Taoyuan Xian"
+      },
+      {
+        "begin_year" : "1012",
+        "end_year" : "1164",
+        "child id" : "hvd_41918",
+        "name" : "武陵县",
+        "transcribed" : "Wuling Xian"
+      },
+      {
+        "begin_year" : "1099",
+        "end_year" : "1164",
+        "child id" : "hvd_41923",
+        "name" : "沅江县",
+        "transcribed" : "Yuanjiang Xian"
+      },
+      {
+        "begin_year" : "1108",
+        "end_year" : "1130",
+        "child id" : "hvd_41909",
+        "name" : "辰阳县",
+        "transcribed" : "Chenyang Xian"
+      },
+      {
+        "begin_year" : "1135",
+        "end_year" : "1159",
+        "child id" : "hvd_41911",
+        "name" : "龙阳军",
+        "transcribed" : "Longyangjun"
+      },
+      {
+        "begin_year" : "1012",
+        "end_year" : "1107",
+        "child id" : "hvd_41908",
+        "name" : "龙阳县",
+        "transcribed" : "Longyang Xian"
+      },
+      {
+        "begin_year" : "1131",
+        "end_year" : "1134",
+        "child id" : "hvd_41910",
+        "name" : "龙阳县",
+        "transcribed" : "Longyang Xian"
+      },
+      {
+        "begin_year" : "1160",
+        "end_year" : "1164",
+        "child id" : "hvd_41912",
+        "name" : "龙阳县",
+        "transcribed" : "Longyang Xian"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32880",
+        "name" : "朗州",
+        "transcribed" : "Lang Zhou"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>鼎州（1012-1164年）治所<br><br>北宋大中祥符五年（1012），避圣祖讳，由朗州改名。⑴治武陵县（今湖南常德市），北宋末辖武陵、桃源、辰阳三县，南宋增领沅江县，辖境扩大。南宋乾道元年（1165），因孝宗潜藩，升为常德府。⑵<br><br>⑴元·脱脱：《宋史》卷88《地理四》：“常德府，本鼎州，武陵郡，常德军节度。乾德二年，降为团练。本朗州。大中祥符五年，改今名。”（中华书局，1977年校点本，第7册，第2194页）<br>《续资治通鉴长编》卷79：大中祥符五年十一月壬子，“改朗州为鼎州”。<br>《方舆胜览》卷30《湖北路》：“国朝祥符，避圣祖讳，改鼎州。”（上海古籍出版社，《宋本方舆胜览》，第291页）<br>⑵元·脱脱：《宋史》卷88《地理四》：“绍兴元年，置荆湖北路安抚使，治鼎州，领鼎、澧、辰、沅、靖州；三十二年，罢。乾道元年，以孝宗潜藩，升府。”（中华书局，1977年校点本，第7册，第2195页）</body></html>",
+  "source uri" : ""
+}

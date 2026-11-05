@@ -1,0 +1,123 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_34309",
+  "sys_id" : "hvd_34309",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "德安府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "德安府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "De'an Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1380",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "31.26371",
+    "longitude" : "113.68892",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今湖北安陆市",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1380",
+        "end_year" : "1728",
+        "child id" : "hvd_43608",
+        "name" : "云梦县",
+        "transcribed" : "Yunmeng Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43608",
+        "name" : "云梦县",
+        "transcribed" : "Yunmeng Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1728",
+        "child id" : "hvd_43477",
+        "name" : "孝感县",
+        "transcribed" : "Xiaogan Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1728",
+        "child id" : "hvd_43604",
+        "name" : "安陆县",
+        "transcribed" : "Anlu Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43604",
+        "name" : "安陆县",
+        "transcribed" : "Anlu Xian"
+      },
+      {
+        "begin_year" : "1380",
+        "end_year" : "1728",
+        "child id" : "hvd_43617",
+        "name" : "应城县",
+        "transcribed" : "Yingcheng Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43617",
+        "name" : "应城县",
+        "transcribed" : "Yingcheng Xian"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1911",
+        "child id" : "hvd_43663",
+        "name" : "应山县",
+        "transcribed" : "Yingshan Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "德安府（1380年—1911年）治所（钱林书编写）<br><br>明洪武十三年（1380年）五月升德安州置。属湖广承宣布政使司。治安陆县，即今湖北安陆市。（1）领有安陆、云梦、应城、孝感、应山县及随州。（2）清康熙六年（1667年）七月改属湖北省。（3）雍正七年（1729年），孝感县改属汉阳府，辖区缩小。治所一直未变。<br><br>注：<br>（1）《明史》卷44《地理志五-湖广》：太祖甲辰年二月，置湖广等处行中书省。洪武“九年六月改行中书省为承宣布政使司。”又在所领德安府下曰：洪武九年四月降为州，“十三年（1380年）五月复为府，属湖广布政司”。治安陆县。（北京，中华书局，1974年，4册，1071页、1078页）据牛汉平《明代政区沿革综表-湖广省总表》，德安府治安陆县即今湖北省安陆市。（北京，中国地图出版社，1997年，132页）<br>（2）《明史》卷44《地理志五-湖广》德安府领有州一、县五：安陆、云梦、应城、孝感、随州、应山等州县。（北京，中华书局，1974年，4册，1078、1079页）<br>（3）《圣祖实录》卷23谓：康熙六年（1667年）七月甲寅：“将河南等十一省，俱留布政使各一员，停其左右布政使之名。至江南、陕西、湖广三省，俱有布政使各二员，驻札各处分理，亦应停其左右布政使之名，照驻札地名称布政使。”（《清实录》，北京，中华书局，1985年，4册，315页）按：当时有湖北布政司（湖北省），德安府应改属湖北省。而《嘉庆一统志》卷343《德安府-建置沿革》：明隶湖广布政司。本朝“康熙三年（1664年）属湖北省。”（《四部丛刊续编》，商务印书馆，1934年，127册，2页）与之不同。",
+  "source uri" : ""
+}

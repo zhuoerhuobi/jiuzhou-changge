@@ -1,0 +1,228 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_94242",
+  "sys_id" : "hvd_94242",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "太原府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "太原府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Taiyuan Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "superior prefecture"
+  },
+  "temporal" : {
+    "begin" : "1059",
+    "begin rule" : "4",
+    "end" : "1217",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "37.87375",
+    "longitude" : "112.56483",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今山西太原市区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1059",
+        "end year" : "1127",
+        "parent id" : "hvd_111912",
+        "name" : "河东路",
+        "transcribed" : "Hedong Lu"
+      },
+      {
+        "begin year" : "1128",
+        "end year" : "1217",
+        "parent id" : "hvd_111952",
+        "name" : "河东北路",
+        "transcribed" : "Hedongbei Lu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1215",
+        "end_year" : "1217",
+        "child id" : "hvd_95110",
+        "name" : "坚州",
+        "transcribed" : "Jian Zhou"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1217",
+        "child id" : "hvd_95594",
+        "name" : "太谷县",
+        "transcribed" : "Taigu Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1069",
+        "child id" : "hvd_95596",
+        "name" : "平晋县",
+        "transcribed" : "Pingjin Xian"
+      },
+      {
+        "begin_year" : "1115",
+        "end_year" : "1215",
+        "child id" : "hvd_95597",
+        "name" : "平晋县",
+        "transcribed" : "Pingjin Xian"
+      },
+      {
+        "begin_year" : "1217",
+        "end_year" : "1217",
+        "child id" : "hvd_95598",
+        "name" : "平晋县",
+        "transcribed" : "Pingjin Xian"
+      },
+      {
+        "begin_year" : "1099",
+        "end_year" : "1217",
+        "child id" : "hvd_95609",
+        "name" : "文水县",
+        "transcribed" : "Wenshui Xian"
+      },
+      {
+        "begin_year" : "1218",
+        "end_year" : "1233",
+        "child id" : "hvd_95609",
+        "name" : "文水县",
+        "transcribed" : "Wenshui Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1217",
+        "child id" : "hvd_95649",
+        "name" : "榆次县",
+        "transcribed" : "Yuci Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1217",
+        "child id" : "hvd_95624",
+        "name" : "清源县",
+        "transcribed" : "Qingyuan Xian"
+      },
+      {
+        "begin_year" : "723",
+        "end_year" : "1058",
+        "child id" : "hvd_95587",
+        "name" : "祁县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "979",
+        "end_year" : "1217",
+        "child id" : "hvd_95587",
+        "name" : "祁县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1217",
+        "child id" : "hvd_95587",
+        "name" : "祁县",
+        "transcribed" : "Qi Xian"
+      },
+      {
+        "begin_year" : "1059",
+        "end_year" : "1125",
+        "child id" : "hvd_95637",
+        "name" : "阳曲县",
+        "transcribed" : "Yangqu Xian"
+      },
+      {
+        "begin_year" : "1126",
+        "end_year" : "1217",
+        "child id" : "hvd_95638",
+        "name" : "阳曲县",
+        "transcribed" : "Yangqu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "太原府（1059～1217年）治所和界线（编写：王尚义、王杰瑜）
+
+宋嘉佑四年（1059年），并州改。属河东路。治所阳曲，即今太原市区①。领阳曲、太谷、榆次、寿阳、盂、交城、文水、祁、清源、平晋等十县及大通、永利二监②。大观元年（1107年）升为大都督府③。金天会六年（1128年），属河东北路。领阳曲、太谷、平晋、清源、徐沟、榆次、祁、文水、交城、盂、寿阳等十一县④。蒙古成吉思汗十三年（1218年），改为太原路⑤。
+注：
+①《宋史》卷一二《本纪第一二》?仁宗四： 
+“（嘉佑四年）冬十月壬申，……复益州为成都府，并州为太原府。”
+（中华书局P245，1977年。）
+永乐《太原府志》卷二《建置沿革》
+太原府。“仁宗嘉佑四年赦文：‘并州素称都会，曩惩伪迹，降齿小帮，与俗为新，历年斯久，宜还府号以慰民心。’乃复为太原府、河东节度使。”
+（《太原府志全集》P37～38，山西人民出版社，2005年。）
+《元丰九域志》卷四?河东路
+次府，太原府，太原郡、河东节度。“唐河东节度。周初刘崇窃据。皇朝太平兴国四年克复，降为紧州，军事；嘉佑四年复为太原府，河东节度使。治阳曲县。”
+（中华书局P161，1984年。）
+《舆地广记》卷十八?河东路上
+大都督府。太原府。“皇朝太平兴国四年克，复降为并州。嘉祐四年升为太原府河东节度。” 
+②《宋史》卷八十六《志》第三十九?地理二?河东路
+太原府，太原郡，河东节度。太平兴国四年，平刘继元，降为紧州，军事；毁其城，移治于榆次县。又废太原县，以平定、东平二县属平定军，交城属大通监。七年，移治唐明监。旧领河东路经略、安抚使。元丰为次府，大观元年升大都督府。”县十：阳曲、太谷、榆次、寿阳、盂、交城、文水、祁、清源、平晋。监二：大通，永利。
+（中华书局P2154，1977年。）
+③《宋史》卷二十《本纪第二十》?徽宗二
+大观元年冬十月，“闰月丙戌，……升桂州为大都督府，镇州为靖海军节度。壬寅，禁用翡翠。乙巳，升太原府、郓州并为大都督府。”
+④《金史》卷二十六《志》第七?地理下
+“河东北路，宋河东路，天会六年，析河东为南、北路，各置兵马都总管。府一，领节镇三，刺郡九，县三十九，镇四十，堡十，寨八。”
+太原府，上，武勇军。宋太原郡河东军节度，国初依旧为次府，复名并州太原郡河东军总管府，置转运司。县十一：阳曲、太谷、平晋、清源、徐沟、榆次、祁、文水、交城、盂、寿阳。
+（中华书局P629～630，1975年。）
+按：《大金国志?纪年》卷之五曰：太原府为河东北路在天会七年。
+⑤《元史》卷五十八《志》第十?地理一
+冀宁路，上。唐并州，又为太原府。宋、金因之。元太祖十(一)[三]年，立太原路总管府。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+二、太原府（1059～1217年）界线。编写：王尚义、王杰瑜。
+其时太原府辖境相当于今太原市除楼烦县的全部，晋中市的榆次区、寿阳县、太谷县、祁县，吕梁市的交城、文水二县，以及阳泉市的盂县。太原府的北界即今太原市阳曲县与忻州市忻府区交界线上的石岭关①。南界即今晋中市祁县与长治市武乡县交界线上的南关②。东界即今山西省（阳泉市盂县）与河北省省界③。西界即今吕梁市交城县与方山县交界线关帝山下的神尾村④。
+注：
+①北界：光绪《山西通志》巻二三《府州厅县考一》?太原府载：光绪太原府境，“北至忻州界石岭关一百五里”。（中华书局第2153页，1990年。）1995年《山西省地图集》阳曲县北界上有“石岭关”，当是。
+②南界：光绪《山西通志》巻二五《府州厅县考三》?沁州载：光绪沁州武乡西北界，“到太原府祁县界南关”。（中华书局第2290页，1990年。）2000年《山西省历史地图集?政区图组》光绪十八年图中，太原府南界与沁州武乡界于南北关镇。1995年《山西省地图集》武乡县西北界上有“南关”，当是。
+③东界：光绪《山西通志》巻二五《府州厅县考三》?盂县：“县境，东南到平定州界四十里，又东到正定府井陉县（今属河北省）二百五十里……东北到平山县（今属河北省）界六岭关六十里。”（中华书局第2306页，1990年。）1995年《山西省地图集》盂县东北有“六岭关”，当是。
+④西界：光绪《山西通志》巻二三《府州厅县考一》?交城县：“西少北至永宁州界刘王晖山一百八十里”。又光绪《山西通志》巻二《府州厅县图上》：交城县西北：刘王晖山南的“神尾”村。1995年《山西省地图集》交城县西北，关帝山下亦有“神尾村”，当是。",
+  "source uri" : ""
+}

@@ -1,0 +1,228 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_121261",
+  "sys_id" : "hvd_121261",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "亳州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "亳州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Bo Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "department"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "33.87929",
+    "longitude" : "115.77090",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "安徽亳州市市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1911",
+        "end year" : "1911",
+        "parent id" : "hvd_120189",
+        "name" : "颍州府",
+        "transcribed" : "Yingzhou Fu"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130678",
+        "name" : "五马沟",
+        "transcribed" : "Wumagou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130692",
+        "name" : "十字河",
+        "transcribed" : "Shizihe"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130680",
+        "name" : "卢家庙",
+        "transcribed" : "Lujiamiao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130695",
+        "name" : "双沟集",
+        "transcribed" : "Shuanggouji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130696",
+        "name" : "古城集",
+        "transcribed" : "Guchengji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130690",
+        "name" : "城父",
+        "transcribed" : "Cheng Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130679",
+        "name" : "大颜集",
+        "transcribed" : "Dayanji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130683",
+        "name" : "安溜集",
+        "transcribed" : "Anliuji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130685",
+        "name" : "小余集",
+        "transcribed" : "Xiaoyuji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130681",
+        "name" : "小奈集",
+        "transcribed" : "Xiaonaiji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130691",
+        "name" : "张信溜",
+        "transcribed" : "Zhangxinliu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130687",
+        "name" : "杨家集",
+        "transcribed" : "Yangjiaji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130694",
+        "name" : "梅城集",
+        "transcribed" : "Meichengji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130682",
+        "name" : "牛市集",
+        "transcribed" : "Niushiji"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130698",
+        "name" : "立德寺",
+        "transcribed" : "Lidesi"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130686",
+        "name" : "观音堂",
+        "transcribed" : "Guanyintang"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130684",
+        "name" : "车家铺",
+        "transcribed" : "Chejiapu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130689",
+        "name" : "钓鱼铺",
+        "transcribed" : "Diaoyupu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130693",
+        "name" : "阎家铺",
+        "transcribed" : "Yanjiapu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130987",
+        "name" : "高公庙",
+        "transcribed" : "Gaogongmiao"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130688",
+        "name" : "鱼里铺",
+        "transcribed" : "Yulipu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_130697",
+        "name" : "龙德寺",
+        "transcribed" : "Longdesi"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>安徽省数据（1911年）<br><br>安徽省的聚落数据依据《江南安徽舆图》（光绪二十二年）所载分县舆图。由于早期地图存在投影和定位精度问题，不能依据地图图像直接数字化。CHGIS项目使用转移定位法，对聚落位置作重新定位，重新定位的基础数字地图是采用中华人民共和国国家测绘局制作的“1:100万中国数字地图（国际版，1990年时点）（简称ArcChina）”。重新定位的主要依据是地名的延续性，《江南安徽舆图》中标示的许多聚落在ArcChina的聚落数据（RESPT层）中，都有相同的名称，即同一个地点。此外，参照聚落与河流的位置关系，以及临近聚落之间的相对方位关系，最后确定安徽省1911年聚落的定位。1911年县界走向的主要依据有两个，1）聚落，聚落归属关系在《江南安徽舆图》中已有明确标示，定位后的1911年聚落位置可以与ArcChina的县界数据（CNTY层）作比较，2）参考界县与河流及山脉等自然要素的相对关系，确定1911年县界在ArcChina底图上的位置，如果相同，则使用CNTY层数据，如果不相同，依据以上关系重新绘制。府级界线据县级界线合并而成，省级界线处理方法相同。《江南安徽舆图》代表光绪中叶的政区设置，参考《清代政区沿革综表》（牛平汉主编，中国地图出版社出版，1990年）安徽政区变化情况，同时参考《中国新舆图》（商务印书馆，民国二年（1913年））的政区设置和府界走向，对政区设置情况作了校对。</body></html>",
+  "source uri" : ""
+}

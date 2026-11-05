@@ -1,0 +1,235 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_120017",
+  "sys_id" : "hvd_120017",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "雲南",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "云南",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Yunnan",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1911",
+    "begin rule" : "9",
+    "end" : "1911",
+    "end rule" : "9"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "25.04591",
+    "longitude" : "102.71035",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "云南昆明市治",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120369",
+        "name" : "东川府",
+        "transcribed" : "Dongchuan Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120374",
+        "name" : "临安府",
+        "transcribed" : "Jianshui Xian"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120386",
+        "name" : "丽江府",
+        "transcribed" : "Lijiang Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_195017",
+        "name" : "云南",
+        "transcribed" : "Yunnan"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120366",
+        "name" : "云南府",
+        "transcribed" : "Yunnan Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120379",
+        "name" : "元江州",
+        "transcribed" : "Yuanjiang Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120385",
+        "name" : "大理府",
+        "transcribed" : "Dali Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120376",
+        "name" : "广南府",
+        "transcribed" : "Guangnan Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120377",
+        "name" : "广西州",
+        "transcribed" : "Guangxi Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120375",
+        "name" : "开化府",
+        "transcribed" : "Kaihua Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120370",
+        "name" : "昭通府",
+        "transcribed" : "Zhaotong Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120378",
+        "name" : "普洱府",
+        "transcribed" : "Pu'er Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120382",
+        "name" : "景东厅",
+        "transcribed" : "Jingdong Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120368",
+        "name" : "曲靖府",
+        "transcribed" : "Qujing Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120373",
+        "name" : "楚雄府",
+        "transcribed" : "Chuxiong Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120367",
+        "name" : "武定州",
+        "transcribed" : "Wuding Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120388",
+        "name" : "永北厅",
+        "transcribed" : "Yongbei Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120384",
+        "name" : "永昌府",
+        "transcribed" : "Yongchang Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120371",
+        "name" : "澄江府",
+        "transcribed" : "Chengjiang Fu"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120387",
+        "name" : "蒙化厅",
+        "transcribed" : "Menghua Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120381",
+        "name" : "镇沅厅",
+        "transcribed" : "Zhenyuan Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120380",
+        "name" : "镇边厅",
+        "transcribed" : "Zhenbian Ting"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120372",
+        "name" : "镇雄州",
+        "transcribed" : "Zhenxiong Zhou"
+      },
+      {
+        "begin_year" : "1911",
+        "end_year" : "1911",
+        "child id" : "hvd_120383",
+        "name" : "顺宁府",
+        "transcribed" : "Shunning Fu"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

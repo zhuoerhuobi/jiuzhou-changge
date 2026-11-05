@@ -1,0 +1,298 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_116192",
+  "sys_id" : "hvd_116192",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "直隸",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "直隶",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Zhili",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "省",
+    "alternate name" : "省",
+    "transcription" : "sheng",
+    "English" : "province"
+  },
+  "temporal" : {
+    "begin" : "1644",
+    "begin rule" : "3",
+    "end" : "1911",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "39.80779",
+    "longitude" : "116.06543",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_88073",
+        "name" : "冀州直隶州",
+        "transcribed" : "Jizhou Zhilizh"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1911",
+        "child id" : "hvd_88217",
+        "name" : "天津府",
+        "transcribed" : "Tianjin Fu"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1725",
+        "child id" : "hvd_88215",
+        "name" : "天津直隶州",
+        "transcribed" : "Tianjinzhili Z"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1730",
+        "child id" : "hvd_88216",
+        "name" : "天津直隶州",
+        "transcribed" : "Tianjinzhili Z"
+      },
+      {
+        "begin_year" : "1693",
+        "end_year" : "1727",
+        "child id" : "hvd_88263",
+        "name" : "宣化府",
+        "transcribed" : "Xuanhua Fu"
+      },
+      {
+        "begin_year" : "1728",
+        "end_year" : "1905",
+        "child id" : "hvd_88264",
+        "name" : "宣化府",
+        "transcribed" : "Xuanhua Fu"
+      },
+      {
+        "begin_year" : "1906",
+        "end_year" : "1911",
+        "child id" : "hvd_88266",
+        "name" : "宣化府",
+        "transcribed" : "Xuanhua Fu"
+      },
+      {
+        "begin_year" : "1645",
+        "end_year" : "1725",
+        "child id" : "hvd_87900",
+        "name" : "广平府",
+        "transcribed" : "Guangping Fu"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1730",
+        "child id" : "hvd_87901",
+        "name" : "广平府",
+        "transcribed" : "Guangping Fu"
+      },
+      {
+        "begin_year" : "1731",
+        "end_year" : "1911",
+        "child id" : "hvd_87902",
+        "name" : "广平府",
+        "transcribed" : "Guangping Fu"
+      },
+      {
+        "begin_year" : "1733",
+        "end_year" : "1741",
+        "child id" : "hvd_88484",
+        "name" : "承德州",
+        "transcribed" : "Chengde Zhou"
+      },
+      {
+        "begin_year" : "1778",
+        "end_year" : "1911",
+        "child id" : "hvd_88485",
+        "name" : "承德府",
+        "transcribed" : "Chengde Fu"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_88288",
+        "name" : "易州直隶州",
+        "transcribed" : "Yizhou Zhilizh"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1733",
+        "child id" : "hvd_88404",
+        "name" : "晋州直隶州",
+        "transcribed" : "Jinzhou Zhiliz"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1723",
+        "child id" : "hvd_88397",
+        "name" : "正定府",
+        "transcribed" : "Zhengding Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1733",
+        "child id" : "hvd_88398",
+        "name" : "正定府",
+        "transcribed" : "Zhengding Fu"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_88399",
+        "name" : "正定府",
+        "transcribed" : "Zhengding Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1724",
+        "child id" : "hvd_88304",
+        "name" : "永平府",
+        "transcribed" : "Yongping Fu"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1742",
+        "child id" : "hvd_88305",
+        "name" : "永平府",
+        "transcribed" : "Yongping Fu"
+      },
+      {
+        "begin_year" : "1743",
+        "end_year" : "1911",
+        "child id" : "hvd_88306",
+        "name" : "永平府",
+        "transcribed" : "Yongping Fu"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1730",
+        "child id" : "hvd_88218",
+        "name" : "沧州直隶州",
+        "transcribed" : "Cangzhou Zhili"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1724",
+        "child id" : "hvd_87998",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1728",
+        "child id" : "hvd_87999",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin_year" : "1729",
+        "end_year" : "1730",
+        "child id" : "hvd_88000",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin_year" : "1730",
+        "end_year" : "1911",
+        "child id" : "hvd_88001",
+        "name" : "河间府",
+        "transcribed" : "Hejian Fu"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_88112",
+        "name" : "深州直隶州",
+        "transcribed" : "Shenzhou Zhili"
+      },
+      {
+        "begin_year" : "1724",
+        "end_year" : "1911",
+        "child id" : "hvd_88337",
+        "name" : "赵州直隶州",
+        "transcribed" : "Zhao Zhou Zhil"
+      },
+      {
+        "begin_year" : "1743",
+        "end_year" : "1911",
+        "child id" : "hvd_88316",
+        "name" : "遵化直隶州",
+        "transcribed" : "Zunhua Zhilizh"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1724",
+        "child id" : "hvd_88188",
+        "name" : "顺天府",
+        "transcribed" : "Shuntian Fu"
+      },
+      {
+        "begin_year" : "1725",
+        "end_year" : "1725",
+        "child id" : "hvd_88189",
+        "name" : "顺天府",
+        "transcribed" : "Shuntian Fu"
+      },
+      {
+        "begin_year" : "1726",
+        "end_year" : "1742",
+        "child id" : "hvd_88190",
+        "name" : "顺天府",
+        "transcribed" : "Shuntian Fu"
+      },
+      {
+        "begin_year" : "1743",
+        "end_year" : "1911",
+        "child id" : "hvd_88191",
+        "name" : "顺天府",
+        "transcribed" : "Shuntian Fu"
+      },
+      {
+        "begin_year" : "1644",
+        "end_year" : "1911",
+        "child id" : "hvd_88142",
+        "name" : "顺德府",
+        "transcribed" : "Shunde Fu"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

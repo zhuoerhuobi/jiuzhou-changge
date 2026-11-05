@@ -1,0 +1,298 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_112261",
+  "sys_id" : "hvd_112261",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "上黨郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "上党郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Shangdang Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-259",
+    "begin rule" : "3",
+    "end" : "195",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "36.10330",
+    "longitude" : "112.72593",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "山西长子县西南",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "-259",
+        "end year" : "-207",
+        "parent id" : "hvd_113649",
+        "name" : "秦",
+        "transcribed" : "Qin"
+      },
+      {
+        "begin year" : "-206",
+        "end year" : "8",
+        "parent id" : "hvd_113652",
+        "name" : "西汉",
+        "transcribed" : "Xihan"
+      },
+      {
+        "begin year" : "9",
+        "end year" : "23",
+        "parent id" : "hvd_113653",
+        "name" : "新莽",
+        "transcribed" : "Xinmang"
+      },
+      {
+        "begin year" : "24",
+        "end year" : "190",
+        "parent id" : "hvd_113654",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      },
+      {
+        "begin year" : "191",
+        "end year" : "195",
+        "parent id" : "hvd_113655",
+        "name" : "东汉",
+        "transcribed" : "Donghan"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_95348",
+        "name" : "上党亭县",
+        "transcribed" : "Shangdangting"
+      },
+      {
+        "begin_year" : "-204",
+        "end_year" : "30",
+        "child id" : "hvd_95340",
+        "name" : "余吾县",
+        "transcribed" : "Yuwu Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "195",
+        "child id" : "hvd_95318",
+        "name" : "壶关县",
+        "transcribed" : "Huguan Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "316",
+        "child id" : "hvd_95318",
+        "name" : "壶关县",
+        "transcribed" : "Huguan Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "195",
+        "child id" : "hvd_95341",
+        "name" : "屯留县",
+        "transcribed" : "Tunliu Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "527",
+        "child id" : "hvd_95341",
+        "name" : "屯留县",
+        "transcribed" : "Tunliu Xian"
+      },
+      {
+        "begin_year" : "-204",
+        "end_year" : "195",
+        "child id" : "hvd_95369",
+        "name" : "沾县",
+        "transcribed" : "Zhan Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "214",
+        "child id" : "hvd_95369",
+        "name" : "沾县",
+        "transcribed" : "Zhan Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "195",
+        "child id" : "hvd_95709",
+        "name" : "泫氏县",
+        "transcribed" : "Xuanshi Xian"
+      },
+      {
+        "begin_year" : "-204",
+        "end_year" : "195",
+        "child id" : "hvd_95521",
+        "name" : "涅县",
+        "transcribed" : "Nie Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "527",
+        "child id" : "hvd_95521",
+        "name" : "涅县",
+        "transcribed" : "Nie Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "195",
+        "child id" : "hvd_95335",
+        "name" : "潞县",
+        "transcribed" : "Lu Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "449",
+        "child id" : "hvd_95335",
+        "name" : "潞县",
+        "transcribed" : "Lu Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "195",
+        "child id" : "hvd_95463",
+        "name" : "猗氏县",
+        "transcribed" : "Yishi Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "280",
+        "child id" : "hvd_95463",
+        "name" : "猗氏县",
+        "transcribed" : "Yishi Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_95508",
+        "name" : "穀近县",
+        "transcribed" : "Yujin Xian"
+      },
+      {
+        "begin_year" : "-204",
+        "end_year" : "13",
+        "child id" : "hvd_95507",
+        "name" : "穀远县",
+        "transcribed" : "Yuyuan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "195",
+        "child id" : "hvd_95509",
+        "name" : "穀远县",
+        "transcribed" : "Yuyuan Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "264",
+        "child id" : "hvd_95509",
+        "name" : "穀远县",
+        "transcribed" : "Yuyuan Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "13",
+        "child id" : "hvd_95347",
+        "name" : "襄垣县",
+        "transcribed" : "Xiangyuan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "195",
+        "child id" : "hvd_95349",
+        "name" : "襄垣县",
+        "transcribed" : "Xiangyuan Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "432",
+        "child id" : "hvd_95349",
+        "name" : "襄垣县",
+        "transcribed" : "Xiangyuan Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "195",
+        "child id" : "hvd_95502",
+        "name" : "铜鞮县",
+        "transcribed" : "Tongdi Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "195",
+        "child id" : "hvd_95323",
+        "name" : "长子县",
+        "transcribed" : "Changzi Xian"
+      },
+      {
+        "begin_year" : "-204",
+        "end_year" : "195",
+        "child id" : "hvd_95729",
+        "name" : "阳阿县",
+        "transcribed" : "Yanga Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "264",
+        "child id" : "hvd_95729",
+        "name" : "阳阿县",
+        "transcribed" : "Yanga Xian"
+      },
+      {
+        "begin_year" : "-247",
+        "end_year" : "195",
+        "child id" : "hvd_95699",
+        "name" : "高都县",
+        "transcribed" : "Gaodu Xian"
+      },
+      {
+        "begin_year" : "196",
+        "end_year" : "463",
+        "child id" : "hvd_95699",
+        "name" : "高都县",
+        "transcribed" : "Gaodu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

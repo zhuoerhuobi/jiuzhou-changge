@@ -1,0 +1,242 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115474",
+  "sys_id" : "hvd_115474",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "京兆尹",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "京兆尹",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Jingzhaoyin",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-379",
+    "begin rule" : "3",
+    "end" : "556",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "34.31799",
+    "longitude" : "108.93719",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "39",
+        "end_year" : "219",
+        "child id" : "hvd_71250",
+        "name" : "上洛侯国",
+        "transcribed" : "Shangluo HouGu"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "264",
+        "child id" : "hvd_71251",
+        "name" : "上洛县",
+        "transcribed" : "Shangluo Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "24",
+        "child id" : "hvd_70795",
+        "name" : "下邽县",
+        "transcribed" : "Xiagui Xian"
+      },
+      {
+        "begin_year" : "25",
+        "end_year" : "158",
+        "child id" : "hvd_70796",
+        "name" : "下邽县",
+        "transcribed" : "Xiagui Xian"
+      },
+      {
+        "begin_year" : "159",
+        "end_year" : "264",
+        "child id" : "hvd_70797",
+        "name" : "下邽县",
+        "transcribed" : "Xiagui Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_70437",
+        "name" : "华坛县",
+        "transcribed" : "Huatan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "38",
+        "child id" : "hvd_70324",
+        "name" : "华阴县",
+        "transcribed" : "Huayin Xian"
+      },
+      {
+        "begin_year" : "39",
+        "end_year" : "265",
+        "child id" : "hvd_71245",
+        "name" : "商县",
+        "transcribed" : "Shang Xian"
+      },
+      {
+        "begin_year" : "9",
+        "end_year" : "22",
+        "child id" : "hvd_70622",
+        "name" : "常安县",
+        "transcribed" : "Changan Xian"
+      },
+      {
+        "begin_year" : "-200",
+        "end_year" : "187",
+        "child id" : "hvd_70725",
+        "name" : "新丰县",
+        "transcribed" : "Xinfeng Xian"
+      },
+      {
+        "begin_year" : "188",
+        "end_year" : "556",
+        "child id" : "hvd_70726",
+        "name" : "新丰县",
+        "transcribed" : "Xinfeng Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "264",
+        "child id" : "hvd_70633",
+        "name" : "杜陵",
+        "transcribed" : "Duling"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_70645",
+        "name" : "水章县",
+        "transcribed" : "Shuizhang Xian"
+      },
+      {
+        "begin_year" : "-140",
+        "end_year" : "24",
+        "child id" : "hvd_70628",
+        "name" : "湖县",
+        "transcribed" : "Hu Xian"
+      },
+      {
+        "begin_year" : "-206",
+        "end_year" : "-141",
+        "child id" : "hvd_70627",
+        "name" : "胡县",
+        "transcribed" : "Hu Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_70331",
+        "name" : "船利县",
+        "transcribed" : "Chuanli Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "13",
+        "child id" : "hvd_70429",
+        "name" : "船司空",
+        "transcribed" : "Chuansikong"
+      },
+      {
+        "begin_year" : "-379",
+        "end_year" : "264",
+        "child id" : "hvd_70749",
+        "name" : "蓝田县",
+        "transcribed" : "Lantian Xian"
+      },
+      {
+        "begin_year" : "-202",
+        "end_year" : "8",
+        "child id" : "hvd_70621",
+        "name" : "长安县",
+        "transcribed" : "Changan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "264",
+        "child id" : "hvd_70623",
+        "name" : "长安县",
+        "transcribed" : "Changan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "220",
+        "child id" : "hvd_70674",
+        "name" : "长陵",
+        "transcribed" : "Changling"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "219",
+        "child id" : "hvd_70646",
+        "name" : "霸陵县",
+        "transcribed" : "Baling Xian"
+      },
+      {
+        "begin_year" : "171",
+        "end_year" : "13",
+        "child id" : "hvd_70644",
+        "name" : "霸陵县",
+        "transcribed" : "Baling Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "22",
+        "child id" : "hvd_70632",
+        "name" : "饶安",
+        "transcribed" : "Raoan"
+      },
+      {
+        "begin_year" : "220",
+        "end_year" : "515",
+        "child id" : "hvd_70741",
+        "name" : "高陆县",
+        "transcribed" : "Gaolu Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

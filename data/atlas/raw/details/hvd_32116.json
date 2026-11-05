@@ -1,0 +1,373 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_32116",
+  "sys_id" : "hvd_32116",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "福州府",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "福州府",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Fuzhou Fu",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "府",
+    "alternate name" : "府",
+    "transcription" : "fu",
+    "English" : "prefecture"
+  },
+  "temporal" : {
+    "begin" : "1368",
+    "begin rule" : "4",
+    "end" : "1911",
+    "end rule" : "5"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "26.07395",
+    "longitude" : "119.32158",
+    "source" : "FROM_FD",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "福建省福州市老城区",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1368",
+        "end year" : "1375",
+        "parent id" : "hvd_30018",
+        "name" : "福建行省",
+        "transcribed" : "Fujian Xingshe"
+      },
+      {
+        "begin year" : "1376",
+        "end year" : "1644",
+        "parent id" : "hvd_30019",
+        "name" : "福建布政使司",
+        "transcribed" : "Fujian Buzheng"
+      },
+      {
+        "begin year" : "1645",
+        "end year" : "1911",
+        "parent id" : "hvd_30012",
+        "name" : "福建省",
+        "transcribed" : "Fujian Sheng"
+      }
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16209",
+        "name" : "仙崎",
+        "transcribed" : "Xianqi"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_40178",
+        "name" : "侯官县",
+        "transcribed" : "Houguan Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16140",
+        "name" : "北茭镇",
+        "transcribed" : "Beijiaozhen"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_40207",
+        "name" : "古田县",
+        "transcribed" : "Gutian Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16212",
+        "name" : "大樟镇",
+        "transcribed" : "Dazhangzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16145",
+        "name" : "大湖",
+        "transcribed" : "Dahu"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1472",
+        "child id" : "hvd_40223",
+        "name" : "宁德县",
+        "transcribed" : "Ningde Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16090",
+        "name" : "宏路驿",
+        "transcribed" : "Hongluyi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16141",
+        "name" : "定海",
+        "transcribed" : "Dinghai"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16146",
+        "name" : "小埕堡",
+        "transcribed" : "Xiaochengbao"
+      },
+      {
+        "begin_year" : "1734",
+        "end_year" : "1911",
+        "child id" : "hvd_40208",
+        "name" : "屏南县",
+        "transcribed" : "Pingnan Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16208",
+        "name" : "平潭",
+        "transcribed" : "Pingtan"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16142",
+        "name" : "应德镇",
+        "transcribed" : "Yingdezhen"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1378",
+        "child id" : "hvd_40180",
+        "name" : "怀安县",
+        "transcribed" : "Huai'an"
+      },
+      {
+        "begin_year" : "1379",
+        "end_year" : "1579",
+        "child id" : "hvd_40181",
+        "name" : "怀安县",
+        "transcribed" : "Huai'an"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16149",
+        "name" : "杉洋镇",
+        "transcribed" : "Shanyangzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16213",
+        "name" : "松下",
+        "transcribed" : "Songxia"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16151",
+        "name" : "梅花所",
+        "transcribed" : "Meihuasuo"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16133",
+        "name" : "水口镇",
+        "transcribed" : "Shuikouzhen"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_40212",
+        "name" : "永福县",
+        "transcribed" : "Yongfu Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16191",
+        "name" : "漈门",
+        "transcribed" : "Jimen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16214",
+        "name" : "牛头门镇",
+        "transcribed" : "Niutoumenzhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16215",
+        "name" : "牛田市",
+        "transcribed" : "Niutianshi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16155",
+        "name" : "白沙驿",
+        "transcribed" : "Baishayi"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1472",
+        "child id" : "hvd_40219",
+        "name" : "福宁县",
+        "transcribed" : "Funing Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1368",
+        "child id" : "hvd_40218",
+        "name" : "福宁州",
+        "transcribed" : "Funing Zhou"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1472",
+        "child id" : "hvd_40201",
+        "name" : "福安县",
+        "transcribed" : "Fu'an Xian"
+      },
+      {
+        "begin_year" : "1369",
+        "end_year" : "1911",
+        "child id" : "hvd_40198",
+        "name" : "福清县",
+        "transcribed" : "Fuqing Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1368",
+        "child id" : "hvd_40197",
+        "name" : "福清州",
+        "transcribed" : "Fuqing Zhou"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16156",
+        "name" : "竹崎",
+        "transcribed" : "Zhuqi"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_40204",
+        "name" : "罗源县",
+        "transcribed" : "Luoyuan Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16135",
+        "name" : "西溪镇",
+        "transcribed" : "Xixizhen"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16137",
+        "name" : "谷口镇",
+        "transcribed" : "Gukouzhen"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_40200",
+        "name" : "连江县",
+        "transcribed" : "Lianjiang Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_40828",
+        "name" : "长乐县",
+        "transcribed" : "Changle Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_40172",
+        "name" : "闽县",
+        "transcribed" : "Min Xian"
+      },
+      {
+        "begin_year" : "1368",
+        "end_year" : "1911",
+        "child id" : "hvd_40210",
+        "name" : "闽清县",
+        "transcribed" : "Minqing Xian"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16148",
+        "name" : "马鼻堡",
+        "transcribed" : "Mabibao"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16123",
+        "name" : "鱼溪",
+        "transcribed" : "Yuxi"
+      },
+      {
+        "begin_year" : "1820",
+        "end_year" : "1820",
+        "child id" : "hvd_16144",
+        "name" : "黄岐",
+        "transcribed" : "Huangqi"
+      }
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_32118",
+        "name" : "福州路",
+        "transcribed" : "Fuzhou Lu"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>福州府（1368-1472年）治所<br><br>明洪武元年（1368年），以福州路改置，为福建行中书省治，九年（1376年）为福建布政司治1。治所闽县、侯官，即今福建福州市；领县十二：闽、侯官、长乐、福清州（洪武二年降为县）、连江、罗源、古田、闽清、永福，以及福宁州（洪武二年降为县）、宁德、福安2。辖境相当今福建省福州市区、福清市和闽侯县、连江县、永泰县、闽清县、罗源县、长乐县、古田县、屏南县、平潭县，以及宁德市、霞浦县、福安县、福鼎县、柘荣县等市县地和周宁县洋溪以南地区、寿宁县斜滩溪下游地区。景泰六年（1455年），析福安县平溪里十一至十四图（即今寿宁县斜滩溪下游地区），属建宁府寿宁县，北部境域稍有缩小。<br>————————————————————<br>1，《明史》卷45·地理六·福建：“元置福建道宣慰使司，治福州路，属江浙行中书省。至正十六年正月，改宣慰司为行中书省。太祖吴元年十二月平陈有定。洪武二年五月仍置福建等处行中书省。…。九年六月，改行中书省为承宣布政使司。领府八：”首府“福州府，元福州路，属福建道。太祖吴元年为府。”（北京，中华书局，1974年，4册，1121-1122页）。<br>按：从至正二十六年以陈有定为福建行省平章政事起，至洪武二年五月重设福建行中书省之间，福建行省作连续不断处理。<br>2，《明史》卷45·地理六·福建：首府“福州府，领县九：闽，倚；侯官，倚；长乐；福清；连江；罗源；古田；闽清；永福。（北京，中华书局，1974年，4册，1121-1122页）。<br>《元史》卷62·福州路：“宋为福建路。元至元十五年，为福州路。”领县九，州二：“福宁州，唐长溪县，元升为福宁州。领县二：宁德、福安。”（北京，中华书局，1976年，5册，1504页）。《明史》卷45·地理六·福建·福宁州：“元属福建路。洪武二年八月降为县，属福州府。”（北京，中华书局，1974年，4册，1131页）。福宁和宁德、福安三县隶属福州府。本时段福州府领十二县。</body></html>",
+  "source uri" : ""
+}

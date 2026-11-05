@@ -1,0 +1,74 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_35228",
+  "sys_id" : "hvd_35228",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "常林郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "常林郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Changlin Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "742",
+    "begin rule" : "4",
+    "end" : "757",
+    "end rule" : "4"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.21534",
+    "longitude" : "109.92657",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "今广西桂平县南旧县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "常林郡（742-757年）编写者：张修桂
+
+唐天宝元年（742年）以绣州更名1。领常林、阿林、罗绣等县。州治常林县，治所即今广西桂平县南旧县。辖境相当今广西桂平市南部地区2。乾元元年（758年）复为绣州3。
+————————————————————
+1，《旧唐书》卷41?地理41?绣州：“隋郁林郡之阿林县。武德四年置林州，领常林、阿林、皇化、归诚、罗绣、卢越等县。六年改为绣州。贞观六年省归诚、卢越。七年以皇化属浔州。天宝元年改为常林郡，乾元元年复为绣州。”（中华书局，1975年，5册，1733页）。
+《唐书》卷43上?地理7上?绣州常林郡：“本林州，武德四年以郁林郡之阿林及郁平县地置，六年更名。县三：常林，武德四年置，又置罗绣、皇化、归诚三县，贞观七年以皇化隶浔州，省归诚。阿林。罗绣，武德四年析置卢越县，贞观六年县废入焉。”（中华书局，1975年，5册，1110页）。
+2，据所领县故址及其后政区变迁和《一统志》广西各县沿革，并参考光绪《广西舆地图》，辖境相当今广西桂平市南部地区。
+3，见注1。",
+  "source uri" : ""
+}

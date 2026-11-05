@@ -1,0 +1,123 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_115585",
+  "sys_id" : "hvd_115585",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "隴西郡",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "陇西郡",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Longxi Jun",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "郡",
+    "alternate name" : "郡",
+    "transcription" : "jun",
+    "English" : "commandery"
+  },
+  "temporal" : {
+    "begin" : "-688",
+    "begin rule" : "3",
+    "end" : "757",
+    "end rule" : "3"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "35.37915",
+    "longitude" : "103.85794",
+    "source" : "",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+    ],
+    "subordinate units" : [
+      {
+        "begin_year" : "23",
+        "end_year" : "289",
+        "child id" : "hvd_70079",
+        "name" : "临洮县",
+        "transcribed" : "Lintao Xian"
+      },
+      {
+        "begin_year" : "-688",
+        "end_year" : "13",
+        "child id" : "hvd_70038",
+        "name" : "冀县",
+        "transcribed" : "Ji Xian"
+      },
+      {
+        "begin_year" : "502",
+        "end_year" : "581",
+        "child id" : "hvd_70031",
+        "name" : "彰县",
+        "transcribed" : "Zhang Xian"
+      },
+      {
+        "begin_year" : "556",
+        "end_year" : "582",
+        "child id" : "hvd_70116",
+        "name" : "渭源县",
+        "transcribed" : "Weiyuan Xian"
+      },
+      {
+        "begin_year" : "742",
+        "end_year" : "757",
+        "child id" : "hvd_70116",
+        "name" : "渭源县",
+        "transcribed" : "Weiyuan Xian"
+      },
+      {
+        "begin_year" : "23",
+        "end_year" : "343",
+        "child id" : "hvd_70110",
+        "name" : "狄道县",
+        "transcribed" : "Didao Xian"
+      },
+      {
+        "begin_year" : "14",
+        "end_year" : "23",
+        "child id" : "hvd_70006",
+        "name" : "相桓县",
+        "transcribed" : "Xianghuan Xian"
+      },
+      {
+        "begin_year" : "581",
+        "end_year" : "582",
+        "child id" : "hvd_70030",
+        "name" : "障县",
+        "transcribed" : "Zhang Xian"
+      }
+    ],
+    "preceded by" : [
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "",
+  "source uri" : ""
+}

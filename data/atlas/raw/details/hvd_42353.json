@@ -1,0 +1,79 @@
+{
+  "system" : "China Historical GIS, Harvard University and Fudan University",
+  "license" : "CC BY-NC 4.0",
+  "uri" : "https://chgis.hudci.org/tgaz/placename/hvd_42353",
+  "sys_id" : "hvd_42353",
+  "sys_id of alternate" : "",
+  "spellings" : [
+    {
+      "written form" : "德慶州",
+      "script" : "traditional Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "德庆州",
+      "script" : "simplified Chinese",
+      "exonym language" : "",
+      "attested by" : "",
+      "note" : ""
+    },
+    {
+      "written form" : "Deqing Zhou",
+      "transcribed in" : "Pinyin",
+      "attested by" : "",
+      "note" : ""
+    }
+  ],
+  "feature_type" : {
+    "name" : "州",
+    "alternate name" : "州",
+    "transcription" : "zhou",
+    "English" : "sub-prefecture"
+  },
+  "temporal" : {
+    "begin" : "1376",
+    "begin rule" : "5",
+    "end" : "1911",
+    "end rule" : "6"
+  },
+  "spatial" : {
+    "object_type" : "POINT",
+    "xy_type" : "point",
+    "latitude" : "23.14679",
+    "longitude" : "111.77102",
+    "source" : "FROM_AC",
+    "present_location" : [
+      {
+        "country code" : "cn",
+        "text" : "广东省德庆县",
+        "source" : "Fudan",
+        "attestation" : ""
+      }
+    ]
+  },
+  "historical_context" : {
+    "part of" : [
+      {
+        "begin year" : "1376",
+        "end year" : "1911",
+        "parent id" : "hvd_33025",
+        "name" : "肇庆府",
+        "transcribed" : "Zhaoqing Fu"
+      }
+    ],
+    "subordinate units" : [
+    ],
+    "preceded by" : [
+      {
+        "preceded by id" : "hvd_42352",
+        "name" : "端溪县",
+        "transcribed" : "Duanxi Xian"
+      }
+    ]
+  },
+  "data source" : "CHGIS",
+  "source note" : "<html><body>德庆州（1376-1911年）治所（张修桂编写）<br><br>明洪武九年（1376年）四月，以德庆府降为州，领封川、开建二县，属肇庆府（1）。治所即今广东省德庆县（2）。清因之（3）。1911年废州留县（4）。<br><br>————————————————————<br>（1），《明史》45?地理六?广东?德庆府：“元德庆路，属广东道。洪武元年为府。九年四月降为州，以府治端溪县省入，来属。”领县二：封川、开建。（北京，中华书局，1974年，4册，1137页）。<br>（2），明清德庆州治所未见迁徙记载，据宣统元年《广东地舆全图》德庆州图：德庆州治即今广东省德庆县。（台湾，成文出版社《中国方志丛书》第108号）。<br>（3），《嘉庆一统志》卷447?肇庆府一?德庆州：“明洪武元年为德庆府，九年降为州，以端溪县省入，属肇庆府。本朝因之。”（《四部丛刊续编》，商务印书馆，1934年，167册）。<br>（4），《中华民国行政区划简表》11?广东省：德庆县“旧德庆州，民国元年改县。”（内政部编，商务印书馆，1947年，75页）。</body></html>",
+  "source uri" : ""
+}
