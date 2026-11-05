@@ -1,0 +1,48 @@
+name: jiuzhou-changge
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      SOURCE_REGISTER_PATH: /app/data/sources.json
+    volumes:
+      - ./data/sources.json:/app/data/sources.json:ro
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  db:
+    image: postgis/postgis:17-3.5
+    profiles: ["storage"]
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-jiuzhou}
+      POSTGRES_USER: ${POSTGRES_USER:-jiuzhou}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-jiuzhou_local_only}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
