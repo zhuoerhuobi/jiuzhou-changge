@@ -19,6 +19,7 @@ COPY apps/api/jiuzhou_api ./jiuzhou_api
 COPY data/sources.json /app/data/sources.json
 COPY data/atlas/places.json /app/data/atlas/places.json
 COPY data/territories/index.json data/territories/territories.geojson.gz /app/data/territories/
+COPY data/china-divisions/index.json /app/data/china-divisions/index.json
 
 RUN useradd --create-home --uid 10001 jiuzhou
 USER jiuzhou

@@ -52,6 +52,7 @@ class TerritoryIndex(Contract):
     dataset: TerritoryDataset
     change_years: list[TerritoryYear]
     periods: list[TerritoryPeriod]
+    region_bounds: tuple[float, float, float, float] | None = None
 
 
 class TerritoryProperties(Contract):

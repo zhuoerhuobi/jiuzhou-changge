@@ -33,12 +33,26 @@
     "creators": ["Seshat Global History Databank"],
     "sourceType": "dataset",
     "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
-    "coverage": "本项目收录前3400年至1912年范围内的全球政权和势力多边形，按原始有效年份查询。",
+    "coverage": "本项目仅取中国及周边的政权和势力范围，按原始有效年份查询；原边界单独保存，显示窗口裁剪边缘不作为国界。",
     "createdAt": "2026-11-05T10:48:39Z",
     "updatedAt": "2026-11-05T10:48:39Z",
     "rights": {
       "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "notes": "CC BY 4.0；使用v0.2.1，几何经简化，原始字段、出处与版本记录保留。"
+      "notes": "CC BY 4.0；使用v0.2.1区域子集，几何经简化，原始字段、出处与版本记录保留。"
+    }
+  },
+  {
+    "id": "chgis-v4-china-divisions",
+    "title": "CHGIS 中国历史政权与行政区划边界",
+    "creators": ["复旦大学中国历史地理研究所", "Harvard University"],
+    "sourceType": "dataset",
+    "url": "https://yugong.fudan.edu.cn/CHGIS/sjxz.htm",
+    "coverage": "连续时期的局部政权、州路省与府州郡；1820省府、1911省府县截面。较早时间序列主要覆盖华南和东南部分区域。",
+    "createdAt": "2026-11-05T11:43:07Z",
+    "updatedAt": "2026-11-05T11:43:07Z",
+    "rights": {
+      "termsUrl": "https://yugong.fudan.edu.cn/CHGIS/bqsm.htm",
+      "notes": "研究用途本地导入；边界几何和原始包保存在.local，仓库仅包含脚本与公开元数据。"
     }
   }
 ]

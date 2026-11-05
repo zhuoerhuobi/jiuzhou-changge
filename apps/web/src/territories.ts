@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import type { Feature, FeatureCollection, MultiPolygon, Polygon } from 'geojson';
+import type { Feature, FeatureCollection, MultiLineString, MultiPolygon, Polygon } from 'geojson';
 
 export interface TerritoryProperties {
   id: string;
@@ -15,6 +15,7 @@ export interface TerritoryProperties {
   sourceUrl: string;
   wikipediaUrl?: string | null;
   wikidataId?: string | null;
+  borderGeometry?: MultiLineString;
 }
 
 export type Territory = Feature<Polygon | MultiPolygon, TerritoryProperties> & { id: string };
@@ -24,6 +25,7 @@ export interface TerritoryFrame extends FeatureCollection<Polygon | MultiPolygon
 }
 
 export interface TerritoryIndex {
+  regionBounds?: [number, number, number, number];
   dataset: {
     id: string;
     title: string;
@@ -72,7 +74,7 @@ export function useTerritoryIndex() {
   return { index, error, retry: () => setAttempt(value => value + 1) };
 }
 
-function intervalForYear(year: number, changeYears: number[]) {
+export function intervalForYear(year: number, changeYears: number[]) {
   let low = 0;
   let high = changeYears.length;
   while (low < high) {

@@ -1,6 +1,6 @@
 """Read-only historical atlas, source register and project overview endpoints."""
 
-from typing import Literal
+from typing import Annotated, Literal
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.gzip import GZipMiddleware
@@ -8,6 +8,13 @@ from fastapi.responses import JSONResponse
 from pydantic import ValidationError
 
 from jiuzhou_api.atlas import Atlas, load_atlas
+from jiuzhou_api.china_divisions import (
+    DivisionCollection,
+    DivisionFilter,
+    DivisionIndex,
+    load_division_index,
+    load_divisions,
+)
 from jiuzhou_api.domain import Contract, Source
 from jiuzhou_api.registry import load_sources
 from jiuzhou_api.territories import (
@@ -137,4 +144,35 @@ def territories(
     except (OSError, EOFError, ValidationError, ValueError) as exc:
         raise HTTPException(
             status_code=503, detail="历史疆域数据暂不可用，请检查配置与数据格式。"
+        ) from exc
+
+
+@app.get("/api/v1/china-divisions/index", response_model=DivisionIndex, tags=["中国行政区划"])
+def china_division_index() -> DivisionIndex:
+    """Coverage by administrative level, source layers and available snapshot years."""
+    try:
+        return load_division_index()
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail="中国行政区划索引尚未载入。") from exc
+    except (OSError, ValidationError, ValueError) as exc:
+        raise HTTPException(
+            status_code=503, detail="中国行政区划索引暂不可用，请检查配置与数据格式。"
+        ) from exc
+
+
+@app.get("/api/v1/china-divisions", response_model=DivisionCollection, tags=["中国行政区划"])
+def china_divisions(
+    year: Annotated[int, Query(description="历史年份：公元前用负数，不含公元0年")],
+    level: Annotated[DivisionFilter, Query(description="行政层级，默认返回全部层级")] = "all",
+) -> JSONResponse:
+    """Use same-year snapshots per level, falling back independently to time-series records."""
+    if year == 0:
+        raise HTTPException(status_code=422, detail="历史纪年不存在公元0年。")
+    try:
+        return JSONResponse(content=load_divisions(year, level))
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail="本地中国行政区划数据尚未载入。") from exc
+    except (OSError, EOFError, ValidationError, ValueError) as exc:
+        raise HTTPException(
+            status_code=503, detail="中国行政区划数据暂不可用，请检查配置与数据格式。"
         ) from exc

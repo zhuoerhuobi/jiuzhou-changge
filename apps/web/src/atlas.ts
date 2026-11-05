@@ -71,8 +71,18 @@ export function useAtlas() {
 }
 
 export interface Camera { lng: number; lat: number; zoom: number }
-export interface AtlasState { year: number; query: string; place: string; territory: string; camera: Camera }
-export const homeCamera: Camera = { lng: 109, lat: 34.5, zoom: 3.5 };
+export interface AtlasState { year: number; query: string; place: string; territory: string; division: string; camera: Camera }
+export type RegionBounds = [number, number, number, number];
+export const defaultRegionBounds: RegionBounds = [60, 0, 150, 65];
+export const homeCamera: Camera = { lng: 108, lat: 34, zoom: 4 };
+
+export function regionCamera(camera: Camera, bounds: RegionBounds = defaultRegionBounds): Camera {
+  return {
+    lng: Math.max(bounds[0], Math.min(bounds[2], camera.lng)),
+    lat: Math.max(bounds[1], Math.min(bounds[3], camera.lat)),
+    zoom: Math.max(2, Math.min(10, camera.zoom)),
+  };
+}
 
 function numberParam(params: URLSearchParams, name: string, fallback: number, min: number, max: number) {
   const raw = params.get(name);
@@ -84,16 +94,20 @@ function numberParam(params: URLSearchParams, name: string, fallback: number, mi
 export function readAtlasState(): AtlasState {
   const params = new URLSearchParams(window.location.search);
   const year = numberParam(params, 'year', 1820, -10000, 1912);
+  const camera = {
+    lng: numberParam(params, 'lng', homeCamera.lng, -180, 180),
+    lat: numberParam(params, 'lat', homeCamera.lat, -85, 85),
+    zoom: numberParam(params, 'z', homeCamera.zoom, 1, 10),
+  };
+  const insideRegion = camera.lng >= defaultRegionBounds[0] && camera.lng <= defaultRegionBounds[2]
+    && camera.lat >= defaultRegionBounds[1] && camera.lat <= defaultRegionBounds[3] && camera.zoom >= 2;
   return {
     year: Number.isInteger(year) && year !== 0 ? year : 1820,
     query: (params.get('q') || '').slice(0, 100),
     place: params.get('place') || '',
     territory: params.get('territory') || '',
-    camera: {
-      lng: numberParam(params, 'lng', homeCamera.lng, -180, 180),
-      lat: numberParam(params, 'lat', homeCamera.lat, -85, 85),
-      zoom: numberParam(params, 'z', homeCamera.zoom, 1, 10),
-    },
+    division: params.get('division') || '',
+    camera: insideRegion ? camera : { ...homeCamera },
   };
 }
 
@@ -103,6 +117,7 @@ export function atlasUrl(state: AtlasState) {
   if (state.query) params.set('q', state.query);
   if (state.place) params.set('place', state.place);
   if (state.territory) params.set('territory', state.territory);
+  if (state.division) params.set('division', state.division);
   params.set('lng', state.camera.lng.toFixed(4));
   params.set('lat', state.camera.lat.toFixed(4));
   params.set('z', state.camera.zoom.toFixed(2));

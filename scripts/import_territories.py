@@ -2,7 +2,7 @@
 # requires-python = ">=3.12"
 # dependencies = ["shapely==2.2.0"]
 # ///
-"""Build the atlas's dated world territories from a pinned Cliopatria release.
+"""Build dated territories for China and its neighbours from a pinned release.
 
 Run: uv run scripts/import_territories.py
 Source downloads are cached in .local/cliopatria and excluded from Git.
@@ -22,7 +22,7 @@ from pathlib import Path
 
 import shapely
 from shapely import make_valid, set_precision
-from shapely.geometry import MultiPolygon, Polygon, mapping, shape
+from shapely.geometry import LineString, MultiLineString, MultiPolygon, Polygon, box, mapping, shape
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "territories"
@@ -37,11 +37,12 @@ DOWNLOAD_URL = (
 )
 MIN_YEAR = -3400
 MAX_YEAR = 1912
-SIMPLIFICATION = 0.02
+REGION_BOUNDS = (60, 0, 150, 65)
+REGION = box(*REGION_BOUNDS)
+SIMPLIFICATION = 0.003
 COORDINATE_GRID = 0.00001
 
 PERIODS = [
-    (-3000, "上古世界"),
     (-1600, "商"),
     (-1000, "周"),
     (-500, "春秋"),
@@ -79,6 +80,14 @@ def polygonal(geometry):
     if not parts:
         return None
     return parts[0] if len(parts) == 1 else MultiPolygon(parts)
+
+
+def line_parts(geometry):
+    if isinstance(geometry, LineString):
+        return [] if geometry.is_empty else [geometry]
+    if hasattr(geometry, "geoms"):
+        return [part for child in geometry.geoms for part in line_parts(child)]
+    return []
 
 
 def color_for(entity_id: str, name: str) -> str:
@@ -164,18 +173,28 @@ def main() -> None:
             display_name = "东周" if start_year < 0 else "后周"
         elif native_name == "Western Jin":
             display_name = "晋朝"
-        names.add(native_name)
         entity_key = f"{kind}:{native_name}"
         entity_id = "cliopatria-" + hashlib.sha256(entity_key.encode()).hexdigest()[:16]
         feature_id = f"cliopatria-{VERSION}-{source_row:05d}"
 
         geometry = shape(original["geometry"])
+        west, south, east, north = geometry.bounds
+        if east < REGION_BOUNDS[0] or west > REGION_BOUNDS[2] \
+                or north < REGION_BOUNDS[1] or south > REGION_BOUNDS[3]:
+            stats["outsideRegion"] += 1
+            continue
         if not geometry.is_valid:
             geometry = make_valid(geometry)
             stats["repairedSourceGeometries"] += 1
         geometry = polygonal(geometry)
         if geometry is None:
             stats["nonAreaGeometries"] += 1
+            continue
+        original_boundary = geometry.boundary
+        was_clipped = not REGION.covers(geometry)
+        geometry = polygonal(geometry.intersection(REGION))
+        if geometry is None:
+            stats["outsideRegion"] += 1
             continue
         geometry = geometry.simplify(SIMPLIFICATION, preserve_topology=True)
         geometry = polygonal(set_precision(geometry, COORDINATE_GRID, mode="valid_output"))
@@ -190,6 +209,10 @@ def main() -> None:
         bbox = [round(value, 5) for value in (west, south, east, north)]
         geojson_geometry = mapping(geometry)
         geojson_geometry["coordinates"] = round_coordinates(geojson_geometry["coordinates"])
+        # Draw source borders only: the rectangular display crop is not a historical frontier.
+        boundary = original_boundary.intersection(REGION).simplify(SIMPLIFICATION)
+        border_geometry = mapping(MultiLineString(line_parts(boundary)))
+        border_geometry["coordinates"] = round_coordinates(border_geometry["coordinates"])
 
         properties = {
             "id": feature_id,
@@ -204,6 +227,8 @@ def main() -> None:
             "color": color_for(entity_id, native_name),
             "labelPoint": [round(label.x, 5), round(label.y, 5)],
             "bbox": bbox,
+            "borderGeometry": border_geometry,
+            "regionClipped": was_clipped,
             "sourceUrl": SOURCE_URL,
             "components": split_names(raw.get("Components")),
             "memberOf": split_names(raw.get("MemberOf")),
@@ -224,6 +249,7 @@ def main() -> None:
             "geometry": geojson_geometry,
         })
         entity_ids.add(entity_id)
+        names.add(native_name)
         for boundary in (start_year, next_year(end_year)):
             if MIN_YEAR <= boundary <= MAX_YEAR and boundary != 0:
                 changes.add(boundary)
@@ -240,8 +266,8 @@ def main() -> None:
     temporary_archive.replace(OUTPUT / "territories.geojson.gz")
     write_json(OUTPUT / "index.json", {
         "dataset": {
-            "id": f"cliopatria-{VERSION}",
-            "title": "Cliopatria 世界历史疆域",
+            "id": f"cliopatria-{VERSION}-china-region",
+            "title": "中国及周边历史疆域",
             "sourceUrl": SOURCE_URL,
             "attribution": "Cliopatria / Seshat Global History Databank · CC BY 4.0",
             "license": "CC BY 4.0",
@@ -250,6 +276,7 @@ def main() -> None:
             "recordCount": len(features),
             "entityCount": len(entity_ids),
         },
+        "regionBounds": list(REGION_BOUNDS),
         "changeYears": sorted(changes),
         "periods": [
             {"year": year, "label": label} for year, label in PERIODS
@@ -276,10 +303,12 @@ def main() -> None:
             "every nonzero year. Original values remain in rawFromYear and rawToYear."
         ),
         "window": {"minYear": MIN_YEAR, "maxYear": MAX_YEAR},
+        "regionBounds": list(REGION_BOUNDS),
         "transformations": {
             "shapelyVersion": shapely.__version__,
             "simplificationToleranceDegrees": SIMPLIFICATION,
             "preserveTopology": True,
+            "regionalClip": "Intersection with study region; original borders kept separately",
             "coordinateDecimalPlaces": 5,
             "labelPoint": "Interior representative point of the largest polygon component",
             "nameTranslations": (

@@ -2,7 +2,7 @@
 
 **可追溯的中国历史数字图谱。** 沿时间、山河、人物与文明探索历史，每项结论都应能回到证据。
 
-当前已实现 **历史疆域地图**：拖动时间轴查看各时期国家、政权和势力的范围变化，点击色块查看该版疆域的年代与出处。左侧列表跟随地图视野，也可搜索全球政权和历史地名。疆域使用 Cliopatria v0.2.1，地点来自 CHGIS；Natural Earth 提供自然地理底图，无需地图服务密钥。
+当前已实现 **中国及周边历史地图**：分裂时期看政权与势力，统一时期继续展开内部州、路、省、府、郡、县等区划。疆域色块与内部分界分别显示，随年份变化；可搜索、点选并查看原始出处。疆域采用 Cliopatria 的区域子集，内部区划和地点来自 CHGIS；Natural Earth 提供自然地理参考底图。
 
 ## 本地启动
 
@@ -11,7 +11,10 @@
 ```sh
 npm ci
 uv sync --project apps/api --frozen --python 3.12
+uv run scripts/import_china_divisions.py
 ```
+
+内部区划首次使用需运行上面的导入命令；需系统具备 `bsdtar` 或支持 RAR 的 `tar`。边界包和生成几何保存在 `.local/`，不随 Git 仓库或镜像分发，后续运行复用本地缓存。
 
 两个终端分别启动：
 
@@ -29,13 +32,16 @@ npm run dev
 
 生产预览先运行 `npm run build`，再运行 `npm run preview`，地址固定为 <http://127.0.0.1:4318>（API 也需保持运行）。本项目使用独立预览端口，避免其他本地项目在通用 4173 端口注册的离线缓存覆盖页面。
 
-地图的年份、选中对象、检索词和视角保存在 URL，刷新和前进后退可恢复。疆域按源记录的有效年份切换，覆盖前 3400 年至 1912 年的已收录政权；没有把静态疆域做形状插值。地点可单独开关，底图是现代自然地理参考。
+地图的年份、选中对象、检索词和视角保存在 URL，刷新和前进后退可恢复。展示窗口为中国及周边，不提供世界视角；疆域按源记录有效年份切换。内部区划默认开启，放大后逐级显示更细边界和名称。
+
+1820 年可查看 26 个省级范围和 318 个府级区域；1911 年有 18 个省级、267 个府级、1,499 个县级区域。较早时期的连续州郡资料主要覆盖华南、东南部分区域，例如 250 年有 3 个上级区划和 25 个郡级区域，950 年有 22 个上级区划和 96 个府州区域；不代表这些时期已全国完整覆盖。1820 省界源包无法完整读取，省级范围按同年府界原 `LEV1_CH` 隶属合并，来源说明随记录保留。
 
 ## 地图数据
 
 - `data/atlas/places.json`：供 API 读取的地点记录与数据集信息。
 - `data/atlas/raw/`：本次 CHGIS API 原始响应，便于重新处理。
-- `data/territories/territories.geojson.gz`：全球政权的带有效年份多边形；`index.json` 提供变化年与朝代入口。
+- `data/territories/territories.geojson.gz`：中国及周边政权的带有效年份多边形；`index.json` 提供区域范围、变化年与朝代入口。
+- `data/china-divisions/`：历史内部分区的公开索引与来源元数据；实际几何在 `.local/china-divisions/divisions.geojson.gz`。
 - `data/territories/names-zh.json`、`name-overrides.json`：中文名称与必要的名称消歧，原始名称随记录保留。
 - `apps/web/public/atlas/`：本地自然地理底图，来源版本记录在 `sources.json`。
 
@@ -45,9 +51,10 @@ npm run dev
 python3 scripts/import_chgis.py
 python3 scripts/build_basemap.py
 uv run scripts/import_territories.py
+uv run scripts/import_china_divisions.py
 ```
 
-可用 `uv run scripts/update_territory_names.py` 从原引用文章的中文链接更新译名，再重建疆域数据。疆域导入保留来源时期与字段，按 0.02° 简化几何并保留拓扑；原包缓存于 `.local/cliopatria/`，版本与校验信息记录在 `provenance.json`。
+可用 `uv run scripts/update_territory_names.py` 更新译名，再重建疆域数据。疆域仅取研究区域，几何简化降至 0.003°，边线单独从原边界提取，避免把区域裁剪框画成国界。CHGIS 原始坐标系转换为 WGS84，同年同级有截面数据时优先使用截面，1820/1911 的截面不套用到其他年份。
 
 页面使用本地保存的数据，不随浏览请求外部历史数据库。疆域按年请求，前后端缓存时间帧；服务器启用压缩。源数据的记录年代表示该版几何适用范围，不等同于政权完整存续年表；具体覆盖可从来源展开查看。
 
@@ -85,7 +92,8 @@ docker compose --profile storage up -d db
 apps/web/          React + TypeScript + MapLibre 历史地图
 apps/api/          FastAPI 地点数据 API 与历史数据契约
 data/atlas/        地点数据集与原始响应
-data/territories/  全球历史疆域与变化索引
+data/territories/  中国及周边历史疆域与变化索引
+data/china-divisions/ 历史内部区划索引（几何在.local）
 data/sources.json  来源登记
 scripts/          地点、疆域导入及底图构建
 .github/workflows/ 构建和静态检查

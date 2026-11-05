@@ -16,10 +16,17 @@
     "minYear": -3400,
     "maxYear": 1912
   },
+  "regionBounds": [
+    60,
+    0,
+    150,
+    65
+  ],
   "transformations": {
     "shapelyVersion": "2.2.0",
-    "simplificationToleranceDegrees": 0.02,
+    "simplificationToleranceDegrees": 0.003,
     "preserveTopology": true,
+    "regionalClip": "Intersection with study region; original borders kept separately",
     "coordinateDecimalPlaces": 5,
     "labelPoint": "Interior representative point of the largest polygon component",
     "nameTranslations": "names-zh.json then name-overrides.json; source names retained as nativeName",
@@ -30,18 +37,18 @@
     "entityKey": "SHA-256 of source Type and Name, independent of Wikidata identifiers"
   },
   "statistics": {
-    "polity": 11944,
-    "relation": 385,
+    "outsideRegion": 8088,
+    "polity": 4077,
+    "relation": 164,
     "zeroYearIntervalsNormalized": 6,
-    "repairedSourceGeometries": 13,
     "outsideWindow": 1468
   },
   "output": {
     "file": "territories.geojson.gz",
-    "featureCount": 12329,
-    "entityCount": 1390,
-    "uncompressedBytes": 67008469,
-    "compressedBytes": 19351848,
-    "sha256": "eb3bd08a8625f2a579856123d68c39d242bbdbde0ddd0276660ee53b9006e294"
+    "featureCount": 4241,
+    "entityCount": 512,
+    "uncompressedBytes": 28930440,
+    "compressedBytes": 4343422,
+    "sha256": "70942a719e538baee3e766f49d89eed9cdac6d2e60128f90d0b3b30e9ff3b9da"
   }
 }
