@@ -71,7 +71,7 @@ export function useAtlas() {
 }
 
 export interface Camera { lng: number; lat: number; zoom: number }
-export interface AtlasState { year: number; query: string; place: string; camera: Camera }
+export interface AtlasState { year: number; query: string; place: string; territory: string; camera: Camera }
 export const homeCamera: Camera = { lng: 109, lat: 34.5, zoom: 3.5 };
 
 function numberParam(params: URLSearchParams, name: string, fallback: number, min: number, max: number) {
@@ -88,10 +88,11 @@ export function readAtlasState(): AtlasState {
     year: Number.isInteger(year) && year !== 0 ? year : 1820,
     query: (params.get('q') || '').slice(0, 100),
     place: params.get('place') || '',
+    territory: params.get('territory') || '',
     camera: {
       lng: numberParam(params, 'lng', homeCamera.lng, -180, 180),
-      lat: numberParam(params, 'lat', homeCamera.lat, -70, 75),
-      zoom: numberParam(params, 'z', homeCamera.zoom, 2, 10),
+      lat: numberParam(params, 'lat', homeCamera.lat, -85, 85),
+      zoom: numberParam(params, 'z', homeCamera.zoom, 1, 10),
     },
   };
 }
@@ -101,6 +102,7 @@ export function atlasUrl(state: AtlasState) {
   params.set('year', String(state.year));
   if (state.query) params.set('q', state.query);
   if (state.place) params.set('place', state.place);
+  if (state.territory) params.set('territory', state.territory);
   params.set('lng', state.camera.lng.toFixed(4));
   params.set('lat', state.camera.lat.toFixed(4));
   params.set('z', state.camera.zoom.toFixed(2));

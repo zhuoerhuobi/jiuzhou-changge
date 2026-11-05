@@ -26,5 +26,19 @@
       "termsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
       "notes": "Public domain；固定来源版本记录于 apps/web/public/atlas/sources.json。"
     }
+  },
+  {
+    "id": "cliopatria-v0.2.1",
+    "title": "Cliopatria 世界历史疆域",
+    "creators": ["Seshat Global History Databank"],
+    "sourceType": "dataset",
+    "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+    "coverage": "本项目收录前3400年至1912年范围内的全球政权和势力多边形，按原始有效年份查询。",
+    "createdAt": "2026-11-05T10:48:39Z",
+    "updatedAt": "2026-11-05T10:48:39Z",
+    "rights": {
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "CC BY 4.0；使用v0.2.1，几何经简化，原始字段、出处与版本记录保留。"
+    }
   }
 ]

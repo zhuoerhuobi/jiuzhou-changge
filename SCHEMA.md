@@ -8,6 +8,14 @@
 
 dataset 保存来源、归属、实际记录数量、年份范围、采集年份 queryYears 和覆盖说明 coverage。原始响应单独存入 `data/atlas/raw/`，可以重跑导入。地图不会把同名同坐标的不同历史记录自动合并，也不会补造缺失的年代或坐标。
 
+## 当前疆域记录
+
+`data/territories/territories.geojson.gz` 保存 Cliopatria 的时期多边形，每条包含稳定 entityId、唯一时期 id、中文名与源名、polity/relation 类型、有效起讫年、Polygon/MultiPolygon、定位点、范围框、颜色和出处。源 components/memberOf 关系保留，避免把宗主范围与地方政权合并成一个国家。
+
+按 `startYear <= year <= endYear` 获取当年的全球记录。源中6条结束于0年的区间在本项目无零年表示下结束于前1年，原值保留；这不改变任一非零年份的包含关系。`index.json` 的 changeYears 包含开始年与结束后的第一年，前后端可按变化区间复用相同图形。文件更新会刷新后端解析缓存。
+
+客户端用实际出现在视野中的多边形组织国家与势力列表；世界视角与中国视角使用同一份数据。几何简化参数、来源版本与校验值见 provenance.json，名称映射独立于几何和源时间。
+
 ## 核心关系
 
 ```text
@@ -61,6 +69,8 @@ Tour → 分步关联实体与主张
 | GET /api/health | API 存活状态，不检查数据库 |
 | GET /api/v1/overview | 当前数据集 ID、实际地点与来源数、模块状态 |
 | GET /api/v1/atlas | 地图数据集信息与全部已导入的地点记录，供前端按年份/名称筛选 |
+| GET /api/v1/territories/index | 疆域数据集、有效年范围、变化年份与朝代入口 |
+| GET /api/v1/territories?year=1100 | 当前年份的全球国家与势力 GeoJSON，含来源与时期信息 |
 | GET /api/v1/sources | 从 data/sources.json 读取的来源登记列表 |
 | GET /docs | FastAPI 交互式接口文档 |
 
