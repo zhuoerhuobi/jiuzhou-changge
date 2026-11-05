@@ -6,7 +6,18 @@
   "downloadUrl": "https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/5f433377139a6eeaeacbdc894b70f8805b72c8b5/cliopatria.geojson.zip",
   "sourceArchiveSha256": "e10a4e429fca708788ff9e7572a95fce801fae55852d217cffabc1c59cd4eed4",
   "sourceArchiveBytes": 46005176,
-  "sourceEntry": "cliopatria_polities_only_v021.geojson",
+  "sourceEntry": {
+    "nativeName": "Korean Empire",
+    "calibrationPeriods": [
+      76
+    ],
+    "sourceRows": [
+      12170,
+      12188,
+      12241,
+      12277
+    ]
+  },
   "sourceFeatureCount": 13797,
   "sourceLicense": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,10 +28,10 @@
     "maxYear": 1912
   },
   "regionBounds": [
-    60,
-    0,
-    150,
-    65
+    70,
+    10,
+    146,
+    60
   ],
   "transformations": {
     "shapelyVersion": "2.2.0",
@@ -30,25 +41,1541 @@
     "coordinateDecimalPlaces": 5,
     "labelPoint": "Interior representative point of the largest polygon component",
     "nameTranslations": "names-zh.json then name-overrides.json; source names retained as nativeName",
-    "periodNameOverrides": {
-      "Later Zhou": "东周 for BCE periods, 后周 for CE periods",
-      "Western Jin": "晋朝; the source periods also include Eastern Jin"
+    "calibration": "calibration.json; dated names, constrained intervals and withdrawals",
+    "entityKey": "SHA-256 of type and calibrated identity; original nativeName retained",
+    "coverageGaps": "Missing source geometry within polity periods; never interpolated"
+  },
+  "calibrationVersion": "2026-11-05",
+  "calibrationSha256": "e0a004004ab36ca5a0e6d5c40274288e3468b5b202cadd7e5c0cc386077a6270",
+  "calibrationSources": {
+    "museum-early": {
+      "title": "国家博物馆 · 春秋战国时期",
+      "url": "https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail3.html"
     },
-    "entityKey": "SHA-256 of source Type and Name, independent of Wikidata identifiers"
+    "early-chronology": {
+      "title": "河南博物院 · 夏商、西周时期",
+      "url": "https://www.chnmus.net/ch/exhibitions/permanent/huaxia/index.html"
+    },
+    "wu-end": {
+      "title": "国家博物馆 · 吴王夫差青铜剑",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202010/t20201013_247861.shtml"
+    },
+    "zhongshan-end": {
+      "title": "重庆中国三峡博物馆 · 战国中山国",
+      "url": "https://www.3gmuseum.cn/web/article/1431993783624245248/web/content_1431993783624245248.html"
+    },
+    "chen-end": {
+      "title": "陈国 · 年表与史记陈杞世家引文",
+      "url": "https://zh.wikipedia.org/wiki/陳國"
+    },
+    "cao-end": {
+      "title": "曹国 · 春秋年表",
+      "url": "https://zh.wikipedia.org/wiki/曹國"
+    },
+    "zheng-end": {
+      "title": "郑国 · 灭国年代",
+      "url": "https://zh.wikipedia.org/wiki/鄭國"
+    },
+    "lu-end": {
+      "title": "鲁国 · 灭国年代",
+      "url": "https://zh.wikipedia.org/wiki/魯國"
+    },
+    "wei-end": {
+      "title": "魏国 · 灭国年代",
+      "url": "https://zh.wikipedia.org/wiki/魏國"
+    },
+    "han-end": {
+      "title": "韩国（战国）· 灭国年代",
+      "url": "https://zh.wikipedia.org/wiki/韓國_(戰國)"
+    },
+    "qi-restored": {
+      "title": "齐国（秦汉之际）· 同名政权消歧",
+      "url": "https://zh.wikipedia.org/wiki/齊國_(秦漢之際)"
+    },
+    "han-founder": {
+      "title": "史记卷八 · 高祖本纪 · 汉元年分封及魏豹事",
+      "url": "https://zh.wikisource.org/wiki/史記/卷008"
+    },
+    "dates-reference": {
+      "title": "DB11/T 1219.4—2024 · 表B.2朝代表示代码表",
+      "url": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738081/tzgg85/543533806/2025022017361992127.pdf#page=22"
+    },
+    "museum-han": {
+      "title": "国家博物馆 · 秦汉时期",
+      "url": "https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail4.html"
+    },
+    "museum-jin": {
+      "title": "上海博物馆 · 两晋、南朝宋帝王",
+      "url": "https://www.shanghaimuseum.net/resource/museum_files/show_files/20171225164405403/m_p2.html"
+    },
+    "reigns-1": {
+      "title": "教育部《重编国语辞典》· 中国历代年号表（汉、三国）",
+      "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=1"
+    },
+    "reigns-2": {
+      "title": "教育部《重编国语辞典》· 中国历代年号表（两晋、南朝）",
+      "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2"
+    },
+    "reigns-3": {
+      "title": "教育部《重编国语辞典》· 中国历代年号表（北朝、隋唐）",
+      "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3"
+    },
+    "reigns-4": {
+      "title": "教育部《重编国语辞典》· 中国历代年号表（唐、五代、宋）",
+      "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4"
+    },
+    "reigns-5": {
+      "title": "教育部《重编国语辞典》· 中国历代年号表（辽、金、元、明清）",
+      "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=5"
+    },
+    "sixteen": {
+      "title": "故宫博物院 · 十六国",
+      "url": "https://www.dpm.org.cn/lemmas/244349.html"
+    },
+    "five-liang": {
+      "title": "中国敦煌石窟保护研究基金会 · 何为五凉",
+      "url": "https://dhafund.cn/cms/whhy/226.html"
+    },
+    "ten-kingdoms": {
+      "title": "中国文化研究院 · 五代十国朝代版图",
+      "url": "https://chiculture.org.hk/index.php/en/node/1436"
+    },
+    "chronology": {
+      "title": "中国历史年代简表",
+      "url": "https://id.china-embassy.gov.cn/zggk/zgjk/200404/t20040421_2343199.htm"
+    },
+    "qing-name": {
+      "title": "中华文史网 · 清朝政制与国号",
+      "url": "https://www.qinghistory.cn/c/397/397411.shtml"
+    },
+    "goryeo-dates": {
+      "title": "韩国国立中央博物馆 · 高丽、朝鲜与大韩帝国分期",
+      "url": "https://www.museum.go.kr/ENG/contents/E0201040100.do?showHallId=759"
+    },
+    "korea-early": {
+      "title": "旧金山亚洲艺术博物馆研究者 · 韩国艺术与历史年表",
+      "url": "https://www.societyforasianart.org/sites/default/files/pdfs/Han_8.23.13.pdf"
+    },
+    "nanzhao-end": {
+      "title": "新华网 · 大理太和城遗址与南诏年代",
+      "url": "https://www.xinhuanet.com/politics/2016-02/05/c_128704004.htm"
+    },
+    "uyghur-end": {
+      "title": "张掖市史志办 · 甘州回鹘兴与衰",
+      "url": "https://www.zhangye.gov.cn/szb/dzdt/gjzy/201912/t20191231_368026_ghb.html"
+    }
+  },
+  "corrections": {
+    "chronology": [
+      {
+        "nativeName": "Shang Dynasty",
+        "calibrationPeriods": [
+          0
+        ],
+        "sourceRows": [
+          56,
+          85,
+          110
+        ]
+      },
+      {
+        "nativeName": "Zhou Dynasty",
+        "calibrationPeriods": [
+          1
+        ],
+        "sourceRows": [
+          111,
+          136
+        ]
+      },
+      {
+        "nativeName": "Qin",
+        "calibrationPeriods": [
+          8,
+          9
+        ],
+        "sourceRows": [
+          155,
+          352,
+          364,
+          439,
+          456,
+          482,
+          513,
+          598,
+          685,
+          694,
+          720,
+          723
+        ]
+      },
+      {
+        "nativeName": "Qi",
+        "calibrationPeriods": [
+          11,
+          12
+        ],
+        "sourceRows": [
+          164,
+          264,
+          307,
+          360,
+          434,
+          539,
+          564,
+          654,
+          714,
+          721,
+          795
+        ]
+      },
+      {
+        "nativeName": "Chen",
+        "calibrationPeriods": [
+          2
+        ],
+        "sourceRows": [
+          167,
+          321
+        ]
+      },
+      {
+        "nativeName": "Cao",
+        "calibrationPeriods": [
+          3
+        ],
+        "sourceRows": [
+          169,
+          320
+        ]
+      },
+      {
+        "nativeName": "Lu",
+        "calibrationPeriods": [
+          6
+        ],
+        "sourceRows": [
+          170,
+          325,
+          337,
+          377,
+          560,
+          643
+        ]
+      },
+      {
+        "nativeName": "Zheng",
+        "calibrationPeriods": [
+          5
+        ],
+        "sourceRows": [
+          172,
+          341,
+          381,
+          384
+        ]
+      },
+      {
+        "nativeName": "Yan",
+        "calibrationPeriods": [
+          15,
+          16
+        ],
+        "sourceRows": [
+          176,
+          375,
+          552,
+          762,
+          803
+        ]
+      },
+      {
+        "nativeName": "Later Zhou",
+        "calibrationPeriods": [
+          19,
+          52
+        ],
+        "sourceRows": [
+          177,
+          328,
+          376,
+          414,
+          419,
+          3861
+        ]
+      },
+      {
+        "nativeName": "Wu",
+        "calibrationPeriods": [
+          4
+        ],
+        "sourceRows": [
+          179,
+          258,
+          317
+        ]
+      },
+      {
+        "nativeName": "Wei",
+        "calibrationPeriods": [
+          13,
+          14
+        ],
+        "sourceRows": [
+          366,
+          404,
+          440,
+          455,
+          483,
+          544,
+          693,
+          718,
+          776,
+          783
+        ]
+      },
+      {
+        "nativeName": "Han",
+        "calibrationPeriods": [
+          17,
+          18
+        ],
+        "sourceRows": [
+          380,
+          417,
+          427,
+          447,
+          641,
+          659,
+          801,
+          820
+        ]
+      },
+      {
+        "nativeName": "Zhongshan",
+        "calibrationPeriods": [
+          7
+        ],
+        "sourceRows": [
+          411,
+          528
+        ]
+      },
+      {
+        "nativeName": "Qin Dynasty",
+        "calibrationPeriods": [
+          10
+        ],
+        "sourceRows": [
+          731,
+          749,
+          756
+        ]
+      },
+      {
+        "nativeName": "Han Dynasty",
+        "calibrationPeriods": [
+          20,
+          21
+        ],
+        "sourceRows": [
+          825,
+          843,
+          926,
+          939,
+          955,
+          987,
+          1032,
+          1066,
+          1141,
+          1157,
+          1168,
+          1173,
+          1188,
+          1195,
+          1202,
+          1213,
+          1228,
+          1232,
+          1252,
+          1265,
+          1284,
+          1286,
+          1297,
+          1314,
+          1325
+        ]
+      },
+      {
+        "nativeName": "Goguryeo",
+        "calibrationPeriods": [
+          73
+        ],
+        "sourceRows": [
+          1069,
+          1132,
+          1159,
+          1176,
+          1254,
+          1339,
+          1417,
+          1438,
+          1537,
+          1549,
+          1570,
+          1583,
+          1624,
+          1652,
+          1664,
+          1716,
+          1871,
+          1896,
+          1905,
+          1974,
+          2092,
+          2236,
+          2273,
+          2360,
+          2388,
+          2579
+        ]
+      },
+      {
+        "nativeName": "Xin Dynasty",
+        "calibrationPeriods": [
+          22
+        ],
+        "sourceRows": [
+          1120,
+          1126,
+          1136
+        ]
+      },
+      {
+        "nativeName": "Cao Cao",
+        "calibrationPeriods": [
+          23
+        ],
+        "sourceRows": [
+          1299,
+          1309,
+          1318
+        ]
+      },
+      {
+        "nativeName": "Eastern Wu",
+        "calibrationPeriods": [
+          24,
+          25
+        ],
+        "sourceRows": [
+          1312,
+          1344,
+          1373,
+          1383
+        ]
+      },
+      {
+        "nativeName": "Shu Han",
+        "calibrationPeriods": [
+          26
+        ],
+        "sourceRows": [
+          1327,
+          1343,
+          1364
+        ]
+      },
+      {
+        "nativeName": "Cao Wei",
+        "calibrationPeriods": [
+          27
+        ],
+        "sourceRows": [
+          1331,
+          1342,
+          1371
+        ]
+      },
+      {
+        "nativeName": "Western Jin",
+        "calibrationPeriods": [
+          28,
+          29
+        ],
+        "sourceRows": [
+          1376,
+          1393,
+          1407,
+          1416,
+          1432,
+          1437,
+          1439,
+          1449,
+          1453,
+          1477,
+          1509,
+          1518,
+          1538,
+          1550,
+          1564,
+          1574,
+          1623,
+          1663,
+          1690
+        ]
+      },
+      {
+        "nativeName": "Former Zhao",
+        "calibrationPeriods": [
+          30
+        ],
+        "sourceRows": [
+          1428,
+          1434,
+          1444
+        ]
+      },
+      {
+        "nativeName": "Former Liang",
+        "calibrationPeriods": [
+          31
+        ],
+        "sourceRows": [
+          1445,
+          1517
+        ]
+      },
+      {
+        "nativeName": "Western Qin",
+        "calibrationPeriods": [
+          32
+        ],
+        "sourceRows": [
+          1542,
+          1576,
+          1609,
+          1653,
+          1684,
+          1697,
+          1717
+        ]
+      },
+      {
+        "nativeName": "Later Liang",
+        "calibrationPeriods": [
+          33
+        ],
+        "sourceRows": [
+          1552,
+          1612,
+          1622
+        ]
+      },
+      {
+        "nativeName": "Northern Liang",
+        "calibrationPeriods": [
+          35
+        ],
+        "sourceRows": [
+          1604,
+          1636,
+          1704,
+          1730
+        ]
+      },
+      {
+        "nativeName": "Southern Liang",
+        "calibrationPeriods": [
+          34
+        ],
+        "sourceRows": [
+          1605,
+          1658
+        ]
+      },
+      {
+        "nativeName": "Northern Yan",
+        "calibrationPeriods": [
+          36
+        ],
+        "sourceRows": [
+          1657,
+          1720
+        ]
+      },
+      {
+        "nativeName": "Xia",
+        "calibrationPeriods": [
+          37
+        ],
+        "sourceRows": [
+          1660,
+          1687,
+          1691,
+          1713
+        ]
+      },
+      {
+        "nativeName": "Liu Song Dynasty",
+        "calibrationPeriods": [
+          38
+        ],
+        "sourceRows": [
+          1709,
+          1724,
+          1777,
+          1860
+        ]
+      },
+      {
+        "nativeName": "Southern Qi",
+        "calibrationPeriods": [
+          39
+        ],
+        "sourceRows": [
+          1897,
+          1928
+        ]
+      },
+      {
+        "nativeName": "Liang Dynasty",
+        "calibrationPeriods": [
+          40
+        ],
+        "sourceRows": [
+          1937,
+          2005,
+          2010,
+          2043,
+          2080
+        ]
+      },
+      {
+        "nativeName": "Eastern Wei",
+        "calibrationPeriods": [
+          41
+        ],
+        "sourceRows": [
+          1982,
+          2059
+        ]
+      },
+      {
+        "nativeName": "Western Wei",
+        "calibrationPeriods": [
+          42
+        ],
+        "sourceRows": [
+          1991,
+          2016,
+          2099
+        ]
+      },
+      {
+        "nativeName": "Chen Dynasty",
+        "calibrationPeriods": [
+          44
+        ],
+        "sourceRows": [
+          2110,
+          2169
+        ]
+      },
+      {
+        "nativeName": "Northern Zhou",
+        "calibrationPeriods": [
+          43
+        ],
+        "sourceRows": [
+          2114,
+          2147
+        ]
+      },
+      {
+        "nativeName": "Sui Dynasty",
+        "calibrationPeriods": [
+          45
+        ],
+        "sourceRows": [
+          2174,
+          2192,
+          2216,
+          2247,
+          2257,
+          2285,
+          2297,
+          2314
+        ]
+      },
+      {
+        "nativeName": "Tang Dynasty",
+        "calibrationPeriods": [
+          46,
+          47,
+          48
+        ],
+        "sourceRows": [
+          2281,
+          2303,
+          2316,
+          2329,
+          2344,
+          2378,
+          2421,
+          2431,
+          2478,
+          2503,
+          2520,
+          2548,
+          2562,
+          2599,
+          2626,
+          2642,
+          2763,
+          2790,
+          2827,
+          2835,
+          2854,
+          2870,
+          3095,
+          3142,
+          3214,
+          3248,
+          3310,
+          3358,
+          3369,
+          3390,
+          3410,
+          3583
+        ]
+      },
+      {
+        "nativeName": "Nanzhao",
+        "calibrationPeriods": [
+          71
+        ],
+        "sourceRows": [
+          2753,
+          2762,
+          2833,
+          3002,
+          3094,
+          3152,
+          3199,
+          3242,
+          3594
+        ]
+      },
+      {
+        "nativeName": "Uyghur Khaganate",
+        "calibrationPeriods": [
+          72
+        ],
+        "sourceRows": [
+          2773,
+          2820,
+          2843,
+          2859,
+          2913,
+          2931,
+          2995,
+          3119
+        ]
+      },
+      {
+        "nativeName": "Min",
+        "calibrationPeriods": [
+          55
+        ],
+        "sourceRows": [
+          3596,
+          3742
+        ]
+      },
+      {
+        "nativeName": "Later Jin",
+        "calibrationPeriods": [
+          50
+        ],
+        "sourceRows": [
+          3597,
+          3744
+        ]
+      },
+      {
+        "nativeName": "Southern Han",
+        "calibrationPeriods": [
+          56
+        ],
+        "sourceRows": [
+          3601,
+          3790,
+          3848,
+          3949
+        ]
+      },
+      {
+        "nativeName": "Later Liang Dynasty",
+        "calibrationPeriods": [
+          49
+        ],
+        "sourceRows": [
+          3620,
+          3663
+        ]
+      },
+      {
+        "nativeName": "Wuyue",
+        "calibrationPeriods": [
+          58
+        ],
+        "sourceRows": [
+          3631,
+          3817,
+          3874,
+          3932
+        ]
+      },
+      {
+        "nativeName": "Southern Chu",
+        "calibrationPeriods": [
+          57
+        ],
+        "sourceRows": [
+          3641,
+          3714,
+          3832
+        ]
+      },
+      {
+        "nativeName": "Southern Wu",
+        "calibrationPeriods": [
+          53
+        ],
+        "sourceRows": [
+          3646,
+          3829
+        ]
+      },
+      {
+        "nativeName": "Goryeo",
+        "calibrationPeriods": [
+          74
+        ],
+        "sourceRows": [
+          3697,
+          3787,
+          4895,
+          5401,
+          5549,
+          6520,
+          6658,
+          6707
+        ]
+      },
+      {
+        "nativeName": "Jingnan",
+        "calibrationPeriods": [
+          59
+        ],
+        "sourceRows": [
+          3728,
+          3759,
+          3929
+        ]
+      },
+      {
+        "nativeName": "Later Han",
+        "calibrationPeriods": [
+          51
+        ],
+        "sourceRows": [
+          3830
+        ]
+      },
+      {
+        "nativeName": "Southern Tang",
+        "calibrationPeriods": [
+          54
+        ],
+        "sourceRows": [
+          3842,
+          3951
+        ]
+      },
+      {
+        "nativeName": "Northern Han",
+        "calibrationPeriods": [
+          61
+        ],
+        "sourceRows": [
+          3859,
+          3962
+        ]
+      },
+      {
+        "nativeName": "Northern Song",
+        "calibrationPeriods": [
+          62
+        ],
+        "sourceRows": [
+          3909,
+          3956,
+          4007,
+          4034,
+          4364,
+          4444,
+          4833
+        ]
+      },
+      {
+        "nativeName": "Western Xia",
+        "calibrationPeriods": [
+          64
+        ],
+        "sourceRows": [
+          4040,
+          4308,
+          4348,
+          4798,
+          4847,
+          5277,
+          5417,
+          5454
+        ]
+      },
+      {
+        "nativeName": "Great Jin",
+        "calibrationPeriods": [
+          65
+        ],
+        "sourceRows": [
+          4811,
+          4855,
+          5293,
+          5434,
+          5520
+        ]
+      },
+      {
+        "nativeName": "Southern Song",
+        "calibrationPeriods": [
+          63
+        ],
+        "sourceRows": [
+          4844,
+          5682,
+          5690,
+          5810,
+          5854
+        ]
+      },
+      {
+        "nativeName": "Mongol Empire",
+        "calibrationPeriods": [
+          66
+        ],
+        "sourceRows": [
+          5272,
+          5364,
+          5430,
+          5466,
+          5505,
+          5630,
+          5686,
+          5692,
+          5808,
+          5856,
+          5914,
+          5963
+        ]
+      },
+      {
+        "nativeName": "Yuan Dynasty",
+        "calibrationPeriods": [
+          67
+        ],
+        "sourceRows": [
+          5989,
+          6415,
+          6542
+        ]
+      },
+      {
+        "nativeName": "Ming Dynasty",
+        "calibrationPeriods": [
+          68
+        ],
+        "sourceRows": [
+          6577,
+          6682,
+          6873,
+          6882,
+          6943,
+          7038,
+          7073,
+          7188,
+          7213,
+          7414,
+          7826,
+          8109,
+          8168,
+          8282,
+          8347,
+          8390,
+          8413,
+          8484,
+          8531,
+          8650,
+          8673,
+          8716,
+          8722,
+          8776,
+          8803,
+          8839,
+          8896
+        ]
+      },
+      {
+        "nativeName": "Joseon",
+        "calibrationPeriods": [
+          75
+        ],
+        "sourceRows": [
+          6753,
+          6963,
+          7147,
+          7846,
+          8317,
+          8454,
+          8504,
+          8687,
+          8766,
+          8825,
+          8854,
+          11661,
+          12132
+        ]
+      },
+      {
+        "nativeName": "Later Jin Dynasty",
+        "calibrationPeriods": [
+          69,
+          70
+        ],
+        "sourceRows": [
+          8647,
+          8668,
+          8717,
+          8729,
+          8779,
+          8791,
+          8835,
+          8895
+        ]
+      },
+      {
+        "nativeName": "Korean Empire",
+        "calibrationPeriods": [
+          76
+        ],
+        "sourceRows": [
+          12170,
+          12188,
+          12241,
+          12277
+        ]
+      }
+    ],
+    "withdrawals": [
+      {
+        "sourceRow": 178,
+        "nativeName": "Xu",
+        "startYear": -750,
+        "endYear": -451,
+        "action": "withdraw",
+        "note": "源名徐国的多边形集中在鲁南，且延续至前285年，与徐国活动区域及灭国年代相冲突；不能擅自改名为薛国，暂撤。",
+        "coverageLabel": "徐国原图所涉区域"
+      },
+      {
+        "sourceRow": 327,
+        "nativeName": "Xu",
+        "startYear": -450,
+        "endYear": -405,
+        "action": "withdraw",
+        "note": "源名徐国的多边形集中在鲁南，且延续至前285年，与徐国活动区域及灭国年代相冲突；不能擅自改名为薛国，暂撤。",
+        "coverageLabel": "徐国原图所涉区域"
+      },
+      {
+        "sourceRow": 374,
+        "nativeName": "Xu",
+        "startYear": -404,
+        "endYear": -292,
+        "action": "withdraw",
+        "note": "源名徐国的多边形集中在鲁南，且延续至前285年，与徐国活动区域及灭国年代相冲突；不能擅自改名为薛国，暂撤。",
+        "coverageLabel": "徐国原图所涉区域"
+      },
+      {
+        "sourceRow": 553,
+        "nativeName": "Xu",
+        "startYear": -291,
+        "endYear": -285,
+        "action": "withdraw",
+        "note": "源名徐国的多边形集中在鲁南，且延续至前285年，与徐国活动区域及灭国年代相冲突；不能擅自改名为薛国，暂撤。",
+        "coverageLabel": "徐国原图所涉区域"
+      },
+      {
+        "sourceRow": 763,
+        "nativeName": "Han",
+        "startYear": -208,
+        "endYear": -207,
+        "action": "withdraw",
+        "note": "前208—前207年源名Han的几何大面积沿用秦朝范围，不能认作战国韩国或刘邦汉国，暂撤。",
+        "coverageLabel": null
+      },
+      {
+        "sourceRow": 770,
+        "nativeName": "Zhai",
+        "startYear": -208,
+        "endYear": -207,
+        "action": "withdraw",
+        "note": "翟国被标在前208—前207年，且几何覆盖中国南方大片区域，与项羽分封及翟国空间范围冲突，暂撤。",
+        "coverageLabel": null
+      },
+      {
+        "sourceRow": 950,
+        "nativeName": "Great Yuan",
+        "startYear": -110,
+        "endYear": -64,
+        "action": "withdraw",
+        "note": "原记录位于费尔干纳却链接元朝，并出现在公元前110年至公元50年；实体识别冲突，暂撤，不能仅凭相似译音改作大宛。",
+        "coverageLabel": "费尔干纳一带"
+      },
+      {
+        "sourceRow": 1016,
+        "nativeName": "Great Yuan",
+        "startYear": -63,
+        "endYear": -51,
+        "action": "withdraw",
+        "note": "原记录位于费尔干纳却链接元朝，并出现在公元前110年至公元50年；实体识别冲突，暂撤，不能仅凭相似译音改作大宛。",
+        "coverageLabel": "费尔干纳一带"
+      },
+      {
+        "sourceRow": 1038,
+        "nativeName": "Great Yuan",
+        "startYear": -50,
+        "endYear": 42,
+        "action": "withdraw",
+        "note": "原记录位于费尔干纳却链接元朝，并出现在公元前110年至公元50年；实体识别冲突，暂撤，不能仅凭相似译音改作大宛。",
+        "coverageLabel": "费尔干纳一带"
+      },
+      {
+        "sourceRow": 1118,
+        "nativeName": "Han Dynasty",
+        "startYear": 6,
+        "endYear": 13,
+        "action": "withdraw",
+        "note": "公元6—13年汉朝源图只剩北方零散地块，主体疆域缺失，不能作为完整西汉疆域。",
+        "coverageLabel": null
+      },
+      {
+        "sourceRow": 1153,
+        "nativeName": "Great Yuan",
+        "startYear": 43,
+        "endYear": 50,
+        "action": "withdraw",
+        "note": "原记录位于费尔干纳却链接元朝，并出现在公元前110年至公元50年；实体识别冲突，暂撤，不能仅凭相似译音改作大宛。",
+        "coverageLabel": "费尔干纳一带"
+      },
+      {
+        "sourceRow": 1235,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 117,
+        "endYear": 183,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 1289,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 184,
+        "endYear": 196,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 1303,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 197,
+        "endYear": 223,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 1325,
+        "nativeName": "Han Dynasty",
+        "startYear": 221,
+        "endYear": 223,
+        "action": "withdraw",
+        "note": "汉朝灭亡后的源图仍以汉朝名义覆盖南方，暂撤越界时段。",
+        "coverageLabel": "汉末南方"
+      },
+      {
+        "sourceRow": 1329,
+        "nativeName": "Han Dynasty",
+        "startYear": 224,
+        "endYear": 237,
+        "action": "withdraw",
+        "note": "224—237年源图仍将南方大片区域标作汉朝，归属不可靠，暂撤。",
+        "coverageLabel": "汉末南方"
+      },
+      {
+        "sourceRow": 1429,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 306,
+        "endYear": 386,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 1553,
+        "nativeName": "Later Yan",
+        "startYear": 387,
+        "endYear": 389,
+        "action": "withdraw",
+        "note": "源图含远达新疆、阿尔泰的异常组成部分，与后燕主体相距数千公里；无法确认哪些边界可靠，暂撤。",
+        "coverageLabel": "后燕原图所涉区域"
+      },
+      {
+        "sourceRow": 1554,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 387,
+        "endYear": 401,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 1562,
+        "nativeName": "Later Yan",
+        "startYear": 390,
+        "endYear": 393,
+        "action": "withdraw",
+        "note": "源图含远达新疆、阿尔泰的异常组成部分，与后燕主体相距数千公里；无法确认哪些边界可靠，暂撤。",
+        "coverageLabel": "后燕原图所涉区域"
+      },
+      {
+        "sourceRow": 1581,
+        "nativeName": "Later Yan",
+        "startYear": 394,
+        "endYear": 394,
+        "action": "withdraw",
+        "note": "源图含远达新疆、阿尔泰的异常组成部分，与后燕主体相距数千公里；无法确认哪些边界可靠，暂撤。",
+        "coverageLabel": "后燕原图所涉区域"
+      },
+      {
+        "sourceRow": 1587,
+        "nativeName": "Later Yan",
+        "startYear": 395,
+        "endYear": 401,
+        "action": "withdraw",
+        "note": "源图含远达新疆、阿尔泰的异常组成部分，与后燕主体相距数千公里；无法确认哪些边界可靠，暂撤。",
+        "coverageLabel": "后燕原图所涉区域"
+      },
+      {
+        "sourceRow": 1633,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 402,
+        "endYear": 450,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 1634,
+        "nativeName": "Later Yan",
+        "startYear": 402,
+        "endYear": 406,
+        "action": "withdraw",
+        "note": "源图含远达新疆、阿尔泰的异常组成部分，与后燕主体相距数千公里；无法确认哪些边界可靠，暂撤。",
+        "coverageLabel": "后燕原图所涉区域"
+      },
+      {
+        "sourceRow": 1641,
+        "nativeName": "Later Yan",
+        "startYear": 407,
+        "endYear": 409,
+        "action": "withdraw",
+        "note": "源图含远达新疆、阿尔泰的异常组成部分，与后燕主体相距数千公里；无法确认哪些边界可靠，暂撤。",
+        "coverageLabel": "后燕原图所涉区域"
+      },
+      {
+        "sourceRow": 1781,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 451,
+        "endYear": 468,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 1848,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 469,
+        "endYear": 475,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 1868,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 476,
+        "endYear": 554,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 2070,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 555,
+        "endYear": 560,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 2100,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 561,
+        "endYear": 591,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 2197,
+        "nativeName": "Protectorate of the Western Regions",
+        "startYear": 592,
+        "endYear": 601,
+        "action": "withdraw",
+        "note": "源数据将西域多个时期的不同政权合称西域都护府，并延续至601年；缺少逐期归属依据，暂撤。",
+        "coverageLabel": "西域各地"
+      },
+      {
+        "sourceRow": 3784,
+        "nativeName": "Later Shu",
+        "startYear": 936,
+        "endYear": 946,
+        "action": "withdraw",
+        "note": "源图把长安长期列入后蜀，将短暂降附、军事行动与稳定控制混为同一范围，暂撤整条边界而不按现代区划切割。",
+        "coverageLabel": null
+      },
+      {
+        "sourceRow": 3837,
+        "nativeName": "Later Shu",
+        "startYear": 947,
+        "endYear": 961,
+        "action": "withdraw",
+        "note": "源图把长安长期列入后蜀，将短暂降附、军事行动与稳定控制混为同一范围，暂撤整条边界而不按现代区划切割。",
+        "coverageLabel": null
+      },
+      {
+        "sourceRow": 3921,
+        "nativeName": "Later Shu",
+        "startYear": 962,
+        "endYear": 969,
+        "action": "withdraw",
+        "note": "源图把长安长期列入后蜀，将短暂降附、军事行动与稳定控制混为同一范围，暂撤整条边界而不按现代区划切割。",
+        "coverageLabel": null
+      },
+      {
+        "sourceRow": 3959,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 970,
+        "endYear": 979,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 3991,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 980,
+        "endYear": 1055,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 4458,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1056,
+        "endYear": 1071,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 4612,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1072,
+        "endYear": 1187,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 5109,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1188,
+        "endYear": 1205,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 5313,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1206,
+        "endYear": 1219,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 5490,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1220,
+        "endYear": 1235,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 5579,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1236,
+        "endYear": 1240,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 5651,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1241,
+        "endYear": 1278,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 5889,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1279,
+        "endYear": 1293,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 6027,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1294,
+        "endYear": 1313,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 6131,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1314,
+        "endYear": 1362,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 6506,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1363,
+        "endYear": 1374,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 6634,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1375,
+        "endYear": 1384,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 6730,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1385,
+        "endYear": 1401,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 6823,
+        "nativeName": "Ngô Dynasty",
+        "startYear": 1402,
+        "endYear": 1406,
+        "action": "withdraw",
+        "note": "源数据将越南吴朝名称延用至1406年；后续诸朝不能按这条记录绘制，暂撤970年后的同名记录。",
+        "coverageLabel": "越南北部"
+      },
+      {
+        "sourceRow": 9161,
+        "nativeName": "Southern Ming",
+        "startYear": 1673,
+        "endYear": 1676,
+        "action": "withdraw",
+        "note": "1673—1676年南明源图把台湾明郑与西南起兵范围合成同一政权，归属混淆，暂撤。",
+        "coverageLabel": "西南与台湾部分地区"
+      },
+      {
+        "sourceRow": 9180,
+        "nativeName": "Southern Ming",
+        "startYear": 1677,
+        "endYear": 1682,
+        "action": "withdraw",
+        "note": "1677—1682年南明源图把台湾明郑与西南起兵范围合成同一政权，归属混淆，暂撤。",
+        "coverageLabel": "西南与台湾部分地区"
+      }
+    ]
   },
   "statistics": {
-    "outsideRegion": 8088,
-    "polity": 4077,
-    "relation": 164,
-    "zeroYearIntervalsNormalized": 6,
-    "outsideWindow": 1468
+    "outsideFocusedScope": 10012,
+    "calibratedFeatures": 388,
+    "polity": 1654,
+    "diplomaticRelationsOmitted": 385,
+    "aggregateContainersOmitted": 1348,
+    "withdrawnSourceIntervals": 52,
+    "zeroYearIntervalsNormalized": 1,
+    "outsideRegion": 166,
+    "outsideWindow": 173
   },
   "output": {
     "file": "territories.geojson.gz",
-    "featureCount": 4241,
-    "entityCount": 512,
-    "uncompressedBytes": 28930440,
-    "compressedBytes": 4343422,
-    "sha256": "70942a719e538baee3e766f49d89eed9cdac6d2e60128f90d0b3b30e9ff3b9da"
+    "featureCount": 1654,
+    "entityCount": 232,
+    "uncompressedBytes": 13325584,
+    "compressedBytes": 1742857,
+    "sha256": "cc9cf0c395ec400380fde2459f12022f61f35d513240be55ea44d09417341963"
   }
 }

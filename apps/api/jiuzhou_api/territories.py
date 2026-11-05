@@ -48,11 +48,19 @@ class TerritoryPeriod(Contract):
     label: str = Field(min_length=1)
 
 
+class TerritoryCoverageGap(Contract):
+    name: str = Field(min_length=1)
+    start_year: TerritoryYear
+    end_year: TerritoryYear
+
+
 class TerritoryIndex(Contract):
     dataset: TerritoryDataset
     change_years: list[TerritoryYear]
     periods: list[TerritoryPeriod]
     region_bounds: tuple[float, float, float, float] | None = None
+    coverage_gaps: list[TerritoryCoverageGap] = Field(default_factory=list)
+    coverage_note: str | None = None
 
 
 class TerritoryProperties(Contract):

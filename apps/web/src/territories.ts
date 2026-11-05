@@ -16,6 +16,8 @@ export interface TerritoryProperties {
   wikipediaUrl?: string | null;
   wikidataId?: string | null;
   borderGeometry?: MultiLineString;
+  calibrationNote?: string;
+  calibrationSources?: { title: string; url: string }[];
 }
 
 export type Territory = Feature<Polygon | MultiPolygon, TerritoryProperties> & { id: string };
@@ -39,6 +41,8 @@ export interface TerritoryIndex {
   };
   changeYears: number[];
   periods: { year: number; label: string }[];
+  coverageGaps?: { name: string; startYear: number; endYear: number }[];
+  coverageNote?: string;
 }
 
 export const emptyTerritories: Territory[] = [];

@@ -1,106 +1,600 @@
 {
   "dataset": {
-    "id": "cliopatria-v0.2.1-china-region",
+    "id": "cliopatria-v0.2.1-china-cc9cf0c395ec",
     "title": "中国及周边历史疆域",
     "sourceUrl": "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5",
     "attribution": "Cliopatria / Seshat Global History Databank · CC BY 4.0",
     "license": "CC BY 4.0",
     "minYear": -3400,
     "maxYear": 1912,
-    "recordCount": 4241,
-    "entityCount": 512
+    "recordCount": 1654,
+    "entityCount": 232
   },
   "regionBounds": [
-    60,
-    0,
-    150,
-    65
+    70,
+    10,
+    146,
+    60
   ],
+  "coverageGaps": [
+    {
+      "name": "西周",
+      "startYear": -1046,
+      "endYear": -1001
+    },
+    {
+      "name": "秦朝",
+      "startYear": -208,
+      "endYear": -206
+    },
+    {
+      "name": "齐国（秦汉之际）",
+      "startYear": -209,
+      "endYear": -207
+    },
+    {
+      "name": "齐国（秦汉之际）",
+      "startYear": -203,
+      "endYear": -203
+    },
+    {
+      "name": "燕国",
+      "startYear": -222,
+      "endYear": -222
+    },
+    {
+      "name": "韩国（战国）",
+      "startYear": -230,
+      "endYear": -230
+    },
+    {
+      "name": "东周王畿",
+      "startYear": -770,
+      "endYear": -751
+    },
+    {
+      "name": "东周王畿",
+      "startYear": -256,
+      "endYear": -256
+    },
+    {
+      "name": "西汉",
+      "startYear": 6,
+      "endYear": 8
+    },
+    {
+      "name": "东汉",
+      "startYear": 25,
+      "endYear": 29
+    },
+    {
+      "name": "蜀汉",
+      "startYear": 221,
+      "endYear": 223
+    },
+    {
+      "name": "蜀汉",
+      "startYear": 263,
+      "endYear": 263
+    },
+    {
+      "name": "曹魏",
+      "startYear": 220,
+      "endYear": 223
+    },
+    {
+      "name": "曹魏",
+      "startYear": 265,
+      "endYear": 265
+    },
+    {
+      "name": "前赵",
+      "startYear": 304,
+      "endYear": 305
+    },
+    {
+      "name": "前凉",
+      "startYear": 301,
+      "endYear": 323
+    },
+    {
+      "name": "西秦",
+      "startYear": 385,
+      "endYear": 386
+    },
+    {
+      "name": "西秦",
+      "startYear": 402,
+      "endYear": 409
+    },
+    {
+      "name": "后凉",
+      "startYear": 386,
+      "endYear": 386
+    },
+    {
+      "name": "南凉",
+      "startYear": 414,
+      "endYear": 414
+    },
+    {
+      "name": "北燕",
+      "startYear": 409,
+      "endYear": 409
+    },
+    {
+      "name": "夏（十六国）",
+      "startYear": 407,
+      "endYear": 409
+    },
+    {
+      "name": "刘宋",
+      "startYear": 420,
+      "endYear": 425
+    },
+    {
+      "name": "南齐",
+      "startYear": 479,
+      "endYear": 479
+    },
+    {
+      "name": "南梁",
+      "startYear": 502,
+      "endYear": 509
+    },
+    {
+      "name": "北周",
+      "startYear": 557,
+      "endYear": 560
+    },
+    {
+      "name": "南陈",
+      "startYear": 557,
+      "endYear": 560
+    },
+    {
+      "name": "隋朝",
+      "startYear": 581,
+      "endYear": 586
+    },
+    {
+      "name": "唐朝",
+      "startYear": 618,
+      "endYear": 622
+    },
+    {
+      "name": "后梁",
+      "startYear": 907,
+      "endYear": 910
+    },
+    {
+      "name": "后晋",
+      "startYear": 947,
+      "endYear": 947
+    },
+    {
+      "name": "后周",
+      "startYear": 951,
+      "endYear": 959
+    },
+    {
+      "name": "杨吴",
+      "startYear": 902,
+      "endYear": 910
+    },
+    {
+      "name": "南唐",
+      "startYear": 937,
+      "endYear": 959
+    },
+    {
+      "name": "闽国",
+      "startYear": 909,
+      "endYear": 910
+    },
+    {
+      "name": "马楚",
+      "startYear": 907,
+      "endYear": 910
+    },
+    {
+      "name": "吴越",
+      "startYear": 907,
+      "endYear": 910
+    },
+    {
+      "name": "荆南",
+      "startYear": 924,
+      "endYear": 925
+    },
+    {
+      "name": "后蜀",
+      "startYear": 934,
+      "endYear": 965
+    },
+    {
+      "name": "北汉",
+      "startYear": 951,
+      "endYear": 959
+    },
+    {
+      "name": "北宋",
+      "startYear": 960,
+      "endYear": 960
+    },
+    {
+      "name": "南宋",
+      "startYear": 1127,
+      "endYear": 1138
+    },
+    {
+      "name": "南宋",
+      "startYear": 1279,
+      "endYear": 1279
+    },
+    {
+      "name": "西夏",
+      "startYear": 1227,
+      "endYear": 1227
+    },
+    {
+      "name": "金朝",
+      "startYear": 1115,
+      "endYear": 1125
+    },
+    {
+      "name": "元朝",
+      "startYear": 1271,
+      "endYear": 1293
+    },
+    {
+      "name": "明朝",
+      "startYear": 1368,
+      "endYear": 1374
+    },
+    {
+      "name": "后金",
+      "startYear": 1616,
+      "endYear": 1618
+    },
+    {
+      "name": "南诏",
+      "startYear": 738,
+      "endYear": 740
+    },
+    {
+      "name": "回鹘汗国",
+      "startYear": 744,
+      "endYear": 749
+    },
+    {
+      "name": "高句丽",
+      "startYear": -37,
+      "endYear": -37
+    },
+    {
+      "name": "高丽",
+      "startYear": 918,
+      "endYear": 921
+    },
+    {
+      "name": "高丽",
+      "startYear": 1260,
+      "endYear": 1362
+    },
+    {
+      "name": "朝鲜王朝",
+      "startYear": 1392,
+      "endYear": 1394
+    },
+    {
+      "name": "大韩帝国",
+      "startYear": 1897,
+      "endYear": 1897
+    },
+    {
+      "name": "徐国原图所涉区域",
+      "startYear": -750,
+      "endYear": -451
+    },
+    {
+      "name": "徐国原图所涉区域",
+      "startYear": -450,
+      "endYear": -405
+    },
+    {
+      "name": "徐国原图所涉区域",
+      "startYear": -404,
+      "endYear": -292
+    },
+    {
+      "name": "徐国原图所涉区域",
+      "startYear": -291,
+      "endYear": -285
+    },
+    {
+      "name": "费尔干纳一带",
+      "startYear": -110,
+      "endYear": -64
+    },
+    {
+      "name": "费尔干纳一带",
+      "startYear": -63,
+      "endYear": -51
+    },
+    {
+      "name": "费尔干纳一带",
+      "startYear": -50,
+      "endYear": 42
+    },
+    {
+      "name": "费尔干纳一带",
+      "startYear": 43,
+      "endYear": 50
+    },
+    {
+      "name": "西域各地",
+      "startYear": 117,
+      "endYear": 183
+    },
+    {
+      "name": "西域各地",
+      "startYear": 184,
+      "endYear": 196
+    },
+    {
+      "name": "西域各地",
+      "startYear": 197,
+      "endYear": 223
+    },
+    {
+      "name": "汉末南方",
+      "startYear": 221,
+      "endYear": 223
+    },
+    {
+      "name": "汉末南方",
+      "startYear": 224,
+      "endYear": 237
+    },
+    {
+      "name": "西域各地",
+      "startYear": 306,
+      "endYear": 386
+    },
+    {
+      "name": "后燕原图所涉区域",
+      "startYear": 387,
+      "endYear": 389
+    },
+    {
+      "name": "西域各地",
+      "startYear": 387,
+      "endYear": 401
+    },
+    {
+      "name": "后燕原图所涉区域",
+      "startYear": 390,
+      "endYear": 393
+    },
+    {
+      "name": "后燕原图所涉区域",
+      "startYear": 394,
+      "endYear": 394
+    },
+    {
+      "name": "后燕原图所涉区域",
+      "startYear": 395,
+      "endYear": 401
+    },
+    {
+      "name": "西域各地",
+      "startYear": 402,
+      "endYear": 450
+    },
+    {
+      "name": "后燕原图所涉区域",
+      "startYear": 402,
+      "endYear": 406
+    },
+    {
+      "name": "后燕原图所涉区域",
+      "startYear": 407,
+      "endYear": 409
+    },
+    {
+      "name": "西域各地",
+      "startYear": 451,
+      "endYear": 468
+    },
+    {
+      "name": "西域各地",
+      "startYear": 469,
+      "endYear": 475
+    },
+    {
+      "name": "西域各地",
+      "startYear": 476,
+      "endYear": 554
+    },
+    {
+      "name": "西域各地",
+      "startYear": 555,
+      "endYear": 560
+    },
+    {
+      "name": "西域各地",
+      "startYear": 561,
+      "endYear": 591
+    },
+    {
+      "name": "西域各地",
+      "startYear": 592,
+      "endYear": 601
+    },
+    {
+      "name": "越南北部",
+      "startYear": 970,
+      "endYear": 979
+    },
+    {
+      "name": "越南北部",
+      "startYear": 980,
+      "endYear": 1055
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1056,
+      "endYear": 1071
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1072,
+      "endYear": 1187
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1188,
+      "endYear": 1205
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1206,
+      "endYear": 1219
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1220,
+      "endYear": 1235
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1236,
+      "endYear": 1240
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1241,
+      "endYear": 1278
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1279,
+      "endYear": 1293
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1294,
+      "endYear": 1313
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1314,
+      "endYear": 1362
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1363,
+      "endYear": 1374
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1375,
+      "endYear": 1384
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1385,
+      "endYear": 1401
+    },
+    {
+      "name": "越南北部",
+      "startYear": 1402,
+      "endYear": 1406
+    },
+    {
+      "name": "西南与台湾部分地区",
+      "startYear": 1673,
+      "endYear": 1676
+    },
+    {
+      "name": "西南与台湾部分地区",
+      "startYear": 1677,
+      "endYear": 1682
+    }
+  ],
+  "coverageNote": "疆域为来源概图，未逐段复原；空白处不表示无人管辖。",
   "changeYears": [
     -3400,
-    -3000,
-    -2700,
-    -2500,
-    -2300,
-    -2000,
-    -1800,
-    -1760,
-    -1750,
-    -1700,
     -1600,
     -1240,
     -1100,
+    -1045,
     -1000,
     -800,
+    -770,
     -750,
     -700,
-    -650,
-    -615,
-    -600,
     -550,
-    -540,
-    -530,
     -500,
+    -486,
     -480,
+    -477,
+    -472,
     -450,
     -404,
+    -403,
     -383,
+    -374,
     -366,
     -350,
     -337,
     -333,
     -331,
     -326,
-    -323,
-    -318,
     -315,
-    -307,
     -301,
+    -295,
     -291,
     -284,
-    -283,
-    -281,
-    -279,
     -277,
-    -264,
     -256,
+    -255,
     -247,
-    -239,
     -230,
     -225,
+    -224,
     -223,
     -222,
+    -221,
+    -220,
     -218,
-    -216,
     -212,
     -210,
     -208,
     -206,
+    -204,
     -203,
     -202,
     -197,
-    -188,
     -170,
     -164,
     -144,
     -126,
     -110,
     -91,
-    -87,
     -77,
     -66,
     -63,
     -50,
     -40,
     -36,
-    -31,
-    -30,
-    -27,
     1,
     6,
     9,
     14,
     23,
+    24,
     30,
     43,
     51,
@@ -110,7 +604,6 @@
     84,
     91,
     106,
-    114,
     117,
     127,
     154,
@@ -120,6 +613,8 @@
     197,
     207,
     215,
+    221,
+    222,
     224,
     238,
     247,
@@ -128,22 +623,24 @@
     263,
     265,
     270,
+    281,
     283,
     287,
-    299,
     306,
     308,
     311,
     313,
+    317,
     324,
+    330,
     337,
     338,
     347,
     353,
-    358,
     367,
     371,
     373,
+    377,
     378,
     383,
     387,
@@ -151,15 +648,19 @@
     392,
     394,
     395,
-    396,
     397,
     402,
+    404,
     407,
     410,
     414,
     417,
+    421,
     426,
+    432,
+    437,
     439,
+    440,
     441,
     443,
     451,
@@ -168,22 +669,30 @@
     480,
     490,
     500,
+    503,
     510,
     523,
     534,
+    535,
     536,
     540,
     546,
+    551,
     555,
+    557,
+    558,
     561,
     567,
     569,
     577,
+    582,
     587,
+    590,
     592,
     602,
     612,
     617,
+    619,
     623,
     626,
     627,
@@ -199,8 +708,10 @@
     656,
     661,
     666,
+    669,
     674,
     682,
+    690,
     692,
     705,
     710,
@@ -220,17 +731,15 @@
     788,
     793,
     800,
-    806,
     814,
     825,
     830,
     840,
+    841,
     850,
     860,
     866,
-    870,
     875,
-    876,
     878,
     880,
     882,
@@ -240,26 +749,35 @@
     892,
     896,
     898,
-    899,
     900,
+    903,
+    908,
     911,
+    917,
     922,
+    924,
     926,
     936,
+    938,
+    946,
     947,
+    951,
+    952,
     960,
     961,
     962,
+    964,
     970,
+    972,
+    976,
+    979,
     980,
     990,
     1000,
     1003,
     1010,
-    1015,
-    1018,
-    1028,
     1034,
+    1038,
     1040,
     1046,
     1056,
@@ -267,13 +785,12 @@
     1072,
     1085,
     1094,
-    1099,
     1111,
     1126,
+    1128,
     1139,
     1147,
     1152,
-    1169,
     1177,
     1188,
     1192,
@@ -283,6 +800,7 @@
     1216,
     1220,
     1227,
+    1235,
     1236,
     1241,
     1250,
@@ -298,8 +816,10 @@
     1344,
     1352,
     1363,
+    1369,
     1375,
     1385,
+    1393,
     1395,
     1402,
     1407,

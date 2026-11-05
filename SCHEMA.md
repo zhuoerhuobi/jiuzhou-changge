@@ -10,11 +10,13 @@ dataset 保存来源、归属、实际记录数量、年份范围、采集年份
 
 ## 当前疆域记录
 
-`data/territories/territories.geojson.gz` 保存 Cliopatria 的时期多边形，每条包含稳定 entityId、唯一时期 id、中文名与源名、polity/relation 类型、有效起讫年、Polygon/MultiPolygon、定位点、范围框、颜色和出处。源 components/memberOf 关系保留，避免把宗主范围与地方政权合并成一个国家。
+`data/territories/territories.geojson.gz` 保存 Cliopatria 的时期多边形，每条包含稳定 entityId、唯一时期 id、中文名与源名、polity/relation 类型、有效起讫年、Polygon/MultiPolygon、定位点、范围框、颜色和出处。当前不导入外交关系和带 components 的汇总容器，避免把联盟、春秋战国或五代十国时期本身当成国家。
 
-按 `startYear <= year <= endYear` 获取当年的中国及周边记录。源中6条结束于0年的区间在本项目无零年表示下结束于前1年，原值保留；这不改变任一非零年份的包含关系。`index.json` 的 changeYears 包含开始年与结束后的第一年，前后端可按变化区间复用相同图形。文件更新会刷新后端解析缓存。
+按 `startYear <= year <= endYear` 获取当年的中国及周边记录。源记录起于0年时转为1年，止于0年时转为前1年，原值保留；零年转换本身不改变任一非零年份的包含关系，年代勘正另行收窄适用期。`index.json` 的 changeYears 包含开始年与结束后的第一年，前后端可按变化区间复用相同图形。文件更新会刷新后端解析缓存。
 
 区域窗口由索引顶层 regionBounds 定义。多边形按窗口裁剪；borderGeometry 是原始边界与窗口的交集，裁剪产生的矩形边缘不当作历史国界绘制。客户端按实际视野组织政权与势力列表，几何、来源和校验信息见 provenance.json。
+
+`calibration.json` 规定区域收录、分期名称、年代约束和异常记录撤下规则。勘正保留 nativeName、sourceRow、rawFromYear/rawToYear；分期记录附 calibrationNote/calibrationSources，实体按勘正身份区分。年代约束仅取源图时间与政权分期的交集，不外推几何。索引 coverageGaps 记录分期内缺图年份及撤下存疑原图所涉地区，coverageNote 说明概图精度；缺图不能解释为历史上没有政权。
 
 ## 中国内部区划
 

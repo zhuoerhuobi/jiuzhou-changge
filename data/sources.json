@@ -33,7 +33,7 @@
     "creators": ["Seshat Global History Databank"],
     "sourceType": "dataset",
     "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
-    "coverage": "本项目仅取中国及周边的政权和势力范围，按原始有效年份查询；原边界单独保存，显示窗口裁剪边缘不作为国界。",
+    "coverage": "仅取中国及直接周边的相关政权和势力概图；排除外交关系与汇总容器，按源图与勘正分期的交集查询；规则、参考来源和撤下原因见data/territories/calibration.json。原边界单独保存，显示窗口裁剪边缘不作为国界。",
     "createdAt": "2026-11-05T10:48:39Z",
     "updatedAt": "2026-11-05T10:48:39Z",
     "rights": {
