@@ -1,0 +1,314 @@
+"""Rebuildable SQLite query index. Source files remain the authority for imported data."""
+
+import json
+import os
+import sqlite3
+import tempfile
+from collections.abc import Iterator
+from contextlib import contextmanager
+from pathlib import Path
+from typing import Any
+
+from jiuzhou_api.domain import HistoricalObject, ObjectTypeRegistry
+from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
+
+SCHEMA_VERSION = 1
+COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records")
+SCHEMA = """
+CREATE TABLE metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE records (
+  kind TEXT NOT NULL, id TEXT NOT NULL, payload TEXT NOT NULL,
+  PRIMARY KEY (kind, id)
+);
+CREATE TABLE objects (id TEXT PRIMARY KEY, type TEXT NOT NULL, name TEXT NOT NULL, search TEXT);
+CREATE INDEX objects_type ON objects(type, id);
+CREATE TABLE claims (id TEXT PRIMARY KEY, subject_id TEXT NOT NULL REFERENCES objects(id));
+CREATE INDEX claims_subject ON claims(subject_id);
+CREATE TABLE relations (
+  id TEXT PRIMARY KEY, from_id TEXT NOT NULL REFERENCES objects(id),
+  to_id TEXT NOT NULL REFERENCES objects(id), relation_type TEXT NOT NULL,
+  start_year INTEGER, end_year INTEGER
+);
+CREATE INDEX relations_from ON relations(from_id, relation_type);
+CREATE INDEX relations_to ON relations(to_id, relation_type);
+CREATE TABLE editions (id TEXT PRIMARY KEY, source_id TEXT NOT NULL);
+CREATE TABLE evidence (id TEXT PRIMARY KEY, claim_id TEXT NOT NULL, edition_id TEXT NOT NULL);
+CREATE INDEX evidence_claim ON evidence(claim_id);
+CREATE INDEX evidence_edition ON evidence(edition_id);
+CREATE TABLE observations (
+  object_id TEXT NOT NULL REFERENCES objects(id), start_year INTEGER, end_year INTEGER,
+  west REAL, south REAL, east REAL, north REAL, source_id TEXT
+);
+CREATE INDEX observations_object ON observations(object_id, start_year, end_year);
+CREATE TABLE map_records (
+  id TEXT PRIMARY KEY, object_id TEXT NOT NULL REFERENCES objects(id),
+  layer TEXT NOT NULL, record_id TEXT NOT NULL,
+  start_year INTEGER NOT NULL, end_year INTEGER NOT NULL,
+  UNIQUE(layer, record_id)
+);
+CREATE INDEX maps_object ON map_records(object_id, start_year, end_year);
+"""
+
+
+def database_path() -> Path:
+    default = Path(__file__).resolve().parents[3] / ".local" / "knowledge.sqlite3"
+    return Path(os.environ.get("KNOWLEDGE_DB_PATH", str(default))).resolve()
+
+
+def encode(value: Any) -> str:
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+
+
+def rebuild(
+    bundle: KnowledgeBundle, registry: ObjectTypeRegistry, metadata: dict[str, Any],
+    path: Path | None = None,
+) -> None:
+    """Validate first, then publish a complete index with one atomic rename."""
+    bundle.validate_graph(registry)
+    path = path or database_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, name = tempfile.mkstemp(prefix=".knowledge-", suffix=".sqlite3", dir=path.parent)
+    os.close(descriptor)
+    temporary = Path(name)
+    connection = None
+    try:
+        with sqlite3.connect(temporary) as connection:
+            connection.execute("PRAGMA foreign_keys=ON")
+            connection.executescript(SCHEMA)
+            connection.execute(f"PRAGMA user_version={SCHEMA_VERSION}")
+            connection.executemany(
+                "INSERT INTO metadata VALUES (?, ?)",
+                [(key, encode(value)) for key, value in metadata.items()],
+            )
+            connection.execute("INSERT INTO metadata VALUES (?, ?)", ("batches", encode([
+                item.model_dump(mode="json", by_alias=True) for item in bundle.batches
+            ])))
+            for collection in COLLECTIONS:
+                connection.executemany(
+                    "INSERT INTO records VALUES (?, ?, ?)",
+                    [(collection, item.id, item.model_dump_json(by_alias=True))
+                     for item in getattr(bundle, collection)],
+                )
+            maps = {item.id: item for item in bundle.map_records}
+            for obj in bundle.objects:
+                search = " ".join([obj.id, obj.name, *[name.name for name in obj.names],
+                                   *obj.external_ids.values()]).casefold()
+                connection.execute("INSERT INTO objects VALUES (?, ?, ?, ?)",
+                                   (obj.id, obj.type, obj.name, search))
+                observations = []
+                if obj.valid_time:
+                    observations.append(
+                        (*time_bounds(obj.valid_time), None, None, None, None, None)
+                    )
+                for footprint in obj.footprints:
+                    record = maps.get(footprint.geometry_ref or "")
+                    bbox = record.bbox if record else (
+                        footprint.longitude, footprint.latitude,
+                        footprint.longitude, footprint.latitude,
+                    )
+                    start, end = time_bounds(footprint.valid_time)
+                    if record:
+                        start = (max(record.start_year, start) if start is not None
+                                 else record.start_year)
+                        end = min(record.end_year, end) if end is not None else record.end_year
+                    observations.append((start, end, *bbox, footprint.source_id))
+                connection.executemany(
+                    "INSERT INTO observations VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                    [(obj.id, *item) for item in observations],
+                )
+            for claim in bundle.claims:
+                connection.execute("INSERT INTO claims VALUES (?, ?)", (claim.id, claim.subject_id))
+                if claim.valid_time:
+                    connection.execute(
+                        "INSERT INTO observations VALUES (?, ?, ?, NULL, NULL, NULL, NULL, NULL)",
+                        (claim.subject_id, *time_bounds(claim.valid_time)),
+                    )
+            connection.executemany("INSERT INTO relations VALUES (?, ?, ?, ?, ?, ?)", [
+                (item.id, item.from_id, item.to_id, item.relation_type,
+                 *time_bounds(item.valid_time))
+                for item in bundle.relations
+            ])
+            for relation in bundle.relations:
+                if relation.valid_time:
+                    connection.executemany(
+                        "INSERT INTO observations VALUES (?, ?, ?, NULL, NULL, NULL, NULL, NULL)",
+                        [(ident, *time_bounds(relation.valid_time))
+                         for ident in {relation.from_id, relation.to_id}],
+                    )
+            connection.executemany("INSERT INTO editions VALUES (?, ?)", [
+                (item.id, item.source_id) for item in bundle.editions
+            ])
+            connection.executemany("INSERT INTO evidence VALUES (?, ?, ?)", [
+                (item.id, item.claim_id, item.edition_id) for item in bundle.evidence
+            ])
+            connection.executemany("INSERT INTO map_records VALUES (?, ?, ?, ?, ?, ?)", [
+                (item.id, item.object_id, item.layer, item.record_id,
+                 item.start_year, item.end_year)
+                for item in bundle.map_records
+            ])
+        # Close before rename so existing readers finish on their consistent old snapshot.
+        connection.close()
+        os.replace(temporary, path)
+    finally:
+        if connection is not None:
+            connection.close()
+        temporary.unlink(missing_ok=True)
+
+
+class KnowledgeStore:
+    def __init__(self, connection: sqlite3.Connection):
+        self.connection = connection
+
+    def get(self, kind: str, ident: str) -> dict[str, Any] | None:
+        row = self.connection.execute(
+            "SELECT payload FROM records WHERE kind=? AND id=?", (kind, ident)
+        ).fetchone()
+        return json.loads(row[0]) if row else None
+
+    def many(self, kind: str, identifiers: list[str]) -> list[dict[str, Any]]:
+        return [item for ident in dict.fromkeys(identifiers) if (item := self.get(kind, ident))]
+
+    def metadata(self) -> dict[str, Any]:
+        result = {row[0]: json.loads(row[1]) for row in self.connection.execute(
+            "SELECT key,value FROM metadata"
+        )}
+        result["counts"] = {row[0]: row[1] for row in self.connection.execute(
+            "SELECT kind,COUNT(*) FROM records GROUP BY kind"
+        )}
+        result["objectTypes"] = {row[0]: row[1] for row in self.connection.execute(
+            "SELECT type,COUNT(*) FROM objects GROUP BY type"
+        )}
+        return result
+
+    def object_page(
+        self, *, query: str = "", object_type: str | None = None, year: int | None = None,
+        bbox: tuple[float, float, float, float] | None = None, source_id: str | None = None,
+        limit: int = 30, offset: int = 0,
+    ) -> dict[str, Any]:
+        conditions = ["1=1"]
+        values: list[Any] = []
+        if query:
+            conditions.append("instr(o.search, ?) > 0")
+            values.append(query.casefold())
+        if object_type:
+            conditions.append("o.type=?")
+            values.append(object_type)
+        if year is not None or bbox:
+            where = ["v.object_id=o.id"]
+            if year is not None:
+                where.extend(["(v.start_year IS NOT NULL OR v.end_year IS NOT NULL)",
+                              "(v.start_year IS NULL OR v.start_year<=?)",
+                              "(v.end_year IS NULL OR v.end_year>=?)"])
+                values.extend([year, year])
+            if bbox:
+                west, south, east, north = bbox
+                where.extend(["v.west<=?", "v.east>=?", "v.south<=?", "v.north>=?"])
+                values.extend([east, west, north, south])
+            conditions.append("EXISTS (SELECT 1 FROM observations v WHERE "
+                              + " AND ".join(where) + ")")
+        if source_id:
+            conditions.append("""(EXISTS (
+              SELECT 1 FROM observations v WHERE v.object_id=o.id AND v.source_id=?
+            ) OR EXISTS (
+              SELECT 1 FROM claims c JOIN evidence e ON e.claim_id=c.id
+              JOIN editions d ON d.id=e.edition_id WHERE c.subject_id=o.id AND d.source_id=?
+            ))""")
+            values.extend([source_id, source_id])
+        where = " AND ".join(conditions)
+        total = self.connection.execute(
+            f"SELECT COUNT(*) FROM objects o WHERE {where}", values
+        ).fetchone()[0]
+        rows = self.connection.execute(
+            f"SELECT o.id FROM objects o WHERE {where} ORDER BY o.name,o.id LIMIT ? OFFSET ?",
+            [*values, limit, offset],
+        )
+        items = []
+        for row in rows:
+            obj = self.get("objects", row[0])
+            items.append({key: obj[key] for key in ("id", "type", "name", "names", "validTime")})
+        return {"items": items, "total": total, "limit": limit, "offset": offset}
+
+    def related_page(
+        self, object_id: str, *, year: int | None = None, relation_type: str | None = None,
+        limit: int = 30, offset: int = 0,
+    ) -> dict[str, Any]:
+        where = ["(from_id=? OR to_id=?)"]
+        values: list[Any] = [object_id, object_id]
+        if year is not None:
+            where.extend(["(start_year IS NOT NULL OR end_year IS NOT NULL)",
+                          "(start_year IS NULL OR start_year<=?)",
+                          "(end_year IS NULL OR end_year>=?)"])
+            values.extend([year, year])
+        if relation_type:
+            where.append("relation_type=?")
+            values.append(relation_type)
+        clause = " AND ".join(where)
+        total = self.connection.execute(
+            f"SELECT COUNT(*) FROM relations WHERE {clause}", values
+        ).fetchone()[0]
+        identifiers = [row[0] for row in self.connection.execute(
+            f"SELECT id FROM relations WHERE {clause} ORDER BY id LIMIT ? OFFSET ?",
+            [*values, limit, offset],
+        )]
+        items = self.many("relations", identifiers)
+        neighbors = [item["toId"] if item["fromId"] == object_id else item["fromId"]
+                     for item in items]
+        return {"items": items, "objects": self.many("objects", neighbors),
+                "total": total, "limit": limit, "offset": offset}
+
+    def map_page(
+        self, object_id: str, *, year: int | None = None, limit: int = 30, offset: int = 0,
+    ) -> dict[str, Any]:
+        clause = "object_id=?"
+        values: list[Any] = [object_id]
+        if year is not None:
+            clause += " AND start_year<=? AND end_year>=?"
+            values.extend([year, year])
+        total = self.connection.execute(
+            f"SELECT COUNT(*) FROM map_records WHERE {clause}", values
+        ).fetchone()[0]
+        identifiers = [row[0] for row in self.connection.execute(
+            f"SELECT id FROM map_records WHERE {clause} "
+            "ORDER BY start_year,end_year,id LIMIT ? OFFSET ?", [*values, limit, offset],
+        )]
+        return {"items": self.many("map_records", identifiers), "total": total,
+                "limit": limit, "offset": offset}
+
+    def dossier(self, object_id: str) -> dict[str, Any] | None:
+        obj = self.get("objects", object_id)
+        if obj is None:
+            return None
+        claims = self.many("claims", obj["claimIds"])
+        evidence = self.many("evidence", [
+            ident for claim in claims for ident in claim["evidenceIds"]
+        ])
+        editions = self.many("editions", [item["editionId"] for item in evidence])
+        source_ids = [item["sourceId"] for item in editions]
+        source_ids.extend(item["sourceId"] for item in obj["footprints"] if item.get("sourceId"))
+        return {"object": obj, "claims": claims, "evidence": evidence, "editions": editions,
+                "sources": self.many("sources", source_ids)}
+
+
+@contextmanager
+def open_store(path: Path | None = None) -> Iterator[KnowledgeStore]:
+    target = path or database_path()
+    connection = sqlite3.connect(target.as_uri() + "?mode=ro", uri=True)
+    try:
+        connection.execute("PRAGMA query_only=ON")
+        if connection.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION:
+            raise ValueError("Knowledge index schema changed; rebuild the index")
+        yield KnowledgeStore(connection)
+    finally:
+        connection.close()
+
+
+def previous_objects(path: Path) -> dict[str, HistoricalObject]:
+    if not path.exists():
+        return {}
+    try:
+        with open_store(path) as store:
+            return {row[0]: HistoricalObject.model_validate_json(row[1]) for row in
+                    store.connection.execute("SELECT id,payload FROM records WHERE kind='objects'")}
+    except (sqlite3.Error, ValueError):
+        # The index is derived data; an obsolete/corrupt index can be reconstructed from inputs.
+        return {}

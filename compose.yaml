@@ -11,9 +11,11 @@ services:
       TERRITORIES_DATA_DIR: /app/data/territories
       CHINA_DIVISIONS_PATH: /app/.local/china-divisions/divisions.geojson.gz
       CATALOG_DATA_DIR: /app/data
+      KNOWLEDGE_DB_PATH: /app/.local/knowledge.sqlite3
     volumes:
       - ./data/sources.json:/app/data/sources.json:ro
       - ./data/atlas/places.json:/app/data/atlas/places.json:ro
+      - ./data/atlas/raw/details:/app/data/atlas/raw/details:ro
       - ./data/territories:/app/data/territories:ro
       - ./data/object-types.json:/app/data/object-types.json:ro
       - ./data/chronology.json:/app/data/chronology.json:ro

@@ -128,8 +128,15 @@ def load_territory_index() -> TerritoryIndex:
         return _read_index(file_version(data_directory() / "index.json"))
 
 
+def calibration_version() -> FileVersion | None:
+    path = data_directory() / "calibration.json"
+    return file_version(path) if path.exists() else None
+
+
 @lru_cache(maxsize=1)
-def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
+def _read_features(
+    version: FileVersion, calibration: FileVersion | None,
+) -> tuple[dict[str, Any], ...]:
     with gzip.open(version[0], "rt", encoding="utf-8") as source:
         collection = json.load(source)
     if not isinstance(collection, dict) or collection.get("type") != "FeatureCollection":
@@ -137,10 +144,9 @@ def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
     features = collection.get("features")
     if not isinstance(features, list):
         raise ValueError("Territory features must be an array")
-    calibration_path = Path(version[0]).with_name("calibration.json")
     periods: list[dict[str, Any]] = []
-    if calibration_path.exists():
-        periods = json.loads(calibration_path.read_text(encoding="utf-8")).get("periods", [])
+    if calibration:
+        periods = _read_calibration(calibration).get("periods", [])
     identifiers: set[str] = set()
     for feature in features:
         if not isinstance(feature, dict) or feature.get("type") != "Feature":
@@ -152,6 +158,7 @@ def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
         TerritoryGeometry.model_validate(feature.get("geometry"))
         # Normalize only the small metadata; retain the parsed coordinate arrays in memory.
         feature["properties"] = properties.model_dump(mode="json", by_alias=True, exclude_none=True)
+        feature["properties"]["objectId"] = properties.entity_id
         index = feature["properties"].get("calibrationPeriod")
         if isinstance(index, int) and 0 <= index < len(periods):
             period = periods[index]
@@ -165,13 +172,13 @@ def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
 
 
 @lru_cache(maxsize=64)
-def _year_slice(version: FileVersion, year: int) -> dict[str, Any]:
+def _year_slice(version: FileVersion, year: int, calibration: FileVersion | None) -> dict[str, Any]:
     return {
         "type": "FeatureCollection",
         "year": year,
         "features": [
             feature
-            for feature in _read_features(version)
+            for feature in _read_features(version, calibration)
             if feature["properties"]["startYear"] <= year <= feature["properties"]["endYear"]
         ],
     }
@@ -180,7 +187,13 @@ def _year_slice(version: FileVersion, year: int) -> dict[str, Any]:
 def load_territories(year: int) -> dict[str, Any]:
     with _load_lock:
         version = file_version(data_directory() / "territories.geojson.gz")
-        return _year_slice(version, year)
+        return _year_slice(version, year, calibration_version())
+
+
+def load_all_territories() -> tuple[dict[str, Any], ...]:
+    with _load_lock:
+        version = file_version(data_directory() / "territories.geojson.gz")
+        return _read_features(version, calibration_version())
 
 
 class TerritoryRecord(Contract):
@@ -220,7 +233,7 @@ def _read_calibration(version: FileVersion) -> dict[str, Any]:
 def load_territory_entity(entity_id: str) -> TerritoryEntity | None:
     """All dated source records of one polity, without geometry, plus its calibrated periods."""
     with _load_lock:
-        features = _read_features(file_version(data_directory() / "territories.geojson.gz"))
+        features = load_all_territories()
         calibration_path = data_directory() / "calibration.json"
         calibration: dict[str, Any] = {}
         if calibration_path.exists():
