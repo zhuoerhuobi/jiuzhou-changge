@@ -145,6 +145,10 @@ def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
         DivisionGeometry.model_validate(feature.get("geometry"))
         # Keep coordinate arrays shared by every requested year and level.
         feature["properties"] = properties.model_dump(mode="json", by_alias=True, exclude_none=True)
+        entity_id = feature["properties"].get("entityId")
+        if not isinstance(entity_id, str) or not entity_id:
+            raise ValueError("Division records require their source entityId")
+        feature["properties"]["objectId"] = entity_id
     _year_slice.cache_clear()
     return tuple(features)
 
@@ -175,8 +179,16 @@ def _year_slice(version: FileVersion, year: int, level: DivisionFilter) -> dict[
     return {"type": "FeatureCollection", "year": year, "features": selected}
 
 
-def load_divisions(year: int, level: DivisionFilter = "all") -> dict[str, Any]:
+def geometry_path() -> Path:
     default_path = repository_directory() / ".local" / "china-divisions" / "divisions.geojson.gz"
-    path = Path(os.environ.get("CHINA_DIVISIONS_PATH", str(default_path))).resolve()
+    return Path(os.environ.get("CHINA_DIVISIONS_PATH", str(default_path))).resolve()
+
+
+def load_all_divisions() -> tuple[dict[str, Any], ...]:
     with _load_lock:
-        return _year_slice(file_version(path), year, level)
+        return _read_features(file_version(geometry_path()))
+
+
+def load_divisions(year: int, level: DivisionFilter = "all") -> dict[str, Any]:
+    with _load_lock:
+        return _year_slice(file_version(geometry_path()), year, level)

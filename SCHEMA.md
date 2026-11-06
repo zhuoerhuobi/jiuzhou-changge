@@ -1,8 +1,18 @@
 # 数据契约
 
-项目中的一切历史内容都抽象为**对象**：政权、区划、地点、人物、事件、制度、文化等只是对象的类型。对象的属性记为带证据的**主张**，对象之间的联系记为带时间与证据的**关系**。契约草稿位于 `apps/api/jiuzhou_api/domain.py`，类型登记表位于 `data/object-types.json`。
+项目中的一切历史内容都抽象为**对象**：政权、区划、地点、人物、事件、制度、文化等只是对象的类型。对象的属性记为带证据的**主张**，对象之间的联系记为带时间与证据的**关系**。模型位于 `apps/api/jiuzhou_api/domain.py`，类型登记表位于 `data/object-types.json`。
 
-当前地图图层（疆域、区划、地名）仍以各自的文件和接口提供，前端在 `apps/web/src/lib/objects.ts` 中把它们适配为对象视图，交给通用卷宗渲染；尚无统一的对象存储、对象接口或主张数据。JSON 字段使用 camelCase，Python 字段使用 snake_case，尚无数据库表或迁移。
+地图图层（疆域、区划、地名）继续由各自文件和接口提供，现均返回 `objectId`。统一对象、主张、关系与追溯链由 `ingest.py` 从已有资料导入 `.local/knowledge.sqlite3`，`knowledge_api.py` 提供只读查询。SQLite 是可重建索引，原资料与显式传入的知识资料包是依据；未接入 PostgreSQL。前端仍在 `lib/objects.ts` 中适配旧图层接口，未整体迁移到新接口。JSON 字段用 camelCase，Python 字段用 snake_case。
+
+## 导入与完整性
+
+`npm run import:knowledge` 导入已保存的资料，不联网。`--without-divisions` 排除本地区划几何，`--database <路径>` 指定索引位置；缺少区划几何会在状态中明确标识。每个批次保存输入文件 SHA-256、处理方法和带时区的导入时间；同样输入重复运行不重建。批次记录不等于保留了每一版历史索引，旧索引和修订历史尚未归档。
+
+可重复传入 `--bundle <JSON路径>`，追加 `KnowledgeBundle`：`schemaVersion: 1`，以及 objects、claims、relations、sources、editions、evidence、mapRecords、batches 数组；省略的数组为空。对象和记录使用本文件的领域模型，系统时间必须显式提供。每次重建必须列出完整的附加资料包；同一 ID 内容冲突时拒绝合并。导入会关联新增主张和证据的反向 ID，再校验整张图：类型及属性值类型、对象引用、关系端点类型、主张与证据双向引用、来源版本、足迹与几何所属对象。校验成功才原子替换索引，失败保留旧库。
+
+对象沿用 `cliopatria-*` 或 `chgis-v4-*` 身份，TGAZ 地名对象使用 `chgis-tgaz-<原始id>`。不同来源不按名称、坐标或 Wikidata 自动合并。`MapRecord.id` 为 `<layer>:<recordId>`，保存稳定对象 ID、数据集版本、原编号、覆盖年代、截面年、范围框与原属性；几何仍在原图层。由府界合并生成的 1820 省级范围没有独立原始编号，originalId 为空，保留派生方法与处理编号。TGAZ 只按原文 `historical_context.part of` 的父 ID 导入两端均已收录且年代可读的 `recorded_under` 关系，原始父名称和日期保留；不按 `parentName` 猜测父对象，也不把治所点当作辖域。
+
+自动导入的主张均为 `source_record`、审核状态为 draft，不冒充独立核实的事实；带定位到具体记录的证据，不复制史料全文。对象 `validTime` 保持未知；名称、足迹和主张各带来源记录自己的覆盖期。来源概图使用 schematic，治所点使用 approximate；`Footprint.nature` 分别标识 territory、influence、administration、seat、location，避免将影响范围混成行政管辖。对象查询按实际记录区间筛选，不用最早与最晚记录填补中间缺年。
 
 ## 当前地图记录
 
@@ -67,7 +77,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，并引用主张
 
 有发生时间的改革归入事件（如商鞅变法），长期存续的安排归入制度（如郡县制），二者以"确立""废止"关系连接。属性不写死为对象字段：如"秦国都城为咸阳"记为 subject=秦国、property=capital、value=咸阳对象的一条主张，不同说法可以并存。
 
-实体 ID 为稳定且非空的字符串，名称不充当身份。修改标题不改变 ID；同名对象必须分配不同 ID。双向引用最终由写入和发布流程校验，当前契约只验证单个对象的字段结构。
+实体 ID 为稳定且非空的字符串，名称不充当身份。修改标题不改变 ID；同名对象必须分配不同 ID。导入执行跨对象引用校验；数值主张必须有单位，属性及对象值需符合登记表。缺少来源细项可继续补充，不新增逐条人工审批或许可阻断。
 
 ## 历代年表
 
@@ -81,7 +91,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，并引用主张
 
 空间以足迹表示：点位带经纬度，区域与路线通过 geometryRef 指向图层中的具体记录，并标注 exact / approximate / schematic；未知位置用空列表，不补造坐标。古河道与历史海岸线尚未建模，地图上的河道与地势是现代地理。
 
-`validTime` 表示历史成立的时间；`createdAt` / `updatedAt` 表示系统录入与修改的带时区时间，登记文件必须显式提供，读取时不会重置为当前时间。revision、revisionNote、importBatchId 为后续修订/批次管理保留字段，当前没有自动存档历史的实现。
+`validTime` 表示历史成立的时间；`createdAt` / `updatedAt` 表示系统录入与修改的带时区时间，登记文件必须显式提供，读取时不会重置为当前时间。输入变化重建时，已有对象保留 createdAt、增加 revision，updatedAt 与 importBatchId 指向本次处理；没有自动存档全部历史修订的实现。
 
 ## 证据与审核
 
@@ -104,6 +114,22 @@ Tour  → 步骤；每一步设定年份与焦点对象，并引用主张
 | GET /api/v1/object-types | 对象类型与关系类型登记表 |
 | GET /api/v1/chronology | 时间脊使用的时代分段与政权区间，带来源 |
 | GET /api/v1/sources | 从 data/sources.json 读取的来源登记列表 |
+| GET /api/v1/knowledge/status | 当前索引版本、实际数量、导入批次 ID 与区划几何是否已导入；未导入返回 503 |
+| GET /api/v1/import-batches/{id} | 导入时间、方法和逐输入文件 SHA-256 |
+| GET /api/v1/objects?q=长安&type=place&year=750 | 跨年份名称与外部编号检索；type、year、bbox、sourceId 可选，limit 1—100、offset 从 0 起；返回 items/total/limit/offset |
+| GET /api/v1/objects/resolve?layer=atlas&recordId=hvd_112264 | 将现有地图记录解析为稳定对象；layer 为 territories/china-divisions/atlas |
+| GET /api/v1/objects/{id} | 对象本体，含分期名称、足迹与主张 ID |
+| GET /api/v1/objects/{id}/dossier | 对象、全部主张、证据、版本与来源组成的结构化卷宗 |
+| GET /api/v1/objects/{id}/relations | 双向关系与邻接对象；year、relationType、limit、offset 可选 |
+| GET /api/v1/objects/{id}/map-records | 分页列出原始地图记录；year、limit、offset 可选，不含几何 |
+| GET /api/v1/claims/{id} | 单条主张 |
+| GET /api/v1/claims/{id}/provenance | 主张及完整 Evidence → Edition → Source 追溯链 |
+| GET /api/v1/relations/{id} | 单条关系与主张 ID |
+| GET /api/v1/evidence/{id} | 单条证据与版本 ID |
+| GET /api/v1/editions/{id} | 具体资料版本与来源 ID |
+| GET /api/v1/sources/{id} | 当前知识索引中的来源快照 |
 | GET /docs | FastAPI 交互式接口文档 |
 
-未实现对象、主张、关系的存储与读写接口，也没有事件人物检索或导览。对象模型契约与类型登记表已定义；地图记录仍由各图层接口提供。
+对象 `year` 筛选表示该年有已收录时间记录，不宣称完整存续；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
+
+已实现离线资料导入与统一只读查询；未提供公开 HTTP 写入接口，也未接入人物、事件、专题、导览的实际资料。Topic / Tour 仍只是模型。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。

@@ -39,7 +39,7 @@ export function pigmentIndex(key: string) {
 
 export function territoryView(territory: Territory, year: number, pigment: string, detail: TerritoryEntityDetail | null): ObjectView {
   const item = territory.properties;
-  const period = detail?.periods.find(entry => entry.startYear <= year && year <= entry.endYear) || detail?.periods[0]
+  const period = detail?.periods.find(entry => entry.startYear <= year && year <= entry.endYear)
     || (item.period ? { ...item.period, note: item.calibrationNote, sources: item.calibrationSources || [] } : undefined);
   const source = safeSourceUrl(item.sourceUrl);
   const wiki = safeSourceUrl(item.wikipediaUrl || undefined);
