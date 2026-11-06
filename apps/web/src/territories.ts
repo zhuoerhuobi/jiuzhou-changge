@@ -18,6 +18,8 @@ export interface TerritoryProperties {
   borderGeometry?: MultiLineString;
   calibrationNote?: string;
   calibrationSources?: { title: string; url: string }[];
+  /** 勘正分期（由 API 依勘正表附上）：名称适用的年代区间，不等于政权完整存续年表。 */
+  period?: { name: string; startYear: number; endYear: number };
 }
 
 export type Territory = Feature<Polygon | MultiPolygon, TerritoryProperties> & { id: string };
