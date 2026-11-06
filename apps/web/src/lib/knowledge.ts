@@ -331,3 +331,34 @@ export function useObjectSearch(query: string) {
   const q = query.trim();
   return useJson(q ? `/api/v1/objects?q=${encodeURIComponent(q)}&limit=12` : null, isObjectPage);
 }
+
+/* ---------- 透镜 ---------- */
+
+/** 区间内指定类型的时间条目（对象自身的 validTime）。 */
+export function useTimelineOf(range: { start: number; end: number } | null, types: string) {
+  return useJson(range ? `/api/v1/timeline?start=${range.start}&end=${range.end}&types=${types}&limit=100` : null, isTimeline);
+}
+
+export interface ClaimEntry { claim: Claim; subject: ObjectSummary; startYear: number | null; endYear: number | null }
+export interface ClaimPage { items: ClaimEntry[]; total: number }
+function isClaimPage(value: unknown): value is ClaimPage {
+  return isRecord(value) && Array.isArray(value.items) && typeof value.total === 'number';
+}
+/** 按主张自身的年代（时间值，否则 validTime）、主题类型、属性与确定程度筛选主张。 */
+export function useClaims(query: string | null) {
+  return useJson(query ? `/api/v1/claims?${query}` : null, isClaimPage);
+}
+
+export interface ClaimProvenance { claim: Claim; evidence: Evidence[]; editions: Edition[]; sources: Source[] }
+function isProvenance(value: unknown): value is ClaimProvenance {
+  return isRecord(value) && isRecord(value.claim) && Array.isArray(value.evidence) && Array.isArray(value.editions) && Array.isArray(value.sources);
+}
+export function useProvenance(id: string | null) {
+  return useJson(id ? `/api/v1/claims/${encodeURIComponent(id)}/provenance` : null, isProvenance);
+}
+
+/** 某一类型的全部对象（按 ID 排序，最多一百条）。 */
+export function useObjectsOfType(type: string) {
+  return useJson(`/api/v1/objects?type=${encodeURIComponent(type)}&limit=100`, isObjectPage);
+}
+

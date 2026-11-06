@@ -1,0 +1,171 @@
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import type { ObjectTypeRegistry } from '../lib/catalog';
+import {
+  relationGroups, useClaims, useObjectsOfType, useProvenance, useRelations, useTimeline, useTimelineOf,
+  type ClaimEntry, type TimelineEntry,
+} from '../lib/knowledge';
+import { compactYear, ganzhi, spanLabel } from '../lib/time';
+import { CrossIcon, Seal, VariantMark } from './marks';
+
+export type YearRange = { start: number; end: number };
+
+/** 非地图透镜的纸片主面板：浮在地图上，地图仍在背后，选中对象照常打开卷宗。 */
+export function LensSheet({ title, note, onClose, children }: { title: string; note?: ReactNode; onClose: () => void; children: ReactNode }) {
+  return <section className="lens-sheet paper" aria-label={title}>
+    <header className="lens-head">
+      <h2>{title}</h2>
+      {note && <p>{note}</p>}
+      <button type="button" className="icon-button" onClick={onClose} aria-label="回到地图"><CrossIcon /></button>
+    </header>
+    <div className="lens-body">{children}</div>
+  </section>;
+}
+
+/** 主张的出处：书名、卷次定位与摘录，展开时才请求。 */
+export function ClaimSource({ claimId }: { claimId: string }) {
+  const { data, error } = useProvenance(claimId);
+  if (error) return <p className="lens-muted">出处暂不可读。</p>;
+  if (!data) return <p className="lens-muted">正在读取出处…</p>;
+  const editions = new Map(data.editions.map(item => [item.id, item]));
+  const sources = new Map(data.sources.map(item => [item.id, item]));
+  return <div className="claim-source">
+    <p>{data.claim.statement}</p>
+    {data.claim.qualifiers && <p className="lens-muted">{data.claim.qualifiers}</p>}
+    {data.evidence.map(item => {
+      const edition = editions.get(item.editionId);
+      const source = edition ? sources.get(edition.sourceId) : undefined;
+      return <div key={item.id} className="claim-cite">
+        <p><b>{source ? `《${source.title}》` : '出处'}</b> {item.locator}</p>
+        {item.excerpt && <p className="ev-excerpt">{item.excerpt}</p>}
+      </div>;
+    })}
+  </div>;
+}
+
+interface ChronicleItem { key: string; year: number; objectId: string; type: string; title: string; text: string; disputed: boolean; approximate: boolean }
+
+const datedProperties = 'birth,death';
+
+/** 年表：本段收录的、带年代的记录按年排列。同年条目不排先后。 */
+export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose }: {
+  range: YearRange | null; year: number; registry: ObjectTypeRegistry | null; focusId: string;
+  onOpen: (id: string, year: number) => void; onClose: () => void;
+}) {
+  const events = useTimeline(range);
+  const spans = useTimelineOf(range, 'polity');
+  const query = range ? `start=${range.start}&end=${range.end}&limit=100` : null;
+  const lives = useClaims(query && `${query}&types=person&properties=${datedProperties}`);
+  const institutions = useClaims(query && `${query}&types=institution`);
+  const polityProperties = registry?.types.find(item => item.id === 'polity')?.properties.map(item => item.id).join(',');
+  const polityClaims = useClaims(query && polityProperties ? `${query}&types=polity&properties=${polityProperties}` : null);
+  const failed = events.error && spans.error && lives.error;
+
+  const items = useMemo(() => {
+    const result: ChronicleItem[] = [];
+    const fromTimeline = (entry: TimelineEntry, text: string) => {
+      if (entry.startYear === null || !range || entry.startYear < range.start || entry.startYear > range.end) return;
+      result.push({
+        key: `t:${entry.object.id}`, year: entry.startYear, objectId: entry.object.id, type: entry.object.type, title: entry.object.name,
+        text, disputed: entry.certainty === 'disputed', approximate: entry.certainty === 'approximate',
+      });
+    };
+    for (const entry of events.data?.items || []) fromTimeline(entry, entry.originalText);
+    for (const entry of spans.data?.items || []) fromTimeline(entry, `政权 · ${entry.endYear !== null ? spanLabel(entry.startYear!, entry.endYear) : `${compactYear(entry.startYear!)} 起`}`);
+    const fromClaim = (entry: ClaimEntry) => {
+      if (entry.startYear === null) return;
+      result.push({
+        key: `c:${entry.claim.id}`, year: entry.startYear, objectId: entry.subject.id, type: entry.subject.type, title: entry.subject.name,
+        text: entry.claim.statement, disputed: entry.claim.certainty === 'disputed', approximate: entry.claim.certainty === 'approximate',
+      });
+    };
+    for (const page of [lives.data, institutions.data, polityClaims.data]) for (const entry of page?.items || []) fromClaim(entry);
+    return result;
+  }, [events.data, spans.data, lives.data, institutions.data, polityClaims.data, range]);
+
+  const years = useMemo(() => {
+    const groups = new Map<number, ChronicleItem[]>();
+    for (const item of items) groups.set(item.year, [...(groups.get(item.year) || []), item]);
+    return [...groups.entries()].sort(([a], [b]) => a - b);
+  }, [items]);
+
+  const current = useRef<HTMLLIElement>(null);
+  const shownYear = years.reduce<number | null>((best, [value]) => (value <= year ? value : best), null);
+  useEffect(() => { current.current?.scrollIntoView({ block: 'nearest' }); }, [shownYear]);
+
+  const note = range ? `${spanLabel(range.start, range.end)} · 同年条目不排先后` : '';
+  return <LensSheet title="年表" note={note} onClose={onClose}>
+    {!range && <p className="lens-muted">正在确定年代范围…</p>}
+    {failed && <p className="lens-muted">知识库暂不可用，年表无法列出。地图仍可使用。</p>}
+    {range && !failed && !years.length && <p className="lens-muted">{events.loading ? '正在整理…' : '这段时间本库还没有收录带年代的记录。'}</p>}
+    <ol className="chronicle">
+      {years.map(([value, entries]) => <li key={value} ref={value === shownYear ? current : undefined} className={value === year ? 'is-current' : ''}>
+        <div className="chronicle-year"><b>{compactYear(value)}</b><small>{ganzhi(value)}</small></div>
+        <ul>
+          {entries.map(item => <li key={item.key}>
+            <button type="button" className={item.objectId === focusId ? 'is-focus' : ''} onClick={() => onOpen(item.objectId, item.year)}>
+              <span className="chronicle-title"><Seal registry={registry} type={item.type} size="sm" />{item.title}
+                {item.approximate && <small>约</small>}{item.disputed && <VariantMark title="有不同记载" />}</span>
+              <span className="chronicle-text">{item.text}</span>
+            </button>
+          </li>)}
+        </ul>
+      </li>)}
+    </ol>
+    {years.length > 0 && <p className="lens-foot">只列本库收录、带年代的记录：事件、政权起始、人物生卒、制度与户口等；没有年代的记载不在这里出现。</p>}
+  </LensSheet>;
+}
+
+/** 关系：以一位人物为中心，列出与其他人物带时间、带出处的关系。不画网络图。 */
+export function PeopleLens({ centerId, year, registry, onOpen, onClose }: {
+  centerId: string; year: number; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void; onClose: () => void;
+}) {
+  const { data: people, error } = useObjectsOfType('person');
+  const person = people?.items.find(item => item.id === centerId);
+  const { data: related } = useRelations(person ? person.id : '');
+  const [onlyCurrent, setOnlyCurrent] = useState(false);
+  const [open, setOpen] = useState('');
+  const groups = useMemo(() => {
+    if (!person || !related) return [];
+    return relationGroups(person.id, related, registry, year)
+      .map(group => ({ ...group, rows: group.rows.filter(row => row.other?.type === 'person' && (!onlyCurrent || row.current)) }))
+      .filter(group => group.rows.length);
+  }, [person, related, registry, year, onlyCurrent]);
+  const others = related && person ? related.items.filter(item => {
+    const other = related.objects.find(object => object.id === (item.fromId === person.id ? item.toId : item.fromId));
+    return other?.type !== 'person';
+  }).length : 0;
+
+  return <LensSheet title="关系" note="人物之间的关系，每条都有出处；只表示材料记载，不推定长期从属或结盟" onClose={onClose}>
+    {error && <p className="lens-muted">知识库暂不可用，关系无法列出。地图仍可使用。</p>}
+    <div className="people">
+      <nav className="people-index" aria-label="人物">
+        {(people?.items || []).map(item => <button key={item.id} type="button" aria-current={item.id === person?.id ? 'true' : undefined} onClick={() => onOpen(item.id)}>{item.name}</button>)}
+      </nav>
+      <div className="people-main">
+        {!person && people && <p className="lens-muted">从人物索引里选一位，这里列出这位人物与其他人物的关系。</p>}
+        {person && <>
+          <div className="people-head">
+            <h3><Seal registry={registry} type="person" size="sm" />{person.name}</h3>
+            <label><input type="checkbox" checked={onlyCurrent} onChange={event => setOnlyCurrent(event.target.checked)} /> 只看 {compactYear(year)} 年有效</label>
+          </div>
+          {related && !groups.length && <p className="lens-muted">{onlyCurrent ? '这一年没有有效的人物关系记录。' : '本库还没有收录这位人物与其他人物的关系。'}</p>}
+          {groups.map(group => <section key={group.label} className="people-group">
+            <h4>{group.label}<small>{group.rows.length}</small></h4>
+            <ul>
+              {group.rows.map(row => <li key={row.relation.id} className={row.current ? 'is-current' : ''}>
+                <div className="people-row">
+                  <span className="people-span">{row.span}</span>
+                  <button type="button" className="people-name" onClick={() => onOpen(row.otherId)}>{row.other?.name || row.otherId}</button>
+                  <button type="button" className="mark-zheng" aria-expanded={open === row.relation.id} aria-label="查看出处" title="查看出处"
+                    onClick={() => setOpen(open === row.relation.id ? '' : row.relation.id)}><span>证</span></button>
+                </div>
+                {open === row.relation.id && row.relation.claimIds.map(id => <ClaimSource key={id} claimId={id} />)}
+              </li>)}
+            </ul>
+          </section>)}
+          {others > 0 && <p className="lens-foot">另有 {others} 条与事件、政权、制度的关系，见卷宗。</p>}
+        </>}
+      </div>
+    </div>
+  </LensSheet>;
+}

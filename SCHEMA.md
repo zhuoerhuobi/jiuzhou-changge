@@ -142,6 +142,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/objects/{id}/dossier | 对象、全部主张、证据、版本与来源组成的结构化卷宗 |
 | GET /api/v1/objects/{id}/relations | 双向关系与邻接对象；year、relationType、limit、offset 可选 |
 | GET /api/v1/objects/{id}/map-records | 分页列出原始地图记录；year、limit、offset 可选，不含几何 |
+| GET /api/v1/claims?start=1351&end=1398&types=person&properties=birth,death&certainty=disputed | 按主张自身年代（时间值，否则 validTime）与区间相交、主题对象类型、属性和确定程度筛选；条件均可选，指定年代时未知时间不返回；返回 `{claim, subject, startYear, endYear}` 分页 |
 | GET /api/v1/claims/{id} | 单条主张 |
 | GET /api/v1/claims/{id}/provenance | 主张及完整 Evidence → Edition → Source 追溯链 |
 | GET /api/v1/relations/{id} | 单条关系与主张 ID |
