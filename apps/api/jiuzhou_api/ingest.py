@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 from jiuzhou_api.atlas import load_atlas
-from jiuzhou_api.catalog import data_root, load_object_types
+from jiuzhou_api.catalog import data_root, load_chronology, load_object_types
 from jiuzhou_api.china_divisions import geometry_path, load_all_divisions, load_division_index
 from jiuzhou_api.domain import (
     Claim,
@@ -44,6 +44,7 @@ def input_files(bundles: list[Path], without_divisions: bool) -> dict[str, Path]
         "sources.json": sources,
         "atlas/places.json": atlas,
         "object-types.json": data_root() / "object-types.json",
+        "chronology.json": data_root() / "chronology.json",
         "territories/index.json": data_directory() / "index.json",
         "territories/territories.geojson.gz": data_directory() / "territories.geojson.gz",
         "territories/calibration.json": data_directory() / "calibration.json",
@@ -252,7 +253,10 @@ def import_knowledge(
     *, bundles: list[Path] | None = None, without_divisions: bool = False,
     path: Path | None = None, force: bool = False,
 ) -> dict[str, Any]:
-    paths = bundles or []
+    # Repository bundles always participate; explicit bundles add to, rather than replace, them.
+    paths = list(dict.fromkeys(file.resolve() for file in [
+        *sorted((data_root() / "knowledge").glob("*.json")), *(bundles or []),
+    ]))
     target = path or database_path()
     inputs = input_files(paths, without_divisions)
     hashes = {key: digest(file.read_bytes()) for key, file in inputs.items()}
@@ -263,9 +267,9 @@ def import_knowledge(
                 previous = store.metadata()
         except (sqlite3.Error, ValueError):
             previous = {}
-        if previous.get("bundleFiles") and not paths:
+        if set(previous.get("bundleFiles", [])) - {file.name for file in paths} and not force:
             raise ValueError(
-                "上次导入包含附加资料包，请再次指定完整 --bundle 列表，避免静默撤下资料。"
+                "上次导入的资料包有缺失，请提供完整列表；确认撤下时使用 --force。"
             )
         if not force and previous.get("inputFingerprint") == fingerprint:
             return {"changed": False, **previous}
@@ -309,6 +313,9 @@ def import_knowledge(
     for evidence in bundle.evidence:
         if (claim := claims.get(evidence.claim_id)) and evidence.id not in claim.evidence_ids:
             claim.evidence_ids.append(evidence.id)
+    for entry in load_chronology().entries:
+        if entry.object_id and entry.object_id not in objects:
+            raise ValueError(f"Chronology {entry.id}: unknown object {entry.object_id}")
     metadata = {
         "schemaVersion": 1, "inputFingerprint": fingerprint,
         "builtAt": now.isoformat(), "divisionGeometryIncluded": included_divisions,
@@ -323,7 +330,8 @@ def import_knowledge(
 def main() -> None:
     parser = argparse.ArgumentParser(description="从已保存资料重建统一历史对象查询库，不联网")
     parser.add_argument("--bundle", type=Path, action="append", default=[],
-                        help="追加 KnowledgeBundle JSON，可重复；每次重建需列出全部附加资料包")
+                        help="追加 KnowledgeBundle JSON，可重复；"
+                             "仓库 data/knowledge/*.json 默认导入")
     parser.add_argument("--without-divisions", action="store_true",
                         help="不读取本地区划几何，仅导入仓库内资料")
     parser.add_argument("--database", type=Path, help="查询库路径，默认 .local/knowledge.sqlite3")

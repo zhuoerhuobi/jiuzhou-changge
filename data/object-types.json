@@ -49,7 +49,11 @@
       "properties": [
         { "id": "birth", "label": "生年", "valueType": "time" },
         { "id": "death", "label": "卒年", "valueType": "time" },
-        { "id": "birthplace", "label": "籍贯", "valueType": "object", "objectTypes": ["place"] }
+        { "id": "birthplace", "label": "籍贯", "valueType": "object", "objectTypes": ["place"] },
+        { "id": "title", "label": "称号", "valueType": "text" },
+        { "id": "nobleTitle", "label": "爵位", "valueType": "text" },
+        { "id": "imperialTitle", "label": "帝号", "valueType": "text" },
+        { "id": "deathCircumstances", "label": "死亡记载", "valueType": "text" }
       ]
     },
     {
