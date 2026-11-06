@@ -92,10 +92,11 @@ function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | nul
   const { current, others } = useMemo(() => {
     const claims = [...(dossier?.claims || [])].sort((a, b) => (timeBounds(a.validTime)?.start ?? 0) - (timeBounds(b.validTime)?.start ?? 0));
     const timeless = (claim: Claim) => !timeBounds(claim.validTime);
-    return {
-      current: claims.filter(claim => timeless(claim) || covers(claim.validTime, year)),
-      others: claims.filter(claim => !timeless(claim) && !covers(claim.validTime, year)),
-    };
+    const here = (claim: Claim) => timeless(claim) || covers(claim.validTime, year);
+    /* 两说并列：本年某属性有争议时，同一属性的其他说法即使年代不同也放在一起 */
+    const disputedHere = new Set(claims.filter(claim => here(claim) && claim.property && claim.certainty === 'disputed').map(claim => claim.property));
+    const shown = (claim: Claim) => here(claim) || (claim.certainty === 'disputed' && Boolean(claim.property) && disputedHere.has(claim.property));
+    return { current: claims.filter(shown), others: claims.filter(claim => !shown(claim)) };
   }, [dossier, year]);
   return <>
     {state === 'loading' && <p className="folio-quiet">正在调取证据…</p>}
