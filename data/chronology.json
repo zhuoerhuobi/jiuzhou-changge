@@ -5,6 +5,7 @@
   "sources": [
     { "id": "chronology", "title": "中国历史年代简表", "url": "https://id.china-embassy.gov.cn/zggk/zgjk/200404/t20040421_2343199.htm" },
     { "id": "jin-unification", "title": "中国国家博物馆 · 武吏陶俑（280年西晋平定东吴）", "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211109_252071.shtml" },
+    { "id": "yuan-ming-mingshi", "title": "《明史》卷122、123（元末群雄原文记载）", "url": "https://zh.wikisource.org/w/index.php?oldid=2607463" },
     { "id": "calibration", "title": "项目疆域勘正分期", "path": "data/territories/calibration.json" }
   ],
   "eras": [
@@ -63,11 +64,16 @@
     { "id": "jin", "name": "金", "startYear": 1115, "endYear": 1234, "kind": "regime", "sources": ["calibration"] },
     { "id": "southern-song", "name": "南宋", "startYear": 1127, "endYear": 1279, "kind": "regime", "sources": ["calibration"] },
     { "id": "mongol", "name": "蒙古", "startYear": 1206, "endYear": 1271, "kind": "regime", "sources": ["calibration"] },
-    { "id": "yuan", "name": "元", "startYear": 1271, "endYear": 1368, "kind": "regime", "sources": ["calibration"] },
-    { "id": "northern-yuan", "name": "北元", "startYear": 1368, "endYear": 1388, "kind": "regime", "approxEnd": true, "sources": ["chronology"], "note": "北元终年说法不一，此处取1388年脱古思帖木儿败亡；其后蒙古诸部仍存。" },
-    { "id": "ming", "name": "明", "startYear": 1368, "endYear": 1644, "kind": "regime", "sources": ["calibration"] },
+    {"id":"yuan","name":"元","startYear":1271,"endYear":1368,"kind":"regime","sources":["calibration"],"objectId":"cliopatria-bca1c109d7c86e98"},
+    {"id":"northern-yuan","name":"北元","startYear":1368,"endYear":1388,"kind":"regime","approxEnd":true,"sources":["chronology"],"note":"北元终年说法不一，此处取1388年脱古思帖木儿败亡；其后蒙古诸部仍存。 对象终年保持未知，本条1388仅为导航分期，不表示蒙古政权消失。","objectId":"ym-polity-northern-yuan"},
+    {"id":"ming","name":"明","startYear":1368,"endYear":1644,"kind":"regime","sources":["calibration"],"objectId":"cliopatria-c5139bd2ce946639"},
     { "id": "later-jin", "name": "后金", "startYear": 1616, "endYear": 1635, "kind": "regime", "sources": ["calibration"] },
     { "id": "qing", "name": "清", "startYear": 1636, "endYear": 1912, "kind": "regime", "sources": ["calibration", "chronology"], "note": "1636年改国号为清，1644年入关；通行年表以1644年为清朝起年。" },
+    {"id":"tianwan","name":"天完","startYear":1351,"endYear":1360,"kind":"regime","objectId":"ym-polity-tianwan","sources":["yuan-ming-mingshi"]},
+    {"id":"han-song","name":"韩宋","startYear":1355,"endYear":1366,"kind":"regime","objectId":"ym-polity-han-song","sources":["yuan-ming-mingshi"]},
+    {"id":"chen-han","name":"陈汉","startYear":1360,"endYear":1364,"kind":"regime","objectId":"ym-polity-chen-han","sources":["yuan-ming-mingshi"]},
+    {"id":"zhang-wu","name":"张士诚政权","startYear":1353,"endYear":1367,"kind":"regime","objectId":"ym-polity-zhang-wu","sources":["yuan-ming-mingshi"],"approxStart":true,"note":"起年沿用《明史》卷123本传口径；对象卷宗保存材料定位，不表示精确疆域或无异说。"},
+    {"id":"ming-xia","name":"明夏","startYear":1362,"endYear":1371,"kind":"regime","objectId":"ym-polity-ming-xia","sources":["yuan-ming-mingshi"],"approxStart":true,"note":"起年沿用《明史》卷123本传口径；对象卷宗保存材料定位，不表示精确疆域或无异说。"},
     { "id": "southern-ming", "name": "南明", "startYear": 1644, "endYear": 1662, "kind": "regime", "approxEnd": true, "sources": ["chronology"] }
   ]
 }

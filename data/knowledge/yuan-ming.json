@@ -1,0 +1,1804 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "ym-work-mingshi",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "work",
+      "name": "《明史》",
+      "names": [],
+      "externalIds": {},
+      "claimIds": []
+    },
+    {
+      "id": "ym-work-yuanshi",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "work",
+      "name": "《元史》",
+      "names": [],
+      "externalIds": {},
+      "claimIds": []
+    },
+    {
+      "id": "ym-work-gengshen",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "work",
+      "name": "《庚申外史》",
+      "names": [],
+      "externalIds": {},
+      "claimIds": []
+    },
+    {
+      "id": "ym-person-zhu-yuanzhang",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "person",
+      "name": "朱元璋",
+      "names": [],
+      "externalIds": {},
+      "validTime": null,
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-person-chen-youliang",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "person",
+      "name": "陈友谅",
+      "names": [],
+      "externalIds": {},
+      "validTime": null,
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-person-xu-da",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "person",
+      "name": "徐达",
+      "names": [],
+      "externalIds": {},
+      "validTime": null,
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-person-chang-yuchun",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "person",
+      "name": "常遇春",
+      "names": [],
+      "externalIds": {},
+      "validTime": null,
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-person-han-liner",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "person",
+      "name": "韩林儿",
+      "names": [],
+      "externalIds": {},
+      "validTime": null,
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-person-liu-futong",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "person",
+      "name": "刘福通",
+      "names": [],
+      "externalIds": {},
+      "validTime": null,
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-event-poyang-1363",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "event",
+      "name": "鄱阳湖之战",
+      "names": [],
+      "externalIds": {},
+      "validTime": {
+        "originalText": "至正二十三年七月至八月",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.06435,
+          "latitude": 29.2776,
+          "validTime": {
+            "originalText": "至正二十三年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1363
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代地理参照与明史1363年湖区战事分别存证，不推定古湖岸。"
+          },
+          "claimIds": [
+            "ym-claim-poyang-position"
+          ],
+          "sourceId": "natural-earth-50m",
+          "nature": "location"
+        }
+      ],
+      "claimIds": []
+    },
+    {
+      "id": "ym-place-poyang",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "place",
+      "name": "鄱阳湖",
+      "names": [],
+      "externalIds": {},
+      "validTime": null,
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.06435,
+          "latitude": 29.2776,
+          "validTime": {
+            "originalText": "至正二十三年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1363
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代地理参照与明史1363年湖区战事分别存证，不推定古湖岸。"
+          },
+          "claimIds": [
+            "ym-claim-poyang-position"
+          ],
+          "sourceId": "natural-earth-50m",
+          "nature": "location"
+        }
+      ],
+      "claimIds": []
+    },
+    {
+      "id": "ym-place-yingtian",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "place",
+      "name": "集庆／应天",
+      "names": [],
+      "externalIds": {},
+      "validTime": null,
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-polity-chen-han",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "polity",
+      "name": "陈汉",
+      "names": [],
+      "externalIds": {},
+      "validTime": {
+        "originalText": "至正二十年至二十四年",
+        "start": {
+          "era": "CE",
+          "year": 1360
+        },
+        "end": {
+          "era": "CE",
+          "year": 1364
+        },
+        "precision": "range",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-polity-tianwan",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "polity",
+      "name": "天完",
+      "names": [],
+      "validTime": {
+        "originalText": "1351年至1360（材料与分期口径见主张）",
+        "start": {
+          "era": "CE",
+          "year": 1351
+        },
+        "end": {
+          "era": "CE",
+          "year": 1360
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-polity-han-song",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "polity",
+      "name": "韩宋",
+      "names": [],
+      "validTime": {
+        "originalText": "1355年至1366（材料与分期口径见主张）",
+        "start": {
+          "era": "CE",
+          "year": 1355
+        },
+        "end": {
+          "era": "CE",
+          "year": 1366
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-polity-zhang-wu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "polity",
+      "name": "张士诚政权",
+      "names": [
+        {
+          "name": "大周",
+          "validTime": {
+            "originalText": "至正十三年建号至去号降元前；仅年精度",
+            "start": {
+              "era": "CE",
+              "year": 1353
+            },
+            "end": {
+              "era": "CE",
+              "year": 1356
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+          },
+          "claimIds": [
+            "ym-claim-polity-zhang-wu"
+          ]
+        },
+        {
+          "name": "张士诚政权",
+          "validTime": {
+            "originalText": "降元后仍掌甲兵土地；本库中性检索名",
+            "start": {
+              "era": "CE",
+              "year": 1357
+            },
+            "end": {
+              "era": "CE",
+              "year": 1362
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+          },
+          "claimIds": [
+            "ym-claim-polity-zhang-wu"
+          ]
+        },
+        {
+          "name": "张吴",
+          "validTime": {
+            "originalText": "至正二十三年九月再称吴王至败亡；非朱元璋吴政权",
+            "start": {
+              "era": "CE",
+              "year": 1363
+            },
+            "end": {
+              "era": "CE",
+              "year": 1367
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+          },
+          "claimIds": [
+            "ym-claim-polity-zhang-wu"
+          ]
+        }
+      ],
+      "validTime": {
+        "originalText": "1353年至1367（材料与分期口径见主张）",
+        "start": {
+          "era": "CE",
+          "year": 1353
+        },
+        "end": {
+          "era": "CE",
+          "year": 1367
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-polity-ming-xia",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "polity",
+      "name": "明夏",
+      "names": [],
+      "validTime": {
+        "originalText": "1362年至1371（材料与分期口径见主张）",
+        "start": {
+          "era": "CE",
+          "year": 1362
+        },
+        "end": {
+          "era": "CE",
+          "year": 1371
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "footprints": [],
+      "claimIds": []
+    },
+    {
+      "id": "ym-polity-northern-yuan",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "type": "polity",
+      "name": "北元",
+      "names": [],
+      "validTime": {
+        "originalText": "1368年至终年未定（材料与分期口径见主张）",
+        "start": {
+          "era": "CE",
+          "year": 1368
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "footprints": [],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "ym-claim-poyang-time",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》将朱元璋与陈友谅在鄱阳湖交战记于至正二十三年七月至八月。",
+      "kind": "source_record",
+      "subjectId": "ym-event-poyang-1363",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-poyang-time"
+      ]
+    },
+    {
+      "id": "ym-claim-poyang-location",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记陈友谅解洪都之围，与朱元璋军逆战于鄱阳湖；战事涉及康郎山、湖口及泾江等地点。",
+      "kind": "source_record",
+      "subjectId": "ym-event-poyang-1363",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-poyang-location"
+      ],
+      "relatedIds": [
+        "ym-place-poyang"
+      ]
+    },
+    {
+      "id": "ym-claim-poyang-outcome",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记陈友谅军败，陈友谅中流矢死，张定边携陈理奔武昌。",
+      "kind": "source_record",
+      "subjectId": "ym-event-poyang-1363",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-poyang-outcome"
+      ],
+      "property": "outcome",
+      "value": {
+        "valueType": "text",
+        "text": "陈友谅军败，陈友谅中流矢死；陈理退至武昌。"
+      },
+      "relatedIds": [
+        "ym-person-chen-youliang"
+      ]
+    },
+    {
+      "id": "ym-claim-poyang-zhu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记朱元璋亲率军救洪都，在鄱阳湖与陈友谅军交战。",
+      "kind": "source_record",
+      "subjectId": "ym-person-zhu-yuanzhang",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-poyang-zhu"
+      ],
+      "relatedIds": [
+        "ym-event-poyang-1363",
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ym-claim-poyang-chen",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记陈友谅率水军与朱元璋军交战于鄱阳湖。",
+      "kind": "source_record",
+      "subjectId": "ym-person-chen-youliang",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-poyang-chen"
+      ],
+      "relatedIds": [
+        "ym-event-poyang-1363",
+        "ym-person-chen-youliang"
+      ]
+    },
+    {
+      "id": "ym-claim-poyang-xu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记徐达在鄱阳湖击败陈友谅前锋，朱元璋随后遣他还守应天；不能据此称其参加全程。",
+      "kind": "source_record",
+      "subjectId": "ym-person-xu-da",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-poyang-xu"
+      ],
+      "relatedIds": [
+        "ym-event-poyang-1363",
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ym-claim-poyang-chang",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记常遇春在鄱阳湖射中张定边，帮助朱元璋所乘舟脱险。",
+      "kind": "source_record",
+      "subjectId": "ym-person-chang-yuchun",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-poyang-chang"
+      ],
+      "relatedIds": [
+        "ym-event-poyang-1363",
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ym-claim-chen-han",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记陈友谅于至正二十年杀徐寿辉、国号汉；友谅死后陈理继位，至正二十四年降朱元璋。",
+      "kind": "source_record",
+      "subjectId": "ym-polity-chen-han",
+      "validTime": {
+        "originalText": "1360—1364年",
+        "start": {
+          "era": "CE",
+          "year": 1360
+        },
+        "end": {
+          "era": "CE",
+          "year": 1364
+        },
+        "precision": "range",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-chen-han"
+      ],
+      "relatedIds": [
+        "ym-person-chen-youliang",
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ym-claim-chen-ruled",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记陈友谅建国号汉、改元大义，为其君主；至正二十三年战死。",
+      "kind": "source_record",
+      "subjectId": "ym-person-chen-youliang",
+      "validTime": {
+        "originalText": "1360—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1360
+        },
+        "end": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "range",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-chen-ruled"
+      ],
+      "relatedIds": [
+        "ym-polity-chen-han"
+      ]
+    },
+    {
+      "id": "ym-claim-zhu-chen-hostile",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记朱元璋与陈友谅在龙湾、鄱阳湖等战事中交战。",
+      "kind": "source_record",
+      "subjectId": "ym-person-zhu-yuanzhang",
+      "validTime": {
+        "originalText": "1360—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1360
+        },
+        "end": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "range",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-zhu-chen-hostile"
+      ],
+      "relatedIds": [
+        "ym-person-chen-youliang"
+      ]
+    },
+    {
+      "id": "ym-claim-yingtian-name",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记至正十六年朱元璋取集庆路后改为应天府。",
+      "kind": "source_record",
+      "subjectId": "ym-place-yingtian",
+      "validTime": {
+        "originalText": "1356—1356年",
+        "start": {
+          "era": "CE",
+          "year": 1356
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-yingtian-name"
+      ]
+    },
+    {
+      "id": "ym-claim-poyang-place",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记鄱阳湖为至正二十三年朱元璋、陈友谅水战所涉湖区。",
+      "kind": "source_record",
+      "subjectId": "ym-place-poyang",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-poyang-place"
+      ],
+      "relatedIds": [
+        "ym-event-poyang-1363"
+      ]
+    },
+    {
+      "id": "ym-claim-han-death-year",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记韩林儿卒于至正二十六年。",
+      "kind": "source_record",
+      "subjectId": "ym-person-han-liner",
+      "validTime": {
+        "originalText": "1366—1366年",
+        "start": {
+          "era": "CE",
+          "year": 1366
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-han-death-year"
+      ],
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "至正二十六年十二月",
+          "start": {
+            "era": "CE",
+            "year": 1366
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+        }
+      }
+    },
+    {
+      "id": "ym-claim-han-death-violence",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史·韩林儿传》以“或曰”记朱元璋命廖永忠迎韩林儿，至瓜步覆舟沉江。该条为传闻体叙述，不能直接判定幕后指使。",
+      "kind": "source_record",
+      "subjectId": "ym-person-han-liner",
+      "validTime": {
+        "originalText": "1366—1366年",
+        "start": {
+          "era": "CE",
+          "year": 1366
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "与庚申外史的遇风浪说并列；朱元璋下令迎归不等于下令杀害。",
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-han-death-violence"
+      ],
+      "property": "deathCircumstances",
+      "value": {
+        "valueType": "text",
+        "text": "迎归途中至瓜步覆舟沉江（传中以“或曰”记述）。"
+      }
+    },
+    {
+      "id": "ym-claim-han-death-storm",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《庚申外史》在至正二十六年条记小明王与刘太保至瓜州渡，遇风浪舟没，二人俱亡。",
+      "kind": "source_record",
+      "subjectId": "ym-person-han-liner",
+      "validTime": {
+        "originalText": "1366—1366年",
+        "start": {
+          "era": "CE",
+          "year": 1366
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-han-death-storm"
+      ],
+      "property": "deathCircumstances",
+      "value": {
+        "valueType": "text",
+        "text": "瓜州渡遇风浪舟没，与刘太保俱亡。"
+      }
+    },
+    {
+      "id": "ym-claim-liu-death-1363",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《明史》记至正二十三年吕珍破安丰，杀刘福通。",
+      "kind": "source_record",
+      "subjectId": "ym-person-liu-futong",
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "与庚申外史1366年同小明王溺亡说冲突；不选定卒年。",
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-liu-death-1363"
+      ],
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "至正二十三年",
+          "start": {
+            "era": "CE",
+            "year": 1363
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+        }
+      }
+    },
+    {
+      "id": "ym-claim-liu-death-1366",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "《庚申外史》记至正二十六年刘太保与小明王同船溺亡；此处以刘太保关联刘福通，保留称谓对应的整理说明。",
+      "kind": "source_record",
+      "subjectId": "ym-person-liu-futong",
+      "validTime": {
+        "originalText": "1366—1366年",
+        "start": {
+          "era": "CE",
+          "year": 1366
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "qualifiers": "刘太保对应前文刘福通自称太保的记载；不同于明史1363年安丰被杀说。",
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-liu-death-1366"
+      ],
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "丙午至正二十六年",
+          "start": {
+            "era": "CE",
+            "year": 1366
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+        }
+      }
+    },
+    {
+      "id": "ym-claim-work-ym-source-mingshi",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "本样板引用《明史》的卷次与原文记录；数字版本见对应 Edition。",
+      "kind": "source_record",
+      "subjectId": "ym-work-mingshi",
+      "validTime": null,
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-work-ym-source-mingshi"
+      ],
+      "relatedIds": [
+        "ym-event-poyang-1363"
+      ]
+    },
+    {
+      "id": "ym-claim-work-ym-source-gengshen",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "statement": "本样板引用《庚申外史》的卷次与原文记录；数字版本见对应 Edition。",
+      "kind": "source_record",
+      "subjectId": "ym-work-gengshen",
+      "validTime": null,
+      "qualifiers": "按材料原文整理；未据单一材料判定为独立事实。",
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-work-ym-source-gengshen"
+      ],
+      "relatedIds": [
+        "ym-person-han-liner"
+      ]
+    },
+    {
+      "id": "ym-claim-poyang-position",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "subjectId": "ym-place-poyang",
+      "statement": "地图湖区参照点由本地 Natural Earth Poyang Hu 现代湖面多边形的中纬线最长内部区间中点计算（116.06435, 29.27760）；事件标记复用此现代地理参照，不表示1363年的湖岸、康郎山或实际交战点。",
+      "kind": "interpretation",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "relatedIds": [
+        "ym-event-poyang-1363"
+      ],
+      "qualifiers": "仅为地图定位；历史地理范围与具体交战坐标未核实。",
+      "evidenceIds": [
+        "ym-evidence-poyang-position"
+      ]
+    },
+    {
+      "id": "ym-claim-polity-tianwan",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "subjectId": "ym-polity-tianwan",
+      "statement": "《明史》记徐寿辉至正十一年在蕲水称帝，建国天完；至正二十年陈友谅杀徐寿辉、改建汉。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "1351—1360年",
+        "start": {
+          "era": "CE",
+          "year": 1351
+        },
+        "end": {
+          "era": "CE",
+          "year": 1360
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-polity-tianwan"
+      ]
+    },
+    {
+      "id": "ym-claim-polity-han-song",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "subjectId": "ym-polity-han-song",
+      "statement": "《明史》记刘福通至正十五年迎韩林儿至亳，建国号宋、年号龙凤；林儿至正二十六年卒。韩宋为本库用于区别赵宋的检索称呼。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "1355—1366年",
+        "start": {
+          "era": "CE",
+          "year": 1355
+        },
+        "end": {
+          "era": "CE",
+          "year": 1366
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-polity-han-song"
+      ]
+    },
+    {
+      "id": "ym-claim-polity-zhang-wu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "subjectId": "ym-polity-zhang-wu",
+      "statement": "《明史》将张士诚据高邮、建号大周系于至正十三年；后去国号降元，至正二十三年再称吴王，二十七年败亡。1353年为此书口径，不冒称无异说。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "1353—1367年",
+        "start": {
+          "era": "CE",
+          "year": 1353
+        },
+        "end": {
+          "era": "CE",
+          "year": 1367
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-polity-zhang-wu"
+      ]
+    },
+    {
+      "id": "ym-claim-polity-ming-xia",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "subjectId": "ym-polity-ming-xia",
+      "statement": "《明史》记明玉珍至正二十二年在重庆称帝，国号夏；其子明升洪武四年降明。起年1362仅依该传，不把本书断年当作全部研究的一致结论。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "1362—1371年",
+        "start": {
+          "era": "CE",
+          "year": 1362
+        },
+        "end": {
+          "era": "CE",
+          "year": 1371
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-polity-ming-xia"
+      ]
+    },
+    {
+      "id": "ym-claim-polity-northern-yuan",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "subjectId": "ym-polity-northern-yuan",
+      "statement": "《明史》记洪武元年元帝离大都北走；北元是本库对元廷北走后阶段的检索称呼，不表示元政权另于1368年新建。终年未在对象中断定。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "1368—未知年",
+        "start": {
+          "era": "CE",
+          "year": 1368
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按材料所记至正、洪武年号顺序对应公元年；范围不代表疆域覆盖。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "ym-evidence-polity-northern-yuan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "ym-relation-poyang-location",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "relationType": "occurred_at",
+      "fromId": "ym-event-poyang-1363",
+      "toId": "ym-place-poyang",
+      "claimIds": [
+        "ym-claim-poyang-location"
+      ],
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      }
+    },
+    {
+      "id": "ym-relation-poyang-zhu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "relationType": "participated",
+      "fromId": "ym-person-zhu-yuanzhang",
+      "toId": "ym-event-poyang-1363",
+      "claimIds": [
+        "ym-claim-poyang-zhu"
+      ],
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "participation": {
+        "role": "统帅",
+        "sideId": "ym-person-zhu-yuanzhang"
+      }
+    },
+    {
+      "id": "ym-relation-poyang-chen",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "relationType": "participated",
+      "fromId": "ym-person-chen-youliang",
+      "toId": "ym-event-poyang-1363",
+      "claimIds": [
+        "ym-claim-poyang-chen"
+      ],
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "participation": {
+        "role": "统帅",
+        "sideId": "ym-person-chen-youliang"
+      }
+    },
+    {
+      "id": "ym-relation-poyang-xu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "relationType": "participated",
+      "fromId": "ym-person-xu-da",
+      "toId": "ym-event-poyang-1363",
+      "claimIds": [
+        "ym-claim-poyang-xu"
+      ],
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "participation": {
+        "role": "前锋将领（随后还守应天）",
+        "sideId": "ym-person-zhu-yuanzhang"
+      }
+    },
+    {
+      "id": "ym-relation-poyang-chang",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "relationType": "participated",
+      "fromId": "ym-person-chang-yuchun",
+      "toId": "ym-event-poyang-1363",
+      "claimIds": [
+        "ym-claim-poyang-chang"
+      ],
+      "validTime": {
+        "originalText": "1363—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      },
+      "participation": {
+        "role": "参战将领",
+        "sideId": "ym-person-zhu-yuanzhang"
+      }
+    },
+    {
+      "id": "ym-relation-chen-ruled",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "relationType": "ruled",
+      "fromId": "ym-person-chen-youliang",
+      "toId": "ym-polity-chen-han",
+      "claimIds": [
+        "ym-claim-chen-ruled"
+      ],
+      "validTime": {
+        "originalText": "1360—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1360
+        },
+        "end": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "range",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      }
+    },
+    {
+      "id": "ym-relation-zhu-chen-hostile",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "relationType": "hostile",
+      "fromId": "ym-person-zhu-yuanzhang",
+      "toId": "ym-person-chen-youliang",
+      "claimIds": [
+        "ym-claim-zhu-chen-hostile"
+      ],
+      "validTime": {
+        "originalText": "1360—1363年",
+        "start": {
+          "era": "CE",
+          "year": 1360
+        },
+        "end": {
+          "era": "CE",
+          "year": 1363
+        },
+        "precision": "range",
+        "certainty": "certain",
+        "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ym-source-mingshi",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "title": "明史",
+      "creators": [
+        "张廷玉等"
+      ],
+      "sourceType": "text",
+      "url": "https://zh.wikisource.org/wiki/明史",
+      "coverage": "清修纪传体史书；所录为史书的记载，不把政治评价与指控当作独立核实事实。",
+      "objectId": "ym-work-mingshi",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    },
+    {
+      "id": "ym-source-yuanshi",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "title": "元史",
+      "creators": [
+        "宋濂等"
+      ],
+      "sourceType": "text",
+      "url": "https://zh.wikisource.org/wiki/元史",
+      "coverage": "明初所修元史；本样板主要取顺帝本纪与脱脱传。",
+      "objectId": "ym-work-yuanshi",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    },
+    {
+      "id": "ym-source-gengshen",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "title": "庚申外史",
+      "creators": [
+        "权衡"
+      ],
+      "sourceType": "text",
+      "url": "https://zh.wikisource.org/wiki/庚申外史",
+      "coverage": "元末明初私家记述；与官修史不同的说法并列，不视为更可信的定论。",
+      "objectId": "ym-work-gengshen",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    }
+  ],
+  "editions": [
+    {
+      "id": "ym-edition-mingshi-卷1",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "sourceId": "ym-source-mingshi",
+      "label": "维基文库《明史/卷1》数字转录，oldid=2594614（底本待核，不等同现代点校本）",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    },
+    {
+      "id": "ym-edition-mingshi-卷123",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "sourceId": "ym-source-mingshi",
+      "label": "维基文库《明史/卷123》数字转录，oldid=2607463（底本待核，不等同现代点校本）",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607463",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    },
+    {
+      "id": "ym-edition-mingshi-卷125",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "sourceId": "ym-source-mingshi",
+      "label": "维基文库《明史/卷125》数字转录，oldid=2602117（底本待核，不等同现代点校本）",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602117",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    },
+    {
+      "id": "ym-edition-mingshi-卷122",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "sourceId": "ym-source-mingshi",
+      "label": "维基文库《明史/卷122》数字转录，oldid=2594741（底本待核，不等同现代点校本）",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594741",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    },
+    {
+      "id": "ym-edition-gengshen-卷下",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "sourceId": "ym-source-gengshen",
+      "label": "维基文库《庚申外史/卷下》数字转录，oldid=314445（底本待核，不等同现代点校本）",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=314445",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    },
+    {
+      "id": "ym-edition-natural-earth-lakes",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "sourceId": "natural-earth-50m",
+      "label": "Natural Earth 1:50m lakes，commit ca96624a56bd078437bca8184e78163e5039ad19",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_lakes.geojson"
+    },
+    {
+      "id": "ym-edition-mingshi-卷2",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "sourceId": "ym-source-mingshi",
+      "label": "维基文库《明史/卷2》数字转录，oldid=2594615（底本待核）",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594615",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-06T08:40:00Z",
+        "notes": "古籍原作页面标记公有领域；本资料包保存自行整理的事实性记录及极短古文引句，不收录现代校勘注、译文或完整数字转录。数字转录层和网站附加条款独立，未核定的使用权限保持 unknown。"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ym-evidence-poyang-time",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-time",
+      "editionId": "ym-edition-mingshi-卷1",
+      "locator": "卷一·太祖本纪一·至正二十三年七月、八月条",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
+    },
+    {
+      "id": "ym-evidence-poyang-location",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-location",
+      "editionId": "ym-edition-mingshi-卷1",
+      "locator": "卷一·至正二十三年七月至八月条",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
+    },
+    {
+      "id": "ym-evidence-poyang-outcome",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-outcome",
+      "editionId": "ym-edition-mingshi-卷1",
+      "locator": "卷一·至正二十三年八月壬戌条",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614",
+      "excerpt": "友諒中流矢死。"
+    },
+    {
+      "id": "ym-evidence-poyang-zhu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-zhu",
+      "editionId": "ym-edition-mingshi-卷1",
+      "locator": "卷一·至正二十三年七月条",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
+    },
+    {
+      "id": "ym-evidence-poyang-chen",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-chen",
+      "editionId": "ym-edition-mingshi-卷123",
+      "locator": "卷一百二十三·陈友谅传·撤围南昌后",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
+    },
+    {
+      "id": "ym-evidence-poyang-xu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-xu",
+      "editionId": "ym-edition-mingshi-卷125",
+      "locator": "卷一百二十五·徐达传·鄱阳湖会师段",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602117"
+    },
+    {
+      "id": "ym-evidence-poyang-chang",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-chang",
+      "editionId": "ym-edition-mingshi-卷125",
+      "locator": "卷一百二十五·常遇春传·康郎山交战段",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602117"
+    },
+    {
+      "id": "ym-evidence-chen-han",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-chen-han",
+      "editionId": "ym-edition-mingshi-卷123",
+      "locator": "卷一百二十三·陈友谅传·采石称帝及陈理降附段",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
+    },
+    {
+      "id": "ym-evidence-chen-ruled",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-chen-ruled",
+      "editionId": "ym-edition-mingshi-卷123",
+      "locator": "卷一百二十三·陈友谅传·称帝至鄱阳败亡",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
+    },
+    {
+      "id": "ym-evidence-zhu-chen-hostile",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-zhu-chen-hostile",
+      "editionId": "ym-edition-mingshi-卷123",
+      "locator": "卷一百二十三·陈友谅传·龙湾及鄱阳战事",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
+    },
+    {
+      "id": "ym-evidence-yingtian-name",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-yingtian-name",
+      "editionId": "ym-edition-mingshi-卷1",
+      "locator": "卷一·至正十六年三月条",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
+    },
+    {
+      "id": "ym-evidence-poyang-place",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-place",
+      "editionId": "ym-edition-mingshi-卷1",
+      "locator": "卷一·至正二十三年七月条",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
+    },
+    {
+      "id": "ym-evidence-han-death-year",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-han-death-year",
+      "editionId": "ym-edition-mingshi-卷1",
+      "locator": "卷一·至正二十六年十二月条",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
+    },
+    {
+      "id": "ym-evidence-han-death-violence",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-han-death-violence",
+      "editionId": "ym-edition-mingshi-卷122",
+      "locator": "卷一百二十二·韩林儿传·结尾“或曰”段",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594741"
+    },
+    {
+      "id": "ym-evidence-han-death-storm",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-han-death-storm",
+      "editionId": "ym-edition-gengshen-卷下",
+      "locator": "卷下·丙午至正二十六年·小明王瓜州渡段",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=314445",
+      "excerpt": "遇風浪掀舟沒，劉太保、小明王俱亡。"
+    },
+    {
+      "id": "ym-evidence-liu-death-1363",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-liu-death-1363",
+      "editionId": "ym-edition-mingshi-卷122",
+      "locator": "卷一百二十二·韩林儿传·安丰失守段",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594741"
+    },
+    {
+      "id": "ym-evidence-liu-death-1366",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-liu-death-1366",
+      "editionId": "ym-edition-gengshen-卷下",
+      "locator": "卷下·丙午至正二十六年·刘太保与小明王俱亡段",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=314445"
+    },
+    {
+      "id": "ym-evidence-work-ym-source-mingshi",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-work-ym-source-mingshi",
+      "editionId": "ym-edition-mingshi-卷1",
+      "locator": "卷一·太祖本纪一·至正二十三年七月、八月条",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
+    },
+    {
+      "id": "ym-evidence-work-ym-source-gengshen",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-work-ym-source-gengshen",
+      "editionId": "ym-edition-gengshen-卷下",
+      "locator": "卷下·丙午至正二十六年·小明王瓜州渡段",
+      "relation": "supports",
+      "interpretation": "此证据支持“材料如此记载”；保留原书立场，不证明记载必然属实。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=314445"
+    },
+    {
+      "id": "ym-evidence-poyang-position",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-poyang-position",
+      "editionId": "ym-edition-natural-earth-lakes",
+      "locator": "ne_50m_lakes / name=Poyang Hu；本地 apps/web/public/atlas/lakes.geojson",
+      "relation": "qualifies",
+      "interpretation": "仅支持现代湖区参照位置，不能据此复原古湖岸或战场；湖区事件关联另见明史证据。",
+      "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-lakes/"
+    },
+    {
+      "id": "ym-evidence-polity-tianwan",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-polity-tianwan",
+      "editionId": "ym-edition-mingshi-卷123",
+      "locator": "卷123·陈友谅传·徐寿辉建天完与被杀段",
+      "relation": "supports",
+      "interpretation": "支持该材料的年代与名称记载；不提供疆域几何。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
+    },
+    {
+      "id": "ym-evidence-polity-han-song",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-polity-han-song",
+      "editionId": "ym-edition-mingshi-卷122",
+      "locator": "卷122·韩林儿传·称帝建宋至卒年段",
+      "relation": "supports",
+      "interpretation": "支持该材料的年代与名称记载；不提供疆域几何。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594741"
+    },
+    {
+      "id": "ym-evidence-polity-zhang-wu",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-polity-zhang-wu",
+      "editionId": "ym-edition-mingshi-卷123",
+      "locator": "卷123·张士诚传·自称诚王至平江失守段",
+      "relation": "supports",
+      "interpretation": "支持该材料的年代与名称记载；不提供疆域几何。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
+    },
+    {
+      "id": "ym-evidence-polity-ming-xia",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-polity-ming-xia",
+      "editionId": "ym-edition-mingshi-卷123",
+      "locator": "卷123·明玉珍传·至正二十二年称帝及洪武四年明升降附段",
+      "relation": "supports",
+      "interpretation": "支持该材料的年代与名称记载；不提供疆域几何。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
+    },
+    {
+      "id": "ym-evidence-polity-northern-yuan",
+      "createdAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-06T08:40:00Z",
+      "importBatchId": "yuan-ming-curation-v1",
+      "claimId": "ym-claim-polity-northern-yuan",
+      "editionId": "ym-edition-mingshi-卷2",
+      "locator": "卷2·太祖本纪二·洪武元年七月至八月元帝北走、徐达入大都条",
+      "relation": "supports",
+      "interpretation": "支持该材料的年代与名称记载；不提供疆域几何。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594615"
+    }
+  ],
+  "batches": [
+    {
+      "id": "yuan-ming-curation-v1",
+      "importedAt": "2026-11-06T08:40:00Z",
+      "method": "AI辅助查读原文并逐项整理；仅转录材料说法。每条主张定位至卷、人物传或年号条；固定数字转录修订号。不采入现代校勘注、译文及整卷原文。",
+      "inputs": {
+        "明史/卷1@oldid=2594614": "d443c63e32a7403dec050fbcec4316d7226c8e26432715b3aa46b563cc2f156d",
+        "明史/卷123@oldid=2607463": "8c6535160bde8ca441b36fd80c5b037cd6bbd28a3a1a60424c7b76f3cbc16800",
+        "明史/卷125@oldid=2602117": "90ed29461cf70ed243739498abc6d1e1bc3cb10ce3cd5668877162d3206d844c",
+        "明史/卷122@oldid=2594741": "45dede6d3074a2ee015c7cf3eba72a8c8b1387cc6ba7f7c52f69844d27089a6e",
+        "庚申外史/卷下@oldid=314445": "d10a972f27230ba5fb6bd822ee961489efa3cac9b1beb44205400788fdb4dc47",
+        "apps/web/public/atlas/lakes.geojson": "cb173a0ebe6571a66da71e63c8f0b9c6f41a6025294577a631808567ebc2cb5b",
+        "明史/卷2@oldid=2594615": "1ba4725b8261e4c9bcabdb3a5df8fa1afb3ce98fb0ddfd00670ab0b3baded49e"
+      },
+      "note": "元末明初样板。并列保留异说，不以单一材料裁定；位置缺失保持空白，湖区标记仅为现代地理参照。"
+    }
+  ]
+}
