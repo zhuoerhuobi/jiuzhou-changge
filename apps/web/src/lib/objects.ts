@@ -4,6 +4,7 @@ import type { Division } from '../divisions';
 import { divisionType } from '../divisions';
 import type { Territory } from '../territories';
 import type { TerritoryEntityDetail } from './catalog';
+import { covers, nameAt, nearestRecordedYear, pointNear, timeBounds, type Dossier } from './knowledge';
 import { spanLabel, compactYear } from './time';
 
 /**
@@ -13,7 +14,8 @@ import { spanLabel, compactYear } from './time';
 export interface ObjectRef { type: string; id: string }
 export interface ObjectFact { label: string; value: string; note?: string; missing?: boolean }
 export interface ObjectNote { label: string; text: string; refs?: SourceLink[] }
-export interface SourceLink { title: string; url?: string; detail?: string }
+/** dataset：图层数据集本身的链接；知识库卷宗可用时，证据卡已给出同一出处，不再重复列出。 */
+export interface SourceLink { title: string; url?: string; detail?: string; dataset?: boolean }
 export interface ObjectVersions { label: string; start: number; end: number; current?: number; items: { start: number; end: number }[] }
 export interface ObjectView {
   ref: ObjectRef;
@@ -27,7 +29,14 @@ export interface ObjectView {
   notes: ObjectNote[];
   sources: SourceLink[];
   focus?: { bounds: [number, number, number, number]; maxZoom: number } | { point: [number, number]; zoom: number };
+  /** 本年没有记录时，最近一个有记录的年份。 */
+  nearestYear?: number;
 }
+
+/* 地图图层记录 → 统一对象 ID。接口已返回 objectId；缺失时按 SCHEMA.md 的身份规则回退。 */
+export const territoryObjectId = (territory: Territory) => territory.properties.objectId || territory.properties.entityId;
+export const divisionObjectId = (division: Division) => division.properties.objectId || division.properties.entityId || division.properties.id;
+export const placeObjectId = (place: HistoricalPlace) => place.objectId || `chgis-tgaz-${place.id}`;
 
 /* 矿彩按对象稳定分配：同一政权跨年份同色；同一年邻接的政权在地图层再错开。 */
 export const pigments = ['#345896', '#c47034', '#d6a62c', '#b64a6e', '#3a78aa', '#8260a0', '#aa5c4a', '#749c46', '#3c9278', '#6e7a88'];
@@ -49,7 +58,7 @@ export function territoryView(territory: Territory, year: number, pigment: strin
   if (note) notes.push({ label: '勘正', text: note, refs });
   if (item.kind === 'relation') notes.push({ label: '性质', text: '势力范围：影响或羁縻所及，不等同于直接管辖的疆域。' });
   return {
-    ref: { type: 'polity', id: item.id },
+    ref: { type: 'polity', id: territoryObjectId(territory) },
     type: 'polity',
     title: item.name,
     subtitle: item.nativeName && item.nativeName !== item.name ? item.nativeName : undefined,
@@ -69,7 +78,7 @@ export function territoryView(territory: Territory, year: number, pigment: strin
     } : undefined,
     notes,
     sources: [
-      ...(source ? [{ title: 'Cliopatria v0.2.1 · 区域子集', url: source, detail: 'CC BY 4.0' }] : []),
+      ...(source ? [{ title: 'Cliopatria v0.2.1 · 区域子集', url: source, detail: 'CC BY 4.0', dataset: true }] : []),
       ...refs.map(ref => ({ ...ref, detail: '分期依据' })),
       ...(wiki ? [{ title: '相关条目', url: wiki, detail: '外部百科，非本库考据' }] : []),
     ],
@@ -81,7 +90,7 @@ export function divisionView(division: Division): ObjectView {
   const item = division.properties;
   const source = safeSourceUrl(item.sourceUrl);
   return {
-    ref: { type: item.level === 'polity' ? 'polity' : 'division', id: item.id },
+    ref: { type: item.level === 'polity' ? 'polity' : 'division', id: divisionObjectId(division) },
     type: item.level === 'polity' ? 'polity' : 'division',
     title: item.name,
     subtitle: item.romanizedName || undefined,
@@ -94,7 +103,7 @@ export function divisionView(division: Division): ObjectView {
     notes: !item.snapshotYear && item.level !== 'polity'
       ? [{ label: '覆盖', text: '连续时期的区划资料主要收录华南及东南地区，其他地区缺图不表示没有建置。' }]
       : [],
-    sources: source ? [{ title: item.sourceLabel, url: source, detail: 'CHGIS' }] : [{ title: item.sourceLabel }],
+    sources: source ? [{ title: item.sourceLabel, url: source, detail: 'CHGIS', dataset: true }] : [{ title: item.sourceLabel, dataset: true }],
     focus: { bounds: item.bbox, maxZoom: item.level === 'county' ? 8 : item.level === 'prefecture' ? 7 : 6 },
   };
 }
@@ -102,7 +111,7 @@ export function divisionView(division: Division): ObjectView {
 export function placeView(place: HistoricalPlace): ObjectView {
   const source = safeSourceUrl(place.sourceUrl);
   return {
-    ref: { type: 'place', id: place.id },
+    ref: { type: 'place', id: placeObjectId(place) },
     type: 'place',
     title: place.name,
     subtitle: place.romanizedName || undefined,
@@ -113,7 +122,44 @@ export function placeView(place: HistoricalPlace): ObjectView {
       { label: '位置', value: `${place.longitude.toFixed(2)}° E · ${place.latitude.toFixed(2)}° N` },
     ],
     notes: place.note ? [{ label: '说明', text: place.note }] : [],
-    sources: source ? [{ title: 'CHGIS 历史地名', url: source, detail: '原始记录' }] : [],
+    sources: source ? [{ title: 'CHGIS 历史地名', url: source, detail: '原始记录', dataset: true }] : [],
     focus: { point: [place.longitude, place.latitude], zoom: 6 },
+  };
+}
+
+/**
+ * 本年地图上没有记录的对象：只用知识库卷宗说话。
+ * 记录覆盖年代不等于对象存续，缺记录也不表示历史上不存在，文案须说清这一点。
+ */
+export function knowledgeView(dossier: Dossier, year: number): ObjectView {
+  const object = dossier.object;
+  const times = [...dossier.claims.map(claim => claim.validTime), ...object.footprints.map(item => item.validTime)];
+  const bounds = times.map(timeBounds).filter((item): item is { start: number; end: number } => Boolean(item && item.start !== null && item.end !== null));
+  const nearestYear = nearestRecordedYear(times, year);
+  const here = nearestYear === null && bounds.length > 0;
+  const point = pointNear(object, year);
+  const first = bounds.length ? Math.min(...bounds.map(item => item.start)) : null;
+  const last = bounds.length ? Math.max(...bounds.map(item => item.end)) : null;
+  const ranges = [...new Map(bounds.map(item => [`${item.start}:${item.end}`, item])).values()].sort((a, b) => a.start - b.start);
+  const otherNames = [...new Set(object.names.filter(name => covers(name.validTime, year) || !name.validTime).map(name => name.name))];
+  const title = nameAt(object, here ? year : nearestYear ?? year);
+  return {
+    ref: { type: object.type, id: object.id },
+    type: object.type,
+    title,
+    subtitle: otherNames.filter(name => name !== title).join(' · ') || undefined,
+    facts: [
+      { label: '本年', value: here ? '有收录记录' : '本年无收录记录', missing: !here },
+      ...(first !== null && last !== null ? [{ label: '记录覆盖', value: spanLabel(first, last), note: '不等于存续' }] : []),
+      ...(point ? [{ label: '位置', value: `${point[0].toFixed(2)}° E · ${point[1].toFixed(2)}° N` }] : []),
+    ],
+    versions: ranges.length > 1 && first !== null && last !== null ? {
+      label: `收录记录 · ${ranges.length} 段`, start: first, end: last, current: year,
+      items: ranges,
+    } : undefined,
+    notes: here ? [] : [{ label: '缺录', text: '本库没有这个对象在本年的记录，地图上因此不显示。没有记录不表示它在这一年不存在。' }],
+    sources: [],
+    focus: here && pointNear(object, year, true) ? { point: pointNear(object, year, true)!, zoom: 6 } : undefined,
+    nearestYear: nearestYear ?? undefined,
   };
 }

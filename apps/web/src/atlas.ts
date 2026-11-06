@@ -13,6 +13,7 @@ export interface HistoricalPlace {
   sourceUrl: string;
   parentName?: string | null;
   note?: string | null;
+  objectId?: string;
 }
 
 export interface AtlasData {
@@ -71,7 +72,10 @@ export function useAtlas() {
 }
 
 export interface Camera { lng: number; lat: number; zoom: number }
-export interface AtlasState { year: number; query: string; place: string; territory: string; division: string; camera: Camera }
+/** 旧链接中的图层记录（territory/division/place 参数），载入后换算为对象 ID。 */
+export interface LegacyFocus { layer: 'territory' | 'division' | 'place'; id: string }
+/** focus 是焦点对象的统一 ID，跨年份不变。 */
+export interface AtlasState { year: number; query: string; focus: string; legacy?: LegacyFocus; camera: Camera }
 export type RegionBounds = [number, number, number, number];
 export const defaultRegionBounds: RegionBounds = [70, 10, 146, 60];
 export const homeCamera: Camera = { lng: 108, lat: 34, zoom: 4 };
@@ -91,6 +95,15 @@ function numberParam(params: URLSearchParams, name: string, fallback: number, mi
   return Number.isFinite(value) && value >= min && value <= max ? value : fallback;
 }
 
+function readLegacy(params: URLSearchParams): LegacyFocus | undefined {
+  if (params.get('focus')) return undefined;
+  for (const layer of ['territory', 'division', 'place'] as const) {
+    const id = params.get(layer);
+    if (id) return { layer, id };
+  }
+  return undefined;
+}
+
 export function readAtlasState(): AtlasState {
   const params = new URLSearchParams(window.location.search);
   const year = numberParam(params, 'year', 1820, -10000, 1912);
@@ -104,9 +117,8 @@ export function readAtlasState(): AtlasState {
   return {
     year: Number.isInteger(year) && year !== 0 ? year : 1820,
     query: (params.get('q') || '').slice(0, 100),
-    place: params.get('place') || '',
-    territory: params.get('territory') || '',
-    division: params.get('division') || '',
+    focus: (params.get('focus') || '').slice(0, 200),
+    legacy: readLegacy(params),
     camera: insideRegion ? camera : { ...homeCamera },
   };
 }
@@ -115,9 +127,8 @@ export function atlasUrl(state: AtlasState) {
   const params = new URLSearchParams();
   params.set('year', String(state.year));
   if (state.query) params.set('q', state.query);
-  if (state.place) params.set('place', state.place);
-  if (state.territory) params.set('territory', state.territory);
-  if (state.division) params.set('division', state.division);
+  if (state.focus) params.set('focus', state.focus);
+  else if (state.legacy) params.set(state.legacy.layer, state.legacy.id);
   params.set('lng', state.camera.lng.toFixed(4));
   params.set('lat', state.camera.lat.toFixed(4));
   params.set('z', state.camera.zoom.toFixed(2));

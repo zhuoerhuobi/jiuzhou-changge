@@ -42,6 +42,7 @@
   /* 字 */
   --font-brush: "Ma Shan Zheng", "Kaiti SC", "STKaiti", "KaiTi", serif;
   --font-song: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif;
+  --font-kai: "Kaiti SC", "STKaiti", "KaiTi", "BiauKai", var(--font-song);   /* 史料原文摘录 */
   --font-hei: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --text-xs: 12px;
   --text-sm: 13px;
