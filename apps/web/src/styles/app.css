@@ -205,6 +205,7 @@ svg { flex-shrink: 0; }
 .folio-actions:empty { display: none; }
 .folio-goto { color: var(--ink); }
 .folio-goto:hover { color: var(--zhu); }
+.evidence-rule { margin: 0 0 14px; padding: 6px 10px; font: 400 var(--text-xs)/1.7 var(--font-hei); color: var(--ink-2); background: rgba(167, 131, 74, 0.08); }
 .folio-quiet { margin: 0 0 12px; font: 400 var(--text-sm)/1.7 var(--font-song); color: var(--ink-3); }
 .folio-body > .eyebrow { margin: 4px 0 10px; }
 .folio-body > .ornament + .eyebrow { margin-top: 0; }
