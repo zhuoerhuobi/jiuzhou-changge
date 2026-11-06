@@ -5,7 +5,7 @@ import { useTerritories, useTerritoryIndex, type Territory } from './territories
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
 import { useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
 import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, type ObjectView } from './lib/objects';
-import { pointNear, useDossier, useRelations, type KnowledgeObject } from './lib/knowledge';
+import { covers, pointNear, timeBounds, useDossier, useRelations, type KnowledgeObject } from './lib/knowledge';
 import { compactYear } from './lib/time';
 import { Folio, type DossierState } from './components/Folio';
 import { NowPanel, type PolityRow } from './components/NowPanel';
@@ -154,7 +154,7 @@ export function App() {
   const view: ObjectView | null = selectedTerritory ? territoryView(selectedTerritory, state.year, pigmentOf(selectedTerritory), entityDetail)
     : selectedDivision ? divisionView(selectedDivision)
       : selectedPlace ? placeView(selectedPlace)
-        : dossier ? knowledgeView(dossier, state.year) : null;
+        : dossier ? knowledgeView(dossier, state.year, registry, related) : null;
 
   /* 旧链接（territory/division/place 参数）在图层载入后换算为对象 ID。 */
   useEffect(() => {
@@ -208,8 +208,11 @@ export function App() {
   /** 卷宗内跳到关联对象：记下来处；目标有点位时镜头随行。 */
   const openFromFolio = (id: string, target?: KnowledgeObject) => {
     if (view) setTrail(previous => [...previous, { id: view.ref.id, title: view.title }]);
-    update({ focus: id });
-    const point = target ? pointNear(target, state.year, true) : null;
+    /* 事件的时间就是它的坐标：打开不在本年的事件时，时间随之跳到事件起年。 */
+    const bounds = target?.type === 'event' && !covers(target.validTime, state.year) ? timeBounds(target.validTime) : null;
+    const year = bounds?.start ?? state.year;
+    update(year !== state.year ? { focus: id, year } : { focus: id });
+    const point = target ? pointNear(target, year, true) : null;
     if (point) focus({ point, zoom: 6 });
     if (target?.type === 'place') setShowPlaces(true);
   };

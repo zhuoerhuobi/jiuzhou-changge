@@ -252,6 +252,47 @@ svg { flex-shrink: 0; }
 .relation-list .is-other-year b, .relation-list .is-other-year .seal { color: var(--ink-3); }
 .versions rect:not(.is-on) { cursor: pointer; }
 
+.folio-original { color: var(--ink); }
+.relation-list small { max-width: 190px; text-align: right; line-height: 1.5; }
+
+/* 属性：同一属性的多条主张逐条列出，本年适用的加深 */
+.props { display: grid; gap: 12px; margin: 16px 0 0; }
+.props > div { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; padding-top: 10px; border-top: 1px solid var(--rule); }
+.props dt { padding-top: 2px; font-size: 11.5px; letter-spacing: 0.14em; color: var(--ink-3); }
+.props dd { position: relative; margin: 0; padding-right: 26px; }
+.props dd > .mark-zheng { position: absolute; right: 0; top: 4px; margin: 0; }
+.props ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.props li { display: grid; gap: 1px; color: var(--ink-3); }
+.props li span { font: 400 var(--text-md)/1.6 var(--font-song); }
+.props li.is-current span { font-weight: 700; color: var(--ink); }
+.props li small { font: 400 11.5px/1.5 var(--font-hei); color: var(--ink-3); }
+
+/* 对阵：两方左右对列，中间赭色细线；阵营名用宋体小标题 */
+.sides-block, .career-block { margin-top: 20px; }
+.sides { display: grid; gap: 14px; margin-top: 10px; }
+.sides.is-versus { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; }
+.sides.is-versus .side + .side { border-left: 1px solid var(--ochre-soft); padding-left: 12px; }
+.sides.is-versus .side:first-child { padding-right: 12px; }
+.side h3 { margin: 0 0 6px; font: 700 var(--text-sm) var(--font-song); letter-spacing: 0.12em; color: var(--ink-2); }
+.side ul { list-style: none; margin: 0; padding: 0; }
+.side button { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 6px; width: 100%; padding: 5px 2px; border: 0; background: none; text-align: left; }
+.side button:hover { background: var(--sheet-deep); }
+.side b { font: 700 var(--text-md) var(--font-song); }
+.side small { grid-column: 2; font: 400 11.5px/1.5 var(--font-hei); color: var(--ink-3); }
+
+/* 经历：年份在左，事件在右，一条赭色细线串起；本年的条目用朱点 */
+.career { list-style: none; margin: 10px 0 0 8px; padding: 0 0 0 4px; border-left: 1px solid var(--ochre-soft); }
+.career li { position: relative; }
+.career li::before { content: ""; position: absolute; left: -8px; top: 13px; width: 7px; height: 7px; background: var(--sheet); border: 1px solid var(--ochre); transform: rotate(45deg); }
+.career li.is-current::before { background: var(--zhu); border-color: var(--zhu); }
+.career button { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 6px; width: 100%; padding: 6px 2px 6px 10px; border: 0; background: none; text-align: left; }
+.career button:hover { background: var(--sheet-deep); }
+.career-year { font: 700 var(--text-sm)/1.9 var(--font-song); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.career-main { display: grid; gap: 1px; min-width: 0; }
+.career-name { display: flex; align-items: center; gap: 6px; }
+.career-name b { font: 700 var(--text-md) var(--font-song); }
+.career-main small { font: 400 11.5px/1.5 var(--font-hei); color: var(--ink-3); }
+
 /* ---------- 时间脊 ---------- */
 .spine { position: absolute; z-index: 4; left: 20px; right: 20px; bottom: 18px; height: 66px; display: grid; grid-template-columns: auto auto minmax(0, 1fr); align-items: center; gap: 16px; padding: 0 22px 0 16px; }
 .play-button { display: grid; place-items: center; width: 38px; height: 38px; border: 0; border-radius: 50%; background: var(--ink); color: var(--sheet); box-shadow: 0 0 0 3px var(--sheet), 0 0 0 4px var(--ochre-soft); }
