@@ -191,6 +191,10 @@ class KnowledgeBundle(Contract):
             definition = require(relation.relation_type, relation_types, relation.id)
             left = require(relation.from_id, objects, relation.id)
             right = require(relation.to_id, objects, relation.id)
+            if relation.participation and relation.participation.side_id:
+                side = require(relation.participation.side_id, objects, relation.id)
+                if side.type not in {"person", "group", "polity"}:
+                    raise ValueError(f"{relation.id}: invalid participation side type")
             if left.type not in definition.from_types or right.type not in definition.to_types:
                 raise ValueError(f"{relation.id}: invalid relation endpoint types")
             if relation.import_batch_id:
@@ -202,3 +206,6 @@ class KnowledgeBundle(Contract):
                     mentioned.add(claim.value.object_id)
                 if not {relation.from_id, relation.to_id} <= mentioned:
                     raise ValueError(f"{relation.id}: claim does not reference both endpoints")
+                if (relation.participation and relation.participation.side_id
+                        and relation.participation.side_id not in mentioned):
+                    raise ValueError(f"{relation.id}: claim does not reference participation side")

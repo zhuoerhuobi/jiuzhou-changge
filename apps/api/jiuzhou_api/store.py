@@ -9,7 +9,7 @@ from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
-from jiuzhou_api.domain import HistoricalObject, ObjectTypeRegistry
+from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegistry
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 
 SCHEMA_VERSION = 1
@@ -57,6 +57,17 @@ def database_path() -> Path:
 
 def encode(value: Any) -> str:
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+
+
+def named_at(obj: dict[str, Any], year: int) -> str:
+    for name in obj["names"]:
+        time = HistoricalTime.model_validate(name["validTime"]) if name.get("validTime") else None
+        start, end = time_bounds(time)
+        if (start is not None or end is not None) and (
+            start is None or start <= year
+        ) and (end is None or year <= end):
+            return name["name"]
+    return obj["name"]
 
 
 def rebuild(
@@ -180,6 +191,77 @@ class KnowledgeStore:
         )}
         return result
 
+    def spatial_objects(self, types: list[str] | None, *, timeline: bool = False
+                        ) -> Iterator[dict[str, Any]]:
+        condition = ("json_extract(r.payload, '$.validTime.precision') IN ('year','range')"
+                     if timeline else "EXISTS (SELECT 1 FROM "
+                     "json_each(r.payload, '$.footprints') f "
+                     "WHERE json_extract(f.value, '$.form')='point')")
+        values: list[Any] = []
+        if types:
+            condition += " AND o.type IN (" + ",".join("?" for _ in types) + ")"
+            values.extend(types)
+        for row in self.connection.execute(
+            "SELECT r.payload FROM records r JOIN objects o ON o.id=r.id "
+            f"WHERE r.kind='objects' AND {condition} ORDER BY o.id", values,
+        ):
+            yield json.loads(row[0])
+
+    def point_features(
+        self, year: int, types: list[str] | None,
+        bbox: tuple[float, float, float, float] | None,
+    ) -> dict[str, Any]:
+        features = []
+        for obj in self.spatial_objects(types):
+            for index, footprint in enumerate(obj["footprints"]):
+                if footprint["form"] != "point":
+                    continue
+                # A footprint's own time governs location; no lifespan or neighbor-year fallback.
+                time = (HistoricalTime.model_validate(footprint["validTime"])
+                        if footprint.get("validTime") else None)
+                start, end = time_bounds(time)
+                if start is None and end is None:
+                    continue
+                if (start is not None and start > year) or (end is not None and end < year):
+                    continue
+                lon, lat = footprint["longitude"], footprint["latitude"]
+                if bbox and not (bbox[0] <= lon <= bbox[2] and bbox[1] <= lat <= bbox[3]):
+                    continue
+                features.append({
+                    "type": "Feature", "id": f"{obj['id']}:point:{index}",
+                    "geometry": {"type": "Point", "coordinates": [lon, lat]},
+                    "properties": {"objectId": obj["id"], "type": obj["type"],
+                                   "name": named_at(obj, year), "precision": footprint["precision"],
+                                   "nature": footprint["nature"],
+                                   "startYear": start, "endYear": end,
+                                   "validTime": footprint["validTime"],
+                                   "claimIds": footprint["claimIds"],
+                                   "sourceId": footprint["sourceId"]},
+                })
+        return {"type": "FeatureCollection", "features": features}
+
+    def timeline_page(self, start: int, end: int, types: list[str] | None,
+                      limit: int, offset: int) -> dict[str, Any]:
+        items = []
+        for obj in self.spatial_objects(types, timeline=True):
+            time = HistoricalTime.model_validate(obj["validTime"])
+            first, last = time_bounds(time)
+            if (first is not None and first > end) or (last is not None and last < start):
+                continue
+            items.append({
+                "object": {key: obj[key] for key in ("id", "type", "name", "names", "validTime")},
+                "startYear": first, "endYear": last, "precision": time.precision,
+                "certainty": time.certainty, "originalText": time.original_text,
+                "claimIds": obj["claimIds"],
+            })
+        items.sort(key=lambda item: (
+            item["startYear"] if item["startYear"] is not None else float("-inf"),
+            item["endYear"] if item["endYear"] is not None else float("inf"),
+            item["object"]["id"],
+        ))
+        return {"items": items[offset:offset + limit], "total": len(items),
+                "limit": limit, "offset": offset}
+
     def object_page(
         self, *, query: str = "", object_type: str | None = None, year: int | None = None,
         bbox: tuple[float, float, float, float] | None = None, source_id: str | None = None,
@@ -253,6 +335,8 @@ class KnowledgeStore:
         items = self.many("relations", identifiers)
         neighbors = [item["toId"] if item["fromId"] == object_id else item["fromId"]
                      for item in items]
+        neighbors.extend(item["participation"]["sideId"] for item in items
+                         if item.get("participation") and item["participation"].get("sideId"))
         return {"items": items, "objects": self.many("objects", neighbors),
                 "total": total, "limit": limit, "offset": offset}
 

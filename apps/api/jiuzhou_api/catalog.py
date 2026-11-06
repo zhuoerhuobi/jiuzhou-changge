@@ -63,6 +63,7 @@ class ChronologyEntry(Contract):
     approx_end: bool = False
     sources: list[str] = Field(min_length=1)
     note: str | None = None
+    object_id: str | None = Field(default=None, min_length=1)
 
     @model_validator(mode="after")
     def validate_years(self) -> Self:

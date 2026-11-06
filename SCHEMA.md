@@ -6,9 +6,11 @@
 
 ## 导入与完整性
 
-`npm run import:knowledge` 导入已保存的资料，不联网。`--without-divisions` 排除本地区划几何，`--database <路径>` 指定索引位置；缺少区划几何会在状态中明确标识。每个批次保存输入文件 SHA-256、处理方法和带时区的导入时间；同样输入重复运行不重建。批次记录不等于保留了每一版历史索引，旧索引和修订历史尚未归档。
+`npm run import:knowledge` 导入已保存的资料及默认的 `data/knowledge/*.json`，不联网；容器使用同一批资料包。`--without-divisions` 排除本地区划几何，`--database <路径>` 指定索引位置；缺少区划几何会在状态中明确标识。每个批次保存输入文件 SHA-256、处理方法和带时区的导入时间；同样输入重复运行不重建。批次记录不等于保留了每一版历史索引，旧索引和修订历史尚未归档。
 
-可重复传入 `--bundle <JSON路径>`，追加 `KnowledgeBundle`：`schemaVersion: 1`，以及 objects、claims、relations、sources、editions、evidence、mapRecords、batches 数组；省略的数组为空。对象和记录使用本文件的领域模型，系统时间必须显式提供。每次重建必须列出完整的附加资料包；同一 ID 内容冲突时拒绝合并。导入会关联新增主张和证据的反向 ID，再校验整张图：类型及属性值类型、对象引用、关系端点类型、主张与证据双向引用、来源版本、足迹与几何所属对象。校验成功才原子替换索引，失败保留旧库。
+可重复传入 `--bundle <JSON路径>`，在仓库资料包之外追加 `KnowledgeBundle`：`schemaVersion: 1`，以及 objects、claims、relations、sources、editions、evidence、mapRecords、batches 数组；省略的数组为空。对象和记录使用本文件的领域模型，系统时间必须显式提供。每次重建必须列出完整的附加资料包；上次资料包缺失时拒绝静默撤下，明确撤下用 `--force`。同一 ID 内容冲突时拒绝合并。导入会关联新增主张和证据的反向 ID，再校验整张图：类型及属性值类型、对象引用、关系端点类型、主张与证据双向引用、来源版本、足迹与几何所属对象。校验成功才原子替换索引，失败保留旧库。
+
+`yuan-ming.json` 首批已收录鄱阳湖之战、朱元璋、陈友谅、徐达、常遇春、韩林儿、刘福通、陈汉与相关地点，以及《明史》《元史》《庚申外史》文献对象。材料主张为 `source_record`，地图参照点计算为 `interpretation`，审核状态均为 draft。韩林儿死因和刘福通卒年的不同记载分别存证；人物完整生卒未核实的保留未知。维基文库 Edition 使用固定 `oldid`，不冒称确定的纸本版本。鄱阳湖点位仅是现代湖区参照，不能用来复原1363年湖岸或精确战场。
 
 对象沿用 `cliopatria-*` 或 `chgis-v4-*` 身份，TGAZ 地名对象使用 `chgis-tgaz-<原始id>`。不同来源不按名称、坐标或 Wikidata 自动合并。`MapRecord.id` 为 `<layer>:<recordId>`，保存稳定对象 ID、数据集版本、原编号、覆盖年代、截面年、范围框与原属性；几何仍在原图层。由府界合并生成的 1820 省级范围没有独立原始编号，originalId 为空，保留派生方法与处理编号。TGAZ 只按原文 `historical_context.part of` 的父 ID 导入两端均已收录且年代可读的 `recorded_under` 关系，原始父名称和日期保留；不按 `parentName` 猜测父对象，也不把治所点当作辖域。
 
@@ -56,7 +58,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，并引用主张
 | HistoricalObject | 稳定 id、type、名称与分时期名称、外部标识、存续时间、空间足迹、主张 |
 | Footprint | point（经纬度）或 region/route（geometryRef 指向图层记录）；exact / approximate / schematic；需有主张或来源 |
 | Claim | statement、kind、subjectId，可选 property/value（文本、数值与单位、时间、对象）、relatedIds、validTime、certainty、reviewStatus |
-| Relation | relationType、fromId、toId、validTime、claimIds（至少一条） |
+| Relation | relationType、fromId、toId、validTime、claimIds（至少一条）；participated 可另带 participation |
 | Evidence / Edition / Source | 证据定位到卷、篇、页与版本；来源与版本分别登记权利 |
 | Topic / Tour | 专题与导览，引用对象和主张 |
 
@@ -79,9 +81,15 @@ Tour  → 步骤；每一步设定年份与焦点对象，并引用主张
 
 实体 ID 为稳定且非空的字符串，名称不充当身份。修改标题不改变 ID；同名对象必须分配不同 ID。导入执行跨对象引用校验；数值主张必须有单位，属性及对象值需符合登记表。缺少来源细项可继续补充，不新增逐条人工审批或许可阻断。
 
+`participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
+
+关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称。
+
 ## 历代年表
 
 `data/chronology.json` 供时间脊使用：eras 按中国主要王朝与分裂时期分别切分连续导航窗口，人工“时长折中”权重决定宽度，段内年份线性；通常以后朝建立年衔接，三国与晋以280年西晋平吴为界，清以1644年入关衔接，导航窗口不等于任何单一政权的完整存续。entries 独立保存政权与时期区间（regime / period），可标 approxStart/approxEnd 与说明，每条引用登记的来源。与疆域勘正分期重合的条目取勘正年份；条带只表示存续区间，不表示疆域或正统次序。并立政权由客户端按区间自动分轨，仅一家存续的区间通栏显示。
+
+条目可带 `objectId` 关联知识对象，尚未完成关联的为 null。此关联不创造地图几何；判断本年是否有疆域时仍须检查当年的 territories 记录。
 
 ## 时间与空间
 
@@ -117,6 +125,8 @@ Tour  → 步骤；每一步设定年份与焦点对象，并引用主张
 | GET /api/v1/knowledge/status | 当前索引版本、实际数量、导入批次 ID 与区划几何是否已导入；未导入返回 503 |
 | GET /api/v1/import-batches/{id} | 导入时间、方法和逐输入文件 SHA-256 |
 | GET /api/v1/objects?q=长安&type=place&year=750 | 跨年份名称与外部编号检索；type、year、bbox、sourceId 可选，limit 1—100、offset 从 0 起；返回 items/total/limit/offset |
+| GET /api/v1/footprints?year=1363&types=event,place&bbox=115,28,118,31 | 有明确时间的点位足迹 GeoJSON；types、bbox 可选；未指定 types 时包括全部类型 |
+| GET /api/v1/timeline?start=1351&end=1398&types=event | 对象 validTime 与闭区间相交的时间条目；types 可选；limit 1—100（默认30）、offset 从0起，返回 items/total/limit/offset |
 | GET /api/v1/objects/resolve?layer=atlas&recordId=hvd_112264 | 将现有地图记录解析为稳定对象；layer 为 territories/china-divisions/atlas |
 | GET /api/v1/objects/{id} | 对象本体，含分期名称、足迹与主张 ID |
 | GET /api/v1/objects/{id}/dossier | 对象、全部主张、证据、版本与来源组成的结构化卷宗 |
@@ -132,4 +142,8 @@ Tour  → 步骤；每一步设定年份与焦点对象，并引用主张
 
 对象 `year` 筛选表示该年有已收录时间记录，不宣称完整存续；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
 
-已实现离线资料导入与统一只读查询；未提供公开 HTTP 写入接口，也未接入人物、事件、专题、导览的实际资料。Topic / Tour 仍只是模型。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。
+点位 Feature 的 `id` 为 `<objectId>:point:<足迹序号>`；geometry 仅有 Point。properties 含 objectId、type、name（当年分期名称，未匹配则用对象名）、precision（exact/approximate/schematic）、nature、startYear/endYear、validTime、claimIds、sourceId。仅按足迹自己的 validTime 筛选，未知时间不返回，不沿用对象寿命或邻年位置；开放边界为 null，单年起讫相同。同对象可有多条足迹，序号随资料版本可变，焦点应保存 objectId。
+
+时间条目为 `{object: ObjectSummary, startYear, endYear, precision, certainty, originalText, claimIds}`。使用对象明确的 validTime，不把地图记录覆盖期拼成完整存续；未知时间不返回，开放边界为 null。按起年、止年、对象 ID 排序；同年排序不表示事件先后。types 是逗号分隔的已登记类型，空值、未知类型、年份0及反向区间均返回422。两个新接口沿用知识索引未就绪时503，原地图接口仍独立可用。
+
+已实现离线资料导入与统一只读查询，并接入元末明初的首批人物和事件资料；未提供公开 HTTP 写入接口，专题与导览仍无实际资料。Topic / Tour 仍只是模型。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。

@@ -278,12 +278,26 @@ class Claim(Record):
         return self
 
 
+class Participation(Contract):
+    """An event participant's sourced role and side; a side is not a permanent alliance."""
+
+    role: str = Field(min_length=1)
+    side_id: Identifier | None = None
+
+
 class Relation(Record):
     relation_type: Identifier = Field(description="关系类型登记表中的 id")
     from_id: Identifier
     to_id: Identifier
     valid_time: HistoricalTime | None = None
     claim_ids: list[Identifier] = Field(min_length=1)
+    participation: Participation | None = None
+
+    @model_validator(mode="after")
+    def validate_participation(self) -> Self:
+        if self.participation is not None and self.relation_type != "participated":
+            raise ValueError("Only participated relations carry participation details")
+        return self
 
 
 # Sources and evidence --------------------------------------------------------------------

@@ -105,6 +105,76 @@ class RelatedObjects(Page[Relation]):
     objects: list[HistoricalObject]
 
 
+class PointGeometry(Contract):
+    type: Literal["Point"] = "Point"
+    coordinates: tuple[float, float]
+
+
+class PointProperties(Contract):
+    object_id: str
+    type: str
+    name: str
+    precision: Literal["exact", "approximate", "schematic"]
+    nature: Literal["territory", "influence", "administration", "seat", "location"]
+    start_year: int | None
+    end_year: int | None
+    valid_time: HistoricalTime
+    claim_ids: list[str]
+    source_id: str | None
+
+
+class PointFeature(Contract):
+    type: Literal["Feature"] = "Feature"
+    id: str
+    geometry: PointGeometry
+    properties: PointProperties
+
+
+class PointCollection(Contract):
+    type: Literal["FeatureCollection"] = "FeatureCollection"
+    features: list[PointFeature]
+
+
+class TimelineEntry(Contract):
+    object: ObjectSummary
+    start_year: int | None
+    end_year: int | None
+    precision: Literal["year", "range"]
+    certainty: Literal["certain", "approximate", "disputed", "unknown"]
+    original_text: str
+    claim_ids: list[str]
+
+
+def object_types(types: Annotated[str | None, Query(max_length=200)] = None
+                 ) -> list[str] | None:
+    if types is None:
+        return None
+    result = list(dict.fromkeys(item.strip() for item in types.split(",")))
+    if not set(result) <= {item.id for item in load_object_types().types}:
+        raise HTTPException(status_code=422, detail="types 应为逗号分隔的已登记对象类型。")
+    return result
+
+
+@router.get("/footprints", response_model=PointCollection)
+def footprints(
+    store: Store, year: Year,
+    types: Annotated[list[str] | None, Depends(object_types)],
+    bbox: Annotated[tuple[float, float, float, float] | None, Depends(bounds)] = None,
+) -> dict[str, Any]:
+    return store.point_features(year, types, bbox)
+
+
+@router.get("/timeline", response_model=Page[TimelineEntry])
+def timeline(
+    store: Store, start: Year, end: Year,
+    types: Annotated[list[str] | None, Depends(object_types)],
+    limit: Limit = 30, offset: Offset = 0,
+) -> dict[str, Any]:
+    if start > end:
+        raise HTTPException(status_code=422, detail="start 不得晚于 end。")
+    return store.timeline_page(start, end, types, limit, offset)
+
+
 class KnowledgeStatus(Contract):
     schema_version: int
     input_fingerprint: str
