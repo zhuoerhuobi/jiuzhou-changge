@@ -147,6 +147,8 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/claims/{id}/provenance | 主张及完整 Evidence → Edition → Source 追溯链 |
 | GET /api/v1/relations/{id} | 单条关系与主张 ID |
 | GET /api/v1/evidence/{id} | 单条证据与版本 ID |
+| GET /api/v1/citations | 每种来源及其被引用的版本（卷次），附证据条数与主张条数 |
+| GET /api/v1/editions/{id}/claims | 某一版本支持、反驳或限定的主张，附该版本的证据与主题对象摘要；limit、offset 可选 |
 | GET /api/v1/editions/{id} | 具体资料版本与来源 ID |
 | GET /api/v1/sources/{id} | 当前知识索引中的来源快照 |
 | GET /api/v1/topics | 全部专题（不展开） |
