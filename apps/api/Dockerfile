@@ -9,7 +9,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PATH="/app/apps/api/.venv/bin:$PATH" \
     SOURCE_REGISTER_PATH=/app/data/sources.json \
     ATLAS_DATA_PATH=/app/data/atlas/places.json \
-    TERRITORIES_DATA_DIR=/app/data/territories
+    TERRITORIES_DATA_DIR=/app/data/territories \
+    CATALOG_DATA_DIR=/app/data
 
 WORKDIR /app/apps/api
 COPY apps/api/pyproject.toml apps/api/uv.lock ./
@@ -18,7 +19,8 @@ RUN uv sync --frozen --no-dev
 COPY apps/api/jiuzhou_api ./jiuzhou_api
 COPY data/sources.json /app/data/sources.json
 COPY data/atlas/places.json /app/data/atlas/places.json
-COPY data/territories/index.json data/territories/territories.geojson.gz /app/data/territories/
+COPY data/object-types.json data/chronology.json /app/data/
+COPY data/territories/index.json data/territories/territories.geojson.gz data/territories/calibration.json /app/data/territories/
 COPY data/china-divisions/index.json /app/data/china-divisions/index.json
 
 RUN useradd --create-home --uid 10001 jiuzhou

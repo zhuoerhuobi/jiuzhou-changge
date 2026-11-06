@@ -2,7 +2,7 @@
 
 **可追溯的中国历史数字图谱。** 沿时间、山河、人物与文明探索历史，每项结论都应能回到证据。
 
-当前已实现 **中国及周边历史地图**：分裂时期看政权与势力，统一时期继续展开内部州、路、省、府、郡、县等区划。疆域色块与内部分界分别显示，随年份变化；可搜索、点选并查看原始出处。疆域采用 Cliopatria 的区域子集，内部区划和地点来自 CHGIS；Natural Earth 提供自然地理参考底图。疆域仍是来源概图，尚未逐段复原，不能视为全历史精确疆界。
+当前已实现 **中国及周边历史地图**，界面为纸本风格的探索工作台：左侧"此刻"列出这一年、这片视野里的政权与区划，右侧卷宗展示选中对象的分期、疆域版本与出处，底部时间脊按时代等宽显示历代政权。地图上分裂时期看政权与势力，统一时期继续展开内部州、路、省、府、郡、县等区划。疆域色块与内部分界分别显示，随年份变化；可搜索、点选并查看原始出处。疆域采用 Cliopatria 的区域子集，内部区划和地点来自 CHGIS；Natural Earth 提供自然地理参考底图。疆域仍是来源概图，尚未逐段复原，不能视为全历史精确疆界。
 
 ## 本地启动
 
@@ -28,7 +28,7 @@ npm run dev:api
 npm run dev
 ```
 
-打开 <http://127.0.0.1:5173>。接口文档在 <http://127.0.0.1:8000/docs>。网页通过同源 `/api` 代理访问后端；API 未启动或不可用时页面显示错误并支持重试。
+打开 <http://127.0.0.1:5173>，组件样例页为 <http://127.0.0.1:5173/?view=design>。接口文档在 <http://127.0.0.1:8000/docs>。网页通过同源 `/api` 代理访问后端；API 未启动或不可用时页面显示错误并支持重试。
 
 生产预览先运行 `npm run build`，再运行 `npm run preview`，地址固定为 <http://127.0.0.1:4318>（API 也需保持运行）。本项目使用独立预览端口，避免其他本地项目在通用 4173 端口注册的离线缓存覆盖页面。
 
@@ -44,13 +44,15 @@ npm run dev
 - `data/china-divisions/`：历史内部分区的公开索引与来源元数据；实际几何在 `.local/china-divisions/divisions.geojson.gz`。
 - `data/territories/names-zh.json`、`name-overrides.json`：中文名称与必要的名称消歧，原始名称随记录保留。
 - `data/territories/calibration.json`：区域收录范围、带依据的政权分期及存疑记录撤下规则；重建时自动应用，逐条处理结果保存在 `provenance.json`。
-- `apps/web/public/atlas/`：本地自然地理底图，来源版本记录在 `sources.json`。
+- `apps/web/public/atlas/`：本地自然地理底图，来源版本记录在 `sources.json`；`relief/` 为淡色地势瓦片，由公开高程数据生成，来源记录在 `relief/source.json`。
+- `data/object-types.json`：对象类型与关系类型登记表；`data/chronology.json`：时间脊使用的历代年表，带来源与核对说明。
 
 需要重建数据时运行以下程序；已有原始响应和底图缓存会复用：
 
 ```sh
 python3 scripts/import_chgis.py
 python3 scripts/build_basemap.py
+uv run scripts/build_relief.py
 uv run scripts/import_territories.py
 uv run scripts/import_china_divisions.py
 ```
@@ -90,7 +92,7 @@ docker compose --profile storage up -d db
 ## 目录与约定
 
 ```text
-apps/web/          React + TypeScript + MapLibre 历史地图
+apps/web/          React + TypeScript + MapLibre 探索工作台（字体自托管）
 apps/api/          FastAPI 地点数据 API 与历史数据契约
 data/atlas/        地点数据集与原始响应
 data/territories/  中国及周边历史疆域与变化索引
@@ -103,7 +105,8 @@ compose.yaml      网页、API 与可选 PostGIS 存储
 
 - [PROJECT.md](PROJECT.md)：目标、边界、当前状态与 M0–M5 里程碑。
 - [DATA_POLICY.md](DATA_POLICY.md)：证据、不确定性、授权与 AI 使用边界。
-- [SCHEMA.md](SCHEMA.md)：核心对象、时间规则与当前 API。
+- [SCHEMA.md](SCHEMA.md)：对象模型、时间规则与当前 API。
+- [DESIGN.md](DESIGN.md)：界面布局、视觉 Token、地图与时间脊的设计规范。
 - [AGENTS.md](AGENTS.md)：后续协作与代码修改约定。
 
 项目代码和历史资料的许可分别处理；当前未授予开源许可证，第三方资料保留各自权利。不要把未经许可的全文、扫描件、个人材料或密钥提交到仓库。
