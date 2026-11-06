@@ -4,7 +4,11 @@ import type { Division } from '../divisions';
 import { divisionType } from '../divisions';
 import type { Territory } from '../territories';
 import type { TerritoryEntityDetail } from './catalog';
-import { covers, nameAt, nearestRecordedYear, pointNear, timeBounds, type Dossier } from './knowledge';
+import type { ObjectTypeRegistry } from './catalog';
+import {
+  careerSteps, covers, eventPlaces, eventSides, nameAt, nearestRecordedYear, pointNear, propertyFacts, timeBounds,
+  type CareerStep, type Dossier, type PropertyFact, type RelatedObjects, type Side,
+} from './knowledge';
 import { spanLabel, compactYear } from './time';
 
 /**
@@ -23,8 +27,14 @@ export interface ObjectView {
   title: string;
   subtitle?: string;
   pigment?: string;
-  span?: { label: string; start: number; end: number; hasEvidence?: boolean };
+  span?: { label: string; start: number; end: number; original?: string; hasEvidence?: boolean };
   facts: ObjectFact[];
+  /** 带属性的主张，同一属性的不同说法并列。 */
+  properties?: PropertyFact[];
+  /** 事件的参与者，按阵营分列。 */
+  sides?: Side[];
+  /** 人物、政权等参与过的事件。 */
+  career?: CareerStep[];
   versions?: ObjectVersions;
   notes: ObjectNote[];
   sources: SourceLink[];
@@ -127,39 +137,66 @@ export function placeView(place: HistoricalPlace): ObjectView {
   };
 }
 
+const mapTypes = new Set(['polity', 'place', 'division']);
+const titleProperties = ['imperialTitle', 'nobleTitle', 'title'];
+
 /**
- * 本年地图上没有记录的对象：只用知识库卷宗说话。
- * 记录覆盖年代不等于对象存续，缺记录也不表示历史上不存在，文案须说清这一点。
+ * 知识库里的对象（人物、事件、制度，以及本年地图上没有记录的政权、地点）只用卷宗说话。
+ * 记录覆盖年代不等于存续，缺记录也不表示历史上不存在，文案须说清这一点。
  */
-export function knowledgeView(dossier: Dossier, year: number): ObjectView {
+export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTypeRegistry | null, related: RelatedObjects | null): ObjectView {
   const object = dossier.object;
-  const times = [...dossier.claims.map(claim => claim.validTime), ...object.footprints.map(item => item.validTime)];
+  const names = new Map((related?.objects || []).map(item => [item.id, item.name]));
+  const times = [object.validTime, ...dossier.claims.map(claim => claim.validTime), ...object.footprints.map(item => item.validTime)];
   const bounds = times.map(timeBounds).filter((item): item is { start: number; end: number } => Boolean(item && item.start !== null && item.end !== null));
   const nearestYear = nearestRecordedYear(times, year);
   const here = nearestYear === null && bounds.length > 0;
   const point = pointNear(object, year);
+  const strictPoint = pointNear(object, year, true);
   const first = bounds.length ? Math.min(...bounds.map(item => item.start)) : null;
   const last = bounds.length ? Math.max(...bounds.map(item => item.end)) : null;
-  const ranges = [...new Map(bounds.map(item => [`${item.start}:${item.end}`, item])).values()].sort((a, b) => a.start - b.start);
-  const otherNames = [...new Set(object.names.filter(name => covers(name.validTime, year) || !name.validTime).map(name => name.name))];
+  const properties = propertyFacts(dossier, registry, year, names);
   const title = nameAt(object, here ? year : nearestYear ?? year);
+  const isMapType = mapTypes.has(object.type);
+
+  /* 副标题：人物用当年的称号、爵位或帝号；其他对象用当年的别名 */
+  const titles = properties.filter(item => titleProperties.includes(item.id))
+    .flatMap(item => item.values.filter(value => value.current).map(value => value.text));
+  const otherNames = [...new Set(object.names.filter(name => covers(name.validTime, year) || !name.validTime).map(name => name.name))].filter(name => name !== title);
+  const facts: ObjectFact[] = [];
+  if (isMapType) {
+    facts.push({ label: '本年', value: here ? '有收录记录' : '本年无收录记录', missing: !here });
+    if (first !== null && last !== null) facts.push({ label: '记录覆盖', value: spanLabel(first, last), note: '不等于存续' });
+    if (object.type === 'polity' && !object.footprints.some(item => item.form === 'region')) facts.push({ label: '疆域', value: '本库无疆域记录', missing: true });
+  }
+  if (object.type === 'event' && related) {
+    const places = eventPlaces(object.id, related);
+    const precision = object.footprints.find(item => item.form === 'point')?.precision;
+    facts.push({ label: '地点', value: places.map(item => item.name).join('、') || '未收录', missing: !places.length, note: places.length && precision === 'approximate' ? '近似点位' : undefined });
+  }
+  if (point && object.type !== 'event') facts.push({ label: '位置', value: `${point[0].toFixed(2)}° E · ${point[1].toFixed(2)}° N` });
+
+  const ranges = [...new Map(bounds.map(item => [`${item.start}:${item.end}`, item])).values()].sort((a, b) => a.start - b.start);
+  const eventTime = object.type === 'event' ? timeBounds(object.validTime) : null;
   return {
     ref: { type: object.type, id: object.id },
     type: object.type,
     title,
-    subtitle: otherNames.filter(name => name !== title).join(' · ') || undefined,
-    facts: [
-      { label: '本年', value: here ? '有收录记录' : '本年无收录记录', missing: !here },
-      ...(first !== null && last !== null ? [{ label: '记录覆盖', value: spanLabel(first, last), note: '不等于存续' }] : []),
-      ...(point ? [{ label: '位置', value: `${point[0].toFixed(2)}° E · ${point[1].toFixed(2)}° N` }] : []),
-    ],
-    versions: ranges.length > 1 && first !== null && last !== null ? {
-      label: `收录记录 · ${ranges.length} 段`, start: first, end: last, current: year,
-      items: ranges,
+    subtitle: [...new Set(titles)].join(' · ') || otherNames.join(' · ') || undefined,
+    span: eventTime && eventTime.start !== null ? {
+      label: '时间', start: eventTime.start, end: eventTime.end ?? eventTime.start,
+      original: object.validTime?.originalText, hasEvidence: dossier.claims.length > 0,
     } : undefined,
-    notes: here ? [] : [{ label: '缺录', text: '本库没有这个对象在本年的记录，地图上因此不显示。没有记录不表示它在这一年不存在。' }],
+    facts,
+    properties,
+    sides: object.type === 'event' && related ? eventSides(object.id, related) : undefined,
+    career: object.type !== 'event' && related ? careerSteps(object.id, related, year) : undefined,
+    versions: isMapType && ranges.length > 1 && first !== null && last !== null ? {
+      label: `收录记录 · ${ranges.length} 段`, start: first, end: last, current: year, items: ranges,
+    } : undefined,
+    notes: isMapType && !here ? [{ label: '缺录', text: '本库没有这个对象在本年的记录，地图上因此不显示。没有记录不表示它在这一年不存在。' }] : [],
     sources: [],
-    focus: here && pointNear(object, year, true) ? { point: pointNear(object, year, true)!, zoom: 6 } : undefined,
+    focus: strictPoint ? { point: strictPoint, zoom: 6 } : undefined,
     nearestYear: nearestYear ?? undefined,
   };
 }
