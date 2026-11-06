@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { ObjectTypeRegistry } from '../lib/catalog';
 import {
-  relationGroups, useClaims, useObjectsOfType, useProvenance, useRelations, useTimeline, useTimelineOf,
-  type ClaimEntry, type TimelineEntry,
+  evidenceRelationLabel, relationGroups, useCitations, useClaims, useEditionClaims, useObjectsOfType, useProvenance, useRelations,
+  useTimeline, useTimelineOf, type ClaimEntry, type Edition, type TimelineEntry,
 } from '../lib/knowledge';
 import { compactYear, ganzhi, spanLabel } from '../lib/time';
 import { CrossIcon, Seal, VariantMark } from './marks';
@@ -169,3 +169,91 @@ export function PeopleLens({ centerId, year, registry, onOpen, onClose }: {
     </div>
   </LensSheet>;
 }
+
+/** 版本标签里的卷次，如"卷77"；没有卷次时用整段标签。 */
+function volumeOf(edition: Edition) {
+  return edition.label.match(/卷\s*([^\s·（]+)/)?.[0].replace(/\s/g, '') || edition.label;
+}
+function volumeOrder(edition: Edition) {
+  const value = Number(volumeOf(edition).replace(/^卷0*/, ''));
+  return Number.isFinite(value) ? value : Infinity;
+}
+
+function EditionClaims({ editionId, registry, onOpen }: { editionId: string; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void }) {
+  const { data, error } = useEditionClaims(editionId);
+  if (error) return <p className="lens-muted">这一卷的引用暂不可读。</p>;
+  if (!data) return <p className="lens-muted">正在读取…</p>;
+  return <ul className="cited">
+    {data.items.map(item => <li key={item.claim.id}>
+      <button type="button" className="cited-subject" onClick={() => onOpen(item.subject.id)}>
+        <Seal registry={registry} type={item.subject.type} size="sm" />{item.subject.name}
+        {item.claim.certainty === 'disputed' && <VariantMark title="有不同记载" />}
+      </button>
+      <p className="cited-statement">{item.claim.statement}</p>
+      {item.evidence.map(evidence => <div key={evidence.id} className="claim-cite">
+        <p><span className={`ev-rel ev-${evidence.relation}`} title={evidenceRelationLabel[evidence.relation].label}>{evidenceRelationLabel[evidence.relation].char}</span>{evidence.locator}</p>
+        {evidence.excerpt && <p className="ev-excerpt">{evidence.excerpt}</p>}
+      </div>)}
+    </li>)}
+    {data.total > data.items.length && <li className="lens-muted">另有 {data.total - data.items.length} 条未列出。</li>}
+  </ul>;
+}
+
+/** 史料：按文献与卷次浏览本库引用的位置；异说栏集中列出有不同记载的条目，并列不裁定。 */
+export function SourcesLens({ registry, onOpen, onClose }: { registry: ObjectTypeRegistry | null; onOpen: (id: string) => void; onClose: () => void }) {
+  const [tab, setTab] = useState<'works' | 'variants'>('works');
+  const [open, setOpen] = useState('');
+  const { data: cited, error } = useCitations(tab === 'works');
+  const { data: disputed, error: disputedError } = useClaims(tab === 'variants' ? 'certainty=disputed&limit=100' : null);
+  const texts = (cited || []).filter(item => item.source.sourceType === 'text');
+  const datasets = (cited || []).filter(item => item.source.sourceType !== 'text');
+  const variants = useMemo(() => {
+    const groups = new Map<string, ClaimEntry[]>();
+    for (const entry of disputed?.items || []) groups.set(entry.subject.id, [...(groups.get(entry.subject.id) || []), entry]);
+    return [...groups.values()];
+  }, [disputed]);
+
+  return <LensSheet title="史料" note="本库引用的材料与位置。材料有某种说法，不等于说法属实" onClose={onClose}>
+    <div className="lens-tabs" role="tablist">
+      <button type="button" role="tab" aria-selected={tab === 'works'} onClick={() => setTab('works')}>文献</button>
+      <i aria-hidden="true" />
+      <button type="button" role="tab" aria-selected={tab === 'variants'} onClick={() => setTab('variants')}>异说{disputed ? ` ${variants.length}` : ''}</button>
+    </div>
+    {tab === 'works' && <>
+      {error && <p className="lens-muted">知识库暂不可用，史料无法列出。地图仍可使用。</p>}
+      {texts.map(({ source, editions }) => <section key={source.id} className="work">
+        <h3>《{source.title}》<small>{source.creators.join('、')}</small></h3>
+        {source.coverage && <p className="lens-muted">{source.coverage}</p>}
+        <ul className="volumes">
+          {[...editions].sort((a, b) => volumeOrder(a.edition) - volumeOrder(b.edition)).map(({ edition, claims }) => <li key={edition.id}>
+            <button type="button" aria-expanded={open === edition.id} title={edition.label} onClick={() => setOpen(open === edition.id ? '' : edition.id)}>
+              <b>{volumeOf(edition)}</b><span>{claims} 条</span>
+            </button>
+            {open === edition.id && <div className="volume-claims">
+              <p className="lens-muted">{edition.label}{edition.url && <> · <a href={edition.url} target="_blank" rel="noreferrer">查看该版本</a></>}</p>
+              <EditionClaims editionId={edition.id} registry={registry} onOpen={onOpen} />
+            </div>}
+          </li>)}
+        </ul>
+      </section>)}
+      {datasets.length > 0 && <section className="work">
+        <h3>数据集</h3>
+        <p className="lens-muted">地图与地名的来源，按记录引用，这里只列条数。</p>
+        <ul className="datasets">
+          {datasets.map(({ source, editions }) => <li key={source.id}><b>{source.title}</b><span>{editions.reduce((sum, item) => sum + item.claims, 0).toLocaleString('zh-CN')} 条</span></li>)}
+        </ul>
+      </section>}
+    </>}
+    {tab === 'variants' && <>
+      {disputedError && <p className="lens-muted">知识库暂不可用，异说无法列出。</p>}
+      <p className="lens-foot">同一件事有不同记载时，各条说法与出处并列，本库不替读者裁定。</p>
+      {variants.map(entries => <section key={entries[0].subject.id} className="variant">
+        <h3><button type="button" onClick={() => onOpen(entries[0].subject.id)}><Seal registry={registry} type={entries[0].subject.type} size="sm" />{entries[0].subject.name}</button></h3>
+        <div className="variant-claims">
+          {entries.map(entry => <ClaimSource key={entry.claim.id} claimId={entry.claim.id} />)}
+        </div>
+      </section>)}
+    </>}
+  </LensSheet>;
+}
+

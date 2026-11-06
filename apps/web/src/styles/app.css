@@ -486,6 +486,38 @@ svg { flex-shrink: 0; }
 .claim-cite b { font: 700 var(--text-sm) var(--font-song); color: var(--ink); }
 .claim-cite .ev-excerpt { margin-top: 4px; font-size: var(--text-sm); }
 
+.lens-tabs { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.lens-tabs i { width: 4px; height: 4px; background: var(--ochre-soft); transform: rotate(45deg); }
+.lens-tabs button { position: relative; border: 0; background: none; padding: 2px 0; font: 700 var(--text-md) var(--font-song); letter-spacing: 0.12em; color: var(--ink-3); }
+.lens-tabs button[aria-selected="true"] { color: var(--ink); }
+.lens-tabs button[aria-selected="true"]::after { content: ""; position: absolute; left: 50%; bottom: -12px; width: 6px; height: 6px; background: var(--zhu); transform: translateX(-50%) rotate(45deg); }
+.work { margin-bottom: 18px; }
+.work h3 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 2px; font: 700 var(--text-lg) var(--font-song); }
+.work h3 small { font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); }
+.work > .lens-muted { margin: 0 0 8px; font-size: var(--text-xs); }
+.volumes, .datasets, .cited { list-style: none; margin: 0; padding: 0; }
+.volumes > li { border-bottom: 1px dashed var(--rule); }
+.volumes > li > button { display: flex; align-items: baseline; justify-content: space-between; width: 100%; padding: 6px 2px; border: 0; background: none; text-align: left; }
+.volumes > li > button:hover, .volumes > li > button[aria-expanded="true"] { background: var(--sheet-deep); }
+.volumes b { font: 700 var(--text-md) var(--font-song); }
+.volumes span, .datasets span { font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.volume-claims { padding: 6px 0 10px 12px; border-left: 2px solid var(--ochre-soft); margin: 4px 0 8px; }
+.volume-claims > .lens-muted { margin: 0 0 8px; font-size: var(--text-xs); }
+.volume-claims a { color: var(--ink-2); text-decoration-color: var(--ochre-soft); }
+.cited > li { padding: 6px 0 8px; border-bottom: 1px dashed var(--rule); }
+.cited > li:last-child { border-bottom: 0; }
+.cited-subject { display: inline-flex; align-items: center; gap: 7px; border: 0; background: none; padding: 0; font: 700 var(--text-sm) var(--font-song); color: var(--ink); }
+.cited-subject:hover { color: var(--zhu); }
+.cited-statement { margin: 3px 0; font: 400 var(--text-sm)/1.75 var(--font-song); }
+.claim-cite .ev-rel { display: inline-grid; width: 16px; height: 16px; margin: 0 6px 0 0; font-size: 10px; vertical-align: -3px; }
+.datasets li { display: flex; justify-content: space-between; padding: 4px 0; font: 400 var(--text-sm) var(--font-song); border-bottom: 1px dashed var(--rule); }
+.variant { margin-bottom: 18px; }
+.variant h3 { margin: 0 0 6px; }
+.variant h3 button { display: inline-flex; align-items: center; gap: 8px; border: 0; background: none; padding: 0; font: 700 var(--text-lg) var(--font-song); color: var(--ink); }
+.variant h3 button:hover { color: var(--zhu); }
+.variant-claims { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; }
+.variant-claims .claim-source { margin: 0; }
+
 @media (max-width: 899px) {
   .lens-sheet { left: 8px; right: 8px; top: 116px; bottom: 88px; width: auto; z-index: 5; }
   /* 窄屏一次只看一张：打开卷宗时透镜暂收，关上卷宗回到列表 */

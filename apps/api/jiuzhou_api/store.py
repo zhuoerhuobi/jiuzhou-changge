@@ -413,6 +413,39 @@ class KnowledgeStore:
         return {"items": items[offset:offset + limit], "total": len(items),
                 "limit": limit, "offset": offset}
 
+    def citations(self) -> list[dict[str, Any]]:
+        """Every source with its editions and how many evidence records and claims cite each."""
+        counts = {row[0]: (row[1], row[2]) for row in self.connection.execute(
+            "SELECT edition_id, COUNT(*), COUNT(DISTINCT claim_id) FROM evidence "
+            "GROUP BY edition_id"
+        )}
+        editions: dict[str, list[dict[str, Any]]] = {}
+        for edition in self.listing("editions"):
+            evidence, claims = counts.get(edition["id"], (0, 0))
+            if evidence:
+                editions.setdefault(edition["sourceId"], []).append(
+                    {"edition": edition, "evidence": evidence, "claims": claims})
+        return [{"source": source, "editions": editions[source["id"]]}
+                for source in self.listing("sources") if source["id"] in editions]
+
+    def edition_claims(self, edition_id: str, limit: int, offset: int) -> dict[str, Any]:
+        """Claims supported, refuted or qualified by one edition, with that edition's evidence."""
+        rows = self.connection.execute(
+            "SELECT claim_id, GROUP_CONCAT(id, char(31)) FROM evidence WHERE edition_id=? "
+            "GROUP BY claim_id ORDER BY claim_id", (edition_id,),
+        ).fetchall()
+        summary = ("id", "type", "name", "names", "validTime")
+        items = []
+        for claim_id, evidence_ids in rows[offset:offset + limit]:
+            claim = self.get("claims", claim_id)
+            if claim is None:
+                continue
+            subject = self.get("objects", claim["subjectId"]) or {}
+            evidence = self.many("evidence", evidence_ids.split("\x1f"))
+            items.append({"claim": claim, "evidence": evidence,
+                          "subject": {key: subject.get(key) for key in summary}})
+        return {"items": items, "total": len(rows), "limit": limit, "offset": offset}
+
     def listing(self, kind: str) -> list[dict[str, Any]]:
         return [json.loads(row[0]) for row in self.connection.execute(
             "SELECT payload FROM records WHERE kind=? ORDER BY id", (kind,)

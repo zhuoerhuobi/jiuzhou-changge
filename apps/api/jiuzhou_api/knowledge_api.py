@@ -320,6 +320,35 @@ def evidence_record(evidence_id: str, store: Store) -> dict[str, Any]:
     return record(store, "evidence", evidence_id)
 
 
+class EditionCitation(Contract):
+    edition: Edition
+    evidence: int
+    claims: int
+
+
+class SourceCitations(Contract):
+    source: Source
+    editions: list[EditionCitation]
+
+
+class CitedClaim(Contract):
+    claim: Claim
+    subject: ObjectSummary
+    evidence: list[Evidence]
+
+
+@router.get("/citations", response_model=list[SourceCitations])
+def citations(store: Store) -> list[dict[str, Any]]:
+    return store.citations()
+
+
+@router.get("/editions/{edition_id}/claims", response_model=Page[CitedClaim])
+def edition_claims(edition_id: str, store: Store, limit: Limit = 30, offset: Offset = 0
+                   ) -> dict[str, Any]:
+    record(store, "editions", edition_id)
+    return store.edition_claims(edition_id, limit, offset)
+
+
 @router.get("/editions/{edition_id}", response_model=Edition)
 def edition_record(edition_id: str, store: Store) -> dict[str, Any]:
     return record(store, "editions", edition_id)
