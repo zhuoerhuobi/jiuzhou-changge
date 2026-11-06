@@ -1,0 +1,133 @@
+{
+  "version": "2026-11-06",
+  "note": "对象类型与关系类型登记表。新增类型只改本文件；属性以带证据的主张（Claim.property）记录，不写死为对象字段。有发生时间的改革归入事件，长期存续的安排归入制度，二者用关系连接。",
+  "types": [
+    {
+      "id": "polity",
+      "label": "政权",
+      "seal": "政",
+      "description": "国家、王朝、割据政权与部族联盟等政治实体。",
+      "temporal": "span",
+      "spatial": ["region", "point"],
+      "properties": [
+        { "id": "capital", "label": "都城", "valueType": "object", "objectTypes": ["place"] },
+        { "id": "ruler", "label": "君主", "valueType": "object", "objectTypes": ["person"] },
+        { "id": "eraName", "label": "年号", "valueType": "text" }
+      ]
+    },
+    {
+      "id": "division",
+      "label": "行政区划",
+      "seal": "区",
+      "description": "州、郡、路、省、府、县等政权内部的行政区域。",
+      "temporal": "span",
+      "spatial": ["region"],
+      "properties": [
+        { "id": "level", "label": "层级", "valueType": "text" },
+        { "id": "seat", "label": "治所", "valueType": "object", "objectTypes": ["place"] },
+        { "id": "population", "label": "户口", "valueType": "number", "description": "必须注明单位、地区与统计口径" }
+      ]
+    },
+    {
+      "id": "place",
+      "label": "地点",
+      "seal": "地",
+      "description": "城邑、关隘、战场、山川等有位置的地方；名称可随时间变化。",
+      "temporal": "span",
+      "spatial": ["point", "region"],
+      "properties": [
+        { "id": "modernLocation", "label": "今地", "valueType": "text" }
+      ]
+    },
+    {
+      "id": "person",
+      "label": "人物",
+      "seal": "人",
+      "description": "有生平记载的个人。",
+      "temporal": "span",
+      "spatial": ["point", "route"],
+      "properties": [
+        { "id": "birth", "label": "生年", "valueType": "time" },
+        { "id": "death", "label": "卒年", "valueType": "time" },
+        { "id": "birthplace", "label": "籍贯", "valueType": "object", "objectTypes": ["place"] }
+      ]
+    },
+    {
+      "id": "group",
+      "label": "群体",
+      "seal": "群",
+      "description": "家族、学派、军队、商帮等由多人组成的群体。",
+      "temporal": "span",
+      "spatial": ["point", "region"],
+      "properties": []
+    },
+    {
+      "id": "event",
+      "label": "事件",
+      "seal": "事",
+      "description": "战役、改革、灾害、迁徙等有发生时间的事。",
+      "temporal": "span",
+      "spatial": ["point", "region", "route"],
+      "properties": [
+        { "id": "outcome", "label": "结果", "valueType": "text" }
+      ]
+    },
+    {
+      "id": "institution",
+      "label": "制度",
+      "seal": "制",
+      "description": "郡县制、科举、均田制等长期存续的制度与政策安排。",
+      "temporal": "span",
+      "spatial": ["region"],
+      "properties": []
+    },
+    {
+      "id": "culture",
+      "label": "思想与文化",
+      "seal": "文",
+      "description": "学派、宗教、文学艺术形式、技术与习俗。",
+      "temporal": "span",
+      "spatial": ["region", "point"],
+      "properties": []
+    },
+    {
+      "id": "work",
+      "label": "文献",
+      "seal": "典",
+      "description": "史书、典籍、碑刻、档案等作品；作为史料使用时与来源登记关联。",
+      "temporal": "instant",
+      "spatial": [],
+      "properties": [
+        { "id": "composed", "label": "成书", "valueType": "time" }
+      ]
+    },
+    {
+      "id": "artifact",
+      "label": "器物与遗址",
+      "seal": "物",
+      "description": "出土器物、建筑与考古遗址。",
+      "temporal": "span",
+      "spatial": ["point", "region"],
+      "properties": [
+        { "id": "findspot", "label": "出土地", "valueType": "object", "objectTypes": ["place"] }
+      ]
+    }
+  ],
+  "relationTypes": [
+    { "id": "part_of", "label": "隶属于", "inverseLabel": "下辖", "fromTypes": ["division", "place", "polity"], "toTypes": ["division", "polity"] },
+    { "id": "succeeded_by", "label": "后继为", "inverseLabel": "承接", "fromTypes": ["polity", "institution", "division"], "toTypes": ["polity", "institution", "division"] },
+    { "id": "ruled", "label": "统治", "inverseLabel": "君主", "fromTypes": ["person"], "toTypes": ["polity"] },
+    { "id": "served", "label": "任职于", "inverseLabel": "任用", "fromTypes": ["person"], "toTypes": ["polity", "division", "institution"] },
+    { "id": "kin", "label": "亲属", "inverseLabel": "亲属", "fromTypes": ["person"], "toTypes": ["person"], "symmetric": true },
+    { "id": "taught", "label": "师从", "inverseLabel": "弟子", "fromTypes": ["person"], "toTypes": ["person"] },
+    { "id": "member_of", "label": "属于", "inverseLabel": "成员", "fromTypes": ["person"], "toTypes": ["group", "culture"] },
+    { "id": "hostile", "label": "敌对", "inverseLabel": "敌对", "fromTypes": ["person", "polity", "group"], "toTypes": ["person", "polity", "group"], "symmetric": true },
+    { "id": "participated", "label": "参与", "inverseLabel": "参与者", "fromTypes": ["person", "group", "polity"], "toTypes": ["event"] },
+    { "id": "occurred_at", "label": "发生于", "inverseLabel": "发生的事件", "fromTypes": ["event"], "toTypes": ["place", "division"] },
+    { "id": "established", "label": "确立", "inverseLabel": "确立于", "fromTypes": ["event", "person", "polity"], "toTypes": ["institution", "polity", "division"] },
+    { "id": "abolished", "label": "废止", "inverseLabel": "废止于", "fromTypes": ["event", "person", "polity"], "toTypes": ["institution", "polity", "division"] },
+    { "id": "authored", "label": "撰写", "inverseLabel": "作者", "fromTypes": ["person", "group"], "toTypes": ["work"] },
+    { "id": "records", "label": "记载", "inverseLabel": "见于", "fromTypes": ["work"], "toTypes": ["person", "event", "polity", "place", "institution", "culture", "artifact"] },
+    { "id": "located_in", "label": "位于", "inverseLabel": "境内", "fromTypes": ["artifact", "place"], "toTypes": ["place", "division", "polity"] }
+  ]
+}

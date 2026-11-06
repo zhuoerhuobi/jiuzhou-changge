@@ -124,8 +124,6 @@ export function atlasUrl(state: AtlasState) {
   return `${window.location.pathname}?${params}`;
 }
 
-export function yearLabel(year: number) { return year < 0 ? `前 ${Math.abs(year)}` : String(year); }
-
 export function placeType(place: HistoricalPlace) {
   return place.level || ({administrative_seat:'行政治所',settlement:'聚落',place:'地点'}[place.kind] ?? place.kind) || '历史地名';
 }

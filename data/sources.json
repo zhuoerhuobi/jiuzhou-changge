@@ -2,7 +2,9 @@
   {
     "id": "chgis-tgaz",
     "title": "CHGIS · Temporal Gazetteer",
-    "creators": ["CHGIS, Harvard University"],
+    "creators": [
+      "CHGIS, Harvard University"
+    ],
     "sourceType": "dataset",
     "url": "https://chgis.hudci.org/tgw/",
     "coverage": "历史行政地名、坐标与存续年份；本项目按7个代表年份及4种行政类别取样，详见地图数据集覆盖说明。",
@@ -16,7 +18,9 @@
   {
     "id": "natural-earth-50m",
     "title": "Natural Earth 1:50m physical vectors",
-    "creators": ["Natural Earth"],
+    "creators": [
+      "Natural Earth"
+    ],
     "sourceType": "dataset",
     "url": "https://www.naturalearthdata.com/",
     "coverage": "现代陆地、河流和湖泊参考底图；不含历史疆域和古河道。",
@@ -30,7 +34,9 @@
   {
     "id": "cliopatria-v0.2.1",
     "title": "Cliopatria 世界历史疆域",
-    "creators": ["Seshat Global History Databank"],
+    "creators": [
+      "Seshat Global History Databank"
+    ],
     "sourceType": "dataset",
     "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
     "coverage": "仅取中国及直接周边的相关政权和势力概图；排除外交关系与汇总容器，按源图与勘正分期的交集查询；规则、参考来源和撤下原因见data/territories/calibration.json。原边界单独保存，显示窗口裁剪边缘不作为国界。",
@@ -44,7 +50,10 @@
   {
     "id": "chgis-v4-china-divisions",
     "title": "CHGIS 中国历史政权与行政区划边界",
-    "creators": ["复旦大学中国历史地理研究所", "Harvard University"],
+    "creators": [
+      "复旦大学中国历史地理研究所",
+      "Harvard University"
+    ],
     "sourceType": "dataset",
     "url": "https://yugong.fudan.edu.cn/CHGIS/sjxz.htm",
     "coverage": "连续时期的局部政权、州路省与府州郡；1820省府、1911省府县截面。较早时间序列主要覆盖华南和东南部分区域。",
@@ -53,6 +62,23 @@
     "rights": {
       "termsUrl": "https://yugong.fudan.edu.cn/CHGIS/bqsm.htm",
       "notes": "研究用途本地导入；边界几何和原始包保存在.local，仓库仅包含脚本与公开元数据。"
+    }
+  },
+  {
+    "id": "terrain-tiles-terrarium",
+    "title": "Terrain Tiles · Terrarium 高程瓦片",
+    "creators": [
+      "Mapzen",
+      "AWS Open Data"
+    ],
+    "sourceType": "dataset",
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "coverage": "现代地形高程；本项目以 z6 分辨率生成中国及周边的淡色地势底色瓦片（apps/web/public/atlas/relief），不代表历史景观。",
+    "createdAt": "2026-11-06T02:00:00Z",
+    "updatedAt": "2026-11-06T02:00:00Z",
+    "rights": {
+      "termsUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "notes": "汇集 SRTM、GMTED、ETOPO1 等开放高程数据，需按出处说明署名；原始瓦片缓存于 .local/relief，不入库。"
     }
   }
 ]

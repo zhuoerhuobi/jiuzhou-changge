@@ -1,0 +1,17 @@
+{
+  "title": "地势色调瓦片",
+  "description": "由高程生成的淡色地势底色，只表示现代地形的高低起伏，不代表历史景观。",
+  "source": "Terrain Tiles (Terrarium) · AWS Open Data",
+  "sourceUrl": "https://registry.opendata.aws/terrain-tiles/",
+  "attributionUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+  "demZoom": 6,
+  "minZoom": 3,
+  "maxZoom": 6,
+  "bounds": [
+    70.0,
+    10.0,
+    146.0,
+    60.0
+  ],
+  "tileCount": 253
+}

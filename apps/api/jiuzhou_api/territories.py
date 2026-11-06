@@ -137,6 +137,10 @@ def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
     features = collection.get("features")
     if not isinstance(features, list):
         raise ValueError("Territory features must be an array")
+    calibration_path = Path(version[0]).with_name("calibration.json")
+    periods: list[dict[str, Any]] = []
+    if calibration_path.exists():
+        periods = json.loads(calibration_path.read_text(encoding="utf-8")).get("periods", [])
     identifiers: set[str] = set()
     for feature in features:
         if not isinstance(feature, dict) or feature.get("type") != "Feature":
@@ -148,6 +152,14 @@ def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
         TerritoryGeometry.model_validate(feature.get("geometry"))
         # Normalize only the small metadata; retain the parsed coordinate arrays in memory.
         feature["properties"] = properties.model_dump(mode="json", by_alias=True, exclude_none=True)
+        index = feature["properties"].get("calibrationPeriod")
+        if isinstance(index, int) and 0 <= index < len(periods):
+            period = periods[index]
+            feature["properties"]["period"] = {
+                "name": period["name"],
+                "startYear": period["startYear"],
+                "endYear": period["endYear"],
+            }
     _year_slice.cache_clear()
     return tuple(features)
 
@@ -169,3 +181,97 @@ def load_territories(year: int) -> dict[str, Any]:
     with _load_lock:
         version = file_version(data_directory() / "territories.geojson.gz")
         return _year_slice(version, year)
+
+
+class TerritoryRecord(Contract):
+    id: str
+    start_year: TerritoryYear
+    end_year: TerritoryYear
+    raw_from_year: int | None = None
+    raw_to_year: int | None = None
+
+
+class CalibrationReference(Contract):
+    title: str
+    url: str | None = None
+
+
+class CalibrationPeriod(Contract):
+    name: str
+    start_year: TerritoryYear
+    end_year: TerritoryYear
+    note: str | None = None
+    sources: list[CalibrationReference] = Field(default_factory=list)
+
+
+class TerritoryEntity(Contract):
+    entity_id: str
+    name: str
+    kind: Literal["polity", "relation"]
+    records: list[TerritoryRecord]
+    periods: list[CalibrationPeriod] = Field(default_factory=list)
+
+
+@lru_cache(maxsize=1)
+def _read_calibration(version: FileVersion) -> dict[str, Any]:
+    return json.loads(Path(version[0]).read_text(encoding="utf-8"))
+
+
+def load_territory_entity(entity_id: str) -> TerritoryEntity | None:
+    """All dated source records of one polity, without geometry, plus its calibrated periods."""
+    with _load_lock:
+        features = _read_features(file_version(data_directory() / "territories.geojson.gz"))
+        calibration_path = data_directory() / "calibration.json"
+        calibration: dict[str, Any] = {}
+        if calibration_path.exists():
+            calibration = _read_calibration(file_version(calibration_path))
+    matches = [
+        feature["properties"]
+        for feature in features
+        if feature["properties"]["entityId"] == entity_id
+    ]
+    if not matches:
+        return None
+    matches.sort(key=lambda item: item["startYear"])
+    catalog = calibration.get("periods", [])
+    references = calibration.get("sources", {})
+    indexes = {
+        item["calibrationPeriod"]
+        for item in matches
+        if isinstance(item.get("calibrationPeriod"), int)
+    }
+    periods: list[CalibrationPeriod] = []
+    for index in sorted(indexes):
+        if not 0 <= index < len(catalog):
+            continue
+        period = catalog[index]
+        periods.append(
+            CalibrationPeriod(
+                name=period["name"],
+                start_year=period["startYear"],
+                end_year=period["endYear"],
+                note=period.get("note"),
+                sources=[
+                    CalibrationReference(**references[key])
+                    for key in period.get("sources", [])
+                    if key in references
+                ],
+            )
+        )
+    first = matches[0]
+    return TerritoryEntity(
+        entity_id=entity_id,
+        name=first["name"],
+        kind=first["kind"],
+        records=[
+            TerritoryRecord(
+                id=item["id"],
+                start_year=item["startYear"],
+                end_year=item["endYear"],
+                raw_from_year=item.get("rawFromYear"),
+                raw_to_year=item.get("rawToYear"),
+            )
+            for item in matches
+        ],
+        periods=periods,
+    )

@@ -1,4 +1,10 @@
-"""M0 data contracts; persistence and publication workflows are not implemented yet."""
+"""Knowledge-model contracts: objects, claims, relations and a type registry.
+
+Everything the project describes is a HistoricalObject whose kind comes from the
+object type registry (data/object-types.json). Attributes are recorded as Claims and
+links between objects as Relations, each carrying time and evidence. Persistence and
+publication workflows are not implemented yet.
+"""
 
 from datetime import datetime
 from typing import Annotated, Literal, Self
@@ -85,65 +91,144 @@ class Record(Contract):
         return self
 
 
-class Entity(Record):
+# Type registry -------------------------------------------------------------------------
+
+ValueType = Literal["text", "number", "time", "object"]
+SpatialForm = Literal["point", "region", "route"]
+
+
+class PropertyDefinition(Contract):
+    id: Identifier
+    label: str = Field(min_length=1)
+    value_type: ValueType
+    object_types: list[Identifier] = Field(default_factory=list)
+    description: str = ""
+
+
+class ObjectTypeDefinition(Contract):
+    """One kind of object. New kinds are added to the registry, not to code."""
+
+    id: Identifier
+    label: str = Field(min_length=1)
+    seal: str = Field(min_length=1, max_length=1, description="类型印：一个汉字")
+    description: str = Field(min_length=1)
+    temporal: Literal["none", "instant", "span"]
+    spatial: list[SpatialForm] = Field(default_factory=list)
+    properties: list[PropertyDefinition] = Field(default_factory=list)
+
+
+class RelationTypeDefinition(Contract):
+    id: Identifier
+    label: str = Field(min_length=1)
+    inverse_label: str = Field(min_length=1)
+    from_types: list[Identifier] = Field(min_length=1)
+    to_types: list[Identifier] = Field(min_length=1)
+    symmetric: bool = False
+
+
+class ObjectTypeRegistry(Contract):
+    version: str = Field(min_length=1)
+    note: str = ""
+    types: list[ObjectTypeDefinition] = Field(min_length=1)
+    relation_types: list[RelationTypeDefinition] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def validate_references(self) -> Self:
+        ids = [item.id for item in self.types]
+        seals = [item.seal for item in self.types]
+        if len(set(ids)) != len(ids) or len(set(seals)) != len(seals):
+            raise ValueError("Object type ids and seals must be unique")
+        known = set(ids)
+        for definition in self.types:
+            for prop in definition.properties:
+                if not set(prop.object_types) <= known:
+                    raise ValueError(f"Property {prop.id} references an unknown object type")
+        relation_ids = [item.id for item in self.relation_types]
+        if len(set(relation_ids)) != len(relation_ids):
+            raise ValueError("Relation type ids must be unique")
+        for relation in self.relation_types:
+            if not set(relation.from_types + relation.to_types) <= known:
+                raise ValueError(f"Relation {relation.id} references an unknown object type")
+        return self
+
+
+# Objects, claims and relations -----------------------------------------------------------
+
+
+class ObjectName(Contract):
+    """Names change over time (建业 → 建康); a name never serves as identity."""
+
     name: str = Field(min_length=1)
-    aliases: list[str] = Field(default_factory=list)
+    valid_time: HistoricalTime | None = None
+    claim_ids: list[Identifier] = Field(default_factory=list)
+
+
+class Footprint(Contract):
+    """Where an object was, for some time. Missing space stays empty; nothing is inferred."""
+
+    form: SpatialForm
+    precision: Literal["exact", "approximate", "schematic"]
+    longitude: float | None = Field(default=None, ge=-180, le=180)
+    latitude: float | None = Field(default=None, ge=-90, le=90)
+    geometry_ref: Identifier | None = Field(
+        default=None, description="区域或路线几何所在的数据集与记录，例如 cliopatria:<id>"
+    )
+    valid_time: HistoricalTime | None = None
+    claim_ids: list[Identifier] = Field(default_factory=list)
+    source_id: Identifier | None = None
+
+    @model_validator(mode="after")
+    def validate_shape(self) -> Self:
+        if self.form == "point" and (self.longitude is None or self.latitude is None):
+            raise ValueError("Point footprints require longitude and latitude")
+        if self.form != "point" and self.geometry_ref is None:
+            raise ValueError("Region and route footprints require a geometry reference")
+        if not self.claim_ids and self.source_id is None:
+            raise ValueError("Footprints need a claim or a source")
+        return self
+
+
+class HistoricalObject(Record):
+    type: Identifier = Field(description="对象类型登记表中的 id")
+    name: str = Field(min_length=1)
+    names: list[ObjectName] = Field(default_factory=list)
     external_ids: dict[str, str] = Field(default_factory=dict)
+    valid_time: HistoricalTime | None = None
+    footprints: list[Footprint] = Field(default_factory=list)
     claim_ids: list[Identifier] = Field(default_factory=list)
 
 
-class Person(Entity):
-    kind: Literal["person"] = "person"
-    birth: HistoricalTime | None = None
-    death: HistoricalTime | None = None
+class ClaimValue(Contract):
+    value_type: ValueType
+    text: str | None = None
+    number: float | None = None
+    unit: str | None = None
+    time: HistoricalTime | None = None
+    object_id: Identifier | None = None
 
-
-class Position(Contract):
-    longitude: float = Field(ge=-180, le=180)
-    latitude: float = Field(ge=-90, le=90)
-    precision: Literal["exact", "approximate"]
-    claim_ids: list[Identifier] = Field(min_length=1)
-    valid_time: HistoricalTime | None = None
-
-
-class PlaceName(Contract):
-    name: str = Field(min_length=1)
-    valid_time: HistoricalTime | None = None
-    claim_ids: list[Identifier] = Field(default_factory=list)
-
-
-class Place(Entity):
-    kind: Literal["place"] = "place"
-    names: list[PlaceName] = Field(default_factory=list)
-    positions: list[Position] = Field(default_factory=list)
-
-
-class Organization(Entity):
-    kind: Literal["organization"] = "organization"
-    organization_type: Literal["polity", "institution", "other"]
-    valid_time: HistoricalTime | None = None
-
-
-class Event(Entity):
-    kind: Literal["event"] = "event"
-    time: HistoricalTime
-    participant_ids: list[Identifier] = Field(default_factory=list)
-    place_ids: list[Identifier] = Field(default_factory=list)
-    categories: list[str] = Field(default_factory=list)
-    parent_event_id: Identifier | None = None
-
-
-class Concept(Entity):
-    kind: Literal["concept"] = "concept"
-    concept_type: Literal["institution", "technology", "idea", "economy", "society", "other"]
+    @model_validator(mode="after")
+    def validate_value(self) -> Self:
+        present = {
+            "text": self.text is not None,
+            "number": self.number is not None,
+            "time": self.time is not None,
+            "object": self.object_id is not None,
+        }
+        if not present[self.value_type] or sum(present.values()) != 1:
+            raise ValueError("A claim value carries exactly the field named by valueType")
+        return self
 
 
 class Claim(Record):
+    """One checkable statement about an object, optionally as a typed property value."""
+
     statement: str = Field(min_length=1)
     kind: Literal["fact", "source_record", "interpretation"]
-    entity_ids: list[Identifier] = Field(min_length=1)
+    subject_id: Identifier
+    property: Identifier | None = None
+    value: ClaimValue | None = None
+    related_ids: list[Identifier] = Field(default_factory=list)
     valid_time: HistoricalTime | None = None
-    place_ids: list[Identifier] = Field(default_factory=list)
     qualifiers: str = ""
     evidence_ids: list[Identifier] = Field(default_factory=list)
     certainty: Certainty = "unknown"
@@ -153,13 +238,26 @@ class Claim(Record):
     rights: UsageRights = Field(default_factory=UsageRights)
 
     @model_validator(mode="after")
-    def validate_published_claim(self) -> Self:
+    def validate_claim(self) -> Self:
+        if (self.property is None) != (self.value is None):
+            raise ValueError("A property claim needs both property and value")
         if self.review_status == "published":
             if not self.evidence_ids or not self.review_note.strip() or self.reviewed_at is None:
                 raise ValueError("Published claims require evidence and a recorded review")
             if self.reviewed_at.tzinfo is None:
                 raise ValueError("Review timestamps must include a timezone")
         return self
+
+
+class Relation(Record):
+    relation_type: Identifier = Field(description="关系类型登记表中的 id")
+    from_id: Identifier
+    to_id: Identifier
+    valid_time: HistoricalTime | None = None
+    claim_ids: list[Identifier] = Field(min_length=1)
+
+
+# Sources and evidence --------------------------------------------------------------------
 
 
 class Source(Record):
@@ -170,6 +268,7 @@ class Source(Record):
     source_type: Literal["text", "archaeology", "research", "dataset", "other"]
     url: str | None = None
     coverage: str = ""
+    object_id: Identifier | None = Field(default=None, description="作为文献对象时的对象 id")
     rights: UsageRights = Field(default_factory=UsageRights)
 
 
@@ -192,28 +291,33 @@ class Evidence(Record):
     url: str | None = None
 
 
-class Relationship(Record):
-    from_entity_id: Identifier
-    to_entity_id: Identifier
-    relationship_type: str = Field(min_length=1)
-    valid_time: HistoricalTime | None = None
-    claim_ids: list[Identifier] = Field(min_length=1)
+# Curated compositions ----------------------------------------------------------------------
 
 
-class Topic(Entity):
-    kind: Literal["topic"] = "topic"
+class Topic(Record):
+    title: str = Field(min_length=1)
     research_question: str = Field(min_length=1)
-    entity_ids: list[Identifier] = Field(default_factory=list)
+    object_ids: list[Identifier] = Field(default_factory=list)
 
 
 class TourStep(Contract):
+    """A step sets the shared coordinate (year, focus) and cites the claims it relies on."""
+
     title: str = Field(min_length=1)
-    entity_ids: list[Identifier] = Field(default_factory=list)
+    year: int | None = Field(default=None, description="页面纪年：公元前为负数，无公元0年")
+    focus_id: Identifier | None = None
+    object_ids: list[Identifier] = Field(default_factory=list)
     claim_ids: list[Identifier] = Field(min_length=1)
 
+    @model_validator(mode="after")
+    def validate_year(self) -> Self:
+        if self.year == 0:
+            raise ValueError("Historical year notation has no year zero")
+        return self
 
-class Tour(Entity):
-    kind: Literal["tour"] = "tour"
+
+class Tour(Record):
+    title: str = Field(min_length=1)
     topic_id: Identifier | None = None
     steps: list[TourStep] = Field(default_factory=list)
     review_status: ReviewStatus = "draft"
