@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { activeEntries, type Chronology, type ObjectTypeRegistry } from '../lib/catalog';
+import { activeEntries, eraAt, type Chronology, type ObjectTypeRegistry } from '../lib/catalog';
 import type { TimelineEntry } from '../lib/knowledge';
 import { compactYear, ganzhi } from '../lib/time';
 import type { Territory } from '../territories';
@@ -49,7 +49,7 @@ export function NowPanel(props: Props) {
   /* 窄屏由顶栏"此刻"按钮打开，直接展开事件栏 */
   useEffect(() => { if (props.open) setTab(current => current || 'events'); }, [props.open]);
   const period = activeEntries(chronology, year).find(entry => entry.kind === 'period');
-  const era = chronology?.eras.find(item => item.startYear <= year && year <= item.endYear)?.name;
+  const era = eraAt(chronology?.eras, year)?.name;
   const absent = regimes.filter(chip => chip.objectId && !chip.territory);
   const toggle = (next: Tab) => setTab(current => (current === next ? null : next));
   const pickRegime = (chip: RegimeChip) => {

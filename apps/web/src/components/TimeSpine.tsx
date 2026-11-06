@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type PointerEvent, type WheelEvent } from 'react';
-import { eraScale, layoutBands, type Chronology } from '../lib/catalog';
+import { eraAt, eraScale, layoutBands, type Chronology } from '../lib/catalog';
 import type { TimelineEntry } from '../lib/knowledge';
 import { compactYear, ganzhi, stepYear } from '../lib/time';
 import { pigments, pigmentIndex } from '../lib/objects';
@@ -101,7 +101,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     return clamp(scale.toYear(((event.clientX - box.left) / box.width) * width));
   }
   function eraRange(at: number): YearRange | null {
-    const era = chronology?.eras.find(item => item.startYear <= at && at <= item.endYear);
+    const era = eraAt(chronology?.eras, at);
     if (!era) return null;
     const span = astro(era.endYear) - astro(era.startYear);
     return span >= MIN_SPAN ? { start: era.startYear, end: era.endYear } : lensAround(at, MIN_SPAN, minYear, maxYear);

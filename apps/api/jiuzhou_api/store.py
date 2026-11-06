@@ -479,14 +479,14 @@ class KnowledgeStore:
         result = []
         for index, (start, end) in enumerate(eras):
             closed = index == len(eras) - 1
-            members = [ident for ident, items in spans.items() if ident in claims and any(
+            members = [ident for ident, items in spans.items() if any(
                 first <= end - (0 if closed else 1) and last >= start for first, last in items)]
             counts: dict[str, int] = {}
             works: dict[str, int] = {}
             total = disputed = 0
             for ident in members:
                 counts[types[ident]] = counts.get(types[ident], 0) + 1
-                for claim in claims[ident]:
+                for claim in claims.get(ident, []):
                     total += 1
                     disputed += claim["certainty"] == "disputed"
                     for source_id in cited[claim["id"]]:
