@@ -63,6 +63,9 @@ def input_files(bundles: list[Path], without_divisions: bool) -> dict[str, Path]
         inputs[f"atlas/raw/details/{path.name}"] = path
     for index, path in enumerate(bundles):
         inputs[f"bundle/{index}/{path.name}"] = path
+    raw_root = data_root() / "knowledge" / "raw"
+    for path in sorted(raw_root.rglob("*.json")):
+        inputs[f"knowledge/raw/{path.relative_to(raw_root)}"] = path
     return inputs
 
 
