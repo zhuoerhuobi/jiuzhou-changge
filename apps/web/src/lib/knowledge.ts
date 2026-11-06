@@ -362,3 +362,21 @@ export function useObjectsOfType(type: string) {
   return useJson(`/api/v1/objects?type=${encodeURIComponent(type)}&limit=100`, isObjectPage);
 }
 
+export interface SourceCitations { source: Source; editions: { edition: Edition; evidence: number; claims: number }[] }
+function isCitations(value: unknown): value is SourceCitations[] {
+  return Array.isArray(value) && value.every(item => isRecord(item) && isRecord(item.source) && Array.isArray(item.editions));
+}
+/** 本库引用到的每种来源及其版本（卷次），附引用条数。 */
+export function useCitations(enabled: boolean) {
+  return useJson(enabled ? '/api/v1/citations' : null, isCitations);
+}
+
+export interface CitedClaim { claim: Claim; subject: ObjectSummary; evidence: Evidence[] }
+function isCitedPage(value: unknown): value is { items: CitedClaim[]; total: number } {
+  return isRecord(value) && Array.isArray(value.items) && typeof value.total === 'number';
+}
+/** 某一版本（卷次）支持、反驳或限定的主张。 */
+export function useEditionClaims(id: string | null) {
+  return useJson(id ? `/api/v1/editions/${encodeURIComponent(id)}/claims?limit=100` : null, isCitedPage);
+}
+
