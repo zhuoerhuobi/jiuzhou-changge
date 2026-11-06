@@ -18,7 +18,7 @@ function Counts({ period, registry }: { period: Period; registry: ObjectTypeRegi
 
 /** 目录：按时间脊的分段列出每个时期收了什么、没收什么。条数只表示收录量。 */
 export function PeriodsLens({ year, registry, onGo, onClose }: {
-  year: number; registry: ObjectTypeRegistry | null; onGo: (year: number, hasRecords: boolean) => void; onClose: () => void;
+  year: number; registry: ObjectTypeRegistry | null; onGo: (start: number, end: number, hasRecords: boolean) => void; onClose: () => void;
 }) {
   const { data, error } = usePeriods(true);
   const current = data ? periodOf(data.periods, year) : null;
@@ -62,7 +62,7 @@ export function PeriodsLens({ year, registry, onGo, onClose }: {
               <h4>已知缺口</h4>
               <ul>{period.note.gaps.map(gap => <li key={gap}>{gap}</li>)}</ul>
             </div>}
-            <button type="button" className="text-button" onClick={() => onGo(period.startYear, hasRecords)}>
+            <button type="button" className="text-button" onClick={() => onGo(period.startYear, period.endYear, hasRecords)}>
               {hasRecords ? '在年表中查看' : '转到地图'}
             </button>
           </div>}
