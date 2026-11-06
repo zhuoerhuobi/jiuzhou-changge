@@ -22,6 +22,8 @@ from jiuzhou_api.domain import (
     ObjectName,
     Relation,
     Source,
+    Topic,
+    Tour,
 )
 from jiuzhou_api.knowledge import ImportBatch, MapRecord
 from jiuzhou_api.store import KnowledgeStore, open_store
@@ -301,3 +303,48 @@ def edition_record(edition_id: str, store: Store) -> dict[str, Any]:
 @router.get("/sources/{source_id}", response_model=Source)
 def source_record(source_id: str, store: Store) -> dict[str, Any]:
     return record(store, "sources", source_id)
+
+
+class TopicView(Contract):
+    topic: Topic
+    objects: list[HistoricalObject]
+    claims: list[Claim]
+    evidence: list[Evidence]
+    editions: list[Edition]
+    sources: list[Source]
+
+
+class TourView(Contract):
+    tour: Tour
+    objects: list[HistoricalObject]
+    claims: list[Claim]
+    evidence: list[Evidence]
+    editions: list[Edition]
+    sources: list[Source]
+
+
+@router.get("/topics", response_model=list[Topic])
+def topics(store: Store) -> list[dict[str, Any]]:
+    return store.listing("topics")
+
+
+@router.get("/topics/{topic_id}", response_model=TopicView)
+def topic(topic_id: str, store: Store) -> dict[str, Any]:
+    result = store.composition("topics", topic_id)
+    if result is None:
+        raise HTTPException(status_code=404, detail="本库尚未收录这个专题。")
+    return result
+
+
+@router.get("/tours", response_model=list[Tour])
+def tours(store: Store) -> list[dict[str, Any]]:
+    return store.listing("tours")
+
+
+@router.get("/tours/{tour_id}", response_model=TourView)
+def tour(tour_id: str, store: Store) -> dict[str, Any]:
+    result = store.composition("tours", tour_id)
+    if result is None:
+        raise HTTPException(status_code=404, detail="本库尚未收录这条导览。")
+    return result
+
