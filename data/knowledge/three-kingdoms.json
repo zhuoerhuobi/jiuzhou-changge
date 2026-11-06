@@ -104,7 +104,6 @@
       "claimIds": [
         "tk-claim-r-liu-xie-identity",
         "tk-claim-r-liu-xie-title",
-        "tk-claim-r-liu-xie-ruled",
         "tk-claim-r-liu-xie-death"
       ]
     },
@@ -139,7 +138,6 @@
       "claimIds": [
         "tk-claim-r-cao-pi-identity",
         "tk-claim-r-cao-pi-title",
-        "tk-claim-r-cao-pi-ruled",
         "tk-claim-r-cao-pi-death",
         "tk-claim-r-pi-to-rui",
         "tk-claim-r-cao-pi-birth"
@@ -264,7 +262,6 @@
       "claimIds": [
         "tk-claim-r-liu-bei-identity",
         "tk-claim-r-liu-bei-title",
-        "tk-claim-r-liu-bei-ruled",
         "tk-claim-r-liu-bei-death",
         "tk-claim-r-bei-to-shan"
       ]
@@ -312,11 +309,9 @@
       "claimIds": [
         "tk-claim-r-sun-quan-identity",
         "tk-claim-r-sun-quan-title",
-        "tk-claim-r-sun-quan-ruled",
         "tk-claim-r-sun-quan-death",
         "tk-claim-r-quan-to-liang",
-        "tk-claim-r-sun-quan-wu-king",
-        "tk-claim-r-sun-quan-ruled-wang"
+        "tk-claim-r-sun-quan-wu-king"
       ]
     },
     {
@@ -411,7 +406,6 @@
       "claimIds": [
         "tk-claim-r-sima-yan-identity",
         "tk-claim-r-sima-yan-title",
-        "tk-claim-r-sima-yan-ruled",
         "tk-claim-r-sima-yan-death"
       ]
     },
@@ -1596,11 +1590,11 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "subjectId": "tk-person-liu-xie",
+      "subjectId": "cliopatria-7173e74a96de315a",
       "statement": "《后汉书·孝献帝纪》记刘协于中平六年即位，延康元年逊位，奉为山阳公。",
       "kind": "source_record",
       "relatedIds": [
-        "cliopatria-7173e74a96de315a"
+        "tk-person-liu-xie"
       ],
       "evidenceIds": [
         "tk-evidence-r-liu-xie-ruled"
@@ -1621,7 +1615,12 @@
         "certainty": "certain",
         "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。中平六年按189年，延康元年按220年对应。"
       },
-      "qualifiers": ""
+      "qualifiers": "",
+      "property": "ruler",
+      "value": {
+        "valueType": "object",
+        "objectId": "tk-person-liu-xie"
+      }
     },
     {
       "id": "tk-claim-r-liu-xie-death",
@@ -1718,11 +1717,11 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "subjectId": "tk-person-cao-pi",
+      "subjectId": "cliopatria-17f981d4f77161c5",
       "statement": "《三国志·文帝纪》记曹丕于延康元年受汉禅，黄初七年崩。",
       "kind": "source_record",
       "relatedIds": [
-        "cliopatria-17f981d4f77161c5"
+        "tk-person-cao-pi"
       ],
       "evidenceIds": [
         "tk-evidence-r-cao-pi-ruled"
@@ -1743,7 +1742,12 @@
         "certainty": "certain",
         "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。黄初元年按220年、七年按226年对应。"
       },
-      "qualifiers": ""
+      "qualifiers": "",
+      "property": "ruler",
+      "value": {
+        "valueType": "object",
+        "objectId": "tk-person-cao-pi"
+      }
     },
     {
       "id": "tk-claim-r-cao-pi-death",
@@ -2328,11 +2332,11 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "subjectId": "tk-person-liu-bei",
+      "subjectId": "cliopatria-1bdc99cf251ada56",
       "statement": "《三国志·先主传》记刘备于章武元年即帝位，章武三年殂于永安宫。",
       "kind": "source_record",
       "relatedIds": [
-        "cliopatria-1bdc99cf251ada56"
+        "tk-person-liu-bei"
       ],
       "evidenceIds": [
         "tk-evidence-r-liu-bei-ruled"
@@ -2353,7 +2357,12 @@
         "certainty": "certain",
         "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。章武元年按221年、三年按223年对应。"
       },
-      "qualifiers": ""
+      "qualifiers": "",
+      "property": "ruler",
+      "value": {
+        "valueType": "object",
+        "objectId": "tk-person-liu-bei"
+      }
     },
     {
       "id": "tk-claim-r-liu-bei-death",
@@ -2572,11 +2581,11 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "subjectId": "tk-person-sun-quan",
+      "subjectId": "cliopatria-97cfcc4a4e233949",
       "statement": "《三国志·吴主传》记孙权于黄龙元年即帝位，神凤元年薨。",
       "kind": "source_record",
       "relatedIds": [
-        "cliopatria-97cfcc4a4e233949"
+        "tk-person-sun-quan"
       ],
       "evidenceIds": [
         "tk-evidence-r-sun-quan-ruled"
@@ -2597,7 +2606,12 @@
         "certainty": "certain",
         "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。黄龙元年按229年，神凤元年按252年对应。"
       },
-      "qualifiers": ""
+      "qualifiers": "",
+      "property": "ruler",
+      "value": {
+        "valueType": "object",
+        "objectId": "tk-person-sun-quan"
+      }
     },
     {
       "id": "tk-claim-r-sun-quan-death",
@@ -3060,11 +3074,11 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "subjectId": "tk-person-sima-yan",
+      "subjectId": "cliopatria-bbbb9c5a4fee9ebc",
       "statement": "《晋书·武帝纪》记司马炎于泰始元年冬十二月受禅，太熙元年崩。",
       "kind": "source_record",
       "relatedIds": [
-        "cliopatria-bbbb9c5a4fee9ebc"
+        "tk-person-sima-yan"
       ],
       "evidenceIds": [
         "tk-evidence-r-sima-yan-ruled"
@@ -3085,7 +3099,12 @@
         "certainty": "approximate",
         "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。咸熙二年、晋泰始元年按本纪通行编年记265年。原文冬十二月可能对应下一公历自然年266年；本批未逐月换算，规范年仍为265，并标近似，不声称已核定公历月日。太熙元年按290年对应。"
       },
-      "qualifiers": ""
+      "qualifiers": "",
+      "property": "ruler",
+      "value": {
+        "valueType": "object",
+        "objectId": "tk-person-sima-yan"
+      }
     },
     {
       "id": "tk-claim-r-sima-yan-death",
@@ -3615,11 +3634,11 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "subjectId": "tk-person-sun-quan",
+      "subjectId": "cliopatria-97cfcc4a4e233949",
       "statement": "《三国志·吴主传》以黄武纪年记孙权治下之事，黄龙元年记其即皇帝位。",
       "kind": "source_record",
       "relatedIds": [
-        "cliopatria-97cfcc4a4e233949"
+        "tk-person-sun-quan"
       ],
       "evidenceIds": [
         "tk-evidence-r-sun-quan-ruled-wang"
@@ -3640,7 +3659,12 @@
         "certainty": "certain",
         "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。黄武元年按222年，黄龙元年按229年对应。"
       },
-      "qualifiers": "此关系只取已记黄武纪元至称帝的阶段；229年内由吴王改称皇帝，年精度下与帝位阶段相交，不表示同年有两位孙权。"
+      "qualifiers": "此关系只取已记黄武纪元至称帝的阶段；229年内由吴王改称皇帝，年精度下与帝位阶段相交，不表示同年有两位孙权。",
+      "property": "ruler",
+      "value": {
+        "valueType": "object",
+        "objectId": "tk-person-sun-quan"
+      }
     },
     {
       "id": "tk-claim-e-yellow-turbans-time",
