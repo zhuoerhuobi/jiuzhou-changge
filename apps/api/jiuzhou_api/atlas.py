@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 from typing import Annotated, Self
 
-from pydantic import AfterValidator, Field, model_validator
+from pydantic import AfterValidator, Field, computed_field, model_validator
 
 from jiuzhou_api.domain import Contract
 
@@ -49,6 +49,11 @@ class AtlasPlace(Contract):
     source_url: str = Field(min_length=1)
     parent_name: str | None = None
     note: str | None = None
+
+    @computed_field
+    @property
+    def object_id(self) -> str:
+        return f"chgis-tgaz-{self.id}"
 
     @model_validator(mode="after")
     def validate_years(self) -> Self:

@@ -12,9 +12,14 @@
 npm ci
 uv sync --project apps/api --frozen --python 3.12
 uv run scripts/import_china_divisions.py
+npm run import:knowledge
 ```
 
 内部区划首次使用需运行上面的导入命令；需系统具备 `bsdtar` 或支持 RAR 的 `tar`。边界包和生成几何保存在 `.local/`，不随 Git 仓库或镜像分发，后续运行复用本地缓存。
+
+`import:knowledge` 从已保存的疆域、区划和地名资料建立统一知识查询库 `.local/knowledge.sqlite3`，不联网；若本地区划几何未导入，会明确记录未包含该层。输入未变时不重建。更新源资料后重新运行此命令，再启动 API。可用 `KNOWLEDGE_DB_PATH` 指定查询库位置。
+
+统一接口提供稳定对象、分期名称、空间足迹、材料记载主张、带出处的关系和 `Claim → Evidence → Edition → Source` 追溯链。地图记录的 `objectId` 可直接用于对象卷宗查询；没有把地图覆盖区间当作对象完整存续时间。当前只导入已有政权、区划和地点，不包含人物、事件或自动生成的历史叙述。
 
 两个终端分别启动：
 
@@ -87,13 +92,13 @@ PostgreSQL/PostGIS 作为下一阶段的存储预留，通过可选 profile 单�
 docker compose --profile storage up -d db
 ```
 
-当前 API 不依赖数据库，尚未建立表或迁移。Compose 的本地数据库凭据仅用于开发，正式部署需另行配置。以上容器入口须在 Docker 服务可用时验证，不代表已完成线上部署。
+地图图层继续读版本化文件，统一知识接口使用可重建的 SQLite 查询库；尚未接入 PostgreSQL/PostGIS，未建立其表或迁移。API 容器启动时从挂载的资料重建查询库。Compose 的本地数据库凭据仅用于开发，正式部署需另行配置。以上容器入口须在 Docker 服务可用时验证，不代表已完成线上部署。
 
 ## 目录与约定
 
 ```text
 apps/web/          React + TypeScript + MapLibre 探索工作台（字体自托管）
-apps/api/          FastAPI 地点数据 API 与历史数据契约
+apps/api/          FastAPI 地图与统一知识 API、模型、资料导入和查询索引
 data/atlas/        地点数据集与原始响应
 data/territories/  中国及周边历史疆域与变化索引
 data/china-divisions/ 历史内部区划索引（几何在.local）
