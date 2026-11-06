@@ -357,9 +357,15 @@ export function useProvenance(id: string | null) {
   return useJson(id ? `/api/v1/claims/${encodeURIComponent(id)}/provenance` : null, isProvenance);
 }
 
-/** 某一类型的全部对象（按 ID 排序，最多一百条）。 */
-export function useObjectsOfType(type: string) {
-  return useJson(`/api/v1/objects?type=${encodeURIComponent(type)}&limit=100`, isObjectPage);
+/** 某一类型、在给定年代内有已收录时间记录的对象（按名称排序，最多一百条）。 */
+export function useObjectsOfType(type: string, range: { start: number; end: number } | null) {
+  return useJson(range ? `/api/v1/objects?type=${encodeURIComponent(type)}&start=${range.start}&end=${range.end}&limit=100` : null, isObjectPage);
+}
+function isObjectSummary(value: unknown): value is ObjectSummary {
+  return isRecord(value) && typeof value.id === 'string' && typeof value.type === 'string' && typeof value.name === 'string';
+}
+export function useObjectSummary(id: string) {
+  return useJson(id ? `/api/v1/objects/${encodeURIComponent(id)}` : null, isObjectSummary);
 }
 
 export interface SourceCitations { source: Source; editions: { edition: Edition; evidence: number; claims: number }[] }

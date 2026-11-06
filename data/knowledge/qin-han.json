@@ -6862,6 +6862,50 @@
       "claimIds": [
         "qh-claim-p-fan-kuai-followed"
       ]
+    },
+    {
+      "id": "qh-relation-succession-ying-hu",
+      "createdAt": "2026-11-06T16:00:00Z",
+      "updatedAt": "2026-11-06T16:00:00Z",
+      "importBatchId": "qin-han-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "qh-person-ying-zheng",
+      "toId": "qh-person-hu-hai",
+      "claimIds": [
+        "qh-claim-r-ying-succession"
+      ],
+      "validTime": {
+        "originalText": "始皇三十七年，至咸阳发丧后胡亥袭位",
+        "start": {
+          "era": "BCE",
+          "year": 210
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "秦始皇元年按前246年、二十六年按前221年、三十七年按前210年对应；二世元年按前209年、三年按前207年对应。只保留年精度，不换算月日；即位年与改元年分开。"
+      }
+    },
+    {
+      "id": "qh-relation-succession-hu-zi",
+      "createdAt": "2026-11-06T16:00:00Z",
+      "updatedAt": "2026-11-06T16:00:00Z",
+      "importBatchId": "qin-han-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "qh-person-hu-hai",
+      "toId": "qh-person-zi-ying",
+      "claimIds": [
+        "qh-claim-r-hu-succession"
+      ],
+      "validTime": {
+        "originalText": "二世三年",
+        "start": {
+          "era": "BCE",
+          "year": 207
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "秦始皇元年按前246年、二十六年按前221年、三十七年按前210年对应；二世元年按前209年、三年按前207年对应。只保留年精度，不换算月日；即位年与改元年分开。"
+      }
     }
   ],
   "sources": [
@@ -8829,6 +8873,13 @@
         "史記/卷095@oldid=2298709": "db2fdd88456d37f1cb1c8d6c593e409a97842ad9850ad3ef1293e9c3743d5cdf"
       },
       "note": "秦与秦汉之际B1；秦、西楚、西汉复用地图对象。只保留材料明确的纪年，十月岁首涉及的自然年不确定性以区间保存；未知生卒与坐标为空，不重建战场或疆域。"
+    },
+    {
+      "id": "qin-han-succession-v1",
+      "importedAt": "2026-11-06T16:00:00Z",
+      "method": "依本包已收录的继位主张建立君主之间的后继关系；不新增主张、证据或版本。",
+      "inputs": {},
+      "note": "关系类型登记表允许人物之间的后继关系后补入。"
     }
   ]
 }

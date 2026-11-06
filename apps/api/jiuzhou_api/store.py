@@ -265,6 +265,7 @@ class KnowledgeStore:
 
     def object_page(
         self, *, query: str = "", object_type: str | None = None, year: int | None = None,
+        span: tuple[int, int] | None = None,
         bbox: tuple[float, float, float, float] | None = None, source_id: str | None = None,
         limit: int = 30, offset: int = 0,
     ) -> dict[str, Any]:
@@ -276,13 +277,15 @@ class KnowledgeStore:
         if object_type:
             conditions.append("o.type=?")
             values.append(object_type)
-        if year is not None or bbox:
+        if year is not None:
+            span = (year, year)
+        if span is not None or bbox:
             where = ["v.object_id=o.id"]
-            if year is not None:
+            if span is not None:
                 where.extend(["(v.start_year IS NOT NULL OR v.end_year IS NOT NULL)",
                               "(v.start_year IS NULL OR v.start_year<=?)",
                               "(v.end_year IS NULL OR v.end_year>=?)"])
-                values.extend([year, year])
+                values.extend([span[1], span[0]])
             if bbox:
                 west, south, east, north = bbox
                 where.extend(["v.west<=?", "v.east>=?", "v.south<=?", "v.north>=?"])
