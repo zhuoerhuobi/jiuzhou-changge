@@ -13,7 +13,8 @@ from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegis
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 
 SCHEMA_VERSION = 1
-COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records")
+COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
+               "topics", "tours")
 SCHEMA = """
 CREATE TABLE metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE records (
@@ -371,6 +372,30 @@ class KnowledgeStore:
         source_ids.extend(item["sourceId"] for item in obj["footprints"] if item.get("sourceId"))
         return {"object": obj, "claims": claims, "evidence": evidence, "editions": editions,
                 "sources": self.many("sources", source_ids)}
+
+
+    def listing(self, kind: str) -> list[dict[str, Any]]:
+        return [json.loads(row[0]) for row in self.connection.execute(
+            "SELECT payload FROM records WHERE kind=? ORDER BY id", (kind,)
+        )]
+
+    def composition(self, kind: str, ident: str) -> dict[str, Any] | None:
+        """A topic or tour with every object and claim it cites, plus their provenance."""
+        item = self.get(kind, ident)
+        if item is None:
+            return None
+        parts = item["sections"] if kind == "topics" else item["steps"]
+        claims = self.many("claims", [cid for part in parts for cid in part["claimIds"]])
+        object_ids = [*item.get("objectIds", [])]
+        for part in parts:
+            object_ids.extend([*([part["focusId"]] if part.get("focusId") else []),
+                               *part.get("objectIds", [])])
+        object_ids.extend(claim["subjectId"] for claim in claims)
+        evidence = self.many("evidence", [eid for claim in claims for eid in claim["evidenceIds"]])
+        editions = self.many("editions", [entry["editionId"] for entry in evidence])
+        return {kind[:-1]: item, "objects": self.many("objects", object_ids), "claims": claims,
+                "evidence": evidence, "editions": editions,
+                "sources": self.many("sources", [entry["sourceId"] for entry in editions])}
 
 
 @contextmanager
