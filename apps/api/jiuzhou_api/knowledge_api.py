@@ -271,6 +271,31 @@ def object_map_records(
     return store.map_page(object_id, year=year, limit=limit, offset=offset)
 
 
+class ClaimEntry(Contract):
+    claim: Claim
+    subject: ObjectSummary
+    start_year: int | None
+    end_year: int | None
+
+
+@router.get("/claims", response_model=Page[ClaimEntry])
+def claims(
+    store: Store, types: Annotated[list[str] | None, Depends(object_types)],
+    start: Year | None = None, end: Year | None = None,
+    properties: Annotated[str | None, Query(max_length=200)] = None,
+    certainty: Literal["certain", "approximate", "disputed", "unknown"] | None = None,
+    limit: Limit = 30, offset: Offset = 0,
+) -> dict[str, Any]:
+    if start is not None and end is not None and start > end:
+        raise HTTPException(status_code=422, detail="start 不得晚于 end。")
+    names = [item for item in (properties or "").split(",") if item] or None
+    known = {prop.id for kind in load_object_types().types for prop in kind.properties}
+    if names and not set(names) <= known:
+        raise HTTPException(status_code=422, detail="属性未登记。")
+    return store.claim_page(start=start, end=end, types=types, properties=names,
+                            certainty=certainty, limit=limit, offset=offset)
+
+
 @router.get("/claims/{claim_id}", response_model=Claim)
 def claim(claim_id: str, store: Store) -> dict[str, Any]:
     return record(store, "claims", claim_id)
