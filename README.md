@@ -59,7 +59,7 @@ npm run dev
 | `data/territories/` | 中国及周边政权的分年疆域（Cliopatria 子集）、中文名、勘正分期与撤下规则 |
 | `data/china-divisions/` | 内部区划的索引与来源；几何在 `.local/` |
 | `data/atlas/` | CHGIS 地名记录与原始响应 |
-| `data/knowledge/` | 知识资料包，目前是元末明初样板及其 CHGIS 原始响应 |
+| `data/knowledge/` | 知识资料包：元末明初样板及其 CHGIS 原始响应，以及黄册里甲、卫所两个专题的资料 |
 | `data/chronology.json` | 时间脊用的历代年表 |
 | `data/object-types.json` | 对象类型与关系类型登记表 |
 | `data/sources.json` | 来源登记 |
