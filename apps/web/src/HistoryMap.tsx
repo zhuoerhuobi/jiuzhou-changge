@@ -6,6 +6,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import type { Camera, HistoricalPlace, RegionBounds } from './atlas';
 import type { Territory } from './territories';
 import type { Division } from './divisions';
+import { labelAnchor, type LabelAnchor } from './lib/polylabel';
 
 setWorkerUrl(workerUrl);
 
@@ -104,7 +105,7 @@ async function ensureGlyphs(text: string) {
   try { await document.fonts.load(labelFont, text); } catch { /* 回退字体也可读 */ }
 }
 
-interface LabelEntry { marker: Marker; element: HTMLButtonElement; territory: Territory; area: number }
+interface LabelEntry { marker: Marker; element: HTMLButtonElement; territory: Territory; anchor: LabelAnchor }
 
 export function HistoryMap(props: Props) {
   const { places, territories, divisions, selected, selectedTerritory, selectedDivision, camera, regionBounds, showPlaces, showTerritories, showDivisions, hasVisibleDivisions, focusRequest } = props;
@@ -130,22 +131,22 @@ export function HistoryMap(props: Props) {
     if (!map) return;
     const visible = latest.current.showTerritories && loadedTerritories.current === latest.current.territories;
     const placed: [number, number, number, number][] = [];
-    const sorted = [...labels.current].sort((a, b) => b.area - a.area);
+    const sorted = [...labels.current].sort((a, b) => b.anchor.radius - a.anchor.radius);
+    const worldSize = 512 * 2 ** map.getZoom();
     for (const entry of sorted) {
-      const [west, south, east, north] = entry.territory.properties.bbox;
-      const a = map.project([west, north]);
-      const b = map.project([east, south]);
-      const span = Math.min(Math.abs(b.x - a.x), Math.abs(b.y - a.y));
-      const size = Math.max(15, Math.min(46, span * 0.24));
-      const name = entry.territory.properties.name;
-      const point = map.project(entry.territory.properties.labelPoint);
-      const half = (size * Math.min(name.length, 6)) / 2 + 4;
+      // 字号由最大内切圆决定：窄长的疆域（如列岛）字小，宽阔的疆域字大。
+      const radius = entry.anchor.radius * worldSize;
+      const glyphs = Math.max(1, [...entry.element.textContent || ''].length);
+      const fitted = Math.min(46, radius * 1.5, (radius * 2.4) / (glyphs * 1.1));
+      const size = Math.max(13, fitted);
+      const point = map.project(entry.anchor.lngLat);
+      const half = (size * glyphs * 1.1) / 2 + 4;
       const box: [number, number, number, number] = [point.x - half, point.y - size / 2, point.x + half, point.y + size / 2];
       const overlaps = placed.some(other => box[0] < other[2] && box[2] > other[0] && box[1] < other[3] && box[3] > other[1]);
       const safe = latest.current.padding;
       const canvas = map.getContainer();
       const inside = box[0] > safe.left - 40 && box[2] < canvas.clientWidth - safe.right + 40 && box[1] > safe.top - 30 && box[3] < canvas.clientHeight - safe.bottom + 20;
-      const show = visible && span > 26 && inside && !overlaps;
+      const show = visible && fitted >= 13 && inside && !overlaps;
       entry.element.style.fontSize = `${Math.round(size)}px`;
       entry.element.hidden = !show;
       entry.element.classList.toggle('is-selected', entry.territory.properties.id === latest.current.selectedTerritory);
@@ -245,16 +246,19 @@ export function HistoryMap(props: Props) {
     setRenderedTerritories(null);
     for (const layer of territoryVisibleLayers) map.setLayoutProperty(layer, 'visibility', 'none');
     labels.current.forEach(entry => entry.marker.remove());
-    labels.current = territories.filter(territory => territory.properties.kind === 'polity').map(territory => {
+    labels.current = territories.filter(territory => territory.properties.kind === 'polity').flatMap(territory => {
+      const anchor = labelAnchor(territory.geometry);
+      if (!anchor) return [];
       const element = document.createElement('button');
       element.type = 'button';
       element.className = 'polity-label';
-      element.textContent = territory.properties.name;
+      // 地图上只写简称：括注（如"（平安时代）""（战国）"）用于列表与卷宗区分，不占用疆域空间。
+      element.textContent = territory.properties.name.replace(/[（(][^）)]*[）)]/g, '').trim() || territory.properties.name;
+      element.title = territory.properties.name;
       element.hidden = true;
       element.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectTerritory(territory.properties.id); });
-      const [west, south, east, north] = territory.properties.bbox;
-      const marker = new Marker({ element, anchor: 'center' }).setLngLat(territory.properties.labelPoint).addTo(map);
-      return { marker, element, territory, area: Math.abs((east - west) * (north - south)) };
+      const marker = new Marker({ element, anchor: 'center' }).setLngLat(anchor.lngLat).addTo(map);
+      return [{ marker, element, territory, anchor }];
     });
     const fills: FeatureCollection = {
       type: 'FeatureCollection',
