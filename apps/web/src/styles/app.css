@@ -40,7 +40,8 @@ svg { flex-shrink: 0; }
 .map-zoom button:hover { color: var(--zhu); }
 
 .polity-label {
-  border: 0; padding: 0; background: none; cursor: pointer; white-space: nowrap; line-height: 1;
+  /* 左侧补上与字距相等的留白，抵消末字后的字距，使文字视觉居中于标注点。 */
+  border: 0; padding: 0 0 0 0.08em; background: none; cursor: pointer; white-space: nowrap; line-height: 1;
   font-family: var(--font-brush); color: var(--ink); letter-spacing: 0.08em;
   text-shadow: 0 0 3px var(--sheet), 0 0 6px var(--sheet), 0 0 10px rgba(244, 236, 219, 0.8);
   transition: color var(--dur-fast);
