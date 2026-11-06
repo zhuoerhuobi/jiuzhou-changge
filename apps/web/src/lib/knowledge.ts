@@ -416,3 +416,19 @@ export function citationsOf(claim: Claim, view: Composition) {
   });
 }
 
+export interface TourStep { title: string; text: string; year?: number | null; focusId?: string | null; objectIds: string[]; claimIds: string[] }
+export interface Tour { id: string; title: string; summary: string; topicId?: string | null; steps: TourStep[]; authoring: Authoring }
+export interface TourView extends Composition { tour: Tour }
+function isTours(value: unknown): value is Tour[] {
+  return Array.isArray(value) && value.every(item => isRecord(item) && typeof item.id === 'string' && Array.isArray(item.steps));
+}
+function isTourView(value: unknown): value is TourView {
+  return isRecord(value) && isRecord(value.tour) && Array.isArray(value.claims) && Array.isArray(value.objects);
+}
+export function useTours() {
+  return useJson('/api/v1/tours', isTours);
+}
+export function useTour(id: string | null) {
+  return useJson(id ? `/api/v1/tours/${encodeURIComponent(id)}` : null, isTourView);
+}
+

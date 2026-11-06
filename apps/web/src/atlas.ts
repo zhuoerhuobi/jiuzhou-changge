@@ -78,7 +78,8 @@ export interface LegacyFocus { layer: 'territory' | 'division' | 'place'; id: st
 /** 透镜：观察同一时空坐标的方式。切换透镜不改年份与焦点。 */
 export const lensIds = ['map', 'chronicle', 'people', 'sources', 'culture'] as const;
 export type LensId = typeof lensIds[number];
-export interface AtlasState { year: number; query: string; focus: string; legacy?: LegacyFocus; camera: Camera; lens: LensId }
+/** tour/step：正在走的导览及其步骤（从 1 起）；导览驱动年份、焦点与地图。 */
+export interface AtlasState { year: number; query: string; focus: string; legacy?: LegacyFocus; camera: Camera; lens: LensId; tour: string; step: number }
 export type RegionBounds = [number, number, number, number];
 export const defaultRegionBounds: RegionBounds = [70, 10, 146, 60];
 export const homeCamera: Camera = { lng: 108, lat: 34, zoom: 4 };
@@ -124,6 +125,8 @@ export function readAtlasState(): AtlasState {
     legacy: readLegacy(params),
     camera: insideRegion ? camera : { ...homeCamera },
     lens: (lensIds as readonly string[]).includes(params.get('lens') || '') ? params.get('lens') as LensId : 'map',
+    tour: (params.get('tour') || '').slice(0, 200),
+    step: Math.max(1, Math.floor(numberParam(params, 'step', 1, 1, 999))),
   };
 }
 
@@ -131,6 +134,7 @@ export function atlasUrl(state: AtlasState) {
   const params = new URLSearchParams();
   params.set('year', String(state.year));
   if (state.lens !== 'map') params.set('lens', state.lens);
+  if (state.tour) { params.set('tour', state.tour); params.set('step', String(state.step)); }
   if (state.query) params.set('q', state.query);
   if (state.focus) params.set('focus', state.focus);
   else if (state.legacy) params.set(state.legacy.layer, state.legacy.id);
