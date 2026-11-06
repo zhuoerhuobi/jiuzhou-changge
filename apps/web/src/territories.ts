@@ -4,6 +4,8 @@ import type { Feature, FeatureCollection, MultiLineString, MultiPolygon, Polygon
 export interface TerritoryProperties {
   id: string;
   entityId: string;
+  /** 统一知识库中的对象 ID，跨年份不变。 */
+  objectId?: string;
   name: string;
   nativeName: string;
   kind: 'polity' | 'relation';

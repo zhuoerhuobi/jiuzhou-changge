@@ -5,6 +5,8 @@ import { intervalForYear } from './territories';
 export type DivisionLevel = 'polity' | 'province' | 'prefecture' | 'county';
 export interface DivisionProperties {
   id: string;
+  entityId?: string;
+  objectId?: string;
   name: string;
   level: DivisionLevel;
   startYear: number;
