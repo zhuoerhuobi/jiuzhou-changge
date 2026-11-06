@@ -3697,7 +3697,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《后汉书·孝灵帝纪》记：皇甫嵩等汉将先后在广宗、下曲阳击败张角部众。",
+      "statement": "《后汉书·孝灵帝纪》记皇甫嵩等汉将先后在广宗、下曲阳击败张角部众。",
       "kind": "source_record",
       "subjectId": "tk-event-yellow-turbans",
       "relatedIds": [],
@@ -3757,7 +3757,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·武帝纪》记：袁绍军溃败，袁绍与其子袁谭渡河退走。",
+      "statement": "《三国志·武帝纪》记袁绍军溃败，袁绍与其子袁谭渡河退走。",
       "kind": "source_record",
       "subjectId": "tk-event-guandu",
       "relatedIds": [
@@ -3820,7 +3820,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·武帝纪》记：曹操撤军，书中并记军中发生大疫。",
+      "statement": "《三国志·武帝纪》记曹操撤军，并记军中发生大疫。",
       "kind": "source_record",
       "subjectId": "tk-event-chibi",
       "relatedIds": [
@@ -3886,7 +3886,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·文帝纪》记：曹丕改延康为黄初；汉帝随后被奉为山阳公。",
+      "statement": "《三国志·文帝纪》记曹丕改延康为黄初；汉帝随后被奉为山阳公。",
       "kind": "source_record",
       "subjectId": "tk-event-wei-accession",
       "relatedIds": [
@@ -3952,7 +3952,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·先主传》记：刘备改元章武、置百官、立宗庙，并以诸葛亮为丞相。",
+      "statement": "《三国志·先主传》记刘备改元章武、置百官、立宗庙，并以诸葛亮为丞相。",
       "kind": "source_record",
       "subjectId": "tk-event-shu-accession",
       "relatedIds": [
@@ -4022,7 +4022,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·先主传》记：刘备军在猇亭败退，刘备经秭归退至鱼复。",
+      "statement": "《三国志·先主传》记刘备军在猇亭败退，刘备经秭归退至鱼复。",
       "kind": "source_record",
       "subjectId": "tk-event-yiling",
       "relatedIds": [
@@ -4092,7 +4092,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·吴主传》记：孙权使用黄武年号并拒守；书中仍记其与魏文帝往来，至后年才断绝。",
+      "statement": "《三国志·吴主传》记孙权使用黄武年号并拒守；仍记其与魏文帝往来，至后年才断绝。",
       "kind": "source_record",
       "subjectId": "tk-event-wu-huangwu",
       "relatedIds": [
@@ -4156,7 +4156,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·吴主传》记：孙权改元黄龙，并立吴王太子孙登为皇太子。",
+      "statement": "《三国志·吴主传》记孙权改元黄龙，并立吴王太子孙登为皇太子。",
       "kind": "source_record",
       "subjectId": "tk-event-wu-accession",
       "relatedIds": [
@@ -4220,7 +4220,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·齐王纪》记：曹爽兄弟及何晏等随后被以谋反指控诛杀并夷三族。",
+      "statement": "《三国志·齐王纪》记曹爽兄弟及何晏等随后被以谋反指控诛杀并夷三族。",
       "kind": "source_record",
       "subjectId": "tk-event-gaopingling",
       "relatedIds": [
@@ -4286,7 +4286,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《三国志·后主传》记：刘禅投降后下令各围守军队归降，邓艾使刘禅仍住故宫。",
+      "statement": "《三国志·后主传》记刘禅投降后下令各围守军队归降，邓艾使刘禅仍住故宫。",
       "kind": "source_record",
       "subjectId": "tk-event-shu-fall",
       "relatedIds": [
@@ -4354,7 +4354,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《晋书·武帝纪》记：司马炎受禅后大赦并改元，书中编为泰始元年。",
+      "statement": "《晋书·武帝纪》记司马炎受禅后大赦并改元，编为泰始元年。",
       "kind": "source_record",
       "subjectId": "tk-event-jin-accession",
       "relatedIds": [
@@ -4422,7 +4422,7 @@
       "createdAt": "2026-11-06T15:17:00Z",
       "updatedAt": "2026-11-06T15:17:00Z",
       "importBatchId": "three-kingdoms-curation-v1",
-      "statement": "《晋书·武帝纪》记：孙皓投降后被送往晋都，晋军接收吴的图籍与州郡。",
+      "statement": "《晋书·武帝纪》记孙皓投降后被送往晋都，晋军接收吴的图籍与州郡。",
       "kind": "source_record",
       "subjectId": "tk-event-wu-fall",
       "relatedIds": [
@@ -8886,6 +8886,248 @@
       "claimIds": [
         "tk-claim-geo-event-shu-fall"
       ]
+    },
+    {
+      "id": "tk-relation-succession-hong-to-bian",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-liu-hong",
+      "toId": "tk-person-liu-bian",
+      "claimIds": [
+        "tk-claim-r-hong-to-bian"
+      ],
+      "validTime": {
+        "originalText": "中平六年四月",
+        "start": {
+          "era": "CE",
+          "year": 189
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-bian-to-xie",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-liu-bian",
+      "toId": "tk-person-liu-xie",
+      "claimIds": [
+        "tk-claim-r-bian-to-xie"
+      ],
+      "validTime": {
+        "originalText": "中平六年九月",
+        "start": {
+          "era": "CE",
+          "year": 189
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-pi-to-rui",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-cao-pi",
+      "toId": "tk-person-cao-rui",
+      "claimIds": [
+        "tk-claim-r-pi-to-rui"
+      ],
+      "validTime": {
+        "originalText": "黄初七年五月",
+        "start": {
+          "era": "CE",
+          "year": 226
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-rui-to-fang",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-cao-rui",
+      "toId": "tk-person-cao-fang",
+      "claimIds": [
+        "tk-claim-r-rui-to-fang"
+      ],
+      "validTime": {
+        "originalText": "景初三年正月",
+        "start": {
+          "era": "CE",
+          "year": 239
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "魏明帝景初改用建丑为岁首，本批按本纪景初三年的常用公元纪年239年保存；不以原文正月另向前推一年，也不补换算月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-fang-to-mao",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-cao-fang",
+      "toId": "tk-person-cao-mao",
+      "claimIds": [
+        "tk-claim-r-fang-to-mao"
+      ],
+      "validTime": {
+        "originalText": "嘉平六年十月",
+        "start": {
+          "era": "CE",
+          "year": 254
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-mao-to-huan",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-cao-mao",
+      "toId": "tk-person-cao-huan",
+      "claimIds": [
+        "tk-claim-r-mao-to-huan"
+      ],
+      "validTime": {
+        "originalText": "甘露五年六月",
+        "start": {
+          "era": "CE",
+          "year": 260
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-huan-to-yan",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-cao-huan",
+      "toId": "tk-person-sima-yan",
+      "claimIds": [
+        "tk-claim-r-huan-to-yan"
+      ],
+      "validTime": {
+        "originalText": "咸熙二年、泰始元年冬十二月",
+        "start": {
+          "era": "CE",
+          "year": 265
+        },
+        "precision": "year",
+        "certainty": "approximate",
+        "conversionBasis": "咸熙二年、晋泰始元年按本纪通行编年记265年。原文冬十二月可能对应下一公历自然年266年；本批未逐月换算，规范年仍为265，并标近似，不声称已核定公历月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-bei-to-shan",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-liu-bei",
+      "toId": "tk-person-liu-shan",
+      "claimIds": [
+        "tk-claim-r-bei-to-shan"
+      ],
+      "validTime": {
+        "originalText": "章武三年四月至五月",
+        "start": {
+          "era": "CE",
+          "year": 223
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-quan-to-liang",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-sun-quan",
+      "toId": "tk-person-sun-liang",
+      "claimIds": [
+        "tk-claim-r-quan-to-liang"
+      ],
+      "validTime": {
+        "originalText": "明年四月，太子即尊号（魏嘉平四年）",
+        "start": {
+          "era": "CE",
+          "year": 252
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-liang-to-xiu",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-sun-liang",
+      "toId": "tk-person-sun-xiu",
+      "claimIds": [
+        "tk-claim-r-liang-to-xiu"
+      ],
+      "validTime": {
+        "originalText": "太平三年、永安元年",
+        "start": {
+          "era": "CE",
+          "year": 258
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
+    },
+    {
+      "id": "tk-relation-succession-xiu-to-hao",
+      "createdAt": "2026-11-06T16:30:00Z",
+      "updatedAt": "2026-11-06T16:30:00Z",
+      "importBatchId": "three-kingdoms-succession-v1",
+      "relationType": "succeeded_by",
+      "fromId": "tk-person-sun-xiu",
+      "toId": "tk-person-sun-hao",
+      "claimIds": [
+        "tk-claim-r-xiu-to-hao"
+      ],
+      "validTime": {
+        "originalText": "永安七年、元兴元年",
+        "start": {
+          "era": "CE",
+          "year": 264
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "按本纪、传的年号年次对应常用公元年，只保留年精度；不从干支、月序另推自然年月日。"
+      }
     }
   ],
   "sources": [
@@ -8901,7 +9143,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/三國志",
-      "coverage": "本批引用的相关本纪、纪传及古注记载。",
+      "coverage": "西晋陈寿所著，记魏、蜀、吴三国史事；南朝宋裴松之作注，注中多引他书。本库只收三国时期（184—280）相关本纪、列传中的记载，正文与裴注分开标明；注引他书的说法标为转引，未另核原书。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "tk-work-sanguozhi",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -8920,7 +9162,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/後漢書",
-      "coverage": "本批引用的相关本纪、纪传及古注记载。",
+      "coverage": "南朝宋范晔所著，记东汉史事。本库只收灵帝、献帝本纪及皇甫嵩列传中关于汉末（184—220）的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "tk-work-houhanshu",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -8939,7 +9181,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/晉書",
-      "coverage": "本批引用的相关本纪、纪传及古注记载。",
+      "coverage": "唐房玄龄等所修，记两晋史事。本库目前只收宣帝纪、武帝纪及杜预、王濬列传中与三国相关的记载（司马懿事迹、魏晋禅代、灭吴）。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "tk-work-jinshu",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -11617,6 +11859,13 @@
         "CHGIS/TGAZ/hvd_82829": "179c18fb65660eceea26a40d4b8aa6bf86d148bc09f74a3338ce9d32cd69fa95"
       },
       "note": "B2三国184—280资料。五个政权及曹操、孙氏势力复用地图身份；原文未载生年不从年龄倒推；帝位、废位、卒年分开。位置只作城市级参照；洛阳来源的改名纪年错误不采用。"
+    },
+    {
+      "id": "three-kingdoms-succession-v1",
+      "importedAt": "2026-11-06T16:30:00Z",
+      "method": "依本包已收录的继位主张建立君主之间的后继关系；不新增主张、证据或版本。",
+      "inputs": {},
+      "note": "曹奂禅位司马炎一条跨魏、晋两个政权，只表示材料记载的帝位授受。"
     }
   ]
 }
