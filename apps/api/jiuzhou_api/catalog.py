@@ -7,7 +7,7 @@ from typing import Annotated, Literal, Self
 
 from pydantic import AfterValidator, Field, model_validator
 
-from jiuzhou_api.domain import Contract, ObjectTypeRegistry
+from jiuzhou_api.domain import Authoring, Contract, ObjectTypeRegistry
 
 
 def nonzero_year(value: int) -> int:
@@ -102,3 +102,38 @@ def _read_chronology(version: FileVersion) -> Chronology:
 
 def load_chronology() -> Chronology:
     return _read_chronology(file_version(data_root() / "chronology.json"))
+
+
+class PeriodNote(Contract):
+    """Written scope of one time-spine era: what the library holds and what it leaves out."""
+
+    era: str = Field(min_length=1)
+    summary: str = ""
+    scope: str = Field(min_length=1)
+    gaps: list[str] = []
+
+
+class PeriodNotes(Contract):
+    note: str = ""
+    authoring: Authoring
+    periods: list[PeriodNote]
+
+    @model_validator(mode="after")
+    def validate_notes(self) -> Self:
+        eras = [item.era for item in self.periods]
+        if len(set(eras)) != len(eras):
+            raise ValueError("Each era has at most one period note")
+        return self
+
+
+@lru_cache(maxsize=1)
+def _read_period_notes(version: FileVersion) -> PeriodNotes:
+    return PeriodNotes.model_validate_json(Path(version[0]).read_text(encoding="utf-8"))
+
+
+def load_period_notes(chronology: Chronology) -> PeriodNotes:
+    notes = _read_period_notes(file_version(data_root() / "periods.json"))
+    unknown = {item.era for item in notes.periods} - {era.name for era in chronology.eras}
+    if unknown:
+        raise ValueError(f"Period notes name unknown eras: {sorted(unknown)}")
+    return notes

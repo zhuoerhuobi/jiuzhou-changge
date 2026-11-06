@@ -9,7 +9,13 @@ from fastapi.responses import JSONResponse
 from pydantic import ValidationError
 
 from jiuzhou_api.atlas import Atlas, load_atlas
-from jiuzhou_api.catalog import Chronology, load_chronology, load_object_types
+from jiuzhou_api.catalog import (
+    Chronology,
+    PeriodNote,
+    load_chronology,
+    load_object_types,
+    load_period_notes,
+)
 from jiuzhou_api.china_divisions import (
     DivisionCollection,
     DivisionFilter,
@@ -17,7 +23,7 @@ from jiuzhou_api.china_divisions import (
     load_division_index,
     load_divisions,
 )
-from jiuzhou_api.domain import Contract, ObjectTypeRegistry, Source
+from jiuzhou_api.domain import Authoring, Contract, ObjectTypeRegistry, Source
 from jiuzhou_api.knowledge_api import router as knowledge_router
 from jiuzhou_api.registry import load_sources
 from jiuzhou_api.store import open_store
@@ -239,6 +245,61 @@ def chronology() -> Chronology:
         raise HTTPException(
             status_code=503, detail="历代年表暂不可用，请检查配置与数据格式。"
         ) from exc
+
+
+class PeriodWork(Contract):
+    source: Source
+    claims: int
+
+
+class PeriodCoverage(Contract):
+    object_types: dict[str, int]
+    claims: int
+    disputed_claims: int
+    works: list[PeriodWork]
+
+
+class Period(Contract):
+    era: str
+    start_year: int
+    end_year: int
+    note: PeriodNote | None
+    coverage: PeriodCoverage | None
+
+
+class PeriodCatalog(Contract):
+    note: str
+    authoring: Authoring
+    knowledge_ready: bool
+    periods: list[Period]
+
+
+@app.get("/api/v1/periods", response_model=PeriodCatalog, tags=["历史时间轴"])
+def periods() -> PeriodCatalog:
+    """Each time-spine era with its written scope and what the knowledge index holds for it."""
+    try:
+        catalog = load_chronology()
+        notes = load_period_notes(catalog)
+    except (OSError, ValidationError, ValueError) as exc:
+        raise HTTPException(
+            status_code=503, detail="时期目录暂不可用，请检查配置与数据格式。"
+        ) from exc
+    written = {item.era: item for item in notes.periods}
+    coverage: list[PeriodCoverage | None] = [None] * len(catalog.eras)
+    ready = False
+    try:
+        with open_store() as store:
+            coverage = [PeriodCoverage.model_validate(item) for item in store.period_coverage(
+                [(era.start_year, era.end_year) for era in catalog.eras])]
+        ready = True
+    except (OSError, sqlite3.Error, ValueError):
+        coverage = [None] * len(catalog.eras)
+    return PeriodCatalog(
+        note=notes.note, authoring=notes.authoring, knowledge_ready=ready,
+        periods=[Period(era=era.name, start_year=era.start_year, end_year=era.end_year,
+                        note=written.get(era.name), coverage=coverage[index])
+                 for index, era in enumerate(catalog.eras)],
+    )
 
 
 @app.get(
