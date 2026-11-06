@@ -155,3 +155,34 @@ function isEntity(value: unknown): value is TerritoryEntityDetail {
 export function useTerritoryEntity(entityId: string | null) {
   return useJson(entityId ? `/api/v1/territories/entities/${encodeURIComponent(entityId)}` : null, isEntity);
 }
+
+/* ---------- 时期目录 ---------- */
+
+export interface PeriodNote { era: string; summary: string; scope: string; gaps: string[] }
+export interface PeriodCoverage {
+  objectTypes: Record<string, number>;
+  claims: number;
+  disputedClaims: number;
+  works: { source: { id: string; title: string; creators: string[] }; claims: number }[];
+}
+export interface Period { era: string; startYear: number; endYear: number; note: PeriodNote | null; coverage: PeriodCoverage | null }
+export interface PeriodCatalog {
+  note: string;
+  authoring: { method: string; aiAssisted: boolean; note: string };
+  knowledgeReady: boolean;
+  periods: Period[];
+}
+
+function isPeriodCatalog(value: unknown): value is PeriodCatalog {
+  return isRecord(value) && typeof value.knowledgeReady === 'boolean' && isRecord(value.authoring) && Array.isArray(value.periods)
+    && value.periods.every(item => isRecord(item) && typeof item.era === 'string' && Number.isInteger(item.startYear) && Number.isInteger(item.endYear));
+}
+
+export function usePeriods(enabled: boolean) {
+  return useJson(enabled ? '/api/v1/periods' : null, isPeriodCatalog);
+}
+
+/** 时期分段共用边界年：边界年归后一段，最后一段含终年。与 /api/v1/periods 的统计口径一致。 */
+export function periodOf(periods: Period[], year: number) {
+  return periods.find((item, index) => item.startYear <= year && (year < item.endYear || (index === periods.length - 1 && year === item.endYear))) || null;
+}

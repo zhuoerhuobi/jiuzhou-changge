@@ -428,6 +428,73 @@ class KnowledgeStore:
         return [{"source": source, "editions": editions[source["id"]]}
                 for source in self.listing("sources") if source["id"] in editions]
 
+    def period_coverage(self, eras: list[tuple[int, int]]) -> list[dict[str, Any]]:
+        """What the library holds for each era, counting only text-sourced records.
+
+        An object belongs to an era when one of its text-sourced claims (by the claim's own
+        time) or relations meets the era; map coverage does not count. An open end is read as
+        the known year, not as lasting forever. Eras share boundary years, so a boundary year
+        belongs to the later era, and the last era is closed.
+        """
+        texts = {row[0] for row in self.connection.execute(
+            "SELECT id FROM records WHERE kind='sources' "
+            "AND json_extract(payload, '$.sourceType')='text'")}
+        cited: dict[str, set[str]] = {}
+        for claim_id, source_id in self.connection.execute(
+            "SELECT e.claim_id, ed.source_id FROM evidence e JOIN editions ed ON ed.id=e.edition_id"
+        ):
+            if source_id in texts:
+                cited.setdefault(claim_id, set()).add(source_id)
+        claims: dict[str, list[dict[str, Any]]] = {}
+        spans: dict[str, list[tuple[int, int]]] = {}
+
+        def note_span(ident: str, first: int | None, last: int | None) -> None:
+            if first is not None or last is not None:
+                first = first if first is not None else last
+                last = last if last is not None else first
+                spans.setdefault(ident, []).append((first, last))  # type: ignore[arg-type]
+
+        for (payload,) in self.connection.execute(
+            "SELECT payload FROM records WHERE kind='claims'"
+        ):
+            claim = json.loads(payload)
+            if claim["id"] not in cited:
+                continue
+            claims.setdefault(claim["subjectId"], []).append(claim)
+            raw = (claim.get("value") or {}).get("time") or claim.get("validTime")
+            note_span(claim["subjectId"],
+                      *(time_bounds(HistoricalTime.model_validate(raw)) if raw else (None, None)))
+        for (payload,) in self.connection.execute(
+            "SELECT payload FROM records WHERE kind='relations'"
+        ):
+            relation = json.loads(payload)
+            if relation.get("validTime") and any(item in cited for item in relation["claimIds"]):
+                bounds = time_bounds(HistoricalTime.model_validate(relation["validTime"]))
+                note_span(relation["fromId"], *bounds)
+                note_span(relation["toId"], *bounds)
+        types = dict(self.connection.execute("SELECT id, type FROM objects").fetchall())
+        result = []
+        for index, (start, end) in enumerate(eras):
+            closed = index == len(eras) - 1
+            members = [ident for ident, items in spans.items() if ident in claims and any(
+                first <= end - (0 if closed else 1) and last >= start for first, last in items)]
+            counts: dict[str, int] = {}
+            works: dict[str, int] = {}
+            total = disputed = 0
+            for ident in members:
+                counts[types[ident]] = counts.get(types[ident], 0) + 1
+                for claim in claims[ident]:
+                    total += 1
+                    disputed += claim["certainty"] == "disputed"
+                    for source_id in cited[claim["id"]]:
+                        works[source_id] = works.get(source_id, 0) + 1
+            result.append({
+                "objectTypes": counts, "claims": total, "disputedClaims": disputed,
+                "works": [{"source": self.get("sources", key), "claims": count}
+                          for key, count in sorted(works.items(), key=lambda item: -item[1])],
+            })
+        return result
+
     def edition_claims(self, edition_id: str, limit: int, offset: int) -> dict[str, Any]:
         """Claims supported, refuted or qualified by one edition, with that edition's evidence."""
         rows = self.connection.execute(
