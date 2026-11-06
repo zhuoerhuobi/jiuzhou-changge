@@ -601,3 +601,4 @@ svg { flex-shrink: 0; }
   .period-head { grid-template-columns: auto minmax(0, 1fr); }
   .period-counts { grid-column: 1 / -1; justify-self: start; text-align: left; }
 }
+.people-era { margin: 0 0 6px; font: 700 var(--text-xs) var(--font-hei); color: var(--ochre); letter-spacing: 0.12em; }
