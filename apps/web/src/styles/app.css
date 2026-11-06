@@ -576,3 +576,28 @@ svg { flex-shrink: 0; }
   .lenses { order: 4; width: 100%; margin-left: 0; gap: 14px; overflow-x: auto; scrollbar-width: none; padding-bottom: 6px; }
   .lens { flex-shrink: 0; white-space: nowrap; letter-spacing: 0.08em; }
 }
+
+/* 目录透镜：每个时期一行，展开后是概要、收录范围、所据材料与已知缺口 */
+.periods { list-style: none; margin: 0; padding: 0; }
+.periods > li { border-bottom: 1px dashed var(--rule); }
+.period-head { display: grid; grid-template-columns: auto auto minmax(0, 1fr); align-items: baseline; gap: 4px 10px; width: 100%; padding: 8px 2px; border: 0; background: none; text-align: left; }
+.period-head:hover, .period-head[aria-expanded="true"] { background: var(--sheet-deep); }
+.period-head b { font: 700 var(--text-md) var(--font-song); letter-spacing: 0.08em; }
+.period-head small { font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.period-counts { justify-self: end; font: 400 var(--text-xs) var(--font-hei); color: var(--ink-2); text-align: right; }
+.period-counts.is-empty, .periods > li.is-empty .period-head b { color: var(--ink-3); }
+.periods > li.is-current .period-head b::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 6px; background: var(--zhu); transform: translateY(-2px) rotate(45deg); }
+.period-body { padding: 4px 2px 14px; }
+.period-summary { margin: 4px 0 8px; font: 400 var(--text-md)/1.9 var(--font-song); }
+.period-body .folio-note { font-size: var(--text-xs); }
+.period-body h4 { margin: 12px 0 4px; font: 700 var(--text-sm) var(--font-song); letter-spacing: 0.08em; }
+.period-works ul, .period-gaps ul { margin: 0; padding: 0; list-style: none; }
+.period-works li { display: flex; justify-content: space-between; padding: 3px 0; font: 400 var(--text-sm) var(--font-song); border-bottom: 1px dashed var(--rule); }
+.period-works small { font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.period-gaps li { position: relative; padding: 2px 0 2px 14px; font: 400 var(--text-sm)/1.8 var(--font-song); color: var(--ink-2); }
+.period-gaps li::before { content: ""; position: absolute; left: 2px; top: 0.85em; width: 4px; height: 4px; background: var(--ochre-soft); transform: rotate(45deg); }
+.period-body .text-button { margin-top: 10px; }
+@media (max-width: 720px) {
+  .period-head { grid-template-columns: auto minmax(0, 1fr); }
+  .period-counts { grid-column: 1 / -1; justify-self: start; text-align: left; }
+}
