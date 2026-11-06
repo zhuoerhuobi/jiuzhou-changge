@@ -1097,6 +1097,134 @@
         "明史/卷308@oldid=11119350": "9ae87ae35541f3181ab78b65df57480425f8b14216e0cd302ee79d7c26877323"
       },
       "note": "M2 文明专题（黄册与里甲、军户与卫所）与人物关系补充。复用元末明初样板的来源与版本。"
+    },
+    {
+      "id": "early-ming-topics-v1",
+      "importedAt": "2026-11-06T13:00:00Z",
+      "method": "AI（Claude）依本库已收录的主张编写专题导语与分节文字；每节列出所据主张，不新增史实，不引原文。",
+      "inputs": {},
+      "note": "M2 文明专题的整理文字，与材料记载分开保存。"
+    }
+  ],
+  "topics": [
+    {
+      "id": "ems-topic-registers",
+      "createdAt": "2026-11-06T13:00:00Z",
+      "updatedAt": "2026-11-06T13:00:00Z",
+      "importBatchId": "early-ming-topics-v1",
+      "title": "户籍与赋役：黄册与里甲",
+      "researchQuestion": "明初国家怎样登记户口、编排赋役？官方户口数字能说明什么，不能说明什么？",
+      "summary": "洪武十四年起，明朝以里甲编户、以黄册登记丁粮，作为征发赋役的依据。",
+      "scope": "材料以《明史·食货志一》为主，是清修史书对明代制度的概括。所记是制度规定和官方登记，不等于各地的实际执行，也不等于实际人口。",
+      "year": 1381,
+      "objectIds": [
+        "ym-institution-yellow-registers",
+        "cliopatria-c5139bd2ce946639",
+        "ym-person-zhu-yuanzhang"
+      ],
+      "sections": [
+        {
+          "title": "户帖与户籍",
+          "text": "《明史》把户口登记放在黄册之前叙述：户籍上交户部，户帖发给民户，上面写明姓名、年岁和居地。原文没有写出设立的年份。",
+          "claimIds": [
+            "ems-claim-hutie"
+          ]
+        },
+        {
+          "title": "一百一十户为一里",
+          "text": "洪武十四年（1381）诏编赋役黄册。按《明史》的概括，一百一十户编为一里，丁粮多的十户轮做里长，其余一百户分为十甲；每年由一名里长、一名甲首应役，十年轮遍一周，称为排年。城中称坊，近城称厢，乡村称里；不能应役的鳏寡孤独附在十甲之后，称为畸零。",
+          "claimIds": [
+            "ym-claim-institution-yellow-registers",
+            "ems-claim-painian",
+            "ems-claim-jiling"
+          ]
+        },
+        {
+          "title": "册籍的保存",
+          "text": "黄册每十年重造一次，按丁粮增减调整户等。一册造四本，上交户部的一本用黄纸作封面，黄册由此得名，收藏在后湖东西二库。《明史》也记载，后来黄册徒具形式，地方官府征税编徭另造白册。",
+          "claimIds": [
+            "ems-claim-four-copies",
+            "ems-claim-white-registers"
+          ]
+        },
+        {
+          "title": "户分三等",
+          "text": "户籍分民、军、匠三等，各按其业登记，不许几姓合为一户附籍。每里另设老人，由年高望重者担任，劝导乡民、调解争讼。",
+          "claimIds": [
+            "ems-claim-household-classes",
+            "ems-claim-village-elders"
+          ]
+        },
+        {
+          "title": "洪武二十六年的户口数",
+          "text": "《明史》记洪武二十六年（1393）天下户 10,652,870、口 60,545,812。这是官方登记的数字，《明史》自己说户口之数“增减不一”，这只是“可考者”。登记数不等于实际人口；本库还没有收录可以对照的其他材料。",
+          "claimIds": [
+            "ems-claim-households-1393",
+            "ems-claim-population-1393"
+          ]
+        }
+      ],
+      "authoring": {
+        "method": "依本库已收录的主张编写导语与分节文字，每节列出所据主张；只概括和串联，不新增史实，不引用原文。",
+        "aiAssisted": true,
+        "note": "由 Claude 整理。"
+      }
+    },
+    {
+      "id": "ems-topic-garrisons",
+      "createdAt": "2026-11-06T13:00:00Z",
+      "updatedAt": "2026-11-06T13:00:00Z",
+      "importBatchId": "early-ming-topics-v1",
+      "title": "军户与卫所",
+      "researchQuestion": "明初的军队怎样组织、怎样供养？军户的身份与一般民户有什么不同？",
+      "summary": "明初以卫所编军，军士出自世代承袭的军户，并在驻地屯田自养。",
+      "scope": "材料以《明史》兵志二、食货志一为主。卫所数、编制人数和屯田比例都是制度规定，不等于实有兵额，也不代表各地的实际执行。",
+      "year": 1393,
+      "objectIds": [
+        "ym-institution-wei-suo",
+        "cliopatria-c5139bd2ce946639",
+        "ym-person-zhu-yuanzhang"
+      ],
+      "sections": [
+        {
+          "title": "卫与所",
+          "text": "《明史》记明初设卫所、编军分戍。按其概括，大致五千六百人为一卫，一千一百二十人为一千户所，一百一十二人为一百户所，百户所下设总旗二、小旗十。",
+          "claimIds": [
+            "ym-claim-institution-wei-suo",
+            "ems-claim-weisuo-size"
+          ]
+        },
+        {
+          "title": "兵从哪里来",
+          "text": "卫所的兵员有从征、归附、谪发三种来路，军士都入世袭的军籍。户籍中的军户与民户、匠户并列，各按其业登记。",
+          "claimIds": [
+            "ems-claim-weisuo-recruit",
+            "ems-claim-household-classes"
+          ]
+        },
+        {
+          "title": "洪武二十六年的设置",
+          "text": "洪武二十六年（1393）定天下都司卫所：都司 17、留守司 1、内外卫 329、守御千户所 65。这是当年规定的设置数，《明史》说成祖以后多有增改。",
+          "claimIds": [
+            "ems-claim-count-dusi-1393",
+            "ems-claim-count-liushousi-1393",
+            "ems-claim-count-wei-1393",
+            "ems-claim-count-suo-1393"
+          ]
+        },
+        {
+          "title": "屯田养兵",
+          "text": "军屯由卫所管领：边地军士三分守城、七分屯种，内地二分守城、八分屯种；每名军士受田五十亩为一分。这是规定的比例，原文没有写出年份。",
+          "claimIds": [
+            "ems-claim-military-farms"
+          ]
+        }
+      ],
+      "authoring": {
+        "method": "依本库已收录的主张编写导语与分节文字，每节列出所据主张；只概括和串联，不新增史实，不引用原文。",
+        "aiAssisted": true,
+        "note": "由 Claude 整理。"
+      }
     }
   ]
 }

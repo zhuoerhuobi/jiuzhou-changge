@@ -337,16 +337,48 @@ class Evidence(Record):
 # Curated compositions ----------------------------------------------------------------------
 
 
+class Authoring(Contract):
+    """How a composition was written; AI-assisted text is labelled, never passed off as a source."""
+
+    method: str = Field(min_length=1)
+    ai_assisted: bool
+    note: str = ""
+
+
+class TopicSection(Contract):
+    """Curated prose that summarises the cited claims; it is not source text."""
+
+    title: str = Field(min_length=1)
+    text: str = Field(min_length=1)
+    claim_ids: list[Identifier] = Field(min_length=1)
+
+
+def check_page_year(year: int | None) -> None:
+    if year == 0:
+        raise ValueError("Historical year notation has no year zero")
+
+
 class Topic(Record):
     title: str = Field(min_length=1)
     research_question: str = Field(min_length=1)
+    summary: str = ""
+    scope: str = Field(default="", description="地域、年代与统计口径的总说明")
+    year: int | None = Field(default=None, description="打开专题时的页面纪年，无公元0年")
     object_ids: list[Identifier] = Field(default_factory=list)
+    sections: list[TopicSection] = Field(default_factory=list)
+    authoring: Authoring
+
+    @model_validator(mode="after")
+    def validate_year(self) -> Self:
+        check_page_year(self.year)
+        return self
 
 
 class TourStep(Contract):
     """A step sets the shared coordinate (year, focus) and cites the claims it relies on."""
 
     title: str = Field(min_length=1)
+    text: str = Field(min_length=1, description="整理文字，只串联所引主张，不新增史实")
     year: int | None = Field(default=None, description="页面纪年：公元前为负数，无公元0年")
     focus_id: Identifier | None = None
     object_ids: list[Identifier] = Field(default_factory=list)
@@ -354,13 +386,14 @@ class TourStep(Contract):
 
     @model_validator(mode="after")
     def validate_year(self) -> Self:
-        if self.year == 0:
-            raise ValueError("Historical year notation has no year zero")
+        check_page_year(self.year)
         return self
 
 
 class Tour(Record):
     title: str = Field(min_length=1)
+    summary: str = ""
     topic_id: Identifier | None = None
-    steps: list[TourStep] = Field(default_factory=list)
+    steps: list[TourStep] = Field(min_length=1)
     review_status: ReviewStatus = "draft"
+    authoring: Authoring
