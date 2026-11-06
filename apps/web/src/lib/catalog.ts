@@ -105,7 +105,7 @@ export function layoutBands(entries: ChronologyEntry[]) {
   return { segments, trackCount: Math.max(1, ends.length) };
 }
 
-/** 时代等宽比例：每个时代按权重分得宽度，时代内部线性。 */
+/** 王朝导航比例：每段按权重分得宽度，段内按年份线性，不表示王朝独占天下。 */
 export function eraScale(chronology: Chronology, x0: number, width: number) {
   const eras = chronology.eras;
   const total = eras.reduce((sum, era) => sum + era.weight, 0);
