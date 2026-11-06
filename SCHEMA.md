@@ -89,7 +89,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并�
 
 实体 ID 为稳定且非空的字符串，名称不充当身份。修改标题不改变 ID；同名对象必须分配不同 ID。导入执行跨对象引用校验；数值主张必须有单位，属性及对象值需符合登记表。缺少来源细项可继续补充，不新增逐条人工审批或许可阻断。
 
-`participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。`followed`（归附）连接两个人物，只表示材料记载的投奔、追随或受聘，不推定此后始终从属。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
+`participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。`succeeded_by`（后继为）也可连接两个人物，表示材料记载的君主继位，证据主张须记载继位本身。`followed`（归附）连接两个人物，只表示材料记载的投奔、追随或受聘，不推定此后始终从属。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
 
 Topic 字段：title、researchQuestion、summary、scope（地域、年代与统计口径的总说明）、year（打开专题时的页面纪年，可空）、objectIds、sections、authoring。每节 `{title, text, claimIds}`，claimIds 至少一条；text 是整理文字，不是史料原文。Tour 字段：title、summary、topicId（可空）、steps（至少一步）、reviewStatus、authoring；每步 `{title, text, year, focusId, objectIds, claimIds}`，text 只串联所引主张，不新增史实，year 不为 0。`authoring` 为 `{method, aiAssisted, note}`，界面据 aiAssisted 标“AI 整理”。导入时校验专题、导览引用的对象、主张、专题与批次都已收录。
 
@@ -141,7 +141,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/sources | 从 data/sources.json 读取的来源登记列表 |
 | GET /api/v1/knowledge/status | 当前索引版本、实际数量、导入批次 ID 与区划几何是否已导入；未导入返回 503 |
 | GET /api/v1/import-batches/{id} | 导入时间、方法和逐输入文件 SHA-256 |
-| GET /api/v1/objects?q=长安&type=place&year=750 | 跨年份名称与外部编号检索；type、year、bbox、sourceId 可选，limit 1—100、offset 从 0 起；返回 items/total/limit/offset |
+| GET /api/v1/objects?q=长安&type=place&year=750 | 跨年份名称与外部编号检索；type、year（或成对的 start、end 区间）、bbox、sourceId 可选，limit 1—100、offset 从 0 起；返回 items/total/limit/offset |
 | GET /api/v1/footprints?year=1363&types=event,place&bbox=115,28,118,31 | 有明确时间的点位足迹 GeoJSON；types、bbox 可选；未指定 types 时包括全部类型 |
 | GET /api/v1/timeline?start=1351&end=1398&types=event | 对象 validTime 与闭区间相交的时间条目；types 可选；limit 1—100（默认30）、offset 从0起，返回 items/total/limit/offset |
 | GET /api/v1/objects/resolve?layer=atlas&recordId=hvd_112264 | 将现有地图记录解析为稳定对象；layer 为 territories/china-divisions/atlas |
@@ -164,7 +164,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/tours/{id} | 导览及其各步引用的对象、主张、证据、版本与来源 |
 | GET /docs | FastAPI 交互式接口文档 |
 
-对象 `year` 筛选表示该年有已收录时间记录，不宣称完整存续；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
+对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
 
 点位 Feature 的 `id` 为 `<objectId>:point:<足迹序号>`；geometry 仅有 Point。properties 含 objectId、type、name（当年分期名称，未匹配则用对象名）、precision（exact/approximate/schematic）、nature、startYear/endYear、validTime、claimIds、sourceId。仅按足迹自己的 validTime 筛选，未知时间不返回，不沿用对象寿命或邻年位置；开放边界为 null，单年起讫相同。同对象可有多条足迹，序号随资料版本可变，焦点应保存 objectId。
 

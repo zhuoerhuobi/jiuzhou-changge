@@ -210,6 +210,8 @@ def objects(
     q: Annotated[str, Query(max_length=100)] = "",
     object_type: Annotated[str | None, Query(alias="type")] = None,
     year: Annotated[Year | None, Query(description="按有记录的历史年份筛选；公元前为负数")] = None,
+    start: Annotated[Year | None, Query(description="与 end 同用：区间内有时间记录")] = None,
+    end: Year | None = None,
     bbox: Annotated[tuple[float, float, float, float] | None, Depends(bounds)] = None,
     source_id: Annotated[str | None, Query(alias="sourceId")] = None,
     limit: Limit = 30,
@@ -217,8 +219,14 @@ def objects(
 ) -> dict[str, Any]:
     if object_type and object_type not in {item.id for item in load_object_types().types}:
         raise HTTPException(status_code=422, detail="对象类型未登记。")
-    return store.object_page(query=q.strip(), object_type=object_type, year=year, bbox=bbox,
-                             source_id=source_id, limit=limit, offset=offset)
+    if (start is None) != (end is None) or (start is not None and end is not None and start > end):
+        raise HTTPException(status_code=422,
+                            detail="start 与 end 须同时给出，且 start 不得晚于 end。")
+    if year is not None and start is not None:
+        raise HTTPException(status_code=422, detail="year 与 start/end 不可同用。")
+    span = (start, end) if start is not None and end is not None else None
+    return store.object_page(query=q.strip(), object_type=object_type, year=year, span=span,
+                             bbox=bbox, source_id=source_id, limit=limit, offset=offset)
 
 
 @router.get("/objects/resolve", response_model=HistoricalObject)

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { ObjectTypeRegistry } from '../lib/catalog';
 import {
-  evidenceRelationLabel, relationGroups, useCitations, useClaims, useEditionClaims, useObjectsOfType, useProvenance, useRelations,
+  evidenceRelationLabel, relationGroups, useCitations, useClaims, useEditionClaims, useObjectsOfType, useObjectSummary, useProvenance, useRelations,
   useTimeline, useTimelineOf, type ClaimEntry, type Edition, type TimelineEntry,
 } from '../lib/knowledge';
 import { compactYear, ganzhi, spanLabel } from '../lib/time';
@@ -116,10 +116,16 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
 }
 
 /** 关系：以一位人物为中心，列出与其他人物带时间、带出处的关系。不画网络图。 */
-export function PeopleLens({ centerId, year, registry, onOpen, onClose }: {
-  centerId: string; year: number; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void; onClose: () => void;
+export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, onClose }: {
+  centerId: string; year: number; range: YearRange | null; eraName: string; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void; onClose: () => void;
 }) {
-  const { data: people, error } = useObjectsOfType('person');
+  /* 索引只列当前时期有记录的人物；焦点人物不在其中时另行读取，排在最前 */
+  const { data: listed, error } = useObjectsOfType('person', range);
+  const { data: focused } = useObjectSummary(centerId);
+  const people = listed && {
+    ...listed,
+    items: focused?.type === 'person' && !listed.items.some(item => item.id === focused.id) ? [focused, ...listed.items] : listed.items,
+  };
   const person = people?.items.find(item => item.id === centerId);
   const { data: related } = useRelations(person ? person.id : '');
   const [onlyCurrent, setOnlyCurrent] = useState(false);
@@ -139,10 +145,12 @@ export function PeopleLens({ centerId, year, registry, onOpen, onClose }: {
     {error && <p className="lens-muted">知识库暂不可用，关系无法列出。地图仍可使用。</p>}
     <div className="people">
       <nav className="people-index" aria-label="人物">
+        {eraName && <p className="people-era">{eraName}</p>}
+        {people && !listed?.items.length && <p className="lens-muted">这个时期本库还没有收录人物。</p>}
         {(people?.items || []).map(item => <button key={item.id} type="button" aria-current={item.id === person?.id ? 'true' : undefined} onClick={() => onOpen(item.id)}>{item.name}</button>)}
       </nav>
       <div className="people-main">
-        {!person && people && <p className="lens-muted">从人物索引里选一位，这里列出这位人物与其他人物的关系。</p>}
+        {!person && people && people.items.length > 0 && <p className="lens-muted">从人物索引里选一位，这里列出这位人物与其他人物的关系。</p>}
         {person && <>
           <div className="people-head">
             <h3><Seal registry={registry} type="person" size="sm" />{person.name}</h3>

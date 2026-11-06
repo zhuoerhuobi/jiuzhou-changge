@@ -327,7 +327,9 @@ export function App() {
   };
 
   /* 此刻签：年表中本年存续的政权，核对当年有无疆域记录 */
-  const regimes: RegimeChip[] = useMemo(() => activeEntries(chronology, state.year).filter(entry => entry.kind === 'regime').map(entry => {
+  /* 同一政权对象在年表里分两段（如汉王时期与西汉）且本年衔接时，只列较晚的一段 */
+  const regimes: RegimeChip[] = useMemo(() => activeEntries(chronology, state.year).filter(entry => entry.kind === 'regime').filter((entry, _index, active) => !entry.objectId
+    || !active.some(other => other !== entry && other.objectId === entry.objectId && other.startYear > entry.startYear)).map(entry => {
     const territory = entry.objectId ? coloredTerritories.find(item => territoryObjectId(item) === entry.objectId && item.properties.kind === 'polity') : undefined;
     return { id: entry.id, name: entry.name, objectId: entry.objectId, territory, pigment: territory ? pigmentOf(territory) : undefined, selected: Boolean(entry.objectId && entry.objectId === focusId) };
   }), [chronology, state.year, coloredTerritories, pigmentOf, focusId]);
@@ -416,7 +418,7 @@ export function App() {
 
     {state.lens === 'chronicle' && <ChronicleLens range={lens || eraRange} year={state.year} registry={registry} focusId={focusId}
       onOpen={openFromLens} onClose={() => setLensView('map')} />}
-    {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} registry={registry}
+    {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} range={eraRange} eraName={era?.name || ''} registry={registry}
       onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}
     {state.lens === 'culture' && <CultureLens registry={registry} year={state.year} onOpen={id => openFromLens(id)}
       onYear={year => setYear(year)} onClose={() => setLensView('map')} />}
