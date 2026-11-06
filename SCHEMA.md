@@ -16,6 +16,8 @@
 
 9 条 CHGIS 原始响应连同原始 SHA-256 保存在 `data/knowledge/raw/chgis-yuan-ming.json`，参与导入指纹，但不作为资料包导入。年表中明夏 1362、张士诚 1353 的起年依《明史》本传并标近似；北元对象的终年未知，年表的 1388 只是导航分期。胡惟庸、蓝玉两案的谋反是官修史书的指控，不写成已证实的事实。
 
+`data/knowledge/early-ming-society.json` 是 M2 的专题资料，不新增对象，只给已有对象补主张与关系：黄册与里甲 9 条、卫所制 7 条（均出《明史》卷七十七食货志一、卷九十兵志二），人物之间的归附与亲属关系 10 条（出卷一百二十二至一百三十二及卷三百八本传）。洪武二十六年的户口数记为明朝政权的 `registeredHouseholds`（户）与 `registeredPopulation`（口），都司卫所数记为卫所制的 `unitCount`，单位写设置名称；口径（官方登记数、制度规定数，不等于实际人口或实有兵额）写在限定说明里。原文未系年的不补年代。来源与版本复用元末明初样板的登记。
+
 样板整理对象用 `ym-` 前缀保持稳定身份；其中地点与CHGIS治所的跨来源对应通过单独的 interpretation 主张明确记录，原编号保存在 externalIds 和证据定位中，不改变或自动合并已有地图对象。
 
 对象沿用 `cliopatria-*` 或 `chgis-v4-*` 身份，TGAZ 地名对象使用 `chgis-tgaz-<原始id>`。不同来源不按名称、坐标或 Wikidata 自动合并。`MapRecord.id` 为 `<layer>:<recordId>`，保存稳定对象 ID、数据集版本、原编号、覆盖年代、截面年、范围框与原属性；几何仍在原图层。由府界合并生成的 1820 省级范围没有独立原始编号，originalId 为空，保留派生方法与处理编号。TGAZ 只按原文 `historical_context.part of` 的父 ID 导入两端均已收录且年代可读的 `recorded_under` 关系，原始父名称和日期保留；不按 `parentName` 猜测父对象，也不把治所点当作辖域。
@@ -87,7 +89,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，并引用主张
 
 实体 ID 为稳定且非空的字符串，名称不充当身份。修改标题不改变 ID；同名对象必须分配不同 ID。导入执行跨对象引用校验；数值主张必须有单位，属性及对象值需符合登记表。缺少来源细项可继续补充，不新增逐条人工审批或许可阻断。
 
-`participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
+`participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。`followed`（归附）连接两个人物，只表示材料记载的投奔、追随或受聘，不推定此后始终从属。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
 
 关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称。
 

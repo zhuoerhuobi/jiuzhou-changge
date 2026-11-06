@@ -196,7 +196,7 @@ export function claimSource(claim: Claim, lookup: ClaimLookup) {
 
 function valueText(value: ClaimValue, names: Map<string, string>) {
   if (value.text) return value.text;
-  if (value.number != null) return `${value.number} ${value.unit || ''}`.trim();
+  if (value.number != null) return `${value.number.toLocaleString('zh-CN')} ${value.unit || ''}`.trim();
   if (value.time) {
     const bounds = timeBounds(value.time);
     const western = bounds ? timeLabel(value.time) : '';
