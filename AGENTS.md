@@ -10,11 +10,15 @@
 
 ## 分工
 
-- 项目 owner 兼前端与设计（Claude）：方案、界面与交互、设计规范；负责 `apps/web/**`、`DESIGN.md`、`docs/plans/**`，并修复审查与验收中发现的前端问题。
-- 数据与后端（GPT）：资料采集与核验、导入、接口、数据契约；负责 `data/**`、`apps/api/**`、`scripts/**`、`SCHEMA.md`、`DATA_POLICY.md`。
-- 文案（Claude）：界面文字、README/PROJECT/DESIGN 与方案的叙述、资料中面向读者的陈述与说明（Claim.statement、qualifiers，Evidence.interpretation，年表 note 等）、PR 描述与阶段总结。GPT 负责其中的事实、年代与出处是否准确，起草时写清事实即可，不写免责套话；文字由 Claude 定稿。
-- 审查与验收（GPT）：所有 PR（含前端）的代码审查，以及各阶段按方案进行的界面走查验收；问题以 issue 或修复建议交给对应负责人。
-- 接口以已合并到 main 的 SCHEMA.md 为准；各自开小 PR，CI 通过后自行合并，审查在合并后进行，发现问题另开修复 PR；交接写在 PR 描述里。
+- 项目由 Claude 负责：方案、资料采集与核验、数据与后端、前端与设计、文案、验收与里程碑状态，覆盖整个仓库。
+- GPT 只做代码审查：在 PR 合并后审查，问题以 issue 或修复建议交给 Claude，不直接改代码。
+- 小步开 PR，CI 通过后合并；接口变更与实现在同一 PR 内写进 SCHEMA.md。
+
+## 资料获取
+
+- 会话使用 `jiuzhou-changge` 云环境，已放行维基文库、汉籍全文资料库、识典古籍、Internet Archive、CHGIS、Harvard Dataverse、CBDB、Wikidata、维基百科与 Natural Earth。
+- Kanseki Repository 的文本用 git 从 GitHub 拉取；ctext 网站拒绝自动访问，不作为依赖。
+- 需要新的站点时，先确认是网络策略拦截还是网站自身拒绝，再申请放行；不改用来源不明的转载。
 
 ## 实施规则
 
