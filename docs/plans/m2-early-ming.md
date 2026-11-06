@@ -2,7 +2,7 @@
 
 > 状态：**进行中**（2026-11-06 起）。本文件是方案，下列能力在对应 PR 合并前都不算已实现。
 >
-> 进度：P0 见 PR #17；D1 资料见 `data/knowledge/early-ming-society.json`。户帖设立年、黄册十年更造等原文未系年的条目不补年代；《明太祖实录》等其他材料的户口数尚未核对，暂不收。
+> 进度：P0 见 PR #17；D1 资料见 `data/knowledge/early-ming-society.json`（PR #18）；D2 专题与导览的模型、导入与接口，两个专题的整理文字一并入库。户帖设立年、黄册十年更造等原文未系年的条目不补年代；《明太祖实录》等其他材料的户口数尚未核对，暂不收。
 > 制定：2026-11-06 · Claude
 
 ## 1 目标
@@ -72,7 +72,7 @@ M1 用元末明初样板走通了"地图 → 事件 → 人物 → 出处 → �
 
 - `KnowledgeBundle` 增加 `topics`、`tours` 数组；导入时校验引用的对象与主张都存在，导览步骤的年份不为 0。
 - `Topic` 补充分节：`sections: [{title, text, claimIds}]`，每节至少引用一条主张；`text` 是整理文字，不是史料原文。
-- `Topic`、`Tour` 增加整理方式：`authoring: {method, assistedBy}`，记录是否由 AI 整理及方法，界面据此标"AI 整理"。
+- `Topic`、`Tour` 增加整理方式：`authoring: {method, aiAssisted, note}`，记录是否由 AI 整理及方法，界面据此标"AI 整理"。
 - 接口（只读，未导入时 503）：`GET /api/v1/topics`、`/topics/{id}`、`/tours`、`/tours/{id}`。展开后返回所引用的对象摘要与主张，避免前端逐条请求。
 
 ### D3 透镜所需查询

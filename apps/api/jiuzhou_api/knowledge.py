@@ -18,6 +18,8 @@ from jiuzhou_api.domain import (
     ObjectTypeRegistry,
     Relation,
     Source,
+    Topic,
+    Tour,
 )
 
 
@@ -96,6 +98,8 @@ class KnowledgeBundle(Contract):
     editions: list[Edition] = Field(default_factory=list)
     evidence: list[Evidence] = Field(default_factory=list)
     map_records: list[MapRecord] = Field(default_factory=list)
+    topics: list[Topic] = Field(default_factory=list)
+    tours: list[Tour] = Field(default_factory=list)
     batches: list[ImportBatch] = Field(default_factory=list)
 
     def validate_graph(self, registry: ObjectTypeRegistry) -> None:
@@ -113,6 +117,8 @@ class KnowledgeBundle(Contract):
         maps = index(self.map_records, "map record")
         batches = index(self.batches, "batch")
         index(self.relations, "relation")
+        topics = index(self.topics, "topic")
+        index(self.tours, "tour")
         types = {item.id: item for item in registry.types}
         relation_types = {item.id: item for item in registry.relation_types}
 
@@ -121,7 +127,7 @@ class KnowledgeBundle(Contract):
                 raise ValueError(f"{context}: unknown reference {ident}")
             return collection[ident]
 
-        for collection in (objects, claims, sources, editions, evidence):
+        for collection in (objects, claims, sources, editions, evidence, topics):
             for item in collection.values():
                 if item.import_batch_id:
                     require(item.import_batch_id, batches, item.id)
@@ -209,3 +215,19 @@ class KnowledgeBundle(Contract):
                 if (relation.participation and relation.participation.side_id
                         and relation.participation.side_id not in mentioned):
                     raise ValueError(f"{relation.id}: claim does not reference participation side")
+        for topic in self.topics:
+            for ident in topic.object_ids:
+                require(ident, objects, topic.id)
+            for section in topic.sections:
+                for ident in section.claim_ids:
+                    require(ident, claims, topic.id)
+        for tour in self.tours:
+            if tour.import_batch_id:
+                require(tour.import_batch_id, batches, tour.id)
+            if tour.topic_id:
+                require(tour.topic_id, topics, tour.id)
+            for step in tour.steps:
+                for ident in [*([step.focus_id] if step.focus_id else []), *step.object_ids]:
+                    require(ident, objects, tour.id)
+                for ident in step.claim_ids:
+                    require(ident, claims, tour.id)
