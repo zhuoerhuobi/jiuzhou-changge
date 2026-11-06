@@ -12,7 +12,9 @@
       "properties": [
         { "id": "capital", "label": "都城", "valueType": "object", "objectTypes": ["place"] },
         { "id": "ruler", "label": "君主", "valueType": "object", "objectTypes": ["person"] },
-        { "id": "eraName", "label": "年号", "valueType": "text" }
+        { "id": "eraName", "label": "年号", "valueType": "text" },
+        { "id": "registeredHouseholds", "label": "在籍户数", "valueType": "number", "description": "官方登记的户数，须注明地区、年份与统计口径；不等于实际户数" },
+        { "id": "registeredPopulation", "label": "在籍口数", "valueType": "number", "description": "官方登记的口数，须注明地区、年份与统计口径；不等于实际人口" }
       ]
     },
     {
@@ -83,7 +85,9 @@
       "description": "郡县制、科举、均田制等长期存续的制度与政策安排。",
       "temporal": "span",
       "spatial": ["region"],
-      "properties": []
+      "properties": [
+        { "id": "unitCount", "label": "设置数", "valueType": "number", "description": "制度规定的机构或单位数，单位写设置的名称（如卫、所）；不等于实有规模" }
+      ]
     },
     {
       "id": "culture",
@@ -125,6 +129,7 @@
     { "id": "served", "label": "任职于", "inverseLabel": "任用", "fromTypes": ["person"], "toTypes": ["polity", "division", "institution"] },
     { "id": "kin", "label": "亲属", "inverseLabel": "亲属", "fromTypes": ["person"], "toTypes": ["person"], "symmetric": true },
     { "id": "taught", "label": "师从", "inverseLabel": "弟子", "fromTypes": ["person"], "toTypes": ["person"] },
+    { "id": "followed", "label": "归附", "inverseLabel": "归附者", "fromTypes": ["person"], "toTypes": ["person"], "description": "材料记载某人投奔、追随或受聘于另一人；只表示记载中的归属，不推定此后始终从属。" },
     { "id": "member_of", "label": "属于", "inverseLabel": "成员", "fromTypes": ["person"], "toTypes": ["group", "culture"] },
     { "id": "hostile", "label": "敌对", "inverseLabel": "敌对", "fromTypes": ["person", "polity", "group"], "toTypes": ["person", "polity", "group"], "symmetric": true },
     { "id": "participated", "label": "参与", "inverseLabel": "参与者", "fromTypes": ["person", "group", "polity"], "toTypes": ["event"] },

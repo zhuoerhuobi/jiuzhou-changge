@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": 1,
+  "objects": [],
+  "claims": [
+    {
+      "id": "ems-claim-hutie",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-yellow-registers",
+      "statement": "《明史》记明太祖登记天下户口，设户帖与户籍，写明姓名、年岁、居地；户籍上交户部，户帖发给民户。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文叙于洪武十四年黄册条之前，未系年。",
+      "evidenceIds": [
+        "ems-evidence-hutie"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-painian",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-yellow-registers",
+      "statement": "《明史》记里甲每年由里长一人、甲首一人应役，按丁粮多寡排定先后，十年轮遍一周，称为排年。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "洪武十四年",
+        "start": {
+          "era": "CE",
+          "year": 1381
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "evidenceIds": [
+        "ems-evidence-painian"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-jiling",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-yellow-registers",
+      "statement": "《明史》记城中称坊、近城称厢、乡村称里；鳏寡孤独不能应役者附于十甲之后，称为畸零。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "洪武十四年",
+        "start": {
+          "era": "CE",
+          "year": 1381
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "evidenceIds": [
+        "ems-evidence-jiling"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-four-copies",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-yellow-registers",
+      "statement": "《明史》记黄册每十年由有司重造，按丁粮增减升降户等；一册四本，上户部的一本以黄纸为封面，故称黄册，收藏于后湖东西二库。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-four-copies"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-white-registers",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-yellow-registers",
+      "statement": "《明史》记后来黄册徒具形式，地方官府征税编徭另造一册，称为白册。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文作“其後”，所述为后来的情况，未系年，不限于明初。",
+      "evidenceIds": [
+        "ems-evidence-white-registers"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-household-classes",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-yellow-registers",
+      "statement": "《明史》记户分民、军、匠三等，各以其业登记入籍，禁止数姓合户附籍。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-household-classes"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-village-elders",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-yellow-registers",
+      "statement": "《明史》记每里设老人，选年高而为众人信服者，劝导乡民、调解乡里争讼。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-village-elders"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-households-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "cliopatria-c5139bd2ce946639",
+      "statement": "《明史》记洪武二十六年天下户一千六十五万二千八百七十。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "洪武二十六年",
+        "start": {
+          "era": "CE",
+          "year": 1393
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "官方登记数，地域为明朝所辖“天下”。《明史》称户口之数“增減不一，其可考者”如此，不等于实际人口，也不能直接与其他朝代的数字比较。",
+      "evidenceIds": [
+        "ems-evidence-households-1393"
+      ],
+      "relatedIds": [
+        "ym-institution-yellow-registers"
+      ],
+      "property": "registeredHouseholds",
+      "value": {
+        "valueType": "number",
+        "number": 10652870,
+        "unit": "户"
+      }
+    },
+    {
+      "id": "ems-claim-population-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "cliopatria-c5139bd2ce946639",
+      "statement": "《明史》记洪武二十六年天下口六千五十四万五千八百十二。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "洪武二十六年",
+        "start": {
+          "era": "CE",
+          "year": 1393
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "官方登记数，地域为明朝所辖“天下”。《明史》称户口之数“增減不一，其可考者”如此，不等于实际人口，也不能直接与其他朝代的数字比较。",
+      "evidenceIds": [
+        "ems-evidence-population-1393"
+      ],
+      "relatedIds": [
+        "ym-institution-yellow-registers"
+      ],
+      "property": "registeredPopulation",
+      "value": {
+        "valueType": "number",
+        "number": 60545812,
+        "unit": "口"
+      }
+    },
+    {
+      "id": "ems-claim-weisuo-size",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-wei-suo",
+      "statement": "《明史》记大致以五千六百人为一卫、一千一百二十人为一千户所、一百一十二人为一百户所；百户所设总旗二、小旗十。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文作“天下既定”之后的编制大略，未系年；是规定的编制，不等于各卫实有人数。",
+      "evidenceIds": [
+        "ems-evidence-weisuo-size"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-weisuo-recruit",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-wei-suo",
+      "statement": "《明史》记卫所兵员来自从征、归附、谪发三途，军士都是世代承袭的军籍。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-weisuo-recruit"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-count-dusi-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-wei-suo",
+      "statement": "《明史》记洪武二十六年定天下都司共17。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "洪武二十六年",
+        "start": {
+          "era": "CE",
+          "year": 1393
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "洪武二十六年确定的设置数，是制度规定，不等于实有兵额；《明史》称成祖以后多所增改。",
+      "evidenceIds": [
+        "ems-evidence-count-dusi-1393"
+      ],
+      "relatedIds": [],
+      "property": "unitCount",
+      "value": {
+        "valueType": "number",
+        "number": 17,
+        "unit": "都司"
+      }
+    },
+    {
+      "id": "ems-claim-count-liushousi-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-wei-suo",
+      "statement": "《明史》记洪武二十六年定天下留守司共1。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "洪武二十六年",
+        "start": {
+          "era": "CE",
+          "year": 1393
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "洪武二十六年确定的设置数，是制度规定，不等于实有兵额；《明史》称成祖以后多所增改。",
+      "evidenceIds": [
+        "ems-evidence-count-liushousi-1393"
+      ],
+      "relatedIds": [],
+      "property": "unitCount",
+      "value": {
+        "valueType": "number",
+        "number": 1,
+        "unit": "留守司"
+      }
+    },
+    {
+      "id": "ems-claim-count-wei-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-wei-suo",
+      "statement": "《明史》记洪武二十六年定天下卫共329。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "洪武二十六年",
+        "start": {
+          "era": "CE",
+          "year": 1393
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "洪武二十六年确定的设置数，是制度规定，不等于实有兵额；《明史》称成祖以后多所增改。",
+      "evidenceIds": [
+        "ems-evidence-count-wei-1393"
+      ],
+      "relatedIds": [],
+      "property": "unitCount",
+      "value": {
+        "valueType": "number",
+        "number": 329,
+        "unit": "卫"
+      }
+    },
+    {
+      "id": "ems-claim-count-suo-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-wei-suo",
+      "statement": "《明史》记洪武二十六年定天下守御千户所共65。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "洪武二十六年",
+        "start": {
+          "era": "CE",
+          "year": 1393
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "洪武二十六年确定的设置数，是制度规定，不等于实有兵额；《明史》称成祖以后多所增改。",
+      "evidenceIds": [
+        "ems-evidence-count-suo-1393"
+      ],
+      "relatedIds": [],
+      "property": "unitCount",
+      "value": {
+        "valueType": "number",
+        "number": 65,
+        "unit": "守御千户所"
+      }
+    },
+    {
+      "id": "ems-claim-military-farms",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-institution-wei-suo",
+      "statement": "《明史》记军屯归卫所管领：边地军士三分守城、七分屯种，内地二分守城、八分屯种；每军受田五十亩为一分。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "是规定的比例，不代表各地实际执行情况；原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-military-farms"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "ems-claim-zhu-joins-guo",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-zhu-yuanzhang",
+      "statement": "《明史》记至正十二年郭子兴据濠州，朱元璋前往投奔，被收于帐下。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "至正十二年",
+        "start": {
+          "era": "CE",
+          "year": 1352
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "evidenceIds": [
+        "ems-evidence-zhu-joins-guo"
+      ],
+      "relatedIds": [
+        "ym-person-guo-zixing"
+      ]
+    },
+    {
+      "id": "ems-claim-zhu-marries-ma",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-zhu-yuanzhang",
+      "statement": "《明史》记郭子兴将所抚养的马公之女嫁给朱元璋，即后来的孝慈高皇后。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文紧接至正十二年投奔一事，未单独系年。",
+      "evidenceIds": [
+        "ems-evidence-zhu-marries-ma"
+      ],
+      "relatedIds": [
+        "ym-person-guo-zixing"
+      ]
+    },
+    {
+      "id": "ems-claim-xu-da-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-xu-da",
+      "statement": "《明史》记朱元璋为郭子兴部帅时，徐达年二十二，前往追随。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文以年龄记，未系年。",
+      "evidenceIds": [
+        "ems-evidence-xu-da-joins"
+      ],
+      "relatedIds": [
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ems-claim-chang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-chang-yuchun",
+      "statement": "《明史》记常遇春原从刘聚为盗，至正十五年四月于和阳归附朱元璋。",
+      "kind": "source_record",
+      "validTime": {
+        "originalText": "至正十五年四月",
+        "start": {
+          "era": "CE",
+          "year": 1355
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      },
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "evidenceIds": [
+        "ems-evidence-chang-joins"
+      ],
+      "relatedIds": [
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ems-claim-tang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-tang-he",
+      "statement": "《明史》记汤和与朱元璋同里；郭子兴初起时，汤和率壮士十余人归附郭子兴。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文作“郭子興初起”，未系年。",
+      "evidenceIds": [
+        "ems-evidence-tang-joins"
+      ],
+      "relatedIds": [
+        "ym-person-guo-zixing",
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ems-claim-li-shanchang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-li-shanchang",
+      "statement": "《明史》记朱元璋略地滁阳，李善长迎谒，被留下掌管书记。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-li-shanchang-joins"
+      ],
+      "relatedIds": [
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ems-claim-liu-ji-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-liu-ji",
+      "statement": "《明史》记朱元璋攻下金华、平定括苍后以币礼聘刘基；刘基起初不应，经孙炎再三致书才出仕。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-liu-ji-joins"
+      ],
+      "relatedIds": [
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ems-claim-mu-ying-adopted",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-mu-ying",
+      "statement": "《明史》记沐英幼年孤苦，朱元璋与孝慈皇后收养为子，改从朱姓，后命复姓。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-mu-ying-adopted"
+      ],
+      "relatedIds": [
+        "ym-person-zhu-yuanzhang"
+      ]
+    },
+    {
+      "id": "ems-claim-lan-chang-kin",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-lan-yu",
+      "statement": "《明史》记蓝玉是常遇春的妻弟，起初隶属常遇春帐下。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-lan-chang-kin"
+      ],
+      "relatedIds": [
+        "ym-person-chang-yuchun"
+      ]
+    },
+    {
+      "id": "ems-claim-hu-li-marriage",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "subjectId": "ym-person-hu-weiyong",
+      "statement": "《明史》记胡惟庸与李善长相结，把兄长的女儿嫁给李善长的侄子李佑。",
+      "kind": "source_record",
+      "validTime": null,
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "姻亲关系；《明史》将胡惟庸列入奸臣传，书中的评价与指控不等于已经证实。原文未系年。",
+      "evidenceIds": [
+        "ems-evidence-hu-li-marriage"
+      ],
+      "relatedIds": [
+        "ym-person-li-shanchang"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "ems-relation-zhu-joins-guo",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "followed",
+      "fromId": "ym-person-zhu-yuanzhang",
+      "toId": "ym-person-guo-zixing",
+      "claimIds": [
+        "ems-claim-zhu-joins-guo"
+      ],
+      "validTime": {
+        "originalText": "至正十二年",
+        "start": {
+          "era": "CE",
+          "year": 1352
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      }
+    },
+    {
+      "id": "ems-relation-zhu-guo-marriage",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "kin",
+      "fromId": "ym-person-zhu-yuanzhang",
+      "toId": "ym-person-guo-zixing",
+      "claimIds": [
+        "ems-claim-zhu-marries-ma"
+      ],
+      "validTime": null
+    },
+    {
+      "id": "ems-relation-xu-da-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "followed",
+      "fromId": "ym-person-xu-da",
+      "toId": "ym-person-zhu-yuanzhang",
+      "claimIds": [
+        "ems-claim-xu-da-joins"
+      ],
+      "validTime": null
+    },
+    {
+      "id": "ems-relation-chang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "followed",
+      "fromId": "ym-person-chang-yuchun",
+      "toId": "ym-person-zhu-yuanzhang",
+      "claimIds": [
+        "ems-claim-chang-joins"
+      ],
+      "validTime": {
+        "originalText": "至正十五年",
+        "start": {
+          "era": "CE",
+          "year": 1355
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "洪武元年=1368年，至正元年=1341年，按年号序数对应公元年；仅保留年精度，不换算月日。"
+      }
+    },
+    {
+      "id": "ems-relation-tang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "followed",
+      "fromId": "ym-person-tang-he",
+      "toId": "ym-person-guo-zixing",
+      "claimIds": [
+        "ems-claim-tang-joins"
+      ],
+      "validTime": null
+    },
+    {
+      "id": "ems-relation-li-shanchang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "followed",
+      "fromId": "ym-person-li-shanchang",
+      "toId": "ym-person-zhu-yuanzhang",
+      "claimIds": [
+        "ems-claim-li-shanchang-joins"
+      ],
+      "validTime": null
+    },
+    {
+      "id": "ems-relation-liu-ji-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "followed",
+      "fromId": "ym-person-liu-ji",
+      "toId": "ym-person-zhu-yuanzhang",
+      "claimIds": [
+        "ems-claim-liu-ji-joins"
+      ],
+      "validTime": null
+    },
+    {
+      "id": "ems-relation-mu-ying-adopted",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "kin",
+      "fromId": "ym-person-mu-ying",
+      "toId": "ym-person-zhu-yuanzhang",
+      "claimIds": [
+        "ems-claim-mu-ying-adopted"
+      ],
+      "validTime": null
+    },
+    {
+      "id": "ems-relation-lan-chang-kin",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "kin",
+      "fromId": "ym-person-lan-yu",
+      "toId": "ym-person-chang-yuchun",
+      "claimIds": [
+        "ems-claim-lan-chang-kin"
+      ],
+      "validTime": null
+    },
+    {
+      "id": "ems-relation-hu-li-marriage",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "relationType": "kin",
+      "fromId": "ym-person-hu-weiyong",
+      "toId": "ym-person-li-shanchang",
+      "claimIds": [
+        "ems-claim-hu-li-marriage"
+      ],
+      "validTime": null
+    }
+  ],
+  "sources": [],
+  "editions": [],
+  "evidence": [
+    {
+      "id": "ems-evidence-hutie",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-hutie",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·太祖籍天下户口段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693"
+    },
+    {
+      "id": "ems-evidence-painian",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-painian",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·洪武十四年编赋役黄册段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693",
+      "excerpt": "凡十年一週，曰排年。"
+    },
+    {
+      "id": "ems-evidence-jiling",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-jiling",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·洪武十四年编赋役黄册段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693"
+    },
+    {
+      "id": "ems-evidence-four-copies",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-four-copies",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·每十年有司更定其册段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693",
+      "excerpt": "冊面黃紙，故謂之黃冊。"
+    },
+    {
+      "id": "ems-evidence-white-registers",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-white-registers",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·每十年有司更定其册段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693"
+    },
+    {
+      "id": "ems-evidence-household-classes",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-household-classes",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·凡户三等段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693",
+      "excerpt": "凡戶三等：曰民，曰軍，曰匠。"
+    },
+    {
+      "id": "ems-evidence-village-elders",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-village-elders",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·凡户三等段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693"
+    },
+    {
+      "id": "ems-evidence-households-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-households-1393",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·户口之数段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693",
+      "excerpt": "天下戶一千六十五萬二千八百七十"
+    },
+    {
+      "id": "ems-evidence-population-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-population-1393",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·户口·户口之数段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693",
+      "excerpt": "口六千五十四萬五千八百十二"
+    },
+    {
+      "id": "ems-evidence-weisuo-size",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-weisuo-size",
+      "editionId": "ym-edition-mingshi-卷90",
+      "locator": "卷九十·兵志二·卫所·大率五千六百人为卫段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594709",
+      "excerpt": "大率五千六百人為衛"
+    },
+    {
+      "id": "ems-evidence-weisuo-recruit",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-weisuo-recruit",
+      "editionId": "ym-edition-mingshi-卷90",
+      "locator": "卷九十·兵志二·卫所·其取兵段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594709",
+      "excerpt": "其軍皆世籍。"
+    },
+    {
+      "id": "ems-evidence-count-dusi-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-count-dusi-1393",
+      "editionId": "ym-edition-mingshi-卷90",
+      "locator": "卷九十·兵志二·卫所·洪武二十六年定天下都司卫所段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594709",
+      "excerpt": "都司十有七"
+    },
+    {
+      "id": "ems-evidence-count-liushousi-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-count-liushousi-1393",
+      "editionId": "ym-edition-mingshi-卷90",
+      "locator": "卷九十·兵志二·卫所·洪武二十六年定天下都司卫所段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594709",
+      "excerpt": "留守司一"
+    },
+    {
+      "id": "ems-evidence-count-wei-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-count-wei-1393",
+      "editionId": "ym-edition-mingshi-卷90",
+      "locator": "卷九十·兵志二·卫所·洪武二十六年定天下都司卫所段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594709",
+      "excerpt": "內外衛三百二十九"
+    },
+    {
+      "id": "ems-evidence-count-suo-1393",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-count-suo-1393",
+      "editionId": "ym-edition-mingshi-卷90",
+      "locator": "卷九十·兵志二·卫所·洪武二十六年定天下都司卫所段",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594709",
+      "excerpt": "守禦千戶所六十五"
+    },
+    {
+      "id": "ems-evidence-military-farms",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-military-farms",
+      "editionId": "ym-edition-mingshi-卷77",
+      "locator": "卷七十七·食货志一·屯田",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594693",
+      "excerpt": "邊地，三分守城，七分屯種。"
+    },
+    {
+      "id": "ems-evidence-zhu-joins-guo",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-zhu-joins-guo",
+      "editionId": "ym-edition-mingshi-卷122",
+      "locator": "卷一百二十二·郭子兴传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594741",
+      "excerpt": "太祖往從之。"
+    },
+    {
+      "id": "ems-evidence-zhu-marries-ma",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-zhu-marries-ma",
+      "editionId": "ym-edition-mingshi-卷122",
+      "locator": "卷一百二十二·郭子兴传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594741"
+    },
+    {
+      "id": "ems-evidence-xu-da-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-xu-da-joins",
+      "editionId": "ym-edition-mingshi-卷125",
+      "locator": "卷一百二十五·徐达传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602117",
+      "excerpt": "達時年二十二，往從之"
+    },
+    {
+      "id": "ems-evidence-chang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-chang-joins",
+      "editionId": "ym-edition-mingshi-卷125",
+      "locator": "卷一百二十五·常遇春传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602117"
+    },
+    {
+      "id": "ems-evidence-tang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-tang-joins",
+      "editionId": "ym-edition-mingshi-卷126",
+      "locator": "卷一百二十六·汤和传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594745"
+    },
+    {
+      "id": "ems-evidence-li-shanchang-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-li-shanchang-joins",
+      "editionId": "ym-edition-mingshi-卷127",
+      "locator": "卷一百二十七·李善长传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602740",
+      "excerpt": "太祖略地滁陽，善長迎謁。"
+    },
+    {
+      "id": "ems-evidence-liu-ji-joins",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-liu-ji-joins",
+      "editionId": "ym-edition-mingshi-卷128",
+      "locator": "卷一百二十八·刘基传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594748"
+    },
+    {
+      "id": "ems-evidence-mu-ying-adopted",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-mu-ying-adopted",
+      "editionId": "ym-edition-mingshi-卷126",
+      "locator": "卷一百二十六·沐英传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594745",
+      "excerpt": "撫為子，從朱姓"
+    },
+    {
+      "id": "ems-evidence-lan-chang-kin",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-lan-chang-kin",
+      "editionId": "ym-edition-mingshi-卷132",
+      "locator": "卷一百三十二·蓝玉传",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7903358",
+      "excerpt": "開平王常遇春婦弟也。"
+    },
+    {
+      "id": "ems-evidence-hu-li-marriage",
+      "createdAt": "2026-11-06T12:40:00Z",
+      "updatedAt": "2026-11-06T12:40:00Z",
+      "importBatchId": "early-ming-society-v1",
+      "claimId": "ems-claim-hu-li-marriage",
+      "editionId": "ym-edition-mingshi-卷308",
+      "locator": "卷三百八·奸臣传·胡惟庸",
+      "relation": "supports",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11119350",
+      "excerpt": "以兄女妻其從子佑"
+    }
+  ],
+  "batches": [
+    {
+      "id": "early-ming-society-v1",
+      "importedAt": "2026-11-06T12:40:00Z",
+      "method": "AI辅助查读维基文库固定修订原文，逐条整理材料记载并定位到卷与段；数字照录原文，单位与口径写入限定说明。不采入现代校注、译文及整卷原文；原文未系年的不补年代。",
+      "inputs": {
+        "明史/卷77@oldid=2594693": "9a4695e34515a32241d8dd804bb5218ffc38fbcac168ecd189d14ad5d72dc300",
+        "明史/卷90@oldid=2594709": "73a2acdbd857b3479ddc8649e44c262b86d518e7c2a280e4571951ee664b59cb",
+        "明史/卷122@oldid=2594741": "45dede6d3074a2ee015c7cf3eba72a8c8b1387cc6ba7f7c52f69844d27089a6e",
+        "明史/卷125@oldid=2602117": "90ed29461cf70ed243739498abc6d1e1bc3cb10ce3cd5668877162d3206d844c",
+        "明史/卷126@oldid=2594745": "ce1b1ee9ba516bc36f63d0a3a776c0041b2bb3ac6fd685aa9a106d78dd631d5f",
+        "明史/卷127@oldid=2602740": "6ccec9e26760d3c84e20a736bc1f3fa4b9d1d0e4fcacb2fd121d631aa6f72ac2",
+        "明史/卷128@oldid=2594748": "8c8f29a7c7345e0b10187d8766c51ba7d26dabbb106dfb7f1c6b2591503c2955",
+        "明史/卷132@oldid=7903358": "7095954a0f05c682ad2f2242b97c82f620fa3432d659edb630fc55fe22f5f237",
+        "明史/卷308@oldid=11119350": "9ae87ae35541f3181ab78b65df57480425f8b14216e0cd302ee79d7c26877323"
+      },
+      "note": "M2 文明专题（黄册与里甲、军户与卫所）与人物关系补充。复用元末明初样板的来源与版本。"
+    }
+  ]
+}
