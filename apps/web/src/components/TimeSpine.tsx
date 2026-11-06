@@ -1,7 +1,10 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type PointerEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type PointerEvent, type WheelEvent } from 'react';
 import { eraScale, layoutBands, type Chronology } from '../lib/catalog';
+import type { TimelineEntry } from '../lib/knowledge';
 import { compactYear, ganzhi, stepYear } from '../lib/time';
 import { pigments, pigmentIndex } from '../lib/objects';
+
+export interface YearRange { start: number; end: number }
 
 interface Props {
   chronology: Chronology | null;
@@ -10,13 +13,50 @@ interface Props {
   maxYear: number;
   changeYears: number[];
   onYear: (year: number, replace?: boolean) => void;
+  /** 近景视窗；null 为全史。 */
+  lens: YearRange | null;
+  onLens: (lens: YearRange | null) => void;
+  /** "近景"按钮进入的视窗：当前朝代收录事件的分布范围。 */
+  suggestedLens: YearRange | null;
+  /** 近景视窗（或当前朝代）内的事件条目。 */
+  events: TimelineEntry[];
+  /** 全史状态下，当前朝代收录的事件数，用来提示可以进入近景。 */
+  eraEventCount: number;
+  focusId: string;
+  focusSpan?: YearRange;
+  onEvent: (entry: TimelineEntry) => void;
 }
 
-const HEIGHT = 46;
-const BAND_TOP = 22;
-const BAND_HEIGHT = 12;
+const HEIGHT = 56;
+const ERA_Y = 10;
+const TRACK_TOP = 14;
+const BAND_TOP = 25;
+const BAND_HEIGHT = 11;
+const MIN_SPAN = 20;
+const MAX_SPAN = 600;
 
-export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear }: Props) {
+/* 带符号年份（无公元 0 年）与天文纪年互转，线性比例尺按天文纪年计算 */
+const astro = (year: number) => (year > 0 ? year : year + 1);
+const signed = (value: number) => (value > 0 ? value : value - 1);
+
+function linearScale(lens: YearRange, x0: number, width: number) {
+  const a = astro(lens.start);
+  const span = astro(lens.end) + 1 - a;
+  return {
+    toX: (year: number) => x0 + ((astro(year) - a) / span) * width,
+    toYear: (x: number) => signed(Math.floor(a + Math.max(0, Math.min(0.9999, (x - x0) / width)) * span)),
+  };
+}
+
+function lensAround(center: number, span: number, minYear: number, maxYear: number): YearRange {
+  const lo = astro(minYear);
+  const hi = astro(maxYear);
+  let start = Math.round(astro(center) - span / 2);
+  start = Math.max(lo, Math.min(hi - span, start));
+  return { start: signed(start), end: signed(Math.min(hi, start + span)) };
+}
+
+export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, lens, onLens, suggestedLens, events, eraEventCount, focusId, focusSpan, onEvent }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [width, setWidth] = useState(800);
   const [hover, setHover] = useState<number | null>(null);
@@ -37,9 +77,13 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
   }, []);
   useEffect(() => { if (!editing) setDraft(String(year)); }, [year, editing]);
 
-  const scale = useMemo(() => chronology ? eraScale(chronology, 6, width - 12) : null, [chronology, width]);
+  const scale = useMemo(() => {
+    if (lens) return linearScale(lens, 6, width - 12);
+    return chronology ? eraScale(chronology, 6, width - 12) : null;
+  }, [chronology, width, lens]);
   const layout = useMemo(() => chronology ? layoutBands(chronology.entries) : null, [chronology]);
   const clamp = (value: number) => Math.max(minYear, Math.min(maxYear, value === 0 ? 1 : value));
+  const inLens = (start: number, end: number) => !lens || (end >= lens.start && start <= lens.end);
 
   useEffect(() => {
     if (!playing) return;
@@ -51,10 +95,16 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     return () => window.clearInterval(timer);
   }, [playing, changeYears, maxYear, onYear]);
 
-  function yearAt(event: PointerEvent<SVGSVGElement>) {
+  function yearAt(event: { clientX: number }) {
     if (!scale || !svgRef.current) return null;
     const box = svgRef.current.getBoundingClientRect();
     return clamp(scale.toYear(((event.clientX - box.left) / box.width) * width));
+  }
+  function eraRange(at: number): YearRange | null {
+    const era = chronology?.eras.find(item => item.startYear <= at && at <= item.endYear);
+    if (!era) return null;
+    const span = astro(era.endYear) - astro(era.startYear);
+    return span >= MIN_SPAN ? { start: era.startYear, end: era.endYear } : lensAround(at, MIN_SPAN, minYear, maxYear);
   }
   function onPointerDown(event: PointerEvent<SVGSVGElement>) {
     const value = yearAt(event);
@@ -68,6 +118,25 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     const value = yearAt(event);
     setHover(value);
     if (dragging.current && value !== null && value !== latestYear.current) onYear(value, true);
+  }
+  /** 滚轮缩放：全史中向前滚进入所在朝代的近景；近景中围绕光标缩放，放大超过六百年回到全史。横向滚动平移。 */
+  function onWheel(event: WheelEvent<SVGSVGElement>) {
+    const at = yearAt(event);
+    if (at === null) return;
+    if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
+      if (!lens) return;
+      const span = astro(lens.end) - astro(lens.start);
+      const shift = Math.round((event.deltaX / width) * span);
+      if (shift) onLens(lensAround(Math.round((astro(lens.start) + astro(lens.end)) / 2) + shift, span, minYear, maxYear));
+      return;
+    }
+    if (!lens) { if (event.deltaY < 0) onLens(eraRange(at)); return; }
+    const span = astro(lens.end) - astro(lens.start);
+    const next = Math.round(span * (event.deltaY < 0 ? 0.75 : 1.35));
+    if (next > MAX_SPAN) { onLens(null); return; }
+    const size = Math.max(MIN_SPAN, next);
+    const ratio = (astro(at) - astro(lens.start)) / Math.max(1, span);
+    onLens(lensAround(signed(Math.round(astro(at) - ratio * size + size / 2)), size, minYear, maxYear));
   }
   function onKeyDown(event: KeyboardEvent<SVGSVGElement>) {
     const delta = event.key === 'ArrowLeft' ? -1 : event.key === 'ArrowRight' ? 1 : 0;
@@ -87,12 +156,35 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     onYear(value);
   }
 
+  /* 事件轨：同一起年的事件合成一个刻度，不暗示先后 */
+  const groups = useMemo(() => {
+    const byYear = new Map<number, TimelineEntry[]>();
+    for (const entry of events) {
+      if (entry.startYear === null) continue;
+      byYear.set(entry.startYear, [...(byYear.get(entry.startYear) || []), entry]);
+    }
+    return [...byYear.entries()].map(([start, items]) => ({ start, items }));
+  }, [events]);
+
+  /* 近景的年份刻度：按视窗宽度取 5/10/20/50/100 年 */
+  const ticks = useMemo(() => {
+    if (!lens || !scale) return [];
+    const span = astro(lens.end) - astro(lens.start);
+    const step = [5, 10, 20, 50, 100].find(value => (span / value) * 46 <= width) || 100;
+    const result: number[] = [];
+    for (let value = Math.ceil(astro(lens.start) / step) * step; value <= astro(lens.end); value += step) result.push(signed(value));
+    return result;
+  }, [lens, scale, width]);
+
   const trackCount = layout?.trackCount || 1;
   const gap = 1;
   const trackHeight = (BAND_HEIGHT - gap * (trackCount - 1)) / trackCount;
-  const cursorX = scale ? scale.toX(year) : 0;
+  const cursorX = scale ? scale.toX(year) + (lens ? scale.toX(year + 1) - scale.toX(year) : 0) / 2 : 0;
+  const x0 = 6;
+  const x1 = width - 6;
+  const clipX = (value: number) => Math.max(x0, Math.min(x1, value));
 
-  return <section className="spine paper" aria-label="历史时间">
+  return <section className={`spine paper ${lens ? 'is-near' : ''}`} aria-label="历史时间">
     <button type="button" className={`play-button ${playing ? 'is-playing' : ''}`} onClick={() => setPlaying(!playing)}
       aria-label={playing ? '暂停' : '按疆域变化播放'} title={playing ? '暂停' : '按疆域变化播放'}>
       {playing ? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12" /></svg> : <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" /></svg>}
@@ -110,40 +202,75 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     </div>
     <div className="spine-track">
       <svg ref={svgRef} viewBox={`0 0 ${width} ${HEIGHT}`} preserveAspectRatio="none" role="slider" tabIndex={0}
-        aria-label="中国王朝时间轴，按王朝和分裂时期分段" aria-valuemin={minYear} aria-valuemax={maxYear} aria-valuenow={year}
-        aria-valuetext={`${compactYear(year)} 年`}
-        onPointerDown={onPointerDown} onPointerMove={onPointerMove}
+        aria-label={lens ? `时间轴近景，${compactYear(lens.start)} 至 ${compactYear(lens.end)} 年` : '中国王朝时间轴，按王朝和分裂时期分段'}
+        aria-valuemin={minYear} aria-valuemax={maxYear} aria-valuenow={year} aria-valuetext={`${compactYear(year)} 年`}
+        onPointerDown={onPointerDown} onPointerMove={onPointerMove} onWheel={onWheel}
+        onDoubleClick={event => { if (!lens) { const at = yearAt(event); if (at !== null) onLens(eraRange(at)); } }}
         onPointerUp={() => { dragging.current = false; }} onPointerLeave={() => setHover(null)} onKeyDown={onKeyDown}>
         {chronology && scale && layout && <>
-          {chronology.eras.map((era, index) => {
-            const x1 = scale.toX(era.startYear);
-            const x2 = scale.toX(era.endYear);
+          {chronology.eras.filter(era => inLens(era.startYear, era.endYear)).map((era, index) => {
+            const a = clipX(scale.toX(era.startYear));
+            const b = clipX(scale.toX(era.endYear));
             return <g key={era.name}>
-              {index > 0 && <path d={`M${x1} 13l2.2 2.2l-2.2 2.2l-2.2 -2.2z`} className="spine-diamond" />}
-              {x2 - x1 > era.name.length * 12 + 4 && <text x={(x1 + x2) / 2} y={11} className="spine-era">{era.name}</text>}
+              {(lens ? era.startYear >= lens.start : index > 0) && <path d={`M${a} ${ERA_Y + 2}l2.2 2.2l-2.2 2.2l-2.2 -2.2z`} className="spine-diamond" />}
+              {b - a > era.name.length * 12 + 4 && <text x={(a + b) / 2} y={ERA_Y} className="spine-era">{era.name}</text>}
             </g>;
           })}
           <g className="spine-bands">
-            {layout.segments.map(segment => {
-              const x = scale.toX(segment.start);
-              const w = Math.max(0.8, scale.toX(segment.end) - x - 0.5);
+            {layout.segments.filter(segment => inLens(segment.start, segment.end)).map(segment => {
+              const x = clipX(scale.toX(segment.start));
+              const w = Math.max(0.8, clipX(scale.toX(segment.end)) - x - 0.5);
               const y = segment.full ? BAND_TOP : BAND_TOP + segment.track * (trackHeight + gap);
               const h = segment.full ? BAND_HEIGHT : trackHeight;
               const multi = segment.entry.kind === 'period';
+              const focused = Boolean(segment.entry.objectId && segment.entry.objectId === focusId);
               return <rect key={`${segment.entry.id}-${segment.start}`} x={x} y={y} width={w} height={h}
-                style={{ fill: pigments[pigmentIndex(segment.entry.name)] }} className={multi ? 'is-period' : undefined}>
+                style={{ fill: pigments[pigmentIndex(segment.entry.name)] }} className={`${multi ? 'is-period' : ''} ${focused ? 'is-focused' : ''}`}>
                 <title>{`${segment.entry.name} ${compactYear(segment.entry.startYear)}—${compactYear(segment.entry.endYear)}${segment.entry.note ? `\n${segment.entry.note}` : ''}`}</title>
               </rect>;
             })}
           </g>
+          {lens && <g className="spine-ticks">
+            {ticks.map(value => <g key={value}>
+              <line x1={scale.toX(value)} x2={scale.toX(value)} y1={BAND_TOP + BAND_HEIGHT + 1} y2={BAND_TOP + BAND_HEIGHT + 4} />
+              <text x={scale.toX(value)} y={BAND_TOP + BAND_HEIGHT + 13}>{compactYear(value)}</text>
+            </g>)}
+          </g>}
+          {lens && focusSpan && inLens(focusSpan.start, focusSpan.end) && <rect className="spine-focus-span"
+            x={clipX(scale.toX(focusSpan.start))} y={TRACK_TOP + 8.5}
+            width={Math.max(2, clipX(scale.toX(focusSpan.end + 1)) - clipX(scale.toX(focusSpan.start)))} height={1.6} />}
+          {lens && <g className="spine-events">
+            {groups.map(group => {
+              const x = scale.toX(group.start);
+              if (x < x0 || x > x1) return null;
+              const single = group.items.length === 1 ? group.items[0] : null;
+              const end = single?.endYear ?? group.start;
+              const w = single && end > group.start ? Math.max(2, clipX(scale.toX(end + 1)) - x) : 2;
+              const focused = group.items.some(item => item.object.id === focusId);
+              const names = group.items.map(item => item.object.name).join('、');
+              return <g key={group.start} className={`spine-event ${focused ? 'is-focused' : ''}`}
+                onPointerDown={event => { event.stopPropagation(); if (single) onEvent(single); else onYear(group.start); }}>
+                <rect x={x - 3} y={TRACK_TOP - 2} width={w + 6} height={11} className="spine-event-hit" />
+                <rect x={x} y={TRACK_TOP} width={w} height={7} />
+                {group.items.length > 1 && <circle cx={x + 1} cy={TRACK_TOP - 1.5} r={1.6} />}
+                <title>{`${compactYear(group.start)} 年：${names}${group.items.length > 1 ? '（同年，不排先后）' : ''}`}</title>
+              </g>;
+            })}
+          </g>}
           {hover !== null && Math.abs(scale.toX(hover) - cursorX) > 30 && <g className="spine-hover">
             <line x1={scale.toX(hover)} x2={scale.toX(hover)} y1={18} y2={HEIGHT - 2} />
             <text x={scale.toX(hover)} y={HEIGHT - 1}>{compactYear(hover)}</text>
           </g>}
-          <line x1={cursorX} x2={cursorX} y1={16} y2={HEIGHT - 4} className="spine-cursor" />
-          <circle cx={cursorX} cy={BAND_TOP + BAND_HEIGHT / 2} r={5} className="spine-cursor-dot" />
+          {(!lens || inLens(year, year)) && <>
+            <line x1={cursorX} x2={cursorX} y1={TRACK_TOP - 2} y2={BAND_TOP + BAND_HEIGHT + 3} className="spine-cursor" />
+            <circle cx={cursorX} cy={BAND_TOP + BAND_HEIGHT / 2} r={5} className="spine-cursor-dot" />
+          </>}
         </>}
       </svg>
     </div>
+    <button type="button" className="spine-lens" onClick={() => onLens(lens ? null : suggestedLens || eraRange(year))}
+      title={lens ? '回到全史' : '放大到当前朝代，显示事件'}>
+      {lens ? '全 史' : <>近 景{eraEventCount > 0 && <small>{eraEventCount} 事</small>}</>}
+    </button>
   </section>;
 }

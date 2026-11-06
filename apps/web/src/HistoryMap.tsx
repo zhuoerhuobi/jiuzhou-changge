@@ -75,6 +75,12 @@ const mapStyle: StyleSpecification = {
   ],
 };
 
+/**
+ * 地图上的对象印记。event：本年事件，纸签墨印"事"；trace：聚焦人物时其经历的编号点，不连线。
+ * approximate 的点外加虚线晕，表示只是大致位置。
+ */
+export interface MapMark { key: string; objectId: string; lngLat: [number, number]; kind: 'event' | 'trace'; label: string; note?: string; order?: number; approximate: boolean; selected: boolean }
+
 export interface FocusRequest { bounds?: [number, number, number, number]; point?: [number, number]; zoom?: number; nonce: number; maximumZoom?: number }
 interface Props {
   places: HistoricalPlace[];
@@ -94,6 +100,8 @@ interface Props {
   onSelect: (id: string) => void;
   onSelectTerritory: (id: string) => void;
   onSelectDivision: (id: string) => void;
+  marks: MapMark[];
+  onSelectObject: (objectId: string) => void;
   onVisibleTerritories: (ids: string[]) => void;
   onVisibleDivisions: (ids: string[]) => void;
   onCamera: (camera: Camera) => void;
@@ -118,6 +126,7 @@ export function HistoryMap(props: Props) {
   const loadedTerritories = useRef<Territory[] | null>(null);
   const loadedDivisions = useRef<Division[] | null>(null);
   const labels = useRef<LabelEntry[]>([]);
+  const markEntries = useRef<Marker[]>([]);
   const latest = useRef(props);
   latest.current = props;
   const [ready, setReady] = useState(false);
@@ -391,6 +400,28 @@ export function HistoryMap(props: Props) {
     const center = LngLat.convert(target.center);
     latest.current.onCamera({ lng: Number(center.lng.toFixed(4)), lat: Number(center.lat.toFixed(4)), zoom: Number(Math.max(map.getMinZoom(), target.zoom).toFixed(2)) });
   }, [focusRequest, ready]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    markEntries.current.forEach(marker => marker.remove());
+    markEntries.current = props.marks.map(mark => {
+      const element = document.createElement('button');
+      element.type = 'button';
+      element.className = `map-mark is-${mark.kind}${mark.approximate ? ' is-approx' : ''}${mark.selected ? ' is-selected' : ''}`;
+      element.title = [mark.label, mark.note, mark.approximate ? '近似点位' : ''].filter(Boolean).join(' · ');
+      const seal = document.createElement('span');
+      seal.className = 'map-mark-seal';
+      seal.textContent = mark.kind === 'trace' ? String(mark.order ?? '') : '事';
+      const name = document.createElement('span');
+      name.className = 'map-mark-name';
+      name.textContent = mark.kind === 'trace' && mark.note ? `${mark.label} ${mark.note}` : mark.label;
+      element.append(seal, name);
+      element.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectObject(mark.objectId); });
+      return new Marker({ element, anchor: 'left', offset: [-11, 0] }).setLngLat(mark.lngLat).addTo(map);
+    });
+    return () => { markEntries.current.forEach(marker => marker.remove()); markEntries.current = []; };
+  }, [props.marks, ready]);
 
   return <div className="map-stage">
     <div ref={container} className="map-canvas" aria-label="可缩放和平移的中国及周边历史地图" />

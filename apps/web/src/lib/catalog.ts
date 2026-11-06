@@ -44,6 +44,8 @@ export interface ChronologyEntry {
   approxEnd?: boolean;
   sources: string[];
   note?: string | null;
+  /** 关联的知识对象；不代表有疆域几何。 */
+  objectId?: string | null;
 }
 export interface Chronology {
   id: string;
