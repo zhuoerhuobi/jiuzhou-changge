@@ -70,8 +70,8 @@ export function AboutPanel({ onClose, territoryIndex, divisionIndex, places, chr
           <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer">Terrain Tiles ↗</a>
         </article>
         <article>
-          <Eyebrow>尚未开始</Eyebrow>
-          <p>事件与人物、人物关系、史料考据、文明专题与导览尚未接入数据。对象模型已按政权、区划、地点、人物、群体、事件、制度、思想与文化、文献、器物与遗址登记，资料接入后在同一工作台中出现。</p>
+          <Eyebrow>收录范围</Eyebrow>
+          <p>人物、事件、人物关系、史料考据、文明专题与导览目前只覆盖元末明初（1351—1398）样板：15 个事件、25 位人物，黄册与里甲、军户与卫所两个专题，以及导览“从红巾到洪武”。其他时期尚未接入。专题与导览的叙述由 AI 依已收录的记载整理，页面上标“AI 整理”，所据记载可逐条查证。</p>
         </article>
       </div>
     </section>
