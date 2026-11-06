@@ -110,7 +110,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     </div>
     <div className="spine-track">
       <svg ref={svgRef} viewBox={`0 0 ${width} ${HEIGHT}`} preserveAspectRatio="none" role="slider" tabIndex={0}
-        aria-label="历代年表时间轴，各时代等宽显示" aria-valuemin={minYear} aria-valuemax={maxYear} aria-valuenow={year}
+        aria-label="中国王朝时间轴，按王朝和分裂时期分段" aria-valuemin={minYear} aria-valuemax={maxYear} aria-valuenow={year}
         aria-valuetext={`${compactYear(year)} 年`}
         onPointerDown={onPointerDown} onPointerMove={onPointerMove}
         onPointerUp={() => { dragging.current = false; }} onPointerLeave={() => setHover(null)} onKeyDown={onKeyDown}>
