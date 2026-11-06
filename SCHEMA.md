@@ -2,7 +2,7 @@
 
 项目中的一切历史内容都抽象为**对象**：政权、区划、地点、人物、事件、制度、文化等只是对象的类型。对象的属性记为带证据的**主张**，对象之间的联系记为带时间与证据的**关系**。模型位于 `apps/api/jiuzhou_api/domain.py`，类型登记表位于 `data/object-types.json`。
 
-地图图层（疆域、区划、地名）继续由各自文件和接口提供，现均返回 `objectId`。统一对象、主张、关系与追溯链由 `ingest.py` 从已有资料导入 `.local/knowledge.sqlite3`，`knowledge_api.py` 提供只读查询。SQLite 是可重建索引，原资料与显式传入的知识资料包是依据；未接入 PostgreSQL。前端仍在 `lib/objects.ts` 中适配旧图层接口，未整体迁移到新接口。JSON 字段用 camelCase，Python 字段用 snake_case。
+地图图层（疆域、区划、地名）继续由各自文件和接口提供，现均返回 `objectId`。统一对象、主张、关系与追溯链由 `ingest.py` 从已有资料导入 `.local/knowledge.sqlite3`，`knowledge_api.py` 提供只读查询。SQLite 是可重建索引，原资料与显式传入的知识资料包是依据；未接入 PostgreSQL。前端以对象 ID 为焦点（URL 参数 `focus`），卷宗的关系与证据读取 `/objects/{id}/dossier` 与 `/objects/{id}/relations`；地图绘制仍用图层接口，概要仍由 `lib/objects.ts` 适配图层记录。JSON 字段用 camelCase，Python 字段用 snake_case。
 
 ## 导入与完整性
 

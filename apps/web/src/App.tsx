@@ -4,9 +4,10 @@ import { atlasUrl, defaultRegionBounds, homeCamera, readAtlasState, regionCamera
 import { useTerritories, useTerritoryIndex, type Territory } from './territories';
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
 import { useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
-import { divisionView, pigmentIndex, pigments, placeView, territoryView, type ObjectView } from './lib/objects';
+import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, type ObjectView } from './lib/objects';
+import { pointNear, useDossier, useRelations, type KnowledgeObject } from './lib/knowledge';
 import { compactYear } from './lib/time';
-import { Folio } from './components/Folio';
+import { Folio, type DossierState } from './components/Folio';
 import { NowPanel, type PolityRow } from './components/NowPanel';
 import { SearchBox } from './components/SearchBox';
 import { TimeSpine } from './components/TimeSpine';
@@ -77,7 +78,7 @@ export function App() {
   latest.current = state;
   const frame = useTerritories(state.year, index);
   const divisionFrame = useDivisions(state.year, divisionIndex);
-  const [showPlaces, setShowPlaces] = useState(Boolean(state.place));
+  const [showPlaces, setShowPlaces] = useState(state.legacy?.layer === 'place' || state.focus.startsWith('chgis-tgaz-'));
   const [showTerritories, setShowTerritories] = useState(true);
   const [showDivisions, setShowDivisions] = useState(true);
   const [nowOpen, setNowOpen] = useState(false);
@@ -86,6 +87,8 @@ export function App() {
   const [visibleDivisionIds, setVisibleDivisionIds] = useState<string[]>([]);
   const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null);
   const focusNonce = useRef(0);
+  /** 从卷宗内跳转时记下来处，供卷宗顶部返回；从地图、列表、搜索打开时清空。 */
+  const [trail, setTrail] = useState<{ id: string; title: string }[]>([]);
 
   const update = useCallback((patch: Partial<AtlasState>, replace = false) => {
     const next = { ...latest.current, ...patch, camera: regionCamera(patch.camera || latest.current.camera, regionRef.current) };
@@ -96,7 +99,7 @@ export function App() {
   }, []);
 
   useEffect(() => {
-    const restore = () => { const next = readAtlasState(); latest.current = next; setState(next); if (next.place) setShowPlaces(true); };
+    const restore = () => { const next = readAtlasState(); latest.current = next; setState(next); setTrail([]); if (next.focus.startsWith('chgis-tgaz-')) setShowPlaces(true); };
     window.addEventListener('popstate', restore);
     return () => window.removeEventListener('popstate', restore);
   }, []);
@@ -138,13 +141,33 @@ export function App() {
   const divisionLabel = divisionListing.level ? divisionIndex?.levels.find(level => level.id === divisionListing.level)?.label || '' : '';
   const coverageGaps = useMemo(() => [...new Set(index?.coverageGaps?.filter(gap => gap.startYear <= state.year && gap.endYear >= state.year).map(gap => gap.name) || [])], [index, state.year]);
 
-  const selectedPlace = activePlaces.find(place => place.id === state.place);
-  const selectedTerritory = coloredTerritories.find(territory => territory.properties.id === state.territory);
-  const selectedDivision = divisionFrame.features.find(division => division.properties.id === state.division);
+  /* 焦点是对象而不是某一年的图层记录：换年份时卷宗保留，改由当年的记录或知识库卷宗呈现。 */
+  const focusId = state.focus;
+  const selectedTerritory = focusId ? coloredTerritories.filter(territory => territoryObjectId(territory) === focusId)
+    .sort((a, b) => Number(b.properties.kind === 'polity') - Number(a.properties.kind === 'polity'))[0] : undefined;
+  const selectedDivision = focusId ? divisionFrame.features.find(division => divisionObjectId(division) === focusId) : undefined;
+  const selectedPlace = focusId ? activePlaces.find(place => placeObjectId(place) === focusId) : undefined;
   const { data: entityDetail } = useTerritoryEntity(selectedTerritory?.properties.entityId || null);
+  const { data: dossier, error: dossierError } = useDossier(focusId);
+  const { data: related } = useRelations(focusId);
+  const dossierState: DossierState = dossier ? 'ready' : dossierError ? 'unavailable' : 'loading';
   const view: ObjectView | null = selectedTerritory ? territoryView(selectedTerritory, state.year, pigmentOf(selectedTerritory), entityDetail)
     : selectedDivision ? divisionView(selectedDivision)
-      : selectedPlace ? placeView(selectedPlace) : null;
+      : selectedPlace ? placeView(selectedPlace)
+        : dossier ? knowledgeView(dossier, state.year) : null;
+
+  /* 旧链接（territory/division/place 参数）在图层载入后换算为对象 ID。 */
+  useEffect(() => {
+    const legacy = state.legacy;
+    if (!legacy) return;
+    const ready = legacy.layer === 'territory' ? !frame.loading && Boolean(index) : legacy.layer === 'division' ? !divisionFrame.loading && Boolean(divisionIndex) : Boolean(placeData);
+    if (!ready) return;
+    let id = '';
+    if (legacy.layer === 'territory') { const record = frame.features.find(item => item.properties.id === legacy.id); if (record) id = territoryObjectId(record); }
+    else if (legacy.layer === 'division') { const record = divisionFrame.features.find(item => item.properties.id === legacy.id); if (record) id = divisionObjectId(record); }
+    else { const record = placeData?.places.find(item => item.id === legacy.id); if (record) id = placeObjectId(record); }
+    update({ focus: id, legacy: undefined }, true);
+  }, [state.legacy, frame.loading, frame.features, divisionFrame.loading, divisionFrame.features, placeData, index, divisionIndex, update]);
 
   const minYear = index?.dataset.minYear ?? -3400;
   const maxYear = index?.dataset.maxYear ?? 1912;
@@ -163,17 +186,41 @@ export function App() {
     if (!target) return;
     setFocusRequest('bounds' in target ? { bounds: target.bounds, maximumZoom: target.maxZoom, nonce: ++focusNonce.current } : { point: target.point, zoom: target.zoom, nonce: ++focusNonce.current });
   }, []);
+  const open = useCallback((id: string) => { setTrail([]); update({ focus: id, legacy: undefined }); setNowOpen(false); }, [update]);
+  const placesById = useMemo(() => new Map(activePlaces.map(place => [place.id, place])), [activePlaces]);
   const selectPlace = useCallback((id: string) => {
-    update({ place: id, territory: '', division: '' });
+    const place = placesById.get(id);
+    if (!place) return;
+    open(placeObjectId(place));
     setShowPlaces(true);
-    setNowOpen(false);
-  }, [update]);
-  const selectTerritory = useCallback((id: string) => { update({ territory: id, place: '', division: '' }); setShowTerritories(true); setNowOpen(false); }, [update]);
-  const selectDivision = useCallback((id: string) => { update({ division: id, place: '', territory: '' }); setShowDivisions(true); setNowOpen(false); }, [update]);
+  }, [open, placesById]);
+  const selectTerritory = useCallback((id: string) => {
+    const territory = frame.features.find(item => item.properties.id === id);
+    if (territory) { open(territoryObjectId(territory)); setShowTerritories(true); }
+  }, [open, frame.features]);
+  const selectDivision = useCallback((id: string) => {
+    const division = divisionFrame.features.find(item => item.properties.id === id);
+    if (division) { open(divisionObjectId(division)); setShowDivisions(true); }
+  }, [open, divisionFrame.features]);
   const pickTerritory = (territory: Territory) => { selectTerritory(territory.properties.id); focus({ bounds: territory.properties.bbox, maxZoom: 6 }); };
   const pickDivision = (division: Division) => { selectDivision(division.properties.id); focus(divisionView(division).focus); };
   const pickPlace = (place: HistoricalPlace) => { selectPlace(place.id); focus(placeView(place).focus); };
-  const setYear = useCallback((year: number, replace = false) => update({ year: year === 0 ? 1 : year, place: '', territory: '', division: '' }, replace), [update]);
+  /** 卷宗内跳到关联对象：记下来处；目标有点位时镜头随行。 */
+  const openFromFolio = (id: string, target?: KnowledgeObject) => {
+    if (view) setTrail(previous => [...previous, { id: view.ref.id, title: view.title }]);
+    update({ focus: id });
+    const point = target ? pointNear(target, state.year, true) : null;
+    if (point) focus({ point, zoom: 6 });
+    if (target?.type === 'place') setShowPlaces(true);
+  };
+  const goBack = () => {
+    const previous = trail[trail.length - 1];
+    if (!previous) return;
+    setTrail(trail.slice(0, -1));
+    update({ focus: previous.id });
+  };
+  const closeFolio = () => { setTrail([]); update({ focus: '', legacy: undefined }); };
+  const setYear = useCallback((year: number, replace = false) => update({ year: year === 0 ? 1 : year }, replace), [update]);
 
   const sourceUrl = safeSourceUrl(index?.dataset.sourceUrl);
   return <main className={`atlas-app ${view ? 'has-folio' : ''}`}>
@@ -187,7 +234,7 @@ export function App() {
     />
 
     <header className="topbar">
-      <a className="brand" href="/" onClick={event => { event.preventDefault(); update({ query: '', place: '', territory: '', division: '', camera: homeCamera }); }}>
+      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera }); }}>
         <RedSeal chars={['长', '九', '歌', '州']} label="九州长歌" />
         <span><b>九州长歌</b><small>史前至一九一二 · 中国及周边</small></span>
       </a>
@@ -214,7 +261,9 @@ export function App() {
       selectedDivision={selectedDivision?.properties.id || ''} onSelectDivision={pickDivision}
       coverageGaps={coverageGaps} open={nowOpen} onClose={() => setNowOpen(false)} />
 
-    {view && <Folio view={view} registry={registry} onClose={() => update({ territory: '', division: '', place: '' })} onFocus={() => focus(view.focus)} />}
+    {view && <Folio view={view} registry={registry} year={state.year} dossier={dossier} dossierState={dossierState} related={related}
+      back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio} onYear={year => setYear(year)}
+      onClose={closeFolio} onFocus={() => focus(view.focus)} />}
 
     <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={index?.changeYears || []} onYear={setYear} />
     {loading && <div className="map-toast" role="status"><span className="loading-dot" />正在展开 {compactYear(state.year)} 年</div>}
