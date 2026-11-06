@@ -374,6 +374,45 @@ class KnowledgeStore:
                 "sources": self.many("sources", source_ids)}
 
 
+    def claim_page(self, *, start: int | None, end: int | None, types: list[str] | None,
+                   properties: list[str] | None, certainty: str | None,
+                   limit: int, offset: int) -> dict[str, Any]:
+        """Claims filtered by subject type and by their own time (a time value, else validTime)."""
+        clause = f" WHERE s.type IN ({','.join('?' * len(types))})" if types else ""
+        rows = self.connection.execute(
+            "SELECT r.payload, o.payload FROM claims c "
+            "JOIN records r ON r.kind='claims' AND r.id=c.id "
+            "JOIN records o ON o.kind='objects' AND o.id=c.subject_id "
+            "JOIN objects s ON s.id=c.subject_id" + clause, types or [],
+        )
+        items = []
+        for claim_json, subject_json in rows:
+            claim = json.loads(claim_json)
+            if properties and claim.get("property") not in properties:
+                continue
+            if certainty and claim["certainty"] != certainty:
+                continue
+            value_time = (claim.get("value") or {}).get("time")
+            raw = value_time or claim.get("validTime")
+            first, last = time_bounds(HistoricalTime.model_validate(raw)) if raw else (None, None)
+            if start is not None or end is not None:
+                if first is None and last is None:
+                    continue
+                if (end is not None and first is not None and first > end) or (
+                    start is not None and last is not None and last < start
+                ):
+                    continue
+            subject = json.loads(subject_json)
+            summary = ("id", "type", "name", "names", "validTime")
+            items.append({"claim": claim, "startYear": first, "endYear": last,
+                          "subject": {key: subject[key] for key in summary}})
+        items.sort(key=lambda item: (
+            item["startYear"] if item["startYear"] is not None else float("inf"),
+            item["subject"]["id"], item["claim"]["id"],
+        ))
+        return {"items": items[offset:offset + limit], "total": len(items),
+                "limit": limit, "offset": offset}
+
     def listing(self, kind: str) -> list[dict[str, Any]]:
         return [json.loads(row[0]) for row in self.connection.execute(
             "SELECT payload FROM records WHERE kind=? ORDER BY id", (kind,)

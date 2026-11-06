@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { HistoryMap, type FocusRequest, type MapMark } from './HistoryMap';
-import { atlasUrl, defaultRegionBounds, homeCamera, readAtlasState, regionCamera, safeSourceUrl, useAtlas, type AtlasState, type Camera, type HistoricalPlace } from './atlas';
+import { atlasUrl, defaultRegionBounds, homeCamera, readAtlasState, regionCamera, safeSourceUrl, useAtlas, type AtlasState, type Camera, type HistoricalPlace, type LensId } from './atlas';
 import { useTerritories, useTerritoryIndex, type Territory } from './territories';
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
 import { activeEntries, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
@@ -12,6 +12,7 @@ import { NowPanel, type PolityRow, type RegimeChip } from './components/NowPanel
 import { SearchBox } from './components/SearchBox';
 import { TimeSpine, type YearRange } from './components/TimeSpine';
 import { AboutPanel } from './components/AboutPanel';
+import { ChronicleLens, PeopleLens } from './components/Lenses';
 import { RedSeal } from './components/marks';
 
 function uniqueEntities(features: Territory[]) {
@@ -174,7 +175,7 @@ export function App() {
   const loading = !indexError && frame.loading;
   const loadError = indexError || frame.error;
   const divisionState = !showDivisions ? 'off' : divisionIndexError || divisionFrame.error ? 'error' : divisionFrame.loading ? 'loading' : 'ready';
-  const padding = wide ? { left: 60, right: view ? 400 : 60, top: 110, bottom: 130 } : { left: 24, right: 24, top: 120, bottom: view ? 340 : 140 };
+  const padding = wide ? { left: state.lens !== 'map' ? 560 : 60, right: view ? 400 : 60, top: 110, bottom: 130 } : { left: 24, right: 24, top: 120, bottom: view ? 340 : 140 };
 
   const onCamera = useCallback((camera: Camera) => {
     if (camera.lng !== latest.current.camera.lng || camera.lat !== latest.current.camera.lat || camera.zoom !== latest.current.camera.zoom) update({ camera }, true);
@@ -337,7 +338,12 @@ export function App() {
   const onSpineEvent = (entry: TimelineEntry) => openEvent(entry.object.id, entry.startYear);
 
   const sourceUrl = safeSourceUrl(index?.dataset.sourceUrl);
-  return <main className={`atlas-app ${view ? 'has-folio' : ''}`}>
+  /* 透镜：年表、关系等浮在地图上的主面板；打开对象只改焦点（年表另改年份），不丢坐标 */
+  const lensTabs: { id: LensId; label: string }[] = [{ id: 'map', label: '地图' }, { id: 'chronicle', label: '年表' }, { id: 'people', label: '关系' }];
+  const setLensView = (id: LensId) => { update({ lens: id }); setNowOpen(false); };
+  const openFromLens = (id: string, year?: number) => { setTrail([]); update(year !== undefined && year !== state.year ? { focus: id, year } : { focus: id }); };
+
+  return <main className={`atlas-app ${view ? 'has-folio' : ''} ${state.lens !== 'map' ? 'has-lens' : ''}`}>
     <HistoryMap
       places={showPlaces || query ? (query ? placeMatches : activePlaces) : []} territories={coloredTerritories} divisions={divisionFrame.features}
       selected={selectedPlace?.id || ''} selectedTerritory={selectedTerritory?.properties.id || ''} selectedDivision={selectedDivision?.properties.id || ''}
@@ -350,12 +356,13 @@ export function App() {
     <p className="map-caveat">疆域为来源概图 · 空白不表示无人管辖 · 河道地势为现代地理</p>
 
     <header className="topbar">
-      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera }); }}>
+      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera, lens: 'map' }); }}>
         <RedSeal chars={['长', '九', '歌', '州']} label="九州长歌" />
         <span><b>九州长歌</b><small>史前至一九一二 · 中国及周边</small></span>
       </a>
       <nav className="lenses" aria-label="视图">
-        <span className="lens is-active" aria-current="page">地图</span>
+        {lensTabs.map(tab => <button key={tab.id} type="button" className={`lens ${state.lens === tab.id ? 'is-active' : ''}`}
+          aria-current={state.lens === tab.id ? 'page' : undefined} onClick={() => setLensView(tab.id)}>{tab.label}</button>)}
         <i aria-hidden="true" />
         <button type="button" className="lens" onClick={() => setAboutOpen(true)}>数据说明</button>
       </nav>
@@ -368,17 +375,22 @@ export function App() {
         <button type="button" aria-pressed={showDivisions} onClick={() => setShowDivisions(!showDivisions)}>区划</button>
         <button type="button" aria-pressed={showPlaces} onClick={() => setShowPlaces(!showPlaces)}>地名</button>
       </div>
-      <button type="button" className="now-toggle" onClick={() => setNowOpen(!nowOpen)} aria-expanded={nowOpen}>此刻</button>
+      <button type="button" className="now-toggle" onClick={() => { if (state.lens !== 'map') update({ lens: 'map' }); setNowOpen(state.lens !== 'map' || !nowOpen); }} aria-expanded={nowOpen}>此刻</button>
     </header>
 
-    <NowPanel year={state.year} chronology={chronology} registry={registry} polities={polityRows}
+    {state.lens === 'chronicle' && <ChronicleLens range={lens || eraRange} year={state.year} registry={registry} focusId={focusId}
+      onOpen={openFromLens} onClose={() => setLensView('map')} />}
+    {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} registry={registry}
+      onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}
+
+    {state.lens === 'map' && <NowPanel year={state.year} chronology={chronology} registry={registry} polities={polityRows}
       regimes={regimes} events={eventsThisYear} eventState={timeline ? 'ready' : timelineError ? 'unavailable' : 'loading'}
       focusId={focusId} onOpenObject={openObject}
       polityState={loadError ? 'error' : loading ? 'loading' : 'ready'} onRetry={() => { if (indexError) retryIndex(); else frame.retry(); }}
       selectedEntity={selectedTerritory?.properties.entityId || ''} onSelectPolity={pickTerritory}
       divisions={divisionListing.items} divisionLabel={divisionLabel} divisionState={divisionState}
       selectedDivision={selectedDivision?.properties.id || ''} onSelectDivision={pickDivision}
-      coverageGaps={coverageGaps} open={nowOpen} onClose={() => setNowOpen(false)} />
+      coverageGaps={coverageGaps} open={nowOpen} onClose={() => setNowOpen(false)} />}
 
     {view && <Folio view={view} registry={registry} year={state.year} dossier={dossier} dossierState={dossierState} related={related}
       back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio} onYear={year => setYear(year)}
