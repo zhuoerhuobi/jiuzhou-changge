@@ -1,23 +1,31 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { objectType, type ObjectTypeRegistry } from '../lib/catalog';
-import type { ObjectVersions, ObjectView } from '../lib/objects';
-import { spanLabel } from '../lib/time';
-import { CrossIcon, EvidenceMark, Ornament, RedSeal, Seal } from './marks';
+import {
+  certaintyLabel, claimKindLabel, covers, evidenceRelationLabel, nameAt, relationGroups, timeBounds, timeLabel,
+  type Claim, type Dossier, type KnowledgeObject, type RelatedObjects,
+} from '../lib/knowledge';
+import type { ObjectVersions, ObjectView, SourceLink } from '../lib/objects';
+import { compactYear, spanLabel } from '../lib/time';
+import { safeSourceUrl } from '../atlas';
+import { CrossIcon, EvidenceMark, Eyebrow, Ornament, RedSeal, Seal } from './marks';
 
-function VersionStrip({ versions, pigment }: { versions: ObjectVersions; pigment?: string }) {
+type Tab = 'summary' | 'relations' | 'evidence';
+export type DossierState = 'loading' | 'ready' | 'unavailable';
+
+function VersionStrip({ versions, pigment, onYear }: { versions: ObjectVersions; pigment?: string; onYear: (year: number) => void }) {
   const width = 300;
   const span = Math.max(1, versions.end + 1 - versions.start);
   const x = (year: number) => ((year - versions.start) / span) * width;
   const current = versions.current;
   return <div className="versions">
     <div className="versions-head"><span>{versions.label}</span><span>{spanLabel(versions.start, versions.end)}</span></div>
-    <svg viewBox={`0 0 ${width} 26`} role="img" aria-label={`${versions.label}，当前年份所在记录以深色标出`}>
+    <svg viewBox={`0 0 ${width} 26`} role="group" aria-label={`${versions.label}，当前年份所在记录以深色标出，点击一段转到该年`}>
       {versions.items.map(item => {
         const on = current !== undefined && item.start <= current && current <= item.end;
         return <rect key={`${item.start}-${item.end}`} x={x(item.start) + 0.6} y={6} height={11}
-          width={Math.max(1.4, x(item.end + 1) - x(item.start) - 1.2)}
-          style={{ fill: pigment || 'var(--ink-2)', fillOpacity: on ? 0.9 : 0.22 }}>
-          <title>{spanLabel(item.start, item.end)}</title>
+          width={Math.max(1.4, x(item.end + 1) - x(item.start) - 1.2)} className={on ? 'is-on' : undefined}
+          style={{ fill: pigment || 'var(--ink-2)', fillOpacity: on ? 0.9 : 0.22 }} onClick={() => { if (!on) onYear(item.start); }}>
+          <title>{spanLabel(item.start, item.end)}{on ? '' : ' · 点击转到'}</title>
         </rect>;
       })}
       {current !== undefined && current >= versions.start && current <= versions.end && <line x1={x(current)} x2={x(current)} y1={2} y2={21} className="versions-cursor" />}
@@ -25,13 +33,140 @@ function VersionStrip({ versions, pigment }: { versions: ObjectVersions; pigment
   </div>;
 }
 
-export function Folio({ view, registry, onClose, onFocus }: { view: ObjectView; registry: ObjectTypeRegistry | null; onClose: () => void; onFocus: () => void }) {
-  const [tab, setTab] = useState<'summary' | 'sources'>('summary');
+function SourceList({ sources }: { sources: SourceLink[] }) {
+  return <ul className="source-list">
+    {sources.map(source => <li key={source.title + (source.url || '')}>
+      {source.url ? <a href={source.url} target="_blank" rel="noreferrer">{source.title} <span aria-hidden="true">↗</span></a> : <span>{source.title}</span>}
+      {source.detail && <small>{source.detail}</small>}
+    </li>)}
+  </ul>;
+}
+
+/** 一条主张的证据：出处·版本·定位，摘录用楷体与叙述区分，判断说明单列。 */
+function ClaimEvidence({ claim, dossier }: { claim: Claim; dossier: Dossier }) {
+  const lookup = useMemo(() => ({
+    evidence: new Map(dossier.evidence.map(item => [item.id, item])),
+    editions: new Map(dossier.editions.map(item => [item.id, item])),
+    sources: new Map(dossier.sources.map(item => [item.id, item])),
+  }), [dossier]);
+  const items = claim.evidenceIds.map(id => lookup.evidence.get(id)).filter(item => item !== undefined);
+  if (!items.length) return <p className="claim-empty">这条陈述尚未登记证据。</p>;
+  return <ul className="evidence-list">
+    {items.map(item => {
+      const edition = lookup.editions.get(item.editionId);
+      const source = edition ? lookup.sources.get(edition.sourceId) : undefined;
+      const relation = evidenceRelationLabel[item.relation];
+      const url = safeSourceUrl(item.url || edition?.url || source?.url || undefined);
+      return <li key={item.id}>
+        <span className={`ev-rel ev-${item.relation}`} title={relation.label} aria-label={relation.label}>{relation.char}</span>
+        <div className="ev-body">
+          <p className="ev-source">
+            {url ? <a href={url} target="_blank" rel="noreferrer">{source?.title || '未登记来源'} <span aria-hidden="true">↗</span></a> : <b>{source?.title || '未登记来源'}</b>}
+            {edition && <small>{edition.label}</small>}
+          </p>
+          <p className="ev-locator">{item.locator}</p>
+          {item.excerpt && <blockquote className="ev-excerpt">{item.excerpt}</blockquote>}
+          {item.interpretation && <p className="ev-note"><b>判断</b>{item.interpretation}</p>}
+        </div>
+      </li>;
+    })}
+  </ul>;
+}
+
+function ClaimCard({ claim, dossier }: { claim: Claim; dossier: Dossier }) {
+  const certainty = certaintyLabel[claim.certainty];
+  return <article className="claim">
+    <header className="claim-head">
+      <span className={`claim-kind kind-${claim.kind}`}>{claimKindLabel[claim.kind]}</span>
+      <span className="claim-span">{timeLabel(claim.validTime)}</span>
+      {certainty && <span className="claim-certainty">{certainty}</span>}
+    </header>
+    <p className="claim-statement">{claim.statement}</p>
+    {claim.qualifiers && <p className="claim-qualifier">{claim.qualifiers}</p>}
+    <ClaimEvidence claim={claim} dossier={dossier} />
+  </article>;
+}
+
+function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | null; state: DossierState; year: number; extra: SourceLink[] }) {
+  const { current, others } = useMemo(() => {
+    const claims = [...(dossier?.claims || [])].sort((a, b) => (timeBounds(a.validTime)?.start ?? 0) - (timeBounds(b.validTime)?.start ?? 0));
+    const timeless = (claim: Claim) => !timeBounds(claim.validTime);
+    return {
+      current: claims.filter(claim => timeless(claim) || covers(claim.validTime, year)),
+      others: claims.filter(claim => !timeless(claim) && !covers(claim.validTime, year)),
+    };
+  }, [dossier, year]);
+  return <>
+    {state === 'loading' && <p className="folio-quiet">正在调取证据…</p>}
+    {state === 'unavailable' && <p className="folio-quiet">知识库暂不可用或尚未收录这个对象，下面只列出图层出处。</p>}
+    {dossier && <>
+      <Eyebrow aside={<span className="count">{current.length}</span>}>{compactYear(year)} 年的记载</Eyebrow>
+      {current.length ? current.map(claim => <ClaimCard key={claim.id} claim={claim} dossier={dossier} />)
+        : <p className="folio-quiet">本年没有关于这个对象的收录陈述。</p>}
+      {others.length > 0 && <details className="claim-others">
+        <summary>其他年份 · {others.length} 条</summary>
+        {others.map(claim => <details key={claim.id} className="claim-row">
+          <summary><span className="claim-span">{timeLabel(claim.validTime)}</span><span>{claim.statement}</span></summary>
+          <ClaimCard claim={claim} dossier={dossier} />
+        </details>)}
+      </details>}
+    </>}
+    {extra.length > 0 && <>
+      {dossier && <Ornament />}
+      <Eyebrow>{dossier ? '参考' : '出处'}</Eyebrow>
+      <SourceList sources={extra} />
+    </>}
+    {!dossier && state !== 'loading' && extra.length === 0 && <p className="folio-quiet">本条目尚未登记出处。</p>}
+  </>;
+}
+
+function RelationsPanel({ focusId, related, registry, year, onOpen }: {
+  focusId: string; related: RelatedObjects; registry: ObjectTypeRegistry | null; year: number; onOpen: (id: string, target?: KnowledgeObject) => void;
+}) {
+  const groups = useMemo(() => relationGroups(focusId, related, registry, year), [focusId, related, registry, year]);
+  return <>
+    {groups.map(group => <section key={group.label} className="relation-group">
+      <Eyebrow aside={<span className="count">{group.rows.length}</span>}>{group.label}</Eyebrow>
+      <ul className="relation-list">
+        {group.rows.map(row => <li key={row.relation.id} className={row.current ? undefined : 'is-other-year'}>
+          <button type="button" onClick={() => onOpen(row.otherId, row.other)}>
+            {row.other && <Seal registry={registry} type={row.other.type} size="sm" />}
+            <b>{row.other ? nameAt(row.other, year) : row.otherId}</b>
+            <small>{row.current ? row.span : `${row.span} · 非本年`}</small>
+          </button>
+        </li>)}
+      </ul>
+    </section>)}
+    {related.total > related.items.length && <p className="folio-quiet">共 {related.total} 条，这里列出前 {related.items.length} 条。</p>}
+  </>;
+}
+
+interface FolioProps {
+  view: ObjectView;
+  registry: ObjectTypeRegistry | null;
+  year: number;
+  dossier: Dossier | null;
+  dossierState: DossierState;
+  related: RelatedObjects | null;
+  back?: string;
+  onBack: () => void;
+  onOpen: (id: string, target?: KnowledgeObject) => void;
+  onYear: (year: number) => void;
+  onClose: () => void;
+  onFocus: () => void;
+}
+
+export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onFocus }: FolioProps) {
+  const [tab, setTab] = useState<Tab>('summary');
   useEffect(() => { setTab('summary'); }, [view.ref.id]);
   const definition = objectType(registry, view.type);
-  const sourceCount = view.sources.length;
+  const extra = dossier ? view.sources.filter(source => !source.dataset) : view.sources;
+  const evidenceCount = dossier ? dossier.claims.length : view.sources.length;
+  const hasRelations = Boolean(related && related.total > 0);
+  const active = tab === 'relations' && !hasRelations ? 'summary' : tab;
   const titleClass = view.title.length <= 2 ? 'folio-title is-short' : view.title.length <= 4 ? 'folio-title' : 'folio-title is-long';
   return <section className="folio paper" aria-label={`${view.title}卷宗`}>
+    {back && <button type="button" className="folio-back" onClick={onBack}><span aria-hidden="true">‹</span> {back}</button>}
     <header className="folio-top">
       <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>
       <span className="folio-kicker">卷 宗</span>
@@ -42,31 +177,29 @@ export function Folio({ view, registry, onClose, onFocus }: { view: ObjectView; 
       {definition && <RedSeal chars={[definition.seal]} label={definition.label} />}
     </div>
     {view.subtitle && <p className="folio-subtitle">{view.subtitle}</p>}
-    {view.span && <p className="folio-span">{view.span.label} {spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => setTab('sources')} label="查看分期依据" />}</p>}
+    {view.span && <p className="folio-span">{view.span.label} {spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => setTab('evidence')} label="查看分期依据" />}</p>}
     <div className="folio-tabs" role="tablist" aria-label="卷宗内容">
-      <button type="button" role="tab" aria-selected={tab === 'summary'} onClick={() => setTab('summary')}>概要</button>
+      <button type="button" role="tab" aria-selected={active === 'summary'} onClick={() => setTab('summary')}>概要</button>
+      {hasRelations && <><i aria-hidden="true" /><button type="button" role="tab" aria-selected={active === 'relations'} onClick={() => setTab('relations')}>关系 {related!.total}</button></>}
       <i aria-hidden="true" />
-      <button type="button" role="tab" aria-selected={tab === 'sources'} onClick={() => setTab('sources')}>出处 {sourceCount}</button>
+      <button type="button" role="tab" aria-selected={active === 'evidence'} onClick={() => setTab('evidence')}>证据 {evidenceCount}</button>
     </div>
     <div className="folio-body">
-      {tab === 'summary' ? <>
+      {active === 'summary' && <>
         <dl className="facts">
           {view.facts.map(fact => <div key={fact.label} className={fact.missing ? 'is-missing' : undefined}>
             <dt>{fact.label}</dt><dd>{fact.value}{fact.note && <small>{fact.note}</small>}</dd>
           </div>)}
         </dl>
-        {view.versions && <><Ornament /><VersionStrip versions={view.versions} pigment={view.pigment} /></>}
-        {view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('sources')} />}</p>)}
-      </> : <ul className="source-list">
-        {view.sources.map(source => <li key={source.title + (source.url || '')}>
-          {source.url ? <a href={source.url} target="_blank" rel="noreferrer">{source.title} <span aria-hidden="true">↗</span></a> : <span>{source.title}</span>}
-          {source.detail && <small>{source.detail}</small>}
-        </li>)}
-        {sourceCount === 0 && <li className="is-missing">本条目尚未登记出处。</li>}
-      </ul>}
+        {view.versions && <><Ornament /><VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} /></>}
+        {view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('evidence')} />}</p>)}
+      </>}
+      {active === 'relations' && related && <RelationsPanel focusId={view.ref.id} related={related} registry={registry} year={year} onOpen={onOpen} />}
+      {active === 'evidence' && <EvidencePanel dossier={dossier} state={dossierState} year={year} extra={extra} />}
     </div>
     <footer className="folio-actions">
-      <button type="button" className="brush-button" onClick={onFocus}>定 位</button>
+      {view.focus && <button type="button" className="brush-button" onClick={onFocus}>定 位</button>}
+      {view.nearestYear !== undefined && <button type="button" className="text-button folio-goto" onClick={() => onYear(view.nearestYear!)}>转到 {compactYear(view.nearestYear)} 年<span aria-hidden="true"> ›</span></button>}
     </footer>
   </section>;
 }

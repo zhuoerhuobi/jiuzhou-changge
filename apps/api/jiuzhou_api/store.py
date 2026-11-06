@@ -292,7 +292,9 @@ class KnowledgeStore:
 @contextmanager
 def open_store(path: Path | None = None) -> Iterator[KnowledgeStore]:
     target = path or database_path()
-    connection = sqlite3.connect(target.as_uri() + "?mode=ro", uri=True)
+    # FastAPI may run the dependency and the endpoint on different worker threads; the
+    # connection is per request, read-only and used sequentially, so sharing it is safe.
+    connection = sqlite3.connect(target.as_uri() + "?mode=ro", uri=True, check_same_thread=False)
     try:
         connection.execute("PRAGMA query_only=ON")
         if connection.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION:
