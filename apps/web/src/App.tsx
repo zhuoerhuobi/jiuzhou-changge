@@ -5,7 +5,7 @@ import { useTerritories, useTerritoryIndex, type Territory } from './territories
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
 import { activeEntries, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
 import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, type ObjectView } from './lib/objects';
-import { covers, pointNear, timeBounds, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, type KnowledgeObject, type TimelineEntry } from './lib/knowledge';
+import { covers, pointNear, timeBounds, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTour, useTours, type KnowledgeObject, type TimelineEntry } from './lib/knowledge';
 import { compactYear } from './lib/time';
 import { Folio, type DossierState } from './components/Folio';
 import { NowPanel, type PolityRow, type RegimeChip } from './components/NowPanel';
@@ -14,6 +14,7 @@ import { TimeSpine, type YearRange } from './components/TimeSpine';
 import { AboutPanel } from './components/AboutPanel';
 import { ChronicleLens, PeopleLens, SourcesLens } from './components/Lenses';
 import { CultureLens } from './components/Topics';
+import { TourBar } from './components/TourBar';
 import { RedSeal } from './components/marks';
 
 function uniqueEntities(features: Territory[]) {
@@ -176,7 +177,7 @@ export function App() {
   const loading = !indexError && frame.loading;
   const loadError = indexError || frame.error;
   const divisionState = !showDivisions ? 'off' : divisionIndexError || divisionFrame.error ? 'error' : divisionFrame.loading ? 'loading' : 'ready';
-  const padding = wide ? { left: state.lens !== 'map' ? 560 : 60, right: view ? 400 : 60, top: 110, bottom: 130 } : { left: 24, right: 24, top: 120, bottom: view ? 340 : 140 };
+  const padding = wide ? { left: state.lens !== 'map' ? 560 : state.tour ? 420 : 60, right: view ? 400 : 60, top: 110, bottom: 130 } : { left: 24, right: 24, top: 120, bottom: view ? 340 : 140 };
 
   const onCamera = useCallback((camera: Camera) => {
     if (camera.lng !== latest.current.camera.lng || camera.lat !== latest.current.camera.lat || camera.zoom !== latest.current.camera.zoom) update({ camera }, true);
@@ -344,7 +345,38 @@ export function App() {
   const setLensView = (id: LensId) => { update({ lens: id }); setNowOpen(false); };
   const openFromLens = (id: string, year?: number) => { setTrail([]); update(year !== undefined && year !== state.year ? { focus: id, year } : { focus: id }); };
 
-  return <main className={`atlas-app ${view ? 'has-folio' : ''} ${state.lens !== 'map' ? 'has-lens' : ''}`}>
+  /* 导览：每一步设定年份与焦点；焦点本年有点位时镜头随行 */
+  const { data: tours } = useTours();
+  const { data: tourView, error: tourError } = useTour(state.tour || null);
+  const tourActive = Boolean(state.tour) && state.lens === 'map';
+  const goStep = (index: number) => {
+    const step = tourView?.tour.steps[index - 1];
+    if (!tourView || !step) return;
+    setTrail([]);
+    setNowOpen(false);
+    const year = step.year ?? state.year;
+    update({ lens: 'map', step: index, year, focus: step.focusId || '' });
+    const target = tourView.objects.find(item => item.id === step.focusId);
+    const point = target ? pointNear(target, year, true) : null;
+    if (point) focus({ point, zoom: 6 });
+  };
+  const pendingStep = useRef(0);
+  useEffect(() => {
+    if (!pendingStep.current || tourView?.tour.id !== state.tour) return;
+    const index = pendingStep.current;
+    pendingStep.current = 0;
+    goStep(index);
+  });
+  const startTour = () => {
+    if (state.tour) { setLensView('map'); return; }
+    const id = tours?.[0]?.id;
+    if (!id) return;
+    pendingStep.current = 1;
+    update({ tour: id, step: 1, lens: 'map' });
+  };
+  const closeTour = () => update({ tour: '', step: 1 });
+
+  return <main className={`atlas-app ${view ? 'has-folio' : ''} ${state.lens !== 'map' ? 'has-lens' : ''} ${tourActive ? 'has-tour' : ''}`}>
     <HistoryMap
       places={showPlaces || query ? (query ? placeMatches : activePlaces) : []} territories={coloredTerritories} divisions={divisionFrame.features}
       selected={selectedPlace?.id || ''} selectedTerritory={selectedTerritory?.properties.id || ''} selectedDivision={selectedDivision?.properties.id || ''}
@@ -357,7 +389,7 @@ export function App() {
     <p className="map-caveat">疆域为来源概图 · 空白不表示无人管辖 · 河道地势为现代地理</p>
 
     <header className="topbar">
-      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera, lens: 'map' }); }}>
+      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera, lens: 'map', tour: '', step: 1 }); }}>
         <RedSeal chars={['长', '九', '歌', '州']} label="九州长歌" />
         <span><b>九州长歌</b><small>史前至一九一二 · 中国及周边</small></span>
       </a>
@@ -365,6 +397,8 @@ export function App() {
         {lensTabs.map(tab => <button key={tab.id} type="button" className={`lens ${state.lens === tab.id ? 'is-active' : ''}`}
           aria-current={state.lens === tab.id ? 'page' : undefined} onClick={() => setLensView(tab.id)}>{tab.label}</button>)}
         <i aria-hidden="true" />
+        {tours && tours.length > 0 && <button type="button" className={`lens ${tourActive ? 'is-active' : ''}`} aria-pressed={tourActive} onClick={startTour}>
+          导览{state.tour && tourView ? <small className="lens-step">{state.step}/{tourView.tour.steps.length}</small> : null}</button>}
         <button type="button" className="lens" onClick={() => setAboutOpen(true)}>数据说明</button>
       </nav>
       <SearchBox year={state.year} query={state.query} onQuery={value => update({ query: value }, true)} registry={registry}
@@ -387,7 +421,9 @@ export function App() {
       onYear={year => setYear(year)} onClose={() => setLensView('map')} />}
     {state.lens === 'sources' && <SourcesLens registry={registry} onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}
 
-    {state.lens === 'map' && <NowPanel year={state.year} chronology={chronology} registry={registry} polities={polityRows}
+    {tourActive && <TourBar view={tourView} error={tourError} step={state.step} registry={registry}
+      onStep={goStep} onOpen={id => openFromLens(id)} onClose={closeTour} />}
+    {state.lens === 'map' && !state.tour && <NowPanel year={state.year} chronology={chronology} registry={registry} polities={polityRows}
       regimes={regimes} events={eventsThisYear} eventState={timeline ? 'ready' : timelineError ? 'unavailable' : 'loading'}
       focusId={focusId} onOpenObject={openObject}
       polityState={loadError ? 'error' : loading ? 'loading' : 'ready'} onRetry={() => { if (indexError) retryIndex(); else frame.retry(); }}

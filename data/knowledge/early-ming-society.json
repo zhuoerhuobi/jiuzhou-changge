@@ -1104,6 +1104,13 @@
       "method": "AI（Claude）依本库已收录的主张编写专题导语与分节文字；每节列出所据主张，不新增史实，不引原文。",
       "inputs": {},
       "note": "M2 文明专题的整理文字，与材料记载分开保存。"
+    },
+    {
+      "id": "early-ming-tour-v1",
+      "importedAt": "2026-11-06T13:30:00Z",
+      "method": "AI（Claude）依本库已收录的主张编写导览各步的串联文字；每步列出所据主张，不新增史实，不引原文。",
+      "inputs": {},
+      "note": "M2 导览“从红巾到洪武”。"
     }
   ],
   "topics": [
@@ -1225,6 +1232,143 @@
         "aiAssisted": true,
         "note": "由 Claude 整理。"
       }
+    }
+  ],
+  "tours": [
+    {
+      "id": "ems-tour-red-turban-to-hongwu",
+      "createdAt": "2026-11-06T13:30:00Z",
+      "updatedAt": "2026-11-06T13:30:00Z",
+      "importBatchId": "early-ming-tour-v1",
+      "title": "从红巾到洪武",
+      "summary": "九步走过本库收录的元末明初：从颍州起事、群雄相争，到明初的户籍与军制。每一步只用已收录的记载，并列出所据。",
+      "topicId": null,
+      "reviewStatus": "draft",
+      "authoring": {
+        "method": "依本库已收录的主张选取九个时点，编写串联文字；每步列出所据主张，不新增史实，有不同记载时并列说明。",
+        "aiAssisted": true,
+        "note": "由 Claude 整理。"
+      },
+      "steps": [
+        {
+          "title": "颍州起事",
+          "text": "至正十一年（1351），《元史》记刘福通以红巾为号起兵，攻陷颍州；韩山童在起兵前事泄被捕。",
+          "year": 1351,
+          "focusId": "ym-event-red-turban-1351",
+          "objectIds": [
+            "ym-person-liu-futong",
+            "ym-person-han-shantong"
+          ],
+          "claimIds": [
+            "ym-claim-event-red-turban-1351",
+            "ym-claim-outcome-red-turban-1351"
+          ]
+        },
+        {
+          "title": "投奔郭子兴",
+          "text": "至正十二年（1352），郭子兴据濠州，朱元璋前往投奔，被收于帐下；郭子兴又把所抚养的马公之女嫁给他。濠州本库暂无可靠点位，地图上不标。",
+          "year": 1352,
+          "focusId": "ym-person-zhu-yuanzhang",
+          "objectIds": [
+            "ym-person-guo-zixing"
+          ],
+          "claimIds": [
+            "ems-claim-zhu-joins-guo",
+            "ems-claim-zhu-marries-ma"
+          ]
+        },
+        {
+          "title": "取集庆",
+          "text": "至正十六年（1356），朱元璋攻取集庆路，改为应天府。",
+          "year": 1356,
+          "focusId": "ym-event-jiqing-1356",
+          "objectIds": [],
+          "claimIds": [
+            "ym-claim-event-jiqing-1356"
+          ]
+        },
+        {
+          "title": "鄱阳湖之战",
+          "text": "至正二十三年七月至八月（1363），朱元璋与陈友谅在鄱阳湖交战。陈友谅军败，本人中流矢而死，张定边携陈理退往武昌。",
+          "year": 1363,
+          "focusId": "ym-event-poyang-1363",
+          "objectIds": [
+            "ym-person-chen-youliang"
+          ],
+          "claimIds": [
+            "ym-claim-poyang-time",
+            "ym-claim-poyang-outcome"
+          ]
+        },
+        {
+          "title": "韩林儿之死",
+          "text": "至正二十六年（1366），韩林儿死，死因记载不一：《明史》本传以“或曰”记廖永忠沉舟，《庚申外史》记遇风浪舟没，《国初群雄事略》转引《通鉴博论》记廖永忠沉舟。几种说法并列，本库不裁定。",
+          "year": 1366,
+          "focusId": "ym-event-han-death-1366",
+          "objectIds": [
+            "ym-person-han-liner"
+          ],
+          "claimIds": [
+            "ym-claim-han-death-violence",
+            "ym-claim-han-death-storm",
+            "ym-claim-han-death-deliberate"
+          ]
+        },
+        {
+          "title": "明朝建立",
+          "text": "洪武元年（1368），朱元璋在应天即帝位，定应天为南京。同年徐达率军入元都，元帝此前已北走。大都本库暂无可靠点位，地图上不标。",
+          "year": 1368,
+          "focusId": "ym-event-dadu-1368",
+          "objectIds": [
+            "cliopatria-c5139bd2ce946639",
+            "ym-person-xu-da"
+          ],
+          "claimIds": [
+            "ym-claim-ming-capital",
+            "ym-claim-event-dadu-1368"
+          ]
+        },
+        {
+          "title": "胡惟庸案与罢中书省",
+          "text": "洪武十三年（1380），《明史》记胡惟庸等以谋反罪被诛，随后罢中书省、废丞相。谋反是官修史书所记的罪名，不等于已经证实。",
+          "year": 1380,
+          "focusId": "ym-event-hu-case-1380",
+          "objectIds": [
+            "ym-person-hu-weiyong",
+            "ym-institution-secretariat"
+          ],
+          "claimIds": [
+            "ym-claim-event-hu-case-1380",
+            "ym-claim-abolish-secretariat"
+          ]
+        },
+        {
+          "title": "编赋役黄册",
+          "text": "洪武十四年（1381），诏天下编赋役黄册：一百一十户为一里，分十甲，里长、甲首每年轮役，十年一周。详见文明专题“户籍与赋役”。",
+          "year": 1381,
+          "focusId": "ym-institution-yellow-registers",
+          "objectIds": [],
+          "claimIds": [
+            "ym-claim-institution-yellow-registers",
+            "ems-claim-painian"
+          ]
+        },
+        {
+          "title": "户口与卫所",
+          "text": "洪武二十六年（1393），《明史》记天下在籍户 10,652,870、口 60,545,812；同年定天下内外卫 329、守御千户所 65。前者是官方登记数，后者是制度规定的设置数，都不等于实际人口或实有兵额。详见文明专题。",
+          "year": 1393,
+          "focusId": "ym-institution-wei-suo",
+          "objectIds": [
+            "cliopatria-c5139bd2ce946639"
+          ],
+          "claimIds": [
+            "ems-claim-households-1393",
+            "ems-claim-population-1393",
+            "ems-claim-count-wei-1393",
+            "ems-claim-count-suo-1393"
+          ]
+        }
+      ]
     }
   ]
 }
