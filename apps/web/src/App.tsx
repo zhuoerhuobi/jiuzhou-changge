@@ -1,16 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { HistoryMap, type FocusRequest } from './HistoryMap';
+import { HistoryMap, type FocusRequest, type MapMark } from './HistoryMap';
 import { atlasUrl, defaultRegionBounds, homeCamera, readAtlasState, regionCamera, safeSourceUrl, useAtlas, type AtlasState, type Camera, type HistoricalPlace } from './atlas';
 import { useTerritories, useTerritoryIndex, type Territory } from './territories';
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
-import { useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
+import { activeEntries, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
 import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, type ObjectView } from './lib/objects';
-import { covers, pointNear, timeBounds, useDossier, useRelations, type KnowledgeObject } from './lib/knowledge';
+import { covers, pointNear, timeBounds, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, type KnowledgeObject, type TimelineEntry } from './lib/knowledge';
 import { compactYear } from './lib/time';
 import { Folio, type DossierState } from './components/Folio';
-import { NowPanel, type PolityRow } from './components/NowPanel';
+import { NowPanel, type PolityRow, type RegimeChip } from './components/NowPanel';
 import { SearchBox } from './components/SearchBox';
-import { TimeSpine } from './components/TimeSpine';
+import { TimeSpine, type YearRange } from './components/TimeSpine';
 import { AboutPanel } from './components/AboutPanel';
 import { RedSeal } from './components/marks';
 
@@ -174,7 +174,7 @@ export function App() {
   const loading = !indexError && frame.loading;
   const loadError = indexError || frame.error;
   const divisionState = !showDivisions ? 'off' : divisionIndexError || divisionFrame.error ? 'error' : divisionFrame.loading ? 'loading' : 'ready';
-  const padding = wide ? { left: 360, right: view ? 400 : 60, top: 100, bottom: 120 } : { left: 24, right: 24, top: 120, bottom: view ? 340 : 140 };
+  const padding = wide ? { left: 60, right: view ? 400 : 60, top: 110, bottom: 130 } : { left: 24, right: 24, top: 120, bottom: view ? 340 : 140 };
 
   const onCamera = useCallback((camera: Camera) => {
     if (camera.lng !== latest.current.camera.lng || camera.lat !== latest.current.camera.lat || camera.zoom !== latest.current.camera.zoom) update({ camera }, true);
@@ -225,6 +225,106 @@ export function App() {
   const closeFolio = () => { setTrail([]); update({ focus: '', legacy: undefined }); };
   const setYear = useCallback((year: number, replace = false) => update({ year: year === 0 ? 1 : year }, replace), [update]);
 
+  /* ---------- F3：时间脊近景、本年事件、地图印记、此刻签、全类型搜索 ---------- */
+  const [lens, setLens] = useState<YearRange | null>(null);
+  const autoLens = useRef(false);
+  const era = chronology?.eras.find(item => item.startYear <= state.year && state.year <= item.endYear);
+  const eraRange = useMemo(() => (era ? { start: era.startYear, end: era.endYear } : null), [era]);
+  /* 一次请求同时供时间脊事件轨与此刻签：近景时取视窗，全史时取当前朝代 */
+  const { data: timeline, error: timelineError } = useTimeline(lens || eraRange);
+  const eventsThisYear = useMemo(() => timeline?.items.filter(entry => (entry.startYear ?? Infinity) <= state.year && state.year <= (entry.endYear ?? entry.startYear ?? -Infinity)) || [], [timeline, state.year]);
+  /* 建议的近景：当前朝代收录事件的分布范围，前后留白，至少四十年；没有事件时取整个朝代 */
+  const suggestedLens = useMemo(() => {
+    const starts = (!lens && timeline?.items || []).flatMap(entry => (entry.startYear === null ? [] : [entry.startYear]));
+    const ends = (!lens && timeline?.items || []).flatMap(entry => (entry.endYear ?? entry.startYear ?? null) === null ? [] : [(entry.endYear ?? entry.startYear)!]);
+    if (!starts.length) return eraRange;
+    const first = Math.min(...starts);
+    const last = Math.max(...ends, ...starts);
+    const pad = Math.max(6, Math.ceil((40 - (last - first)) / 2));
+    const start = Math.max(minYear, first - pad);
+    const end = Math.min(maxYear, last + pad);
+    return { start: start === 0 ? -1 : start, end: end === 0 ? 1 : end };
+  }, [timeline, lens, eraRange, minYear, maxYear]);
+  /* 首次打开时，若当前朝代已有收录事件，直接进入近景，事件刻度才看得见 */
+  useEffect(() => {
+    if (autoLens.current || !timeline || !eraRange) return;
+    autoLens.current = true;
+    if (!lens && timeline.total > 0 && suggestedLens) setLens(suggestedLens);
+  }, [timeline, eraRange, lens, suggestedLens]);
+  /* 年份走出近景视窗时，视窗跟随平移 */
+  useEffect(() => {
+    if (!lens || (state.year >= lens.start && state.year <= lens.end)) return;
+    const span = lens.end - lens.start;
+    const start = Math.max(minYear, Math.min(maxYear - span, state.year - Math.round(span / 2)));
+    setLens({ start: start === 0 ? 1 : start, end: start + span === 0 ? 1 : start + span });
+  }, [state.year, lens, minYear, maxYear]);
+
+  const { data: points } = useEventPoints(state.year);
+  const pointOf = useCallback((id: string) => points?.features.find(feature => feature.properties.objectId === id)?.geometry.coordinates || null, [points]);
+  /** 打开一个事件：时间跳到事件起年，镜头只在本年有点位时随行。 */
+  const openEvent = (id: string, start: number | null) => {
+    setTrail([]);
+    setNowOpen(false);
+    const year = start !== null && start !== state.year ? start : state.year;
+    update(year !== state.year ? { focus: id, year } : { focus: id });
+    const point = year === state.year ? pointOf(id) : null;
+    if (point) focus({ point, zoom: 6 });
+  };
+  const openObject = (id: string) => {
+    const entry = timeline?.items.find(item => item.object.id === id);
+    if (entry) { openEvent(id, entry.startYear); return; }
+    open(id);
+    const point = pointOf(id);
+    if (point) focus({ point, zoom: 6 });
+  };
+
+  /* 地图印记：聚焦人物（或其他有经历的对象）时显示其经历编号点，不连线；否则显示本年事件 */
+  const marks: MapMark[] = useMemo(() => {
+    const career = view?.career && view.type !== 'event' ? view.career : null;
+    if (career && career.length && related) {
+      const objects = new Map(related.objects.map(item => [item.id, item]));
+      return career.flatMap((step, index) => {
+        const target = objects.get(step.id);
+        const footprint = target?.footprints.find(item => item.form === 'point' && item.longitude != null && item.latitude != null);
+        if (!footprint) return [];
+        return [{
+          key: `trace:${step.id}`, objectId: step.id, lngLat: [footprint.longitude!, footprint.latitude!] as [number, number], kind: 'trace' as const,
+          label: step.name, note: step.start !== null ? compactYear(step.start) : undefined, order: index + 1,
+          approximate: footprint.precision !== 'exact', selected: false,
+        }];
+      });
+    }
+    const seen = new Set<string>();
+    return (points?.features || []).flatMap(feature => {
+      const id = feature.properties.objectId;
+      if (seen.has(id)) return [];
+      seen.add(id);
+      return [{
+        key: feature.id, objectId: id, lngLat: feature.geometry.coordinates, kind: 'event' as const, label: feature.properties.name,
+        approximate: feature.properties.precision !== 'exact', selected: id === focusId,
+      }];
+    });
+  }, [view, related, points, focusId]);
+  const onSelectMark = (id: string) => {
+    const step = view?.career?.find(item => item.id === id);
+    if (step) { openFromFolio(id, related?.objects.find(item => item.id === id)); return; }
+    openObject(id);
+  };
+
+  /* 此刻签：年表中本年存续的政权，核对当年有无疆域记录 */
+  const regimes: RegimeChip[] = useMemo(() => activeEntries(chronology, state.year).filter(entry => entry.kind === 'regime').map(entry => {
+    const territory = entry.objectId ? coloredTerritories.find(item => territoryObjectId(item) === entry.objectId && item.properties.kind === 'polity') : undefined;
+    return { id: entry.id, name: entry.name, objectId: entry.objectId, territory, pigment: territory ? pigmentOf(territory) : undefined, selected: Boolean(entry.objectId && entry.objectId === focusId) };
+  }), [chronology, state.year, coloredTerritories, pigmentOf, focusId]);
+
+  const focusSpan = view?.span ? { start: view.span.start, end: view.span.end }
+    : view?.career?.length ? { start: Math.min(...view.career.map(step => step.start ?? Infinity)), end: Math.max(...view.career.map(step => step.start ?? -Infinity)) } : undefined;
+
+  const { data: found } = useObjectSearch(state.query);
+  const shownIds = new Set([...territoryMatches.map(territoryObjectId), ...divisionMatches.map(divisionObjectId), ...placeMatches.map(placeObjectId)]);
+  const objectMatches = (found?.items || []).filter(item => !shownIds.has(item.id)).slice(0, 8);
+  const onSpineEvent = (entry: TimelineEntry) => openEvent(entry.object.id, entry.startYear);
+
   const sourceUrl = safeSourceUrl(index?.dataset.sourceUrl);
   return <main className={`atlas-app ${view ? 'has-folio' : ''}`}>
     <HistoryMap
@@ -234,7 +334,9 @@ export function App() {
       showDivisions={showDivisions && divisionState === 'ready'} hasVisibleDivisions={divisionListing.hasVisible}
       focusRequest={focusRequest} padding={padding} onSelect={selectPlace} onSelectTerritory={selectTerritory}
       onSelectDivision={selectDivision} onVisibleDivisions={onVisibleDivisions} onVisibleTerritories={onVisibleTerritories} onCamera={onCamera}
+      marks={marks} onSelectObject={onSelectMark}
     />
+    <p className="map-caveat">疆域为来源概图 · 空白不表示无人管辖 · 河道地势为现代地理</p>
 
     <header className="topbar">
       <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera }); }}>
@@ -248,7 +350,8 @@ export function App() {
       </nav>
       <SearchBox year={state.year} query={state.query} onQuery={value => update({ query: value }, true)} registry={registry}
         territories={territoryMatches} divisions={divisionMatches} places={placeMatches}
-        onPickTerritory={pickTerritory} onPickDivision={pickDivision} onPickPlace={pickPlace} />
+        onPickTerritory={pickTerritory} onPickDivision={pickDivision} onPickPlace={pickPlace}
+        objects={objectMatches} onPickObject={openObject} />
       <div className="layer-chips" role="group" aria-label="图层">
         <button type="button" aria-pressed={showTerritories} onClick={() => setShowTerritories(!showTerritories)}>疆域</button>
         <button type="button" aria-pressed={showDivisions} onClick={() => setShowDivisions(!showDivisions)}>区划</button>
@@ -258,6 +361,8 @@ export function App() {
     </header>
 
     <NowPanel year={state.year} chronology={chronology} registry={registry} polities={polityRows}
+      regimes={regimes} events={eventsThisYear} eventState={timeline ? 'ready' : timelineError ? 'unavailable' : 'loading'}
+      focusId={focusId} onOpenObject={openObject}
       polityState={loadError ? 'error' : loading ? 'loading' : 'ready'} onRetry={() => { if (indexError) retryIndex(); else frame.retry(); }}
       selectedEntity={selectedTerritory?.properties.entityId || ''} onSelectPolity={pickTerritory}
       divisions={divisionListing.items} divisionLabel={divisionLabel} divisionState={divisionState}
@@ -268,7 +373,9 @@ export function App() {
       back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio} onYear={year => setYear(year)}
       onClose={closeFolio} onFocus={() => focus(view.focus)} />}
 
-    <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={index?.changeYears || []} onYear={setYear} />
+    <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={index?.changeYears || []} onYear={setYear}
+      lens={lens} onLens={setLens} suggestedLens={suggestedLens} events={lens ? timeline?.items || [] : []} eraEventCount={!lens ? timeline?.total || 0 : 0}
+      focusId={focusId} focusSpan={focusSpan} onEvent={onSpineEvent} />
     {loading && <div className="map-toast" role="status"><span className="loading-dot" />正在展开 {compactYear(state.year)} 年</div>}
     <footer className="attribution">
       <a href={sourceUrl} target="_blank" rel="noreferrer">Cliopatria · CC BY 4.0</a>

@@ -285,3 +285,49 @@ export function eventPlaces(eventId: string, related: RelatedObjects) {
   return related.items.filter(relation => relation.relationType === 'occurred_at' && relation.fromId === eventId)
     .map(relation => ({ id: relation.toId, name: objects.get(relation.toId)?.name || relation.toId }));
 }
+
+/* ---------- 点位与时间条目 ---------- */
+
+export interface PointFeature {
+  type: 'Feature';
+  id: string;
+  geometry: { type: 'Point'; coordinates: [number, number] };
+  properties: { objectId: string; type: string; name: string; precision: Footprint['precision']; nature: string; startYear: number | null; endYear: number | null };
+}
+export interface PointCollection { type: 'FeatureCollection'; features: PointFeature[] }
+export interface TimelineEntry {
+  object: { id: string; type: string; name: string };
+  startYear: number | null;
+  endYear: number | null;
+  precision: 'year' | 'range';
+  certainty: Claim['certainty'];
+  originalText: string;
+}
+export interface TimelinePage { items: TimelineEntry[]; total: number }
+
+function isPoints(value: unknown): value is PointCollection {
+  return isRecord(value) && value.type === 'FeatureCollection' && Array.isArray(value.features);
+}
+function isTimeline(value: unknown): value is TimelinePage {
+  return isRecord(value) && Array.isArray(value.items) && typeof value.total === 'number';
+}
+
+/** 本年有明确时间的事件点位；不沿用邻年位置。 */
+export function useEventPoints(year: number) {
+  return useJson(`/api/v1/footprints?year=${year}&types=event`, isPoints);
+}
+
+/** 区间内的事件条目（闭区间相交），供时间脊事件轨与此刻签使用。 */
+export function useTimeline(range: { start: number; end: number } | null) {
+  return useJson(range ? `/api/v1/timeline?start=${range.start}&end=${range.end}&types=event&limit=100` : null, isTimeline);
+}
+
+export interface ObjectSummary { id: string; type: string; name: string }
+function isObjectPage(value: unknown): value is { items: ObjectSummary[]; total: number } {
+  return isRecord(value) && Array.isArray(value.items);
+}
+/** 按名称检索全部对象类型。 */
+export function useObjectSearch(query: string) {
+  const q = query.trim();
+  return useJson(q ? `/api/v1/objects?q=${encodeURIComponent(q)}&limit=12` : null, isObjectPage);
+}
