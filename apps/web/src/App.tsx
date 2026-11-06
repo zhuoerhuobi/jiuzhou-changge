@@ -88,7 +88,7 @@ export function App() {
   const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null);
   const focusNonce = useRef(0);
   /** 从卷宗内跳转时记下来处，供卷宗顶部返回；从地图、列表、搜索打开时清空。 */
-  const [trail, setTrail] = useState<{ id: string; title: string }[]>([]);
+  const [trail, setTrail] = useState<{ id: string; title: string; year: number; camera: Camera; lens: YearRange | null }[]>([]);
 
   const update = useCallback((patch: Partial<AtlasState>, replace = false) => {
     const next = { ...latest.current, ...patch, camera: regionCamera(patch.camera || latest.current.camera, regionRef.current) };
@@ -207,7 +207,7 @@ export function App() {
   const pickPlace = (place: HistoricalPlace) => { selectPlace(place.id); focus(placeView(place).focus); };
   /** 卷宗内跳到关联对象：记下来处；目标有点位时镜头随行。 */
   const openFromFolio = (id: string, target?: KnowledgeObject) => {
-    if (view) setTrail(previous => [...previous, { id: view.ref.id, title: view.title }]);
+    if (view) setTrail(previous => [...previous, { id: view.ref.id, title: view.title, year: state.year, camera: state.camera, lens }]);
     /* 事件的时间就是它的坐标：打开不在本年的事件时，时间随之跳到事件起年。 */
     const bounds = target?.type === 'event' && !covers(target.validTime, state.year) ? timeBounds(target.validTime) : null;
     const year = bounds?.start ?? state.year;
@@ -220,7 +220,9 @@ export function App() {
     const previous = trail[trail.length - 1];
     if (!previous) return;
     setTrail(trail.slice(0, -1));
-    update({ focus: previous.id });
+    /* 回到来处：卷宗、年份、镜头与时间脊视窗一并恢复 */
+    update({ focus: previous.id, year: previous.year, camera: previous.camera });
+    setLens(previous.lens);
   };
   const closeFolio = () => { setTrail([]); update({ focus: '', legacy: undefined }); };
   const setYear = useCallback((year: number, replace = false) => update({ year: year === 0 ? 1 : year }, replace), [update]);
@@ -270,9 +272,18 @@ export function App() {
     const point = year === state.year ? pointOf(id) : null;
     if (point) focus({ point, zoom: 6 });
   };
+  /* 从搜索等处打开的对象若是视窗外的事件，卷宗载入后再跳到事件年份 */
+  const pendingJump = useRef('');
+  useEffect(() => {
+    if (!dossier || dossier.object.id !== pendingJump.current) return;
+    pendingJump.current = '';
+    const bounds = dossier.object.type === 'event' && !covers(dossier.object.validTime, state.year) ? timeBounds(dossier.object.validTime) : null;
+    if (bounds?.start != null) update({ year: bounds.start }, true);
+  }, [dossier, state.year, update]);
   const openObject = (id: string) => {
     const entry = timeline?.items.find(item => item.object.id === id);
     if (entry) { openEvent(id, entry.startYear); return; }
+    pendingJump.current = id;
     open(id);
     const point = pointOf(id);
     if (point) focus({ point, zoom: 6 });

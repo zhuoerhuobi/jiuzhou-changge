@@ -99,6 +99,7 @@ function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | nul
   }, [dossier, year]);
   return <>
     {state === 'loading' && <p className="folio-quiet">正在调取证据…</p>}
+    {dossier && <p className="evidence-rule">“记载”只说明某部材料这样写，不等于事实已经证实；说法不同时并列，本库不作裁定。</p>}
     {state === 'unavailable' && <p className="folio-quiet">知识库暂不可用或尚未收录这个对象，下面只列出图层出处。</p>}
     {dossier && <>
       <Eyebrow aside={<span className="count">{current.length}</span>}>{compactYear(year)} 年的记载</Eyebrow>
