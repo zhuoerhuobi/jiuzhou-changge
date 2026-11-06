@@ -13,6 +13,7 @@ import { SearchBox } from './components/SearchBox';
 import { TimeSpine, type YearRange } from './components/TimeSpine';
 import { AboutPanel } from './components/AboutPanel';
 import { ChronicleLens, PeopleLens, SourcesLens } from './components/Lenses';
+import { CultureLens } from './components/Topics';
 import { RedSeal } from './components/marks';
 
 function uniqueEntities(features: Territory[]) {
@@ -339,7 +340,7 @@ export function App() {
 
   const sourceUrl = safeSourceUrl(index?.dataset.sourceUrl);
   /* 透镜：年表、关系等浮在地图上的主面板；打开对象只改焦点（年表另改年份），不丢坐标 */
-  const lensTabs: { id: LensId; label: string }[] = [{ id: 'map', label: '地图' }, { id: 'chronicle', label: '年表' }, { id: 'people', label: '关系' }, { id: 'sources', label: '史料' }];
+  const lensTabs: { id: LensId; label: string }[] = [{ id: 'map', label: '地图' }, { id: 'chronicle', label: '年表' }, { id: 'people', label: '关系' }, { id: 'sources', label: '史料' }, { id: 'culture', label: '文明' }];
   const setLensView = (id: LensId) => { update({ lens: id }); setNowOpen(false); };
   const openFromLens = (id: string, year?: number) => { setTrail([]); update(year !== undefined && year !== state.year ? { focus: id, year } : { focus: id }); };
 
@@ -382,6 +383,8 @@ export function App() {
       onOpen={openFromLens} onClose={() => setLensView('map')} />}
     {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} registry={registry}
       onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}
+    {state.lens === 'culture' && <CultureLens registry={registry} year={state.year} onOpen={id => openFromLens(id)}
+      onYear={year => setYear(year)} onClose={() => setLensView('map')} />}
     {state.lens === 'sources' && <SourcesLens registry={registry} onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}
 
     {state.lens === 'map' && <NowPanel year={state.year} chronology={chronology} registry={registry} polities={polityRows}

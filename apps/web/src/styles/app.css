@@ -518,6 +518,28 @@ svg { flex-shrink: 0; }
 .variant-claims { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; }
 .variant-claims .claim-source { margin: 0; }
 
+.lens-tab-item { display: inline-flex; align-items: center; gap: 12px; }
+.lens-tabs { flex-wrap: wrap; }
+.ai-tag { display: inline-block; margin-left: 10px; padding: 1px 6px; font: 500 10.5px/1.5 var(--font-hei); letter-spacing: 0.1em; color: var(--ink-3); border: 1px dashed var(--ink-4); vertical-align: 4px; }
+.topic h3 { margin: 0; font: 400 30px/1.25 var(--font-brush); letter-spacing: 0.04em; }
+.topic-question { margin: 8px 0 0; font: 700 var(--text-md)/1.75 var(--font-song); }
+.topic-summary { margin: 6px 0 0; font: 400 var(--text-sm)/1.8 var(--font-song); color: var(--ink-2); }
+.topic .folio-note { font-size: var(--text-xs); }
+.topic-actions { margin-top: 8px; }
+.topic-actions:empty { display: none; }
+.topic-section { margin-top: 18px; padding-top: 12px; border-top: 1px dashed var(--rule-strong); }
+.topic-section h4 { margin: 0 0 6px; font: 700 var(--text-md) var(--font-song); letter-spacing: 0.08em; }
+.topic-section > p { margin: 0; font: 400 var(--text-md)/1.9 var(--font-song); }
+.topic-section .cited { margin-top: 4px; padding-left: 10px; border-left: 2px solid var(--ochre-soft); }
+.figures { width: 100%; margin: 10px 0 4px; border-collapse: collapse; font: 400 var(--text-sm) var(--font-song); }
+.figures th { padding: 4px 6px; text-align: left; font: 400 11.5px var(--font-hei); letter-spacing: 0.14em; color: var(--ink-3); border-bottom: 1px solid var(--rule-strong); }
+.figures td { padding: 6px; border-bottom: 1px dashed var(--rule); }
+.figures td b { font-variant-numeric: tabular-nums; }
+.figures caption { caption-side: bottom; padding-top: 6px; text-align: left; font: 400 var(--text-xs)/1.7 var(--font-hei); color: var(--ink-3); }
+.topic-objects { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.topic-objects button { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; padding: 2px 0; font: 700 var(--text-sm) var(--font-song); color: var(--ink); }
+.topic-objects button:hover { color: var(--zhu); }
+
 @media (max-width: 899px) {
   .lens-sheet { left: 8px; right: 8px; top: 116px; bottom: 88px; width: auto; z-index: 5; }
   /* 窄屏一次只看一张：打开卷宗时透镜暂收，关上卷宗回到列表 */

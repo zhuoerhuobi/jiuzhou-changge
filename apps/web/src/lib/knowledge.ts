@@ -380,3 +380,39 @@ export function useEditionClaims(id: string | null) {
   return useJson(id ? `/api/v1/editions/${encodeURIComponent(id)}/claims?limit=100` : null, isCitedPage);
 }
 
+/* ---------- 专题与导览 ---------- */
+
+export interface Authoring { method: string; aiAssisted: boolean; note: string }
+export interface TopicSection { title: string; text: string; claimIds: string[] }
+export interface Topic {
+  id: string; title: string; researchQuestion: string; summary: string; scope: string; year?: number | null;
+  objectIds: string[]; sections: TopicSection[]; authoring: Authoring;
+}
+export interface Composition { objects: KnowledgeObject[]; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[] }
+export interface TopicView extends Composition { topic: Topic }
+function isTopics(value: unknown): value is Topic[] {
+  return Array.isArray(value) && value.every(item => isRecord(item) && typeof item.id === 'string' && Array.isArray(item.sections));
+}
+function isTopicView(value: unknown): value is TopicView {
+  return isRecord(value) && isRecord(value.topic) && Array.isArray(value.claims) && Array.isArray(value.objects);
+}
+export function useTopics(enabled: boolean) {
+  return useJson(enabled ? '/api/v1/topics' : null, isTopics);
+}
+export function useTopic(id: string | null) {
+  return useJson(id ? `/api/v1/topics/${encodeURIComponent(id)}` : null, isTopicView);
+}
+
+/** 主张的出处行：书名、定位、摘录，取自同一份组合数据，不另请求。 */
+export function citationsOf(claim: Claim, view: Composition) {
+  const evidence = new Map(view.evidence.map(item => [item.id, item]));
+  const editions = new Map(view.editions.map(item => [item.id, item]));
+  const sources = new Map(view.sources.map(item => [item.id, item]));
+  return claim.evidenceIds.flatMap(id => {
+    const item = evidence.get(id);
+    if (!item) return [];
+    const edition = editions.get(item.editionId);
+    return [{ evidence: item, edition, source: edition ? sources.get(edition.sourceId) : undefined }];
+  });
+}
+
