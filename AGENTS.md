@@ -5,8 +5,14 @@
 - 这是忠实探索中国历史的长期知识系统，范围为史前至 1912 年；不做架空游戏。
 - 地图聚焦中国及周边，重点呈现中国内部分裂时期的政权势力与统一时期的历史行政区划，不扩展为全球通史地图。
 - 六大板块共用历史对象与证据：历史地图、历史时间轴、人物关系、史料考据、文明演进、AI 历史导览。
-- 开始工作先读 README.md 与相关 PROJECT.md、DATA_POLICY.md、SCHEMA.md、DESIGN.md；以实际代码为当前实现依据。
+- 开始工作先读 README.md 与相关 PROJECT.md、DATA_POLICY.md、SCHEMA.md、DESIGN.md，以及 docs/plans/ 下当前阶段的方案；以实际代码为当前实现依据。
 - 不把规划写成已实现能力，不用虚构史实或虚假完成度填充页面。
+
+## 分工
+
+- 项目 owner 兼前端与设计（Claude）：方案、界面与交互、设计规范、验收；负责 `apps/web/**`、`DESIGN.md`、`docs/plans/**`。
+- 数据与后端（GPT）：资料采集与核验、导入、接口、数据契约；负责 `data/**`、`apps/api/**`、`scripts/**`、`SCHEMA.md`、`DATA_POLICY.md`。
+- 接口以已合并到 main 的 SCHEMA.md 为准；各自开小 PR，CI 通过后自行合并，交接写在 PR 描述里。
 
 ## 实施规则
 
