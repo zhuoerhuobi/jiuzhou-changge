@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { LngLat, Map, ScaleControl, setWorkerUrl, type GeoJSONSource, type LayerSpecification, type StyleSpecification } from 'maplibre-gl';
+import { LngLat, Map, Marker, setWorkerUrl, type GeoJSONSource, type LayerSpecification, type StyleSpecification } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
-import type { FeatureCollection, LineString, Point } from 'geojson';
+import type { FeatureCollection, Point } from 'geojson';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { Camera, HistoricalPlace, RegionBounds } from './atlas';
 import type { Territory } from './territories';
@@ -9,85 +9,72 @@ import type { Division } from './divisions';
 
 setWorkerUrl(workerUrl);
 
-function graticule(): FeatureCollection<LineString> {
-  const features: FeatureCollection<LineString>['features'] = [];
-  for (let lng = -180; lng <= 180; lng += 10) features.push({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [[lng, -80], [lng, 80]] } });
-  for (let lat = -70; lat <= 70; lat += 10) features.push({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [[-180, lat], [180, lat]] } });
-  return { type: 'FeatureCollection', features };
-}
-
 const emptyCollection: FeatureCollection = { type: 'FeatureCollection', features: [] };
 const fonts = ['sans-serif'];
+const labelFont = '600 13px "Noto Serif SC"';
+const zhu = '#b73a2a';
 const divisionLevels = [
-  { id: 'polity', minZoom: 2, labelMaxZoom: 10, color: '#edcb8a', width: 1.9, size: 14 },
-  { id: 'province', minZoom: 3.8, labelMaxZoom: 5.7, color: '#ccd6b1', width: 1.1, size: 12 },
-  { id: 'prefecture', minZoom: 5, labelMaxZoom: 7.2, color: '#c1d1ae', width: 0.85, size: 11 },
-  { id: 'county', minZoom: 6.5, labelMaxZoom: 11, color: '#c0d0b2', width: 0.65, size: 11 },
+  { id: 'polity', minZoom: 2, labelMaxZoom: 10, width: 1.6, size: 14, dash: false },
+  { id: 'province', minZoom: 3.8, labelMaxZoom: 5.7, width: 1.1, size: 13, dash: false },
+  { id: 'prefecture', minZoom: 5, labelMaxZoom: 7.2, width: 0.8, size: 12, dash: false },
+  { id: 'county', minZoom: 6.5, labelMaxZoom: 11, width: 0.6, size: 12, dash: true },
 ] as const;
 const divisionHitLayers = ['division-county-hit', 'division-prefecture-hit', 'division-province-hit', 'division-polity-hit'];
 const divisionLabelLayers = divisionLevels.map(level => `division-${level.id}-labels`);
-const divisionVisibleLayers = [...divisionHitLayers, 'division-polity-fill', 'division-selected-fill', 'division-selected-edge', ...divisionLevels.filter(level => level.id !== 'polity').map(level => `division-${level.id}-fill`), ...divisionLevels.flatMap(level => [`division-${level.id}-edge`, `division-${level.id}-labels`])];
-const territoryVisibleLayers = ['territory-hit', 'relation-fill', 'territory-fill', 'territory-edge-shadow', 'territory-edge', 'relation-edge', 'territory-selected-fill', 'territory-selected-edge', 'territory-labels'];
-const divisionAreaFills: LayerSpecification[] = divisionLevels.filter(level => level.id !== 'polity').map(level => ({
-  id: `division-${level.id}-fill`, type: 'fill', source: 'divisions', minzoom: level.minZoom,
-  filter: ['==', ['get', 'level'], level.id],
-  paint: { 'fill-color': '#c3c9a5', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 4.5, 0, 5.5, 0.015, 7, level.id === 'county' ? 0.045 : 0.025] },
-}));
-const divisionBorders: LayerSpecification[] = divisionLevels.flatMap(level => [
+const divisionVisibleLayers = [...divisionHitLayers, 'division-selected-fill', 'division-selected-edge', ...divisionLevels.flatMap(level => [`division-${level.id}-edge`, `division-${level.id}-labels`])];
+const territoryVisibleLayers = ['territory-hit', 'territory-fill', 'relation-fill', 'territory-band', 'territory-edge', 'relation-edge', 'territory-selected-glow', 'territory-selected-edge'];
+
+const divisionLayers: LayerSpecification[] = divisionLevels.flatMap(level => [
   { id: `division-${level.id}-hit`, type: 'fill', source: 'divisions', minzoom: level.minZoom, filter: ['==', ['get', 'level'], level.id], paint: { 'fill-opacity': 0 } },
-  { id: `division-${level.id}-edge`, type: 'line', source: 'divisions', minzoom: level.minZoom, filter: ['==', ['get', 'level'], level.id], paint: { 'line-color': level.color, 'line-width': level.width, 'line-opacity': level.id === 'polity' ? 0.95 : 0.7 } },
-]);
+  { id: `division-${level.id}-edge`, type: 'line', source: 'divisions', minzoom: level.minZoom, filter: ['==', ['get', 'level'], level.id], paint: { 'line-color': '#8a7656', 'line-width': level.width, 'line-opacity': level.id === 'polity' ? 0.8 : 0.55, ...(level.dash ? { 'line-dasharray': [3, 2] } : {}) } },
+] as LayerSpecification[]);
 const divisionLabels: LayerSpecification[] = divisionLevels.map(level => ({
   id: `division-${level.id}-labels`, type: 'symbol', source: 'division-names', minzoom: level.minZoom, maxzoom: level.labelMaxZoom,
   filter: ['==', ['get', 'level'], level.id],
-  layout: { 'text-field': ['get', 'name'], 'text-font': fonts, 'text-size': level.size, 'text-padding': 3, 'text-max-width': 7, 'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.4, 'text-justify': 'auto', 'symbol-sort-key': ['get', 'labelPriority'] },
-  paint: { 'text-color': level.color, 'text-halo-color': '#233b38', 'text-halo-width': 1.6 },
+  layout: { 'text-field': ['get', 'name'], 'text-font': fonts, 'text-size': level.size, 'text-letter-spacing': 0.12, 'text-padding': 4, 'text-max-width': 7, 'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.4, 'symbol-sort-key': ['get', 'labelPriority'] },
+  paint: { 'text-color': '#5a4e3e', 'text-halo-color': 'rgba(244,236,219,0.9)', 'text-halo-width': 1.6 },
 }));
+
 const mapStyle: StyleSpecification = {
   version: 8,
   sources: {
     land: { type: 'geojson', data: '/atlas/land.geojson' },
     lakes: { type: 'geojson', data: '/atlas/lakes.geojson' },
     rivers: { type: 'geojson', data: '/atlas/rivers.geojson' },
-    grid: { type: 'geojson', data: graticule() },
+    relief: { type: 'raster', tiles: ['/atlas/relief/{z}/{x}/{y}.webp'], tileSize: 256, minzoom: 3, maxzoom: 6, bounds: [70, 10, 146, 60] },
     places: { type: 'geojson', data: emptyCollection },
     territories: { type: 'geojson', data: emptyCollection },
     'territory-borders': { type: 'geojson', data: emptyCollection },
-    'territory-names': { type: 'geojson', data: emptyCollection },
     divisions: { type: 'geojson', data: emptyCollection },
     'division-names': { type: 'geojson', data: emptyCollection },
   },
   layers: [
-    { id: 'ocean', type: 'background', paint: { 'background-color': '#102730' } },
-    { id: 'land-fill', type: 'fill', source: 'land', paint: { 'fill-color': '#28413f' } },
-    { id: 'relation-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.13 } },
-    { id: 'territory-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'polity'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.49 } },
+    { id: 'sea', type: 'background', paint: { 'background-color': '#bcd3c8' } },
+    { id: 'land-fill', type: 'fill', source: 'land', paint: { 'fill-color': '#eee4cd' } },
+    { id: 'relief', type: 'raster', source: 'relief', paint: { 'raster-opacity': 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
+    { id: 'lakes-fill', type: 'fill', source: 'lakes', paint: { 'fill-color': '#bcd3c8' } },
+    { id: 'coast', type: 'line', source: 'land', paint: { 'line-color': '#5c756f', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 8, 1.2], 'line-opacity': 0.6 } },
+    { id: 'river-lines', type: 'line', source: 'rivers', filter: ['<=', ['coalesce', ['get', 'scalerank'], 9], 7], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#78a09e', 'line-opacity': 0.9, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, ['match', ['coalesce', ['get', 'scalerank'], 9], [0, 1, 2], 1.5, [3, 4], 1, 0.6], 8, ['match', ['coalesce', ['get', 'scalerank'], 9], [0, 1, 2], 3, [3, 4], 2, 1.2]] } },
+    { id: 'relation-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.06 } },
+    { id: 'territory-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'polity'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.13 } },
     { id: 'territory-hit', type: 'fill', source: 'territories', paint: { 'fill-opacity': 0 } },
-    ...divisionAreaFills,
-    { id: 'coast', type: 'line', source: 'land', paint: { 'line-color': '#6d8c7e', 'line-width': 0.8, 'line-opacity': 0.5 } },
-    { id: 'grid-lines', type: 'line', source: 'grid', paint: { 'line-color': '#a7b2a0', 'line-opacity': 0.1, 'line-width': 0.7, 'line-dasharray': [3, 4] } },
-    { id: 'lakes-fill', type: 'fill', source: 'lakes', paint: { 'fill-color': '#17363e', 'fill-opacity': 0.78 } },
-    { id: 'river-lines', type: 'line', source: 'rivers', paint: { 'line-color': '#8cae9c', 'line-opacity': 0.52, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 0.35, 6, 1.5, 10, 2] } },
-    { id: 'division-polity-fill', type: 'fill', source: 'divisions', filter: ['==', ['get', 'level'], 'polity'], paint: { 'fill-color': '#bb995b', 'fill-opacity': 0.23 } },
-    ...divisionBorders,
-    { id: 'territory-edge-shadow', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], paint: { 'line-color': '#142e31', 'line-width': 2.4, 'line-opacity': 0.7 } },
-    { id: 'territory-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], paint: { 'line-color': ['get', 'color'], 'line-width': 1.05, 'line-opacity': 0.94 } },
-    { id: 'relation-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'line-color': ['get', 'color'], 'line-width': 1.5, 'line-opacity': 0.8, 'line-dasharray': [4, 3] } },
-    { id: 'territory-selected-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': '#fff0cf', 'fill-opacity': 0.12 } },
-    { id: 'territory-selected-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': '#ffe2ab', 'line-width': 2.7 } },
-    { id: 'division-selected-fill', type: 'fill', source: 'divisions', filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': '#f7e5a8', 'fill-opacity': 0.19 } },
-    { id: 'division-selected-edge', type: 'line', source: 'divisions', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': '#f8e5ad', 'line-width': 2.2 } },
-    { id: 'place-halo', type: 'circle', source: 'places', paint: { 'circle-radius': 5, 'circle-color': '#e7b879', 'circle-opacity': 0.12 } },
-    { id: 'place-points', type: 'circle', source: 'places', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 1.8, 5, 3, 8, 4.5], 'circle-color': '#efbd78', 'circle-stroke-color': '#142b30', 'circle-stroke-width': 1 } },
+    { id: 'territory-band', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 6, 7, 12], 'line-blur': ['interpolate', ['linear'], ['zoom'], 3, 5, 7, 10], 'line-opacity': 0.3 } },
+    { id: 'territory-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 1, 'line-opacity': 0.7 } },
+    { id: 'relation-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'line-color': ['get', 'color'], 'line-width': 1.2, 'line-opacity': 0.7, 'line-dasharray': [4, 3] } },
+    ...divisionLayers,
+    { id: 'division-selected-fill', type: 'fill', source: 'divisions', filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': zhu, 'fill-opacity': 0.08 } },
+    { id: 'division-selected-edge', type: 'line', source: 'divisions', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': zhu, 'line-width': 1.8 } },
+    { id: 'territory-selected-glow', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': zhu, 'line-width': 8, 'line-blur': 6, 'line-opacity': 0.25 } },
+    { id: 'territory-selected-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': zhu, 'line-width': 1.8 } },
+    { id: 'place-points', type: 'circle', source: 'places', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 2, 8, 4], 'circle-color': '#f4ecdb', 'circle-stroke-color': '#2b241b', 'circle-stroke-width': 1.1 } },
     ...divisionLabels,
-    { id: 'territory-labels', type: 'symbol', source: 'territory-names', layout: { 'text-field': ['get', 'name'], 'text-font': fonts, 'text-size': ['interpolate', ['linear'], ['zoom'], 1, 10, 3, 14, 5, 19, 8, 24], 'text-letter-spacing': 0.08, 'text-max-width': 10, 'text-padding': 3, 'text-allow-overlap': false, 'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.45, 'text-justify': 'auto', 'symbol-sort-key': ['get', 'labelPriority'] }, paint: { 'text-color': '#f2eedb', 'text-halo-color': '#233b38', 'text-halo-width': 1.8 } },
-    { id: 'place-labels', type: 'symbol', source: 'places', minzoom: 4.3, layout: { 'text-field': ['get', 'name'], 'text-font': fonts, 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 10, 8, 13], 'text-offset': [0, 0.85], 'text-anchor': 'top', 'text-padding': 4, 'text-max-width': 8 }, paint: { 'text-color': '#d7dccc', 'text-halo-color': '#203733', 'text-halo-width': 1.3 } },
-    { id: 'selected-halo', type: 'circle', source: 'places', filter: ['==', ['get', 'id'], ''], paint: { 'circle-radius': 13, 'circle-color': '#efbd78', 'circle-opacity': 0.17, 'circle-stroke-color': '#f0c38b', 'circle-stroke-width': 1 } },
-    { id: 'selected-point', type: 'circle', source: 'places', filter: ['==', ['get', 'id'], ''], paint: { 'circle-radius': 5, 'circle-color': '#fff0d8', 'circle-stroke-color': '#cc975b', 'circle-stroke-width': 2 } },
+    { id: 'place-labels', type: 'symbol', source: 'places', minzoom: 4.5, layout: { 'text-field': ['get', 'name'], 'text-font': fonts, 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 11, 8, 14], 'text-offset': [0, 0.9], 'text-anchor': 'top', 'text-padding': 4, 'text-max-width': 8 }, paint: { 'text-color': '#2b241b', 'text-halo-color': 'rgba(244,236,219,0.9)', 'text-halo-width': 1.5 } },
+    { id: 'selected-halo', type: 'circle', source: 'places', filter: ['==', ['get', 'id'], ''], paint: { 'circle-radius': 11, 'circle-color': zhu, 'circle-opacity': 0.12, 'circle-stroke-color': zhu, 'circle-stroke-width': 1.2 } },
+    { id: 'selected-point', type: 'circle', source: 'places', filter: ['==', ['get', 'id'], ''], paint: { 'circle-radius': 4.5, 'circle-color': zhu, 'circle-stroke-color': '#f4ecdb', 'circle-stroke-width': 1.5 } },
   ],
 };
 
-export interface FocusRequest { bounds: [number, number, number, number]; nonce: number; maximumZoom?: number }
+export interface FocusRequest { bounds?: [number, number, number, number]; point?: [number, number]; zoom?: number; nonce: number; maximumZoom?: number }
 interface Props {
   places: HistoricalPlace[];
   territories: Territory[];
@@ -102,6 +89,7 @@ interface Props {
   showDivisions: boolean;
   hasVisibleDivisions: boolean;
   focusRequest: FocusRequest | null;
+  padding: { left: number; right: number; top: number; bottom: number };
   onSelect: (id: string) => void;
   onSelectTerritory: (id: string) => void;
   onSelectDivision: (id: string) => void;
@@ -110,6 +98,14 @@ interface Props {
   onCamera: (camera: Camera) => void;
 }
 
+/** 画布字体按需切片加载：先把要用到的字载入，再交给地图绘制，避免首帧落到回退字体。 */
+async function ensureGlyphs(text: string) {
+  if (!('fonts' in document) || !text) return;
+  try { await document.fonts.load(labelFont, text); } catch { /* 回退字体也可读 */ }
+}
+
+interface LabelEntry { marker: Marker; element: HTMLButtonElement; territory: Territory; area: number }
+
 export function HistoryMap(props: Props) {
   const { places, territories, divisions, selected, selectedTerritory, selectedDivision, camera, regionBounds, showPlaces, showTerritories, showDivisions, hasVisibleDivisions, focusRequest } = props;
   const container = useRef<HTMLDivElement>(null);
@@ -117,8 +113,10 @@ export function HistoryMap(props: Props) {
   const stoppingCamera = useRef(false);
   const territoryUpdate = useRef(0);
   const divisionUpdate = useRef(0);
+  const placeUpdate = useRef(0);
   const loadedTerritories = useRef<Territory[] | null>(null);
   const loadedDivisions = useRef<Division[] | null>(null);
+  const labels = useRef<LabelEntry[]>([]);
   const latest = useRef(props);
   latest.current = props;
   const [ready, setReady] = useState(false);
@@ -127,20 +125,47 @@ export function HistoryMap(props: Props) {
   const [renderedDivisions, setRenderedDivisions] = useState<Division[] | null>(null);
   const [viewportRevision, setViewportRevision] = useState(0);
 
+  function layoutLabels() {
+    const map = mapRef.current;
+    if (!map) return;
+    const visible = latest.current.showTerritories && loadedTerritories.current === latest.current.territories;
+    const placed: [number, number, number, number][] = [];
+    const sorted = [...labels.current].sort((a, b) => b.area - a.area);
+    for (const entry of sorted) {
+      const [west, south, east, north] = entry.territory.properties.bbox;
+      const a = map.project([west, north]);
+      const b = map.project([east, south]);
+      const span = Math.min(Math.abs(b.x - a.x), Math.abs(b.y - a.y));
+      const size = Math.max(15, Math.min(46, span * 0.24));
+      const name = entry.territory.properties.name;
+      const point = map.project(entry.territory.properties.labelPoint);
+      const half = (size * Math.min(name.length, 6)) / 2 + 4;
+      const box: [number, number, number, number] = [point.x - half, point.y - size / 2, point.x + half, point.y + size / 2];
+      const overlaps = placed.some(other => box[0] < other[2] && box[2] > other[0] && box[1] < other[3] && box[3] > other[1]);
+      const safe = latest.current.padding;
+      const canvas = map.getContainer();
+      const inside = box[0] > safe.left - 40 && box[2] < canvas.clientWidth - safe.right + 40 && box[1] > safe.top - 30 && box[3] < canvas.clientHeight - safe.bottom + 20;
+      const show = visible && span > 26 && inside && !overlaps;
+      entry.element.style.fontSize = `${Math.round(size)}px`;
+      entry.element.hidden = !show;
+      entry.element.classList.toggle('is-selected', entry.territory.properties.id === latest.current.selectedTerritory);
+      if (show) placed.push(box);
+    }
+  }
+
   useEffect(() => {
     if (!container.current) return;
     setReady(false);
     setFailure(false);
     let map: Map;
     try {
-      map = new Map({ container: container.current, style: mapStyle, center: [latest.current.camera.lng, latest.current.camera.lat], zoom: latest.current.camera.zoom, minZoom: 2, maxZoom: 10, renderWorldCopies: false, attributionControl: false, dragRotate: false, pitchWithRotate: false, canvasContextAttributes: { antialias: true } });
+      map = new Map({ container: container.current, style: mapStyle, center: [latest.current.camera.lng, latest.current.camera.lat], zoom: latest.current.camera.zoom, minZoom: 2, maxZoom: 10, renderWorldCopies: false, attributionControl: false, dragRotate: false, pitchWithRotate: false, localIdeographFontFamily: '"Noto Serif SC", "Songti SC", serif', canvasContextAttributes: { antialias: true } });
     } catch (error) {
       console.error('历史地图初始化失败', error);
       setFailure(true);
       return;
     }
     mapRef.current = map;
-    map.addControl(new ScaleControl({ maxWidth: 110, unit: 'metric' }), 'bottom-right');
     const territoriesInteractive = () => latest.current.showTerritories && loadedTerritories.current === latest.current.territories;
     const divisionsInteractive = () => latest.current.showDivisions && loadedDivisions.current === latest.current.divisions;
     const reportVisible = () => {
@@ -150,9 +175,16 @@ export function HistoryMap(props: Props) {
       const divisionIds = divisionsInteractive() ? Array.from(new Set(map.queryRenderedFeatures({ layers: divisionHitLayers }).map(feature => String(feature.properties.id)))) : [];
       latest.current.onVisibleDivisions(divisionIds);
     };
+    let frame = 0;
+    const scheduleLabels = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(layoutLabels); };
     map.on('load', () => setReady(true));
     map.on('idle', reportVisible);
-    map.on('error', event => { console.error('历史地图加载失败', event.error); setFailure(true); });
+    map.on('move', scheduleLabels);
+    map.on('error', event => {
+      if ('sourceId' in event && event.sourceId === 'relief') return; // 地势底色缺块不影响阅读
+      console.error('历史地图加载失败', event.error);
+      setFailure(true);
+    });
     map.on('moveend', event => {
       reportVisible();
       if (stoppingCamera.current || 'atlasCamera' in event) return;
@@ -163,10 +195,6 @@ export function HistoryMap(props: Props) {
       if (latest.current.showPlaces) {
         const place = map.queryRenderedFeatures(event.point, { layers: ['place-points', 'place-labels'] })[0];
         if (place) { latest.current.onSelect(String(place.properties.id)); return; }
-      }
-      if (territoriesInteractive()) {
-        const label = map.queryRenderedFeatures(event.point, { layers: ['territory-labels'] })[0];
-        if (label && latest.current.territories.some(item => item.properties.id === label.properties.id)) { latest.current.onSelectTerritory(String(label.properties.id)); return; }
       }
       if (divisionsInteractive()) {
         const label = map.queryRenderedFeatures(event.point, { layers: divisionLabelLayers })[0];
@@ -190,14 +218,23 @@ export function HistoryMap(props: Props) {
     });
     const observer = new ResizeObserver(() => { map.resize(); setViewportRevision(value => value + 1); });
     observer.observe(container.current);
-    return () => { territoryUpdate.current++; divisionUpdate.current++; loadedTerritories.current = null; loadedDivisions.current = null; observer.disconnect(); map.remove(); mapRef.current = null; };
+    return () => {
+      cancelAnimationFrame(frame);
+      territoryUpdate.current++; divisionUpdate.current++; placeUpdate.current++;
+      loadedTerritories.current = null; loadedDivisions.current = null;
+      labels.current.forEach(entry => entry.marker.remove()); labels.current = [];
+      observer.disconnect(); map.remove(); mapRef.current = null;
+    };
   }, []);
 
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
+    const token = ++placeUpdate.current;
     const features: FeatureCollection<Point> = { type: 'FeatureCollection', features: places.map(place => ({ type: 'Feature', properties: { id: place.id, name: place.name }, geometry: { type: 'Point', coordinates: [place.longitude, place.latitude] } })) };
-    (map.getSource('places') as GeoJSONSource).setData(features);
+    void ensureGlyphs(places.map(place => place.name).join('')).then(() => {
+      if (token === placeUpdate.current && mapRef.current === map) void (map.getSource('places') as GeoJSONSource).setData(features);
+    });
   }, [places, ready]);
 
   useEffect(() => {
@@ -206,21 +243,19 @@ export function HistoryMap(props: Props) {
     const token = ++territoryUpdate.current;
     loadedTerritories.current = null;
     setRenderedTerritories(null);
-    for (const layer of territoryVisibleLayers) {
-      map.setLayoutProperty(layer, 'visibility', 'none');
-    }
-    const labels: FeatureCollection<Point> = {
-      type: 'FeatureCollection',
-      features: territories.map(territory => {
-        const [west, south, east, north] = territory.properties.bbox;
-        const area = Math.abs((east - west) * (north - south));
-        return {
-          type: 'Feature',
-          properties: { id: territory.properties.id, name: territory.properties.name, kind: territory.properties.kind, labelPriority: (territory.properties.kind === 'relation' ? 100000 : 0) - area },
-          geometry: { type: 'Point', coordinates: territory.properties.labelPoint },
-        };
-      }),
-    };
+    for (const layer of territoryVisibleLayers) map.setLayoutProperty(layer, 'visibility', 'none');
+    labels.current.forEach(entry => entry.marker.remove());
+    labels.current = territories.filter(territory => territory.properties.kind === 'polity').map(territory => {
+      const element = document.createElement('button');
+      element.type = 'button';
+      element.className = 'polity-label';
+      element.textContent = territory.properties.name;
+      element.hidden = true;
+      element.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectTerritory(territory.properties.id); });
+      const [west, south, east, north] = territory.properties.bbox;
+      const marker = new Marker({ element, anchor: 'center' }).setLngLat(territory.properties.labelPoint).addTo(map);
+      return { marker, element, territory, area: Math.abs((east - west) * (north - south)) };
+    });
     const fills: FeatureCollection = {
       type: 'FeatureCollection',
       features: territories.map(territory => {
@@ -231,16 +266,11 @@ export function HistoryMap(props: Props) {
     };
     const borders: FeatureCollection = {
       type: 'FeatureCollection',
-      features: territories.map(territory => ({
-        type: 'Feature',
-        properties: { id: territory.properties.id, kind: territory.properties.kind, color: territory.properties.color },
-        geometry: territory.properties.borderGeometry || territory.geometry,
-      })),
+      features: territories.map(territory => ({ type: 'Feature', properties: { id: territory.properties.id, kind: territory.properties.kind, color: territory.properties.color }, geometry: territory.properties.borderGeometry || territory.geometry })),
     };
     void Promise.all([
       (map.getSource('territories') as GeoJSONSource).setData(fills),
       (map.getSource('territory-borders') as GeoJSONSource).setData(borders),
-      (map.getSource('territory-names') as GeoJSONSource).setData(labels),
     ]).then(() => {
       if (token === territoryUpdate.current && mapRef.current === map) {
         loadedTerritories.current = territories;
@@ -260,26 +290,25 @@ export function HistoryMap(props: Props) {
     loadedDivisions.current = null;
     setRenderedDivisions(null);
     for (const layer of divisionVisibleLayers) map.setLayoutProperty(layer, 'visibility', 'none');
-    const labels: FeatureCollection<Point> = {
+    const names: FeatureCollection<Point> = {
       type: 'FeatureCollection',
       features: divisions.map(division => {
         const item = division.properties;
         const [west, south, east, north] = item.bbox;
-        return {
-          type: 'Feature',
-          properties: { id: item.id, name: item.name, level: item.level, labelPriority: -Math.abs((east - west) * (north - south)) },
-          geometry: { type: 'Point', coordinates: item.labelPoint },
-        };
+        return { type: 'Feature', properties: { id: item.id, name: item.name, level: item.level, labelPriority: -Math.abs((east - west) * (north - south)) }, geometry: { type: 'Point', coordinates: item.labelPoint } };
       }),
     };
-    void Promise.all([
-      (map.getSource('divisions') as GeoJSONSource).setData({ type: 'FeatureCollection', features: divisions }),
-      (map.getSource('division-names') as GeoJSONSource).setData(labels),
-    ]).then(() => {
-      if (token === divisionUpdate.current && mapRef.current === map) {
-        loadedDivisions.current = divisions;
-        setRenderedDivisions(divisions);
-      }
+    void ensureGlyphs(divisions.map(division => division.properties.name).join('')).then(() => {
+      if (token !== divisionUpdate.current || mapRef.current !== map) return;
+      return Promise.all([
+        (map.getSource('divisions') as GeoJSONSource).setData({ type: 'FeatureCollection', features: divisions }),
+        (map.getSource('division-names') as GeoJSONSource).setData(names),
+      ]).then(() => {
+        if (token === divisionUpdate.current && mapRef.current === map) {
+          loadedDivisions.current = divisions;
+          setRenderedDivisions(divisions);
+        }
+      });
     }).catch(error => {
       if (token !== divisionUpdate.current) return;
       console.error('内部区划数据更新失败', error);
@@ -290,17 +319,13 @@ export function HistoryMap(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
+    const drawn = showDivisions && renderedDivisions === divisions;
     map.setFilter('division-selected-fill', ['==', ['get', 'id'], selectedDivision]);
     map.setFilter('division-selected-edge', ['==', ['get', 'id'], selectedDivision]);
-    for (const layer of divisionVisibleLayers) {
-      map.setLayoutProperty(layer, 'visibility', showDivisions && renderedDivisions === divisions ? 'visible' : 'none');
-    }
-    const detailed = showDivisions && renderedDivisions === divisions && hasVisibleDivisions;
-    map.setPaintProperty('territory-fill', 'fill-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.49, 5.5, 0.22, 7, 0.025, 10, 0.01] : 0.49);
-    map.setPaintProperty('relation-fill', 'fill-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.13, 5.5, 0.04, 7, 0.005] : 0.13);
-    map.setPaintProperty('territory-edge-shadow', 'line-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.7, 5.5, 0.15, 7, 0.025] : 0.7);
-    map.setPaintProperty('territory-edge', 'line-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.94, 5.5, 0.28, 7, 0.06] : 0.94);
-    map.setPaintProperty('relation-edge', 'line-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.8, 5.5, 0.22, 7, 0.05] : 0.8);
+    for (const layer of divisionVisibleLayers) map.setLayoutProperty(layer, 'visibility', drawn ? 'visible' : 'none');
+    const detailed = drawn && hasVisibleDivisions;
+    map.setPaintProperty('territory-fill', 'fill-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.13, 6, 0.06, 8, 0.03] : 0.13);
+    map.setPaintProperty('territory-band', 'line-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.3, 6, 0.12, 8, 0.05] : 0.3);
   }, [selectedDivision, showDivisions, hasVisibleDivisions, renderedDivisions, divisions, ready]);
 
   useEffect(() => {
@@ -308,14 +333,11 @@ export function HistoryMap(props: Props) {
     if (!map || !ready) return;
     map.setFilter('selected-halo', ['==', ['get', 'id'], selected]);
     map.setFilter('selected-point', ['==', ['get', 'id'], selected]);
-    map.setFilter('territory-selected-fill', ['==', ['get', 'id'], selectedTerritory]);
+    map.setFilter('territory-selected-glow', ['==', ['get', 'id'], selectedTerritory]);
     map.setFilter('territory-selected-edge', ['==', ['get', 'id'], selectedTerritory]);
-    for (const layer of ['place-halo', 'place-points', 'place-labels', 'selected-halo', 'selected-point']) {
-      map.setLayoutProperty(layer, 'visibility', showPlaces ? 'visible' : 'none');
-    }
-    for (const layer of territoryVisibleLayers) {
-      map.setLayoutProperty(layer, 'visibility', showTerritories && renderedTerritories === territories ? 'visible' : 'none');
-    }
+    for (const layer of ['place-points', 'place-labels', 'selected-halo', 'selected-point']) map.setLayoutProperty(layer, 'visibility', showPlaces ? 'visible' : 'none');
+    for (const layer of territoryVisibleLayers) map.setLayoutProperty(layer, 'visibility', showTerritories && renderedTerritories === territories ? 'visible' : 'none');
+    layoutLabels();
   }, [selected, selectedTerritory, showPlaces, showTerritories, ready, renderedTerritories, territories]);
 
   useEffect(() => {
@@ -330,7 +352,6 @@ export function HistoryMap(props: Props) {
     try {
       map.stop();
       map.setMinZoom(Math.ceil(minimumZoom * 100) / 100);
-      // Apply bounds only after the first map load; v6 needs initialized matrices here.
       map.setMaxBounds([[west, south], [east, north]]);
     } finally {
       stoppingCamera.current = false;
@@ -347,19 +368,21 @@ export function HistoryMap(props: Props) {
       stoppingCamera.current = true;
       map.stop();
       stoppingCamera.current = false;
-      map.easeTo({ center: [camera.lng, camera.lat], zoom: camera.zoom, duration: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 650 }, { atlasCamera: true });
+      map.easeTo({ center: [camera.lng, camera.lat], zoom: camera.zoom, duration: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700 }, { atlasCamera: true });
     }
   }, [camera]);
 
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready || !focusRequest) return;
+    const padding = latest.current.padding;
+    if (focusRequest.point) {
+      latest.current.onCamera({ lng: focusRequest.point[0], lat: focusRequest.point[1], zoom: Math.max(map.getZoom(), focusRequest.zoom || 6) });
+      return;
+    }
+    if (!focusRequest.bounds) return;
     const [west, south, east, north] = focusRequest.bounds;
-    const mobile = window.innerWidth <= 760;
-    const target = map.cameraForBounds([[west, south], [east, north]], {
-      padding: mobile ? { left: 28, right: 28, top: 150, bottom: 210 } : { left: 330, right: 300, top: 115, bottom: 200 },
-      maxZoom: focusRequest.maximumZoom || 6,
-    });
+    const target = map.cameraForBounds([[west, south], [east, north]], { padding, maxZoom: focusRequest.maximumZoom || 6 });
     if (!target || target.center === undefined || target.zoom === undefined) return;
     const center = LngLat.convert(target.center);
     latest.current.onCamera({ lng: Number(center.lng.toFixed(4)), lat: Number(center.lat.toFixed(4)), zoom: Number(Math.max(map.getMinZoom(), target.zoom).toFixed(2)) });
@@ -367,8 +390,9 @@ export function HistoryMap(props: Props) {
 
   return <div className="map-stage">
     <div ref={container} className="map-canvas" aria-label="可缩放和平移的中国及周边历史地图" />
+    <div className="map-grain" aria-hidden="true" />
     {failure && <div className="map-status" role="status">底图加载遇到问题，请刷新页面重试。</div>}
-    <div className="map-tools" aria-label="地图工具">
+    <div className="map-zoom" aria-label="地图缩放">
       <button type="button" aria-label="放大地图" title="放大" onClick={() => mapRef.current?.zoomIn()}>＋</button>
       <button type="button" aria-label="缩小地图" title="缩小" onClick={() => mapRef.current?.zoomOut()}>−</button>
     </div>

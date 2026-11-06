@@ -8,6 +8,7 @@ from fastapi.responses import JSONResponse
 from pydantic import ValidationError
 
 from jiuzhou_api.atlas import Atlas, load_atlas
+from jiuzhou_api.catalog import Chronology, load_chronology, load_object_types
 from jiuzhou_api.china_divisions import (
     DivisionCollection,
     DivisionFilter,
@@ -15,19 +16,21 @@ from jiuzhou_api.china_divisions import (
     load_division_index,
     load_divisions,
 )
-from jiuzhou_api.domain import Contract, Source
+from jiuzhou_api.domain import Contract, ObjectTypeRegistry, Source
 from jiuzhou_api.registry import load_sources
 from jiuzhou_api.territories import (
     TerritoryCollection,
+    TerritoryEntity,
     TerritoryIndex,
     load_territories,
+    load_territory_entity,
     load_territory_index,
 )
 
 app = FastAPI(
     title="九州长歌 API",
     version="0.1.0",
-    description="历史疆域、地点地图、来源登记与项目概况。数据来自版本化文件，数据库尚未接入。",
+    description="对象类型登记、历代年表、历史疆域、地点地图、来源登记与项目概况。数据来自版本化文件，数据库尚未接入。",
 )
 app.add_middleware(GZipMiddleware, minimum_size=1024)
 
@@ -176,3 +179,45 @@ def china_divisions(
         raise HTTPException(
             status_code=503, detail="中国行政区划数据暂不可用，请检查配置与数据格式。"
         ) from exc
+
+
+@app.get("/api/v1/object-types", response_model=ObjectTypeRegistry, tags=["对象模型"])
+def object_types() -> ObjectTypeRegistry:
+    """Registered object kinds (政权、人物、事件……) and relation kinds with their properties."""
+    try:
+        return load_object_types()
+    except (OSError, ValidationError, ValueError) as exc:
+        raise HTTPException(
+            status_code=503, detail="对象类型登记表暂不可用，请检查配置与数据格式。"
+        ) from exc
+
+
+@app.get("/api/v1/chronology", response_model=Chronology, tags=["历史时间轴"])
+def chronology() -> Chronology:
+    """Era segments and regime spans used by the time spine, with their cited sources."""
+    try:
+        return load_chronology()
+    except (OSError, ValidationError, ValueError) as exc:
+        raise HTTPException(
+            status_code=503, detail="历代年表暂不可用，请检查配置与数据格式。"
+        ) from exc
+
+
+@app.get(
+    "/api/v1/territories/entities/{entity_id}",
+    response_model=TerritoryEntity,
+    tags=["历史疆域"],
+)
+def territory_entity(entity_id: str) -> TerritoryEntity:
+    """All dated source records of one polity (without geometry) and its calibrated periods."""
+    try:
+        entity = load_territory_entity(entity_id)
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail="历史疆域数据尚未载入。") from exc
+    except (OSError, EOFError, ValidationError, ValueError, KeyError) as exc:
+        raise HTTPException(
+            status_code=503, detail="历史疆域数据暂不可用，请检查配置与数据格式。"
+        ) from exc
+    if entity is None:
+        raise HTTPException(status_code=404, detail="没有这个政权或势力的疆域记录。")
+    return entity
