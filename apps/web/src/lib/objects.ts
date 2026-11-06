@@ -166,7 +166,7 @@ export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTy
   const facts: ObjectFact[] = [];
   if (isMapType) {
     facts.push({ label: '本年', value: here ? '有收录记录' : '本年无收录记录', missing: !here });
-    if (first !== null && last !== null) facts.push({ label: '记录覆盖', value: spanLabel(first, last), note: '不等于存续' });
+    if (first !== null && last !== null) facts.push({ label: '记录覆盖', value: spanLabel(first, last), note: !here && first <= year && year <= last ? '其间有缺年' : '不等于存续' });
     if (object.type === 'polity' && !object.footprints.some(item => item.form === 'region')) facts.push({ label: '疆域', value: '本库无疆域记录', missing: true });
   }
   if (object.type === 'event' && related) {
