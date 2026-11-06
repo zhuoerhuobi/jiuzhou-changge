@@ -5,9 +5,10 @@ import {
   type Claim, type Dossier, type KnowledgeObject, type RelatedObjects,
 } from '../lib/knowledge';
 import type { ObjectVersions, ObjectView, SourceLink } from '../lib/objects';
+import type { CareerStep, PropertyFact, Side } from '../lib/knowledge';
 import { compactYear, spanLabel } from '../lib/time';
 import { safeSourceUrl } from '../atlas';
-import { CrossIcon, EvidenceMark, Eyebrow, Ornament, RedSeal, Seal } from './marks';
+import { CrossIcon, EvidenceMark, Eyebrow, Ornament, RedSeal, Seal, VariantMark } from './marks';
 
 type Tab = 'summary' | 'relations' | 'evidence';
 export type DossierState = 'loading' | 'ready' | 'unavailable';
@@ -132,13 +133,72 @@ function RelationsPanel({ focusId, related, registry, year, onOpen }: {
           <button type="button" onClick={() => onOpen(row.otherId, row.other)}>
             {row.other && <Seal registry={registry} type={row.other.type} size="sm" />}
             <b>{row.other ? nameAt(row.other, year) : row.otherId}</b>
-            <small>{row.current ? row.span : `${row.span} · 非本年`}</small>
+            <small>{[row.role, row.side, row.current ? row.span : `${row.span} · 非本年`].filter(Boolean).join(' · ')}</small>
           </button>
         </li>)}
       </ul>
     </section>)}
     {related.total > related.items.length && <p className="folio-quiet">共 {related.total} 条，这里列出前 {related.items.length} 条。</p>}
   </>;
+}
+
+const bookTitle = (title: string) => (title.startsWith('《') ? title : `《${title}》`);
+
+/** 属性：同一属性的多条主张全部列出；本年适用的加深，有争议的标"异"并注明出处。 */
+function Properties({ facts, onEvidence }: { facts: PropertyFact[]; onEvidence: () => void }) {
+  return <dl className="props">
+    {facts.map(fact => <div key={fact.id}>
+      <dt>{fact.label}{fact.disputed && <VariantMark title={`${fact.values.length} 种记载并列，本库不裁定`} />}</dt>
+      <dd>
+        <ul>
+          {fact.values.map(value => <li key={value.claimId} className={value.current ? 'is-current' : undefined}>
+            <span>{value.text}</span>
+            <small>{[value.span, value.source && bookTitle(value.source)].filter(Boolean).join(' · ')}</small>
+          </li>)}
+        </ul>
+        <EvidenceMark onClick={onEvidence} />
+      </dd>
+    </div>)}
+  </dl>;
+}
+
+/** 对阵：两方时左右对列，中间一道细线；其余情况逐方列出。阵营只对本次事件成立。 */
+function Sides({ sides, registry, onOpen }: { sides: Side[]; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void }) {
+  return <section className="sides-block">
+    <Eyebrow aside={<span className="count">{sides.reduce((sum, side) => sum + side.members.length, 0)}</span>}>{sides.length === 2 ? '对 阵' : '参与者'}</Eyebrow>
+    <div className={sides.length === 2 ? 'sides is-versus' : 'sides'}>
+      {sides.map(side => <div key={side.id || 'none'} className="side">
+        <h3>{side.name}</h3>
+        <ul>
+          {side.members.map(member => <li key={member.id}>
+            <button type="button" onClick={() => onOpen(member.id)}>
+              {member.type && <Seal registry={registry} type={member.type} size="sm" />}
+              <b>{member.name}</b>
+              <small>{member.role}</small>
+            </button>
+          </li>)}
+        </ul>
+      </div>)}
+    </div>
+  </section>;
+}
+
+/** 经历：参与过的事件按年代排列；同年的不排先后。 */
+function Career({ steps, registry, onOpen }: { steps: CareerStep[]; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void }) {
+  return <section className="career-block">
+    <Eyebrow aside={<span className="count">{steps.length}</span>}>经 历</Eyebrow>
+    <ol className="career">
+      {steps.map(step => <li key={step.id} className={step.current ? 'is-current' : undefined}>
+        <button type="button" onClick={() => onOpen(step.id)}>
+          <span className="career-year">{step.start !== null ? compactYear(step.start) : '？'}</span>
+          <span className="career-main">
+            <span className="career-name"><Seal registry={registry} type={step.type} size="sm" /><b>{step.name}</b></span>
+            {(step.role || step.side) && <small>{[step.role, step.side].filter(Boolean).join(' · ')}</small>}
+          </span>
+        </button>
+      </li>)}
+    </ol>
+  </section>;
 }
 
 interface FolioProps {
@@ -164,6 +224,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
   const evidenceCount = dossier ? dossier.claims.length : view.sources.length;
   const hasRelations = Boolean(related && related.total > 0);
   const active = tab === 'relations' && !hasRelations ? 'summary' : tab;
+  const openById = (id: string) => onOpen(id, related?.objects.find(item => item.id === id));
   const titleClass = view.title.length <= 2 ? 'folio-title is-short' : view.title.length <= 4 ? 'folio-title' : 'folio-title is-long';
   return <section className="folio paper" aria-label={`${view.title}卷宗`}>
     {back && <button type="button" className="folio-back" onClick={onBack}><span aria-hidden="true">‹</span> {back}</button>}
@@ -177,7 +238,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       {definition && <RedSeal chars={[definition.seal]} label={definition.label} />}
     </div>
     {view.subtitle && <p className="folio-subtitle">{view.subtitle}</p>}
-    {view.span && <p className="folio-span">{view.span.label} {spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => setTab('evidence')} label="查看分期依据" />}</p>}
+    {view.span && <p className="folio-span">{view.span.label} {view.span.original && <span className="folio-original">{view.span.original} · </span>}{spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => setTab('evidence')} label="查看依据" />}</p>}
     <div className="folio-tabs" role="tablist" aria-label="卷宗内容">
       <button type="button" role="tab" aria-selected={active === 'summary'} onClick={() => setTab('summary')}>概要</button>
       {hasRelations && <><i aria-hidden="true" /><button type="button" role="tab" aria-selected={active === 'relations'} onClick={() => setTab('relations')}>关系 {related!.total}</button></>}
@@ -191,6 +252,9 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
             <dt>{fact.label}</dt><dd>{fact.value}{fact.note && <small>{fact.note}</small>}</dd>
           </div>)}
         </dl>
+        {view.properties && view.properties.length > 0 && <Properties facts={view.properties} onEvidence={() => setTab('evidence')} />}
+        {view.sides && view.sides.length > 0 && <Sides sides={view.sides} registry={registry} onOpen={openById} />}
+        {view.career && view.career.length > 0 && <Career steps={view.career} registry={registry} onOpen={openById} />}
         {view.versions && <><Ornament /><VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} /></>}
         {view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('evidence')} />}</p>)}
       </>}

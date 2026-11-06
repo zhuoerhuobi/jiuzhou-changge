@@ -33,12 +33,14 @@ export interface KnowledgeObject {
   footprints: Footprint[];
   claimIds: string[];
 }
+export interface ClaimValue { valueType: string; text?: string | null; number?: number | null; unit?: string | null; time?: HistoricalTime | null; objectId?: string | null }
 export interface Claim {
   id: string;
   statement: string;
   kind: 'fact' | 'source_record' | 'interpretation';
   subjectId: string;
   property?: string | null;
+  value?: ClaimValue | null;
   relatedIds: string[];
   validTime?: HistoricalTime | null;
   qualifiers: string;
@@ -59,7 +61,8 @@ export interface Evidence {
 export interface Edition { id: string; sourceId: string; label: string; publisher?: string | null; publication?: string | null; url?: string | null }
 export interface Source { id: string; title: string; creators: string[]; sourceType: string; url?: string | null; coverage: string }
 export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[] }
-export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[] }
+export interface Participation { role: string; sideId?: string | null }
+export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
 export interface RelatedObjects { items: Relation[]; total: number; objects: KnowledgeObject[] }
 
 function isDossier(value: unknown): value is Dossier {
@@ -137,7 +140,7 @@ export const evidenceRelationLabel: Record<Evidence['relation'], { char: string;
 
 /* ---------- 关系 ---------- */
 
-export interface RelationRow { relation: Relation; otherId: string; other?: KnowledgeObject; current: boolean; span: string }
+export interface RelationRow { relation: Relation; otherId: string; other?: KnowledgeObject; current: boolean; span: string; role?: string; side?: string }
 export interface RelationGroup { label: string; rows: RelationRow[] }
 
 /** 按关系名分组；对象处在关系终点时用反向名称（如"下辖"）。本年有效的排在前面。 */
@@ -150,7 +153,11 @@ export function relationGroups(focusId: string, related: RelatedObjects, registr
     const label = definition ? (outgoing ? definition.label : definition.inverseLabel) : relation.relationType;
     const otherId = outgoing ? relation.toId : relation.fromId;
     const rows = groups.get(label) || [];
-    rows.push({ relation, otherId, other: objects.get(otherId), current: covers(relation.validTime, year), span: timeLabel(relation.validTime) });
+    const sideId = relation.participation?.sideId;
+    rows.push({
+      relation, otherId, other: objects.get(otherId), current: covers(relation.validTime, year), span: timeLabel(relation.validTime),
+      role: relation.participation?.role, side: sideId ? `${objects.get(sideId)?.name || sideId}方` : undefined,
+    });
     groups.set(label, rows);
   }
   return [...groups.entries()].map(([label, rows]) => ({
@@ -164,4 +171,117 @@ export function pointNear(object: KnowledgeObject, year: number, strict = false)
   const points = object.footprints.filter(item => item.form === 'point' && item.longitude != null && item.latitude != null);
   const current = points.find(item => covers(item.validTime, year)) || (strict ? undefined : points[0]);
   return current ? [current.longitude!, current.latitude!] : null;
+}
+
+/* ---------- 属性与参与 ---------- */
+
+export interface ClaimLookup { evidence: Map<string, Evidence>; editions: Map<string, Edition>; sources: Map<string, Source> }
+export function claimLookup(dossier: Dossier): ClaimLookup {
+  return {
+    evidence: new Map(dossier.evidence.map(item => [item.id, item])),
+    editions: new Map(dossier.editions.map(item => [item.id, item])),
+    sources: new Map(dossier.sources.map(item => [item.id, item])),
+  };
+}
+
+/** 主张首条证据的来源书名，如"明史"；用来标明一种说法出自哪里。 */
+export function claimSource(claim: Claim, lookup: ClaimLookup) {
+  for (const id of claim.evidenceIds) {
+    const edition = lookup.editions.get(lookup.evidence.get(id)?.editionId || '');
+    const source = edition ? lookup.sources.get(edition.sourceId) : undefined;
+    if (source) return source.title;
+  }
+  return undefined;
+}
+
+function valueText(value: ClaimValue, names: Map<string, string>) {
+  if (value.text) return value.text;
+  if (value.number != null) return `${value.number} ${value.unit || ''}`.trim();
+  if (value.time) {
+    const bounds = timeBounds(value.time);
+    const western = bounds ? timeLabel(value.time) : '';
+    const original = value.time.originalText || '';
+    return original && western && !original.includes(western.replace(' 年', '')) ? `${original} · ${western}` : original || western || '年代未详';
+  }
+  if (value.objectId) return names.get(value.objectId) || value.objectId;
+  return '';
+}
+
+export interface PropertyValue { claimId: string; text: string; /** 适用年代；值本身就是时间时为空，免得重复。 */ span: string; source?: string; current: boolean; disputed: boolean }
+export interface PropertyFact { id: string; label: string; values: PropertyValue[]; disputed: boolean }
+
+/**
+ * 带属性的主张按登记表的属性顺序汇总。同一属性的多条主张全部列出：
+ * 年代先后不同的（如先后称号）按时间排；有争议的（disputed）标"异"并注明出处，不替读者裁定。
+ */
+export function propertyFacts(dossier: Dossier, registry: ObjectTypeRegistry | null, year: number, names: Map<string, string>): PropertyFact[] {
+  const definition = registry?.types.find(item => item.id === dossier.object.type);
+  const lookup = claimLookup(dossier);
+  const groups = new Map<string, Claim[]>();
+  for (const claim of dossier.claims) {
+    if (!claim.property || !claim.value) continue;
+    groups.set(claim.property, [...(groups.get(claim.property) || []), claim]);
+  }
+  const order = definition?.properties.map(item => item.id) || [];
+  return [...groups.entries()]
+    .sort(([a], [b]) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99))
+    .map(([id, claims]) => {
+      const values = claims
+        .sort((a, b) => (timeBounds(a.validTime)?.start ?? 0) - (timeBounds(b.validTime)?.start ?? 0))
+        .map(claim => ({
+          claimId: claim.id, text: valueText(claim.value!, names), span: claim.value!.time ? '' : timeLabel(claim.validTime),
+          source: claimSource(claim, lookup), current: covers(claim.validTime, year), disputed: claim.certainty === 'disputed',
+        }));
+      return { id, label: definition?.properties.find(item => item.id === id)?.label || id, values, disputed: values.some(item => item.disputed) };
+    });
+}
+
+export interface Participant { id: string; name: string; type?: string; role: string }
+export interface Side { id: string | null; name: string; members: Participant[] }
+
+/** 事件的参与者按阵营分组。阵营只对这一次事件成立，不表示长期结盟。 */
+export function eventSides(eventId: string, related: RelatedObjects): Side[] {
+  const objects = new Map(related.objects.map(item => [item.id, item]));
+  const sides = new Map<string, Side>();
+  for (const relation of related.items) {
+    if (relation.relationType !== 'participated' || relation.toId !== eventId) continue;
+    const sideId = relation.participation?.sideId || null;
+    const key = sideId || '';
+    const side = sides.get(key) || { id: sideId, name: sideId ? `${objects.get(sideId)?.name || sideId}方` : '未分阵营', members: [] };
+    const member = objects.get(relation.fromId);
+    side.members.push({ id: relation.fromId, name: member?.name || relation.fromId, type: member?.type, role: relation.participation?.role || '参与' });
+    sides.set(key, side);
+  }
+  /* 统帅排在前面；未分阵营的放最后 */
+  const lead = (member: Participant) => (member.role.includes('统帅') ? 0 : 1);
+  return [...sides.values()]
+    .map(side => ({ ...side, members: side.members.sort((a, b) => lead(a) - lead(b)) }))
+    .sort((a, b) => Number(a.id === null) - Number(b.id === null));
+}
+
+export interface CareerStep { id: string; name: string; type: string; role?: string; side?: string; start: number | null; span: string; current: boolean }
+
+/** 人物、政权、群体参与过的事件，按年代排成经历。同年的不暗示先后。 */
+export function careerSteps(subjectId: string, related: RelatedObjects, year: number): CareerStep[] {
+  const objects = new Map(related.objects.map(item => [item.id, item]));
+  return related.items
+    .filter(relation => relation.relationType === 'participated' && relation.fromId === subjectId)
+    .map(relation => {
+      const event = objects.get(relation.toId);
+      const time = event?.validTime || relation.validTime;
+      const sideId = relation.participation?.sideId;
+      return {
+        id: relation.toId, name: event?.name || relation.toId, type: event?.type || 'event', role: relation.participation?.role,
+        side: sideId && sideId !== subjectId ? `${objects.get(sideId)?.name || sideId}方` : undefined,
+        start: timeBounds(time)?.start ?? null, span: timeLabel(time), current: covers(time, year),
+      };
+    })
+    .sort((a, b) => (a.start ?? 0) - (b.start ?? 0));
+}
+
+/** 事件发生地（occurred_at）。 */
+export function eventPlaces(eventId: string, related: RelatedObjects) {
+  const objects = new Map(related.objects.map(item => [item.id, item]));
+  return related.items.filter(relation => relation.relationType === 'occurred_at' && relation.fromId === eventId)
+    .map(relation => ({ id: relation.toId, name: objects.get(relation.toId)?.name || relation.toId }));
 }
