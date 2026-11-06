@@ -10,9 +10,10 @@
 
 ## 分工
 
-- 项目 owner 兼前端与设计（Claude）：方案、界面与交互、设计规范、验收；负责 `apps/web/**`、`DESIGN.md`、`docs/plans/**`。
+- 项目 owner 兼前端与设计（Claude）：方案、界面与交互、设计规范；负责 `apps/web/**`、`DESIGN.md`、`docs/plans/**`，并修复审查与验收中发现的前端问题。
 - 数据与后端（GPT）：资料采集与核验、导入、接口、数据契约；负责 `data/**`、`apps/api/**`、`scripts/**`、`SCHEMA.md`、`DATA_POLICY.md`。
-- 接口以已合并到 main 的 SCHEMA.md 为准；各自开小 PR，CI 通过后自行合并，交接写在 PR 描述里。
+- 审查与验收（GPT）：所有 PR（含前端）的代码审查，以及各阶段按方案进行的界面走查验收；问题以 issue 或修复建议交给对应负责人。
+- 接口以已合并到 main 的 SCHEMA.md 为准；各自开小 PR，CI 通过后自行合并，审查在合并后进行，发现问题另开修复 PR；交接写在 PR 描述里。
 
 ## 实施规则
 
