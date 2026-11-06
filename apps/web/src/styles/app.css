@@ -432,3 +432,66 @@ svg { flex-shrink: 0; }
 .map-mark.is-selected .map-mark-name { color: var(--zhu); }
 .map-caveat { position: absolute; z-index: 3; left: 24px; bottom: 106px; margin: 0; font: 400 11px var(--font-hei); color: var(--ink-3); letter-spacing: 0.08em; text-shadow: 0 0 4px var(--paper); pointer-events: none; }
 
+
+/* ---------- 透镜：浮在地图上的主面板 ---------- */
+.lens-sheet { position: absolute; z-index: 5; left: 20px; top: 92px; bottom: 104px; width: min(520px, calc(100% - 432px)); display: flex; flex-direction: column; padding: 16px 0 12px; animation: folio-in var(--dur-panel) var(--ease-out); }
+.lens-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 2px 12px; padding: 0 22px 10px; border-bottom: 1px solid var(--rule); }
+.lens-head h2 { margin: 0; font: 400 34px/1.1 var(--font-brush); letter-spacing: 0.08em; }
+.lens-head p { grid-column: 1; margin: 0; font: 400 var(--text-xs)/1.7 var(--font-hei); color: var(--ink-3); letter-spacing: 0.06em; }
+.lens-head .icon-button { grid-column: 2; grid-row: 1; }
+.lens-body { flex: 1; min-height: 0; overflow-y: auto; padding: 12px 22px 4px; scrollbar-width: thin; scrollbar-color: var(--ochre-soft) transparent; }
+.lens-muted { margin: 8px 0; font: 400 var(--text-sm)/1.8 var(--font-song); color: var(--ink-3); }
+.lens-foot { margin: 14px 0 6px; font: 400 var(--text-xs)/1.7 var(--font-hei); color: var(--ink-3); }
+
+.chronicle { list-style: none; margin: 0; padding: 0; }
+.chronicle > li { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 12px; padding: 8px 0; border-bottom: 1px dashed var(--rule-strong); scroll-margin: 12px; }
+.chronicle > li:last-child { border-bottom: 0; }
+.chronicle-year { position: relative; display: grid; align-content: start; gap: 2px; padding-left: 12px; }
+.chronicle-year::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 5px; height: 5px; border: 1px solid var(--ochre); transform: rotate(45deg); }
+.chronicle-year b { font: 700 var(--text-md) var(--font-song); font-variant-numeric: tabular-nums; }
+.chronicle-year small { font: 400 11px var(--font-hei); color: var(--ink-3); letter-spacing: 0.1em; }
+.chronicle > li.is-current .chronicle-year::before { background: var(--zhu); border-color: var(--zhu); }
+.chronicle > li.is-current .chronicle-year b { color: var(--zhu); }
+.chronicle ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.chronicle ul button { display: grid; gap: 2px; width: 100%; padding: 3px 6px; margin: 0 -6px; border: 0; background: none; text-align: left; }
+.chronicle ul button:hover { background: var(--sheet-deep); }
+.chronicle-title { display: inline-flex; align-items: center; gap: 7px; font: 700 var(--text-md) var(--font-song); }
+.chronicle-title small { font: 400 11px var(--font-hei); color: var(--ink-3); }
+.chronicle-text { font: 400 var(--text-sm)/1.7 var(--font-song); color: var(--ink-2); }
+.chronicle ul button.is-focus .chronicle-title { color: var(--zhu); }
+
+.people { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; }
+.people-index { display: grid; align-content: start; gap: 1px; padding-right: 12px; border-right: 1px solid var(--rule); }
+.people-index button { border: 0; background: none; padding: 3px 4px; text-align: left; font: 400 var(--text-sm) var(--font-song); color: var(--ink-2); }
+.people-index button:hover { color: var(--ink); background: var(--sheet-deep); }
+.people-index button[aria-current="true"] { color: var(--zhu); font-weight: 700; }
+.people-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
+.people-head h3 { display: inline-flex; align-items: center; gap: 8px; margin: 0; font: 400 28px/1.2 var(--font-brush); letter-spacing: 0.06em; }
+.people-head label { display: inline-flex; align-items: center; gap: 5px; font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); }
+.people-group { margin-top: 14px; }
+.people-group h4 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font: 500 var(--text-xs) var(--font-hei); letter-spacing: 0.3em; color: var(--ochre); }
+.people-group h4::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--ochre-soft), transparent); }
+.people-group h4 small { order: 2; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0; color: var(--ink-3); }
+.people-group ul { list-style: none; margin: 0; padding: 0; }
+.people-group li { padding: 5px 0; border-bottom: 1px dashed var(--rule); }
+.people-group li:not(.is-current) .people-name { color: var(--ink-2); }
+.people-row { display: grid; grid-template-columns: 78px minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+.people-span { font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.people-name { justify-self: start; border: 0; background: none; padding: 0; font: 700 var(--text-md) var(--font-song); color: var(--ink); }
+.people-name:hover { color: var(--zhu); }
+.claim-source { margin: 6px 0 4px; padding: 8px 10px; background: rgba(167, 131, 74, 0.08); border-left: 2px solid var(--ochre-soft); }
+.claim-source > p { margin: 0 0 4px; font: 400 var(--text-sm)/1.75 var(--font-song); }
+.claim-source > p.lens-muted { font-size: var(--text-xs); }
+.claim-cite p { margin: 0; font: 400 var(--text-xs)/1.7 var(--font-hei); color: var(--ink-2); }
+.claim-cite b { font: 700 var(--text-sm) var(--font-song); color: var(--ink); }
+.claim-cite .ev-excerpt { margin-top: 4px; font-size: var(--text-sm); }
+
+@media (max-width: 899px) {
+  .lens-sheet { left: 8px; right: 8px; top: 116px; bottom: 88px; width: auto; z-index: 5; }
+  /* 窄屏一次只看一张：打开卷宗时透镜暂收，关上卷宗回到列表 */
+  .has-lens.has-folio .lens-sheet { display: none; }
+  .lens-head h2 { font-size: 28px; }
+  .people { grid-template-columns: minmax(0, 1fr); }
+  .people-index { display: flex; flex-wrap: wrap; gap: 2px 8px; padding: 0 0 10px; border-right: 0; border-bottom: 1px solid var(--rule); }
+  .people-row { grid-template-columns: 64px minmax(0, 1fr) auto; }
+}
