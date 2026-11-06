@@ -114,6 +114,7 @@
     }
   ],
   "relationTypes": [
+    { "id": "recorded_under", "label": "资料中隶属", "inverseLabel": "资料中下辖", "fromTypes": ["place"], "toTypes": ["place"], "description": "地名来源明确给出的记录间行政隶属；点位表示治所，不由点位推断辖域。" },
     { "id": "part_of", "label": "隶属于", "inverseLabel": "下辖", "fromTypes": ["division", "place", "polity"], "toTypes": ["division", "polity"] },
     { "id": "succeeded_by", "label": "后继为", "inverseLabel": "承接", "fromTypes": ["polity", "institution", "division"], "toTypes": ["polity", "institution", "division"] },
     { "id": "ruled", "label": "统治", "inverseLabel": "君主", "fromTypes": ["person"], "toTypes": ["polity"] },

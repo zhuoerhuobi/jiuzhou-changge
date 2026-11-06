@@ -37,4 +37,5 @@ jobs:
       - run: uv sync --project apps/api --frozen --python 3.12
       - run: uv run --project apps/api ruff check apps/api
       - run: uv run --project apps/api python -m compileall -q apps/api/jiuzhou_api
+      - run: PYTHONPATH=apps/api uv run --project apps/api python -m jiuzhou_api.ingest --without-divisions
       - run: docker compose config --quiet

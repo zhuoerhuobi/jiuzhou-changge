@@ -2,8 +2,7 @@
 
 Everything the project describes is a HistoricalObject whose kind comes from the
 object type registry (data/object-types.json). Attributes are recorded as Claims and
-links between objects as Relations, each carrying time and evidence. Persistence and
-publication workflows are not implemented yet.
+links between objects as Relations, each carrying time and evidence.
 """
 
 from datetime import datetime
@@ -12,7 +11,7 @@ from typing import Annotated, Literal, Self
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 from pydantic.alias_generators import to_camel
 
-Identifier = Annotated[str, Field(min_length=1)]
+Identifier = Annotated[str, Field(min_length=1, pattern=r"^\S(?:.*\S)?$")]
 Permission = Literal["unknown", "allowed", "forbidden"]
 Certainty = Literal["certain", "approximate", "disputed", "unknown"]
 ReviewStatus = Literal["draft", "in_review", "published", "withdrawn"]
@@ -23,6 +22,7 @@ class Contract(BaseModel):
         alias_generator=to_camel,
         populate_by_name=True,
         extra="forbid",
+        allow_inf_nan=False,
     )
 
 
@@ -35,6 +35,16 @@ class HistoricalYear(Contract):
     @property
     def order(self) -> int:
         return 1 - self.year if self.era == "BCE" else self.year
+
+    @property
+    def signed(self) -> int:
+        return -self.year if self.era == "BCE" else self.year
+
+    @classmethod
+    def from_signed(cls, year: int) -> "HistoricalYear":
+        if isinstance(year, bool) or not isinstance(year, int) or year == 0:
+            raise ValueError("Historical year must be a nonzero integer")
+        return cls(era="BCE" if year < 0 else "CE", year=abs(year))
 
 
 class HistoricalTime(Contract):
@@ -72,6 +82,12 @@ class UsageRights(Contract):
     terms_url: str | None = None
     checked_at: datetime | None = None
     notes: str = ""
+
+    @model_validator(mode="after")
+    def validate_time(self) -> Self:
+        if self.checked_at is not None and self.checked_at.tzinfo is None:
+            raise ValueError("Rights check timestamps must include a timezone")
+        return self
 
 
 class Record(Contract):
@@ -124,6 +140,7 @@ class RelationTypeDefinition(Contract):
     from_types: list[Identifier] = Field(min_length=1)
     to_types: list[Identifier] = Field(min_length=1)
     symmetric: bool = False
+    description: str = ""
 
 
 class ObjectTypeRegistry(Contract):
@@ -140,9 +157,14 @@ class ObjectTypeRegistry(Contract):
             raise ValueError("Object type ids and seals must be unique")
         known = set(ids)
         for definition in self.types:
+            property_ids = [prop.id for prop in definition.properties]
+            if len(set(property_ids)) != len(property_ids):
+                raise ValueError(f"Duplicate properties in object type {definition.id}")
             for prop in definition.properties:
                 if not set(prop.object_types) <= known:
                     raise ValueError(f"Property {prop.id} references an unknown object type")
+                if prop.object_types and prop.value_type != "object":
+                    raise ValueError("Only object-valued properties can restrict object types")
         relation_ids = [item.id for item in self.relation_types]
         if len(set(relation_ids)) != len(relation_ids):
             raise ValueError("Relation type ids must be unique")
@@ -176,6 +198,7 @@ class Footprint(Contract):
     valid_time: HistoricalTime | None = None
     claim_ids: list[Identifier] = Field(default_factory=list)
     source_id: Identifier | None = None
+    nature: Literal["territory", "influence", "administration", "seat", "location"] = "location"
 
     @model_validator(mode="after")
     def validate_shape(self) -> Self:
@@ -183,6 +206,8 @@ class Footprint(Contract):
             raise ValueError("Point footprints require longitude and latitude")
         if self.form != "point" and self.geometry_ref is None:
             raise ValueError("Region and route footprints require a geometry reference")
+        if self.form != "point" and (self.longitude is not None or self.latitude is not None):
+            raise ValueError("Region and route footprints do not carry a substitute point")
         if not self.claim_ids and self.source_id is None:
             raise ValueError("Footprints need a claim or a source")
         return self
@@ -216,6 +241,10 @@ class ClaimValue(Contract):
         }
         if not present[self.value_type] or sum(present.values()) != 1:
             raise ValueError("A claim value carries exactly the field named by valueType")
+        if self.value_type == "number" and (not self.unit or not self.unit.strip()):
+            raise ValueError("Numeric claims require an explicit unit")
+        if self.value_type != "number" and self.unit is not None:
+            raise ValueError("Only numeric claims carry a unit")
         return self
 
 
@@ -241,11 +270,11 @@ class Claim(Record):
     def validate_claim(self) -> Self:
         if (self.property is None) != (self.value is None):
             raise ValueError("A property claim needs both property and value")
+        if self.reviewed_at is not None and self.reviewed_at.tzinfo is None:
+            raise ValueError("Review timestamps must include a timezone")
         if self.review_status == "published":
             if not self.evidence_ids or not self.review_note.strip() or self.reviewed_at is None:
                 raise ValueError("Published claims require evidence and a recorded review")
-            if self.reviewed_at.tzinfo is None:
-                raise ValueError("Review timestamps must include a timezone")
         return self
 
 

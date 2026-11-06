@@ -1,8 +1,9 @@
 """Read-only historical atlas, source register and project overview endpoints."""
 
+import sqlite3
 from typing import Annotated, Literal
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import ValidationError
@@ -17,7 +18,9 @@ from jiuzhou_api.china_divisions import (
     load_divisions,
 )
 from jiuzhou_api.domain import Contract, ObjectTypeRegistry, Source
+from jiuzhou_api.knowledge_api import router as knowledge_router
 from jiuzhou_api.registry import load_sources
+from jiuzhou_api.store import open_store
 from jiuzhou_api.territories import (
     TerritoryCollection,
     TerritoryEntity,
@@ -30,9 +33,17 @@ from jiuzhou_api.territories import (
 app = FastAPI(
     title="九州长歌 API",
     version="0.1.0",
-    description="对象类型登记、历代年表、历史疆域、地点地图、来源登记与项目概况。数据来自版本化文件，数据库尚未接入。",
+    description="统一对象与证据查询、历代年表和历史地图。原资料保留在版本化文件，知识查询使用可重建的本地索引。",
 )
 app.add_middleware(GZipMiddleware, minimum_size=1024)
+app.include_router(knowledge_router)
+
+
+@app.exception_handler(sqlite3.Error)
+def knowledge_database_error(_request: Request, _exc: sqlite3.Error) -> JSONResponse:
+    return JSONResponse(status_code=503, content={
+        "detail": "知识查询库暂不可用，请运行 npm run import:knowledge 重建。",
+    })
 
 
 class Health(Contract):
@@ -45,6 +56,12 @@ class Counts(Contract):
     places: int = 0
     claims: int = 0
     sources: int = 0
+    objects: int = 0
+    polities: int = 0
+    divisions: int = 0
+    relations: int = 0
+    editions: int = 0
+    evidence: int = 0
 
 
 class Module(Contract):
@@ -59,6 +76,8 @@ class Overview(Contract):
     dataset_version: str
     counts: Counts
     modules: list[Module]
+    knowledge_ready: bool = False
+    knowledge_version: str | None = None
 
 
 def registered_sources() -> list[Source]:
@@ -101,9 +120,28 @@ def health() -> Health:
 @app.get("/api/v1/overview", response_model=Overview, tags=["项目概况"])
 def overview() -> Overview:
     atlas = current_atlas()
+    counts = Counts(places=len(atlas.places), sources=len(registered_sources()))
+    knowledge_ready = False
+    knowledge_version = None
+    try:
+        with open_store() as store:
+            metadata = store.metadata()
+        totals, types = metadata["counts"], metadata["objectTypes"]
+        counts = Counts(
+            places=types.get("place", 0), sources=totals.get("sources", 0),
+            events=types.get("event", 0), people=types.get("person", 0),
+            objects=totals.get("objects", 0), claims=totals.get("claims", 0),
+            polities=types.get("polity", 0), divisions=types.get("division", 0),
+            relations=totals.get("relations", 0), editions=totals.get("editions", 0),
+            evidence=totals.get("evidence", 0),
+        )
+        knowledge_ready = True
+        knowledge_version = metadata["inputFingerprint"]
+    except (OSError, sqlite3.Error, ValueError):
+        pass  # Existing map endpoints remain usable before the knowledge index is imported.
     return Overview(
         dataset_version=atlas.dataset.id,
-        counts=Counts(places=len(atlas.places), sources=len(registered_sources())),
+        counts=counts, knowledge_ready=knowledge_ready, knowledge_version=knowledge_version,
         modules=[
             Module(id="map", title="历史地图", status="available"),
             Module(id="timeline", title="历史时间轴"),
