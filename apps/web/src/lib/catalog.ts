@@ -70,12 +70,17 @@ export function activeEntries(chronology: Chronology | null, year: number) {
   return chronology?.entries.filter(entry => entry.startYear <= year && year <= entry.endYear) || [];
 }
 
+/** 年份所在的时代分段。分段共用边界年：边界年归后一段，最后一段含终年。与时期目录和 /api/v1/periods 一致。 */
+export function eraAt<T extends { startYear: number; endYear: number }>(eras: T[] | undefined, year: number) {
+  return eras?.find((era, index) => era.startYear <= year && (year < era.endYear || (index === eras.length - 1 && year === era.endYear))) || null;
+}
+
 export function eraHeading(chronology: Chronology | null, year: number) {
   const active = activeEntries(chronology, year);
   const period = active.find(entry => entry.kind === 'period');
   if (period) return period.name;
   if (active.length) return active.map(entry => entry.name).join(' · ');
-  return chronology?.eras.find(era => era.startYear <= year && year <= era.endYear)?.name || '';
+  return eraAt(chronology?.eras, year)?.name || '';
 }
 
 export interface BandSegment { entry: ChronologyEntry; start: number; end: number; track: number; full: boolean }
@@ -182,7 +187,6 @@ export function usePeriods(enabled: boolean) {
   return useJson(enabled ? '/api/v1/periods' : null, isPeriodCatalog);
 }
 
-/** 时期分段共用边界年：边界年归后一段，最后一段含终年。与 /api/v1/periods 的统计口径一致。 */
 export function periodOf(periods: Period[], year: number) {
-  return periods.find((item, index) => item.startYear <= year && (year < item.endYear || (index === periods.length - 1 && year === item.endYear))) || null;
+  return eraAt(periods, year);
 }

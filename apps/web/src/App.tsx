@@ -3,7 +3,7 @@ import { HistoryMap, type FocusRequest, type MapMark } from './HistoryMap';
 import { atlasUrl, defaultRegionBounds, homeCamera, readAtlasState, regionCamera, safeSourceUrl, useAtlas, type AtlasState, type Camera, type HistoricalPlace, type LensId } from './atlas';
 import { useTerritories, useTerritoryIndex, type Territory } from './territories';
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
-import { activeEntries, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
+import { activeEntries, eraAt, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
 import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, type ObjectView } from './lib/objects';
 import { covers, pointNear, timeBounds, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTour, useTours, type KnowledgeObject, type TimelineEntry } from './lib/knowledge';
 import { compactYear } from './lib/time';
@@ -234,7 +234,7 @@ export function App() {
   /* ---------- F3：时间脊近景、本年事件、地图印记、此刻签、全类型搜索 ---------- */
   const [lens, setLens] = useState<YearRange | null>(null);
   const autoLens = useRef(false);
-  const era = chronology?.eras.find(item => item.startYear <= state.year && state.year <= item.endYear);
+  const era = eraAt(chronology?.eras, state.year);
   const eraRange = useMemo(() => (era ? { start: era.startYear, end: era.endYear } : null), [era]);
   /* 一次请求同时供时间脊事件轨与此刻签：近景时取视窗，全史时取当前朝代 */
   const { data: timeline, error: timelineError } = useTimeline(lens || eraRange);
@@ -423,7 +423,7 @@ export function App() {
     {state.lens === 'culture' && <CultureLens registry={registry} year={state.year} onOpen={id => openFromLens(id)}
       onYear={year => setYear(year)} onClose={() => setLensView('map')} />}
     {state.lens === 'periods' && <PeriodsLens year={state.year} registry={registry}
-      onGo={(year, hasRecords) => update({ year, lens: hasRecords ? 'chronicle' : 'map' })} onClose={() => setLensView('map')} />}
+      onGo={(start, end, hasRecords) => { setLens({ start, end }); update({ year: start, lens: hasRecords ? 'chronicle' : 'map' }); }} onClose={() => setLensView('map')} />}
     {state.lens === 'sources' && <SourcesLens registry={registry} onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}
 
     {tourActive && <TourBar view={tourView} error={tourError} step={state.step} registry={registry}
