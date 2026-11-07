@@ -6912,7 +6912,7 @@
     {
       "id": "qh-source-shiji",
       "createdAt": "2026-11-06T14:55:00Z",
-      "updatedAt": "2026-11-06T14:55:00Z",
+      "updatedAt": "2026-11-07T08:40:00Z",
       "importBatchId": "qin-han-curation-v1",
       "title": "史记",
       "creators": [
@@ -6920,7 +6920,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/史記",
-      "coverage": "西汉司马迁所著纪传体通史。本库只收秦始皇本纪、项羽本纪、高祖本纪及相关世家、列传中关于秦至汉初（前221—前202）的记载；所录是该书的说法，书中的评价与对话不等于已经证实。",
+      "coverage": "西汉司马迁所著纪传体通史。本库收录夏、殷、周、秦本纪与秦始皇、项羽、高祖本纪，十二诸侯年表、六国年表，楚世家、鲁周公世家等世家，以及商君列传等列传中的记载。夏、商两代只记为该书的说法，不当作考古证实的史实；所录是该书的说法，书中的评价与对话不等于已经证实。",
       "objectId": "qh-work-shiji",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
