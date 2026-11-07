@@ -96,6 +96,9 @@
     { "id": "st-chron-xintangshu-006", "title": "《新唐书·肃宗纪》、《新唐书·代宗纪》", "url": "https://zh.wikisource.org/w/index.php?oldid=2017071" },
     { "id": "st-chron-xintangshu-225a", "title": "《新唐书·逆臣上》", "url": "https://zh.wikisource.org/w/index.php?oldid=2606365" },
     { "id": "st-chron-xintangshu-225c", "title": "《新唐书·逆臣下》", "url": "https://zh.wikisource.org/w/index.php?oldid=12125086" },
+    { "id": "y9-chron-yuanshi-007", "title": "《元史·世祖本纪四》", "url": "https://zh.wikisource.org/w/index.php?oldid=1812913" },
+    { "id": "y9-chron-mingshi-卷2", "title": "《明史·太祖本纪二》", "url": "https://zh.wikisource.org/w/index.php?oldid=2594615" },
+    { "id": "y9-chron-yuanshi-卷038", "title": "《元史·顺帝本纪一》", "url": "https://zh.wikisource.org/w/index.php?oldid=2642605" },
     { "id": "calibration", "title": "项目疆域勘正分期", "path": "data/territories/calibration.json" }
   ],
   "eras": [
@@ -194,7 +197,7 @@
     { "id": "jin", "name": "金", "startYear": 1115, "endYear": 1234, "kind": "regime", "sources": ["calibration", "sljx-chron-jinshi-002", "sljx-chron-jinshi-005", "sljx-chron-jinshi-017", "sljx-chron-jinshi-018"], "objectId": "cliopatria-0d9b3da01a288dc5" },
     { "id": "southern-song", "name": "南宋", "startYear": 1127, "endYear": 1279, "kind": "regime", "sources": ["calibration", "sljx-chron-songshi-024", "sljx-chron-songshi-047"], "objectId": "cliopatria-dbc5e03038c131b6" },
     { "id": "mongol", "name": "蒙古", "startYear": 1206, "endYear": 1271, "kind": "regime", "sources": ["calibration"] },
-    {"id":"yuan","name":"元","startYear":1271,"endYear":1368,"kind":"regime","sources":["calibration"],"objectId":"cliopatria-bca1c109d7c86e98"},
+    { "id": "yuan", "name": "元", "startYear": 1271, "endYear": 1368, "kind": "regime", "sources": ["calibration", "y9-chron-yuanshi-007", "y9-chron-mingshi-卷2", "y9-chron-yuanshi-卷038"], "objectId": "cliopatria-bca1c109d7c86e98", "note": "起年据至元八年建号大元；终年沿用1368年元帝趋上都、徐达入元都的分期，不表示妥懽帖睦尔于该年正式退位或去世。" },
     {"id":"northern-yuan","name":"北元","startYear":1368,"endYear":1388,"kind":"regime","approxEnd":true,"sources":["chronology"],"note":"北元终年说法不一，此处取1388年脱古思帖木儿败亡，仅作分期；其后蒙古诸部仍存。","objectId":"ym-polity-northern-yuan"},
     {"id":"ming","name":"明","startYear":1368,"endYear":1644,"kind":"regime","sources":["calibration"],"objectId":"cliopatria-c5139bd2ce946639"},
     { "id": "later-jin", "name": "后金", "startYear": 1616, "endYear": 1635, "kind": "regime", "sources": ["calibration"] },
