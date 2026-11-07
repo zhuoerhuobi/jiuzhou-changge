@@ -149,6 +149,10 @@
     { "id": "pq-chron-shiji-004", "title": "《史记·周本纪》", "url": "https://zh.wikisource.org/w/index.php?oldid=7909147" },
     { "id": "pq-chron-shiji-014", "title": "《史记·十二诸侯年表》", "url": "https://zh.wikisource.org/w/index.php?oldid=2607001" },
     { "id": "pq-chron-shiji-015", "title": "《史记·六国年表》", "url": "https://zh.wikisource.org/w/index.php?oldid=2607002" },
+    { "id": "pq-chron-shiji-043", "title": "《史记·赵世家》", "url": "https://zh.wikisource.org/w/index.php?oldid=7903603" },
+    { "id": "pq-chron-shiji-044", "title": "《史记·魏世家》", "url": "https://zh.wikisource.org/w/index.php?oldid=7903606" },
+    { "id": "pq-chron-shiji-006", "title": "《史记·秦始皇本纪》", "url": "https://zh.wikisource.org/w/index.php?oldid=7907969" },
+    { "id": "pq-chron-shiji-045", "title": "《史记·韩世家》", "url": "https://zh.wikisource.org/w/index.php?oldid=7903607" },
     { "id": "calibration", "title": "项目疆域勘正分期", "path": "data/territories/calibration.json" }
   ],
   "eras": [
@@ -175,6 +179,9 @@
     { "id": "shang", "name": "商", "startYear": -1600, "endYear": -1046, "kind": "regime", "approxStart": true, "sources": ["calibration", "pq-chron-shiji-003"], "objectId": "cliopatria-87c56cec36578c4d", "note": "商代年代为通行断代，《史记》没有给出商王的绝对年代。本库所收商王的在位只记先后次序，不按这个数值倒推。" },
     { "id": "western-zhou", "name": "西周", "startYear": -1046, "endYear": -771, "kind": "regime", "approxStart": true, "sources": ["calibration", "pq-chron-shiji-004"], "objectId": "cliopatria-49571f8b8a844005", "note": "西周起年为通行断代；《史记》的纪年从共和元年（前841）开始可以换算，此前周王的在位只记先后次序，不按这个数值倒推。" },
     { "id": "pq-eastern-zhou", "name": "东周王统与王畿", "startYear": -770, "endYear": -256, "kind": "regime", "objectId": "cliopatria-89668d0ef68af571", "sources": ["pq-chron-shiji-004", "pq-chron-shiji-014", "pq-chron-shiji-015"], "note": "起年取平王东迁、平王元年（前770）；终年据《六国年表》周赧王五十九年与秦昭王五十一年同行，即前256年赧王卒。此后东、西周君的小国另有结局，不算在这一段里。" },
+    { "id": "pq-zhao", "name": "赵（列侯至邯郸阶段）", "startYear": -403, "endYear": -228, "kind": "regime", "objectId": "cliopatria-ac93a5303d6c8531", "sources": ["pq-chron-shiji-015", "pq-chron-shiji-043"], "note": "起年只取周威烈王二十三年命列诸侯；终年取六国年表秦十九年与赵八年同行虏迁，按秦王政元年前246对为前228，止王迁、邯郸阶段。世家七年降、八年邯郸为秦另存，不把原年强合；公子嘉在代续存至秦二十五年前222，不包括在此阶段。" },
+    { "id": "pq-wei", "name": "魏（列诸侯阶段）", "startYear": -403, "endYear": -225, "kind": "regime", "objectId": "cliopatria-fc478d756c471a91", "sources": ["pq-chron-shiji-015", "pq-chron-shiji-044", "pq-chron-shiji-006"], "note": "起年只取周威烈王二十三年命列诸侯阶段，不推定卿族或地方势力此前始年；终界依本书末主降秦与秦王政原年对读。" },
+    { "id": "pq-han", "name": "韩（列诸侯阶段）", "startYear": -403, "endYear": -230, "kind": "regime", "objectId": "cliopatria-7ee5bb2a9a919e37", "sources": ["pq-chron-shiji-015", "pq-chron-shiji-045", "pq-chron-shiji-006"], "note": "起年只取周威烈王二十三年命列诸侯阶段，不推定卿族或地方势力此前始年；终界依本书末主降秦与秦王政原年对读。" },
     { "id": "spring-autumn", "name": "春秋", "startYear": -770, "endYear": -476, "kind": "period", "sources": ["chronology"], "note": "列国并立的时期。" },
     { "id": "warring-states", "name": "战国", "startYear": -475, "endYear": -221, "kind": "period", "sources": ["chronology"], "note": "列国并立的时期。" },
     { "id": "qin", "name": "秦", "startYear": -221, "endYear": -206, "kind": "regime", "sources": ["calibration"], "objectId": "cliopatria-1107a2cee6d18231" },
