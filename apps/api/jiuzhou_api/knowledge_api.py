@@ -8,7 +8,7 @@ from datetime import datetime
 from typing import Annotated, Any, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query
-from pydantic import AfterValidator
+from pydantic import AfterValidator, Field
 
 from jiuzhou_api.atlas import nonzero_year
 from jiuzhou_api.catalog import load_object_types
@@ -94,6 +94,8 @@ class Dossier(Contract):
     evidence: list[Evidence]
     editions: list[Edition]
     sources: list[Source]
+    references: list[ObjectSummary] = Field(
+        default_factory=list, description="主张值引用的对象摘要，用于显示名称")
 
 
 class ClaimProvenance(Contract):

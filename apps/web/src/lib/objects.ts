@@ -146,7 +146,7 @@ const titleProperties = ['imperialTitle', 'nobleTitle', 'title'];
  */
 export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTypeRegistry | null, related: RelatedObjects | null): ObjectView {
   const object = dossier.object;
-  const names = new Map((related?.objects || []).map(item => [item.id, item.name]));
+  const names = new Map([...(dossier.references || []), ...(related?.objects || [])].map(item => [item.id, item.name]));
   const times = [object.validTime, ...dossier.claims.map(claim => claim.validTime), ...object.footprints.map(item => item.validTime)];
   const bounds = times.map(timeBounds).filter((item): item is { start: number; end: number } => Boolean(item && item.start !== null && item.end !== null));
   const nearestYear = nearestRecordedYear(times, year);

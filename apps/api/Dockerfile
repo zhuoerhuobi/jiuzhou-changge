@@ -21,7 +21,7 @@ COPY apps/api/jiuzhou_api ./jiuzhou_api
 COPY data/sources.json /app/data/sources.json
 COPY data/atlas/places.json /app/data/atlas/places.json
 COPY data/atlas/raw/details /app/data/atlas/raw/details
-COPY data/object-types.json data/chronology.json /app/data/
+COPY data/object-types.json data/chronology.json data/periods.json /app/data/
 COPY data/knowledge /app/data/knowledge
 COPY data/territories/index.json data/territories/territories.geojson.gz data/territories/calibration.json /app/data/territories/
 COPY data/china-divisions/index.json /app/data/china-divisions/index.json

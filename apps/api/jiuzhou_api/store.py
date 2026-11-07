@@ -12,6 +12,16 @@ from typing import Any
 from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegistry
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 
+
+def overlaps(first: int | None, last: int | None, start: int | None, end: int | None) -> bool:
+    """Whether a record meets a query span. An open end is read as the known year, not as
+    lasting forever; a record with no known year meets no span."""
+    if first is None and last is None:
+        return False
+    first = first if first is not None else last
+    last = last if last is not None else first
+    return (end is None or first <= end) and (start is None or last >= start)  # type: ignore[operator]
+
 SCHEMA_VERSION = 1
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
                "topics", "tours")
@@ -283,8 +293,8 @@ class KnowledgeStore:
             where = ["v.object_id=o.id"]
             if span is not None:
                 where.extend(["(v.start_year IS NOT NULL OR v.end_year IS NOT NULL)",
-                              "(v.start_year IS NULL OR v.start_year<=?)",
-                              "(v.end_year IS NULL OR v.end_year>=?)"])
+                              "COALESCE(v.start_year, v.end_year)<=?",
+                              "COALESCE(v.end_year, v.start_year)>=?"])
                 values.extend([span[1], span[0]])
             if bbox:
                 west, south, east, north = bbox
@@ -322,8 +332,8 @@ class KnowledgeStore:
         values: list[Any] = [object_id, object_id]
         if year is not None:
             where.extend(["(start_year IS NOT NULL OR end_year IS NOT NULL)",
-                          "(start_year IS NULL OR start_year<=?)",
-                          "(end_year IS NULL OR end_year>=?)"])
+                          "COALESCE(start_year, end_year)<=?",
+                          "COALESCE(end_year, start_year)>=?"])
             values.extend([year, year])
         if relation_type:
             where.append("relation_type=?")
@@ -373,8 +383,14 @@ class KnowledgeStore:
         editions = self.many("editions", [item["editionId"] for item in evidence])
         source_ids = [item["sourceId"] for item in editions]
         source_ids.extend(item["sourceId"] for item in obj["footprints"] if item.get("sourceId"))
+        referenced = self.many("objects", [
+            claim["value"]["objectId"] for claim in claims
+            if (claim.get("value") or {}).get("objectId")
+        ])
+        summary = ("id", "type", "name", "names", "validTime")
         return {"object": obj, "claims": claims, "evidence": evidence, "editions": editions,
-                "sources": self.many("sources", source_ids)}
+                "sources": self.many("sources", source_ids),
+                "references": [{key: item[key] for key in summary} for item in referenced]}
 
 
     def claim_page(self, *, start: int | None, end: int | None, types: list[str] | None,
@@ -398,13 +414,8 @@ class KnowledgeStore:
             value_time = (claim.get("value") or {}).get("time")
             raw = value_time or claim.get("validTime")
             first, last = time_bounds(HistoricalTime.model_validate(raw)) if raw else (None, None)
-            if start is not None or end is not None:
-                if first is None and last is None:
-                    continue
-                if (end is not None and first is not None and first > end) or (
-                    start is not None and last is not None and last < start
-                ):
-                    continue
+            if (start is not None or end is not None) and not overlaps(first, last, start, end):
+                continue
             subject = json.loads(subject_json)
             summary = ("id", "type", "name", "names", "validTime")
             items.append({"claim": claim, "startYear": first, "endYear": last,

@@ -371,7 +371,12 @@ export function App() {
     goStep(index);
   });
   const startTour = () => {
-    if (state.tour) { setLensView('map'); return; }
+    /* 回到进行中的导览：重放当前步骤，恢复这一步的年份与焦点 */
+    if (state.tour) {
+      if (tourView?.tour.id === state.tour) goStep(state.step);
+      else { pendingStep.current = state.step; setLensView('map'); }
+      return;
+    }
     const id = tours?.[0]?.id;
     if (!id) return;
     pendingStep.current = 1;
@@ -416,7 +421,7 @@ export function App() {
       <button type="button" className="now-toggle" onClick={() => { if (state.lens !== 'map') update({ lens: 'map' }); setNowOpen(state.lens !== 'map' || !nowOpen); }} aria-expanded={nowOpen}>此刻</button>
     </header>
 
-    {state.lens === 'chronicle' && <ChronicleLens range={lens || eraRange} year={state.year} registry={registry} focusId={focusId}
+    {state.lens === 'chronicle' && <ChronicleLens range={lens || eraRange} year={state.year} chronology={chronology || null} registry={registry} focusId={focusId}
       onOpen={openFromLens} onClose={() => setLensView('map')} />}
     {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} range={eraRange} eraName={era?.name || ''} registry={registry}
       onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}

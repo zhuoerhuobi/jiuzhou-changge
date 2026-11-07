@@ -60,7 +60,7 @@ export interface Evidence {
 }
 export interface Edition { id: string; sourceId: string; label: string; publisher?: string | null; publication?: string | null; url?: string | null }
 export interface Source { id: string; title: string; creators: string[]; sourceType: string; url?: string | null; coverage: string }
-export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[] }
+export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: ObjectSummary[] }
 export interface Participation { role: string; sideId?: string | null }
 export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
 export interface RelatedObjects { items: Relation[]; total: number; objects: KnowledgeObject[] }

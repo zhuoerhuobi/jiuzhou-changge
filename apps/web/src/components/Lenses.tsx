@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import type { ObjectTypeRegistry } from '../lib/catalog';
+import type { Chronology, ObjectTypeRegistry } from '../lib/catalog';
 import {
   evidenceRelationLabel, relationGroups, useCitations, useClaims, useEditionClaims, useObjectsOfType, useObjectSummary, useProvenance, useRelations,
   useTimeline, useTimelineOf, type ClaimEntry, type Edition, type TimelineEntry,
@@ -47,8 +47,8 @@ interface ChronicleItem { key: string; year: number; objectId: string; type: str
 const datedProperties = 'birth,death';
 
 /** 年表：本段收录的、带年代的记录按年排列。同年条目不排先后。 */
-export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose }: {
-  range: YearRange | null; year: number; registry: ObjectTypeRegistry | null; focusId: string;
+export function ChronicleLens({ range, year, chronology, registry, focusId, onOpen, onClose }: {
+  range: YearRange | null; year: number; chronology: Chronology | null; registry: ObjectTypeRegistry | null; focusId: string;
   onOpen: (id: string, year: number) => void; onClose: () => void;
 }) {
   const events = useTimeline(range);
@@ -62,8 +62,9 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
 
   const items = useMemo(() => {
     const result: ChronicleItem[] = [];
+    const inRange = (value: number | null): value is number => value !== null && !!range && value >= range.start && value <= range.end;
     const fromTimeline = (entry: TimelineEntry, text: string) => {
-      if (entry.startYear === null || !range || entry.startYear < range.start || entry.startYear > range.end) return;
+      if (!inRange(entry.startYear)) return;
       result.push({
         key: `t:${entry.object.id}`, year: entry.startYear, objectId: entry.object.id, type: entry.object.type, title: entry.object.name,
         text, disputed: entry.certainty === 'disputed', approximate: entry.certainty === 'approximate',
@@ -71,8 +72,17 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
     };
     for (const entry of events.data?.items || []) fromTimeline(entry, entry.originalText);
     for (const entry of spans.data?.items || []) fromTimeline(entry, `政权 · ${entry.endYear !== null ? spanLabel(entry.startYear!, entry.endYear) : `${compactYear(entry.startYear!)} 起`}`);
+    /* 地图导入的政权多无对象存续期，按时间轴已关联对象的条目补上政权起始 */
+    for (const entry of chronology?.entries || []) {
+      if (entry.kind !== 'regime' || !entry.objectId || !inRange(entry.startYear)) continue;
+      if (result.some(item => item.objectId === entry.objectId && item.year === entry.startYear)) continue;
+      result.push({
+        key: `y:${entry.id}`, year: entry.startYear, objectId: entry.objectId, type: 'polity', title: entry.name,
+        text: `政权 · ${spanLabel(entry.startYear, entry.endYear)}`, disputed: false, approximate: Boolean(entry.approxStart),
+      });
+    }
     const fromClaim = (entry: ClaimEntry) => {
-      if (entry.startYear === null) return;
+      if (!inRange(entry.startYear)) return;
       result.push({
         key: `c:${entry.claim.id}`, year: entry.startYear, objectId: entry.subject.id, type: entry.subject.type, title: entry.subject.name,
         text: entry.claim.statement, disputed: entry.claim.certainty === 'disputed', approximate: entry.claim.certainty === 'approximate',
@@ -80,7 +90,7 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
     };
     for (const page of [lives.data, institutions.data, polityClaims.data]) for (const entry of page?.items || []) fromClaim(entry);
     return result;
-  }, [events.data, spans.data, lives.data, institutions.data, polityClaims.data, range]);
+  }, [events.data, spans.data, lives.data, institutions.data, polityClaims.data, chronology, range]);
 
   const years = useMemo(() => {
     const groups = new Map<number, ChronicleItem[]>();
@@ -178,13 +188,30 @@ export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, o
   </LensSheet>;
 }
 
-/** 版本标签里的卷次，如"卷77"；没有卷次时用整段标签。 */
+const VOLUME = /卷\s*([0-9〇零一二两三四五六七八九十百千]+)([上中下])?/;
+const DIGITS: Record<string, number> = { 〇: 0, 零: 0, 一: 1, 二: 2, 两: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 };
+const UNITS: Record<string, number> = { 十: 10, 百: 100, 千: 1000 };
+
+/** 汉字或阿拉伯数字卷号转为数值，如"一百零三"→103、"三百九"→309。 */
+function volumeNumber(text: string) {
+  if (/^\d+$/.test(text)) return Number(text);
+  let total = 0;
+  let digit = 0;
+  for (const char of text) {
+    if (char in DIGITS) digit = DIGITS[char];
+    else { total += (digit || 1) * UNITS[char]; digit = 0; }
+  }
+  return total + digit;
+}
+
+/** 版本标签里的卷次，如"卷七十七""卷四上"；没有卷次时用整段标签。 */
 function volumeOf(edition: Edition) {
-  return edition.label.match(/卷\s*([^\s·（]+)/)?.[0].replace(/\s/g, '') || edition.label;
+  const match = edition.label.match(VOLUME);
+  return match ? `卷${match[1]}${match[2] || ''}` : edition.label;
 }
 function volumeOrder(edition: Edition) {
-  const value = Number(volumeOf(edition).replace(/^卷0*/, ''));
-  return Number.isFinite(value) ? value : Infinity;
+  const match = edition.label.match(VOLUME);
+  return match ? volumeNumber(match[1]) + (match[2] ? ' 上中下'.indexOf(match[2]) / 10 : 0) : Infinity;
 }
 
 function EditionClaims({ editionId, registry, onOpen }: { editionId: string; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void }) {

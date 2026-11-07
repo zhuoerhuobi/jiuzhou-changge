@@ -32,6 +32,8 @@ const ERA_Y = 10;
 const TRACK_TOP = 14;
 const BAND_TOP = 25;
 const BAND_HEIGHT = 11;
+/* 近景下刻度贴底，条带区加高，便于分辨并立政权 */
+const NEAR_BAND_HEIGHT = 15;
 const MIN_SPAN = 20;
 const MAX_SPAN = 600;
 
@@ -81,7 +83,10 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     if (lens) return linearScale(lens, 6, width - 12);
     return chronology ? eraScale(chronology, 6, width - 12) : null;
   }, [chronology, width, lens]);
-  const layout = useMemo(() => chronology ? layoutBands(chronology.entries) : null, [chronology]);
+  /* 只按当前视窗内的条目排轨，轨道数等于视窗内的并立数，而非全史最大值 */
+  const layout = useMemo(() => chronology ? layoutBands(lens
+    ? chronology.entries.filter(entry => entry.endYear >= lens.start && entry.startYear <= lens.end)
+    : chronology.entries) : null, [chronology, lens]);
   const clamp = (value: number) => Math.max(minYear, Math.min(maxYear, value === 0 ? 1 : value));
   const inLens = (start: number, end: number) => !lens || (end >= lens.start && start <= lens.end);
 
@@ -177,8 +182,9 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
   }, [lens, scale, width]);
 
   const trackCount = layout?.trackCount || 1;
-  const gap = 1;
-  const trackHeight = (BAND_HEIGHT - gap * (trackCount - 1)) / trackCount;
+  const bandHeight = lens ? NEAR_BAND_HEIGHT : BAND_HEIGHT;
+  const gap = trackCount > 4 ? 0 : 1;
+  const trackHeight = (bandHeight - gap * (trackCount - 1)) / trackCount;
   const cursorX = scale ? scale.toX(year) + (lens ? scale.toX(year + 1) - scale.toX(year) : 0) / 2 : 0;
   const x0 = 6;
   const x1 = width - 6;
@@ -221,7 +227,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
               const x = clipX(scale.toX(segment.start));
               const w = Math.max(0.8, clipX(scale.toX(segment.end)) - x - 0.5);
               const y = segment.full ? BAND_TOP : BAND_TOP + segment.track * (trackHeight + gap);
-              const h = segment.full ? BAND_HEIGHT : trackHeight;
+              const h = segment.full ? bandHeight : trackHeight;
               const multi = segment.entry.kind === 'period';
               const focused = Boolean(segment.entry.objectId && segment.entry.objectId === focusId);
               return <rect key={`${segment.entry.id}-${segment.start}`} x={x} y={y} width={w} height={h}
@@ -232,8 +238,8 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
           </g>
           {lens && <g className="spine-ticks">
             {ticks.map(value => <g key={value}>
-              <line x1={scale.toX(value)} x2={scale.toX(value)} y1={BAND_TOP + BAND_HEIGHT + 1} y2={BAND_TOP + BAND_HEIGHT + 4} />
-              <text x={scale.toX(value)} y={BAND_TOP + BAND_HEIGHT + 13}>{compactYear(value)}</text>
+              <line x1={scale.toX(value)} x2={scale.toX(value)} y1={BAND_TOP + bandHeight + 1} y2={BAND_TOP + bandHeight + 4} />
+              <text x={scale.toX(value)} y={Math.min(HEIGHT - 3, BAND_TOP + bandHeight + 13)}>{compactYear(value)}</text>
             </g>)}
           </g>}
           {lens && focusSpan && inLens(focusSpan.start, focusSpan.end) && <rect className="spine-focus-span"
@@ -262,8 +268,8 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
             <text x={scale.toX(hover)} y={HEIGHT - 1}>{compactYear(hover)}</text>
           </g>}
           {(!lens || inLens(year, year)) && <>
-            <line x1={cursorX} x2={cursorX} y1={TRACK_TOP - 2} y2={BAND_TOP + BAND_HEIGHT + 3} className="spine-cursor" />
-            <circle cx={cursorX} cy={BAND_TOP + BAND_HEIGHT / 2} r={5} className="spine-cursor-dot" />
+            <line x1={cursorX} x2={cursorX} y1={TRACK_TOP - 2} y2={BAND_TOP + bandHeight + 3} className="spine-cursor" />
+            <circle cx={cursorX} cy={BAND_TOP + bandHeight / 2} r={5} className="spine-cursor-dot" />
           </>}
         </>}
       </svg>

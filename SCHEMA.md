@@ -141,15 +141,15 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/sources | 从 data/sources.json 读取的来源登记列表 |
 | GET /api/v1/knowledge/status | 当前索引版本、实际数量、导入批次 ID 与区划几何是否已导入；未导入返回 503 |
 | GET /api/v1/import-batches/{id} | 导入时间、方法和逐输入文件 SHA-256 |
-| GET /api/v1/objects?q=长安&type=place&year=750 | 跨年份名称与外部编号检索；type、year（或成对的 start、end 区间）、bbox、sourceId 可选，limit 1—100、offset 从 0 起；返回 items/total/limit/offset |
+| GET /api/v1/objects?q=长安&type=place&year=750 | 跨年份名称与外部编号检索；type、year（或成对的 start、end 区间；只有一端已知的记录按已知年份计，不视为无限延续）、bbox、sourceId 可选，limit 1—100、offset 从 0 起；返回 items/total/limit/offset |
 | GET /api/v1/footprints?year=1363&types=event,place&bbox=115,28,118,31 | 有明确时间的点位足迹 GeoJSON；types、bbox 可选；未指定 types 时包括全部类型 |
 | GET /api/v1/timeline?start=1351&end=1398&types=event | 对象 validTime 与闭区间相交的时间条目；types 可选；limit 1—100（默认30）、offset 从0起，返回 items/total/limit/offset |
 | GET /api/v1/objects/resolve?layer=atlas&recordId=hvd_112264 | 将现有地图记录解析为稳定对象；layer 为 territories/china-divisions/atlas |
 | GET /api/v1/objects/{id} | 对象本体，含分期名称、足迹与主张 ID |
-| GET /api/v1/objects/{id}/dossier | 对象、全部主张、证据、版本与来源组成的结构化卷宗 |
+| GET /api/v1/objects/{id}/dossier | 对象、全部主张、证据、版本与来源组成的结构化卷宗；`references` 为主张值所引对象的摘要（id、type、name、names、validTime），用于显示名称 |
 | GET /api/v1/objects/{id}/relations | 双向关系与邻接对象；year、relationType、limit、offset 可选 |
 | GET /api/v1/objects/{id}/map-records | 分页列出原始地图记录；year、limit、offset 可选，不含几何 |
-| GET /api/v1/claims?start=1351&end=1398&types=person&properties=birth,death&certainty=disputed | 按主张自身年代（时间值，否则 validTime）与区间相交、主题对象类型、属性和确定程度筛选；条件均可选，指定年代时未知时间不返回；返回 `{claim, subject, startYear, endYear}` 分页 |
+| GET /api/v1/claims?start=1351&end=1398&types=person&properties=birth,death&certainty=disputed | 按主张自身年代（时间值，否则 validTime）与区间相交、主题对象类型、属性和确定程度筛选；条件均可选，指定年代时未知时间不返回，只有一端已知的按已知年份计；返回 `{claim, subject, startYear, endYear}` 分页 |
 | GET /api/v1/claims/{id} | 单条主张 |
 | GET /api/v1/claims/{id}/provenance | 主张及完整 Evidence → Edition → Source 追溯链 |
 | GET /api/v1/relations/{id} | 单条关系与主张 ID |

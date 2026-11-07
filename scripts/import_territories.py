@@ -376,11 +376,11 @@ def main() -> None:
         if correction["action"] != "constrainToPolityPeriod":
             continue
         name = correction["nativeName"]
-        entry = chronology_corrections.setdefault(name, {
+        record = chronology_corrections.setdefault(name, {
             "nativeName": name, "calibrationPeriods": correction["calibrationPeriods"],
             "sourceRows": [],
         })
-        entry["sourceRows"].append(correction["sourceRow"])
+        record["sourceRows"].append(correction["sourceRow"])
     write_json(OUTPUT / "index.json", {
         "dataset": {
             "id": f"cliopatria-{VERSION}-china-{hashlib.sha256(compressed).hexdigest()[:12]}",
