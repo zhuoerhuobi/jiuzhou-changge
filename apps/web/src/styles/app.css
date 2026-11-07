@@ -177,6 +177,9 @@ svg { flex-shrink: 0; }
 .folio-title.is-long { font-size: 36px; }
 .folio-head .red-seal { margin-bottom: 10px; }
 .folio-portrait { display: grid; justify-items: center; gap: 2px; margin: 0; flex: none; }
+.folio-portrait ~ .folio-title { font-size: 44px; }
+.folio-portrait ~ .folio-title.is-short { font-size: 80px; }
+.folio-portrait ~ .folio-title.is-long { font-size: 30px; }
 .folio-portrait figcaption { font: 400 10px var(--font-hei); letter-spacing: 0.1em; color: var(--ink-3); }
 .portrait { display: block; flex: none; border-radius: 50%; object-fit: cover; background: var(--sheet-deep); border: 1px solid var(--rule-strong); }
 .portrait-md { width: 88px; height: 88px; }
