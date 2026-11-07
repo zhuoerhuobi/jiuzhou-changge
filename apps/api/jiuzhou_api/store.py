@@ -431,13 +431,19 @@ class KnowledgeStore:
         return [{"source": source, "editions": editions[source["id"]]}
                 for source in self.listing("sources") if source["id"] in editions]
 
-    def period_coverage(self, eras: list[tuple[int, int]]) -> list[dict[str, Any]]:
+    def period_coverage(
+        self, eras: list[tuple[int, int]], anchors: dict[str, tuple[int, int]] | None = None,
+    ) -> list[dict[str, Any]]:
         """What the library holds for each era, counting only text-sourced records.
 
         An object belongs to an era when one of its text-sourced claims (by the claim's own
         time) or relations meets the era; map coverage does not count. An open end is read as
         the known year, not as lasting forever. Eras share boundary years, so a boundary year
         belongs to the later era, and the last era is closed.
+
+        Records with no known year (such as Xia and Shang kings) fall back to anchors: the
+        time-spine span of a regime object. An undated anchor, and an undated object linked to
+        one by a text-sourced relation, count in the era holding the midpoint of that span.
         """
         texts = {row[0] for row in self.connection.execute(
             "SELECT id FROM records WHERE kind='sources' "
@@ -467,14 +473,29 @@ class KnowledgeStore:
             raw = (claim.get("value") or {}).get("time") or claim.get("validTime")
             note_span(claim["subjectId"],
                       *(time_bounds(HistoricalTime.model_validate(raw)) if raw else (None, None)))
+        linked: list[tuple[str, str]] = []
         for (payload,) in self.connection.execute(
             "SELECT payload FROM records WHERE kind='relations'"
         ):
             relation = json.loads(payload)
-            if relation.get("validTime") and any(item in cited for item in relation["claimIds"]):
+            if not any(item in cited for item in relation["claimIds"]):
+                continue
+            linked.append((relation["fromId"], relation["toId"]))
+            if relation.get("validTime"):
                 bounds = time_bounds(HistoricalTime.model_validate(relation["validTime"]))
                 note_span(relation["fromId"], *bounds)
                 note_span(relation["toId"], *bounds)
+        midpoints = {ident: (first + last) // 2 for ident, (first, last) in (anchors or {}).items()}
+        fallback: dict[str, int] = {}
+        for ident in midpoints:
+            if ident not in spans and ident in claims:
+                fallback[ident] = midpoints[ident]
+        for left, right in linked:
+            for ident, anchor in ((left, right), (right, left)):
+                if ident not in spans and anchor in midpoints:
+                    fallback.setdefault(ident, midpoints[anchor])
+        for ident, year in fallback.items():
+            spans[ident] = [(year, year)]
         types = dict(self.connection.execute("SELECT id, type FROM objects").fetchall())
         result = []
         for index, (start, end) in enumerate(eras):
