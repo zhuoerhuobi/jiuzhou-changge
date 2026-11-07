@@ -11772,7 +11772,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/魏書",
-      "coverage": "所引为《魏书》帝纪及冯氏、尔朱荣、郦道元等传的材料记载。",
+      "coverage": "北齐魏收所著，记北魏、东魏史事。本库收录北魏诸帝纪、废出三帝纪，以及皇后列传（冯太后）、尔朱荣传、酷吏传（郦道元）中的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "ns-work-weishu",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -11791,7 +11791,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/北齊書",
-      "coverage": "本批收录《北齐书》所载北朝帝王及相关人物、事件的材料记载。",
+      "coverage": "唐李百药所著，记东魏后期与北齐史事。本库收录神武帝纪（高欢）与北齐诸帝纪中的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "ns-work-beiqishu",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -11810,7 +11810,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/北史",
-      "coverage": "本批收录《北史》所载北朝帝王及相关人物、事件的材料记载。",
+      "coverage": "唐李延寿所著，通记北朝诸政权史事。本库目前只收魏本纪第五中关于西魏末帝元廓的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "ns-work-beishi",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -11829,7 +11829,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/周書",
-      "coverage": "本批收录《周书》所载北朝帝王及相关人物、事件的材料记载。",
+      "coverage": "唐令狐德棻等所修，记西魏后期与北周史事。本库收录文帝纪（宇文泰）、北周诸帝纪及苏绰传中的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "ns-work-zhoushu",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -14152,7 +14152,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-si-ruled",
       "editionId": "ns-edition-weishu-3",
-      "locator": "卷3·太宗纪·永兴元年十月即位段",
+      "locator": "卷三·太宗纪·永兴元年十月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2312885",
       "excerpt": "壬申，即皇帝位，大赦，改年為"
@@ -14164,7 +14164,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-si-ruled",
       "editionId": "ns-edition-weishu-3",
-      "locator": "卷3·太宗纪·泰常八年十一月崩逝段",
+      "locator": "卷三·太宗纪·泰常八年十一月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2312885",
       "excerpt": "帝崩於西宮，時年三十二"
@@ -14176,7 +14176,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-tuoba-si-death",
       "editionId": "ns-edition-weishu-3",
-      "locator": "卷3·太宗纪·泰常八年十一月崩逝段",
+      "locator": "卷三·太宗纪·泰常八年十一月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2312885",
       "excerpt": "帝崩於西宮，時年三十二"
@@ -14188,7 +14188,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-tao-ruled",
       "editionId": "ns-edition-weishu-4上",
-      "locator": "卷4上·世祖纪上·泰常八年十一月即位段",
+      "locator": "卷四上·世祖纪上·泰常八年十一月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2318474",
       "excerpt": "八年十一月壬申，即皇帝位"
@@ -14200,7 +14200,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-tao-ruled",
       "editionId": "ns-edition-weishu-4下",
-      "locator": "卷4下·世祖纪下·正平二年三月崩逝段",
+      "locator": "卷四下·世祖纪下·正平二年三月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322627",
       "excerpt": "帝崩於永安宮，時年四十五"
@@ -14212,7 +14212,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-tuoba-tao-death",
       "editionId": "ns-edition-weishu-4下",
-      "locator": "卷4下·世祖纪下·正平二年三月崩逝段",
+      "locator": "卷四下·世祖纪下·正平二年三月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322627",
       "excerpt": "帝崩於永安宮，時年四十五"
@@ -14224,7 +14224,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-yu-ruled",
       "editionId": "ns-edition-weishu-4下",
-      "locator": "卷4下·世祖纪下·正平二年三月宗爱立南安王段",
+      "locator": "卷四下·世祖纪下·正平二年三月宗爱立南安王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322627",
       "excerpt": "迎南安王余入而立之"
@@ -14236,7 +14236,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-yu-ruled",
       "editionId": "ns-edition-weishu-4下",
-      "locator": "卷4下·世祖纪下·正平二年十月拓跋余被杀段",
+      "locator": "卷四下·世祖纪下·正平二年十月拓跋余被杀段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322627",
       "excerpt": "余為宗愛所賊"
@@ -14248,7 +14248,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-tuoba-yu-death",
       "editionId": "ns-edition-weishu-4下",
-      "locator": "卷4下·世祖纪下·正平二年十月拓跋余被杀段",
+      "locator": "卷四下·世祖纪下·正平二年十月拓跋余被杀段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322627",
       "excerpt": "余為宗愛所賊"
@@ -14260,7 +14260,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-jun-ruled",
       "editionId": "ns-edition-weishu-5",
-      "locator": "卷5·高宗纪·兴安元年即位段",
+      "locator": "卷五·高宗纪·兴安元年即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322628",
       "excerpt": "即皇帝位於永安前殿"
@@ -14272,7 +14272,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-jun-ruled",
       "editionId": "ns-edition-weishu-5",
-      "locator": "卷5·高宗纪·和平六年五月崩逝段",
+      "locator": "卷五·高宗纪·和平六年五月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322628",
       "excerpt": "帝崩于太華殿，時年二十六"
@@ -14284,7 +14284,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-jun-ruled",
       "editionId": "ns-edition-weishu-4下",
-      "locator": "卷4下·世祖纪下·正平二年十月迎立皇孙段",
+      "locator": "卷四下·世祖纪下·正平二年十月迎立皇孙段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322627",
       "excerpt": "與尚書陸麗迎立皇孫"
@@ -14296,7 +14296,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-tuoba-jun-death",
       "editionId": "ns-edition-weishu-5",
-      "locator": "卷5·高宗纪·和平六年五月崩逝段",
+      "locator": "卷五·高宗纪·和平六年五月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322628",
       "excerpt": "帝崩于太華殿，時年二十六"
@@ -14308,7 +14308,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-hong-ruled",
       "editionId": "ns-edition-weishu-6",
-      "locator": "卷6·显祖纪·和平六年五月即位段",
+      "locator": "卷六·显祖纪·和平六年五月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2312889",
       "excerpt": "夏五月甲辰，即皇帝位"
@@ -14320,7 +14320,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-tuoba-hong-ruled",
       "editionId": "ns-edition-weishu-6",
-      "locator": "卷6·显祖纪·皇兴五年八月禅位段",
+      "locator": "卷六·显祖纪·皇兴五年八月禅位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2312889",
       "excerpt": "今稽協靈運，考會羣心，爰命儲宮，踐昇大位"
@@ -14332,7 +14332,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-tuoba-hong-death",
       "editionId": "ns-edition-weishu-6",
-      "locator": "卷6·显祖纪·承明元年崩逝段",
+      "locator": "卷六·显祖纪·承明元年崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2312889",
       "excerpt": "崩於永安殿，上尊諡曰獻文皇帝"
@@ -14344,7 +14344,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-hong-ruled",
       "editionId": "ns-edition-weishu-7上",
-      "locator": "卷7上·高祖纪上·延兴元年八月受禅段",
+      "locator": "卷七上·高祖纪上·延兴元年八月受禅段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460668",
       "excerpt": "即皇帝位於太華前殿"
@@ -14356,7 +14356,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-hong-ruled",
       "editionId": "ns-edition-weishu-7下",
-      "locator": "卷7下·高祖纪下·太和二十三年四月崩逝段",
+      "locator": "卷七下·高祖纪下·太和二十三年四月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460667",
       "excerpt": "帝崩于穀塘原之行宮"
@@ -14368,7 +14368,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-hong-ruled",
       "editionId": "ns-edition-weishu-6",
-      "locator": "卷6·显祖纪·皇兴五年八月禅位段",
+      "locator": "卷六·显祖纪·皇兴五年八月禅位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2312889",
       "excerpt": "今稽協靈運，考會羣心，爰命儲宮，踐昇大位"
@@ -14380,7 +14380,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-hong-death",
       "editionId": "ns-edition-weishu-7下",
-      "locator": "卷7下·高祖纪下·太和二十三年四月崩逝段",
+      "locator": "卷七下·高祖纪下·太和二十三年四月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460667",
       "excerpt": "帝崩于穀塘原之行宮"
@@ -14392,7 +14392,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-ke-ruled",
       "editionId": "ns-edition-weishu-8",
-      "locator": "卷8·世宗纪·太和二十三年四月即位段",
+      "locator": "卷八·世宗纪·太和二十三年四月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2314077",
       "excerpt": "即皇帝位于魯陽"
@@ -14404,7 +14404,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-ke-ruled",
       "editionId": "ns-edition-weishu-8",
-      "locator": "卷8·世宗纪·延昌四年正月崩逝段",
+      "locator": "卷八·世宗纪·延昌四年正月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2314077",
       "excerpt": "崩于式乾殿，時年三十三"
@@ -14416,7 +14416,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-ke-death",
       "editionId": "ns-edition-weishu-8",
-      "locator": "卷8·世宗纪·延昌四年正月崩逝段",
+      "locator": "卷八·世宗纪·延昌四年正月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2314077",
       "excerpt": "崩于式乾殿，時年三十三"
@@ -14428,7 +14428,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-xu-ruled",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·延昌四年正月即位段",
+      "locator": "卷九·肃宗纪·延昌四年正月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "四年春正月丁巳夜，即皇帝位"
@@ -14440,7 +14440,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-xu-ruled",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·武泰元年二月崩逝段",
+      "locator": "卷九·肃宗纪·武泰元年二月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "帝崩於顯陽殿，時年十九"
@@ -14452,7 +14452,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-xu-death",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·武泰元年二月崩逝段",
+      "locator": "卷九·肃宗纪·武泰元年二月崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "帝崩於顯陽殿，時年十九"
@@ -14464,7 +14464,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-infant-daughter-ruled",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·武泰元年皇女生及二月皇子即位段",
+      "locator": "卷九·肃宗纪·武泰元年皇女生及二月皇子即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "皇女生，祕言皇子"
@@ -14476,7 +14476,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-infant-daughter-ruled",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·武泰元年二月皇子即位段",
+      "locator": "卷九·肃宗纪·武泰元年二月皇子即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "甲寅，皇子即位"
@@ -14488,7 +14488,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-zhao-ruled",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·武泰元年二月立元钊诏及幼主即位段",
+      "locator": "卷九·肃宗纪·武泰元年二月立元钊诏及幼主即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "皇曾孫故臨洮王寶暉世子釗"
@@ -14500,7 +14500,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-zhao-ruled",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·武泰元年四月太后幼主死亡段",
+      "locator": "卷九·肃宗纪·武泰元年四月太后幼主死亡段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "皇太后、幼主崩"
@@ -14512,7 +14512,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-zhao-ruled",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·武泰元年二月幼主即位段",
+      "locator": "卷九·肃宗纪·武泰元年二月幼主即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "乙卯，幼主即位"
@@ -14524,7 +14524,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-zhao-death",
       "editionId": "ns-edition-weishu-9",
-      "locator": "卷9·肃宗纪·武泰元年四月太后幼主死亡段",
+      "locator": "卷九·肃宗纪·武泰元年四月太后幼主死亡段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322629",
       "excerpt": "皇太后、幼主崩"
@@ -14536,7 +14536,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-ziyou-ruled-1",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安元年四月即位段",
+      "locator": "卷十·孝庄纪·永安元年四月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "南濟河，即帝位"
@@ -14548,7 +14548,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-ziyou-ruled-1",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安二年五月北巡及元颢入洛段",
+      "locator": "卷十·孝庄纪·永安二年五月北巡及元颢入洛段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "甲戌，車駕北巡，乙亥，幸河內。丙子，元顥入洛"
@@ -14560,7 +14560,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-ziyou-ruled-2",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安二年七月入华林园及闰月还宫段",
+      "locator": "卷十·孝庄纪·永安二年七月入华林园及闰月还宫段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "車駕入居華林園"
@@ -14572,7 +14572,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-ziyou-ruled-2",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安三年十二月被迁晋阳段",
+      "locator": "卷十·孝庄纪·永安三年十二月被迁晋阳段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "尒朱兆遷帝於晉陽"
@@ -14584,7 +14584,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-ziyou-death",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安三年十二月被迁及崩逝段",
+      "locator": "卷十·孝庄纪·永安三年十二月被迁及崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "崩於城內三級佛寺，時年二十四"
@@ -14596,7 +14596,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-ye-ruled",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安三年十月尔朱氏推长广王段",
+      "locator": "卷十·孝庄纪·永安三年十月尔朱氏推长广王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "共推太原太守、行并州刺史長廣王曄為主"
@@ -14608,7 +14608,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-ye-ruled",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·前废帝建明二年二月禅让段",
+      "locator": "卷十一·废出三帝纪·前废帝建明二年二月禅让段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "曄進至邙南，世隆等奉王東郭之外"
@@ -14620,7 +14620,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-ye-death",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·出帝永熙元年十一月二王死段",
+      "locator": "卷十一·废出三帝纪·出帝永熙元年十一月二王死段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "安定王朗及東海王曄坐事死"
@@ -14632,7 +14632,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-gong-ruled",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·前废帝建明二年二月即位改元段",
+      "locator": "卷十一·废出三帝纪·前废帝建明二年二月即位改元段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "改建明二年為普泰元年"
@@ -14644,7 +14644,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-gong-ruled",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·前废帝中兴二年四月被废段",
+      "locator": "卷十一·废出三帝纪·前废帝中兴二年四月被废段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "廢帝於崇訓佛寺，而立平陽王脩為帝"
@@ -14656,7 +14656,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-gong-death",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·出帝永熙元年五月广陵王死亡段",
+      "locator": "卷十一·废出三帝纪·出帝永熙元年五月广陵王死亡段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "前廢帝廣陵王殂"
@@ -14668,7 +14668,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-lang-ruled",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·后废帝中兴元年十月信都即位段",
+      "locator": "卷十一·废出三帝纪·后废帝中兴元年十月信都即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "即皇帝位於信都城西"
@@ -14680,7 +14680,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-lang-ruled",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·后废帝中兴二年四月逊位段",
+      "locator": "卷十一·废出三帝纪·后废帝中兴二年四月逊位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "車駕至河陽，遜位於別邸"
@@ -14692,7 +14692,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-lang-death",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·出帝永熙元年十一月二王死段",
+      "locator": "卷十一·废出三帝纪·出帝永熙元年十一月二王死段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "安定王朗及東海王曄坐事死"
@@ -14704,7 +14704,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-xiu-ruled",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·出帝中兴二年四月即位段",
+      "locator": "卷十一·废出三帝纪·出帝中兴二年四月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "戊子，即帝位於東郭之外"
@@ -14716,7 +14716,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-r-yuan-xiu-ruled",
       "editionId": "ns-edition-weishu-11",
-      "locator": "卷11·废出三帝纪·出帝永熙三年七月西迁段",
+      "locator": "卷十一·废出三帝纪·出帝永熙三年七月西迁段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576069",
       "excerpt": "遂出於長安"
@@ -14728,7 +14728,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-feng-taihou-identity",
       "editionId": "ns-edition-weishu-13",
-      "locator": "卷13·皇后列传·文明皇后篇首及献文即位段",
+      "locator": "卷十三·皇后列传·文明皇后篇首及献文即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2100436",
       "excerpt": "文成文明皇后馮氏，長樂信都人也"
@@ -14740,7 +14740,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-feng-taihou-regency",
       "editionId": "ns-edition-weishu-13",
-      "locator": "卷13·皇后列传·文明皇后承明元年复临朝段",
+      "locator": "卷十三·皇后列传·文明皇后承明元年复临朝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2100436",
       "excerpt": "尊曰太皇太后，復臨朝聽政"
@@ -14752,7 +14752,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-feng-taihou-death",
       "editionId": "ns-edition-weishu-13",
-      "locator": "卷13·皇后列传·文明皇后太和十四年崩逝段",
+      "locator": "卷十三·皇后列传·文明皇后太和十四年崩逝段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2100436",
       "excerpt": "十四年，崩於太和殿，時年四十九"
@@ -14764,7 +14764,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-erzhu-rong-identity",
       "editionId": "ns-edition-weishu-74",
-      "locator": "卷74·尔朱荣传·尔朱荣篇首身份段",
+      "locator": "卷七十四·尔朱荣传·尔朱荣篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1530933",
       "excerpt": "尒朱榮，字天寶，北秀容人也"
@@ -14776,7 +14776,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-erzhu-rong-office",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安元年四月授尔朱荣官段",
+      "locator": "卷十·孝庄纪·永安元年四月授尔朱荣官段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "都督中外諸軍事、大將軍、尚書令"
@@ -14788,7 +14788,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-erzhu-rong-death",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安三年九月明光殿杀尔朱荣段",
+      "locator": "卷十·孝庄纪·永安三年九月明光殿杀尔朱荣段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "帝殺榮、天穆於明光殿"
@@ -14800,7 +14800,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-li-daoyuan-identity",
       "editionId": "ns-edition-weishu-89",
-      "locator": "卷89·酷吏传·郦道元篇首身份段",
+      "locator": "卷八十九·酷吏传·郦道元篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2294162",
       "excerpt": "酈道元，字善長，范陽人也"
@@ -14812,7 +14812,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-li-daoyuan-office",
       "editionId": "ns-edition-weishu-89",
-      "locator": "卷89·酷吏传·郦道元肃宗时筹边及御史中尉任职段",
+      "locator": "卷八十九·酷吏传·郦道元肃宗时筹边及御史中尉任职段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2294162",
       "excerpt": "除安南將軍、御史中尉"
@@ -14824,7 +14824,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-li-daoyuan-shuijing",
       "editionId": "ns-edition-weishu-89",
-      "locator": "卷89·酷吏传·郦道元著述段",
+      "locator": "卷八十九·酷吏传·郦道元著述段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2294162",
       "excerpt": "撰注水經四十卷"
@@ -14836,7 +14836,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-li-daoyuan-death-circumstances",
       "editionId": "ns-edition-weishu-89",
-      "locator": "卷89·酷吏传·郦道元关右大使被害段",
+      "locator": "卷八十九·酷吏传·郦道元关右大使被害段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2294162",
       "excerpt": "死於陰盤驛亭"
@@ -14848,7 +14848,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-conquers-northern-liang-date",
       "editionId": "ns-edition-weishu-4上",
-      "locator": "卷4上·世祖纪上·太延五年八月至姑臧及九月牧犍出降段",
+      "locator": "卷四上·世祖纪上·太延五年八月至姑臧及九月牧犍出降段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2318474",
       "excerpt": "牧犍與左右文武五千人面縛軍門"
@@ -14860,7 +14860,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-conquers-northern-liang-date",
       "editionId": "ns-edition-weishu-4上",
-      "locator": "卷4上·世祖纪上·太延五年八月至姑臧段",
+      "locator": "卷四上·世祖纪上·太延五年八月至姑臧段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2318474",
       "excerpt": "車駕至姑臧"
@@ -14872,7 +14872,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-moves-luoyang-date",
       "editionId": "ns-edition-weishu-7下",
-      "locator": "卷7下·高祖纪下·太和十七年九月定迁都及十八年迁留段",
+      "locator": "卷七下·高祖纪下·太和十七年九月定迁都及十八年迁留段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460667",
       "excerpt": "仍定遷都之計"
@@ -14884,7 +14884,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-moves-luoyang-date",
       "editionId": "ns-edition-weishu-7下",
-      "locator": "卷7下·高祖纪下·太和十八年闰月定迁留段",
+      "locator": "卷七下·高祖纪下·太和十八年闰月定迁留段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460667",
       "excerpt": "至平城宮。癸酉，臨朝堂，部分遷留"
@@ -14896,7 +14896,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-moves-luoyang-date",
       "editionId": "ns-edition-weishu-7下",
-      "locator": "卷7下·高祖纪下·太和十八年十月迁神主及十一月抵洛段",
+      "locator": "卷七下·高祖纪下·太和十八年十月迁神主及十一月抵洛段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460667",
       "excerpt": "親告太廟，奉遷神主"
@@ -14908,7 +14908,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-moves-luoyang-date",
       "editionId": "ns-edition-weishu-7下",
-      "locator": "卷7下·高祖纪下·太和十八年十一月至洛阳段",
+      "locator": "卷七下·高祖纪下·太和十八年十一月至洛阳段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460667",
       "excerpt": "己丑，車駕至洛陽"
@@ -14920,7 +14920,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-wei-capital-luoyang",
       "editionId": "ns-edition-weishu-7下",
-      "locator": "卷7下·高祖纪下·太和十七年九月洛阳定迁都段",
+      "locator": "卷七下·高祖纪下·太和十七年九月洛阳定迁都段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460667",
       "excerpt": "幸洛陽，周巡故宮基趾"
@@ -14932,7 +14932,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-wei-capital-luoyang",
       "editionId": "ns-edition-weishu-7下",
-      "locator": "卷7下·高祖纪下·太和十八年十一月至洛阳段",
+      "locator": "卷七下·高祖纪下·太和十八年十一月至洛阳段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2460667",
       "excerpt": "己丑，車駕至洛陽"
@@ -14944,7 +14944,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-heyin-massacre-date",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安元年四月庚子屠杀段",
+      "locator": "卷十·孝庄纪·永安元年四月庚子屠杀段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "公卿已下二千餘人"
@@ -14956,7 +14956,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-heyin-massacre-date",
       "editionId": "ns-edition-weishu-10",
-      "locator": "卷10·孝庄纪·永安元年四月壬寅追赠河阴死者段",
+      "locator": "卷十·孝庄纪·永安元年四月壬寅追赠河阴死者段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2322631",
       "excerpt": "餘死於河陰者"
@@ -14968,7 +14968,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-shanjian-accession",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·天平元年冬十月即位段",
+      "locator": "卷五·魏本纪第五·天平元年冬十月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "冬十月丙寅，皇帝即位於城東北"
@@ -14980,7 +14980,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-shanjian-end",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·武定八年五月终位段",
+      "locator": "卷五·魏本纪第五·武定八年五月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "遜帝位於齊"
@@ -14992,7 +14992,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-baoju-accession",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·大统元年春正月即位段",
+      "locator": "卷五·魏本纪第五·大统元年春正月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "皇帝即位於城西，大赦，改元"
@@ -15004,7 +15004,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-baoju-end",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·大统十七年春三月终位段",
+      "locator": "卷五·魏本纪第五·大统十七年春三月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "十七年春三月庚戌，帝崩於乾安殿"
@@ -15016,7 +15016,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-qin-accession",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·大统十七年三月即位段",
+      "locator": "卷五·魏本纪第五·大统十七年三月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "十七年三月，即皇帝位"
@@ -15028,7 +15028,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuan-qin-end",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·废帝三年春正月终位段",
+      "locator": "卷五·魏本纪第五·废帝三年春正月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "三年春正月，安定公宇文泰廢帝而立齊王廓"
@@ -15040,7 +15040,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-tuoba-kuo-accession",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·废帝三年正月即位段",
+      "locator": "卷五·魏本纪第五·废帝三年正月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "廢帝三年正月，即皇帝位，改元"
@@ -15052,7 +15052,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-tuoba-kuo-end",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·恭帝三年十二月终位段",
+      "locator": "卷五·魏本纪第五·恭帝三年十二月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "十二月庚子，帝遜位於周"
@@ -15064,7 +15064,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-yang-accession",
       "editionId": "ns-edition-beiqishu-004",
-      "locator": "卷4·文宣帝纪·武定八年五月（天保元年）即位段",
+      "locator": "卷四·文宣帝纪·武定八年五月（天保元年）即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576166",
       "excerpt": "乃即皇帝位於南郊"
@@ -15076,7 +15076,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-yang-end",
       "editionId": "ns-edition-beiqishu-004",
-      "locator": "卷4·文宣帝纪·天保十年冬十月终位段",
+      "locator": "卷四·文宣帝纪·天保十年冬十月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576166",
       "excerpt": "冬十月甲午，帝暴崩於晉陽宮德陽堂"
@@ -15088,7 +15088,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-yin-accession",
       "editionId": "ns-edition-beiqishu-005",
-      "locator": "卷5·废帝纪·天保十年十月即位段",
+      "locator": "卷五·废帝纪·天保十年十月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432487",
       "excerpt": "太子即帝位於晉陽宣德殿"
@@ -15100,7 +15100,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-yin-end",
       "editionId": "ns-edition-beiqishu-005",
-      "locator": "卷5·废帝纪·乾明元年秋八月终位段",
+      "locator": "卷五·废帝纪·乾明元年秋八月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432487",
       "excerpt": "太皇太后令廢帝爲濟南王"
@@ -15112,7 +15112,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-yan-accession",
       "editionId": "ns-edition-beiqishu-006",
-      "locator": "卷6·孝昭帝纪·皇建元年八月即位段",
+      "locator": "卷六·孝昭帝纪·皇建元年八月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432485",
       "excerpt": "皇帝即位於晉陽宣德殿"
@@ -15124,7 +15124,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-yan-end",
       "editionId": "ns-edition-beiqishu-006",
-      "locator": "卷6·孝昭帝纪·皇建二年十一月终位段",
+      "locator": "卷六·孝昭帝纪·皇建二年十一月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432485",
       "excerpt": "是月，崩於晉陽宮"
@@ -15136,7 +15136,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-zhan-accession",
       "editionId": "ns-edition-beiqishu-007",
-      "locator": "卷7·武成帝纪·大宁元年冬十一月即位段",
+      "locator": "卷七·武成帝纪·大宁元年冬十一月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432494",
       "excerpt": "皇帝即位於南宮"
@@ -15148,7 +15148,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-zhan-end",
       "editionId": "ns-edition-beiqishu-007",
-      "locator": "卷7·武成帝纪·河清四年夏四月终位段",
+      "locator": "卷七·武成帝纪·河清四年夏四月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432494",
       "excerpt": "傳位於皇太子"
@@ -15160,7 +15160,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-wei-accession",
       "editionId": "ns-edition-beiqishu-008",
-      "locator": "卷8·后主纪·天统元年夏四月即位段",
+      "locator": "卷八·后主纪·天统元年夏四月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576076",
       "excerpt": "皇帝卽位於晉陽宮"
@@ -15172,7 +15172,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-wei-end",
       "editionId": "ns-edition-beiqishu-008",
-      "locator": "卷8·后主纪·武平七年十二月至隆化二年正月终位段",
+      "locator": "卷八·后主纪·武平七年十二月至隆化二年正月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576076",
       "excerpt": "授位幼主"
@@ -15184,7 +15184,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-heng-accession",
       "editionId": "ns-edition-beiqishu-008",
-      "locator": "卷8·幼主纪·隆化二年春正月（承光元年）即位段",
+      "locator": "卷八·幼主纪·隆化二年春正月（承光元年）即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576076",
       "excerpt": "卽皇帝位，時八歲，改元為"
@@ -15196,7 +15196,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-heng-end",
       "editionId": "ns-edition-beiqishu-008",
-      "locator": "卷8·幼主纪·承光元年正月终位段",
+      "locator": "卷八·幼主纪·承光元年正月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576076",
       "excerpt": "幼主禪位於大丞相、任城王湝"
@@ -15208,7 +15208,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-yanzong-accession",
       "editionId": "ns-edition-beiqishu-008",
-      "locator": "卷8·后主纪·武平七年十二月戊午争立段",
+      "locator": "卷八·后主纪·武平七年十二月戊午争立段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576076",
       "excerpt": "延宗從衆議卽皇帝位於晉陽"
@@ -15220,7 +15220,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-yanzong-captured",
       "editionId": "ns-edition-beiqishu-008",
-      "locator": "卷8·后主纪·武平七年十二月辛酉被俘段",
+      "locator": "卷八·后主纪·武平七年十二月辛酉被俘段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576076",
       "excerpt": "延宗與周師戰於晉陽，大敗，為周師所虜"
@@ -15232,7 +15232,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-wei-death-zhoushu",
       "editionId": "ns-edition-zhoushu-006",
-      "locator": "卷6·武帝纪下·建德六年冬十月高纬被诛段",
+      "locator": "卷六·武帝纪下·建德六年冬十月高纬被诛段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589015",
       "excerpt": "是月，誅溫國公高緯"
@@ -15244,7 +15244,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-wei-death-beiqishu",
       "editionId": "ns-edition-beiqishu-008",
-      "locator": "卷8·幼主纪·建德七年高纬等赐死段",
+      "locator": "卷八·幼主纪·建德七年高纬等赐死段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576076",
       "excerpt": "至{{YL|建德七年}}，誣與宜州刺史穆提婆謀反"
@@ -15256,7 +15256,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-jue-accession",
       "editionId": "ns-edition-zhoushu-003",
-      "locator": "卷3·孝闵帝纪·孝闵帝元年春正月即位段",
+      "locator": "卷三·孝闵帝纪·孝闵帝元年春正月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432563",
       "excerpt": "元年春正月辛丑，即天王位"
@@ -15268,7 +15268,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-jue-end",
       "editionId": "ns-edition-zhoushu-004",
-      "locator": "卷4·明帝纪·孝闵帝元年秋九月终位段",
+      "locator": "卷四·明帝纪·孝闵帝元年秋九月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432565",
       "excerpt": "及孝閔帝廢，晉公護遣使迎帝於岐州"
@@ -15280,7 +15280,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-yu-accession",
       "editionId": "ns-edition-zhoushu-004",
-      "locator": "卷4·明帝纪·明帝元年秋九月即位段",
+      "locator": "卷四·明帝纪·明帝元年秋九月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432565",
       "excerpt": "是日，即天王位，大赦天下"
@@ -15292,7 +15292,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-yu-end",
       "editionId": "ns-edition-zhoushu-004",
-      "locator": "卷4·明帝纪·武成二年夏四月终位段",
+      "locator": "卷四·明帝纪·武成二年夏四月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432565",
       "excerpt": "辛丑，崩於延壽殿"
@@ -15304,7 +15304,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-yong-accession",
       "editionId": "ns-edition-zhoushu-005",
-      "locator": "卷5·武帝纪上·武成二年夏四月即位段",
+      "locator": "卷五·武帝纪上·武成二年夏四月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432569",
       "excerpt": "壬寅，即皇帝位，大赦天下"
@@ -15316,7 +15316,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-yong-end",
       "editionId": "ns-edition-zhoushu-007",
-      "locator": "卷7·宣帝纪·宣政元年六月终位段",
+      "locator": "卷七·宣帝纪·宣政元年六月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589010",
       "excerpt": "宣政元年六月丁酉，高祖崩"
@@ -15328,7 +15328,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-yun-accession",
       "editionId": "ns-edition-zhoushu-007",
-      "locator": "卷7·宣帝纪·宣政元年六月即位段",
+      "locator": "卷七·宣帝纪·宣政元年六月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589010",
       "excerpt": "戊戌，皇太子即皇帝位"
@@ -15340,7 +15340,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-yun-end",
       "editionId": "ns-edition-zhoushu-008",
-      "locator": "卷8·静帝纪·大象元年二月终位段",
+      "locator": "卷八·静帝纪·大象元年二月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589012",
       "excerpt": "二月辛巳，宣帝於鄴宮傳位授帝"
@@ -15352,7 +15352,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-chan-accession",
       "editionId": "ns-edition-zhoushu-008",
-      "locator": "卷8·静帝纪·大象元年二月即位段",
+      "locator": "卷八·静帝纪·大象元年二月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589012",
       "excerpt": "二月辛巳，宣帝於鄴宮傳位授帝"
@@ -15364,7 +15364,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-chan-end",
       "editionId": "ns-edition-zhoushu-008",
-      "locator": "卷8·静帝纪·大定元年二月终位段",
+      "locator": "卷八·静帝纪·大定元年二月终位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589012",
       "excerpt": "甲子，隨王楊堅稱尊號，帝遜于別宮"
@@ -15376,7 +15376,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yang-jian-accession",
       "editionId": "ns-edition-zhoushu-008",
-      "locator": "卷8·静帝纪·大定元年二月杨坚称尊号段",
+      "locator": "卷八·静帝纪·大定元年二月杨坚称尊号段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589012",
       "excerpt": "甲子，隨王楊堅稱尊號，帝遜于別宮"
@@ -15388,7 +15388,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-huan-identity",
       "editionId": "ns-edition-beiqishu-001",
-      "locator": "卷1·神武帝纪上·篇首身份段",
+      "locator": "卷一·神武帝纪上·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432532",
       "excerpt": "姓高名歡，字賀六渾，渤海蓚人也"
@@ -15400,7 +15400,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-huan-eastern-wei",
       "editionId": "ns-edition-beiqishu-002",
-      "locator": "卷2·神武帝纪下·天平元年立善见迁邺段",
+      "locator": "卷二·神武帝纪下·天平元年立善见迁邺段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432493",
       "excerpt": "自是軍國政務，皆歸相府"
@@ -15412,7 +15412,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-gao-huan-death",
       "editionId": "ns-edition-beiqishu-002",
-      "locator": "卷2·神武帝纪下·武定五年正月卒段",
+      "locator": "卷二·神武帝纪下·武定五年正月卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432493",
       "excerpt": "是日，崩於晉陽"
@@ -15424,7 +15424,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-tai-identity",
       "editionId": "ns-edition-zhoushu-001",
-      "locator": "卷1·文帝纪上·篇首身份段",
+      "locator": "卷一·文帝纪上·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432581",
       "excerpt": "諱泰，字黑獺，代武川人也"
@@ -15436,7 +15436,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-tai-western-wei",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·大统元年正月宇文泰官位段",
+      "locator": "卷五·魏本纪第五·大统元年正月宇文泰官位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "進丞相、略陽公宇文泰都督中外諸軍、錄尚書事、大行臺"
@@ -15448,7 +15448,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-yuwen-tai-death",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·恭帝三年冬十月卒段",
+      "locator": "卷五·魏本纪第五·恭帝三年冬十月卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "冬十月乙亥，安定公宇文泰薨"
@@ -15460,7 +15460,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-su-chuo-identity",
       "editionId": "ns-edition-zhoushu-023",
-      "locator": "卷23·苏绰传·篇首身份段",
+      "locator": "卷二十三·苏绰传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432550",
       "excerpt": "蘇綽字令綽，武功人"
@@ -15472,7 +15472,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-su-chuo-office",
       "editionId": "ns-edition-zhoushu-023",
-      "locator": "卷23·苏绰传·大统十年度支尚书段",
+      "locator": "卷二十三·苏绰传·大统十年度支尚书段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432550",
       "excerpt": "十年，授大行臺度支尚書，領著作，兼司農卿"
@@ -15484,7 +15484,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-su-chuo-six-articles",
       "editionId": "ns-edition-zhoushu-023",
-      "locator": "卷23·苏绰传·六条诏书段",
+      "locator": "卷二十三·苏绰传·六条诏书段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432550",
       "excerpt": "又為六條詔書，奏施行之"
@@ -15496,7 +15496,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-p-su-chuo-death",
       "editionId": "ns-edition-zhoushu-023",
-      "locator": "卷23·苏绰传·大统十二年卒段",
+      "locator": "卷二十三·苏绰传·大统十二年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432550",
       "excerpt": "十二年，卒於位"
@@ -15508,7 +15508,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-division-east",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·永熙三年高欢立善见迁邺段",
+      "locator": "卷五·魏本纪第五·永熙三年高欢立善见迁邺段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "魏於此始分為二"
@@ -15520,7 +15520,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-division-west",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·大统元年文帝即位段",
+      "locator": "卷五·魏本纪第五·大统元年文帝即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "皇帝即位於城西，大赦，改元"
@@ -15532,7 +15532,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-division-date",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·永熙三年至大统元年分立两段",
+      "locator": "卷五·魏本纪第五·永熙三年至大统元年分立两段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "魏於此始分為二"
@@ -15544,7 +15544,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-wei-division-date",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·西魏文帝大统元年春正月即位段",
+      "locator": "卷五·魏本纪第五·西魏文帝大统元年春正月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "皇帝即位於城西，大赦，改元"
@@ -15556,7 +15556,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-zhou-conquers-qi",
       "editionId": "ns-edition-zhoushu-006",
-      "locator": "卷6·武帝纪下·建德六年正月平邺及擒齐主段",
+      "locator": "卷六·武帝纪下·建德六年正月平邺及擒齐主段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589015",
       "excerpt": "尉遲勤擒齊主及其太子恆於青州"
@@ -15568,7 +15568,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-zhou-conquers-qi-date",
       "editionId": "ns-edition-zhoushu-006",
-      "locator": "卷6·武帝纪下·建德六年正月平邺段",
+      "locator": "卷六·武帝纪下·建德六年正月平邺段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589015",
       "excerpt": "諸軍奮擊，大破之，遂平鄴"
@@ -15580,7 +15580,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-sui-replaces-zhou",
       "editionId": "ns-edition-zhoushu-008",
-      "locator": "卷8·静帝纪·大定元年二月杨坚称尊号段",
+      "locator": "卷八·静帝纪·大定元年二月杨坚称尊号段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589012",
       "excerpt": "甲子，隨王楊堅稱尊號，帝遜于別宮"
@@ -15592,7 +15592,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-e-sui-replaces-zhou-date",
       "editionId": "ns-edition-zhoushu-008",
-      "locator": "卷8·静帝纪·大定元年二月禅代段",
+      "locator": "卷八·静帝纪·大定元年二月禅代段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589012",
       "excerpt": "甲子，隨王楊堅稱尊號，帝遜于別宮"
@@ -15604,7 +15604,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-liu-song-accession",
       "editionId": "ns-edition-songshu-003",
-      "locator": "卷3·武帝纪下·永初元年六月受禅段",
+      "locator": "卷三·武帝纪下·永初元年六月受禅段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2358186",
       "excerpt": "設壇於南郊，即皇帝位"
@@ -15616,7 +15616,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-southern-qi-accession",
       "editionId": "ns-edition-nanqishu-002",
-      "locator": "卷2·高帝纪下·建元元年四月即位段",
+      "locator": "卷二·高帝纪下·建元元年四月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2312009",
       "excerpt": "上即皇帝位於南郊"
@@ -15628,7 +15628,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-southern-liang-accession",
       "editionId": "ns-edition-liangshu-002",
-      "locator": "卷2·武帝纪中·天监元年四月即位段",
+      "locator": "卷二·武帝纪中·天监元年四月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2401748",
       "excerpt": "高祖卽皇帝位於南郊"
@@ -15640,7 +15640,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-southern-chen-accession",
       "editionId": "ns-edition-chenshu-002",
-      "locator": "卷2·高祖纪下·永定元年十月即位段",
+      "locator": "卷二·高祖纪下·永定元年十月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2360700",
       "excerpt": "高祖即皇帝位于南郊"
@@ -15652,7 +15652,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-eastern-wei-accession",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·天平元年冬十月即位段",
+      "locator": "卷五·魏本纪第五·天平元年冬十月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "冬十月丙寅，皇帝即位於城東北"
@@ -15664,7 +15664,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-western-wei-accession",
       "editionId": "ns-edition-beishi-005",
-      "locator": "卷5·魏本纪第五·大统元年春正月即位段",
+      "locator": "卷五·魏本纪第五·大统元年春正月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1569321",
       "excerpt": "皇帝即位於城西，大赦，改元"
@@ -15676,7 +15676,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-northern-qi-accession",
       "editionId": "ns-edition-beiqishu-004",
-      "locator": "卷4·文宣帝纪·武定八年五月（天保元年）即位段",
+      "locator": "卷四·文宣帝纪·武定八年五月（天保元年）即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2576166",
       "excerpt": "乃即皇帝位於南郊"
@@ -15688,7 +15688,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-northern-zhou-accession",
       "editionId": "ns-edition-zhoushu-003",
-      "locator": "卷3·孝闵帝纪·孝闵帝元年春正月即位段",
+      "locator": "卷三·孝闵帝纪·孝闵帝元年春正月即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2432563",
       "excerpt": "元年春正月辛丑，即天王位"
@@ -15700,7 +15700,7 @@
       "importBatchId": "southern-northern-north-curation-v1",
       "claimId": "ns-claim-polity-sui-accession",
       "editionId": "ns-edition-zhoushu-008",
-      "locator": "卷8·静帝纪·大定元年二月杨坚称尊号段",
+      "locator": "卷八·静帝纪·大定元年二月杨坚称尊号段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2589012",
       "excerpt": "甲子，隨王楊堅稱尊號，帝遜于別宮"
