@@ -7875,7 +7875,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/隋書",
-      "coverage": "本批使用高祖、炀帝、恭帝本纪及高颎、苏威、杨素、杨玄感和宗室列传中的记载。",
+      "coverage": "唐魏徵等所修，记隋史事。本库收录隋高祖、炀帝、恭帝本纪，以及高颎、苏威、杨素、杨玄感等列传和隋宗室传中的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "st-work-suishu",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7894,7 +7894,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/舊唐書",
-      "coverage": "唐代本纪与列传中的隋唐史事记载。",
+      "coverage": "后晋刘昫等所修，记唐史事。本库收录唐初诸帝纪，以及王世充、窦建德、房玄龄、杜如晦、魏徵、杨炎等列传中的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "st-work-jiutangshu",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7914,7 +7914,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/新唐書",
-      "coverage": "本批使用隋唐时期的本纪及列传正文记载。",
+      "coverage": "北宋欧阳修、宋祁等所修，记唐史事。本库收录武则天以后诸帝纪，逆臣传（安禄山、史思明、黄巢等），以及郭子仪、颜真卿、韩愈、李白、杜甫等列传中的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "st-work-xintangshu",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
