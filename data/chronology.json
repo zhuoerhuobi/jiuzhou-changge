@@ -144,6 +144,11 @@
     { "id": "q11-chron-qingshigao-025", "title": "《清史稿·宣统皇帝本纪》", "url": "https://zh.wikisource.org/w/index.php?oldid=2692357" },
     { "id": "q11-chron-qingshigao-224", "title": "《清史稿·郑成功传》", "url": "https://zh.wikisource.org/w/index.php?oldid=2433586" },
     { "id": "q11-chron-qingshigao-475", "title": "《清史稿·洪秀全传》", "url": "https://zh.wikisource.org/w/index.php?oldid=2433539" },
+    { "id": "pq-chron-shiji-002", "title": "《史记·夏本纪》", "url": "https://zh.wikisource.org/w/index.php?oldid=7903612" },
+    { "id": "pq-chron-shiji-003", "title": "《史记·殷本纪》", "url": "https://zh.wikisource.org/w/index.php?oldid=7909145" },
+    { "id": "pq-chron-shiji-004", "title": "《史记·周本纪》", "url": "https://zh.wikisource.org/w/index.php?oldid=7909147" },
+    { "id": "pq-chron-shiji-014", "title": "《史记·十二诸侯年表》", "url": "https://zh.wikisource.org/w/index.php?oldid=2607001" },
+    { "id": "pq-chron-shiji-015", "title": "《史记·六国年表》", "url": "https://zh.wikisource.org/w/index.php?oldid=2607002" },
     { "id": "calibration", "title": "项目疆域勘正分期", "path": "data/territories/calibration.json" }
   ],
   "eras": [
@@ -166,9 +171,10 @@
     { "name": "清", "startYear": 1644, "endYear": 1912, "weight": 1.25 }
   ],
   "entries": [
-    { "id": "xia", "name": "夏", "startYear": -2070, "endYear": -1600, "kind": "regime", "approxStart": true, "approxEnd": true, "sources": ["chronology"], "note": "夏代年代为通行口径，学界仍有分歧。" },
-    { "id": "shang", "name": "商", "startYear": -1600, "endYear": -1046, "kind": "regime", "approxStart": true, "sources": ["calibration"] },
-    { "id": "western-zhou", "name": "西周", "startYear": -1046, "endYear": -771, "kind": "regime", "approxStart": true, "sources": ["calibration"] },
+    { "id": "xia", "name": "夏", "startYear": -2070, "endYear": -1600, "kind": "regime", "approxStart": true, "approxEnd": true, "sources": ["chronology", "pq-chron-shiji-002"], "note": "夏代年代为通行断代，学界仍有分歧，《史记》没有给出夏的绝对年代。本库所收夏王的在位只记先后次序，不按这个数值倒推。", "objectId": "pq-polity-xia" },
+    { "id": "shang", "name": "商", "startYear": -1600, "endYear": -1046, "kind": "regime", "approxStart": true, "sources": ["calibration", "pq-chron-shiji-003"], "objectId": "cliopatria-87c56cec36578c4d", "note": "商代年代为通行断代，《史记》没有给出商王的绝对年代。本库所收商王的在位只记先后次序，不按这个数值倒推。" },
+    { "id": "western-zhou", "name": "西周", "startYear": -1046, "endYear": -771, "kind": "regime", "approxStart": true, "sources": ["calibration", "pq-chron-shiji-004"], "objectId": "cliopatria-49571f8b8a844005", "note": "西周起年为通行断代；《史记》的纪年从共和元年（前841）开始可以换算，此前周王的在位只记先后次序，不按这个数值倒推。" },
+    { "id": "pq-eastern-zhou", "name": "东周王统与王畿", "startYear": -770, "endYear": -256, "kind": "regime", "objectId": "cliopatria-89668d0ef68af571", "sources": ["pq-chron-shiji-004", "pq-chron-shiji-014", "pq-chron-shiji-015"], "note": "起年取平王东迁、平王元年（前770）；终年据《六国年表》周赧王五十九年与秦昭王五十一年同行，即前256年赧王卒。此后东、西周君的小国另有结局，不算在这一段里。" },
     { "id": "spring-autumn", "name": "春秋", "startYear": -770, "endYear": -476, "kind": "period", "sources": ["chronology"], "note": "列国并立的时期。" },
     { "id": "warring-states", "name": "战国", "startYear": -475, "endYear": -221, "kind": "period", "sources": ["chronology"], "note": "列国并立的时期。" },
     { "id": "qin", "name": "秦", "startYear": -221, "endYear": -206, "kind": "regime", "sources": ["calibration"], "objectId": "cliopatria-1107a2cee6d18231" },
