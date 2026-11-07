@@ -3229,7 +3229,7 @@
       "updatedAt": "2026-11-07T07:25:04+00:00",
       "importBatchId": "qing-curation-v1",
       "subjectId": "q11-person-zheng-jing",
-      "statement": "《清史稿·郑成功传》记成功之长子锦一名经。",
+      "statement": "《清史稿·郑成功传》记郑成功长子名锦，一名经。",
       "kind": "source_record",
       "relatedIds": [
         "q11-person-zheng-chenggong"
@@ -7399,7 +7399,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/清史稿",
-      "coverage": "民国初年所修清代纪传体史稿，本批采用后金、清本纪及若干列传中的记载。",
+      "coverage": "民国初年赵尔巽等所修，记清史事，成书仓促，自称“稿”。本库收录太祖至宣统诸帝本纪，郑成功、洪秀全传与藩部传中的准噶尔部分，以及多尔衮、施琅、张廷玉、林则徐、魏源、曾国藩、李鸿章、左宗棠、张之洞、谭嗣同、康有为、后妃等列传中的记载。所录是该书的说法，书中评价与指控不等于已经证实。",
       "objectId": "q11-work-qingshigao",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
