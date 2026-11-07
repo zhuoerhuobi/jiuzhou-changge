@@ -10120,7 +10120,7 @@
     {
       "id": "ym-source-mingshi",
       "createdAt": "2026-11-06T08:40:00Z",
-      "updatedAt": "2026-11-06T08:40:00Z",
+      "updatedAt": "2026-11-07T07:30:00Z",
       "importBatchId": "yuan-ming-curation-v1",
       "title": "明史",
       "creators": [
@@ -10128,7 +10128,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/明史",
-      "coverage": "清修纪传体正史。所录为该书的记载，书中的评价与指控不等于已经证实。",
+      "coverage": "清张廷玉等所修，记明史事。本库收录太祖至庄烈帝诸帝本纪，福王、唐王、桂王、鲁王诸传，李自成、张献忠传，以及元末群雄、明初功臣和姚广孝、解缙、杨士奇、于谦、王守仁、徐阶、高拱、张居正、海瑞、戚继光、顾宪成、徐光启、袁崇焕、郑和等列传中的记载。所录是该书的说法，书中评价与指控不等于已经证实。",
       "objectId": "ym-work-mingshi",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",

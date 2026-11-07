@@ -1834,7 +1834,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-event-jingnan",
-      "statement": "《明史·恭闵帝本纪》记建文四年六月谷王、李景隆纳燕兵，遂都城陷。",
+      "statement": "《明史·恭闵帝本纪》记建文四年六月谷王、李景隆纳燕兵，都城遂陷。",
       "kind": "source_record",
       "relatedIds": [
         "m10-person-zhu-di",
@@ -3351,7 +3351,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-yao-guangxiao",
-      "statement": "《明史·姚广孝传》记十六年三月入觐时病重，成祖探视后不久卒。",
+      "statement": "《明史·姚广孝传》记永乐十六年三月入觐时病重，成祖探视后不久卒。",
       "kind": "source_record",
       "relatedIds": [],
       "certainty": "certain",
@@ -3452,7 +3452,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-xie-jin",
-      "statement": "《明史·解缙传》记十三年纪纲使解缙醉酒，埋于积雪中，解缙立死。",
+      "statement": "《明史·解缙传》记永乐十三年纪纲使解缙醉酒，埋于积雪中，解缙立死。",
       "kind": "source_record",
       "relatedIds": [],
       "certainty": "certain",
@@ -3561,7 +3561,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-yang-shiqi",
-      "statement": "《明史·杨士奇传》记九年三月杨士奇卒。",
+      "statement": "《明史·杨士奇传》记正统九年三月杨士奇卒。",
       "kind": "source_record",
       "relatedIds": [],
       "certainty": "certain",
@@ -3857,7 +3857,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-wang-shouren",
-      "statement": "《明史·王守仁传》记十四年六月宁王宸濠反，王守仁调兵应对，七月率诸军战于樵舍，宸濠被擒。",
+      "statement": "《明史·王守仁传》记正德十四年六月宁王宸濠反，王守仁调兵应对，七月率诸军战于樵舍，宸濠被擒。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-c5139bd2ce946639",
@@ -4025,7 +4025,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-gao-gong",
-      "statement": "《明史·高拱传》记四十五年拜高拱为文渊阁大学士，与郭朴同入阁。",
+      "statement": "《明史·高拱传》记嘉靖四十五年拜高拱为文渊阁大学士，与郭朴同入阁。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-c5139bd2ce946639"
@@ -4053,7 +4053,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-gao-gong",
-      "statement": "《明史·高拱传》记三年冬召高拱以大学士兼掌吏部事。",
+      "statement": "《明史·高拱传》记隆庆三年冬召高拱以大学士兼掌吏部事。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-c5139bd2ce946639"
@@ -4198,7 +4198,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-hai-rui",
-      "statement": "《明史·海瑞传》记四十五年二月海瑞上疏陈论世宗求长生及用人诸事，后被逮下诏狱。",
+      "statement": "《明史·海瑞传》记嘉靖四十五年二月海瑞上疏陈论世宗求长生及用人诸事，后被逮下诏狱。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-c5139bd2ce946639"
@@ -4227,7 +4227,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-hai-rui",
-      "statement": "《明史·海瑞传》记三年夏以海瑞为右佥都御史，巡抚应天十府。",
+      "statement": "《明史·海瑞传》记隆庆三年夏以海瑞为右佥都御史，巡抚应天十府。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-c5139bd2ce946639"
@@ -4255,7 +4255,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-hai-rui",
-      "statement": "《明史·海瑞传》记十五年海瑞卒于任上。",
+      "statement": "《明史·海瑞传》记万历十五年海瑞卒于任上。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4348,7 +4348,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-qi-jiguang",
-      "statement": "《明史·戚继光传》记四十二年四月戚继光将浙兵至福建，与刘显、俞大猷合攻平海，战后代俞大猷为总兵官。",
+      "statement": "《明史·戚继光传》记嘉靖四十二年四月戚继光将浙兵至福建，与刘显、俞大猷合攻平海，战后代俞大猷为总兵官。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-c5139bd2ce946639"
@@ -4411,7 +4411,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-xu-guangqi",
-      "statement": "《明史·徐光启传》记五年五月徐光启以本官兼东阁大学士，入参机务。",
+      "statement": "《明史·徐光启传》记崇祯五年五月徐光启以本官兼东阁大学士，入参机务。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-c5139bd2ce946639"
@@ -4610,7 +4610,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-gu-xiancheng",
-      "statement": "《明史·顾宪成传》记八年顾宪成成进士，授户部主事。",
+      "statement": "《明史·顾宪成传》记万历八年顾宪成成进士，授户部主事。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-c5139bd2ce946639"
@@ -4656,7 +4656,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "subjectId": "m10-person-gu-xiancheng",
-      "statement": "《明史·顾宪成传》记四十年顾宪成卒于家。",
+      "statement": "《明史·顾宪成传》记万历四十年顾宪成卒于家。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
