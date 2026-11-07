@@ -289,8 +289,10 @@ def periods() -> PeriodCatalog:
     ready = False
     try:
         with open_store() as store:
+            anchors = {entry.object_id: (entry.start_year, entry.end_year)
+                       for entry in catalog.entries if entry.kind == "regime" and entry.object_id}
             coverage = [PeriodCoverage.model_validate(item) for item in store.period_coverage(
-                [(era.start_year, era.end_year) for era in catalog.eras])]
+                [(era.start_year, era.end_year) for era in catalog.eras], anchors)]
         ready = True
     except (OSError, sqlite3.Error, ValueError):
         coverage = [None] * len(catalog.eras)
