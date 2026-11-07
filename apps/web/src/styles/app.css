@@ -176,6 +176,12 @@ svg { flex-shrink: 0; }
 .folio-title.is-short { font-size: 92px; }
 .folio-title.is-long { font-size: 36px; }
 .folio-head .red-seal { margin-bottom: 10px; }
+.folio-portrait { display: grid; justify-items: center; gap: 2px; margin: 0; flex: none; }
+.folio-portrait figcaption { font: 400 10px var(--font-hei); letter-spacing: 0.1em; color: var(--ink-3); }
+.portrait { display: block; flex: none; border-radius: 50%; object-fit: cover; background: var(--sheet-deep); border: 1px solid var(--rule-strong); }
+.portrait-md { width: 88px; height: 88px; }
+.portrait-sm { width: 40px; height: 40px; }
+.portrait.is-default { opacity: 0.85; }
 .folio-subtitle { margin: 6px 0 0; font: 400 var(--text-sm) var(--font-song); color: var(--ink-3); }
 .folio-span { margin: 8px 0 0; font: 400 var(--text-sm) var(--font-song); color: var(--ink-2); }
 .folio-tabs { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
