@@ -105,7 +105,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 `data/periods.json` 保存时期目录的说明文字：`{note, authoring, periods: [{era, summary, scope, gaps[]}]}`。`era` 必须是年表 eras 中的名称，每段最多一条；`summary` 可空，`scope` 写收录范围，`gaps` 列已知缺口。说明由 Claude 撰写，`authoring` 记录整理方法，界面据 `aiAssisted` 标“AI 整理”。没有说明的分段照常列出。
 
-`GET /api/v1/periods` 按 eras 顺序返回 `{era, startYear, endYear, note, coverage}`。coverage 只统计有文字材料出处（sourceType 为 text）的主张：对象的某条这类主张（按主张自身年代：时间值，否则 validTime），或引用这类主张的关系，其年代与分段相交，该对象就计入这一段；地图记录的覆盖年代不计。单侧开放的年代按已知一端计，不视为延续到底。分段共用边界年，边界年归后一段，最后一段含终年；一个对象可计入多段。coverage 含 `objectTypes`（类型 → 对象数）、`claims`（这些对象的文字材料主张数）、`disputedClaims` 与 `works`（来源及引用的主张数，按条数降序）。条数表示收录量，不表示历史本身的多少。
+`GET /api/v1/periods` 按 eras 顺序返回 `{era, startYear, endYear, note, coverage}`。coverage 只统计有文字材料出处（sourceType 为 text）的主张：对象的某条这类主张（按主张自身年代：时间值，否则 validTime），或引用这类主张的关系，其年代与分段相交，该对象就计入这一段；地图记录的覆盖年代不计。单侧开放的年代按已知一端计，不视为延续到底。分段共用边界年，边界年归后一段，最后一段含终年；一个对象可计入多段。没有已知年代的对象（如夏、商诸王）按年表锚定：年表中带 `objectId` 的政权条目，若该政权自身的文字材料主张都无年代，或某对象只经引用文字材料的关系与该政权相连，就按这条年表的起止中点计入一段。coverage 含 `objectTypes`（类型 → 对象数）、`claims`（这些对象的文字材料主张数）、`disputedClaims` 与 `works`（来源及引用的主张数，按条数降序）。条数表示收录量，不表示历史本身的多少。
 
 ## 时间与空间
 
