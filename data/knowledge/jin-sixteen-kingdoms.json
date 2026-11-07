@@ -1835,7 +1835,8 @@
         "js-evidence-p-liu-kun-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-zu-ti-identity",
@@ -1850,7 +1851,8 @@
         "js-evidence-p-zu-ti-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-wang-dao-identity",
@@ -1865,7 +1867,8 @@
         "js-evidence-p-wang-dao-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-wang-dun-identity",
@@ -1882,7 +1885,8 @@
         "js-evidence-p-wang-dun-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-wen-jiao-identity",
@@ -1897,7 +1901,8 @@
         "js-evidence-p-wen-jiao-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-tao-kan-identity",
@@ -1912,7 +1917,8 @@
         "js-evidence-p-tao-kan-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-huan-wen-identity",
@@ -1927,7 +1933,8 @@
         "js-evidence-p-huan-wen-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-xie-an-identity",
@@ -1942,7 +1949,8 @@
         "js-evidence-p-xie-an-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-xie-xuan-identity",
@@ -1950,7 +1958,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-xie-xuan",
-      "statement": "《晋书》卷七十九将谢玄列为谢奕之子，称其字幼度，并记谢安为其叔父。",
+      "statement": "《晋书·谢玄传》将谢玄列为谢奕之子，称其字幼度，并记谢安为其叔父。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-xie-an"
@@ -1959,7 +1967,8 @@
         "js-evidence-p-xie-xuan-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-liu-lao-zhi-identity",
@@ -1974,7 +1983,8 @@
         "js-evidence-p-liu-lao-zhi-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-wang-meng-identity",
@@ -1989,7 +1999,8 @@
         "js-evidence-p-wang-meng-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-liu-yu-command",
@@ -2021,7 +2032,8 @@
       "value": {
         "valueType": "text",
         "text": "中外大都督"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-yang-jun-death",
@@ -2060,7 +2072,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-huan-xuan-title",
@@ -2090,7 +2103,8 @@
       "value": {
         "valueType": "text",
         "text": "相国、楚王"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-liu-kun-death",
@@ -2098,7 +2112,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-liu-kun",
-      "statement": "《晋书》卷6记刘琨于大兴元年五月为段匹磾所害。",
+      "statement": "《晋书·元帝纪》记刘琨于大兴元年五月为段匹磾所害。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2129,7 +2143,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-zu-ti-death",
@@ -2137,7 +2152,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-zu-ti",
-      "statement": "《晋书》卷6记祖逖于大兴四年九月去世。",
+      "statement": "《晋书·元帝纪》记祖逖于大兴四年九月去世。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2168,7 +2183,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-wang-dao-death",
@@ -2176,7 +2192,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-wang-dao",
-      "statement": "《晋书》卷7记王导于咸康五年七月去世。",
+      "statement": "《晋书·成帝纪》记王导于咸康五年七月去世。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2207,7 +2223,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-wang-dun-death",
@@ -2215,7 +2232,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-wang-dun",
-      "statement": "《晋书》卷6记王敦于太宁二年七月去世。",
+      "statement": "《晋书·明帝纪》记王敦于太宁二年七月去世。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2246,7 +2263,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-wen-jiao-death",
@@ -2254,7 +2272,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-wen-jiao",
-      "statement": "《晋书》卷7记温峤于咸和四年四月去世。",
+      "statement": "《晋书·成帝纪》记温峤于咸和四年四月去世。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2285,7 +2303,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-tao-kan-death",
@@ -2293,7 +2312,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-tao-kan",
-      "statement": "《晋书》卷7记陶侃于咸和九年六月去世。",
+      "statement": "《晋书·成帝纪》记陶侃于咸和九年六月去世。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2324,7 +2343,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-huan-wen-death",
@@ -2332,7 +2352,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-huan-wen",
-      "statement": "《晋书》卷9记桓温于宁康元年七月去世。",
+      "statement": "《晋书·孝武帝纪》记桓温于宁康元年七月去世。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2363,7 +2383,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-xie-an-death",
@@ -2371,7 +2392,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-xie-an",
-      "statement": "《晋书》卷9记谢安于太元十年八月去世。",
+      "statement": "《晋书·孝武帝纪》记谢安于太元十年八月去世。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2402,7 +2423,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-xie-xuan-death",
@@ -2410,7 +2432,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-xie-xuan",
-      "statement": "《晋书》卷79记谢玄于太元十三年卒于官。",
+      "statement": "《晋书·谢玄传》记谢玄于太元十三年卒于官。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2441,7 +2463,8 @@
           "certainty": "certain",
           "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-liu-lao-zhi-death-account",
@@ -2485,7 +2508,8 @@
       "value": {
         "valueType": "text",
         "text": "丞相、中书监、尚书令、太子太傅、司隶校尉"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-yang-jun-fall-record",
@@ -2512,7 +2536,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-yang-jun-fall-outcome",
@@ -2520,7 +2545,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-yang-jun-fall",
-      "statement": "《晋书》卷4记：杨骏被诛，汝南王亮与卫瓘辅政。",
+      "statement": "《晋书·惠帝纪》记杨骏被诛，汝南王亮与卫瓘辅政。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2542,7 +2567,8 @@
       "value": {
         "valueType": "text",
         "text": "杨骏被诛，汝南王亮与卫瓘辅政。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-luoyang-fall-record",
@@ -2571,7 +2597,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-luoyang-fall-outcome",
@@ -2579,7 +2606,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-luoyang-fall",
-      "statement": "《晋书》卷5记：洛阳宫庙被焚，怀帝被俘至平阳。",
+      "statement": "《晋书·怀帝纪》记洛阳宫庙被焚，怀帝被俘至平阳。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2601,7 +2628,8 @@
       "value": {
         "valueType": "text",
         "text": "洛阳宫庙被焚，怀帝被俘至平阳。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-changan-fall-record",
@@ -2630,7 +2658,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-changan-fall-outcome",
@@ -2638,7 +2667,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-changan-fall",
-      "statement": "《晋书》卷5记：愍帝出降，随后被送往平阳。",
+      "statement": "《晋书·愍帝纪》记愍帝出降，随后被送往平阳。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2660,7 +2689,8 @@
       "value": {
         "valueType": "text",
         "text": "愍帝出降，随后被送往平阳。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-eastern-jin-accession-record",
@@ -2692,7 +2722,8 @@
           "era": "CE",
           "year": 318
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-eastern-jin-accession-outcome",
@@ -2700,7 +2731,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-eastern-jin-accession",
-      "statement": "《晋书》卷6记：先称晋王，次年即皇帝位。",
+      "statement": "《晋书·元帝纪》记先称晋王，次年即皇帝位。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2726,7 +2757,8 @@
       "value": {
         "valueType": "text",
         "text": "先称晋王，次年即皇帝位。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-wang-dun-rebellion-record",
@@ -2734,7 +2766,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-wang-dun-rebellion",
-      "statement": "《晋书》卷六记王敦于永昌元年举兵，太宁二年再次进兵，明帝率军抵御，王敦死后其党被平定。",
+      "statement": "《晋书》元帝纪与明帝纪记王敦于永昌元年举兵，太宁二年再次进兵，明帝率军抵御，王敦死后其党被平定。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-wang-dun",
@@ -2759,7 +2791,8 @@
           "era": "CE",
           "year": 324
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-wang-dun-rebellion-outcome",
@@ -2767,7 +2800,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-wang-dun-rebellion",
-      "statement": "《晋书》卷6记：王敦死，其党军败散。",
+      "statement": "《晋书·明帝纪》记王敦死，其党军败散。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2793,7 +2826,8 @@
       "value": {
         "valueType": "text",
         "text": "王敦死，其党军败散。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-su-jun-rebellion-record",
@@ -2826,7 +2860,8 @@
           "era": "CE",
           "year": 329
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-su-jun-rebellion-outcome",
@@ -2834,7 +2869,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-su-jun-rebellion",
-      "statement": "《晋书》卷7记：苏峻被斩后，诸军于咸和四年迎出成帝。",
+      "statement": "《晋书·成帝纪》记苏峻被斩后，诸军于咸和四年迎出成帝。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2860,7 +2895,8 @@
       "value": {
         "valueType": "text",
         "text": "苏峻被斩后，诸军于咸和四年迎出成帝。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-chenghan-fall-record",
@@ -2888,7 +2924,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-chenghan-fall-outcome",
@@ -2896,7 +2933,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-chenghan-fall",
-      "statement": "《晋书》卷8记：李势降，益州平。",
+      "statement": "《晋书·穆帝纪》记李势降，益州平。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2918,7 +2955,8 @@
       "value": {
         "valueType": "text",
         "text": "李势降，益州平。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-huan-wen-luoyang-record",
@@ -2947,7 +2985,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-huan-wen-luoyang-outcome",
@@ -2955,7 +2994,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-huan-wen-luoyang",
-      "statement": "《晋书》卷8记：姚襄退走，周成被执，晋军留镇洛阳。",
+      "statement": "《晋书·穆帝纪》记姚襄退走，周成被执，晋军留镇洛阳。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -2977,7 +3016,8 @@
       "value": {
         "valueType": "text",
         "text": "姚襄退走，周成被执，晋军留镇洛阳。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-feishui-record",
@@ -3006,7 +3046,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-feishui-outcome",
@@ -3014,7 +3055,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-feishui",
-      "statement": "《晋书》卷9记：晋军击败苻坚军，获其车驾。",
+      "statement": "《晋书·孝武帝纪》记晋军击败苻坚军，获其车驾。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3036,7 +3077,8 @@
       "value": {
         "valueType": "text",
         "text": "晋军击败苻坚军，获其车驾。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-huan-xuan-usurpation-record",
@@ -3069,7 +3111,8 @@
           "era": "CE",
           "year": 405
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-huan-xuan-usurpation-outcome",
@@ -3077,7 +3120,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-huan-xuan-usurpation",
-      "statement": "《晋书》卷10记：桓玄被杀，桓振败后安帝重返京师。",
+      "statement": "《晋书·安帝纪》记桓玄被杀，桓振败后安帝重返京师。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3103,7 +3146,8 @@
       "value": {
         "valueType": "text",
         "text": "桓玄被杀，桓振败后安帝重返京师。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-liu-yu-northern-campaign-record",
@@ -3136,7 +3180,8 @@
           "era": "CE",
           "year": 417
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-liu-yu-northern-campaign-outcome",
@@ -3144,7 +3189,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-liu-yu-northern-campaign",
-      "statement": "《晋书》卷10记：刘裕军攻克长安，姚泓被俘。",
+      "statement": "《晋书·安帝纪》记刘裕军攻克长安，姚泓被俘。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3170,7 +3215,8 @@
       "value": {
         "valueType": "text",
         "text": "刘裕军攻克长安，姚泓被俘。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-jin-abdication-record",
@@ -3198,7 +3244,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-e-jin-abdication-outcome",
@@ -3206,7 +3253,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-event-jin-abdication",
-      "statement": "《晋书》卷10记：恭帝退位，刘裕封其为零陵王。",
+      "statement": "《晋书·恭帝纪》记恭帝退位，刘裕封其为零陵王。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3228,7 +3275,8 @@
       "value": {
         "valueType": "text",
         "text": "恭帝退位，刘裕封其为零陵王。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-p-liu-lao-zhi-feishui",
@@ -3256,7 +3304,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-place-changan-record",
@@ -3264,7 +3313,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-place-changan",
-      "statement": "《晋书》卷5在316年相关记载中提到长安。",
+      "statement": "《晋书·愍帝纪》在316年相关记载中提到长安。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3281,7 +3330,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-place-jiankang-record",
@@ -3289,7 +3339,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-place-jiankang",
-      "statement": "《晋书》卷6在317年相关记载中提到建康。",
+      "statement": "《晋书·元帝纪》在317年相关记载中提到建康。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3306,7 +3356,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-place-feishui-record",
@@ -3314,7 +3365,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-place-feishui",
-      "statement": "《晋书》卷9在383年相关记载中提到肥水。",
+      "statement": "《晋书·孝武帝纪》在383年相关记载中提到肥水。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3331,7 +3382,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按所引《晋书》的年号编年口径对应公元年，只保留年精度；不换算月日，也不把年末记载强行归入下一公历自然年。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-geo-event-luoyang-fall",
@@ -3549,7 +3601,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-b72a619e38770b08",
-      "statement": "《晋书》卷一百十五总叙记苻健于穆帝永和七年称立，前秦至孝武帝太元十九年灭。",
+      "statement": "《晋书·苻登载记》末的总叙记苻健于穆帝永和七年称立，前秦至孝武帝太元十九年灭。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3570,7 +3622,8 @@
           "era": "CE",
           "year": 394
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-zhong-identity",
@@ -3578,14 +3631,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-zhong",
-      "statement": "《晋书》卷四记惠帝名衷，字正度，为武帝第二子。",
+      "statement": "《晋书·惠帝纪》记惠帝名衷，字正度，为武帝第二子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-zhong-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-zhong-ruled-1",
@@ -3593,7 +3647,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-bbbb9c5a4fee9ebc",
-      "statement": "《晋书》卷四记武帝于太熙元年四月崩，司马衷即皇帝位；永宁元年正月赵王伦篡位，迁司马衷于金墉城。",
+      "statement": "《晋书·惠帝纪》记武帝于太熙元年四月崩，司马衷即皇帝位；永宁元年正月赵王伦篡位，迁司马衷于金墉城。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-zhong",
@@ -3631,7 +3685,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-bbbb9c5a4fee9ebc",
-      "statement": "《晋书》卷四记永宁元年四月王舆等逐赵王伦，司马衷反正；光熙元年十一月崩于显阳殿。",
+      "statement": "《晋书·惠帝纪》记永宁元年四月王舆等逐赵王伦，司马衷反正；光熙元年十一月崩于显阳殿。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-zhong"
@@ -3668,7 +3722,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-zhong",
-      "statement": "《晋书》卷四记司马衷于光熙元年十一月崩于显阳殿。",
+      "statement": "《晋书·惠帝纪》记司马衷于光熙元年十一月崩于显阳殿。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3708,14 +3762,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-chi",
-      "statement": "《晋书》卷五记怀帝名炽，字丰度，为武帝第二十五子。",
+      "statement": "《晋书·怀帝纪》记怀帝名炽，字丰度，为武帝第二十五子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-chi-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-chi-ruled-1",
@@ -3723,7 +3778,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-bbbb9c5a4fee9ebc",
-      "statement": "《晋书》卷五记惠帝于光熙元年十一月崩，司马炽继位；永嘉五年被俘至平阳，七年正月遇弑。",
+      "statement": "《晋书·怀帝纪》记惠帝于光熙元年十一月崩，司马炽继位；永嘉五年被俘至平阳，七年正月遇弑。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-chi",
@@ -3761,7 +3816,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-chi",
-      "statement": "《晋书》卷五记司马炽于永嘉七年正月在平阳遇弑。",
+      "statement": "《晋书·怀帝纪》记司马炽于永嘉七年正月在平阳遇弑。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3801,14 +3856,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-ye",
-      "statement": "《晋书》卷五记愍帝名邺，字彦旗，为武帝之孙、吴孝王晏之子。",
+      "statement": "《晋书·愍帝纪》记愍帝名邺，字彦旗，为武帝之孙、吴孝王晏之子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-ye-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-ye-ruled-1",
@@ -3816,7 +3872,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-bbbb9c5a4fee9ebc",
-      "statement": "《晋书》卷五记司马邺于建兴元年四月得怀帝死讯后即位；建兴四年十一月长安围急，司马邺出降。",
+      "statement": "《晋书·愍帝纪》记司马邺于建兴元年四月得怀帝死讯后即位；建兴四年十一月长安围急，司马邺出降。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-ye",
@@ -3854,7 +3910,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-ye",
-      "statement": "《晋书》卷五记司马邺于建兴五年十二月在平阳遇弑。",
+      "statement": "《晋书·愍帝纪》记司马邺于建兴五年十二月在平阳遇弑。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -3894,14 +3950,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-rui",
-      "statement": "《晋书》卷六记元帝名睿，字景文，为宣帝曾孙、琅邪恭王觐之子。",
+      "statement": "《晋书·元帝纪》记元帝名睿，字景文，为宣帝曾孙、琅邪恭王觐之子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-rui-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-rui-ruled-1",
@@ -3909,7 +3966,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷六记司马睿于建武元年三月即晋王位，备百官、立宗庙社稷于建康；大兴元年三月即皇帝位。",
+      "statement": "《晋书·元帝纪》记司马睿于建武元年三月即晋王位，备百官、立宗庙社稷于建康；大兴元年三月即皇帝位。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-rui"
@@ -3946,7 +4003,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷六记大兴元年三月愍帝死讯到达，司马睿即皇帝位；永昌元年闰月崩。",
+      "statement": "《晋书·元帝纪》记大兴元年三月愍帝死讯到达，司马睿即皇帝位；永昌元年闰月崩。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-rui",
@@ -3984,7 +4041,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-rui",
-      "statement": "《晋书》卷六记司马睿于永昌元年闰月崩于内殿。",
+      "statement": "《晋书·元帝纪》记司马睿于永昌元年闰月崩于内殿。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4024,7 +4081,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-rui",
-      "statement": "《晋书》卷六记司马睿于咸宁二年生于洛阳。",
+      "statement": "《晋书·元帝纪》记司马睿于咸宁二年生于洛阳。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4055,7 +4112,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按《晋书》本纪年号、年次对应通行公元编年，只保留年精度，不换算公历月日；同一年内即位、被废、复位共有年边界，不表示其间持续在位。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-shao-identity",
@@ -4063,14 +4121,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-shao",
-      "statement": "《晋书》卷六记明帝名绍，字道畿，为元帝长子。",
+      "statement": "《晋书·明帝纪》记明帝名绍，字道畿，为元帝长子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-shao-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-shao-ruled-1",
@@ -4078,7 +4137,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷六记元帝于永昌元年闰月崩，太子司马绍继位；司马绍于太宁三年闰月崩。",
+      "statement": "《晋书·明帝纪》记元帝于永昌元年闰月崩，太子司马绍继位；司马绍于太宁三年闰月崩。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-shao",
@@ -4116,7 +4175,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-shao",
-      "statement": "《晋书》卷六记司马绍于太宁三年闰月崩于东堂。",
+      "statement": "《晋书·明帝纪》记司马绍于太宁三年闰月崩于东堂。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4156,14 +4215,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yan-cheng",
-      "statement": "《晋书》卷七记成帝名衍，字世根，为明帝长子。",
+      "statement": "《晋书·成帝纪》记成帝名衍，字世根，为明帝长子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-yan-cheng-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-yan-cheng-ruled-1",
@@ -4171,7 +4231,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷七记明帝于太宁三年闰月崩，司马衍继位；咸康八年六月崩于西堂。",
+      "statement": "《晋书·成帝纪》记明帝于太宁三年闰月崩，司马衍继位；咸康八年六月崩于西堂。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-yan-cheng",
@@ -4209,7 +4269,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yan-cheng",
-      "statement": "《晋书》卷七记司马衍于咸康八年六月崩于西堂。",
+      "statement": "《晋书·成帝纪》记司马衍于咸康八年六月崩于西堂。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4249,14 +4309,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yue",
-      "statement": "《晋书》卷七记康帝名岳，字世同，为成帝同母弟。",
+      "statement": "《晋书·康帝纪》记康帝名岳，字世同，为成帝同母弟。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-yue-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-yue-ruled-1",
@@ -4264,7 +4325,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷七记成帝于咸康八年六月命琅邪王岳为继嗣，死后司马岳即位；建元二年九月崩。",
+      "statement": "《晋书·康帝纪》记成帝于咸康八年六月命琅邪王岳为继嗣，死后司马岳即位；建元二年九月崩。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-yue",
@@ -4302,7 +4363,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yue",
-      "statement": "《晋书》卷七记司马岳于建元二年九月崩于式乾殿。",
+      "statement": "《晋书·康帝纪》记司马岳于建元二年九月崩于式乾殿。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4342,14 +4403,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-dan",
-      "statement": "《晋书》卷八记穆帝名聃，字彭子，为康帝之子。",
+      "statement": "《晋书·穆帝纪》记穆帝名聃，字彭子，为康帝之子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-dan-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-dan-ruled-1",
@@ -4357,7 +4419,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷八记康帝于建元二年九月崩，太子司马聃即位；升平五年五月崩于显阳殿。",
+      "statement": "《晋书·穆帝纪》记康帝于建元二年九月崩，太子司马聃即位；升平五年五月崩于显阳殿。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-dan",
@@ -4395,7 +4457,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-dan",
-      "statement": "《晋书》卷八记司马聃于升平五年五月崩于显阳殿。",
+      "statement": "《晋书·穆帝纪》记司马聃于升平五年五月崩于显阳殿。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4435,14 +4497,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-pi",
-      "statement": "《晋书》卷八记哀帝名丕，字千龄，为成帝长子。",
+      "statement": "《晋书·哀帝纪》记哀帝名丕，字千龄，为成帝长子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-pi-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-pi-ruled-1",
@@ -4450,7 +4513,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷八记穆帝于升平五年五月崩后，皇太后令琅邪王丕奉大统，司马丕继位；兴宁三年二月崩。",
+      "statement": "《晋书·哀帝纪》记穆帝于升平五年五月崩后，皇太后令琅邪王丕奉大统，司马丕继位；兴宁三年二月崩。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-pi",
@@ -4488,7 +4551,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-pi",
-      "statement": "《晋书》卷八记司马丕于兴宁三年二月崩于西堂。",
+      "statement": "《晋书·哀帝纪》记司马丕于兴宁三年二月崩于西堂。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4528,14 +4591,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yi-fei",
-      "statement": "《晋书》卷八记废帝名奕，字延龄，为哀帝同母弟。",
+      "statement": "《晋书·海西公纪》记废帝名奕，字延龄，为哀帝同母弟。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-yi-fei-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-yi-fei-ruled-1",
@@ -4543,7 +4607,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷八记哀帝于兴宁三年二月崩后，司马奕继位；太和六年十一月桓温使其被废为东海王。",
+      "statement": "《晋书·海西公纪》记哀帝于兴宁三年二月崩后，司马奕继位；太和六年十一月桓温使其被废为东海王。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-yi-fei",
@@ -4581,7 +4645,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yi-fei",
-      "statement": "《晋书》卷八记司马奕被废后居吴县，于太元十一年十月薨于吴。",
+      "statement": "《晋书·海西公纪》记司马奕被废后居吴县，于太元十一年十月薨于吴。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4621,14 +4685,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yu",
-      "statement": "《晋书》卷九记简文帝名昱，字道万，为元帝少子。",
+      "statement": "《晋书·简文帝纪》记简文帝名昱，字道万，为元帝少子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-yu-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-yu-ruled-1",
@@ -4636,7 +4701,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷九记司马奕被废后，皇太后诏会稽王昱统皇极，司马昱于咸安元年十一月即位；次年七月崩。",
+      "statement": "《晋书·简文帝纪》记司马奕被废后，皇太后诏会稽王昱统皇极，司马昱于咸安元年十一月即位；次年七月崩。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-yu",
@@ -4674,7 +4739,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yu",
-      "statement": "《晋书》卷九记司马昱于咸安二年七月崩于东堂。",
+      "statement": "《晋书·简文帝纪》记司马昱于咸安二年七月崩于东堂。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4714,14 +4779,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yao",
-      "statement": "《晋书》卷九记孝武帝名曜，字昌明，为简文帝第三子。",
+      "statement": "《晋书·孝武帝纪》记孝武帝名曜，字昌明，为简文帝第三子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-yao-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-yao-ruled-1",
@@ -4729,7 +4795,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷九记简文帝于咸安二年七月崩，太子司马曜即位；太元二十一年九月崩。",
+      "statement": "《晋书·孝武帝纪》记简文帝于咸安二年七月崩，太子司马曜即位；太元二十一年九月崩。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-yao",
@@ -4767,7 +4833,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-yao",
-      "statement": "《晋书》卷九记司马曜于太元二十一年九月崩于清暑殿。",
+      "statement": "《晋书·孝武帝纪》记司马曜于太元二十一年九月崩于清暑殿。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4807,14 +4873,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-dezong",
-      "statement": "《晋书》卷十记安帝名德宗，字德宗，为孝武帝长子。",
+      "statement": "《晋书·安帝纪》记安帝名德宗，字德宗，为孝武帝长子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-dezong-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-dezong-ruled-1",
@@ -4822,7 +4889,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷十记孝武帝于太元二十一年九月崩，司马德宗继位；元兴二年十二月桓玄篡位，将其降为平固王。",
+      "statement": "《晋书·安帝纪》记孝武帝于太元二十一年九月崩，司马德宗继位；元兴二年十二月桓玄篡位，将其降为平固王。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-dezong",
@@ -4860,7 +4927,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷十记元兴三年五月桓玄被杀后，司马德宗在江陵反正；闰月桓振陷江陵，司马德宗再次被拘。",
+      "statement": "《晋书·安帝纪》记元兴三年五月桓玄被杀后，司马德宗在江陵反正；闰月桓振陷江陵，司马德宗再次被拘。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-dezong"
@@ -4893,7 +4960,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷十记义熙元年正月晋军击走桓谦，司马德宗反正，改元义熙；十四年十二月崩。",
+      "statement": "《晋书·安帝纪》记义熙元年正月晋军击走桓谦，司马德宗反正，改元义熙；十四年十二月崩。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-dezong"
@@ -4930,7 +4997,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-dezong",
-      "statement": "《晋书》卷十记司马德宗于义熙十四年十二月崩于东堂，并记刘裕密使王韶之缢帝。",
+      "statement": "《晋书·安帝纪》记司马德宗于义熙十四年十二月崩于东堂，并记刘裕密使王韶之缢帝。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -4970,14 +5037,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-dewen",
-      "statement": "《晋书》卷十记恭帝名德文，字德文，为安帝同母弟。",
+      "statement": "《晋书·恭帝纪》记恭帝名德文，字德文，为安帝同母弟。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-sima-dewen-identity"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-sima-dewen-ruled-1",
@@ -4985,7 +5053,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-6c0397c06100bb22",
-      "statement": "《晋书》卷十记安帝于义熙十四年十二月崩，司马德文当日即位；元熙二年六月向刘裕逊位。",
+      "statement": "《晋书·恭帝纪》记安帝于义熙十四年十二月崩，司马德文当日即位；元熙二年六月向刘裕逊位。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-sima-dewen",
@@ -5023,7 +5091,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-sima-dewen",
-      "statement": "《晋书》卷十记司马德文逊位后封零陵王，宋永初二年九月刘裕遣人入内房将其杀害。",
+      "statement": "《晋书·恭帝纪》记司马德文逊位后封零陵王，宋永初二年九月刘裕遣人入内房将其杀害。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
@@ -5063,14 +5131,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-li-xiong",
-      "statement": "《晋书》卷121记李雄字仲俊，为李特第三子。",
+      "statement": "《晋书·李雄载记》记李雄字仲俊，为李特第三子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-li-xiong-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-li-xiong-ruled",
@@ -5078,7 +5147,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-352d94fad6a5707c",
-      "statement": "《晋书》卷121记李雄永兴元年称成都王；卷7记其咸和九年六月卒。",
+      "statement": "《晋书·李雄载记》记李雄永兴元年称成都王；《成帝纪》记其咸和九年六月卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-li-xiong"
@@ -5116,14 +5185,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-liu-yuan",
-      "statement": "《晋书》卷101以刘元海称之，记其为新兴匈奴人，正文称因避高祖庙讳而改称其字。",
+      "statement": "《晋书·刘元海载记》以刘元海称之，记其为新兴匈奴人，正文称因避高祖庙讳而改称其字。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-liu-yuan-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-liu-yuan-ruled",
@@ -5131,7 +5201,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-9fd4b66b60d49e7f",
-      "statement": "《晋书》卷101记刘渊永兴元年称汉王；卷101记其永嘉四年卒。",
+      "statement": "《晋书·刘元海载记》记刘渊永兴元年称汉王；《刘元海载记》记其永嘉四年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-liu-yuan"
@@ -5160,7 +5230,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-liu-yuan"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-liu-cong-identity",
@@ -5168,14 +5239,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-liu-cong",
-      "statement": "《晋书》卷102记刘聪字玄明，一名载，为刘元海第四子。",
+      "statement": "《晋书·刘聪载记》记刘聪字玄明，一名载，为刘元海第四子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-liu-cong-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-liu-cong-ruled",
@@ -5183,7 +5255,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-9fd4b66b60d49e7f",
-      "statement": "《晋书》卷102记刘聪永嘉四年即皇帝位；卷102记其太兴元年卒。",
+      "statement": "《晋书·刘聪载记》记刘聪永嘉四年即皇帝位；《刘聪载记》记其太兴元年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-liu-cong"
@@ -5212,7 +5284,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-liu-cong"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-liu-yao-identity",
@@ -5220,14 +5293,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-liu-yao",
-      "statement": "《晋书》卷103记刘曜字永明，为刘元海族子，少时由刘元海抚养。",
+      "statement": "《晋书·刘曜载记》记刘曜字永明，为刘元海族子，少时由刘元海抚养。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-liu-yao-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-liu-yao-ruled",
@@ -5235,7 +5309,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-9fd4b66b60d49e7f",
-      "statement": "《晋书》卷103记刘曜太兴元年即皇帝位；卷103记其咸和三年与石勒战败被俘。",
+      "statement": "《晋书·刘曜载记》记刘曜太兴元年即皇帝位；《刘曜载记》记其咸和三年与石勒战败被俘。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-liu-yao"
@@ -5264,7 +5338,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-liu-yao"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-shi-le-identity",
@@ -5272,14 +5347,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-shi-le",
-      "statement": "《晋书》卷104记石勒字世龙，为上党武乡羯人。",
+      "statement": "《晋书·石勒载记上》记石勒字世龙，为上党武乡羯人。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-shi-le-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-shi-le-ruled",
@@ -5287,7 +5363,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-f560146d8ff7bc1b",
-      "statement": "《晋书》卷105记石勒太兴二年称赵王；卷7记其成帝纪咸和八年卒。",
+      "statement": "《晋书·石勒载记下》记石勒太兴二年称赵王；《成帝纪》记其咸和八年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-shi-le"
@@ -5325,14 +5401,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-shi-hu",
-      "statement": "《晋书》卷106记石季龙为石勒从子，正文因避唐太祖讳而称其字。",
+      "statement": "《晋书·石季龙载记上》记石季龙为石勒从子，正文因避唐太祖讳而称其字。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-shi-hu-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-shi-hu-ruled",
@@ -5340,7 +5417,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-f560146d8ff7bc1b",
-      "statement": "《晋书》卷7记石虎咸和九年废石弘自立；卷8记其穆帝纪永和五年卒。",
+      "statement": "《晋书·成帝纪》记石虎咸和九年废石弘自立；《穆帝纪》记其永和五年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-shi-hu"
@@ -5378,14 +5455,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-zhang-gui",
-      "statement": "《晋书》卷86记张轨字士彦，为安定乌氏人。",
+      "statement": "《晋书·张轨传》记张轨字士彦，为安定乌氏人。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-zhang-gui-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-zhang-gui-ruled",
@@ -5393,7 +5471,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-70d20a94b4a5406d",
-      "statement": "《晋书》卷86记张轨永宁初出为凉州刺史；卷5记其愍帝纪建兴二年五月薨。",
+      "statement": "《晋书·张轨传》记张轨永宁初出为凉州刺史；《愍帝纪》记其建兴二年五月薨。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-zhang-gui"
@@ -5431,14 +5509,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-murong-huang",
-      "statement": "《晋书》卷109记慕容皝字元真，为慕容廆第三子。",
+      "statement": "《晋书·慕容皝载记》记慕容皝字元真，为慕容廆第三子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-murong-huang-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-murong-huang-ruled",
@@ -5446,7 +5525,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-3576662f889ec256",
-      "statement": "《晋书》卷7记慕容皝咸和八年嗣慕容廆；卷109记其永和四年卒。",
+      "statement": "《晋书·成帝纪》记慕容皝咸和八年嗣慕容廆；《慕容皝载记》记其永和四年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-murong-huang"
@@ -5484,14 +5563,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-fu-jian-founder",
-      "statement": "《晋书》卷112记苻健字建业，为苻洪第三子。",
+      "statement": "《晋书·苻健载记》记苻健字建业，为苻洪第三子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-fu-jian-founder-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-fu-jian-founder-ruled",
@@ -5499,7 +5579,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-b72a619e38770b08",
-      "statement": "《晋书》卷112记苻健永和七年称天王；卷8记其穆帝纪永和十一年卒。",
+      "statement": "《晋书·苻健载记》记苻健永和七年称天王；《穆帝纪》记其永和十一年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-fu-jian-founder"
@@ -5528,7 +5608,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-fu-jian-founder"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-fu-jian-identity",
@@ -5536,14 +5617,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-fu-jian",
-      "statement": "《晋书》卷113记苻坚字永固，一名文玉，为苻雄之子。",
+      "statement": "《晋书·苻坚载记上》记苻坚字永固，一名文玉，为苻雄之子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-fu-jian-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-fu-jian-ruled",
@@ -5551,7 +5633,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-b72a619e38770b08",
-      "statement": "《晋书》卷113记苻坚升平元年称大秦天王；卷114记其太元十年在新平被姚苌杀害。",
+      "statement": "《晋书·苻坚载记上》记苻坚升平元年称大秦天王；《苻坚载记下》记其太元十年在新平被姚苌杀害。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-fu-jian"
@@ -5580,7 +5662,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-fu-jian"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-murong-chui-identity",
@@ -5588,14 +5671,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-murong-chui",
-      "statement": "《晋书》卷123记慕容垂字道明，为慕容皝第五子。",
+      "statement": "《晋书·慕容垂载记》记慕容垂字道明，为慕容皝第五子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-murong-chui-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-murong-chui-ruled",
@@ -5603,7 +5687,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-polity-later-yan",
-      "statement": "《晋书》卷123记慕容垂太元八年称燕王；卷123记其太元二十一年卒。",
+      "statement": "《晋书·慕容垂载记》记慕容垂太元八年称燕王；《慕容垂载记》记其太元二十一年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-murong-chui"
@@ -5641,14 +5725,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-yao-chang",
-      "statement": "《晋书》卷116记姚苌字景茂，为姚弋仲第二十四子。",
+      "statement": "《晋书·姚苌载记》记姚苌字景茂，为姚弋仲第二十四子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-yao-chang-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-yao-chang-ruled",
@@ -5656,7 +5741,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-023bd7c21768b6b7",
-      "statement": "《晋书》卷116记姚苌太元九年称万年秦王；卷116记其太元十八年卒。",
+      "statement": "《晋书·姚苌载记》记姚苌太元九年称万年秦王；《姚苌载记》记其太元十八年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-yao-chang"
@@ -5685,7 +5770,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-yao-chang"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-yao-xing-identity",
@@ -5693,14 +5779,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-yao-xing",
-      "statement": "《晋书》卷117记姚兴字子略，为姚苌长子。",
+      "statement": "《晋书·姚兴载记上》记姚兴字子略，为姚苌长子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-yao-xing-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-yao-xing-ruled",
@@ -5708,7 +5795,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-023bd7c21768b6b7",
-      "statement": "《晋书》卷117记姚兴太元十九年即位；卷118记其载记义熙十二年卒。",
+      "statement": "《晋书·姚兴载记上》记姚兴太元十九年即位；《姚兴载记下》记其义熙十二年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-yao-xing"
@@ -5746,14 +5833,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-qifu-guoren",
-      "statement": "《晋书》卷125记乞伏国仁为陇西鲜卑人。",
+      "statement": "《晋书·乞伏国仁载记》记乞伏国仁为陇西鲜卑人。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-qifu-guoren-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-qifu-guoren-ruled",
@@ -5761,7 +5849,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-a7d9de7c49e495e7",
-      "statement": "《晋书》卷125记乞伏国仁太元十年称大单于等号；卷125记其太元十三年卒。",
+      "statement": "《晋书·乞伏国仁载记》记乞伏国仁太元十年称大单于等号；《乞伏国仁载记》记其太元十三年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-qifu-guoren"
@@ -5790,7 +5878,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-qifu-guoren"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-qifu-qian-gui-identity",
@@ -5798,14 +5887,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-qifu-qian-gui",
-      "statement": "《晋书》卷125记乞伏乾归为乞伏国仁之弟。",
+      "statement": "《晋书·乞伏乾归载记》记乞伏乾归为乞伏国仁之弟。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-qifu-qian-gui-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-qifu-qian-gui-ruled",
@@ -5813,7 +5903,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-a7d9de7c49e495e7",
-      "statement": "《晋书》卷125记乞伏乾归太元十三年国仁卒后被推为河南王；卷10记其隆安四年归降姚兴。",
+      "statement": "《晋书·乞伏乾归载记》记乞伏乾归太元十三年国仁卒后被推为河南王；《安帝纪》记其隆安四年归降姚兴。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-qifu-qian-gui"
@@ -5851,14 +5941,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-lu-guang",
-      "statement": "《晋书》卷122记吕光字世明，为略阳氐人。",
+      "statement": "《晋书·吕光载记》记吕光字世明，为略阳氐人。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-lu-guang-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-lu-guang-ruled",
@@ -5866,7 +5957,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-9fcea207ae504925",
-      "statement": "《晋书》卷122记吕光太元十四年称三河王；卷122记其隆安三年卒。",
+      "statement": "《晋书·吕光载记》记吕光太元十四年称三河王；《吕光载记》记其隆安三年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-lu-guang"
@@ -5904,14 +5995,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-tufa-wugu",
-      "statement": "《晋书》卷126记秃发乌孤为河西鲜卑人。",
+      "statement": "《晋书·秃发乌孤载记》记秃发乌孤为河西鲜卑人。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-tufa-wugu-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-tufa-wugu-ruled",
@@ -5919,7 +6011,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-57a8da714c8ab38f",
-      "statement": "《晋书》卷126记秃发乌孤隆安元年称西平王；卷10记其安帝纪隆安三年卒。",
+      "statement": "《晋书·秃发乌孤载记》记秃发乌孤隆安元年称西平王；《安帝纪》记其隆安三年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-tufa-wugu"
@@ -5948,7 +6040,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-tufa-wugu"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-murong-de-identity",
@@ -5956,14 +6049,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-murong-de",
-      "statement": "《晋书》卷127记慕容德字玄明，为慕容皝幼子。",
+      "statement": "《晋书·慕容德载记》记慕容德字玄明，为慕容皝幼子。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-murong-de-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-murong-de-ruled",
@@ -5971,7 +6065,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-88e9f0d0a547eefa",
-      "statement": "《晋书》卷127记慕容德隆安二年迁滑台称元年；卷127记其义熙元年卒。",
+      "statement": "《晋书·慕容德载记》记慕容德隆安二年迁滑台称元年；《慕容德载记》记其义熙元年卒。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-murong-de"
@@ -6000,7 +6094,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-murong-de"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-li-gao-identity",
@@ -6008,14 +6103,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-li-gao",
-      "statement": "《晋书》卷87记李暠字玄盛，小字长生，为陇西成纪人。",
+      "statement": "《晋书·凉武昭王传》记李暠字玄盛，小字长生，为陇西成纪人。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-li-gao-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-li-gao-ruled",
@@ -6023,7 +6119,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-12cd1b427935970d",
-      "statement": "《晋书》卷87记李暠隆安四年被推为凉公；卷10记其义熙十三年薨。",
+      "statement": "《晋书·凉武昭王传》记李暠隆安四年被推为凉公；《安帝纪》记其义熙十三年薨。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-li-gao"
@@ -6052,7 +6148,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-li-gao"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-duan-ye-identity",
@@ -6060,14 +6157,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-duan-ye",
-      "statement": "《晋书》卷129记段业原为吕光建康太守。",
+      "statement": "《晋书·段业载记》记段业原为吕光建康太守。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-duan-ye-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-duan-ye-ruled",
@@ -6075,7 +6173,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-544e46e4b8fce46f",
-      "statement": "《晋书》卷129记段业吕光龙飞二年被推建康公；卷129记其隆安五年为沮渠蒙逊所杀。",
+      "statement": "《晋书·沮渠蒙逊载记》记段业吕光龙飞二年被推建康公；《沮渠蒙逊载记》记其隆安五年为沮渠蒙逊所杀。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-duan-ye"
@@ -6104,7 +6202,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-duan-ye"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-juqu-mengxun-identity",
@@ -6112,14 +6211,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-juqu-mengxun",
-      "statement": "《晋书》卷129记沮渠蒙逊为临松卢水胡人，先世因匈奴左沮渠之官而以沮渠为氏。",
+      "statement": "《晋书·沮渠蒙逊载记》记沮渠蒙逊为临松卢水胡人，先世因匈奴左沮渠之官而以沮渠为氏。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-juqu-mengxun-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-juqu-mengxun-ruled",
@@ -6127,7 +6227,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-544e46e4b8fce46f",
-      "statement": "《晋书》卷129记沮渠蒙逊隆安五年被推张掖公；《晋书》卷129记其卒于宋元嘉十年。",
+      "statement": "《晋书·沮渠蒙逊载记》记沮渠蒙逊隆安五年被推张掖公；同篇记其卒于宋元嘉十年。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-juqu-mengxun"
@@ -6156,7 +6256,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-juqu-mengxun"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-feng-ba-identity",
@@ -6164,14 +6265,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-feng-ba",
-      "statement": "《晋书》卷125记冯跋字文起，小字乞直伐，为长乐信都人。",
+      "statement": "《晋书·冯跋载记》记冯跋字文起，小字乞直伐，为长乐信都人。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-feng-ba-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-feng-ba-ruled",
@@ -6179,7 +6281,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-c1dd88d309f4147d",
-      "statement": "《晋书》卷10记冯跋义熙五年即王位；《晋书》卷125记其卒于宋元嘉七年。",
+      "statement": "《晋书·安帝纪》记冯跋义熙五年即王位；《冯跋载记》记其卒于宋元嘉七年。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-feng-ba"
@@ -6217,14 +6319,15 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-helian-bobo",
-      "statement": "《晋书》卷130记赫连勃勃字屈孑，书中称其为刘元海族人。",
+      "statement": "《晋书·赫连勃勃载记》记赫连勃勃字屈孑，称其为刘元海族人。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
         "js-evidence-r-helian-bobo-identity-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-helian-bobo-ruled",
@@ -6232,7 +6335,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-9dca9a53aef09dda",
-      "statement": "《晋书》卷130记赫连勃勃义熙三年称天王、大单于，国号大夏；《晋书》卷130记其卒于宋元嘉二年。",
+      "statement": "《晋书·赫连勃勃载记》记赫连勃勃义熙三年称天王、大单于，国号大夏；同篇记其卒于宋元嘉二年。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-helian-bobo"
@@ -6261,7 +6364,8 @@
       "value": {
         "valueType": "object",
         "objectId": "js-person-helian-bobo"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-li-xiong-death",
@@ -6269,7 +6373,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-li-xiong",
-      "statement": "《晋书》卷7将李雄之死记于咸和九年。",
+      "statement": "《晋书·成帝纪》将李雄之死记于咸和九年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-352d94fad6a5707c"
@@ -6311,7 +6415,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-liu-yuan",
-      "statement": "《晋书》卷101记刘元海死于永嘉四年。",
+      "statement": "《晋书·刘元海载记》记刘元海死于永嘉四年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-9fd4b66b60d49e7f"
@@ -6344,7 +6448,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-liu-cong-death",
@@ -6352,7 +6457,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-liu-cong",
-      "statement": "《晋书》卷102记刘聪死于太兴元年。",
+      "statement": "《晋书·刘聪载记》记刘聪死于太兴元年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-9fd4b66b60d49e7f"
@@ -6385,7 +6490,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-shi-le-death",
@@ -6393,7 +6499,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-shi-le",
-      "statement": "《晋书》卷7将石勒之死记于咸和八年。",
+      "statement": "《晋书·成帝纪》将石勒之死记于咸和八年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-f560146d8ff7bc1b"
@@ -6435,7 +6541,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-shi-hu",
-      "statement": "《晋书》卷8记石季龙死于永和五年，其子石世继位。",
+      "statement": "《晋书·穆帝纪》记石季龙死于永和五年，其子石世继位。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-f560146d8ff7bc1b"
@@ -6468,7 +6574,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-murong-huang-death",
@@ -6476,7 +6583,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-murong-huang",
-      "statement": "《晋书》卷109记慕容皝死于永和四年。",
+      "statement": "《晋书·慕容皝载记》记慕容皝死于永和四年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-3576662f889ec256"
@@ -6509,7 +6616,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-fu-jian-founder-death",
@@ -6517,7 +6625,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-fu-jian-founder",
-      "statement": "《晋书》卷8记苻健死于永和十一年。",
+      "statement": "《晋书·穆帝纪》记苻健死于永和十一年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-b72a619e38770b08"
@@ -6550,7 +6658,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-fu-jian-death",
@@ -6558,7 +6667,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-fu-jian",
-      "statement": "《晋书》卷114记姚苌缢杀苻坚于新平佛寺，系于太元十年。",
+      "statement": "《晋书·苻坚载记下》记姚苌缢杀苻坚于新平佛寺，系于太元十年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-b72a619e38770b08"
@@ -6591,7 +6700,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-murong-chui-death",
@@ -6599,7 +6709,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-murong-chui",
-      "statement": "《晋书》卷123记慕容垂死于太元二十一年。",
+      "statement": "《晋书·慕容垂载记》记慕容垂死于太元二十一年。",
       "kind": "source_record",
       "relatedIds": [
         "js-polity-later-yan"
@@ -6632,7 +6742,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-yao-chang-death",
@@ -6640,7 +6751,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-yao-chang",
-      "statement": "《晋书》卷116记姚苌死于太元十八年。",
+      "statement": "《晋书·姚苌载记》记姚苌死于太元十八年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-023bd7c21768b6b7"
@@ -6673,7 +6784,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-yao-xing-death",
@@ -6681,7 +6793,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-yao-xing",
-      "statement": "《晋书》卷118将姚兴之死记于义熙十二年。",
+      "statement": "《晋书·姚兴载记下》将姚兴之死记于义熙十二年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-023bd7c21768b6b7"
@@ -6723,7 +6835,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-qifu-guoren",
-      "statement": "《晋书》卷125记乞伏国仁死于太元十三年。",
+      "statement": "《晋书·乞伏国仁载记》记乞伏国仁死于太元十三年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-a7d9de7c49e495e7"
@@ -6756,7 +6868,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-qifu-qian-gui-death",
@@ -6764,7 +6877,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-qifu-qian-gui",
-      "statement": "《晋书》卷10将乞伏公府弑乞伏乾归记于义熙八年。",
+      "statement": "《晋书·安帝纪》将乞伏公府弑乞伏乾归记于义熙八年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-a7d9de7c49e495e7"
@@ -6806,7 +6919,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-lu-guang",
-      "statement": "《晋书》卷122记吕光死于隆安三年。",
+      "statement": "《晋书·吕光载记》记吕光死于隆安三年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-9fcea207ae504925"
@@ -6839,7 +6952,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-tufa-wugu-death",
@@ -6847,7 +6961,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-tufa-wugu",
-      "statement": "《晋书》卷10记秃发乌孤死于隆安三年，其弟利鹿孤继位。",
+      "statement": "《晋书·安帝纪》记秃发乌孤死于隆安三年，其弟利鹿孤继位。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-57a8da714c8ab38f"
@@ -6880,7 +6994,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-murong-de-death",
@@ -6888,7 +7003,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-murong-de",
-      "statement": "《晋书》卷127记慕容德死于义熙元年。",
+      "statement": "《晋书·慕容德载记》记慕容德死于义熙元年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-88e9f0d0a547eefa"
@@ -6921,7 +7036,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-li-gao-death",
@@ -6929,7 +7045,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-li-gao",
-      "statement": "《晋书》卷10记凉武昭王李玄盛薨于义熙十三年。",
+      "statement": "《晋书·安帝纪》记凉武昭王李玄盛薨于义熙十三年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-12cd1b427935970d"
@@ -6962,7 +7078,8 @@
           "certainty": "certain",
           "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
         }
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-li-xiong-death-alternative",
@@ -6970,7 +7087,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-li-xiong",
-      "statement": "《晋书》卷121将李雄之死记于咸和八年。",
+      "statement": "《晋书·李雄载记》将李雄之死记于咸和八年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-352d94fad6a5707c"
@@ -7012,7 +7129,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-shi-le",
-      "statement": "《晋书》卷105将石勒之死记于咸和七年。",
+      "statement": "《晋书·石勒载记下》将石勒之死记于咸和七年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-f560146d8ff7bc1b"
@@ -7054,7 +7171,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-yao-xing",
-      "statement": "《晋书》卷10将姚兴之死记于义熙十一年。",
+      "statement": "《晋书·安帝纪》将姚兴之死记于义熙十一年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-023bd7c21768b6b7"
@@ -7096,7 +7213,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-qifu-qian-gui",
-      "statement": "《晋书》卷125在乾归遇弑后，将炽磐袭位记于义熙六年。",
+      "statement": "《晋书·乞伏乾归载记》在乾归遇弑后，将炽磐袭位记于义熙六年。",
       "kind": "source_record",
       "relatedIds": [
         "cliopatria-a7d9de7c49e495e7"
@@ -7138,7 +7255,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-f560146d8ff7bc1b",
-      "statement": "《晋书》卷106将石季龙废石弘、称居摄赵天王记于咸康元年。",
+      "statement": "《晋书·石季龙载记上》将石季龙废石弘、称居摄赵天王记于咸康元年。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-shi-hu"
@@ -7171,7 +7288,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-c1dd88d309f4147d",
-      "statement": "《晋书》卷125的固定转录将冯跋于昌黎称天王写为太元二十年。",
+      "statement": "《晋书·冯跋载记》的固定转录将冯跋于昌黎称天王写为太元二十年。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-feng-ba"
@@ -7204,7 +7321,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "cliopatria-a7d9de7c49e495e7",
-      "statement": "《晋书》卷10记乞伏乾归于义熙五年在苑川称西秦王，义熙八年为乞伏公府所弑。",
+      "statement": "《晋书·安帝纪》记乞伏乾归于义熙五年在苑川称西秦王，义熙八年为乞伏公府所弑。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-qifu-qian-gui"
@@ -7242,7 +7359,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-qifu-qian-gui",
-      "statement": "《晋书》卷125记乞伏国仁死后，其子公府年幼，群臣推立国仁之弟乞伏乾归。",
+      "statement": "《晋书·乞伏国仁载记》记乞伏国仁死后，其子公府年幼，群臣推立国仁之弟乞伏乾归。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-qifu-guoren"
@@ -7261,7 +7378,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-succession-yao-chang-to-xing",
@@ -7269,7 +7387,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-yao-xing",
-      "statement": "《晋书》卷117记姚苌死后姚兴秘不发丧，太元十九年发丧行服并即帝位。",
+      "statement": "《晋书·姚兴载记上》记姚苌死后姚兴秘不发丧，太元十九年发丧行服并即帝位。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-yao-chang"
@@ -7288,7 +7406,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-succession-duan-ye-to-mengxun",
@@ -7296,7 +7415,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-juqu-mengxun",
-      "statement": "《晋书》卷129记沮渠蒙逊攻杀段业后，在隆安五年被推为张掖公。",
+      "statement": "《晋书·沮渠蒙逊载记》记沮渠蒙逊攻杀段业后，在隆安五年被推为张掖公。",
       "kind": "source_record",
       "relatedIds": [
         "js-person-duan-ye"
@@ -7315,7 +7434,8 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "采用原文晋朝年号与公元年的编年对应；只保留年精度，不按年龄推算生年，不换算月日。"
-      }
+      },
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-juqu-mengxun-death",
@@ -7323,7 +7443,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-juqu-mengxun",
-      "statement": "《晋书》卷129记沮渠蒙逊死于宋元嘉十年。",
+      "statement": "《晋书·沮渠蒙逊载记》记沮渠蒙逊死于宋元嘉十年。",
       "kind": "source_record",
       "property": "death",
       "value": {
@@ -7356,7 +7476,8 @@
         "js-evidence-r-juqu-mengxun-death-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-feng-ba-death",
@@ -7364,7 +7485,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-feng-ba",
-      "statement": "《晋书》卷125记冯跋死于宋元嘉七年。",
+      "statement": "《晋书·冯跋载记》记冯跋死于宋元嘉七年。",
       "kind": "source_record",
       "property": "death",
       "value": {
@@ -7397,7 +7518,8 @@
         "js-evidence-r-feng-ba-death-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     },
     {
       "id": "js-claim-r-helian-bobo-death",
@@ -7405,7 +7527,7 @@
       "updatedAt": "2026-11-07T00:10:00+08:00",
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "subjectId": "js-person-helian-bobo",
-      "statement": "《晋书》卷130记赫连勃勃死于宋元嘉二年。",
+      "statement": "《晋书·赫连勃勃载记》记赫连勃勃死于宋元嘉二年。",
       "kind": "source_record",
       "property": "death",
       "value": {
@@ -7438,7 +7560,8 @@
         "js-evidence-r-helian-bobo-death-1"
       ],
       "certainty": "certain",
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "qualifiers": ""
     }
   ],
   "relations": [
@@ -10348,7 +10471,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-liu-kun-identity",
       "editionId": "js-edition-jinshu-062",
-      "locator": "卷62·刘琨本传·篇首身份段",
+      "locator": "卷六十二·刘琨传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2629226",
       "excerpt": "劉琨，字越石，中山魏昌人"
@@ -10360,7 +10483,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-zu-ti-identity",
       "editionId": "js-edition-jinshu-062",
-      "locator": "卷62·祖逖本传·篇首身份段",
+      "locator": "卷六十二·祖逖传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2629226",
       "excerpt": "祖逖，字士稚，范陽遒人"
@@ -10372,7 +10495,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-wang-dao-identity",
       "editionId": "js-edition-jinshu-065",
-      "locator": "卷65·王导本传·篇首身份段",
+      "locator": "卷六十五·王导传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1756144",
       "excerpt": "王導，字茂弘，光祿大夫覽之孫"
@@ -10384,7 +10507,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-wang-dun-identity",
       "editionId": "js-edition-jinshu-098",
-      "locator": "卷98·王敦本传·篇首身份段",
+      "locator": "卷九十八·王敦传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614273",
       "excerpt": "王敦，字處仲，司徒導之從父兄"
@@ -10396,7 +10519,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-wen-jiao-identity",
       "editionId": "js-edition-jinshu-067",
-      "locator": "卷67·温峤本传·篇首身份段",
+      "locator": "卷六十七·温峤传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2592755",
       "excerpt": "溫嶠，字太真"
@@ -10408,7 +10531,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-tao-kan-identity",
       "editionId": "js-edition-jinshu-066",
-      "locator": "卷66·陶侃本传·篇首身份段",
+      "locator": "卷六十六·陶侃传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1527632",
       "excerpt": "陶侃，字士行，本鄱陽人"
@@ -10420,7 +10543,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-huan-wen-identity",
       "editionId": "js-edition-jinshu-098",
-      "locator": "卷98·桓温本传·篇首身份段",
+      "locator": "卷九十八·桓温传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614273",
       "excerpt": "桓溫，字元子"
@@ -10432,7 +10555,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-xie-an-identity",
       "editionId": "js-edition-jinshu-079",
-      "locator": "卷79·谢安本传·篇首身份段",
+      "locator": "卷七十九·谢安传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2645985",
       "excerpt": "謝安，字安石"
@@ -10444,7 +10567,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-xie-xuan-identity",
       "editionId": "js-edition-jinshu-079",
-      "locator": "卷79·谢玄本传·篇首身份段",
+      "locator": "卷七十九·谢玄传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2645985",
       "excerpt": "玄字幼度"
@@ -10456,7 +10579,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-liu-lao-zhi-identity",
       "editionId": "js-edition-jinshu-084",
-      "locator": "卷84·刘牢之本传·篇首身份段",
+      "locator": "卷八十四·刘牢之传·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2837495",
       "excerpt": "劉牢之，字道堅，彭城人"
@@ -10468,7 +10591,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-wang-meng-identity",
       "editionId": "js-edition-jinshu-114",
-      "locator": "卷114·王猛本传·篇首身份段",
+      "locator": "卷一百一十四·苻坚载记下（附王猛）·篇首身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2191291",
       "excerpt": "王猛，字景略，北海劇人"
@@ -10516,7 +10639,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-liu-kun-death",
       "editionId": "js-edition-jinshu-006",
-      "locator": "卷6·大兴元年五月·刘琨卒年段",
+      "locator": "卷六·元帝纪·大兴元年五月·刘琨卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2674431",
       "excerpt": "劉琨爲段匹磾所害"
@@ -10528,7 +10651,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-zu-ti-death",
       "editionId": "js-edition-jinshu-006",
-      "locator": "卷6·大兴四年九月·祖逖卒年段",
+      "locator": "卷六·元帝纪·大兴四年九月·祖逖卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2674431",
       "excerpt": "祖逖卒"
@@ -10540,7 +10663,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-wang-dao-death",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·咸康五年七月·王导卒年段",
+      "locator": "卷七·成帝纪·咸康五年七月·王导卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704",
       "excerpt": "王導薨"
@@ -10552,7 +10675,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-wang-dun-death",
       "editionId": "js-edition-jinshu-006",
-      "locator": "卷6·太宁二年七月·王敦卒年段",
+      "locator": "卷六·明帝纪·太宁二年七月·王敦卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2674431",
       "excerpt": "王敦憤惋而死"
@@ -10564,7 +10687,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-wen-jiao-death",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·咸和四年四月·温峤卒年段",
+      "locator": "卷七·成帝纪·咸和四年四月·温峤卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704",
       "excerpt": "溫嶠卒"
@@ -10576,7 +10699,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-tao-kan-death",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·咸和九年六月·陶侃卒年段",
+      "locator": "卷七·成帝纪·咸和九年六月·陶侃卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704",
       "excerpt": "陶侃薨"
@@ -10588,7 +10711,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-huan-wen-death",
       "editionId": "js-edition-jinshu-009",
-      "locator": "卷9·宁康元年七月·桓温卒年段",
+      "locator": "卷九·孝武帝纪·宁康元年七月·桓温卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2317130",
       "excerpt": "桓溫薨"
@@ -10600,7 +10723,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-xie-an-death",
       "editionId": "js-edition-jinshu-009",
-      "locator": "卷9·太元十年八月·谢安卒年段",
+      "locator": "卷九·孝武帝纪·太元十年八月·谢安卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2317130",
       "excerpt": "謝安薨"
@@ -10612,7 +10735,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-xie-xuan-death",
       "editionId": "js-edition-jinshu-079",
-      "locator": "卷79·太元十三年·谢玄卒年段",
+      "locator": "卷七十九·谢玄传·太元十三年·谢玄卒年段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2645985",
       "excerpt": "十三年，卒于官"
@@ -10636,7 +10759,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-p-wang-meng-service",
       "editionId": "js-edition-jinshu-114",
-      "locator": "卷一百十四·王猛传·段首「俄入为丞相」",
+      "locator": "卷一百一十四·苻坚载记下（附王猛）·段首「俄入为丞相」",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2191291",
       "excerpt": "俄入為丞相"
@@ -10740,7 +10863,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-e-wang-dun-rebellion-record",
       "editionId": "js-edition-jinshu-006",
-      "locator": "卷六·元帝纪永昌元年、明帝纪太宁二年",
+      "locator": "卷六·元帝纪、明帝纪",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2674431",
       "excerpt": "大將軍王敦舉兵於武昌"
@@ -10752,7 +10875,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-e-wang-dun-rebellion-outcome",
       "editionId": "js-edition-jinshu-006",
-      "locator": "卷六·元帝纪永昌元年、明帝纪太宁二年",
+      "locator": "卷六·明帝纪",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2674431"
     },
@@ -11144,7 +11267,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-polity-former-qin-span",
       "editionId": "js-edition-jinshu-115",
-      "locator": "卷一百十五·苻登载记末·段首「始，健以穆帝永和七年僭立」",
+      "locator": "卷一百一十五·苻登载记·段首「始，健以穆帝永和七年僭立」",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2081175",
       "excerpt": "以孝武帝太元十九年滅"
@@ -11720,7 +11843,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-xiong-identity",
       "editionId": "js-edition-jinshu-121",
-      "locator": "卷121·李雄载记·身份段",
+      "locator": "卷一百二十一·李雄载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180604",
       "excerpt": "李雄，字仲俊，特第三子也。"
@@ -11732,7 +11855,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-xiong-ruled",
       "editionId": "js-edition-jinshu-121",
-      "locator": "卷121·李雄载记·“诸将固请雄即尊位”段",
+      "locator": "卷一百二十一·李雄载记·“诸将固请雄即尊位”段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180604"
     },
@@ -11743,7 +11866,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-xiong-ruled",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·成帝纪·咸和九年六月",
+      "locator": "卷七·成帝纪·咸和九年六月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704"
     },
@@ -11754,7 +11877,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-yuan-identity",
       "editionId": "js-edition-jinshu-101",
-      "locator": "卷101·刘渊载记·身份段",
+      "locator": "卷一百〇一·刘元海载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614281",
       "excerpt": "劉元海，新興匈奴人"
@@ -11766,7 +11889,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-yuan-ruled",
       "editionId": "js-edition-jinshu-101",
-      "locator": "卷101·刘元海载记·永兴元年称汉王段",
+      "locator": "卷一百〇一·刘元海载记·永兴元年称汉王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614281"
     },
@@ -11777,7 +11900,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-yuan-ruled",
       "editionId": "js-edition-jinshu-101",
-      "locator": "卷101·刘元海载记·“以永嘉四年死”段",
+      "locator": "卷一百〇一·刘元海载记·“以永嘉四年死”段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614281"
     },
@@ -11788,7 +11911,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-cong-identity",
       "editionId": "js-edition-jinshu-102",
-      "locator": "卷102·刘聪载记·身份段",
+      "locator": "卷一百〇二·刘聪载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614290",
       "excerpt": "劉聰，字玄明，一名載"
@@ -11800,7 +11923,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-cong-ruled",
       "editionId": "js-edition-jinshu-102",
-      "locator": "卷102·刘聪载记·永嘉四年即位段",
+      "locator": "卷一百〇二·刘聪载记·永嘉四年即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614290"
     },
@@ -11811,7 +11934,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-cong-ruled",
       "editionId": "js-edition-jinshu-102",
-      "locator": "卷102·刘聪载记·太兴元年卒段",
+      "locator": "卷一百〇二·刘聪载记·太兴元年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614290"
     },
@@ -11822,7 +11945,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-yao-identity",
       "editionId": "js-edition-jinshu-103",
-      "locator": "卷103·刘曜载记·身份段",
+      "locator": "卷一百〇三·刘曜载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614294",
       "excerpt": "劉曜，字永明，元海之族子也。"
@@ -11834,7 +11957,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-yao-ruled",
       "editionId": "js-edition-jinshu-103",
-      "locator": "卷103·刘曜载记·太兴元年即位段",
+      "locator": "卷一百〇三·刘曜载记·太兴元年即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614294"
     },
@@ -11845,7 +11968,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-yao-ruled",
       "editionId": "js-edition-jinshu-103",
-      "locator": "卷103·刘曜载记·咸和三年洛阳败绩及被俘段",
+      "locator": "卷一百〇三·刘曜载记·咸和三年洛阳败绩及被俘段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614294"
     },
@@ -11856,7 +11979,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-le-identity",
       "editionId": "js-edition-jinshu-104",
-      "locator": "卷104·石勒载记·身份段",
+      "locator": "卷一百〇四·石勒载记上·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180620",
       "excerpt": "石勒字世龍"
@@ -11868,7 +11991,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-le-ruled",
       "editionId": "js-edition-jinshu-105",
-      "locator": "卷105·石勒载记下·太兴二年称赵王段",
+      "locator": "卷一百〇五·石勒载记下·太兴二年称赵王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2556245"
     },
@@ -11879,7 +12002,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-le-ruled",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·成帝纪·咸和八年秋七月",
+      "locator": "卷七·成帝纪·咸和八年秋七月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704"
     },
@@ -11890,7 +12013,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-hu-identity",
       "editionId": "js-edition-jinshu-106",
-      "locator": "卷106·石虎载记·身份段",
+      "locator": "卷一百〇六·石季龙载记上·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2274049",
       "excerpt": "石季龍，勒之從子也"
@@ -11902,7 +12025,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-hu-ruled",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·成帝纪·咸和九年十一月",
+      "locator": "卷七·成帝纪·咸和九年十一月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704"
     },
@@ -11913,7 +12036,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-hu-ruled",
       "editionId": "js-edition-jinshu-008",
-      "locator": "卷8·穆帝纪·永和五年石季龙死段",
+      "locator": "卷八·穆帝纪·永和五年石季龙死段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2644502"
     },
@@ -11924,7 +12047,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-zhang-gui-identity",
       "editionId": "js-edition-jinshu-086",
-      "locator": "卷86·张轨载记·身份段",
+      "locator": "卷八十六·张轨传·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2005053",
       "excerpt": "張軌，字士彥，安定烏氏人"
@@ -11936,7 +12059,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-zhang-gui-ruled",
       "editionId": "js-edition-jinshu-086",
-      "locator": "卷86·张轨传·“永宁初，出为护羌校尉、凉州刺史”段",
+      "locator": "卷八十六·张轨传·“永宁初，出为护羌校尉、凉州刺史”段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2005053"
     },
@@ -11947,7 +12070,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-zhang-gui-ruled",
       "editionId": "js-edition-jinshu-005",
-      "locator": "卷5·愍帝纪·建兴二年五月",
+      "locator": "卷五·愍帝纪·建兴二年五月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=7904721"
     },
@@ -11958,7 +12081,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-huang-identity",
       "editionId": "js-edition-jinshu-109",
-      "locator": "卷109·慕容皝载记·身份段",
+      "locator": "卷一百〇九·慕容皝载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2812664",
       "excerpt": "慕容皝，字元真，廆第三子也。"
@@ -11970,7 +12093,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-huang-ruled",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·成帝纪·咸和八年五月慕容廆卒段",
+      "locator": "卷七·成帝纪·咸和八年五月慕容廆卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704"
     },
@@ -11981,7 +12104,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-huang-ruled",
       "editionId": "js-edition-jinshu-109",
-      "locator": "卷109·慕容皝载记·永和四年卒段",
+      "locator": "卷一百〇九·慕容皝载记·永和四年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2812664"
     },
@@ -11992,7 +12115,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-fu-jian-founder-identity",
       "editionId": "js-edition-jinshu-112",
-      "locator": "卷112·苻健载记·身份段",
+      "locator": "卷一百一十二·苻健载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180614",
       "excerpt": "苻健，字建業，洪第三子也。"
@@ -12004,7 +12127,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-fu-jian-founder-ruled",
       "editionId": "js-edition-jinshu-112",
-      "locator": "卷112·苻健载记·永和七年称天王段",
+      "locator": "卷一百一十二·苻健载记·永和七年称天王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180614"
     },
@@ -12015,7 +12138,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-fu-jian-founder-ruled",
       "editionId": "js-edition-jinshu-008",
-      "locator": "卷8·穆帝纪·永和十一年六月",
+      "locator": "卷八·穆帝纪·永和十一年六月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2644502"
     },
@@ -12026,7 +12149,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-fu-jian-identity",
       "editionId": "js-edition-jinshu-113",
-      "locator": "卷113·苻坚载记·身份段",
+      "locator": "卷一百一十三·苻坚载记上·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2135052",
       "excerpt": "苻堅，字永固，一名文玉"
@@ -12038,7 +12161,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-fu-jian-ruled",
       "editionId": "js-edition-jinshu-113",
-      "locator": "卷113·苻坚载记上·升平元年称大秦天王段",
+      "locator": "卷一百一十三·苻坚载记上·升平元年称大秦天王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2135052"
     },
@@ -12049,7 +12172,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-fu-jian-ruled",
       "editionId": "js-edition-jinshu-114",
-      "locator": "卷114·苻坚载记下·“萇乃缢坚于新平佛寺中”段",
+      "locator": "卷一百一十四·苻坚载记下·“萇乃缢坚于新平佛寺中”段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2191291"
     },
@@ -12060,7 +12183,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-chui-identity",
       "editionId": "js-edition-jinshu-123",
-      "locator": "卷123·慕容垂载记·身份段",
+      "locator": "卷一百二十三·慕容垂载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2489025",
       "excerpt": "慕容垂，字道明，皝之第五子也。"
@@ -12072,7 +12195,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-chui-ruled",
       "editionId": "js-edition-jinshu-123",
-      "locator": "卷123·慕容垂载记·太元八年称燕王段",
+      "locator": "卷一百二十三·慕容垂载记·太元八年称燕王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2489025"
     },
@@ -12083,7 +12206,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-chui-ruled",
       "editionId": "js-edition-jinshu-123",
-      "locator": "卷123·慕容垂载记·太元二十一年卒段",
+      "locator": "卷一百二十三·慕容垂载记·太元二十一年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2489025"
     },
@@ -12094,7 +12217,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-chang-identity",
       "editionId": "js-edition-jinshu-116",
-      "locator": "卷116·姚苌载记·身份段",
+      "locator": "卷一百一十六·姚苌载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1953613",
       "excerpt": "萇字景茂，弋仲第二十四子也。"
@@ -12106,7 +12229,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-chang-ruled",
       "editionId": "js-edition-jinshu-116",
-      "locator": "卷116·姚苌载记·太元九年称万年秦王段",
+      "locator": "卷一百一十六·姚苌载记·太元九年称万年秦王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1953613"
     },
@@ -12117,7 +12240,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-chang-ruled",
       "editionId": "js-edition-jinshu-116",
-      "locator": "卷116·姚苌载记·太元十八年卒段",
+      "locator": "卷一百一十六·姚苌载记·太元十八年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1953613"
     },
@@ -12128,7 +12251,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-xing-identity",
       "editionId": "js-edition-jinshu-117",
-      "locator": "卷117·姚兴载记·身份段",
+      "locator": "卷一百一十七·姚兴载记上·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1519153",
       "excerpt": "姚興，字子略，萇之長子也。"
@@ -12140,7 +12263,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-xing-ruled",
       "editionId": "js-edition-jinshu-117",
-      "locator": "卷117·姚兴载记上·太元十九年即位段",
+      "locator": "卷一百一十七·姚兴载记上·太元十九年即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1519153"
     },
@@ -12151,7 +12274,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-xing-ruled",
       "editionId": "js-edition-jinshu-118",
-      "locator": "卷118·姚兴载记下·义熙十二年卒段",
+      "locator": "卷一百一十八·姚兴载记下·义熙十二年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1491859"
     },
@@ -12162,7 +12285,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-guoren-identity",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·乞伏国仁载记·身份段",
+      "locator": "卷一百二十五·乞伏国仁载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625",
       "excerpt": "乞伏國仁，隴西鮮卑人也。"
@@ -12174,7 +12297,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-guoren-ruled",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·乞伏国仁载记·太元十年建义段",
+      "locator": "卷一百二十五·乞伏国仁载记·太元十年建义段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12185,7 +12308,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-guoren-ruled",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·乞伏国仁载记·太元十三年卒段",
+      "locator": "卷一百二十五·乞伏国仁载记·太元十三年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12196,7 +12319,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-qian-gui-identity",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·乞伏乾归载记·身份段",
+      "locator": "卷一百二十五·乞伏乾归载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12207,7 +12330,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-qian-gui-ruled",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·乞伏乾归载记·篇首国仁卒后推河南王段",
+      "locator": "卷一百二十五·乞伏乾归载记·篇首国仁卒后推河南王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12218,7 +12341,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-qian-gui-ruled",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·隆安四年秋七月",
+      "locator": "卷十·安帝纪·隆安四年秋七月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12229,7 +12352,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-lu-guang-identity",
       "editionId": "js-edition-jinshu-122",
-      "locator": "卷122·吕光载记·身份段",
+      "locator": "卷一百二十二·吕光载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1554250",
       "excerpt": "呂光，字世明，略陽氐人也。"
@@ -12241,7 +12364,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-lu-guang-ruled",
       "editionId": "js-edition-jinshu-122",
-      "locator": "卷122·吕光载记·太元十四年称三河王段",
+      "locator": "卷一百二十二·吕光载记·太元十四年称三河王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1554250"
     },
@@ -12252,7 +12375,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-lu-guang-ruled",
       "editionId": "js-edition-jinshu-122",
-      "locator": "卷122·吕光载记·隆安三年卒段",
+      "locator": "卷一百二十二·吕光载记·隆安三年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1554250"
     },
@@ -12263,7 +12386,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-tufa-wugu-identity",
       "editionId": "js-edition-jinshu-126",
-      "locator": "卷126·秃发乌孤载记·身份段",
+      "locator": "卷一百二十六·秃发乌孤载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2595529",
       "excerpt": "禿髮烏孤，河西鮮卑人也。"
@@ -12275,7 +12398,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-tufa-wugu-ruled",
       "editionId": "js-edition-jinshu-126",
-      "locator": "卷126·秃发乌孤载记·隆安元年称西平王段",
+      "locator": "卷一百二十六·秃发乌孤载记·隆安元年称西平王段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2595529"
     },
@@ -12286,7 +12409,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-tufa-wugu-ruled",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·隆安三年秋八月",
+      "locator": "卷十·安帝纪·隆安三年秋八月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12297,7 +12420,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-de-identity",
       "editionId": "js-edition-jinshu-127",
-      "locator": "卷127·慕容德载记·身份段",
+      "locator": "卷一百二十七·慕容德载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2611355",
       "excerpt": "慕容德，字玄明，皝之少子也"
@@ -12309,7 +12432,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-de-ruled",
       "editionId": "js-edition-jinshu-127",
-      "locator": "卷127·慕容德载记·隆安二年迁滑台置百官段",
+      "locator": "卷一百二十七·慕容德载记·隆安二年迁滑台置百官段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2611355"
     },
@@ -12320,7 +12443,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-de-ruled",
       "editionId": "js-edition-jinshu-127",
-      "locator": "卷127·慕容德载记·义熙元年卒段",
+      "locator": "卷一百二十七·慕容德载记·义熙元年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2611355"
     },
@@ -12331,7 +12454,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-gao-identity",
       "editionId": "js-edition-jinshu-087",
-      "locator": "卷87·凉武昭王传·身份段",
+      "locator": "卷八十七·凉武昭王传·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2837208",
       "excerpt": "武昭王諱暠，字玄盛"
@@ -12343,7 +12466,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-gao-ruled",
       "editionId": "js-edition-jinshu-087",
-      "locator": "卷87·凉武昭王传·隆安四年推凉公段",
+      "locator": "卷八十七·凉武昭王传·隆安四年推凉公段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2837208"
     },
@@ -12354,7 +12477,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-gao-ruled",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·义熙十三年二月",
+      "locator": "卷十·安帝纪·义熙十三年二月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12365,7 +12488,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-duan-ye-identity",
       "editionId": "js-edition-jinshu-129",
-      "locator": "卷129·段业载记·身份段",
+      "locator": "卷一百二十九·段业载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2026903"
     },
@@ -12376,7 +12499,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-duan-ye-ruled",
       "editionId": "js-edition-jinshu-129",
-      "locator": "卷129·沮渠蒙逊载记·“推光建康太守段业”段",
+      "locator": "卷一百二十九·沮渠蒙逊载记·“推光建康太守段业”段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2026903"
     },
@@ -12387,7 +12510,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-duan-ye-ruled",
       "editionId": "js-edition-jinshu-129",
-      "locator": "卷129·沮渠蒙逊载记·破业城、斩业及隆安五年推蒙逊段",
+      "locator": "卷一百二十九·沮渠蒙逊载记·破业城、斩业及隆安五年推蒙逊段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2026903"
     },
@@ -12398,7 +12521,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-juqu-mengxun-identity",
       "editionId": "js-edition-jinshu-129",
-      "locator": "卷129·沮渠蒙逊载记·身份段",
+      "locator": "卷一百二十九·沮渠蒙逊载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2026903",
       "excerpt": "沮渠蒙遜，臨松盧水胡人也。"
@@ -12410,7 +12533,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-juqu-mengxun-ruled",
       "editionId": "js-edition-jinshu-129",
-      "locator": "卷129·沮渠蒙逊载记·隆安五年推张掖公段",
+      "locator": "卷一百二十九·沮渠蒙逊载记·隆安五年推张掖公段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2026903"
     },
@@ -12421,7 +12544,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-feng-ba-identity",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·冯跋载记·身份段",
+      "locator": "卷一百二十五·冯跋载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625",
       "excerpt": "馮跋，字文起，長樂信都人也"
@@ -12433,7 +12556,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-feng-ba-ruled",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·义熙五年九月冯跋即位段",
+      "locator": "卷十·安帝纪·义熙五年九月冯跋即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12444,7 +12567,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-helian-bobo-identity",
       "editionId": "js-edition-jinshu-130",
-      "locator": "卷130·赫连勃勃载记·身份段",
+      "locator": "卷一百三十·赫连勃勃载记·身份段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2097331",
       "excerpt": "赫連勃勃，字屈孑"
@@ -12456,7 +12579,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-helian-bobo-ruled",
       "editionId": "js-edition-jinshu-130",
-      "locator": "卷130·赫连勃勃载记·义熙三年建大夏段",
+      "locator": "卷一百三十·赫连勃勃载记·义熙三年建大夏段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2097331"
     },
@@ -12467,7 +12590,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-xiong-death",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·成帝纪·咸和九年六月",
+      "locator": "卷七·成帝纪·咸和九年六月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704"
     },
@@ -12478,7 +12601,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-yuan-death",
       "editionId": "js-edition-jinshu-101",
-      "locator": "卷101·刘元海载记·永嘉四年卒段",
+      "locator": "卷一百〇一·刘元海载记·永嘉四年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614281"
     },
@@ -12489,7 +12612,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-liu-cong-death",
       "editionId": "js-edition-jinshu-102",
-      "locator": "卷102·刘聪载记·太兴元年卒段",
+      "locator": "卷一百〇二·刘聪载记·太兴元年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2614290"
     },
@@ -12500,7 +12623,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-le-death",
       "editionId": "js-edition-jinshu-007",
-      "locator": "卷7·成帝纪·咸和八年秋七月",
+      "locator": "卷七·成帝纪·咸和八年秋七月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2582704"
     },
@@ -12511,7 +12634,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-hu-death",
       "editionId": "js-edition-jinshu-008",
-      "locator": "卷8·穆帝纪·永和五年石季龙死段",
+      "locator": "卷八·穆帝纪·永和五年石季龙死段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2644502"
     },
@@ -12522,7 +12645,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-huang-death",
       "editionId": "js-edition-jinshu-109",
-      "locator": "卷109·慕容皝载记·永和四年卒段",
+      "locator": "卷一百〇九·慕容皝载记·永和四年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2812664"
     },
@@ -12533,7 +12656,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-fu-jian-founder-death",
       "editionId": "js-edition-jinshu-008",
-      "locator": "卷8·穆帝纪·永和十一年六月",
+      "locator": "卷八·穆帝纪·永和十一年六月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2644502"
     },
@@ -12544,7 +12667,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-fu-jian-death",
       "editionId": "js-edition-jinshu-114",
-      "locator": "卷114·苻坚载记下·太元十年新平被杀段",
+      "locator": "卷一百一十四·苻坚载记下·太元十年新平被杀段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2191291"
     },
@@ -12555,7 +12678,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-chui-death",
       "editionId": "js-edition-jinshu-123",
-      "locator": "卷123·慕容垂载记·太元二十一年卒段",
+      "locator": "卷一百二十三·慕容垂载记·太元二十一年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2489025"
     },
@@ -12566,7 +12689,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-chang-death",
       "editionId": "js-edition-jinshu-116",
-      "locator": "卷116·姚苌载记·太元十八年卒段",
+      "locator": "卷一百一十六·姚苌载记·太元十八年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1953613"
     },
@@ -12577,7 +12700,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-xing-death",
       "editionId": "js-edition-jinshu-118",
-      "locator": "卷118·姚兴载记下·义熙十二年卒段",
+      "locator": "卷一百一十八·姚兴载记下·义熙十二年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1491859"
     },
@@ -12588,7 +12711,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-guoren-death",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·乞伏国仁载记·太元十三年卒段",
+      "locator": "卷一百二十五·乞伏国仁载记·太元十三年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12599,7 +12722,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-qian-gui-death",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·义熙八年夏五月",
+      "locator": "卷十·安帝纪·义熙八年夏五月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12610,7 +12733,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-lu-guang-death",
       "editionId": "js-edition-jinshu-122",
-      "locator": "卷122·吕光载记·隆安三年卒段",
+      "locator": "卷一百二十二·吕光载记·隆安三年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1554250"
     },
@@ -12621,7 +12744,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-tufa-wugu-death",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·隆安三年秋八月",
+      "locator": "卷十·安帝纪·隆安三年秋八月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12632,7 +12755,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-murong-de-death",
       "editionId": "js-edition-jinshu-127",
-      "locator": "卷127·慕容德载记·义熙元年卒段",
+      "locator": "卷一百二十七·慕容德载记·义熙元年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2611355"
     },
@@ -12643,7 +12766,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-gao-death",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·义熙十三年二月",
+      "locator": "卷十·安帝纪·义熙十三年二月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12654,7 +12777,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-li-xiong-death-alternative",
       "editionId": "js-edition-jinshu-121",
-      "locator": "卷121·李雄载记·咸和八年卒段",
+      "locator": "卷一百二十一·李雄载记·咸和八年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180604"
     },
@@ -12665,7 +12788,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-le-death-alternative",
       "editionId": "js-edition-jinshu-105",
-      "locator": "卷105·石勒载记下·咸和七年卒段",
+      "locator": "卷一百〇五·石勒载记下·咸和七年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2556245"
     },
@@ -12676,7 +12799,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-yao-xing-death-alternative",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·义熙十一年二月",
+      "locator": "卷十·安帝纪·义熙十一年二月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12687,7 +12810,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-qian-gui-death-alternative",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·乞伏乾归、乞伏炽磐载记·“六年，为兄子公府所弑”“义熙六年”段",
+      "locator": "卷一百二十五·乞伏乾归载记·“六年，为兄子公府所弑”“义熙六年”段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12698,7 +12821,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-shi-hu-accession-alternative",
       "editionId": "js-edition-jinshu-106",
-      "locator": "卷106·石季龙载记上·咸康元年废石弘段",
+      "locator": "卷一百〇六·石季龙载记上·咸康元年废石弘段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2274049"
     },
@@ -12709,7 +12832,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-feng-ba-accession-alternative",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·冯跋载记·“乙太元二十年乃僭称天王于昌黎”段",
+      "locator": "卷一百二十五·冯跋载记·“乙太元二十年乃僭称天王于昌黎”段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12720,7 +12843,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-qian-gui-restored",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·义熙五年秋七月",
+      "locator": "卷十·安帝纪·义熙五年秋七月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12731,7 +12854,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-qifu-qian-gui-restored",
       "editionId": "js-edition-jinshu-010",
-      "locator": "卷10·安帝纪·义熙八年夏五月",
+      "locator": "卷十·安帝纪·义熙八年夏五月",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2567072"
     },
@@ -12742,7 +12865,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-succession-qifu-guoren-to-qian-gui",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·乞伏国仁载记末、乞伏乾归载记首",
+      "locator": "卷一百二十五·乞伏国仁载记",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12753,7 +12876,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-succession-yao-chang-to-xing",
       "editionId": "js-edition-jinshu-117",
-      "locator": "卷117·姚兴载记上·姚苌死后发丧、太元十九年即位段",
+      "locator": "卷一百一十七·姚兴载记上·姚苌死后发丧、太元十九年即位段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1519153"
     },
@@ -12764,7 +12887,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-succession-duan-ye-to-mengxun",
       "editionId": "js-edition-jinshu-129",
-      "locator": "卷129·沮渠蒙逊载记·段业被杀及隆安五年推蒙逊段",
+      "locator": "卷一百二十九·沮渠蒙逊载记·段业被杀及隆安五年推蒙逊段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2026903"
     },
@@ -12775,7 +12898,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-juqu-mengxun-ruled",
       "editionId": "js-edition-jinshu-129",
-      "locator": "卷129·沮渠蒙逊载记末·宋元嘉十年卒段",
+      "locator": "卷一百二十九·沮渠蒙逊载记·宋元嘉十年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2026903"
     },
@@ -12786,7 +12909,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-juqu-mengxun-death",
       "editionId": "js-edition-jinshu-129",
-      "locator": "卷129·沮渠蒙逊载记末·宋元嘉十年卒段",
+      "locator": "卷一百二十九·沮渠蒙逊载记·宋元嘉十年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2026903"
     },
@@ -12797,7 +12920,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-feng-ba-ruled",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·冯跋载记末·宋元嘉七年卒段",
+      "locator": "卷一百二十五·冯跋载记·宋元嘉七年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12808,7 +12931,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-feng-ba-death",
       "editionId": "js-edition-jinshu-125",
-      "locator": "卷125·冯跋载记末·宋元嘉七年卒段",
+      "locator": "卷一百二十五·冯跋载记·宋元嘉七年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2180625"
     },
@@ -12819,7 +12942,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-helian-bobo-ruled",
       "editionId": "js-edition-jinshu-130",
-      "locator": "卷130·赫连勃勃载记末·宋元嘉二年卒段",
+      "locator": "卷一百三十·赫连勃勃载记·宋元嘉二年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2097331"
     },
@@ -12830,7 +12953,7 @@
       "importBatchId": "jin-sixteen-kingdoms-curation-v1",
       "claimId": "js-claim-r-helian-bobo-death",
       "editionId": "js-edition-jinshu-130",
-      "locator": "卷130·赫连勃勃载记末·宋元嘉二年卒段",
+      "locator": "卷一百三十·赫连勃勃载记·宋元嘉二年卒段",
       "relation": "supports",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2097331"
     }
