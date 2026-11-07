@@ -9785,7 +9785,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/新五代史",
-      "coverage": "五代十国本纪、列传及世家。",
+      "coverage": "北宋欧阳修所著，记五代史事，十国立为世家。本库以此书为五代十国的主要材料，收录梁、唐、晋、汉、周诸帝本纪，吴、南唐、吴越、闽、楚、南汉、前蜀、后蜀、南平、东汉（北汉）世家，以及敬翔、郭崇韬、桑维翰、冯道等列传中的记载。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "fd-work-xinwudaishi",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -9804,7 +9804,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/舊五代史",
-      "coverage": "五代十国本纪、列传及世家。",
+      "coverage": "北宋薛居正等所修，记五代史事。本库目前只引用了个别条目，与《新五代史》的系统对勘尚未进行。所录是该书的说法，书中评价不等于已经证实。",
       "objectId": "fd-work-jiuwudaishi",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -9824,7 +9824,7 @@
       "sourceType": "text",
       "objectId": "fd-work-songshi",
       "url": "https://zh.wikisource.org/wiki/宋史",
-      "coverage": "本批引用《北汉刘氏》所载北汉君主继位、卒年与降宋记载。",
+      "coverage": "元脱脱等所修，记两宋史事。本库目前只收北汉刘氏世家中北汉君主继位、卒年与降宋的记载。所录是该书的说法，书中评价不等于已经证实。",
       "rights": {
         "notes": "古籍著作层与数字转录版本分开；各卷固定修订及使用权限记录于edition。"
       }
