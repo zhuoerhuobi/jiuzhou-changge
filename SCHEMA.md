@@ -2,13 +2,13 @@
 
 项目中的一切历史内容都抽象为**对象**：政权、区划、地点、人物、事件、制度、文化等只是对象的类型。对象的属性记为带证据的**主张**，对象之间的联系记为带时间与证据的**关系**。模型位于 `apps/api/jiuzhou_api/domain.py`，类型登记表位于 `data/object-types.json`。
 
-地图图层（疆域、区划、地名）继续由各自文件和接口提供，现均返回 `objectId`。统一对象、主张、关系与追溯链由 `ingest.py` 从已有资料导入 `.local/knowledge.sqlite3`，`knowledge_api.py` 提供只读查询。SQLite 是可重建索引，原资料与显式传入的知识资料包是依据；未接入 PostgreSQL。前端以对象 ID 为焦点（URL 参数 `focus`），卷宗的关系与证据读取 `/objects/{id}/dossier` 与 `/objects/{id}/relations`；地图绘制仍用图层接口，概要仍由 `lib/objects.ts` 适配图层记录。JSON 字段用 camelCase，Python 字段用 snake_case。
+地图图层（疆域、区划、地名）继续由各自文件和接口提供，现均返回 `objectId`。统一对象、主张、关系与追溯链由 `ingest.py` 从已有资料导入 `.local/knowledge.sqlite3`，`knowledge_api.py` 提供只读查询。SQLite 是可重建索引，原资料与显式传入的知识资料包是依据；未接入 PostgreSQL。前端以对象 ID 为焦点（URL 参数 `focus`），卷宗的概述、属性、关系与证据读取 `/objects/{id}/dossier` 与 `/objects/{id}/relations`；地图绘制仍用图层接口，图层记录由 `lib/objects.ts` 适配后并入同一对象的知识库卷宗。JSON 字段用 camelCase，Python 字段用 snake_case。
 
 ## 导入与完整性
 
 `npm run import:knowledge` 导入已保存的资料及默认的 `data/knowledge/*.json`，不联网；容器使用同一批资料包。`--without-divisions` 排除本地区划几何，`--database <路径>` 指定索引位置；缺少区划几何会在状态中明确标识。每个批次保存输入文件 SHA-256、处理方法和带时区的导入时间；同样输入重复运行不重建。批次记录不等于保留了每一版历史索引，旧索引和修订历史尚未归档。
 
-可重复传入 `--bundle <JSON路径>`，在仓库资料包之外追加 `KnowledgeBundle`：`schemaVersion: 1`，以及 objects、claims、relations、sources、editions、evidence、mapRecords、topics、tours、batches 数组；省略的数组为空。对象和记录使用本文件的领域模型，系统时间必须显式提供。每次重建必须列出完整的附加资料包；上次资料包缺失时拒绝静默撤下，明确撤下用 `--force`。同一 ID 内容冲突时拒绝合并。导入会关联新增主张和证据的反向 ID，再校验整张图：类型及属性值类型、对象引用、关系端点类型、主张与证据双向引用、来源版本、足迹与几何所属对象，以及专题和导览引用的对象与主张。校验成功才原子替换索引，失败保留旧库。
+可重复传入 `--bundle <JSON路径>`，在仓库资料包之外追加 `KnowledgeBundle`：`schemaVersion: 1`，以及 objects、claims、relations、sources、editions、evidence、mapRecords、topics、tours、descriptions、batches 数组；省略的数组为空。对象和记录使用本文件的领域模型，系统时间必须显式提供。每次重建必须列出完整的附加资料包；上次资料包缺失时拒绝静默撤下，明确撤下用 `--force`。同一 ID 内容冲突时拒绝合并。导入会关联新增主张和证据的反向 ID，再校验整张图：类型及属性值类型、对象引用、关系端点类型、主张与证据双向引用、来源版本、足迹与几何所属对象，以及专题、导览与对象概述引用的对象与主张；一个对象至多一段概述。校验成功才原子替换索引，失败保留旧库。
 
 `data/knowledge/yuan-ming.json` 是元末明初样板：15 个事件、25 位人物、8 个政权、15 个地点、3 项制度和 4 部文献（《明史》《元史》《庚申外史》《国初群雄事略》）。其中元、明与重庆府复用地图导入的对象，其余 67 个为新增。材料记载记为 `source_record`，地理关联与地图点位记为 `interpretation`，审核状态都是 draft。韩林儿死因、刘福通卒年的不同记载各自存证；《国初群雄事略》所引《通鉴博论》标为转引，原书未核。生卒未核实的保持未知。维基文库版本固定到 `oldid`，不等同任何纸本版本。
 
@@ -17,6 +17,8 @@
 9 条 CHGIS 原始响应连同原始 SHA-256 保存在 `data/knowledge/raw/chgis-yuan-ming.json`，参与导入指纹，但不作为资料包导入。年表中明夏 1362、张士诚 1353 的起年依《明史》本传并标近似；北元对象的终年未知，年表的 1388 只是导航分期。胡惟庸、蓝玉两案的谋反是官修史书的指控，不写成已证实的事实。
 
 `data/knowledge/early-ming-society.json` 是 M2 的专题资料，不新增对象，只给已有对象补主张与关系：黄册与里甲 9 条、卫所制 7 条（均出《明史》卷七十七食货志一、卷九十兵志二），人物之间的归附与亲属关系 10 条（出卷一百二十二至一百三十二及卷三百八本传）。洪武二十六年的户口数记为明朝政权的 `registeredHouseholds`（户）与 `registeredPopulation`（口），都司卫所数记为卫所制的 `unitCount`，单位写设置名称；口径（官方登记数、制度规定数，不等于实际人口或实有兵额）写在限定说明里。原文未系年的不补年代。来源与版本复用元末明初样板的登记。同一文件收录两个专题（户籍与赋役：黄册与里甲；军户与卫所），整理文字由 AI（Claude）依已收录主张编写，`authoring.aiAssisted` 为 true，每节列出所据主张。另收导览“从红巾到洪武”九步（1351—1393），每步设定年份与焦点，只引用已收录主张，同样标为 AI 辅助。
+
+`data/knowledge/ming-refinement.json` 是明代样板的精修：不新增对象，给已收录的明代人物补字、籍贯、庙号、年号、谥号共 109 条属性主张（出《明史》本纪篇首、即位条与列传卒后赠谥段，引句与固定 oldid 的原文逐字核对；字与籍贯复用原身份主张的定位），并为元末明初与明中后期全部 121 个对象及明朝、南明、大顺、重庆府写了概述。概述由 Claude 依所引主张整理，`authoring.aiAssisted` 为 true。同批清理了明代三个资料包里套话式的限定说明与证据判断，修正应天府、北京的名称沿革，合并三条重复的参与关系并补上角色。
 
 样板整理对象用 `ym-` 前缀保持稳定身份；其中地点与CHGIS治所的跨来源对应通过单独的 interpretation 主张明确记录，原编号保存在 externalIds 和证据定位中，不改变或自动合并已有地图对象。
 
@@ -57,6 +59,7 @@ HistoricalObject ── type → 对象类型登记表（data/object-types.json�
    │      └── Evidence ── editionId → Edition ── sourceId → Source（可关联 type=work 的文献对象）
    └── Relation（关系）：relationType + fromId + toId；带 validTime 与 claimIds
 
+ObjectDescription → 对象 + 概述（整理文字 + 所据主张）
 Topic → 研究问题 + 口径说明 + 对象 + 分节（整理文字 + 所据主张）
 Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并引用主张
 ```
@@ -68,6 +71,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并�
 | Claim | statement、kind、subjectId，可选 property/value（文本、数值与单位、时间、对象）、relatedIds、validTime、certainty、reviewStatus |
 | Relation | relationType、fromId、toId、validTime、claimIds（至少一条）；participated 可另带 participation |
 | Evidence / Edition / Source | 证据定位到卷、篇、页与版本；来源与版本分别登记权利 |
+| ObjectDescription | objectId、text、claimIds（至少一条）、authoring；说明这个对象是什么，只概括所引主张 |
 | Topic / Tour | 专题与导览，引用对象和主张；`authoring` 记录整理方法与是否由 AI 辅助 |
 
 **类型登记表**列出对象类型（id、名称、单字类型印、时间形态、空间形态、常用属性）与关系类型（名称、反向名称、允许的起止类型、是否对称）。新增类型只改登记表，接口校验 id 与类型印唯一、属性和关系引用的类型都已登记。首批对象类型：
@@ -87,13 +91,15 @@ Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并�
 
 有发生时间的改革归入事件（如商鞅变法），长期存续的安排归入制度（如郡县制），二者以"确立""废止"关系连接。属性不写死为对象字段：如"秦国都城为咸阳"记为 subject=秦国、property=capital、value=咸阳对象的一条主张，不同说法可以并存。
 
+人物属性有字、籍贯（文本，写材料所用的当时地名）、生年、卒年、庙号、年号、称号、爵位、帝号、谥号与死亡记载。没有年代的属性（如字、庙号）对任何年份都适用。
+
 实体 ID 为稳定且非空的字符串，名称不充当身份。修改标题不改变 ID；同名对象必须分配不同 ID。导入执行跨对象引用校验；数值主张必须有单位，属性及对象值需符合登记表。缺少来源细项可继续补充，不新增逐条人工审批或许可阻断。
 
 `participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。`succeeded_by`（后继为）也可连接两个人物，表示材料记载的君主继位，证据主张须记载继位本身。`followed`（归附）连接两个人物，只表示材料记载的投奔、追随或受聘，不推定此后始终从属。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
 
 Topic 字段：title、researchQuestion、summary、scope（地域、年代与统计口径的总说明）、year（打开专题时的页面纪年，可空）、objectIds、sections、authoring。每节 `{title, text, claimIds}`，claimIds 至少一条；text 是整理文字，不是史料原文。Tour 字段：title、summary、topicId（可空）、steps（至少一步）、reviewStatus、authoring；每步 `{title, text, year, focusId, objectIds, claimIds}`，text 只串联所引主张，不新增史实，year 不为 0。`authoring` 为 `{method, aiAssisted, note}`，记录整理方法，界面不显示。导入时校验专题、导览引用的对象、主张、专题与批次都已收录。
 
-关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称。
+关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称。
 
 ## 历代年表
 

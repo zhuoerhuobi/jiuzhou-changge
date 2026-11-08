@@ -4,7 +4,7 @@ import { atlasUrl, defaultRegionBounds, homeCamera, readAtlasState, regionCamera
 import { useTerritories, useTerritoryIndex, type Territory } from './territories';
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
 import { activeEntries, eraAt, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
-import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, type ObjectView } from './lib/objects';
+import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, withKnowledge, type ObjectView } from './lib/objects';
 import { covers, pointNear, timeBounds, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTour, useTours, type KnowledgeObject, type TimelineEntry } from './lib/knowledge';
 import { compactYear } from './lib/time';
 import { Folio, type DossierState } from './components/Folio';
@@ -159,10 +159,11 @@ export function App() {
   const { data: dossier, error: dossierError } = useDossier(focusId);
   const { data: related } = useRelations(focusId);
   const dossierState: DossierState = dossier ? 'ready' : dossierError ? 'unavailable' : 'loading';
-  const view: ObjectView | null = selectedTerritory ? territoryView(selectedTerritory, state.year, pigmentOf(selectedTerritory), entityDetail)
+  const mapView: ObjectView | null = selectedTerritory ? territoryView(selectedTerritory, state.year, pigmentOf(selectedTerritory), entityDetail)
     : selectedDivision ? divisionView(selectedDivision)
-      : selectedPlace ? placeView(selectedPlace)
-        : dossier ? knowledgeView(dossier, state.year, registry, related) : null;
+      : selectedPlace ? placeView(selectedPlace) : null;
+  const view: ObjectView | null = mapView ? withKnowledge(mapView, dossier, state.year, registry, related)
+    : dossier ? knowledgeView(dossier, state.year, registry, related) : null;
 
   /* 旧链接（territory/division/place 参数）在图层载入后换算为对象 ID。 */
   useEffect(() => {

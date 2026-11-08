@@ -209,6 +209,8 @@ svg { flex-shrink: 0; }
 .versions-head { display: flex; justify-content: space-between; gap: 8px; font-size: var(--text-xs); color: var(--ochre); letter-spacing: 0.08em; }
 .versions svg { display: block; width: 100%; height: 26px; margin-top: 6px; }
 .versions-cursor { stroke: var(--zhu); stroke-width: 2; }
+.folio-lede { margin: 0 0 14px; font: 400 var(--text-md)/1.95 var(--font-song); color: var(--ink); text-align: justify; }
+.folio-lede .mark-zheng { margin-left: 4px; vertical-align: 1px; }
 .folio-note { margin: 14px 0 0; padding: 9px 12px; font: 400 var(--text-sm)/1.8 var(--font-song); color: var(--ink-2); background: rgba(167, 131, 74, 0.1); border-left: 2px solid var(--ochre); }
 .folio-note b { margin-right: 6px; color: var(--ink); }
 .source-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }

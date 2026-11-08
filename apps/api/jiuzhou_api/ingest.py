@@ -130,12 +130,10 @@ class AtlasImport:
         obj.footprints.append(Footprint(**footprint_args))
         self.bundle.claims.append(Claim(
             **self.header(claim_id), subject_id=object_id, kind="source_record",
-            statement=f"{self.sources[source_id].title} 的记录 {original_id or record_id}"
+            statement=f"{self.sources[source_id].title} 的记录 {original_id or record_id} "
                       f"将此对象记名为“{name}”。",
             valid_time=time, certainty="approximate", evidence_ids=[evidence_id],
-            qualifiers="年代表示此条来源记录的覆盖，不推定对象完整存续；几何与点位沿用来源。"
-                       + ("此记录表示影响范围，不等于直接行政管辖。"
-                          if nature == "influence" else ""),
+            qualifiers="影响范围。" if nature == "influence" else "",
         ))
         self.bundle.evidence.append(Evidence(
             **self.header(evidence_id), claim_id=claim_id, edition_id=edition_id,
@@ -143,7 +141,6 @@ class AtlasImport:
                     + (f" / 原始编号 {original_id}" if original_id
                        else " / 项目派生记录，见生成方法"),
             relation="supports", url=source_url,
-            interpretation="对项目已保存记录的结构化转录，未将其改写为独立核实的史实。",
         ))
         self.bundle.map_records.append(MapRecord(
             id=map_id, object_id=object_id, layer=layer, record_id=record_id,
@@ -235,7 +232,6 @@ class AtlasImport:
                     statement=f"CHGIS 在 {ident} 的行政隶属记录中列出父记录 {target.id}"
                               f"（{parent.get('name', target.name)}）。",
                     evidence_ids=[evidence_id], certainty="approximate",
-                    qualifiers="原始关系位于 historical_context.part of；点是治所，不表示辖域。",
                 )
                 self.objects[child.object_id].claim_ids.append(claim_id)
                 self.bundle.claims.append(claim)
@@ -296,7 +292,7 @@ def import_knowledge(
     for file in paths:
         extra = KnowledgeBundle.model_validate_json(file.read_text(encoding="utf-8"))
         for collection in (*("objects", "claims", "relations", "sources", "editions", "evidence"),
-                           "map_records", "topics", "tours", "batches"):
+                           "map_records", "topics", "tours", "descriptions", "batches"):
             existing = {item.id: item for item in getattr(bundle, collection)}
             for item in getattr(extra, collection):
                 if item.id in existing:
