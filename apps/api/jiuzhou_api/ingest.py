@@ -312,6 +312,12 @@ def import_knowledge(
     for evidence in bundle.evidence:
         if (claim := claims.get(evidence.claim_id)) and evidence.id not in claim.evidence_ids:
             claim.evidence_ids.append(evidence.id)
+    public = ROOT / "apps" / "web" / "public"
+    missing = [item.file for item in bundle.media
+               if item.file and not (public / item.file).is_file()]
+    if missing:
+        raise ValueError(f"缺少图片文件 {missing[0]} 等 {len(missing)} 个，"
+                         "请先运行 uv run scripts/fetch_media.py。")
     for entry in load_chronology().entries:
         if entry.object_id and entry.object_id not in objects:
             raise ValueError(f"Chronology {entry.id}: unknown object {entry.object_id}")

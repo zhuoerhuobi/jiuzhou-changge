@@ -249,12 +249,22 @@ class KnowledgeBundle(Contract):
                     require(ident, objects, tour.id)
                 for ident in step.claim_ids:
                     require(ident, claims, tour.id)
+        primaries: set[str] = set()
+        files: set[str] = set()
         for item in self.media:
             if item.import_batch_id:
                 require(item.import_batch_id, batches, item.id)
             require(item.object_id, objects, item.id)
             if item.source_id:
                 require(item.source_id, sources, item.id)
+            if item.primary:
+                if item.object_id in primaries:
+                    raise ValueError(f"{item.object_id} has more than one primary image")
+                primaries.add(item.object_id)
+            if item.file:
+                if item.file in files:
+                    raise ValueError(f"{item.id}: image file {item.file} is used twice")
+                files.add(item.file)
         orders = [topic.order for topic in self.topics if topic.order is not None]
         if len(set(orders)) != len(orders):
             raise ValueError("Topics need distinct orders")

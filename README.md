@@ -79,6 +79,7 @@ npm run dev
 | `data/object-types.json` | 对象类型与关系类型登记表 |
 | `data/sources.json` | 来源登记 |
 | `apps/web/public/atlas/` | 自然地理底图与淡色地势瓦片 |
+| `apps/web/public/media/` | 对象图片（资料包 `media` 中带 file 的条目），由 `uv run scripts/fetch_media.py` 下载并转为 WebP |
 
 区划覆盖并不均匀。1820 年有 26 个省级、318 个府级区域；1911 年有 18 个省级、267 个府级、1,499 个县级区域。更早的连续资料主要在华南和东南，例如 250 年有 25 个郡级区域，950 年有 96 个府州区域。1820 年的省界源包读不全，省级范围由同年府界按隶属合并而成。
 
