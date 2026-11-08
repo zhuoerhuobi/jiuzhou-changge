@@ -1,9 +1,12 @@
-import { useEffect, useState } from 'react';
-import type { ObjectTypeRegistry } from '../lib/catalog';
-import { citationsOf, timeLabel, useTopic, useTopics, type Claim, type Composition } from '../lib/knowledge';
-import { compactYear } from '../lib/time';
+import { useMemo, useState } from 'react';
+import { eraAt, type Chronology, type ObjectTypeRegistry } from '../lib/catalog';
+import {
+  citationsOf, timeLabel, useTopics, type Claim, type Composition, type KnowledgeObject, type Media, type TopicListing, type TopicNode, type TopicView,
+} from '../lib/knowledge';
+import { compactYear, spanLabel } from '../lib/time';
+import { safeSourceUrl } from '../atlas';
 import { LensSheet } from './Lenses';
-import { Seal, VariantMark } from './marks';
+import { EvidenceMark, Eyebrow, Seal, VariantMark } from './marks';
 
 
 /** 一组主张及其出处，数据取自专题或导览的组合结果。 */
@@ -13,7 +16,7 @@ export function CitedClaims({ claims, view }: { claims: Claim[]; view: Compositi
       <p className="cited-statement">{claim.statement}{claim.certainty === 'disputed' && <VariantMark title="有不同记载" />}</p>
       {claim.qualifiers && <p className="claim-qualifier">{claim.qualifiers}</p>}
       {citationsOf(claim, view).map(({ evidence, source }) => <div key={evidence.id} className="claim-cite">
-        <p><b>{source ? `《${source.title}》` : '出处'}</b> {evidence.locator}</p>
+        <p><b>{source ? `《${source.title.replace(/^《|》$/g, '')}》` : '出处'}</b> {evidence.locator}</p>
         {evidence.excerpt && <p className="ev-excerpt">{evidence.excerpt}</p>}
       </div>)}
     </li>)}
@@ -38,43 +41,187 @@ function Figures({ claims, registry }: { claims: Claim[]; registry: ObjectTypeRe
   </table>;
 }
 
-/** 文明：制度与生活专题。研究问题在前，分节叙述，每节所据主张可展开查证。 */
-export function CultureLens({ registry, year, onOpen, onYear, onClose }: {
-  registry: ObjectTypeRegistry | null; year: number; onOpen: (id: string) => void; onYear: (year: number) => void; onClose: () => void;
+const claimsOf = (view: TopicView, ids: string[]) => {
+  const claims = new Map(view.claims.map(item => [item.id, item]));
+  return ids.flatMap(id => (claims.has(id) ? [claims.get(id)!] : []));
+};
+
+/* ---------- 首页：专题图版 ---------- */
+
+function Plates({ topics, onTopic }: { topics: TopicListing[]; onTopic: (id: string) => void }) {
+  return <div className="plates">
+    {topics.map(topic => {
+      const span = topic.startYear != null && topic.endYear != null ? spanLabel(topic.startYear, topic.endYear)
+        : topic.year != null ? `${compactYear(topic.year)} 年前后` : '';
+      const count = topic.nodes.length ? `${topic.nodeCount} 节` : `${topic.sections.length} 篇`;
+      return <button key={topic.id} type="button" className="plate" onClick={() => onTopic(topic.id)}>
+        <span className="plate-image">{topic.plate ? <img src={`/${topic.plate}`} alt="" loading="lazy" /> : <span className="plate-blank" aria-hidden="true">{topic.title.slice(0, 1)}</span>}</span>
+        <span className="plate-text">
+          <b>{topic.title}</b>
+          <span className="plate-question">{topic.researchQuestion}</span>
+          <small>{[span, count].filter(Boolean).join(' · ')}</small>
+        </span>
+      </button>;
+    })}
+  </div>;
+}
+
+/* ---------- 专题树 ---------- */
+
+const ROW = 60;
+const LANE = 112;
+const NODE_W = 102;
+const NODE_H = 42;
+const GUTTER = 34;
+
+interface Placed { node: TopicNode; year: number | null; row: number; x: number; y: number; width: number }
+
+/** 纵轴是时间：同年同排，按时代分段铺横带；列号由专题指定。 */
+function layoutTree(view: TopicView, eras: Chronology['eras'] | undefined) {
+  const nodes = view.topic.nodes;
+  const yearOf = (node: TopicNode) => view.years[node.id] ?? node.year ?? null;
+  const ordered = [...nodes].sort((a, b) => (yearOf(a) ?? -Infinity) - (yearOf(b) ?? -Infinity) || a.lane - b.lane);
+  const rows: { year: number | null; lanes: Set<number> }[] = [];
+  const placed: Placed[] = [];
+  for (const node of ordered) {
+    const year = yearOf(node);
+    const span = node.kind === 'question' ? [node.lane, node.lane + 1] : [node.lane];
+    let row = rows.findIndex(item => item.year === year && span.every(lane => !item.lanes.has(lane)));
+    if (row < 0) {
+      row = rows.findIndex(item => item.year !== null && year !== null && item.year > year);
+      if (row < 0) row = rows.length;
+      rows.splice(row, 0, { year, lanes: new Set() });
+      placed.forEach(item => { if (item.row >= row) item.row += 1; });
+    }
+    span.forEach(lane => rows[row].lanes.add(lane));
+    placed.push({ node, year, row, x: 0, y: 0, width: node.kind === 'question' ? NODE_W + LANE : NODE_W });
+  }
+  placed.forEach(item => { item.x = GUTTER + item.node.lane * LANE + 6; item.y = item.row * ROW + 10; });
+  const lanes = Math.max(0, ...nodes.map(node => node.lane + (node.kind === 'question' ? 2 : 1)));
+  const bands: { name: string; from: number; to: number }[] = [];
+  rows.forEach((row, index) => {
+    const name = row.year === null ? '传说' : eraAt(eras, row.year)?.name || (eras && row.year < eras[0].startYear ? '史前' : '');
+    const last = bands[bands.length - 1];
+    if (last && last.name === name) last.to = index;
+    else bands.push({ name, from: index, to: index });
+  });
+  return { placed, rows, bands, width: GUTTER + lanes * LANE + 8, height: rows.length * ROW + 16 };
+}
+
+/** 当前年份在树里的纵向位置：在相邻两排之间按年份插值。 */
+function cursorY(rows: { year: number | null }[], year: number) {
+  const dated = rows.map((row, index) => ({ year: row.year, y: index * ROW + 10 + NODE_H / 2 })).filter(item => item.year !== null) as { year: number; y: number }[];
+  if (!dated.length) return null;
+  if (year < dated[0].year) return dated[0].y - ROW / 2;
+  for (let i = 0; i < dated.length - 1; i += 1) {
+    const a = dated[i], b = dated[i + 1];
+    if (year >= a.year && year < b.year) return b.year === a.year ? a.y : a.y + ((year - a.year) / (b.year - a.year)) * (b.y - a.y);
+  }
+  return dated[dated.length - 1].y + ROW / 2;
+}
+
+function TopicTree({ view, registry, year, eras, selected, onNode }: {
+  view: TopicView; registry: ObjectTypeRegistry | null; year: number; eras: Chronology['eras'] | undefined; selected: string; onNode: (node: TopicNode) => void;
+}) {
+  const layout = useMemo(() => layoutTree(view, eras), [view, eras]);
+  const [asked, setAsked] = useState('');
+  const objects = useMemo(() => new Map(view.objects.map(item => [item.id, item])), [view]);
+  const claims = useMemo(() => new Map(view.claims.map(item => [item.id, item])), [view]);
+  const byObject = new Map(layout.placed.filter(item => item.node.objectId).map(item => [item.node.objectId!, item]));
+  const byNode = new Map(layout.placed.map(item => [item.node.id, item]));
+  const edges = view.relations.filter(item => item.relationType !== 'exemplified_by' && byObject.has(item.fromId) && byObject.has(item.toId));
+  const cursor = cursorY(layout.rows, year);
+  const curve = (x1: number, y1: number, x2: number, y2: number) => {
+    const bend = Math.max(16, (y2 - y1) / 2);
+    return `M${x1},${y1} C${x1},${y1 + bend} ${x2},${y2 - bend} ${x2},${y2}`;
+  };
+  const question = layout.placed.find(item => item.node.id === asked);
+  return <div className="tree-scroll">
+    <div className="tree" style={{ width: layout.width, height: layout.height }}>
+      <svg className="tree-lines" width={layout.width} height={layout.height} aria-hidden="true">
+        {layout.bands.map((band, index) => <g key={`${band.name}-${band.from}`} className={index % 2 ? 'band is-alt' : 'band'}>
+          <rect x={0} y={band.from * ROW} width={layout.width} height={(band.to - band.from + 1) * ROW + (index === layout.bands.length - 1 ? 16 : 0)} />
+        </g>)}
+        {layout.placed.filter(item => item.node.kind === 'question').flatMap(item => (item.node.attach || []).map(id => {
+          const target = byNode.get(id);
+          if (!target) return null;
+          const from = { x: item.x + item.width / 2, y: item.y + NODE_H / 2 };
+          const to = { x: target.x + target.width / 2, y: target.y + NODE_H / 2 };
+          return <line key={`${item.node.id}-${id}`} className="tree-ask" x1={from.x} y1={from.y} x2={to.x} y2={to.y} />;
+        }))}
+        {edges.map(edge => {
+          const from = byObject.get(edge.fromId)!, to = byObject.get(edge.toId)!;
+          const interpreted = edge.claimIds.every(id => claims.get(id)?.kind === 'interpretation');
+          return <path key={edge.id} className={`tree-edge ${edge.relationType === 'influenced' ? 'is-influence' : ''} ${interpreted ? 'is-interpreted' : ''}`}
+            d={curve(from.x + NODE_W / 2, from.y + NODE_H, to.x + NODE_W / 2, to.y)} markerEnd="url(#tree-arrow)" />;
+        })}
+        <defs><marker id="tree-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" /></marker></defs>
+        {cursor !== null && <line className="tree-cursor" x1={0} x2={layout.width} y1={cursor} y2={cursor} />}
+      </svg>
+      {layout.bands.map(band => {
+        const height = (band.to - band.from + 1) * ROW - 12;
+        return <span key={`${band.name}-${band.from}`} className="tree-era"
+          style={{ top: band.from * ROW + 6, height, fontSize: Math.min(13, Math.floor(height / Math.max(1, band.name.length))) }}>{band.name}</span>;
+      })}
+      {layout.placed.map(item => {
+        const later = item.year !== null && item.year > year;
+        if (item.node.kind === 'question') {
+          return <button key={item.node.id} type="button" className={`tree-ask-node ${asked === item.node.id ? 'is-open' : ''} ${later ? 'is-later' : ''}`}
+            style={{ left: item.x, top: item.y, width: item.width }} aria-expanded={asked === item.node.id}
+            onClick={() => setAsked(asked === item.node.id ? '' : item.node.id)}>
+            <i aria-hidden="true">问</i><span>{item.node.title}</span>
+          </button>;
+        }
+        const object = item.node.objectId ? objects.get(item.node.objectId) : undefined;
+        return <button key={item.node.id} type="button" className={`tree-node ${item.node.main ? 'is-main' : ''} ${selected === item.node.objectId ? 'is-selected' : ''} ${later ? 'is-later' : ''}`}
+          style={{ left: item.x, top: item.y, width: NODE_W, height: NODE_H }} onClick={() => onNode(item.node)}>
+          <Seal registry={registry} type={object?.type || ''} size="sm" /><span>{object?.name || item.node.objectId}</span>
+        </button>;
+      })}
+      {question && <div className="tree-ask-text paper" style={{ left: Math.min(question.x, layout.width - 260), top: question.y + NODE_H + 6 }}>
+        <p>{question.node.text}</p>
+        {question.node.claimIds.length > 0 && <CitedClaims claims={claimsOf(view, question.node.claimIds)} view={view} />}
+      </div>}
+    </div>
+  </div>;
+}
+
+/** 文明透镜：首页是专题图版；进入专题后，有树的显示专题树，有分节的显示文章。 */
+export function CultureLens({ registry, year, chronology, topicId, view, viewError, focusId, onTopic, onNode, onOpen, onYear, onClose }: {
+  registry: ObjectTypeRegistry | null; year: number; chronology: Chronology | null; topicId: string; view: TopicView | null; viewError: boolean;
+  focusId: string; onTopic: (id: string) => void; onNode: (node: TopicNode) => void; onOpen: (id: string) => void; onYear: (year: number) => void; onClose: () => void;
 }) {
   const { data: listed, error } = useTopics(true);
-  const topics = listed && [...listed].sort((a, b) => (a.year ?? Infinity) - (b.year ?? Infinity));
-  const [chosen, setChosen] = useState('');
-  useEffect(() => { if (!chosen && topics?.length) setChosen(topics[0].id); }, [topics, chosen]);
-  const { data: view, error: viewError } = useTopic(chosen || null);
   const [open, setOpen] = useState<number | null>(null);
-  useEffect(() => setOpen(null), [chosen]);
-  const claims = new Map((view?.claims || []).map(item => [item.id, item]));
-  const objects = new Map((view?.objects || []).map(item => [item.id, item]));
-  const topic = view?.topic;
-
-  return <LensSheet title="文明" onClose={onClose}>
-    {error && <p className="lens-muted">专题暂不可读。</p>}
-    {topics && !topics.length && <p className="lens-muted">暂无专题。</p>}
-    {topics && topics.length > 1 && <div className="lens-tabs" role="tablist">
-      {topics.map((item, index) => <span key={item.id} className="lens-tab-item">
-        {index > 0 && <i aria-hidden="true" />}
-        <button type="button" role="tab" aria-selected={item.id === chosen} onClick={() => setChosen(item.id)}>{item.title}</button>
-      </span>)}
-    </div>}
+  const topic = view?.topic.id === topicId ? view.topic : null;
+  if (!topicId) {
+    return <LensSheet title="文明" onClose={onClose} className="is-wide">
+      {error && <p className="lens-muted">专题暂不可读。</p>}
+      {listed && !listed.length && <p className="lens-muted">暂无专题。</p>}
+      {listed && listed.length > 0 && <Plates topics={listed} onTopic={onTopic} />}
+    </LensSheet>;
+  }
+  const first = topic?.nodes.filter(node => node.main && node.objectId)
+    .sort((a, b) => (view!.years[a.id] ?? -Infinity) - (view!.years[b.id] ?? -Infinity))[0];
+  return <LensSheet title="文明" onClose={onClose} className={topic?.nodes.length ? 'is-tree' : undefined}>
+    <button type="button" className="text-button topic-home" onClick={() => onTopic('')}><span aria-hidden="true">‹</span> 全部专题</button>
     {viewError && <p className="lens-muted">这个专题暂不可读。</p>}
+    {!topic && !viewError && <p className="lens-muted">正在展开专题…</p>}
     {topic && view && <article className="topic">
-      <header>
+      <header className={topic.plate ? 'has-plate' : undefined}>
+        {topic.plate && <img className="topic-plate" src={`/${topic.plate}`} alt="" />}
         <h3>{topic.title}</h3>
         <p className="topic-question">{topic.researchQuestion}</p>
         {topic.summary && <p className="topic-summary">{topic.summary}</p>}
-        {topic.scope && <p className="folio-note"><b>口径</b>{topic.scope}</p>}
         <div className="topic-actions">
-          {topic.year != null && topic.year !== year && <button type="button" className="text-button" onClick={() => onYear(topic.year!)}>转到 {compactYear(topic.year)} 年</button>}
+          {first && <button type="button" className="brush-button" onClick={() => onNode(first)}>顺 读</button>}
+          {!topic.nodes.length && topic.year != null && topic.year !== year && <button type="button" className="text-button" onClick={() => onYear(topic.year!)}>转到 {compactYear(topic.year)} 年</button>}
         </div>
       </header>
+      {topic.nodes.length > 0 && <TopicTree view={view} registry={registry} year={year} eras={chronology?.eras} selected={focusId} onNode={onNode} />}
+      {topic.scope && <p className="folio-note topic-scope"><b>口径</b>{topic.scope}</p>}
       {topic.sections.map((section, index) => {
-        const cited = section.claimIds.flatMap(id => (claims.has(id) ? [claims.get(id)!] : []));
+        const cited = claimsOf(view, section.claimIds);
         return <section key={section.title} className="topic-section">
           <h4>{section.title}</h4>
           <p>{section.text}</p>
@@ -85,14 +232,99 @@ export function CultureLens({ registry, year, onOpen, onYear, onClose }: {
           {open === index && <CitedClaims claims={cited} view={view} />}
         </section>;
       })}
-      {topic.objectIds.length > 0 && <section className="topic-section">
+      {!topic.nodes.length && topic.objectIds.length > 0 && <section className="topic-section">
         <h4>相关对象</h4>
         <div className="topic-objects">
-          {topic.objectIds.map(id => <button key={id} type="button" onClick={() => onOpen(id)}>
-            <Seal registry={registry} type={objects.get(id)?.type || ''} size="sm" />{objects.get(id)?.name || id}
-          </button>)}
+          {topic.objectIds.map(id => {
+            const object = view.objects.find(item => item.id === id);
+            return <button key={id} type="button" onClick={() => onOpen(id)}>
+              <Seal registry={registry} type={object?.type || ''} size="sm" />{object?.name || id}
+            </button>;
+          })}
         </div>
       </section>}
     </article>}
   </LensSheet>;
+}
+
+/* ---------- 卷宗里的“本节” ---------- */
+
+/** 一个节点在专题里的位置：整理文字、图片、源流与前后节。 */
+export interface NodeContext {
+  view: TopicView; node: TopicNode; index: number; total: number;
+  previous?: TopicNode; next?: TopicNode; exemplars: KnowledgeObject[];
+  sources: { node: TopicNode; relation: string }[]; targets: { node: TopicNode; relation: string }[];
+}
+
+export function nodeContext(view: TopicView | null, objectId: string): NodeContext | null {
+  if (!view || !objectId) return null;
+  const node = view.topic.nodes.find(item => item.objectId === objectId);
+  if (!node) return null;
+  const yearOf = (item: TopicNode) => view.years[item.id] ?? item.year ?? -Infinity;
+  const main = view.topic.nodes.filter(item => item.main && item.objectId).sort((a, b) => yearOf(a) - yearOf(b));
+  const all = view.topic.nodes.filter(item => item.objectId).sort((a, b) => yearOf(a) - yearOf(b) || a.lane - b.lane);
+  const at = main.findIndex(item => item.id === node.id);
+  const nodeOf = new Map(view.topic.nodes.filter(item => item.objectId).map(item => [item.objectId!, item]));
+  const objects = new Map(view.objects.map(item => [item.id, item]));
+  const lines = view.relations.filter(item => item.relationType !== 'exemplified_by');
+  return {
+    view, node, index: all.findIndex(item => item.id === node.id) + 1, total: all.length,
+    previous: at > 0 ? main[at - 1] : undefined, next: at >= 0 ? main[at + 1] : undefined,
+    exemplars: view.relations.filter(item => item.relationType === 'exemplified_by' && item.fromId === objectId)
+      .flatMap(item => (objects.has(item.toId) ? [objects.get(item.toId)!] : [])),
+    sources: lines.filter(item => item.toId === objectId && nodeOf.has(item.fromId)).map(item => ({ node: nodeOf.get(item.fromId)!, relation: item.relationType === 'influenced' ? '受其影响' : '源出' })),
+    targets: lines.filter(item => item.fromId === objectId && nodeOf.has(item.toId)).map(item => ({ node: nodeOf.get(item.toId)!, relation: item.relationType === 'influenced' ? '影响' : '演变为' })),
+  };
+}
+
+function Figure({ item, label, onOpen }: { item: Media; label?: string; onOpen?: () => void }) {
+  const page = safeSourceUrl(item.pageUrl);
+  return <figure className="node-figure">
+    <img src={`/${item.file}`} alt={item.caption} loading="lazy" />
+    <figcaption>
+      {label && onOpen && <button type="button" className="text-button" onClick={onOpen}>{label}</button>}
+      <span>{item.caption}</span>
+      <small>{[item.creator, item.license].filter(Boolean).join(' · ')}{page && <> · <a href={page} target="_blank" rel="noreferrer">来源 ↗</a></>}</small>
+    </figcaption>
+  </figure>;
+}
+
+export function NodeSection({ context, registry, onNode, onOpen, onTopic }: {
+  context: NodeContext; registry: ObjectTypeRegistry | null; onNode: (node: TopicNode) => void; onOpen: (id: string) => void; onTopic: (topicId: string, nodeId: string) => void;
+}) {
+  const { view, node } = context;
+  const [cited, setCited] = useState(false);
+  const objects = new Map(view.objects.map(item => [item.id, item]));
+  const nameOf = (item: TopicNode) => (item.objectId ? objects.get(item.objectId)?.name : item.title) || item.id;
+  const shown = [node.objectId!, ...context.exemplars.map(item => item.id)];
+  const images = shown.flatMap(id => view.media.filter(item => item.objectId === id && item.file)
+    .sort((a, b) => Number(b.primary) - Number(a.primary)).map(item => ({ item, owner: id })));
+  const links = shown.flatMap(id => view.media.filter(item => item.objectId === id && !item.file));
+  const also = view.alsoIn[node.objectId!] || [];
+  return <section className="node-section">
+    <Eyebrow aside={<span className="count">{context.index}/{context.total}</span>}>{view.topic.title} · 本节</Eyebrow>
+    <p className="node-text">{node.text}<EvidenceMark onClick={() => setCited(!cited)} label="查看所据" /></p>
+    {cited && <CitedClaims claims={claimsOf(view, node.claimIds)} view={view} />}
+    {images.length > 0 && <div className="node-figures">
+      {images.map(({ item, owner }) => <Figure key={item.id} item={item}
+        label={owner !== node.objectId ? objects.get(owner)?.name : undefined} onOpen={owner !== node.objectId ? () => onOpen(owner) : undefined} />)}
+    </div>}
+    {(context.sources.length > 0 || context.targets.length > 0) && <ul className="node-lines">
+      {[...context.sources, ...context.targets].map(item => <li key={`${item.relation}-${item.node.id}`}>
+        <small>{item.relation}</small>
+        <button type="button" onClick={() => onNode(item.node)}><Seal registry={registry} type={objects.get(item.node.objectId!)?.type || ''} size="sm" />{nameOf(item.node)}</button>
+      </li>)}
+    </ul>}
+    {context.exemplars.length > 0 && images.every(({ owner }) => owner === node.objectId) && <p className="node-examples">
+      <small>例见</small>{context.exemplars.map(item => <button key={item.id} type="button" className="text-button" onClick={() => onOpen(item.id)}>{item.name}</button>)}
+    </p>}
+    {links.length > 0 && <ul className="node-links">
+      {links.map(item => { const url = safeSourceUrl(item.pageUrl); return url ? <li key={item.id}><a href={url} target="_blank" rel="noreferrer">{item.caption} ↗</a></li> : null; })}
+    </ul>}
+    {also.length > 0 && <p className="node-examples"><small>亦见</small>{also.map(item => <button key={item.topicId} type="button" className="text-button" onClick={() => onTopic(item.topicId, item.nodeId)}>{item.title}</button>)}</p>}
+    <div className="node-steps">
+      {context.previous ? <button type="button" className="text-button" onClick={() => onNode(context.previous!)}><span aria-hidden="true">‹ </span>{nameOf(context.previous)}</button> : <span />}
+      {context.next && <button type="button" className="text-button" onClick={() => onNode(context.next!)}>{nameOf(context.next)}<span aria-hidden="true"> ›</span></button>}
+    </div>
+  </section>;
 }
