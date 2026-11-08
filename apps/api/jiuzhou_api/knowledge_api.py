@@ -19,6 +19,7 @@ from jiuzhou_api.domain import (
     Evidence,
     HistoricalObject,
     HistoricalTime,
+    Media,
     ObjectDescription,
     ObjectName,
     Relation,
@@ -378,15 +379,6 @@ def source_record(source_id: str, store: Store) -> dict[str, Any]:
     return record(store, "sources", source_id)
 
 
-class TopicView(Contract):
-    topic: Topic
-    objects: list[HistoricalObject]
-    claims: list[Claim]
-    evidence: list[Evidence]
-    editions: list[Edition]
-    sources: list[Source]
-
-
 class TourView(Contract):
     tour: Tour
     objects: list[HistoricalObject]
@@ -394,19 +386,6 @@ class TourView(Contract):
     evidence: list[Evidence]
     editions: list[Edition]
     sources: list[Source]
-
-
-@router.get("/topics", response_model=list[Topic])
-def topics(store: Store) -> list[dict[str, Any]]:
-    return store.listing("topics")
-
-
-@router.get("/topics/{topic_id}", response_model=TopicView)
-def topic(topic_id: str, store: Store) -> dict[str, Any]:
-    result = store.composition("topics", topic_id)
-    if result is None:
-        raise HTTPException(status_code=404, detail="本库尚未收录这个专题。")
-    return result
 
 
 @router.get("/tours", response_model=list[Tour])
@@ -421,3 +400,41 @@ def tour(tour_id: str, store: Store) -> dict[str, Any]:
         raise HTTPException(status_code=404, detail="本库尚未收录这条导览。")
     return result
 
+
+
+class TopicListing(Topic):
+    node_count: int
+    start_year: int | None
+    end_year: int | None
+
+
+class TopicCrossing(Contract):
+    topic_id: str
+    title: str
+    node_id: str
+
+
+class TopicView(Contract):
+    topic: Topic
+    years: dict[str, int | None]
+    objects: list[HistoricalObject]
+    relations: list[Relation]
+    claims: list[Claim]
+    evidence: list[Evidence]
+    editions: list[Edition]
+    sources: list[Source]
+    media: list[Media]
+    also_in: dict[str, list[TopicCrossing]]
+
+
+@router.get("/topics", response_model=list[TopicListing])
+def topics(store: Store) -> list[dict[str, Any]]:
+    return store.topic_listing()
+
+
+@router.get("/topics/{topic_id}", response_model=TopicView)
+def topic(topic_id: str, store: Store) -> dict[str, Any]:
+    result = store.topic_view(topic_id)
+    if result is None:
+        raise HTTPException(status_code=404, detail="本库尚未收录这个专题。")
+    return result

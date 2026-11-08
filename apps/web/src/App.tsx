@@ -349,7 +349,7 @@ export function App() {
 
   const sourceUrl = safeSourceUrl(index?.dataset.sourceUrl);
   /* 透镜：年表、关系等浮在地图上的主面板；打开对象只改焦点（年表另改年份），不丢坐标 */
-  const lensTabs: { id: LensId; label: string }[] = [{ id: 'map', label: '地图' }, { id: 'chronicle', label: '年表' }, { id: 'people', label: '关系' }, { id: 'sources', label: '史料' }, { id: 'culture', label: '文明' }, { id: 'periods', label: '目录' }];
+  const lensTabs: { id: LensId; label: string }[] = [{ id: 'map', label: '地图' }, { id: 'chronicle', label: '年表' }, { id: 'people', label: '关系' }, { id: 'culture', label: '文明' }];
   const setLensView = (id: LensId) => { update({ lens: id }); setNowOpen(false); };
   const openFromLens = (id: string, year?: number) => { setTrail([]); update(year !== undefined && year !== state.year ? { focus: id, year } : { focus: id }); };
 

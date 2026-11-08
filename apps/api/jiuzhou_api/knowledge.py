@@ -15,6 +15,7 @@ from jiuzhou_api.domain import (
     HistoricalTime,
     HistoricalYear,
     Identifier,
+    Media,
     ObjectDescription,
     ObjectTypeRegistry,
     Relation,
@@ -102,6 +103,7 @@ class KnowledgeBundle(Contract):
     topics: list[Topic] = Field(default_factory=list)
     tours: list[Tour] = Field(default_factory=list)
     descriptions: list[ObjectDescription] = Field(default_factory=list)
+    media: list[Media] = Field(default_factory=list)
     batches: list[ImportBatch] = Field(default_factory=list)
 
     def validate_graph(self, registry: ObjectTypeRegistry) -> None:
@@ -122,6 +124,7 @@ class KnowledgeBundle(Contract):
         topics = index(self.topics, "topic")
         index(self.tours, "tour")
         index(self.descriptions, "description")
+        index(self.media, "media")
         types = {item.id: item for item in registry.types}
         relation_types = {item.id: item for item in registry.relation_types}
 
@@ -246,3 +249,28 @@ class KnowledgeBundle(Contract):
                     require(ident, objects, tour.id)
                 for ident in step.claim_ids:
                     require(ident, claims, tour.id)
+        for item in self.media:
+            if item.import_batch_id:
+                require(item.import_batch_id, batches, item.id)
+            require(item.object_id, objects, item.id)
+            if item.source_id:
+                require(item.source_id, sources, item.id)
+        orders = [topic.order for topic in self.topics if topic.order is not None]
+        if len(set(orders)) != len(orders):
+            raise ValueError("Topics need distinct orders")
+        for topic in self.topics:
+            nodes = {node.id: node for node in topic.nodes}
+            if len(nodes) != len(topic.nodes):
+                raise ValueError(f"{topic.id}: duplicate node identifiers")
+            placed = [node.object_id for node in topic.nodes if node.object_id]
+            if len(set(placed)) != len(placed):
+                raise ValueError(f"{topic.id}: an object appears twice in one tree")
+            for node in topic.nodes:
+                context = f"{topic.id}/{node.id}"
+                if node.object_id:
+                    require(node.object_id, objects, context)
+                for ident in node.claim_ids:
+                    require(ident, claims, context)
+                for ident in node.attach:
+                    if ident not in nodes or ident == node.id:
+                        raise ValueError(f"{context}: attachment must be another node in this tree")
