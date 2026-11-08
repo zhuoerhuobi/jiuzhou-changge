@@ -292,7 +292,7 @@ def import_knowledge(
     for file in paths:
         extra = KnowledgeBundle.model_validate_json(file.read_text(encoding="utf-8"))
         for collection in (*("objects", "claims", "relations", "sources", "editions", "evidence"),
-                           "map_records", "topics", "tours", "descriptions", "batches"):
+                           "map_records", "topics", "tours", "descriptions", "media", "batches"):
             existing = {item.id: item for item in getattr(bundle, collection)}
             for item in getattr(extra, collection):
                 if item.id in existing:
