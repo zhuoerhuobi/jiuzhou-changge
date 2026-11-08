@@ -18,7 +18,7 @@
 
 `data/knowledge/early-ming-society.json` 是 M2 的专题资料，不新增对象，只给已有对象补主张与关系：黄册与里甲 9 条、卫所制 7 条（均出《明史》卷七十七食货志一、卷九十兵志二），人物之间的归附与亲属关系 10 条（出卷一百二十二至一百三十二及卷三百八本传）。洪武二十六年的户口数记为明朝政权的 `registeredHouseholds`（户）与 `registeredPopulation`（口），都司卫所数记为卫所制的 `unitCount`，单位写设置名称；口径（官方登记数、制度规定数，不等于实际人口或实有兵额）写在限定说明里。原文未系年的不补年代。来源与版本复用元末明初样板的登记。同一文件收录两个专题（户籍与赋役：黄册与里甲；军户与卫所），整理文字由 AI（Claude）依已收录主张编写，`authoring.aiAssisted` 为 true，每节列出所据主张。另收导览“从红巾到洪武”九步（1351—1393），每步设定年份与焦点，只引用已收录主张，同样标为 AI 辅助。
 
-`data/knowledge/ming-refinement.json` 是明代样板的精修：不新增对象，给已收录的明代人物补字、籍贯、庙号、年号、谥号共 109 条属性主张（出《明史》本纪篇首、即位条与列传卒后赠谥段，引句与固定 oldid 的原文逐字核对；字与籍贯复用原身份主张的定位），并为元末明初与明中后期全部 121 个对象及明朝、南明、大顺、重庆府写了概述。概述由 Claude 依所引主张整理，`authoring.aiAssisted` 为 true。同批清理了明代三个资料包里套话式的限定说明与证据判断，修正应天府、北京的名称沿革，合并三条重复的参与关系并补上角色。
+`data/knowledge/ming-refinement.json` 是明代样板的精修：不新增对象，给已收录的明代人物补字、籍贯、庙号、年号、谥号共 109 条属性主张（出《明史》本纪篇首、即位条与列传卒后赠谥段，引句与固定 oldid 的原文逐字核对；字与籍贯复用原身份主张的定位），并为元末明初与明中后期全部 121 个对象及明朝、南明、大顺、重庆府写了概述。概述是一段完整的叙事，由 Claude 依所引主张与《明史》本纪、列传等篇章撰写，`passages` 列出所据篇章，`authoring.aiAssisted` 为 true。同批清理了明代三个资料包里套话式的限定说明与证据判断，修正应天府、北京的名称沿革，合并三条重复的参与关系并补上角色。
 
 样板整理对象用 `ym-` 前缀保持稳定身份；其中地点与CHGIS治所的跨来源对应通过单独的 interpretation 主张明确记录，原编号保存在 externalIds 和证据定位中，不改变或自动合并已有地图对象。
 
@@ -71,7 +71,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并�
 | Claim | statement、kind、subjectId，可选 property/value（文本、数值与单位、时间、对象）、relatedIds、validTime、certainty、reviewStatus |
 | Relation | relationType、fromId、toId、validTime、claimIds（至少一条）；participated 可另带 participation |
 | Evidence / Edition / Source | 证据定位到卷、篇、页与版本；来源与版本分别登记权利 |
-| ObjectDescription | objectId、text、claimIds（至少一条）、authoring；说明这个对象是什么，只概括所引主张 |
+| ObjectDescription | objectId、text、claimIds（至少一条）、passages（所据篇章：editionId + 卷与篇名）、authoring；用一段叙事说明这个对象是什么，依所引主张与所据篇章撰写 |
 | Topic / Tour | 专题与导览，引用对象和主张；`authoring` 记录整理方法与是否由 AI 辅助 |
 
 **类型登记表**列出对象类型（id、名称、单字类型印、时间形态、空间形态、常用属性）与关系类型（名称、反向名称、允许的起止类型、是否对称）。新增类型只改登记表，接口校验 id 与类型印唯一、属性和关系引用的类型都已登记。首批对象类型：
@@ -99,7 +99,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并�
 
 Topic 字段：title、researchQuestion、summary、scope（地域、年代与统计口径的总说明）、year（打开专题时的页面纪年，可空）、objectIds、sections、authoring。每节 `{title, text, claimIds}`，claimIds 至少一条；text 是整理文字，不是史料原文。Tour 字段：title、summary、topicId（可空）、steps（至少一步）、reviewStatus、authoring；每步 `{title, text, year, focusId, objectIds, claimIds}`，text 只串联所引主张，不新增史实，year 不为 0。`authoring` 为 `{method, aiAssisted, note}`，记录整理方法，界面不显示。导入时校验专题、导览引用的对象、主张、专题与批次都已收录。
 
-关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称。
+关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空；所据篇章的版本与来源并入 editions、sources）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称。
 
 ## 历代年表
 
