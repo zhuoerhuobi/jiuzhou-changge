@@ -6,7 +6,7 @@ import type { Territory } from '../territories';
 import type { TerritoryEntityDetail } from './catalog';
 import type { ObjectTypeRegistry } from './catalog';
 import {
-  careerSteps, covers, eventPlaces, eventSides, nameAt, nearestRecordedYear, pointNear, propertyFacts, timeBounds,
+  careerSteps, covers, eventPlaces, eventSides, lineageSteps, nameAt, nearestRecordedYear, placeEvents, pointNear, propertyFacts, timeBounds,
   type CareerStep, type Dossier, type PropertyFact, type RelatedObjects, type Side,
 } from './knowledge';
 import { spanLabel, compactYear } from './time';
@@ -29,12 +29,18 @@ export interface ObjectView {
   pigment?: string;
   span?: { label: string; start: number; end: number; original?: string; hasEvidence?: boolean };
   facts: ObjectFact[];
+  /** 概述：说明这是什么，整理自所引主张。 */
+  description?: string;
   /** 带属性的主张，同一属性的不同说法并列。 */
   properties?: PropertyFact[];
   /** 事件的参与者，按阵营分列。 */
   sides?: Side[];
   /** 人物、政权等参与过的事件。 */
   career?: CareerStep[];
+  /** 政权的世系。 */
+  lineage?: CareerStep[];
+  /** 地点上发生的事件。 */
+  here?: CareerStep[];
   versions?: ObjectVersions;
   notes: ObjectNote[];
   sources: SourceLink[];
@@ -75,8 +81,8 @@ export function territoryView(territory: Territory, year: number, pigment: strin
     pigment,
     span: period ? { label: '勘正分期', start: period.startYear, end: period.endYear, hasEvidence: period.sources.length > 0 } : undefined,
     facts: [
-      { label: '本年所示疆域', value: spanLabel(item.startYear, item.endYear), note: '源图记录' },
-      { label: '边界性质', value: item.kind === 'relation' ? '势力范围概图' : '来源概图', note: '未逐段复原' },
+      { label: '本年所示疆域', value: spanLabel(item.startYear, item.endYear) },
+      { label: '边界性质', value: item.kind === 'relation' ? '势力范围概图' : '来源概图' },
       ...(period ? [] : [{ label: '分期', value: '分期待补', missing: true }]),
     ],
     versions: detail && detail.records.length > 1 ? {
@@ -138,12 +144,45 @@ export function placeView(place: HistoricalPlace): ObjectView {
 const mapTypes = new Set(['polity', 'place', 'division']);
 const titleProperties = ['imperialTitle', 'nobleTitle', 'title'];
 
+/** 卷宗里来自知识库的部分：概述、属性、世系、经历、此地发生。地图图层的对象也用它补全概要。 */
+function knowledgeParts(dossier: Dossier, year: number, registry: ObjectTypeRegistry | null, related: RelatedObjects | null) {
+  const object = dossier.object;
+  /* 属性值指向的对象（如都城）与关系里的相邻对象，都按本年名称显示 */
+  const names = new Map([...(dossier.references || []), ...(related?.objects || [])].map(item => [item.id, nameAt(item, year)]));
+  return {
+    description: dossier.description?.text,
+    properties: propertyFacts(dossier, registry, year, names),
+    career: object.type !== 'event' && related ? careerSteps(object.id, related, year) : undefined,
+    lineage: object.type === 'polity' && related ? lineageSteps(object.id, related, year) : undefined,
+    here: (object.type === 'place' || object.type === 'division') && related ? placeEvents(object.id, related, year) : undefined,
+  };
+}
+
+/** 地图图层视图并入同一对象的知识库卷宗。 */
+export function withKnowledge(view: ObjectView, dossier: Dossier | null, year: number, registry: ObjectTypeRegistry | null, related: RelatedObjects | null): ObjectView {
+  if (!dossier || dossier.object.id !== view.ref.id) return view;
+  return { ...view, ...knowledgeParts(dossier, year, registry, related) };
+}
+
+/** 人物的生卒：取生年、卒年属性的第一条记载。 */
+function lifeSpan(dossier: Dossier): ObjectView['span'] {
+  const year = (property: string) => {
+    const claim = dossier.claims.find(item => item.property === property && item.value?.time);
+    return claim ? timeBounds(claim.value!.time)?.start ?? null : null;
+  };
+  const birth = year('birth');
+  const death = year('death');
+  if (birth !== null && death !== null) return { label: '生卒', start: birth, end: death, hasEvidence: true };
+  if (death !== null) return { label: '卒', start: death, end: death, hasEvidence: true };
+  if (birth !== null) return { label: '生', start: birth, end: birth, hasEvidence: true };
+  return undefined;
+}
+
 /**
  * 知识库里的对象（人物、事件、制度，以及本年地图上没有记录的政权、地点）只用卷宗说话。
  */
 export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTypeRegistry | null, related: RelatedObjects | null): ObjectView {
   const object = dossier.object;
-  const names = new Map((related?.objects || []).map(item => [item.id, item.name]));
   const times = [object.validTime, ...dossier.claims.map(claim => claim.validTime), ...object.footprints.map(item => item.validTime)];
   const bounds = times.map(timeBounds).filter((item): item is { start: number; end: number } => Boolean(item && item.start !== null && item.end !== null));
   const nearestYear = nearestRecordedYear(times, year);
@@ -152,13 +191,16 @@ export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTy
   const strictPoint = pointNear(object, year, true);
   const first = bounds.length ? Math.min(...bounds.map(item => item.start)) : null;
   const last = bounds.length ? Math.max(...bounds.map(item => item.end)) : null;
-  const properties = propertyFacts(dossier, registry, year, names);
+  const parts = knowledgeParts(dossier, year, registry, related);
+  const properties = parts.properties;
   const title = nameAt(object, here ? year : nearestYear ?? year);
   const isMapType = mapTypes.has(object.type);
 
-  /* 副标题：人物用当年的称号、爵位或帝号；其他对象用当年的别名 */
-  const titles = properties.filter(item => titleProperties.includes(item.id))
-    .flatMap(item => item.values.filter(value => value.current).map(value => value.text));
+  /* 副标题：人物用庙号、年号与当年的称号、爵位或帝号；其他对象用当年的别名 */
+  const valuesOf = (id: string, currentOnly: boolean) => properties.filter(item => item.id === id)
+    .flatMap(item => item.values.filter(value => !currentOnly || value.current).map(value => value.text));
+  const titles = [...valuesOf('templeName', false), ...valuesOf('eraName', false),
+    ...titleProperties.flatMap(id => valuesOf(id, true))];
   const otherNames = [...new Set(object.names.filter(name => covers(name.validTime, year) || !name.validTime).map(name => name.name))].filter(name => name !== title);
   const facts: ObjectFact[] = [];
   if (isMapType) {
@@ -183,11 +225,10 @@ export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTy
     span: eventTime && eventTime.start !== null ? {
       label: '时间', start: eventTime.start, end: eventTime.end ?? eventTime.start,
       original: object.validTime?.originalText, hasEvidence: dossier.claims.length > 0,
-    } : undefined,
+    } : object.type === 'person' ? lifeSpan(dossier) : undefined,
     facts,
-    properties,
+    ...parts,
     sides: object.type === 'event' && related ? eventSides(object.id, related) : undefined,
-    career: object.type !== 'event' && related ? careerSteps(object.id, related, year) : undefined,
     versions: isMapType && ranges.length > 1 && first !== null && last !== null ? {
       label: `收录记录 · ${ranges.length} 段`, start: first, end: last, current: year, items: ranges,
     } : undefined,

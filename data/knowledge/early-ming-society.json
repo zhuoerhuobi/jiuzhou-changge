@@ -13,7 +13,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文叙于洪武十四年黄册条之前，未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-hutie"
       ],
@@ -82,7 +82,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-four-copies"
       ],
@@ -99,7 +99,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文作“其後”，所述为后来的情况，未系年，不限于明初。",
+      "qualifiers": "原文作“其後”。",
       "evidenceIds": [
         "ems-evidence-white-registers"
       ],
@@ -116,7 +116,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-household-classes"
       ],
@@ -133,7 +133,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-village-elders"
       ],
@@ -159,7 +159,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "官方登记数，地域为明朝所辖“天下”。《明史》称户口之数“增減不一，其可考者”如此，不等于实际人口，也不能直接与其他朝代的数字比较。",
+      "qualifiers": "官方登记数。",
       "evidenceIds": [
         "ems-evidence-households-1393"
       ],
@@ -193,7 +193,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "官方登记数，地域为明朝所辖“天下”。《明史》称户口之数“增減不一，其可考者”如此，不等于实际人口，也不能直接与其他朝代的数字比较。",
+      "qualifiers": "官方登记数。",
       "evidenceIds": [
         "ems-evidence-population-1393"
       ],
@@ -218,7 +218,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文作“天下既定”之后的编制大略，未系年；是规定的编制，不等于各卫实有人数。",
+      "qualifiers": "规定的编制。",
       "evidenceIds": [
         "ems-evidence-weisuo-size"
       ],
@@ -235,7 +235,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-weisuo-recruit"
       ],
@@ -261,7 +261,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "洪武二十六年确定的设置数，是制度规定，不等于实有兵额；《明史》称成祖以后多所增改。",
+      "qualifiers": "制度规定的设置数；《明史》称成祖以后多所增改。",
       "evidenceIds": [
         "ems-evidence-count-dusi-1393"
       ],
@@ -293,7 +293,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "洪武二十六年确定的设置数，是制度规定，不等于实有兵额；《明史》称成祖以后多所增改。",
+      "qualifiers": "制度规定的设置数；《明史》称成祖以后多所增改。",
       "evidenceIds": [
         "ems-evidence-count-liushousi-1393"
       ],
@@ -325,7 +325,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "洪武二十六年确定的设置数，是制度规定，不等于实有兵额；《明史》称成祖以后多所增改。",
+      "qualifiers": "制度规定的设置数；《明史》称成祖以后多所增改。",
       "evidenceIds": [
         "ems-evidence-count-wei-1393"
       ],
@@ -357,7 +357,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "洪武二十六年确定的设置数，是制度规定，不等于实有兵额；《明史》称成祖以后多所增改。",
+      "qualifiers": "制度规定的设置数；《明史》称成祖以后多所增改。",
       "evidenceIds": [
         "ems-evidence-count-suo-1393"
       ],
@@ -380,7 +380,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "是规定的比例，不代表各地实际执行情况；原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-military-farms"
       ],
@@ -425,7 +425,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文紧接至正十二年投奔一事，未单独系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-zhu-marries-ma"
       ],
@@ -444,7 +444,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文以年龄记，未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-xu-da-joins"
       ],
@@ -491,7 +491,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文作“郭子興初起”，未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-tang-joins"
       ],
@@ -511,7 +511,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-li-shanchang-joins"
       ],
@@ -530,7 +530,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-liu-ji-joins"
       ],
@@ -549,7 +549,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-mu-ying-adopted"
       ],
@@ -568,7 +568,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-lan-chang-kin"
       ],
@@ -587,7 +587,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "姻亲关系；《明史》将胡惟庸列入奸臣传，书中的评价与指控不等于已经证实。原文未系年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ems-evidence-hu-li-marriage"
       ],
@@ -1122,7 +1122,7 @@
       "title": "户籍与赋役：黄册与里甲",
       "researchQuestion": "明初国家怎样登记户口、编排赋役？官方户口数字能说明什么，不能说明什么？",
       "summary": "洪武十四年起，明朝以里甲编户、以黄册登记丁粮，作为征发赋役的依据。",
-      "scope": "材料以《明史·食货志一》为主，是清修史书对明代制度的概括。所记是制度规定和官方登记，不等于各地的实际执行，也不等于实际人口。",
+      "scope": "材料以《明史·食货志一》为主。",
       "year": 1381,
       "objectIds": [
         "ym-institution-yellow-registers",
@@ -1132,7 +1132,7 @@
       "sections": [
         {
           "title": "户帖与户籍",
-          "text": "《明史》把户口登记放在黄册之前叙述：户籍上交户部，户帖发给民户，上面写明姓名、年岁和居地。原文没有写出设立的年份。",
+          "text": "《明史》把户口登记放在黄册之前叙述：户籍上交户部，户帖发给民户，上面写明姓名、年岁和居地。",
           "claimIds": [
             "ems-claim-hutie"
           ]
@@ -1164,7 +1164,7 @@
         },
         {
           "title": "洪武二十六年的户口数",
-          "text": "《明史》记洪武二十六年（1393）天下户 10,652,870、口 60,545,812。这是官方登记的数字，《明史》自己说户口之数“增减不一”，这只是“可考者”。登记数不等于实际人口；本库还没有收录可以对照的其他材料。",
+          "text": "《明史》记洪武二十六年（1393）天下户 10,652,870、口 60,545,812。这是官方登记的数字；《明史》称户口之数“增减不一”，所录是“可考者”。",
           "claimIds": [
             "ems-claim-households-1393",
             "ems-claim-population-1393"
@@ -1185,7 +1185,7 @@
       "title": "军户与卫所",
       "researchQuestion": "明初的军队怎样组织、怎样供养？军户的身份与一般民户有什么不同？",
       "summary": "明初以卫所编军，军士出自世代承袭的军户，并在驻地屯田自养。",
-      "scope": "材料以《明史》兵志二、食货志一为主。卫所数、编制人数和屯田比例都是制度规定，不等于实有兵额，也不代表各地的实际执行。",
+      "scope": "材料以《明史》兵志二、食货志一为主。",
       "year": 1393,
       "objectIds": [
         "ym-institution-wei-suo",
@@ -1221,7 +1221,7 @@
         },
         {
           "title": "屯田养兵",
-          "text": "军屯由卫所管领：边地军士三分守城、七分屯种，内地二分守城、八分屯种；每名军士受田五十亩为一分。这是规定的比例，原文没有写出年份。",
+          "text": "军屯由卫所管领：边地军士三分守城、七分屯种，内地二分守城、八分屯种；每名军士受田五十亩为一分。",
           "claimIds": [
             "ems-claim-military-farms"
           ]
@@ -1241,7 +1241,7 @@
       "updatedAt": "2026-11-06T13:30:00Z",
       "importBatchId": "early-ming-tour-v1",
       "title": "从红巾到洪武",
-      "summary": "九步走过本库收录的元末明初：从颍州起事、群雄相争，到明初的户籍与军制。每一步只用已收录的记载，并列出所据。",
+      "summary": "九步走过本库收录的元末明初：从颍州起事、群雄相争，到明初的户籍与军制。",
       "topicId": null,
       "reviewStatus": "draft",
       "authoring": {
@@ -1266,7 +1266,7 @@
         },
         {
           "title": "投奔郭子兴",
-          "text": "至正十二年（1352），郭子兴据濠州，朱元璋前往投奔，被收于帐下；郭子兴又把所抚养的马公之女嫁给他。濠州本库暂无可靠点位，地图上不标。",
+          "text": "至正十二年（1352），郭子兴据濠州，朱元璋前往投奔，被收于帐下；郭子兴又把所抚养的马公之女嫁给他。",
           "year": 1352,
           "focusId": "ym-person-zhu-yuanzhang",
           "objectIds": [
@@ -1302,7 +1302,7 @@
         },
         {
           "title": "韩林儿之死",
-          "text": "至正二十六年（1366），韩林儿死，死因记载不一：《明史》本传以“或曰”记廖永忠沉舟，《庚申外史》记遇风浪舟没，《国初群雄事略》转引《通鉴博论》记廖永忠沉舟。几种说法并列，本库不裁定。",
+          "text": "至正二十六年（1366），韩林儿死，死因记载不一：《明史》本传以“或曰”记廖永忠沉舟，《庚申外史》记遇风浪舟没，《国初群雄事略》转引《通鉴博论》记廖永忠沉舟。",
           "year": 1366,
           "focusId": "ym-event-han-death-1366",
           "objectIds": [
@@ -1316,7 +1316,7 @@
         },
         {
           "title": "明朝建立",
-          "text": "洪武元年（1368），朱元璋在应天即帝位，定应天为南京。同年徐达率军入元都，元帝此前已北走。大都本库暂无可靠点位，地图上不标。",
+          "text": "洪武元年（1368），朱元璋在应天即帝位，定应天为南京。同年徐达率军入元都，元帝此前已北走。",
           "year": 1368,
           "focusId": "ym-event-dadu-1368",
           "objectIds": [
@@ -1330,7 +1330,7 @@
         },
         {
           "title": "胡惟庸案与罢中书省",
-          "text": "洪武十三年（1380），《明史》记胡惟庸等以谋反罪被诛，随后罢中书省、废丞相。谋反是官修史书所记的罪名，不等于已经证实。",
+          "text": "洪武十三年（1380），《明史》记胡惟庸等以谋反罪被诛，随后罢中书省、废丞相。",
           "year": 1380,
           "focusId": "ym-event-hu-case-1380",
           "objectIds": [
@@ -1355,7 +1355,7 @@
         },
         {
           "title": "户口与卫所",
-          "text": "洪武二十六年（1393），《明史》记天下在籍户 10,652,870、口 60,545,812；同年定天下内外卫 329、守御千户所 65。前者是官方登记数，后者是制度规定的设置数，都不等于实际人口或实有兵额。详见文明专题。",
+          "text": "洪武二十六年（1393），《明史》记天下在籍户 10,652,870、口 60,545,812；同年定天下内外卫 329、守御千户所 65。详见文明专题。",
           "year": 1393,
           "focusId": "ym-institution-wei-suo",
           "objectIds": [

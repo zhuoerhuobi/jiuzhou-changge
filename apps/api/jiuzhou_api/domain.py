@@ -345,6 +345,15 @@ class Authoring(Contract):
     note: str = ""
 
 
+class ObjectDescription(Record):
+    """A short curated account of what an object is, summarising the cited claims."""
+
+    object_id: Identifier
+    text: str = Field(min_length=1, description="整理文字，只概括所引主张，不新增史实")
+    claim_ids: list[Identifier] = Field(min_length=1)
+    authoring: Authoring
+
+
 class TopicSection(Contract):
     """Curated prose that summarises the cited claims; it is not source text."""
 

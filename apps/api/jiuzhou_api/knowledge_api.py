@@ -19,6 +19,7 @@ from jiuzhou_api.domain import (
     Evidence,
     HistoricalObject,
     HistoricalTime,
+    ObjectDescription,
     ObjectName,
     Relation,
     Source,
@@ -94,6 +95,8 @@ class Dossier(Contract):
     evidence: list[Evidence]
     editions: list[Edition]
     sources: list[Source]
+    references: list[HistoricalObject] = []
+    description: ObjectDescription | None = None
 
 
 class ClaimProvenance(Contract):
@@ -103,8 +106,16 @@ class ClaimProvenance(Contract):
     sources: list[Source]
 
 
+class ObjectLabel(Contract):
+    subject_id: str
+    property: str
+    text: str
+    valid_time: HistoricalTime | None = None
+
+
 class RelatedObjects(Page[Relation]):
     objects: list[HistoricalObject]
+    labels: list[ObjectLabel] = []
 
 
 class PointGeometry(Contract):

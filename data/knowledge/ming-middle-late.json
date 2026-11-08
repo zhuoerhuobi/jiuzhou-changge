@@ -1163,7 +1163,7 @@
           "year": 1402
         }
       },
-      "qualifiers": "以都城失守为在位终界，不表示材料已证实建文帝在该日死亡；所引本纪同时保留出亡之说。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-di-reign",
@@ -1293,7 +1293,7 @@
           "year": 1449
         }
       },
-      "qualifiers": "八月土木战败被留瓦剌与九月遥尊分开记录，不把被俘写成已死。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-qiyu-reign",
@@ -1327,7 +1327,7 @@
           "year": 1457
         }
       },
-      "qualifiers": "在位终界取正月迎上皇复位，不延至二月被废或死亡。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-qizhen-second-reign",
@@ -1744,7 +1744,7 @@
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
       },
-      "qualifiers": "三十岁不用于倒推生年。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-yunwen-fire-record",
@@ -1772,7 +1772,7 @@
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
       },
-      "qualifiers": "此为本纪所记燕王方面举动，不据该记载另填建文帝确切卒年；本纪另有出亡之说。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-yunwen-escape-record",
@@ -1798,7 +1798,7 @@
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
       },
-      "qualifiers": "与火中出帝后尸的叙事分别保存，未裁定其后下落或卒年。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-jingnan-opening",
@@ -1912,7 +1912,7 @@
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
       },
-      "qualifiers": "只录此次使团往还，不把后续多次奉使合为连续航行。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-beijing-capital-decree",
@@ -2005,7 +2005,7 @@
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
       },
-      "qualifiers": "“北狩”为材料用语，记录被围师溃后皇帝留于瓦剌的口径，不表示其死亡。"
+      "qualifiers": "“北狩”是史书对英宗被俘的讳称。"
     },
     {
       "id": "m10-claim-early-tumu-reaction",
@@ -2208,7 +2208,7 @@
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
       },
-      "qualifiers": "按该条复辟场景所指的北京南宫区分身份，未补建筑坐标或范围。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-beijing-name",
@@ -2237,7 +2237,7 @@
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
       },
-      "qualifiers": "复用既有大都地点表示同城前后名称，不补造坐标或疆域。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-early-ming-capital",
@@ -2349,7 +2349,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "显示名取明穆宗；本页名讳含现代校字模板，身份引句避开校字，不据校注裁定用字。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-late-yijun-identity",
@@ -2474,7 +2474,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "在位终点原记嘉靖四十五年十二月，候选1566—1567；不是断为1566年或1567年确定卒日。",
+      "qualifiers": "",
       "validTime": {
         "originalText": "正德十六年四月癸卯即位至嘉靖四十五年十二月庚子崩",
         "start": {
@@ -2507,7 +2507,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "即位原记嘉靖四十五年十二月，候选1566—1567；范围下界1566不表示已校定在公历1566年即位。",
+      "qualifiers": "",
       "validTime": {
         "originalText": "嘉靖四十五年十二月壬子即位至隆庆六年五月庚戌崩",
         "start": {
@@ -3198,7 +3198,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "此条只记录本纪终局说法；与1592起兵一起限定事件覆盖范围，不表示1592—1599连续交战。",
+      "qualifiers": "",
       "validTime": {
         "originalText": "万历二十六年十一月至十二月朝鲜平",
         "start": {
@@ -3234,7 +3234,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "事件通名为萨尔浒之战；所引本纪逐条记分路出塞及战败，不据现代校注替换其月日、地名。",
+      "qualifiers": "",
       "validTime": {
         "originalText": "万历四十七年二月四路出塞及三月杜松战死",
         "start": {
@@ -3316,7 +3316,7 @@
         "certainty": "certain",
         "conversionBasis": "建文元年对应1399年；引文记起兵后居守事项，不把全过程写为无间断任期。"
       },
-      "qualifiers": "参与仅指本传所记辅世子居守，不表示亲临战阵。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-yao-guangxiao-office",
@@ -3370,7 +3370,7 @@
         "certainty": "certain",
         "conversionBasis": "按所引本传明载的明朝年号与年次对应公元年；永乐元年1403、洪熙元年1425、正统元年1436、正德元年1506。仅存年精度，不换算月日，不按卒龄倒推生年。"
       },
-      "qualifiers": "本传三月入觐后记寻卒，不把入觐日当作卒日；不据八十四岁倒推生年。",
+      "qualifiers": "",
       "property": "death",
       "value": {
         "valueType": "time",
@@ -3691,7 +3691,7 @@
         "certainty": "certain",
         "conversionBasis": "宣德五年为1430年，本条记录该年奉命而非以奉命年推定全部返航终期；未补原文未明载的返航日期。"
       },
-      "qualifiers": "六月仅系奉命时间；本段后文的返航未另系年，不表示1430年当年已还。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-yu-qian-identity",
@@ -3793,7 +3793,7 @@
         "certainty": "certain",
         "conversionBasis": "景泰八年改元天顺元年为1457年，只存年精度，不将所据史书的定罪作为独立证实的谋反事实。"
       },
-      "qualifiers": "此条只记录该传中的定罪与处刑叙事，不据罪名认定谋反为事实。",
+      "qualifiers": "",
       "property": "death",
       "value": {
         "valueType": "time",
@@ -3896,7 +3896,7 @@
         "m10-evidence-people-wang-shouren-teaching-1",
         "m10-evidence-people-wang-shouren-teaching-2"
       ],
-      "qualifiers": "仅记录列传所述学说与称谓，不用本传所载五十七岁倒推生年；其卒于南安的段落未明载纪年，未补卒年。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-late-xu-jie-identity",
@@ -3960,7 +3960,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "所引段落未单独系任首辅年，不补确年或完整任期。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-late-xu-jie-death",
@@ -4093,7 +4093,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "本传此段未明载卒年，不从居家数年倒推确切年。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-late-zhang-juzheng-identity",
@@ -4157,7 +4157,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "所引段落未单独标设法年，不据通行年份补定确年。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-late-zhang-juzheng-death",
@@ -4174,7 +4174,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "该本传死亡段未直接标年，不从任相载数或年龄倒算卒年。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-late-hai-rui-identity",
@@ -4321,7 +4321,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "本传此任命句未系确年，不按后续战事年次倒推。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-late-qi-jiguang-recruit",
@@ -4562,7 +4562,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "谋叛是材料所记法司定罪，非本库已证实的行为判断。",
+      "qualifiers": "",
       "validTime": {
         "originalText": "崇祯三年八月磔于市",
         "start": {
@@ -4648,7 +4648,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "该段未直接系重修落成之年，不把前后叙述顺序改写为确定年份。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-people-late-gu-xiancheng-death",
@@ -4764,7 +4764,7 @@
           "year": 1645
         }
       },
-      "qualifiers": "正月称王与四月称帝分开；终界只取本传李自成死讯范围，死因另列异说，不等同大顺余部在该年全部结束。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-shun-polity",
@@ -4845,7 +4845,7 @@
         "certainty": "certain",
         "conversionBasis": "依所引材料年号及上下文年次对应公元年：崇祯元年1628、顺治元年1644；仅按年整理，不换算公历月日，不由年龄倒推。"
       },
-      "qualifiers": "本传以“或曰”并载另一死因，未裁定两说，验尸难辨另照录。",
+      "qualifiers": "",
       "property": "death",
       "value": {
         "valueType": "time",
@@ -4886,7 +4886,7 @@
         "certainty": "certain",
         "conversionBasis": "依所引材料年号及上下文年次对应公元年：崇祯元年1628、顺治元年1644；仅按年整理，不换算公历月日，不由年龄倒推。"
       },
-      "qualifiers": "本传以“或曰”并载另一死因，未裁定两说，验尸难辨另照录。",
+      "qualifiers": "",
       "property": "death",
       "value": {
         "valueType": "time",
@@ -4977,7 +4977,7 @@
           "year": 1646
         }
       },
-      "qualifiers": "按本传称大西国王及即位措辞；顺治三年段未系月，保留原年次，不补十二月。终界只记张献忠在位，不等同其部众全部消失。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-xi-polity",
@@ -5138,7 +5138,7 @@
           "year": 1645
         }
       },
-      "qualifiers": "在位终界取被执，不补本传未载的死亡年份；本批以既有南明地图对象聚合，不裁定各争立者正统。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-south-foundation",
@@ -5230,7 +5230,7 @@
           "year": 1646
         }
       },
-      "qualifiers": "这里只记材料所载拥立与被执死；不把同属南明对象的时序自动改为单线继位。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-tang-seat",
@@ -5319,7 +5319,7 @@
           "year": 1647
         }
       },
-      "qualifiers": "本传只载被执，未载当场死亡；未据后世日期补卒年。被执终界保留1646—1647候选，且与永历并立，不排成绍武之后永历的正常继位。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-gui-identity",
@@ -5368,7 +5368,7 @@
           "year": 1662
         }
       },
-      "qualifiers": "在位记载按本传拥立至死亡整理；不把1662年领袖终界等同全部反清势力终结。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-south-terminal",
@@ -5396,7 +5396,7 @@
         "certainty": "certain",
         "conversionBasis": "承本段顺治十八年五月、十二月后的明年四月，对应顺治十九年1662年；不换算公历日。"
       },
-      "qualifiers": "这里只支持既有南明年表以永历之终作1662年分期，未断所有抗清活动同时终结。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-lu-monitor",
@@ -5414,7 +5414,7 @@
       "evidenceIds": [
         "m10-evidence-terminal-lu-monitor-1"
       ],
-      "qualifiers": "该段未明监国起年，不据后世通行年次补起讫，也不造完整ruled关系。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-lu-flight",
@@ -5443,7 +5443,7 @@
         "certainty": "certain",
         "conversionBasis": "依所引材料年号及上下文年次对应公元年：崇祯元年1628、顺治元年1644；仅按年整理，不换算公历月日，不由年龄倒推。"
       },
-      "qualifiers": "离绍兴不等同监国身份正式结束，未由此填监国终年。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-lu-death-record",
@@ -5460,7 +5460,7 @@
         "m10-evidence-terminal-lu-death-record-1",
         "m10-evidence-terminal-lu-death-record-2"
       ],
-      "qualifiers": "本段未系年月，保留此说而不填卒年；未在本批核对其他材料。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-beijing-fall-event",
@@ -5523,7 +5523,7 @@
         "certainty": "certain",
         "conversionBasis": "依所引材料年号及上下文年次对应公元年：崇祯元年1628、顺治元年1644；仅按年整理，不换算公历月日，不由年龄倒推。"
       },
-      "qualifiers": "本纪的明亡指1644年北京朝廷终局；另以既有南明对象存随后拥立，不将其抹去。"
+      "qualifiers": ""
     },
     {
       "id": "m10-claim-terminal-meishan-place",
@@ -5553,7 +5553,7 @@
         "certainty": "certain",
         "conversionBasis": "依所引材料年号及上下文年次对应公元年：崇祯元年1628、顺治元年1644；仅按年整理，不换算公历月日，不由年龄倒推。"
       },
-      "qualifiers": "同次北京终局的两篇分别用万岁山、煤山名，不补现代坐标。"
+      "qualifiers": ""
     }
   ],
   "relations": [
@@ -6093,6 +6093,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
+      },
+      "participation": {
+        "role": "燕王，举兵者",
+        "sideId": null
       }
     },
     {
@@ -6104,7 +6108,8 @@
       "fromId": "m10-person-zheng-he",
       "toId": "m10-event-zheng-he-voyage-1405",
       "claimIds": [
-        "m10-claim-early-voyage-dispatch"
+        "m10-claim-early-voyage-dispatch",
+        "m10-claim-people-zheng-he-first-voyage"
       ],
       "validTime": {
         "originalText": "永乐三年六月己卯",
@@ -6115,6 +6120,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
+      },
+      "participation": {
+        "role": "率舟师出使",
+        "sideId": null
       }
     },
     {
@@ -6163,6 +6172,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
+      },
+      "participation": {
+        "role": "车驾被围，被俘",
+        "sideId": null
       }
     },
     {
@@ -6196,7 +6209,8 @@
       "fromId": "m10-person-yu-qian",
       "toId": "m10-event-beijing-defense-1449",
       "claimIds": [
-        "m10-claim-early-beijing-defense-command"
+        "m10-claim-early-beijing-defense-command",
+        "m10-claim-people-yu-qian-defense"
       ],
       "validTime": {
         "originalText": "正统十四年十月",
@@ -6207,6 +6221,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
+      },
+      "participation": {
+        "role": "提督诸营",
+        "sideId": null
       }
     },
     {
@@ -6251,6 +6269,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
+      },
+      "participation": {
+        "role": "被迎复位",
+        "sideId": null
       }
     },
     {
@@ -6696,7 +6718,8 @@
       "fromId": "m10-person-wang-shouren",
       "toId": "m10-event-ningwang-rebellion",
       "claimIds": [
-        "m10-claim-late-ningwang-defeat"
+        "m10-claim-late-ningwang-defeat",
+        "m10-claim-people-wang-shouren-ningwang"
       ],
       "validTime": {
         "originalText": "正德十四年七月复南昌及樵舍擒宸濠",
@@ -6707,6 +6730,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "按本纪明代年号起年顺承对应公元年：弘治元年1488、正德元年1506、嘉靖元年1522、隆庆元年1567、万历元年1573、泰昌元年1620、天启元年1621、崇祯元年1628；即位年与次年改元分开，只到年精度，不换算月日，不由年龄倒算。"
+      },
+      "participation": {
+        "role": "率兵平定",
+        "sideId": null
       }
     },
     {
@@ -6817,6 +6844,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "建文元年对应1399年；引文记起兵后居守事项，不把全过程写为无间断任期。"
+      },
+      "participation": {
+        "role": "辅世子居守",
+        "sideId": null
       }
     },
     {
@@ -6942,28 +6973,6 @@
       }
     },
     {
-      "id": "m10-relation-people-zheng-he-first-voyage-participated",
-      "createdAt": "2026-11-07T07:01:46+00:00",
-      "updatedAt": "2026-11-07T07:01:46+00:00",
-      "importBatchId": "ming-middle-late-curation-v1",
-      "relationType": "participated",
-      "fromId": "m10-person-zheng-he",
-      "toId": "m10-event-zheng-he-voyage-1405",
-      "claimIds": [
-        "m10-claim-people-zheng-he-first-voyage"
-      ],
-      "validTime": {
-        "originalText": "永乐三年六月奉命通使西洋",
-        "start": {
-          "era": "CE",
-          "year": 1405
-        },
-        "precision": "year",
-        "certainty": "certain",
-        "conversionBasis": "按所引本传明载的明朝年号与年次对应公元年；永乐元年1403、洪熙元年1425、正统元年1436、正德元年1506。仅存年精度，不换算月日，不按卒龄倒推生年。"
-      }
-    },
-    {
       "id": "m10-relation-people-zheng-he-nanjing-served",
       "createdAt": "2026-11-07T07:01:46+00:00",
       "updatedAt": "2026-11-07T07:01:46+00:00",
@@ -7052,28 +7061,6 @@
       }
     },
     {
-      "id": "m10-relation-people-yu-qian-defense-participated",
-      "createdAt": "2026-11-07T07:01:46+00:00",
-      "updatedAt": "2026-11-07T07:01:46+00:00",
-      "importBatchId": "ming-middle-late-curation-v1",
-      "relationType": "participated",
-      "fromId": "m10-person-yu-qian",
-      "toId": "m10-event-beijing-defense-1449",
-      "claimIds": [
-        "m10-claim-people-yu-qian-defense"
-      ],
-      "validTime": {
-        "originalText": "正统十四年十月京师之战",
-        "start": {
-          "era": "CE",
-          "year": 1449
-        },
-        "precision": "year",
-        "certainty": "certain",
-        "conversionBasis": "本传明年秋土木失陷后顺叙九月景帝立、十月御敌，属正统十四年1449年；不改写为次年景泰元年。"
-      }
-    },
-    {
       "id": "m10-relation-people-wang-shouren-longchang-served",
       "createdAt": "2026-11-07T07:01:46+00:00",
       "updatedAt": "2026-11-07T07:01:46+00:00",
@@ -7103,28 +7090,6 @@
       "relationType": "served",
       "fromId": "m10-person-wang-shouren",
       "toId": "cliopatria-c5139bd2ce946639",
-      "claimIds": [
-        "m10-claim-people-wang-shouren-ningwang"
-      ],
-      "validTime": {
-        "originalText": "正德十四年六月至七月平宁王",
-        "start": {
-          "era": "CE",
-          "year": 1519
-        },
-        "precision": "year",
-        "certainty": "certain",
-        "conversionBasis": "本传先明标正德元年，后顺叙十一年、十四年；正德十四年为1519年。只存年精度，不将编纂后评价当作独立结论。"
-      }
-    },
-    {
-      "id": "m10-relation-people-wang-shouren-ningwang-participated",
-      "createdAt": "2026-11-07T07:01:46+00:00",
-      "updatedAt": "2026-11-07T07:01:46+00:00",
-      "importBatchId": "ming-middle-late-curation-v1",
-      "relationType": "participated",
-      "fromId": "m10-person-wang-shouren",
-      "toId": "m10-event-ningwang-rebellion",
       "claimIds": [
         "m10-claim-people-wang-shouren-ningwang"
       ],
@@ -7643,6 +7608,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "依所引材料年号及上下文年次对应公元年：崇祯元年1628、顺治元年1644；仅按年整理，不换算公历月日，不由年龄倒推。"
+      },
+      "participation": {
+        "role": "攻城一方",
+        "sideId": null
       }
     },
     {
@@ -7665,6 +7634,10 @@
         "precision": "year",
         "certainty": "certain",
         "conversionBasis": "依所引材料年号及上下文年次对应公元年：崇祯元年1628、顺治元年1644；仅按年整理，不换算公历月日，不由年龄倒推。"
+      },
+      "participation": {
+        "role": "自缢于煤山",
+        "sideId": null
       }
     }
   ],
@@ -7676,7 +7649,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·成祖本纪一》（卷五）· oldid 2594618（底本待核）",
+      "label": "维基文库 · 《明史·成祖本纪一》（卷五）· oldid 2594618",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594618",
@@ -7692,7 +7665,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·成祖本纪二》（卷六）· oldid 2594619（底本待核）",
+      "label": "维基文库 · 《明史·成祖本纪二》（卷六）· oldid 2594619",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594619",
@@ -7708,7 +7681,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·成祖本纪三》（卷七）· oldid 2594620（底本待核）",
+      "label": "维基文库 · 《明史·成祖本纪三》（卷七）· oldid 2594620",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594620",
@@ -7724,7 +7697,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·仁宗本纪》（卷八）· oldid 2594621（底本待核）",
+      "label": "维基文库 · 《明史·仁宗本纪》（卷八）· oldid 2594621",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594621",
@@ -7740,7 +7713,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·宣宗本纪》（卷九）· oldid 2594622（底本待核）",
+      "label": "维基文库 · 《明史·宣宗本纪》（卷九）· oldid 2594622",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594622",
@@ -7756,7 +7729,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·英宗前纪》（卷十）· oldid 2594623（底本待核）",
+      "label": "维基文库 · 《明史·英宗前纪》（卷十）· oldid 2594623",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594623",
@@ -7772,7 +7745,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·景帝本纪》（卷十一）· oldid 2594653（底本待核）",
+      "label": "维基文库 · 《明史·景帝本纪》（卷十一）· oldid 2594653",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594653",
@@ -7788,7 +7761,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·英宗后纪》（卷十二）· oldid 2594665（底本待核）",
+      "label": "维基文库 · 《明史·英宗后纪》（卷十二）· oldid 2594665",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594665",
@@ -7804,7 +7777,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·宪宗本纪一》（卷十三）· oldid 2594669（底本待核）",
+      "label": "维基文库 · 《明史·宪宗本纪一》（卷十三）· oldid 2594669",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594669",
@@ -7820,7 +7793,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·宪宗本纪二》（卷十四）· oldid 2594628（底本待核）",
+      "label": "维基文库 · 《明史·宪宗本纪二》（卷十四）· oldid 2594628",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594628",
@@ -7836,7 +7809,7 @@
       "updatedAt": "2026-11-07T06:57:08+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·孝宗本纪》（卷十五）· oldid 2594630（底本待核）",
+      "label": "维基文库 · 《明史·孝宗本纪》（卷十五）· oldid 2594630",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594630",
@@ -7852,7 +7825,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·武宗本纪》（卷十六）· oldid 2594631（底本待核）",
+      "label": "维基文库 · 《明史·武宗本纪》（卷十六）· oldid 2594631",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594631",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7866,7 +7839,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·世宗本纪一》（卷十七）· oldid 2594632（底本待核）",
+      "label": "维基文库 · 《明史·世宗本纪一》（卷十七）· oldid 2594632",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594632",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7880,7 +7853,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·世宗本纪二》（卷十八）· oldid 2594633（底本待核）",
+      "label": "维基文库 · 《明史·世宗本纪二》（卷十八）· oldid 2594633",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594633",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7894,7 +7867,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·穆宗本纪》（卷十九）· oldid 2594635（底本待核）",
+      "label": "维基文库 · 《明史·穆宗本纪》（卷十九）· oldid 2594635",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594635",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7908,7 +7881,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·神宗本纪一》（卷二十）· oldid 2594636（底本待核）",
+      "label": "维基文库 · 《明史·神宗本纪一》（卷二十）· oldid 2594636",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594636",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7922,7 +7895,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·光宗本纪》、《明史·神宗本纪二》（卷二十一）· oldid 2594637（底本待核）",
+      "label": "维基文库 · 《明史·光宗本纪》、《明史·神宗本纪二》（卷二十一）· oldid 2594637",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594637",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7936,7 +7909,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·熹宗本纪》（卷二十二）· oldid 2594638（底本待核）",
+      "label": "维基文库 · 《明史·熹宗本纪》（卷二十二）· oldid 2594638",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594638",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7950,7 +7923,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·庄烈帝本纪一》（卷二十三）· oldid 2594639（底本待核）",
+      "label": "维基文库 · 《明史·庄烈帝本纪一》（卷二十三）· oldid 2594639",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594639",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7964,7 +7937,7 @@
       "updatedAt": "2026-11-07T06:55:40+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·庄烈帝本纪二》（卷二十四）· oldid 2594640（底本待核）",
+      "label": "维基文库 · 《明史·庄烈帝本纪二》（卷二十四）· oldid 2594640",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594640",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -7978,7 +7951,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·姚广孝传》（卷一百四十五）· oldid 2594765（底本待核）",
+      "label": "维基文库 · 《明史·姚广孝传》（卷一百四十五）· oldid 2594765",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594765",
@@ -7994,7 +7967,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·解缙传》（卷一百四十七）· oldid 2594767（底本待核）",
+      "label": "维基文库 · 《明史·解缙传》（卷一百四十七）· oldid 2594767",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594767",
@@ -8010,7 +7983,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·杨士奇传》（卷一百四十八）· oldid 2594768（底本待核）",
+      "label": "维基文库 · 《明史·杨士奇传》（卷一百四十八）· oldid 2594768",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594768",
@@ -8026,7 +7999,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·于谦传》（卷一百七十）· oldid 2594792（底本待核）",
+      "label": "维基文库 · 《明史·于谦传》（卷一百七十）· oldid 2594792",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594792",
@@ -8042,7 +8015,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·王守仁传》（卷一百九十五）· oldid 2594819（底本待核）",
+      "label": "维基文库 · 《明史·王守仁传》（卷一百九十五）· oldid 2594819",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594819",
@@ -8058,7 +8031,7 @@
       "updatedAt": "2026-11-07T07:01:46+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·郑和传》（卷三百零四）· oldid 7902201（底本待核）",
+      "label": "维基文库 · 《明史·郑和传》（卷三百零四）· oldid 7902201",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻或现代点校底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=7902201",
@@ -8074,7 +8047,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·戚继光传》（卷二百一十二）· oldid 2594838（底本待核）",
+      "label": "维基文库 · 《明史·戚继光传》（卷二百一十二）· oldid 2594838",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594838",
@@ -8090,7 +8063,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·徐阶传》、《明史·高拱传》、《明史·张居正传》（卷二百一十三）· oldid 2602514（底本待核）",
+      "label": "维基文库 · 《明史·徐阶传》、《明史·高拱传》、《明史·张居正传》（卷二百一十三）· oldid 2602514",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2602514",
@@ -8106,7 +8079,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·海瑞传》（卷二百二十六）· oldid 11119346（底本待核）",
+      "label": "维基文库 · 《明史·海瑞传》（卷二百二十六）· oldid 11119346",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=11119346",
@@ -8122,7 +8095,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·顾宪成传》（卷二百三十一）· oldid 2594859（底本待核）",
+      "label": "维基文库 · 《明史·顾宪成传》（卷二百三十一）· oldid 2594859",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594859",
@@ -8138,7 +8111,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·徐光启传》（卷二百五十一）· oldid 2594513（底本待核）",
+      "label": "维基文库 · 《明史·徐光启传》（卷二百五十一）· oldid 2594513",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594513",
@@ -8154,7 +8127,7 @@
       "updatedAt": "2026-11-07T06:55:41+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·袁崇焕传》（卷二百五十九）· oldid 11119347（底本待核）",
+      "label": "维基文库 · 《明史·袁崇焕传》（卷二百五十九）· oldid 11119347",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=11119347",
@@ -8170,7 +8143,7 @@
       "updatedAt": "2026-11-07T06:57:53+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·鲁王传》（卷一百一十六）· oldid 2594733（底本待核）",
+      "label": "维基文库 · 《明史·鲁王传》（卷一百一十六）· oldid 2594733",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594733",
@@ -8186,7 +8159,7 @@
       "updatedAt": "2026-11-07T06:57:53+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·唐王传》（卷一百一十八）· oldid 2625890（底本待核）",
+      "label": "维基文库 · 《明史·唐王传》（卷一百一十八）· oldid 2625890",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2625890",
@@ -8202,7 +8175,7 @@
       "updatedAt": "2026-11-07T06:57:53+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·福王传》、《明史·桂王传》（卷一百二十）· oldid 2595107（底本待核）",
+      "label": "维基文库 · 《明史·福王传》、《明史·桂王传》（卷一百二十）· oldid 2595107",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2595107",
@@ -8218,7 +8191,7 @@
       "updatedAt": "2026-11-07T06:57:53+00:00",
       "importBatchId": "ming-middle-late-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 《明史·李自成传》、《明史·张献忠传》（卷三百九）· oldid 2651593（底本待核）",
+      "label": "维基文库 · 《明史·李自成传》、《明史·张献忠传》（卷三百九）· oldid 2651593",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订，不推定纸本底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2651593",

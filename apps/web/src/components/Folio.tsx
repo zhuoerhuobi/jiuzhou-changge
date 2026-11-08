@@ -169,7 +169,7 @@ function Sides({ sides, registry, onOpen }: { sides: Side[]; registry: ObjectTyp
     <Eyebrow aside={<span className="count">{sides.reduce((sum, side) => sum + side.members.length, 0)}</span>}>{sides.length === 2 ? '对 阵' : '参与者'}</Eyebrow>
     <div className={sides.length === 2 ? 'sides is-versus' : 'sides'}>
       {sides.map(side => <div key={side.id || 'none'} className="side">
-        <h3>{side.name}</h3>
+        {(side.id || sides.length > 1) && <h3>{side.name}</h3>}
         <ul>
           {side.members.map(member => <li key={member.id}>
             <button type="button" onClick={() => onOpen(member.id)}>
@@ -184,12 +184,12 @@ function Sides({ sides, registry, onOpen }: { sides: Side[]; registry: ObjectTyp
   </section>;
 }
 
-/** 经历：参与过的事件按年代排列；同年的不排先后。 */
-function Career({ steps, registry, onOpen }: { steps: CareerStep[]; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void }) {
+/** 年代序列：经历、世系、此地发生，按年代排列；同年的不排先后。 */
+function Career({ title, steps, registry, onOpen }: { title: string; steps: CareerStep[]; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void }) {
   return <section className="career-block">
-    <Eyebrow aside={<span className="count">{steps.length}</span>}>经 历</Eyebrow>
+    <Eyebrow aside={<span className="count">{steps.length}</span>}>{title}</Eyebrow>
     <ol className="career">
-      {steps.map(step => <li key={step.id} className={step.current ? 'is-current' : undefined}>
+      {steps.map(step => <li key={step.key || step.id} className={step.current ? 'is-current' : undefined}>
         <button type="button" onClick={() => onOpen(step.id)}>
           <span className="career-year">{step.start !== null ? compactYear(step.start) : '？'}</span>
           <span className="career-main">
@@ -251,6 +251,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
     </div>
     <div className="folio-body" key={`${view.ref.id}:${active}`}>
       {active === 'summary' && <>
+        {view.description && <p className="folio-lede">{view.description}<EvidenceMark onClick={() => setTab('evidence')} label="查看依据" /></p>}
         <dl className="facts">
           {view.facts.map(fact => <div key={fact.label} className={fact.missing ? 'is-missing' : undefined}>
             <dt>{fact.label}</dt><dd>{fact.value}{fact.note && <small>{fact.note}</small>}</dd>
@@ -258,7 +259,9 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
         </dl>
         {view.properties && view.properties.length > 0 && <Properties facts={view.properties} onEvidence={() => setTab('evidence')} />}
         {view.sides && view.sides.length > 0 && <Sides sides={view.sides} registry={registry} onOpen={openById} />}
-        {view.career && view.career.length > 0 && <Career steps={view.career} registry={registry} onOpen={openById} />}
+        {view.lineage && view.lineage.length > 0 && <Career title="世 系" steps={view.lineage} registry={registry} onOpen={openById} />}
+        {view.career && view.career.length > 0 && <Career title="经 历" steps={view.career} registry={registry} onOpen={openById} />}
+        {view.here && view.here.length > 0 && <Career title="此地发生" steps={view.here} registry={registry} onOpen={openById} />}
         {view.versions && <><Ornament /><VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} /></>}
         {view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('evidence')} />}</p>)}
       </>}
