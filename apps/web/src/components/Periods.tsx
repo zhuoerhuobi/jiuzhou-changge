@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import { periodOf, usePeriods, type ObjectTypeRegistry, type Period } from '../lib/catalog';
 import { spanLabel } from '../lib/time';
 import { LensSheet } from './Lenses';
-import { AuthoringTag } from './Topics';
 
 function Counts({ period, registry }: { period: Period; registry: ObjectTypeRegistry | null }) {
   const coverage = period.coverage;
@@ -32,9 +31,9 @@ export function PeriodsLens({ year, registry, onGo, onClose }: {
   }, [current, opened]);
   useEffect(() => { if (opened) currentRow.current?.scrollIntoView({ block: 'start' }); }, [opened]);
 
-  return <LensSheet title="目录" note="每个时期本库收了什么、没收什么；条数只表示收录量，不表示历史的多少或轻重" onClose={onClose}>
-    {error && <p className="lens-muted">目录暂不可读。地图仍可使用。</p>}
-    {data && !data.knowledgeReady && <p className="lens-muted">知识库暂不可用，下面只列各时期的说明，没有收录条数。</p>}
+  return <LensSheet title="目录" onClose={onClose}>
+    {error && <p className="lens-muted">目录暂不可读。</p>}
+    {data && !data.knowledgeReady && <p className="lens-muted">知识库暂不可用。</p>}
     <ol className="periods">
       {(data?.periods || []).map(period => {
         const expanded = open === period.era;
@@ -45,10 +44,10 @@ export function PeriodsLens({ year, registry, onGo, onClose }: {
             <Counts period={period} registry={registry} />
           </button>
           {expanded && <div className="period-body">
-            {period.note?.summary && <p className="period-summary">{period.note.summary}<AuthoringTag authoring={data!.authoring} /></p>}
+            {period.note?.summary && <p className="period-summary">{period.note.summary}</p>}
             {period.note
               ? <p className="folio-note"><b>收录范围</b>{period.note.scope}</p>
-              : <p className="lens-muted">{hasRecords ? '这个时期的收录范围说明尚未撰写。' : '本库还没有收录这个时期的人物、事件与记载。地图与时间脊仍可浏览。'}</p>}
+              : <p className="lens-muted">{hasRecords ? '' : '暂未收录。'}</p>}
             {period.coverage && period.coverage.works.length > 0 && <div className="period-works">
               <h4>所据材料</h4>
               <ul>
@@ -69,6 +68,5 @@ export function PeriodsLens({ year, registry, onGo, onClose }: {
         </li>;
       })}
     </ol>
-    {data && <p className="lens-foot">条数统计本库已收录、有文字出处的人物、事件、政权等及其记载；一个对象跨两个时期时两边都计。说明文字的整理方式：{data.authoring.method}{data.authoring.note && ` ${data.authoring.note}`}</p>}
   </LensSheet>;
 }

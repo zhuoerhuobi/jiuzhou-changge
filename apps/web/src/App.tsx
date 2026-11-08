@@ -389,7 +389,6 @@ export function App() {
       onSelectDivision={selectDivision} onVisibleDivisions={onVisibleDivisions} onVisibleTerritories={onVisibleTerritories} onCamera={onCamera}
       marks={marks} onSelectObject={onSelectMark}
     />
-    <p className="map-caveat">疆域为来源概图 · 空白不表示无人管辖 · 河道地势为现代地理</p>
 
     <header className="topbar">
       <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera, lens: 'map', tour: '', step: 1 }); }}>

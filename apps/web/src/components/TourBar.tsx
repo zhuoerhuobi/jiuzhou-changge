@@ -3,7 +3,7 @@ import type { ObjectTypeRegistry } from '../lib/catalog';
 import type { TourView } from '../lib/knowledge';
 import { compactYear } from '../lib/time';
 import { CrossIcon, Seal } from './marks';
-import { AuthoringTag, CitedClaims } from './Topics';
+import { CitedClaims } from './Topics';
 
 /**
  * 导览条：一步设定一个年份与焦点，带整理文字和所据主张。
@@ -18,7 +18,7 @@ export function TourBar({ view, error, step, registry, onStep, onOpen, onClose }
   if (!view) return <aside className="tour paper" aria-label="导览">
     <header className="tour-head"><span className="tour-kicker">导览</span>
       <button type="button" className="icon-button" onClick={onClose} aria-label="结束导览"><CrossIcon /></button></header>
-    <p className="lens-muted">{error ? '导览暂不可读。地图仍可使用。' : '正在打开导览…'}</p>
+    <p className="lens-muted">{error ? '导览暂不可读。' : '正在打开导览…'}</p>
   </aside>;
   const { tour } = view;
   const index = Math.min(Math.max(step, 1), tour.steps.length) - 1;
@@ -31,7 +31,7 @@ export function TourBar({ view, error, step, registry, onStep, onOpen, onClose }
   return <aside className="tour paper" aria-label={`导览：${tour.title}`}>
     <header className="tour-head">
       <span className="tour-kicker">导览</span>
-      <b>{tour.title}</b><AuthoringTag authoring={tour.authoring} />
+      <b>{tour.title}</b>
       <button type="button" className="icon-button" onClick={onClose} aria-label="结束导览"><CrossIcon /></button>
     </header>
     <ol className="tour-steps" aria-label="步骤">

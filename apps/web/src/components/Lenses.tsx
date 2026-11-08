@@ -92,11 +92,11 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
   const shownYear = years.reduce<number | null>((best, [value]) => (value <= year ? value : best), null);
   useEffect(() => { current.current?.scrollIntoView({ block: 'nearest' }); }, [shownYear]);
 
-  const note = range ? `${spanLabel(range.start, range.end)} · 同年条目不排先后` : '';
+  const note = range ? spanLabel(range.start, range.end) : '';
   return <LensSheet title="年表" note={note} onClose={onClose}>
     {!range && <p className="lens-muted">正在确定年代范围…</p>}
-    {failed && <p className="lens-muted">知识库暂不可用，年表无法列出。地图仍可使用。</p>}
-    {range && !failed && !years.length && <p className="lens-muted">{events.loading ? '正在整理…' : '这段时间本库还没有收录带年代的记录。'}</p>}
+    {failed && <p className="lens-muted">年表暂不可读。</p>}
+    {range && !failed && !years.length && <p className="lens-muted">{events.loading ? '正在整理…' : '这段时间暂无记录。'}</p>}
     <ol className="chronicle">
       {years.map(([value, entries]) => <li key={value} ref={value === shownYear ? current : undefined} className={value === year ? 'is-current' : ''}>
         <div className="chronicle-year"><b>{compactYear(value)}</b><small>{ganzhi(value)}</small></div>
@@ -111,7 +111,6 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
         </ul>
       </li>)}
     </ol>
-    {years.length > 0 && <p className="lens-foot">只列本库收录、带年代的记录：事件、政权起始、人物生卒、制度与户口等；没有年代的记载不在这里出现。</p>}
   </LensSheet>;
 }
 
@@ -141,22 +140,22 @@ export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, o
     return other?.type !== 'person';
   }).length : 0;
 
-  return <LensSheet title="关系" note="人物之间的关系，每条都有出处；只表示材料记载，不推定长期从属或结盟" onClose={onClose}>
-    {error && <p className="lens-muted">知识库暂不可用，关系无法列出。地图仍可使用。</p>}
+  return <LensSheet title="关系" onClose={onClose}>
+    {error && <p className="lens-muted">关系暂不可读。</p>}
     <div className="people">
       <nav className="people-index" aria-label="人物">
         {eraName && <p className="people-era">{eraName}</p>}
-        {people && !listed?.items.length && <p className="lens-muted">这个时期本库还没有收录人物。</p>}
+        {people && !listed?.items.length && <p className="lens-muted">这个时期暂无人物。</p>}
         {(people?.items || []).map(item => <button key={item.id} type="button" aria-current={item.id === person?.id ? 'true' : undefined} onClick={() => onOpen(item.id)}>{item.name}</button>)}
       </nav>
       <div className="people-main">
-        {!person && people && people.items.length > 0 && <p className="lens-muted">从人物索引里选一位，这里列出这位人物与其他人物的关系。</p>}
+        {!person && people && people.items.length > 0 && <p className="lens-muted">选一位人物。</p>}
         {person && <>
           <div className="people-head">
             <h3><Portrait id={person.id} name={person.name} size="sm" />{person.name}</h3>
             <label><input type="checkbox" checked={onlyCurrent} onChange={event => setOnlyCurrent(event.target.checked)} /> 只看 {compactYear(year)} 年有效</label>
           </div>
-          {related && !groups.length && <p className="lens-muted">{onlyCurrent ? '这一年没有有效的人物关系记录。' : '本库还没有收录这位人物与其他人物的关系。'}</p>}
+          {related && !groups.length && <p className="lens-muted">{onlyCurrent ? '这一年暂无关系。' : '暂无人物关系。'}</p>}
           {groups.map(group => <section key={group.label} className="people-group">
             <h4>{group.label}<small>{group.rows.length}</small></h4>
             <ul>
@@ -221,14 +220,14 @@ export function SourcesLens({ registry, onOpen, onClose }: { registry: ObjectTyp
     return [...groups.values()];
   }, [disputed]);
 
-  return <LensSheet title="史料" note="本库引用的材料与位置。材料有某种说法，不等于说法属实" onClose={onClose}>
+  return <LensSheet title="史料" onClose={onClose}>
     <div className="lens-tabs" role="tablist">
       <button type="button" role="tab" aria-selected={tab === 'works'} onClick={() => setTab('works')}>文献</button>
       <i aria-hidden="true" />
       <button type="button" role="tab" aria-selected={tab === 'variants'} onClick={() => setTab('variants')}>异说{disputed ? ` ${variants.length}` : ''}</button>
     </div>
     {tab === 'works' && <>
-      {error && <p className="lens-muted">知识库暂不可用，史料无法列出。地图仍可使用。</p>}
+      {error && <p className="lens-muted">史料暂不可读。</p>}
       {texts.map(({ source, editions }) => <section key={source.id} className="work">
         <h3>《{source.title}》<small>{source.creators.join('、')}</small></h3>
         {source.coverage && <p className="lens-muted">{source.coverage}</p>}
@@ -246,15 +245,13 @@ export function SourcesLens({ registry, onOpen, onClose }: { registry: ObjectTyp
       </section>)}
       {datasets.length > 0 && <section className="work">
         <h3>数据集</h3>
-        <p className="lens-muted">地图与地名的来源，按记录引用，这里只列条数。</p>
         <ul className="datasets">
           {datasets.map(({ source, editions }) => <li key={source.id}><b>{source.title}</b><span>{editions.reduce((sum, item) => sum + item.claims, 0).toLocaleString('zh-CN')} 条</span></li>)}
         </ul>
       </section>}
     </>}
     {tab === 'variants' && <>
-      {disputedError && <p className="lens-muted">知识库暂不可用，异说无法列出。</p>}
-      <p className="lens-foot">同一件事有不同记载时，各条说法与出处并列，本库不替读者裁定。</p>
+      {disputedError && <p className="lens-muted">异说暂不可读。</p>}
       {variants.map(entries => <section key={entries[0].subject.id} className="variant">
         <h3><button type="button" onClick={() => onOpen(entries[0].subject.id)}><Seal registry={registry} type={entries[0].subject.type} size="sm" />{entries[0].subject.name}</button></h3>
         <div className="variant-claims">
