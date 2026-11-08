@@ -117,6 +117,10 @@ export function App() {
     ...feature, properties: { ...feature.properties, color: pigments[pigmentMap.get(feature.properties.entityId) ?? 0] },
   })), [frame.features, pigmentMap]);
   const pigmentOf = useCallback((territory: Territory) => pigments[pigmentMap.get(territory.properties.entityId) ?? 0], [pigmentMap]);
+  // 换年取数期间地图继续画上一帧，取到后再“化”过去（DESIGN.md“动效”），不闪空。
+  const shownTerritories = useRef(coloredTerritories);
+  if (!frame.loading) shownTerritories.current = coloredTerritories;
+  const mapTerritories = frame.loading ? shownTerritories.current : coloredTerritories;
 
   const query = state.query.trim().toLocaleLowerCase();
   const activePlaces = useMemo(() => placeData?.places.filter(place => place.startYear <= state.year && place.endYear >= state.year) || [], [placeData, state.year]);
@@ -381,9 +385,9 @@ export function App() {
 
   return <main className={`atlas-app ${view ? 'has-folio' : ''} ${state.lens !== 'map' ? 'has-lens' : ''} ${tourActive ? 'has-tour' : ''}`}>
     <HistoryMap
-      places={showPlaces || query ? (query ? placeMatches : activePlaces) : []} territories={coloredTerritories} divisions={divisionFrame.features}
+      places={showPlaces || query ? (query ? placeMatches : activePlaces) : []} territories={mapTerritories} divisions={divisionFrame.features}
       selected={selectedPlace?.id || ''} selectedTerritory={selectedTerritory?.properties.id || ''} selectedDivision={selectedDivision?.properties.id || ''}
-      camera={state.camera} regionBounds={regionBounds} showPlaces={showPlaces || Boolean(query)} showTerritories={showTerritories && !loading && !loadError}
+      camera={state.camera} regionBounds={regionBounds} showPlaces={showPlaces || Boolean(query)} showTerritories={showTerritories && !loadError}
       showDivisions={showDivisions && divisionState === 'ready'} hasVisibleDivisions={divisionListing.hasVisible}
       focusRequest={focusRequest} padding={padding} onSelect={selectPlace} onSelectTerritory={selectTerritory}
       onSelectDivision={selectDivision} onVisibleDivisions={onVisibleDivisions} onVisibleTerritories={onVisibleTerritories} onCamera={onCamera}

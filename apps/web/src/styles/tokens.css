@@ -64,11 +64,14 @@
   --radius-control: 2px;
   --shadow-float: 0 2px 4px rgba(80, 56, 24, 0.08), 0 10px 26px rgba(80, 56, 24, 0.16);
 
-  /* 动 */
+  /* 动（DESIGN.md“动效”）：应、墨、纸、印、化、移 */
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --dur-fast: 120ms;
-  --dur-panel: 200ms;
-  --dur-camera: 700ms;
+  --dur-fast: 120ms;     /* 应：悬停、按下 */
+  --dur-ink: 160ms;      /* 墨：内容替换，只淡入 */
+  --dur-panel: 200ms;    /* 纸：面板进场 */
+  --dur-seal: 240ms;     /* 印：印记压下 */
+  --dur-dissolve: 400ms; /* 化：换年时疆域溶解（地图脚本读取） */
+  --dur-camera: 700ms;   /* 移：镜头（地图脚本读取） */
 
   color-scheme: light;
 }

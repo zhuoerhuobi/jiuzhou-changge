@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Fragment, useEffect, useMemo, useState } from 'react';
 import { objectType, type ObjectTypeRegistry } from '../lib/catalog';
 import {
   certaintyLabel, claimKindLabel, covers, evidenceRelationLabel, nameAt, relationGroups, timeBounds, timeLabel,
@@ -234,6 +234,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       <span className="folio-kicker">卷 宗</span>
       <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
     </header>
+    <Fragment key={view.ref.id}>
     <div className="folio-head">
       {view.type === 'person' && <Portrait id={view.ref.id} name={view.title} />}
       <h2 className={titleClass}>{view.title}</h2>
@@ -241,13 +242,14 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
     </div>
     {view.subtitle && <p className="folio-subtitle">{view.subtitle}</p>}
     {view.span && <p className="folio-span">{view.span.label} {view.span.original && <span className="folio-original">{view.span.original} · </span>}{spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => setTab('evidence')} label="查看依据" />}</p>}
+    </Fragment>
     <div className="folio-tabs" role="tablist" aria-label="卷宗内容">
       <button type="button" role="tab" aria-selected={active === 'summary'} onClick={() => setTab('summary')}>概要</button>
       {hasRelations && <><i aria-hidden="true" /><button type="button" role="tab" aria-selected={active === 'relations'} onClick={() => setTab('relations')}>关系 {related!.total}</button></>}
       <i aria-hidden="true" />
       <button type="button" role="tab" aria-selected={active === 'evidence'} onClick={() => setTab('evidence')}>证据 {evidenceCount}</button>
     </div>
-    <div className="folio-body">
+    <div className="folio-body" key={`${view.ref.id}:${active}`}>
       {active === 'summary' && <>
         <dl className="facts">
           {view.facts.map(fact => <div key={fact.label} className={fact.missing ? 'is-missing' : undefined}>

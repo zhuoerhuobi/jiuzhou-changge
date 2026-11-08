@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { LngLat, Map, Marker, setWorkerUrl, type GeoJSONSource, type LayerSpecification, type StyleSpecification } from 'maplibre-gl';
+import { LngLat, Map, Marker, setWorkerUrl, type ExpressionSpecification, type GeoJSONSource, type LayerSpecification, type StyleSpecification } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import type { FeatureCollection, Point } from 'geojson';
 import 'maplibre-gl/dist/maplibre-gl.css';
@@ -7,6 +7,7 @@ import type { Camera, HistoricalPlace, RegionBounds } from './atlas';
 import type { Territory } from './territories';
 import type { Division } from './divisions';
 import { labelAnchor, type LabelAnchor } from './lib/polylabel';
+import { easeInOut, motionMs } from './lib/motion';
 
 setWorkerUrl(workerUrl);
 
@@ -23,7 +24,35 @@ const divisionLevels = [
 const divisionHitLayers = ['division-county-hit', 'division-prefecture-hit', 'division-province-hit', 'division-polity-hit'];
 const divisionLabelLayers = divisionLevels.map(level => `division-${level.id}-labels`);
 const divisionVisibleLayers = [...divisionHitLayers, 'division-selected-fill', 'division-selected-edge', ...divisionLevels.flatMap(level => [`division-${level.id}-edge`, `division-${level.id}-labels`])];
-const territoryVisibleLayers = ['territory-hit', 'territory-fill', 'relation-fill', 'territory-band', 'territory-edge', 'relation-edge', 'territory-selected-glow', 'territory-selected-edge'];
+/**
+ * 疆域图层。年份变化时用“化”过渡（DESIGN.md“动效”）：上一帧交给残影图层（ghost-）淡出，
+ * 新一帧在主图层淡入；只在相邻两条记录之间过渡，不插值中间形状。
+ */
+const territoryLayers: LayerSpecification[] = [
+  { id: 'relation-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.06 } },
+  { id: 'territory-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'polity'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.13 } },
+  { id: 'territory-band', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 6, 7, 12], 'line-blur': ['interpolate', ['linear'], ['zoom'], 3, 5, 7, 10], 'line-opacity': 0.3 } },
+  { id: 'territory-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 1, 'line-opacity': 0.7 } },
+  { id: 'relation-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'line-color': ['get', 'color'], 'line-width': 1.2, 'line-opacity': 0.7, 'line-dasharray': [4, 3] } },
+];
+const ghostLayers = territoryLayers.map(layer => ({ ...layer, id: `ghost-${layer.id}`, source: `ghost-${(layer as { source: string }).source}` }) as LayerSpecification);
+/** 各疆域图层的满值不透明度；detail 是放大到区划层级时按缩放退淡的分档。 */
+const territoryOpacity: { layer: string; property: 'fill-opacity' | 'line-opacity'; base: number; detail?: number[] }[] = [
+  { layer: 'relation-fill', property: 'fill-opacity', base: 0.06 },
+  { layer: 'territory-fill', property: 'fill-opacity', base: 0.13, detail: [4.5, 0.13, 6, 0.06, 8, 0.03] },
+  { layer: 'territory-band', property: 'line-opacity', base: 0.3, detail: [4.5, 0.3, 6, 0.12, 8, 0.05] },
+  { layer: 'territory-edge', property: 'line-opacity', base: 0.7 },
+  { layer: 'relation-edge', property: 'line-opacity', base: 0.7 },
+];
+function opacityValue(entry: typeof territoryOpacity[number], scale: number, detailed: boolean): ExpressionSpecification | number {
+  if (detailed && entry.detail) return ['interpolate', ['linear'], ['zoom'], ...entry.detail.map((value, index) => index % 2 ? value * scale : value)] as ExpressionSpecification;
+  return entry.base * scale;
+}
+/** 残影的比例：让新旧两帧重叠处的合成浓度保持不变，只有增减的部分在变。 */
+function ghostScale(base: number, progress: number) {
+  return progress >= 1 ? 0 : (1 - progress) / (1 - base * progress);
+}
+const territoryVisibleLayers = ['territory-hit', ...territoryLayers.map(layer => layer.id), ...ghostLayers.map(layer => layer.id), 'territory-selected-glow', 'territory-selected-edge'];
 
 const divisionLayers: LayerSpecification[] = divisionLevels.flatMap(level => [
   { id: `division-${level.id}-hit`, type: 'fill', source: 'divisions', minzoom: level.minZoom, filter: ['==', ['get', 'level'], level.id], paint: { 'fill-opacity': 0 } },
@@ -38,6 +67,8 @@ const divisionLabels: LayerSpecification[] = divisionLevels.map(level => ({
 
 const mapStyle: StyleSpecification = {
   version: 8,
+  // 图层样式变化不走引擎自带的渐变，疆域溶解由脚本逐帧驱动。
+  transition: { duration: 0, delay: 0 },
   sources: {
     land: { type: 'geojson', data: '/atlas/land.geojson' },
     lakes: { type: 'geojson', data: '/atlas/lakes.geojson' },
@@ -46,6 +77,8 @@ const mapStyle: StyleSpecification = {
     places: { type: 'geojson', data: emptyCollection },
     territories: { type: 'geojson', data: emptyCollection },
     'territory-borders': { type: 'geojson', data: emptyCollection },
+    'ghost-territories': { type: 'geojson', data: emptyCollection },
+    'ghost-territory-borders': { type: 'geojson', data: emptyCollection },
     divisions: { type: 'geojson', data: emptyCollection },
     'division-names': { type: 'geojson', data: emptyCollection },
   },
@@ -56,12 +89,10 @@ const mapStyle: StyleSpecification = {
     { id: 'lakes-fill', type: 'fill', source: 'lakes', paint: { 'fill-color': '#bcd3c8' } },
     { id: 'coast', type: 'line', source: 'land', paint: { 'line-color': '#5c756f', 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 8, 1.2], 'line-opacity': 0.6 } },
     { id: 'river-lines', type: 'line', source: 'rivers', filter: ['<=', ['coalesce', ['get', 'scalerank'], 9], 7], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#78a09e', 'line-opacity': 0.9, 'line-width': ['interpolate', ['linear'], ['zoom'], 3, ['match', ['coalesce', ['get', 'scalerank'], 9], [0, 1, 2], 1.5, [3, 4], 1, 0.6], 8, ['match', ['coalesce', ['get', 'scalerank'], 9], [0, 1, 2], 3, [3, 4], 2, 1.2]] } },
-    { id: 'relation-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.06 } },
-    { id: 'territory-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'polity'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.13 } },
+    ...ghostLayers,
+    ...territoryLayers.slice(0, 2),
     { id: 'territory-hit', type: 'fill', source: 'territories', paint: { 'fill-opacity': 0 } },
-    { id: 'territory-band', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 6, 7, 12], 'line-blur': ['interpolate', ['linear'], ['zoom'], 3, 5, 7, 10], 'line-opacity': 0.3 } },
-    { id: 'territory-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 1, 'line-opacity': 0.7 } },
-    { id: 'relation-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'line-color': ['get', 'color'], 'line-width': 1.2, 'line-opacity': 0.7, 'line-dasharray': [4, 3] } },
+    ...territoryLayers.slice(2),
     ...divisionLayers,
     { id: 'division-selected-fill', type: 'fill', source: 'divisions', filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': zhu, 'fill-opacity': 0.08 } },
     { id: 'division-selected-edge', type: 'line', source: 'divisions', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': zhu, 'line-width': 1.8 } },
@@ -113,6 +144,18 @@ async function ensureGlyphs(text: string) {
   try { await document.fonts.load(labelFont, text); } catch { /* 回退字体也可读 */ }
 }
 
+/** setData 之后引擎还要重切瓦片；等这些源的新瓦片切好再继续，否则过渡跑完新图才突然出现。 */
+function whenTilesReady(map: Map, sources: string[]): Promise<void> {
+  return new Promise(resolve => {
+    let timer = 0;
+    const check = () => { if (sources.every(id => map.isSourceLoaded(id))) done(); };
+    const done = () => { map.off('sourcedata', check); window.clearTimeout(timer); resolve(); };
+    timer = window.setTimeout(done, 2000);
+    map.on('sourcedata', check);
+    check();
+  });
+}
+
 interface LabelEntry { marker: Marker; element: HTMLButtonElement; territory: Territory; anchor: LabelAnchor }
 
 export function HistoryMap(props: Props) {
@@ -126,19 +169,74 @@ export function HistoryMap(props: Props) {
   const loadedTerritories = useRef<Territory[] | null>(null);
   const loadedDivisions = useRef<Division[] | null>(null);
   const labels = useRef<LabelEntry[]>([]);
-  const markEntries = useRef<Marker[]>([]);
+  const leavingLabels = useRef(new Set<Marker>());
+  const markEntries = useRef(new globalThis.Map<string, Marker>());
+  /** 主图层上现在画着的一帧，换年时交给残影图层。 */
+  const shownFrame = useRef<{ fills: FeatureCollection; borders: FeatureCollection } | null>(null);
+  const fade = useRef({ frame: 0, progress: 1 });
+  const detailed = useRef(false);
   const latest = useRef(props);
   latest.current = props;
   const [ready, setReady] = useState(false);
   const [failure, setFailure] = useState(false);
-  const [renderedTerritories, setRenderedTerritories] = useState<Territory[] | null>(null);
   const [renderedDivisions, setRenderedDivisions] = useState<Division[] | null>(null);
   const [viewportRevision, setViewportRevision] = useState(0);
+
+  /** 按溶解进度设置新旧两帧的不透明度；progress 为 1 时只剩新一帧。 */
+  function paintTerritories(progress: number) {
+    const map = mapRef.current;
+    if (!map) return;
+    fade.current.progress = progress;
+    for (const entry of territoryOpacity) {
+      map.setPaintProperty(entry.layer, entry.property, opacityValue(entry, progress, detailed.current));
+      map.setPaintProperty(`ghost-${entry.layer}`, entry.property, opacityValue(entry, ghostScale(entry.base, progress), detailed.current));
+    }
+  }
+
+  /** 政权名随新一帧更新：同一政权的名号原地保留，新出现的淡入，消失的淡出后移除。 */
+  function placeLabels(map: Map, territories: Territory[], duration: number) {
+    const previous = new globalThis.Map(labels.current.map(entry => [entry.territory.properties.entityId, entry]));
+    const next: LabelEntry[] = [];
+    for (const territory of territories) {
+      if (territory.properties.kind !== 'polity') continue;
+      const anchor = labelAnchor(territory.geometry);
+      if (!anchor) continue;
+      // 地图上只写简称：括注（如"（平安时代）""（战国）"）用于列表与卷宗区分，不占用疆域空间。
+      const text = territory.properties.name.replace(/[（(][^）)]*[）)]/g, '').trim() || territory.properties.name;
+      const kept = previous.get(territory.properties.entityId);
+      if (kept && kept.element.textContent === text) {
+        previous.delete(territory.properties.entityId);
+        Object.assign(kept, { territory, anchor });
+        kept.element.title = territory.properties.name;
+        kept.marker.setLngLat(anchor.lngLat);
+        next.push(kept);
+        continue;
+      }
+      const element = document.createElement('button');
+      element.type = 'button';
+      element.className = 'polity-label';
+      element.textContent = text;
+      element.title = territory.properties.name;
+      element.hidden = true;
+      const entry: LabelEntry = { marker: new Marker({ element, anchor: 'center' }).setLngLat(anchor.lngLat), element, territory, anchor };
+      element.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectTerritory(entry.territory.properties.id); });
+      entry.marker.addTo(map);
+      next.push(entry);
+    }
+    for (const entry of previous.values()) {
+      if (!duration || entry.element.hidden) { entry.marker.remove(); continue; }
+      entry.element.classList.add('is-leaving');
+      leavingLabels.current.add(entry.marker);
+      window.setTimeout(() => { entry.marker.remove(); leavingLabels.current.delete(entry.marker); }, duration);
+    }
+    labels.current = next;
+    layoutLabels();
+  }
 
   function layoutLabels() {
     const map = mapRef.current;
     if (!map) return;
-    const visible = latest.current.showTerritories && loadedTerritories.current === latest.current.territories;
+    const visible = latest.current.showTerritories && loadedTerritories.current !== null;
     const placed: [number, number, number, number][] = [];
     const sorted = [...labels.current].sort((a, b) => b.anchor.radius - a.anchor.radius);
     const worldSize = 512 * 2 ** map.getZoom();
@@ -229,10 +327,12 @@ export function HistoryMap(props: Props) {
     const observer = new ResizeObserver(() => { map.resize(); setViewportRevision(value => value + 1); });
     observer.observe(container.current);
     return () => {
-      cancelAnimationFrame(frame);
+      cancelAnimationFrame(frame); cancelAnimationFrame(fade.current.frame);
       territoryUpdate.current++; divisionUpdate.current++; placeUpdate.current++;
-      loadedTerritories.current = null; loadedDivisions.current = null;
+      loadedTerritories.current = null; loadedDivisions.current = null; shownFrame.current = null;
       labels.current.forEach(entry => entry.marker.remove()); labels.current = [];
+      leavingLabels.current.forEach(marker => marker.remove()); leavingLabels.current.clear();
+      markEntries.current.forEach(marker => marker.remove()); markEntries.current.clear();
       observer.disconnect(); map.remove(); mapRef.current = null;
     };
   }, []);
@@ -251,24 +351,8 @@ export function HistoryMap(props: Props) {
     const map = mapRef.current;
     if (!map || !ready) return;
     const token = ++territoryUpdate.current;
-    loadedTerritories.current = null;
-    setRenderedTerritories(null);
-    for (const layer of territoryVisibleLayers) map.setLayoutProperty(layer, 'visibility', 'none');
-    labels.current.forEach(entry => entry.marker.remove());
-    labels.current = territories.filter(territory => territory.properties.kind === 'polity').flatMap(territory => {
-      const anchor = labelAnchor(territory.geometry);
-      if (!anchor) return [];
-      const element = document.createElement('button');
-      element.type = 'button';
-      element.className = 'polity-label';
-      // 地图上只写简称：括注（如"（平安时代）""（战国）"）用于列表与卷宗区分，不占用疆域空间。
-      element.textContent = territory.properties.name.replace(/[（(][^）)]*[）)]/g, '').trim() || territory.properties.name;
-      element.title = territory.properties.name;
-      element.hidden = true;
-      element.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectTerritory(territory.properties.id); });
-      const marker = new Marker({ element, anchor: 'center' }).setLngLat(anchor.lngLat).addTo(map);
-      return [{ marker, element, territory, anchor }];
-    });
+    const stale = () => token !== territoryUpdate.current || mapRef.current !== map;
+    cancelAnimationFrame(fade.current.frame);
     const fills: FeatureCollection = {
       type: 'FeatureCollection',
       features: territories.map(territory => {
@@ -281,15 +365,33 @@ export function HistoryMap(props: Props) {
       type: 'FeatureCollection',
       features: territories.map(territory => ({ type: 'Feature', properties: { id: territory.properties.id, kind: territory.properties.kind, color: territory.properties.color }, geometry: territory.properties.borderGeometry || territory.geometry })),
     };
-    void Promise.all([
+    const previous = shownFrame.current;
+    const duration = previous && latest.current.showTerritories ? motionMs('--dur-dissolve') : 0;
+    // 先把上一帧交给残影图层，再换主图层的数据，换的过程中画面不空。
+    const handOver = previous && duration ? Promise.all([
+      (map.getSource('ghost-territories') as GeoJSONSource).setData(previous.fills),
+      (map.getSource('ghost-territory-borders') as GeoJSONSource).setData(previous.borders),
+    ]).then(() => whenTilesReady(map, ['ghost-territories', 'ghost-territory-borders'])).then(() => { if (!stale()) paintTerritories(0); }) : Promise.resolve();
+    void handOver.then(() => stale() ? undefined : Promise.all([
       (map.getSource('territories') as GeoJSONSource).setData(fills),
       (map.getSource('territory-borders') as GeoJSONSource).setData(borders),
-    ]).then(() => {
-      if (token === territoryUpdate.current && mapRef.current === map) {
-        loadedTerritories.current = territories;
-        setRenderedTerritories(territories);
-      }
-    }).catch(error => {
+    ]).then(() => duration ? whenTilesReady(map, ['territories', 'territory-borders']) : undefined).then(() => {
+      if (stale()) return;
+      shownFrame.current = { fills, borders };
+      loadedTerritories.current = territories;
+      placeLabels(map, territories, duration);
+      if (!duration) { paintTerritories(1); return; }
+      const start = performance.now();
+      const step = (now: number) => {
+        if (stale()) return;
+        const progress = Math.min(1, (now - start) / duration);
+        paintTerritories(easeInOut(progress));
+        if (progress < 1) { fade.current.frame = requestAnimationFrame(step); return; }
+        void (map.getSource('ghost-territories') as GeoJSONSource).setData(emptyCollection);
+        void (map.getSource('ghost-territory-borders') as GeoJSONSource).setData(emptyCollection);
+      };
+      fade.current.frame = requestAnimationFrame(step);
+    })).catch(error => {
       if (token !== territoryUpdate.current) return;
       console.error('疆域数据更新失败', error);
       setFailure(true);
@@ -336,9 +438,8 @@ export function HistoryMap(props: Props) {
     map.setFilter('division-selected-fill', ['==', ['get', 'id'], selectedDivision]);
     map.setFilter('division-selected-edge', ['==', ['get', 'id'], selectedDivision]);
     for (const layer of divisionVisibleLayers) map.setLayoutProperty(layer, 'visibility', drawn ? 'visible' : 'none');
-    const detailed = drawn && hasVisibleDivisions;
-    map.setPaintProperty('territory-fill', 'fill-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.13, 6, 0.06, 8, 0.03] : 0.13);
-    map.setPaintProperty('territory-band', 'line-opacity', detailed ? ['interpolate', ['linear'], ['zoom'], 4.5, 0.3, 6, 0.12, 8, 0.05] : 0.3);
+    detailed.current = drawn && hasVisibleDivisions;
+    paintTerritories(fade.current.progress);
   }, [selectedDivision, showDivisions, hasVisibleDivisions, renderedDivisions, divisions, ready]);
 
   useEffect(() => {
@@ -349,9 +450,9 @@ export function HistoryMap(props: Props) {
     map.setFilter('territory-selected-glow', ['==', ['get', 'id'], selectedTerritory]);
     map.setFilter('territory-selected-edge', ['==', ['get', 'id'], selectedTerritory]);
     for (const layer of ['place-points', 'place-labels', 'selected-halo', 'selected-point']) map.setLayoutProperty(layer, 'visibility', showPlaces ? 'visible' : 'none');
-    for (const layer of territoryVisibleLayers) map.setLayoutProperty(layer, 'visibility', showTerritories && renderedTerritories === territories ? 'visible' : 'none');
+    for (const layer of territoryVisibleLayers) map.setLayoutProperty(layer, 'visibility', showTerritories ? 'visible' : 'none');
     layoutLabels();
-  }, [selected, selectedTerritory, showPlaces, showTerritories, ready, renderedTerritories, territories]);
+  }, [selected, selectedTerritory, showPlaces, showTerritories, ready]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -381,7 +482,7 @@ export function HistoryMap(props: Props) {
       stoppingCamera.current = true;
       map.stop();
       stoppingCamera.current = false;
-      map.easeTo({ center: [camera.lng, camera.lat], zoom: camera.zoom, duration: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700 }, { atlasCamera: true });
+      map.easeTo({ center: [camera.lng, camera.lat], zoom: camera.zoom, duration: motionMs('--dur-camera') }, { atlasCamera: true });
     }
   }, [camera]);
 
@@ -404,23 +505,32 @@ export function HistoryMap(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
-    markEntries.current.forEach(marker => marker.remove());
-    markEntries.current = props.marks.map(mark => {
-      const element = document.createElement('button');
-      element.type = 'button';
+    // 已在图上的印记原地更新，只有新出现的才“钤”一下（动画写在样式里，元素插入时播放）。
+    const next = new globalThis.Map<string, Marker>();
+    for (const mark of props.marks) {
+      let marker = markEntries.current.get(mark.key);
+      if (!marker) {
+        const element = document.createElement('button');
+        element.type = 'button';
+        const seal = document.createElement('span');
+        seal.className = 'map-mark-seal';
+        const name = document.createElement('span');
+        name.className = 'map-mark-name';
+        element.append(seal, name);
+        element.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectObject(element.dataset.objectId || ''); });
+        marker = new Marker({ element, anchor: 'left', offset: [-11, 0] }).setLngLat(mark.lngLat).addTo(map);
+      }
+      const element = marker.getElement();
       element.className = `map-mark is-${mark.kind}${mark.approximate ? ' is-approx' : ''}${mark.selected ? ' is-selected' : ''}`;
       element.title = [mark.label, mark.note, mark.approximate ? '近似点位' : ''].filter(Boolean).join(' · ');
-      const seal = document.createElement('span');
-      seal.className = 'map-mark-seal';
-      seal.textContent = mark.kind === 'trace' ? String(mark.order ?? '') : '事';
-      const name = document.createElement('span');
-      name.className = 'map-mark-name';
-      name.textContent = mark.kind === 'trace' && mark.note ? `${mark.label} ${mark.note}` : mark.label;
-      element.append(seal, name);
-      element.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectObject(mark.objectId); });
-      return new Marker({ element, anchor: 'left', offset: [-11, 0] }).setLngLat(mark.lngLat).addTo(map);
-    });
-    return () => { markEntries.current.forEach(marker => marker.remove()); markEntries.current = []; };
+      element.dataset.objectId = mark.objectId;
+      element.querySelector('.map-mark-seal')!.textContent = mark.kind === 'trace' ? String(mark.order ?? '') : '事';
+      element.querySelector('.map-mark-name')!.textContent = mark.kind === 'trace' && mark.note ? `${mark.label} ${mark.note}` : mark.label;
+      marker.setLngLat(mark.lngLat);
+      next.set(mark.key, marker);
+    }
+    markEntries.current.forEach((marker, key) => { if (!next.has(key)) marker.remove(); });
+    markEntries.current = next;
   }, [props.marks, ready]);
 
   return <div className="map-stage">
