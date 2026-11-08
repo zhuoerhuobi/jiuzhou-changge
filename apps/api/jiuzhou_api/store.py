@@ -394,18 +394,22 @@ class KnowledgeStore:
         evidence = self.many("evidence", [
             ident for claim in claims for ident in claim["evidenceIds"]
         ])
-        editions = self.many("editions", [item["editionId"] for item in evidence])
-        source_ids = [item["sourceId"] for item in editions]
-        source_ids.extend(item["sourceId"] for item in obj["footprints"] if item.get("sourceId"))
         row = self.connection.execute(
             "SELECT id FROM descriptions WHERE object_id=?", (object_id,)
         ).fetchone()
+        description = self.get("descriptions", row[0]) if row else None
+        editions = self.many("editions", [
+            *[item["editionId"] for item in evidence],
+            *[item["editionId"] for item in (description or {}).get("passages", [])],
+        ])
+        source_ids = [item["sourceId"] for item in editions]
+        source_ids.extend(item["sourceId"] for item in obj["footprints"] if item.get("sourceId"))
         references = [claim["value"]["objectId"] for claim in claims
                       if claim.get("value") and claim["value"].get("objectId")]
         return {"object": obj, "claims": claims, "evidence": evidence, "editions": editions,
                 "sources": self.many("sources", source_ids),
                 "references": self.many("objects", references),
-                "description": self.get("descriptions", row[0]) if row else None}
+                "description": description}
 
 
     def claim_page(self, *, start: int | None, end: int | None, types: list[str] | None,

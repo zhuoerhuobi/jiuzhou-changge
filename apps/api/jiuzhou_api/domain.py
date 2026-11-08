@@ -345,12 +345,20 @@ class Authoring(Contract):
     note: str = ""
 
 
+class Passage(Contract):
+    """A chapter or section a curated text draws on, located in a registered edition."""
+
+    edition_id: Identifier
+    locator: str = Field(min_length=1)
+
+
 class ObjectDescription(Record):
-    """A short curated account of what an object is, summarising the cited claims."""
+    """A curated account of an object, written from the cited claims and source passages."""
 
     object_id: Identifier
-    text: str = Field(min_length=1, description="整理文字，只概括所引主张，不新增史实")
+    text: str = Field(min_length=1, description="整理文字，依所引主张与所据篇章撰写")
     claim_ids: list[Identifier] = Field(min_length=1)
+    passages: list[Passage] = Field(default_factory=list)
     authoring: Authoring
 
 

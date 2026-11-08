@@ -5,12 +5,14 @@ import {
   type Claim, type Dossier, type KnowledgeObject, type RelatedObjects,
 } from '../lib/knowledge';
 import type { ObjectVersions, ObjectView, SourceLink } from '../lib/objects';
-import type { CareerStep, PropertyFact, Side } from '../lib/knowledge';
+import type { CareerStep, Side } from '../lib/knowledge';
 import { compactYear, spanLabel } from '../lib/time';
 import { safeSourceUrl } from '../atlas';
-import { CrossIcon, EvidenceMark, Eyebrow, Ornament, Portrait, RedSeal, Seal, VariantMark } from './marks';
+import { CrossIcon, EvidenceMark, Eyebrow, Ornament, Portrait, RedSeal, Seal } from './marks';
 
 type Tab = 'summary' | 'relations' | 'evidence';
+const RELATION_FOLD = 6;
+const bookTitle = (title: string) => (title.startsWith('《') ? title : `《${title}》`);
 export type DossierState = 'loading' | 'ready' | 'unavailable';
 
 function VersionStrip({ versions, pigment, onYear }: { versions: ObjectVersions; pigment?: string; onYear: (year: number) => void }) {
@@ -88,6 +90,30 @@ function ClaimCard({ claim, dossier }: { claim: Claim; dossier: Dossier }) {
   </article>;
 }
 
+/** 概述所据的篇章：书名、定位与固定版本链接。 */
+function Passages({ dossier }: { dossier: Dossier }) {
+  const passages = dossier.description?.passages || [];
+  if (!passages.length) return null;
+  const editions = new Map(dossier.editions.map(item => [item.id, item]));
+  const sources = new Map(dossier.sources.map(item => [item.id, item]));
+  return <section className="passages">
+    <Eyebrow aside={<span className="count">{passages.length}</span>}>概述所据</Eyebrow>
+    <ul className="source-list">
+      {passages.map(passage => {
+        const edition = editions.get(passage.editionId);
+        const source = edition ? sources.get(edition.sourceId) : undefined;
+        const url = safeSourceUrl(edition?.url || undefined);
+        const title = `${source ? bookTitle(source.title) : ''}${passage.locator}`;
+        return <li key={passage.editionId + passage.locator}>
+          {url ? <a href={url} target="_blank" rel="noreferrer">{title} <span aria-hidden="true">↗</span></a> : <span>{title}</span>}
+          {edition && <small>{edition.label}</small>}
+        </li>;
+      })}
+    </ul>
+    <Ornament />
+  </section>;
+}
+
 function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | null; state: DossierState; year: number; extra: SourceLink[] }) {
   const { current, others } = useMemo(() => {
     const claims = [...(dossier?.claims || [])].sort((a, b) => (timeBounds(a.validTime)?.start ?? 0) - (timeBounds(b.validTime)?.start ?? 0));
@@ -102,6 +128,7 @@ function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | nul
     {state === 'loading' && <p className="folio-quiet">正在调取证据…</p>}
     {state === 'unavailable' && <p className="folio-quiet">暂无收录，下面是图层出处。</p>}
     {dossier && <>
+      <Passages dossier={dossier} />
       <Eyebrow aside={<span className="count">{current.length}</span>}>{compactYear(year)} 年的记载</Eyebrow>
       {current.length ? current.map(claim => <ClaimCard key={claim.id} claim={claim} dossier={dossier} />)
         : <p className="folio-quiet">本年暂无记载。</p>}
@@ -126,42 +153,32 @@ function RelationsPanel({ focusId, related, registry, year, onOpen }: {
   focusId: string; related: RelatedObjects; registry: ObjectTypeRegistry | null; year: number; onOpen: (id: string, target?: KnowledgeObject) => void;
 }) {
   const groups = useMemo(() => relationGroups(focusId, related, registry, year), [focusId, related, registry, year]);
+  const [opened, setOpened] = useState<Set<string>>(new Set());
+  useEffect(() => { setOpened(new Set()); }, [focusId]);
   return <>
-    {groups.map(group => <section key={group.label} className="relation-group">
+    {groups.map(group => {
+      const open = opened.has(group.label) || group.rows.length <= RELATION_FOLD + 1;
+      const rows = open ? group.rows : group.rows.slice(0, RELATION_FOLD);
+      return <section key={group.label} className="relation-group">
       <Eyebrow aside={<span className="count">{group.rows.length}</span>}>{group.label}</Eyebrow>
       <ul className="relation-list">
-        {group.rows.map(row => <li key={row.relation.id} className={row.current ? undefined : 'is-other-year'}>
+        {rows.map(row => <li key={row.relation.id} className={row.current ? undefined : 'is-other-year'}>
           <button type="button" onClick={() => onOpen(row.otherId, row.other)}>
             {row.other && <Seal registry={registry} type={row.other.type} size="sm" />}
             <b>{row.other ? nameAt(row.other, year) : row.otherId}</b>
-            <small>{[row.role, row.side, row.current ? row.span : `${row.span} · 非本年`].filter(Boolean).join(' · ')}</small>
+            <small>{[row.role, row.side, row.span].filter(Boolean).join(' · ')}</small>
           </button>
         </li>)}
       </ul>
-    </section>)}
+      {!open && <button type="button" className="text-button relation-more" onClick={() => setOpened(previous => new Set(previous).add(group.label))}>
+        其余 {group.rows.length - RELATION_FOLD} 条<span aria-hidden="true"> ›</span>
+      </button>}
+    </section>;
+    })}
     {related.total > related.items.length && <p className="folio-quiet">共 {related.total} 条，这里列出前 {related.items.length} 条。</p>}
   </>;
 }
 
-const bookTitle = (title: string) => (title.startsWith('《') ? title : `《${title}》`);
-
-/** 属性：同一属性的多条主张全部列出；本年适用的加深，有争议的标"异"并注明出处。 */
-function Properties({ facts, onEvidence }: { facts: PropertyFact[]; onEvidence: () => void }) {
-  return <dl className="props">
-    {facts.map(fact => <div key={fact.id}>
-      <dt>{fact.label}{fact.disputed && <VariantMark title={`${fact.values.length} 种记载并列，本库不裁定`} />}</dt>
-      <dd>
-        <ul>
-          {fact.values.map(value => <li key={value.claimId} className={value.current ? 'is-current' : undefined}>
-            <span>{value.text}</span>
-            <small>{[value.span, value.source && bookTitle(value.source)].filter(Boolean).join(' · ')}</small>
-          </li>)}
-        </ul>
-        <EvidenceMark onClick={onEvidence} />
-      </dd>
-    </div>)}
-  </dl>;
-}
 
 /** 对阵：两方时左右对列，中间一道细线；其余情况逐方列出。阵营只对本次事件成立。 */
 function Sides({ sides, registry, onOpen }: { sides: Side[]; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void }) {
@@ -257,7 +274,6 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
             <dt>{fact.label}</dt><dd>{fact.value}{fact.note && <small>{fact.note}</small>}</dd>
           </div>)}
         </dl>
-        {view.properties && view.properties.length > 0 && <Properties facts={view.properties} onEvidence={() => setTab('evidence')} />}
         {view.sides && view.sides.length > 0 && <Sides sides={view.sides} registry={registry} onOpen={openById} />}
         {view.lineage && view.lineage.length > 0 && <Career title="世 系" steps={view.lineage} registry={registry} onOpen={openById} />}
         {view.career && view.career.length > 0 && <Career title="经 历" steps={view.career} registry={registry} onOpen={openById} />}
