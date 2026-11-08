@@ -459,17 +459,32 @@ export function useEditionClaims(id: string | null) {
 
 export interface Authoring { method: string; aiAssisted: boolean; note: string }
 export interface TopicSection { title: string; text: string; claimIds: string[] }
+/** 专题树节点：对象节点带整理文字，问题节点是思辨的入口；year 只决定纵向位置。 */
+export interface TopicNode {
+  id: string; kind?: 'object' | 'question'; objectId?: string | null; title?: string; text: string;
+  lane: number; main?: boolean; year?: number | null; attach?: string[]; claimIds: string[];
+}
 export interface Topic {
   id: string; title: string; researchQuestion: string; summary: string; scope: string; year?: number | null;
-  objectIds: string[]; sections: TopicSection[]; authoring: Authoring;
+  order?: number | null; plate?: string | null; objectIds: string[]; sections: TopicSection[]; nodes: TopicNode[]; authoring: Authoring;
+}
+export interface TopicListing extends Topic { nodeCount: number; startYear: number | null; endYear: number | null }
+/** 对象图片：有 file 的存在站内，没有的是外部图文链接。 */
+export interface Media {
+  id: string; objectId: string; kind: string; file?: string | null; sourceUrl?: string | null; pageUrl: string;
+  caption: string; creator: string; license: string; primary: boolean;
 }
 export interface Composition { objects: KnowledgeObject[]; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[] }
-export interface TopicView extends Composition { topic: Topic }
-function isTopics(value: unknown): value is Topic[] {
-  return Array.isArray(value) && value.every(item => isRecord(item) && typeof item.id === 'string' && Array.isArray(item.sections));
+export interface TopicCrossing { topicId: string; title: string; nodeId: string }
+export interface TopicView extends Composition {
+  topic: Topic; years: Record<string, number | null>; relations: Relation[]; media: Media[]; alsoIn: Record<string, TopicCrossing[]>;
+}
+function isTopics(value: unknown): value is TopicListing[] {
+  return Array.isArray(value) && value.every(item => isRecord(item) && typeof item.id === 'string' && Array.isArray(item.sections) && Array.isArray(item.nodes));
 }
 function isTopicView(value: unknown): value is TopicView {
-  return isRecord(value) && isRecord(value.topic) && Array.isArray(value.claims) && Array.isArray(value.objects);
+  return isRecord(value) && isRecord(value.topic) && Array.isArray(value.claims) && Array.isArray(value.objects)
+    && Array.isArray(value.relations) && Array.isArray(value.media) && isRecord(value.years);
 }
 export function useTopics(enabled: boolean) {
   return useJson(enabled ? '/api/v1/topics' : null, isTopics);

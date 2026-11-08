@@ -698,7 +698,7 @@
       "name": "陶寺朱书扁壶",
       "externalIds": {},
       "validTime": {
-        "originalText": "陶寺文化；绝对制作年代本批未定",
+        "originalText": "陶寺文化",
         "precision": "unknown",
         "certainty": "approximate",
         "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
@@ -781,7 +781,7 @@
       "name": "何尊",
       "externalIds": {},
       "validTime": {
-        "originalText": "西周成王时期；本批不换算绝对纪年",
+        "originalText": "西周成王时期",
         "precision": "unknown",
         "certainty": "approximate",
         "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
@@ -801,7 +801,7 @@
       "name": "大盂鼎",
       "externalIds": {},
       "validTime": {
-        "originalText": "西周康王二十三年；不强定公元年",
+        "originalText": "西周康王二十三年",
         "precision": "unknown",
         "certainty": "approximate",
         "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
@@ -1131,7 +1131,7 @@
       "names": [],
       "externalIds": {},
       "validTime": {
-        "originalText": "馆藏专题：汉代，具体展品制作年未核",
+        "originalText": "汉代",
         "precision": "unknown",
         "certainty": "approximate"
       },
@@ -1231,7 +1231,7 @@
         "dpm": "新00044430"
       },
       "validTime": {
-        "originalText": "馆方著录：西晋；具体书写年未核",
+        "originalText": "西晋",
         "precision": "unknown",
         "certainty": "approximate"
       },
@@ -1252,7 +1252,7 @@
         "dpm": "故00002597"
       },
       "validTime": {
-        "originalText": "馆方著录：唐以来流传有绪的古摹本；具体摹写年未核",
+        "originalText": "唐以来流传的古摹本",
         "precision": "unknown",
         "certainty": "approximate"
       },
@@ -3607,7 +3607,7 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "保留材料对女直大小字的区分；本批暂共用女真文对象，不将未核实的实物逐件归属大小字。"
+      "qualifiers": "材料区分女直大字与小字；本库暂以一个“女真文”对象收录两者。"
     },
     {
       "id": "sc-l-claim-phags-pa-identity",
@@ -4054,7 +4054,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "sc-a-artifacts-v1",
       "subjectId": "sc-artifact-jiahu-tortoise",
-      "statement": "本批以Wikidata Q1688860（oldid 2545001519）P625的遗址点位作为贾湖刻符龟甲（M344:18）出土地或原立地的近似参照；不代表墓坑、器物出土点或原碑基的精确位置。",
+      "statement": "Wikidata 所记贾湖遗址坐标，取作贾湖刻符龟甲出土地的近似位置。",
       "kind": "interpretation",
       "relatedIds": [],
       "evidenceIds": [
@@ -4076,7 +4076,7 @@
       },
       "certainty": "approximate",
       "reviewStatus": "draft",
-      "qualifiers": "制作或刊立年代取同对象馆藏著录；未将现代馆藏位置当作古代地点。"
+      "qualifiers": "点位指遗址，不是器物所在的确切位置。"
     },
     {
       "id": "sc-a-claim-dawenkou-signs-provenance",
@@ -4174,7 +4174,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "sc-a-artifacts-v1",
       "subjectId": "sc-artifact-taosi-flask",
-      "statement": "本批以Wikidata Q217859（oldid 2560284071）P625的遗址点位作为陶寺朱书扁壶出土地或原立地的近似参照；不代表墓坑、器物出土点或原碑基的精确位置。",
+      "statement": "Wikidata 所记陶寺遗址坐标，取作陶寺朱书扁壶出土地的近似位置。",
       "kind": "interpretation",
       "relatedIds": [],
       "evidenceIds": [
@@ -4188,7 +4188,7 @@
       },
       "certainty": "approximate",
       "reviewStatus": "draft",
-      "qualifiers": "制作或刊立年代取同对象馆藏著录；未将现代馆藏位置当作古代地点。"
+      "qualifiers": "点位指遗址，不是器物所在的确切位置。"
     },
     {
       "id": "sc-a-claim-oracle-bone-bing-0086-provenance",
@@ -4242,7 +4242,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "sc-a-artifacts-v1",
       "subjectId": "sc-artifact-oracle-bone-bing-0086",
-      "statement": "本批以Wikidata Q464904（oldid 2551228305）P625的遗址点位作为带卜辞龟腹甲《丙》0086出土地或原立地的近似参照；不代表墓坑、器物出土点或原碑基的精确位置。",
+      "statement": "Wikidata 所记殷墟坐标，取作《丙》0086 龟腹甲出土地的近似位置。",
       "kind": "interpretation",
       "relatedIds": [],
       "evidenceIds": [
@@ -4256,7 +4256,7 @@
       },
       "certainty": "approximate",
       "reviewStatus": "draft",
-      "qualifiers": "制作或刊立年代取同对象馆藏著录；未将现代馆藏位置当作古代地点。"
+      "qualifiers": "点位指遗址，不是器物所在的确切位置。"
     },
     {
       "id": "sc-a-claim-he-zun-provenance",
@@ -4786,7 +4786,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "sc-a-artifacts-v1",
       "subjectId": "sc-artifact-liye-slips",
-      "statement": "本批以Wikidata Q109359286（oldid 2516019891）P625的遗址点位作为里耶秦简出土地或原立地的近似参照；不代表墓坑、器物出土点或原碑基的精确位置。",
+      "statement": "Wikidata 所记里耶古城遗址坐标，取作里耶秦简出土地的近似位置。",
       "kind": "interpretation",
       "relatedIds": [],
       "evidenceIds": [
@@ -4808,7 +4808,7 @@
       },
       "certainty": "approximate",
       "reviewStatus": "draft",
-      "qualifiers": "制作或刊立年代取同对象馆藏著录；未将现代馆藏位置当作古代地点。"
+      "qualifiers": "点位指遗址，不是器物所在的确切位置。"
     },
     {
       "id": "sc-a-claim-langyatai-inscription-provenance",
@@ -4878,7 +4878,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "sc-a-artifacts-v1",
       "subjectId": "sc-artifact-langyatai-inscription",
-      "statement": "本批以Wikidata Q17060348（oldid 2372668312）P625的遗址点位作为琅琊台刻石出土地或原立地的近似参照；不代表墓坑、器物出土点或原碑基的精确位置。",
+      "statement": "Wikidata 所记琅琊台坐标，取作琅琊台刻石原立地的近似位置。",
       "kind": "interpretation",
       "relatedIds": [],
       "evidenceIds": [
@@ -4900,7 +4900,7 @@
       },
       "certainty": "approximate",
       "reviewStatus": "draft",
-      "qualifiers": "制作或刊立年代取同对象馆藏著录；未将现代馆藏位置当作古代地点。"
+      "qualifiers": "点位指遗址，不是器物所在的确切位置。"
     },
     {
       "id": "sc-b-claim-mawangdui-date",
@@ -4946,7 +4946,7 @@
       "updatedAt": "2026-11-08T13:55:06Z",
       "importBatchId": "sc-b-artifacts-v1",
       "subjectId": "sc-artifact-mawangdui-silk",
-      "statement": "本条出土地或原立地的近似点取Wikidata Q1196056 的P625：经度113.021667、纬度28.208611。点位表示马王堆墓地；未以现代藏处代替出土地。",
+      "statement": "Wikidata 所记马王堆墓地坐标，取作马王堆帛书出土地的近似位置。",
       "kind": "interpretation",
       "relatedIds": [],
       "evidenceIds": [
@@ -4959,7 +4959,7 @@
       },
       "certainty": "approximate",
       "reviewStatus": "draft",
-      "qualifiers": "仅为遗址或原立地点的近似参照，不表示器物制作地点或遗址范围。"
+      "qualifiers": "点位指遗址，不是器物所在的确切位置。"
     },
     {
       "id": "sc-b-claim-juyan",
@@ -5332,7 +5332,7 @@
       "updatedAt": "2026-11-08T13:55:06Z",
       "importBatchId": "sc-b-artifacts-v1",
       "subjectId": "sc-artifact-diamond-sutra-868",
-      "statement": "本条出土地或原立地的近似点取Wikidata Q43286 的P625：经度94.804166666667、纬度40.037222222222。点位表示莫高窟遗址；出土简写DHMG.与Stein编号Ch.ciii.014另存。",
+      "statement": "Wikidata 所记莫高窟坐标，取作咸通九年《金刚经》印本出土地的近似位置。",
       "kind": "interpretation",
       "relatedIds": [],
       "evidenceIds": [
@@ -5350,7 +5350,7 @@
       },
       "certainty": "approximate",
       "reviewStatus": "draft",
-      "qualifiers": "仅为遗址或原立地点的近似参照，不表示器物制作地点或遗址范围。"
+      "qualifiers": "点位指遗址，不是器物所在的确切位置。"
     },
     {
       "id": "sc-b-claim-khitan",
@@ -5510,7 +5510,7 @@
       "updatedAt": "2026-11-08T13:55:06Z",
       "importBatchId": "sc-b-artifacts-v1",
       "subjectId": "sc-artifact-deshengtuo-stele",
-      "statement": "本条出土地或原立地的近似点取Wikidata Q15127620 的P625：经度125.61299、纬度45.358161。研究著录将碑址记于扶余石碑崴子村东得胜陀，点位只作原立地近似参照。",
+      "statement": "Wikidata 所记得胜陀（扶余石碑崴子村东）坐标，取作大金得胜陀颂碑原立地的近似位置。",
       "kind": "interpretation",
       "relatedIds": [],
       "evidenceIds": [
@@ -5528,7 +5528,7 @@
       },
       "certainty": "approximate",
       "reviewStatus": "draft",
-      "qualifiers": "仅为遗址或原立地点的近似参照，不表示器物制作地点或遗址范围。"
+      "qualifiers": "点位指遗址，不是器物所在的确切位置。"
     },
     {
       "id": "sc-b-claim-phags",
@@ -10786,7 +10786,7 @@
       "file": "media/script/guodian-taiyi-1.webp",
       "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/%E9%83%AD%E5%BA%97%E6%A5%9A%E7%AE%80%E3%80%8A%E5%A4%AA%E4%B8%80%E7%94%9F%E6%B0%B4%E3%80%8B01829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=68210799",
-      "caption": "郭店楚简《太一生水》竹简展陈。原简为战国文物，1993年荆门郭店一号墓出土；照片中展品的原件或复制品身份未核。",
+      "caption": "郭店楚简《太一生水》展陈。原简为战国文物，1993 年湖北荆门郭店一号墓出土。",
       "creator": "Cangminzho",
       "license": "CC BY-SA 4.0",
       "primary": true,
@@ -10862,7 +10862,7 @@
       "file": "media/script/liye-qinjian-1.webp",
       "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Liye_Qing_Slips%2C_multiplication_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=165507436",
-      "caption": "里耶秦简木牍。秦，湖南龙山里耶古城出土，里耶古城（秦简）博物馆展出。此图未核定单件片号及内容。",
+      "caption": "里耶秦简木牍。秦，湖南龙山里耶古城出土，里耶秦简博物馆展出。",
       "creator": "Ddayzzz",
       "license": "CC BY 4.0",
       "primary": true,

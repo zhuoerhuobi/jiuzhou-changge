@@ -10,8 +10,8 @@ import { CrossIcon, Portrait, Seal, VariantMark } from './marks';
 export type YearRange = { start: number; end: number };
 
 /** 非地图透镜的纸片主面板：浮在地图上，地图仍在背后，选中对象照常打开卷宗。 */
-export function LensSheet({ title, note, onClose, children }: { title: string; note?: ReactNode; onClose: () => void; children: ReactNode }) {
-  return <section className="lens-sheet paper" aria-label={title}>
+export function LensSheet({ title, note, onClose, children, className }: { title: string; note?: ReactNode; onClose: () => void; children: ReactNode; className?: string }) {
+  return <section className={`lens-sheet paper ${className || ''}`} aria-label={title}>
     <header className="lens-head">
       <h2>{title}</h2>
       {note && <p>{note}</p>}

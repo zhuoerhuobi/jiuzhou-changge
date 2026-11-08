@@ -1,0 +1,25 @@
+{
+  "note": "文明专题图版。墨拓风格，跨朝代通用，不取某一朝的图像特征；只用墨黑与米黄纸色。AI 生成的艺术层，不是文物影像。原图 1536×1024，入库为长边 1200px 的 WebP。 文字图版为风格锚图，其余以它为参考图（images/edits）生成。",
+  "model": "gpt-image-2",
+  "size": "1536x1024",
+  "quality": "medium",
+  "plates": [
+    {
+      "topic": "sc-topic-script",
+      "file": "apps/web/public/media/plates/script.webp",
+      "prompt": "Chinese stele ink-rubbing style plate (墨拓). Paper-colored background with black ink rubbing texture: dense to faint ink, granular dabbing texture, paper fibers, softly bleeding edges, a few chipped stone marks. Subject: the evolution of Chinese character forms, arranged diagonally from upper left to lower right as overlapping rubbing fragments: oracle-bone incisions on a turtle plastron, bronze inscription glyphs, rounded small-seal script, flat clerical script with flaring strokes, square regular script, and blocky woodblock print type inside a carved printing block frame. Only black ink and warm cream paper, no other colors, no modern elements, no readable sentences, no captions. Airy composition with generous empty space, suitable as a card cover."
+    },
+    {
+      "topic": "ems-topic-registers",
+      "file": "apps/web/public/media/plates/registers.webp",
+      "reference": "script.webp",
+      "prompt": "Use the reference image as the style master: same Chinese stele ink-rubbing (墨拓) technique, same warm cream paper, same granular black ink dabbing texture, softly bleeding edges, chipped stone marks, airy composition with generous empty space, only black ink and cream paper, no other colors, no modern elements, no readable sentences, no captions. Replace the subject with: overlapping rubbing fragments of a household register: a ledger page ruled into columns with rows of tiny illegible characters, a bound register book seen from the side, a small cluster of village houses with tiled roofs arranged in groups, and a square official seal impression. Arranged diagonally from upper left to lower right."
+    },
+    {
+      "topic": "ems-topic-garrisons",
+      "file": "apps/web/public/media/plates/garrisons.webp",
+      "reference": "script.webp",
+      "prompt": "Use the reference image as the style master: same Chinese stele ink-rubbing (墨拓) technique, same warm cream paper, same granular black ink dabbing texture, softly bleeding edges, chipped stone marks, airy composition with generous empty space, only black ink and cream paper, no other colors, no modern elements, no readable sentences, no captions. Replace the subject with: overlapping rubbing fragments of a frontier garrison: a section of crenellated fortress wall with a gate tower, a bundle of spears and a round shield, a soldier tilling a field with a hoe beside the wall, and a rectangular military tally plaque. Arranged diagonally from upper left to lower right."
+    }
+  ]
+}
