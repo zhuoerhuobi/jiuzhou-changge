@@ -234,6 +234,8 @@ class KnowledgeBundle(Contract):
             described.add(description.object_id)
             for ident in description.claim_ids:
                 require(ident, claims, description.id)
+            for passage in description.passages:
+                require(passage.edition_id, editions, description.id)
         for tour in self.tours:
             if tour.import_batch_id:
                 require(tour.import_batch_id, batches, tour.id)

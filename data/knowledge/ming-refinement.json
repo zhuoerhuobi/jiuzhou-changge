@@ -4028,16 +4028,77 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "cliopatria-c5139bd2ce946639",
-      "text": "朱元璋建立的王朝。洪武元年朱元璋在应天即位，以应天为南京；永乐十八年改以北京为京师。洪武二十六年在籍户一千零六十五万、口六千零五十四万。崇祯十七年李自成攻破北京内城，庄烈帝自缢，《明史》记为明亡。",
+      "text": "明朝是朱元璋从元末乱世中打出来的王朝。他由濠州投军起家，取集庆、灭陈友谅与张士诚，洪武元年在应天即位，国号大明，以应天为南京，同年徐达攻入大都，元帝北走。洪武一朝立黄册里甲、设卫所，又借胡惟庸案罢中书省、废丞相，皇权空前集中。太祖死后，燕王朱棣以“靖难”为名夺位，永乐十八年改以北京为京师，并遣郑和下西洋。此后有土木之变、夺门复辟、大礼议，也有隆庆年间与俺答议和、万历年间援朝抗倭；后期辽东兵败萨尔浒，内地民变四起。崇祯十七年三月李自成攻破北京，庄烈帝在煤山自缢，《明史》以此为明亡，其后宗室在南方相继拥立，史称南明。明朝传十六帝，洪武二十六年在籍户一千零六十五万、口六千零五十四万。",
       "claimIds": [
+        "ym-claim-ruler-zhu-ming",
         "ym-claim-ming-capital",
+        "ym-claim-event-dadu-1368",
+        "ym-claim-institution-yellow-registers",
+        "ym-claim-institution-wei-suo",
+        "ym-claim-event-hu-case-1380",
+        "m10-claim-early-jingnan-opening",
         "m10-claim-early-ming-capital",
+        "m10-claim-early-voyage-dispatch",
+        "m10-claim-early-tumu-campaign",
+        "m10-claim-late-altan-title",
+        "m10-claim-late-korea-start",
+        "m10-claim-late-sarhu-armies",
+        "m10-claim-terminal-ming-terminal",
         "ems-claim-households-1393",
-        "ems-claim-population-1393",
-        "m10-claim-terminal-ming-terminal"
+        "ems-claim-population-1393"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷3",
+          "locator": "卷三"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷77",
+          "locator": "卷七十七"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷90",
+          "locator": "卷九十"
+        },
+        {
+          "editionId": "m10-edition-mingshi-005",
+          "locator": "卷五"
+        },
+        {
+          "editionId": "m10-edition-mingshi-007",
+          "locator": "卷七"
+        },
+        {
+          "editionId": "m10-edition-mingshi-006",
+          "locator": "卷六"
+        },
+        {
+          "editionId": "m10-edition-mingshi-010",
+          "locator": "卷十·英宗前纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-019",
+          "locator": "卷十九·穆宗本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-020",
+          "locator": "卷二十"
+        },
+        {
+          "editionId": "m10-edition-mingshi-021",
+          "locator": "卷二十一"
+        },
+        {
+          "editionId": "m10-edition-mingshi-024",
+          "locator": "卷二十四"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4048,16 +4109,32 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "cliopatria-4089e42d51f0b696",
-      "text": "北京失陷后，明朝宗室在南方相继拥立的政权。福王由崧在南京称帝，号弘光；此后唐王聿键在福州、聿𨮁在广州、桂王由榔在肇庆先后被立，绍武与永历一度并立。永历帝被缅人送交清军，次年四月死于云南。",
+      "text": "南明是北京失陷后明朝宗室在南方相继建立的政权。崇祯十七年四月，凤阳总督马士英等迎福王朱由崧入南京，五月称监国，随即称帝，号弘光，以史可法、马士英等为大学士；次年清兵渡江，弘光帝出奔芜湖被执。郑芝龙、黄道周等又在福州拥立唐王朱聿键，号隆武；隆武帝出走汀州被执后，聿键之弟聿𨮁在广州称绍武，桂王朱由榔在肇庆称永历，两帝一度对峙。鲁王朱以海也在绍兴称监国。永历政权辗转西南最久，后入缅甸，终被缅人送交清军，次年四月永历帝死于云南。",
       "claimIds": [
         "m10-claim-terminal-south-foundation",
+        "m10-claim-terminal-fu-reign",
         "m10-claim-terminal-tang-reign",
         "m10-claim-terminal-shao-reign",
         "m10-claim-terminal-gui-reign",
+        "m10-claim-terminal-lu-monitor",
         "m10-claim-terminal-south-terminal"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-120",
+          "locator": "卷一百二十·福王传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-118",
+          "locator": "卷一百一十八·唐王传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-116",
+          "locator": "卷一百一十六·鲁王传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4068,15 +4145,27 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "cliopatria-ca6e9f3ca55cc5e4",
-      "text": "李自成建立的政权。崇祯十七年正月李自成在西安称王，国号大顺，改元永昌；三月攻破北京，四月在武英殿称帝。顺治二年李自成死于九宫山。",
+      "text": "大顺是李自成建立的政权。李自成出身陕北驿卒，崇祯初年随舅父“闯王”高迎祥起事，后来自号闯王，以“迎闯王，不纳粮”之谣聚众，十六年称新顺王。崇祯十七年正月他在西安称王，国号大顺，改元永昌；三月攻破北京，庄烈帝自缢；四月在武英殿称帝。但山海关总兵吴三桂降清，李自成东征兵败，只得放弃北京退回陕西。顺治二年李自成死于湖北九宫山，大顺随之瓦解。",
       "claimIds": [
+        "m10-claim-terminal-li-identity",
+        "m10-claim-terminal-li-xinshun-title",
         "m10-claim-terminal-shun-polity",
         "m10-claim-terminal-beijing-fall-event",
         "m10-claim-terminal-li-emperor-title",
         "m10-claim-terminal-li-reign"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·李自成传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-024",
+          "locator": "卷二十四"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4087,14 +4176,22 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-polity-daxi",
-      "text": "张献忠在四川建立的政权。张献忠入成都后称大西国王，改元大顺，以蜀王府为宫，名成都为西京；顺治三年张献忠中箭被擒斩。",
+      "text": "大西是张献忠在四川建立的政权。张献忠与李自成同时起事，转战湖广，崇祯十六年据武昌，改武昌为天授府，铸“西王之宝”；后入川破成都，称大西国王，改元大顺，以蜀王府为宫，名成都为西京。《明史》说他“性狡谲，嗜杀”，蜀中受祸极惨。顺治三年张献忠在凤凰坡中箭坠马，被擒斩，大西随之覆灭。",
       "claimIds": [
+        "m10-claim-terminal-zhang-wuchang-title",
         "m10-claim-terminal-xi-polity",
         "m10-claim-terminal-xi-capital",
+        "m10-claim-terminal-zhang-reign",
         "m10-claim-terminal-zhang-death"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·张献忠传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4105,14 +4202,27 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-polity-chen-han",
-      "text": "陈友谅建立的政权。至正二十年陈友谅杀徐寿辉，改国号汉、改元大义；陈友谅在鄱阳湖战死后，次子陈理在武昌继位，至正二十四年降朱元璋。",
+      "text": "陈汉是陈友谅篡夺天完而建立的政权。至正二十年陈友谅在采石五通庙杀徐寿辉，即皇帝位，国号汉，改元大义，尽有江西、湖广之地，兵力在元末群雄中最强。他想东取应天，先在龙湾被朱元璋诱敌击败，至正二十三年又率巨舰围洪都，与朱元璋在鄱阳湖决战，中流矢而死。次子陈理被张定边护回武昌继位，次年武昌被围，陈理出降，陈汉亡。",
       "claimIds": [
         "ym-claim-chen-han",
         "ym-claim-chen-ruled",
+        "ym-claim-event-longwan-1360",
+        "ym-claim-poyang-location",
+        "ym-claim-poyang-outcome",
         "ym-claim-bio-chen-li"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4123,12 +4233,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-polity-tianwan",
-      "text": "徐寿辉建立的红巾政权。至正十一年徐寿辉在蕲水称帝，国号天完；至正二十年陈友谅杀徐寿辉，改建为汉。",
+      "text": "天完是元末南方红巾军建立的第一个政权。袁州僧彭莹玉与麻城邹普勝以红巾为号聚众，看中贩布出身的罗田人徐寿辉相貌奇伟，推他为主。至正十一年九月，徐寿辉攻下蕲水和黄州路，以蕲水为都，称皇帝，国号天完，建元治平。政权后来大权落入部将陈友谅之手，至正二十年陈友谅杀徐寿辉，改国号为汉。",
       "claimIds": [
-        "ym-claim-polity-tianwan"
+        "ym-claim-polity-tianwan",
+        "ym-claim-bio-xu-shouhui",
+        "ym-claim-ruler-xu-tianwan"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4139,13 +4257,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-polity-han-song",
-      "text": "刘福通拥立韩林儿建立的红巾政权。至正十五年韩林儿在亳州即位，国号宋，年号龙凤；至正二十六年韩林儿死。",
+      "text": "韩宋是北方红巾军拥立韩林儿建立的政权，以白莲会“弥勒佛下生”之说号召。至正十五年二月刘福通在砀山找到韩林儿，迎至亳州称帝，又号小明王，国号宋，建元龙凤，刘福通自任丞相，实权在握。红巾军分道北伐，一度攻入关中、山东。此后元军反攻，韩林儿退居安丰，至正二十三年安丰被吕珍攻破，朱元璋救出韩林儿，安置于滁州。朱元璋起初遥奉龙凤年号；至正二十六年韩林儿在迎归途中死于江上，韩宋终结。",
       "claimIds": [
         "ym-claim-polity-han-song",
-        "ym-claim-event-han-enthronement-1355"
+        "ym-claim-event-han-enthronement-1355",
+        "ym-claim-event-anfeng-1363",
+        "ym-claim-han-death-violence"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4156,13 +4286,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-polity-zhang-wu",
-      "text": "张士诚以高邮起家建立的政权。至正十三年建号大周，后去国号降元，至正二十三年再称吴王；至正二十七年平江城破，张士诚被执。",
+      "text": "张士诚政权起于淮东盐场。张士诚是泰州白驹场的盐丁，兄弟以操舟运盐为业，因不堪富户和弓手欺辱，带十八人起事，盐丁纷纷响应。至正十三年据高邮，建号大周；次年元丞相脱脱大军围城，脱脱临阵被罢，张士诚得以转危为安。他随后南下据有苏州平江，一度降元，至正二十三年再自立为吴王，占据江南富庶之地。至正二十七年九月平江城破，张士诚自缢未死，被押送应天，政权覆灭。",
       "claimIds": [
         "ym-claim-polity-zhang-wu",
+        "ym-claim-bio-zhang-shicheng",
+        "ym-claim-event-gaoyou-1354",
         "ym-claim-event-pingjiang-1366-1367"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·张士诚传"
+        },
+        {
+          "editionId": "ym-edition-yuanshi-卷138",
+          "locator": "卷一百三十八·脱脱传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4173,13 +4319,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-polity-ming-xia",
-      "text": "明玉珍在四川建立的政权。至正二十二年明玉珍在重庆称帝，国号夏；洪武四年明军分路入蜀，其子明升在重庆降明。",
+      "text": "明夏是明玉珍在四川建立的政权。明玉珍是随州人，原为徐寿辉部将，入蜀据重庆。陈友谅弑徐寿辉后，他不肯附从，至正二十二年春在重庆称帝，国号夏，建元天统，仿周制设六卿，分蜀地为八道。《明史》说蜀兵在诸国中最弱，但明玉珍为人节俭，颇得人心。至正二十六年明玉珍卒，年仅三十六，其子明升继位。洪武四年汤和、傅友德分路入蜀，明升在重庆出降，明夏亡。",
       "claimIds": [
         "ym-claim-polity-ming-xia",
+        "ym-claim-bio-ming-yuzhen",
+        "ym-claim-ruler-ming-xia",
         "ym-claim-event-xia-surrender-1371"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·明玉珍传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4190,14 +4348,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-polity-northern-yuan",
-      "text": "元廷离开大都以后的称呼。洪武元年元顺帝北走，仍为元君，洪武三年卒于应昌；洪武二十一年元嗣君的军队在捕鱼儿海被蓝玉袭破。",
+      "text": "北元指元廷离开大都以后的政权。洪武元年明军北伐，元顺帝出大都北走，退往上都、应昌，仍称元君，洪武三年卒于应昌，太子继位，以扩廓帖木儿主持国事。此后元廷在漠北与明军长期对峙：扩廓帖木儿曾在岭北大败徐达，洪武二十一年蓝玉率军远征，在捕鱼儿海袭破元嗣君的营帐，俘获宗室与部众。",
       "claimIds": [
         "ym-claim-polity-northern-yuan",
         "ym-claim-ruler-toghon-northern",
+        "ym-claim-bio-koke-temur",
         "ym-claim-event-buyur-1388"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷124",
+          "locator": "卷一百二十四·扩廓帖木儿传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷3",
+          "locator": "卷三"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4208,19 +4381,54 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-zhu-yuanzhang",
-      "text": "明朝开国皇帝，庙号太祖，字国瑞。至正十二年投奔濠州郭子兴起家，取集庆改为应天，在鄱阳湖击败陈友谅；洪武元年在应天即位，国号明，年号洪武，洪武三十一年崩。",
+      "text": "朱元璋是明朝开国皇帝，庙号太祖，字国瑞，濠州钟离人，出身贫农。至正四年家乡旱蝗大疫，父母兄长相继死去，他孤苦无依，入皇觉寺为僧，又游食淮西各地。至正十二年投奔濠州郭子兴，郭子兴把养女马氏嫁给他。此后他南略定远、取滁和，至正十六年攻取集庆，改为应天，以此为根基；先在龙湾、鄱阳湖击灭陈友谅，再围平江消灭张士诚。洪武元年在应天即位，国号大明，年号洪武。在位三十一年，他编黄册、设卫所，借胡惟庸案罢中书省、废丞相，又兴蓝玉案诛戮功臣，一手塑造了明朝的制度。洪武三十一年闰五月崩于西宫。",
       "claimIds": [
         "mr-claim-zhu-yuanzhang-templeName",
         "mr-claim-zhu-yuanzhang-courtesyName",
         "ems-claim-zhu-joins-guo",
+        "ems-claim-zhu-marries-ma",
         "ym-claim-event-jiqing-1356",
-        "ym-claim-poyang-zhu",
+        "ym-claim-zhu-chen-hostile",
+        "ym-claim-event-pingjiang-1366-1367",
         "ym-claim-ruler-zhu-ming",
         "mr-claim-zhu-yuanzhang-eraName",
+        "ym-claim-establish-yellow",
+        "ym-claim-event-hu-case-1380",
+        "ym-claim-event-lan-case-1393",
         "ym-claim-life-zhu-death"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·郭子兴传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷3",
+          "locator": "卷三"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷77",
+          "locator": "卷七十七"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷132",
+          "locator": "卷一百三十二·蓝玉传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4231,15 +4439,27 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-chen-youliang",
-      "text": "元末群雄之一。至正二十年杀徐寿辉，自立国号汉，改元大义；先后在龙湾、鄱阳湖与朱元璋交战，至正二十三年在鄱阳湖中流矢而死。",
+      "text": "陈友谅是元末群雄中最强悍的对手。他本姓谢，沔阳渔家子，读过书，做过县吏，投徐寿辉部下，从簿掾一路升为大将。至正二十年他以会师为名杀徐寿辉，在采石五通庙即皇帝位，国号汉，改元大义，尽有江西、湖广。《明史》说他“性雄猜，好以权术驭下”。他率舟师东下想取应天，在龙湾中伏大败；至正二十三年又以巨舰围攻洪都三月不下，与赶来救援的朱元璋在鄱阳湖鏖战三十六日，最终中流矢，贯睛及颅而死。",
       "claimIds": [
         "ym-claim-chen-han",
         "ym-claim-chen-ruled",
-        "ym-claim-zhu-chen-hostile",
+        "ym-claim-event-longwan-1360",
+        "ym-claim-poyang-chen",
+        "ym-claim-poyang-location",
         "ym-claim-life-chen-death"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4250,7 +4470,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-xu-da",
-      "text": "明初大将，字天德，濠州人。早年追随朱元璋，取集庆、战鄱阳湖，又以大将军围平江、入元都。封魏国公，洪武十八年卒，追封中山王，谥武宁。",
+      "text": "徐达是明朝开国第一功臣，字天德，濠州人，世代务农。他少有大志，长身高颧，刚毅武勇，二十二岁投奔朱元璋，从此随征南北：渡江取集庆、鄱阳湖击陈友谅、围平江灭张士诚，又以征虏大将军北伐，攻入大都，元帝北走。洪武年间他多次镇守北平、出塞防边，封魏国公。朱元璋称赞他“受命而出，成功而旋，不矜不伐……中正无疵，昭明乎日月，大将军一人而已”。洪武十八年卒，年五十四，追封中山王，谥武宁。",
       "claimIds": [
         "mr-claim-xu-da-courtesyName",
         "ems-claim-xu-da-joins",
@@ -4261,8 +4481,26 @@
         "ym-claim-life-xu-death",
         "mr-claim-xu-da-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷125",
+          "locator": "卷一百二十五·徐达传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷3",
+          "locator": "卷三"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4273,7 +4511,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-chang-yuchun",
-      "text": "明初大将，字伯仁，怀远人。至正十五年在和阳归附朱元璋；鄱阳湖之战中射中张定边，助朱元璋所乘舟脱险，后与徐达同围平江、入元都。洪武二年卒于军中，追封开平王，谥忠武。",
+      "text": "常遇春是明初猛将，字伯仁，怀远人。他相貌奇伟，勇力绝人，猿臂善射，起初跟随刘聚为盗，看出刘聚难成大事，至正十五年在和阳归附朱元璋。渡江时他持戈跃上采石矶岸，元军披靡，由此成名；鄱阳湖之战中射中陈汉大将张定边，救朱元璋座舟脱险。平张士诚后封鄂国公，又作为徐达的副将北伐，攻入大都。他常说自己能带十万人横行天下，军中称“常十万”，与徐达并称“徐、常”。洪武二年北征回师途中，在柳河川暴病而死，年仅四十，追封开平王，谥忠武。",
       "claimIds": [
         "mr-claim-chang-yuchun-courtesyName",
         "ems-claim-chang-joins",
@@ -4283,8 +4521,22 @@
         "ym-claim-life-chang-death",
         "mr-claim-chang-yuchun-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷125",
+          "locator": "卷一百二十五·常遇春传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4295,16 +4547,40 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-han-liner",
-      "text": "红巾军拥立的皇帝，称小明王。至正十五年刘福通迎他到亳州称帝，国号宋，年号龙凤；至正二十六年死于瓜步、瓜州一带的江上，死因有覆舟、遇风浪和被廖永忠沉舟几种说法。",
+      "text": "韩林儿是元末北方红巾军拥立的皇帝，人称小明王。他父亲韩山童以白莲会宣扬“天下当大乱，弥勒佛下生”，起事前被捕遇害。至正十五年刘福通在砀山找到韩林儿，迎到亳州立为皇帝，国号宋，建元龙凤，实权则在刘福通手中。后来元军反攻，他退居安丰；至正二十三年安丰被吕珍攻破，朱元璋亲自赴援，把他安置在滁州。至正二十六年，韩林儿在被迎往应天途中死于江上：《明史》以“或曰”记廖永忠迎归时在瓜步覆舟，《庚申外史》说是瓜州渡遇风浪，《国初群雄事略》转引《通鉴博论》则说廖永忠故意沉舟。",
       "claimIds": [
         "ym-claim-title-han-title",
+        "ym-claim-bio-han-shantong",
         "ym-claim-event-han-enthronement-1355",
+        "ym-claim-event-anfeng-1363",
         "ym-claim-han-death-violence",
         "ym-claim-han-death-storm",
         "ym-claim-han-death-deliberate"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        },
+        {
+          "editionId": "ym-edition-yuanshi-卷042",
+          "locator": "卷四十二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-gengshen-卷下",
+          "locator": "卷下"
+        },
+        {
+          "editionId": "ym-edition-qunxiong-卷01",
+          "locator": "卷一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4315,15 +4591,30 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-liu-futong",
-      "text": "颍州红巾起事的领袖。至正十一年以红巾为号起兵，攻陷颍州；至正十五年迎韩林儿称帝。他的结局有两说：《明史》记至正二十三年在安丰被吕珍所杀，《庚申外史》记至正二十六年与小明王同船溺亡。",
+      "text": "刘福通是颍州人，元末红巾起事的发动者。他与杜遵道等宣称韩山童是宋徽宗八世孙，当主中国，至正十一年以红巾为号起兵，攻陷颍州，天下响应，时人称为“红军”或“香军”。至正十五年他迎立韩林儿称帝，自为丞相、太保，大权独揽，随后分兵北伐，攻掠关中、山东，并攻占汴梁。元军反攻后他挟韩林儿退守安丰。关于他的结局，《明史》记至正二十三年安丰城破时被吕珍所杀，《庚申外史》则记他至正二十六年与小明王同船溺死。",
       "claimIds": [
         "ym-claim-participant-red-turban-1351-liu",
+        "ym-claim-event-red-turban-1351",
         "ym-claim-participant-han-enthronement-1355-liu",
         "ym-claim-liu-death-1363",
         "ym-claim-liu-death-1366"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷042",
+          "locator": "卷四十二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        },
+        {
+          "editionId": "ym-edition-gengshen-卷下",
+          "locator": "卷下"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4334,14 +4625,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-toghon-temur",
-      "text": "元顺帝，明宗长子。延祐七年生，元统元年即位；洪武元年明军将至，离大都北走，洪武三年卒于应昌。",
+      "text": "妥懽帖睦尔即元顺帝，明宗长子，延祐七年生，元统元年即位，是元朝在大都的最后一位皇帝。他在位时间长达三十多年，前期有权臣伯颜擅政，后用脱脱主持政务、治理黄河，但元末河患与赋役沉重，红巾四起，江南群雄割据。洪武元年明军逼近，他离开大都北走，此后仍以元君自居，洪武三年卒于应昌。",
       "claimIds": [
         "ym-claim-bio-toghon-temur",
+        "ym-claim-life-toghon-temur-birth",
         "ym-claim-polity-northern-yuan",
         "ym-claim-life-toghon-temur-death"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷038",
+          "locator": "卷三十八"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4352,14 +4654,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-toghto",
-      "text": "元末大臣。至正十四年统军围攻张士诚据守的高邮，连战获捷之际被解除兵柄，围城元军随后溃散。",
+      "text": "脱脱，字大用，元末权臣。他早年协助元顺帝扳倒专权的伯父伯颜，后任中书右丞相，推行更改旧政之策。黄河在白茅堤决口后，他采纳贾鲁之计，亲自主持堵口治河，事成后受赐淮安路为食邑。红巾起事后他亲自出兵，至正十四年统大军围攻张士诚据守的高邮，连战获捷，城破在即，却因朝中弹劾被解除兵柄，大军随即溃散。《明史》说张士诚乘此反击，元朝从此再难组织大规模反攻。",
       "claimIds": [
         "ym-claim-bio-toghto",
         "ym-claim-event-gaoyou-1354",
-        "ym-claim-gaoyou-mingshi"
+        "ym-claim-gaoyou-mingshi",
+        "ym-claim-outcome-gaoyou-1354"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷138",
+          "locator": "卷一百三十八·脱脱传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·张士诚传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4370,13 +4683,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-koke-temur",
-      "text": "元末将领，小字保保，察罕帖木儿的外甥，被养为子，继领其军，任元太尉、中书平章政事等职。",
+      "text": "扩廓帖木儿，小字保保，是元末最后的名将。他是察罕帖木儿的外甥，被养为子；察罕帖木儿遇刺后，他继领其军，任元太尉、中书平章政事，与明军周旋多年。洪武元年徐达、常遇春乘虚攻太原，他仓促间以十八骑北走；后在沈儿峪大败，独与妻儿几人逃到和林，继续辅佐北走的元廷，洪武五年又在岭北大败徐达。朱元璋问诸将天下奇男子是谁，诸将答常遇春，他却说常遇春虽是人杰，“吾得而臣之；吾不能臣王保保，其人奇男子也”。洪武八年扩廓帖木儿卒于哈剌那海的衙庭。",
       "claimIds": [
         "ym-claim-bio-koke-temur",
         "ym-claim-served-koke-temur"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷124",
+          "locator": "卷一百二十四·扩廓帖木儿传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4387,13 +4706,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-han-shantong",
-      "text": "韩林儿之父，颍州红巾起事的筹划者之一。与刘福通等谋划起兵，事泄被捕。",
+      "text": "韩山童是韩林儿之父，祖上以白莲会烧香聚众，被谪徙永年。元末他鼓吹“天下当大乱，弥勒佛下生”，河南、江淮一带百姓多信之；刘福通等又宣称他是宋徽宗八世孙，当主中国。至正十一年他们谋划起兵，事情泄露，韩山童被捕遇害，刘福通随后以红巾为号在颍州起事。",
       "claimIds": [
         "ym-claim-bio-han-shantong",
-        "ym-claim-participant-red-turban-1351-han-shantong"
+        "ym-claim-participant-red-turban-1351-han-shantong",
+        "ym-claim-event-red-turban-1351"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷042",
+          "locator": "卷四十二"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4404,14 +4730,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-guo-zixing",
-      "text": "元末濠州起兵的首领。至正十二年据濠州，朱元璋前来投奔，被收于帐下；郭子兴把养女马氏嫁给朱元璋，即后来的孝慈高皇后。",
+      "text": "郭子兴是濠州起兵的红巾首领，祖籍曹州，父亲以算命为业，流寓定远，娶富家瞽女而致富。他好结交宾客，至正十二年与孙德崖等据濠州起兵。同年朱元璋来投，被收在帐下，屡立战功，郭子兴把所抚养的马公之女嫁给他，即后来的孝慈高皇后。他与孙德崖等其他元帅不和，又受徐州来的彭大、赵均用挟制，郁郁不得志，不久病卒，归葬滁州。洪武三年追封为滁阳王。",
       "claimIds": [
         "ym-claim-bio-guo-zixing",
         "ems-claim-zhu-joins-guo",
         "ems-claim-zhu-marries-ma"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·郭子兴传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4422,13 +4754,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-xu-shouhui",
-      "text": "天完政权的皇帝，又名真一。至正十一年在蕲水称帝，国号天完，后为陈友谅所杀。",
+      "text": "徐寿辉是天完政权的皇帝，罗田人，又名真一，以贩布为业。元末袁州僧彭莹玉与麻城邹普勝以红巾为号聚众，看中他相貌奇伟，推为首领。至正十一年九月他攻下蕲水与黄州路，在蕲水称帝，国号天完，建元治平。此后兵权逐渐落入部将倪文俊、陈友谅之手，至正二十年陈友谅借会师之机，在采石让壮士以铁挝击碎其首，夺了他的帝位。",
       "claimIds": [
         "ym-claim-bio-xu-shouhui",
+        "ym-claim-polity-tianwan",
         "ym-claim-ruler-xu-tianwan"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4439,13 +4778,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-chen-li",
-      "text": "陈友谅次子。父亲死于鄱阳湖之战后，他在武昌继位为汉主，至正二十四年降朱元璋。",
+      "text": "陈理是陈友谅次子。至正二十三年陈友谅在鄱阳湖中流矢而死，太尉张定边连夜护着陈理、载着陈友谅的尸体逃回武昌，立他为汉主。次年朱元璋亲征，围困武昌，陈理出降。朱元璋见他年幼，扶他起身说“吾不汝罪也”，听任他取用府库财物，回应天后授爵归德侯。",
       "claimIds": [
         "ym-claim-bio-chen-li",
+        "ym-claim-ruler-chen-li-han",
+        "ym-claim-poyang-outcome",
         "ym-claim-chen-han"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4456,14 +4807,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-zhang-shicheng",
-      "text": "元末群雄之一，起于白驹场盐业。至正十三年据高邮，建号大周；后降元，至正二十三年再称吴王。至正二十七年平江城破，被明军所执。",
+      "text": "张士诚，小字九四，泰州白驹场亭人。他和三个弟弟以操舟运盐为业，轻财好施，常受富户与弓手丘义欺辱，愤而率李伯升等十八人杀丘义、焚富家，盐丁苦于重役，推他为主。至正十三年他据高邮，建号大周；次年脱脱大军围城，他乘脱脱被罢之机反击，转危为安。此后渡江据有苏州平江，一度降元，至正二十三年又自立为吴王。至正二十六年起被徐达、常遇春围困平江，次年九月城破，他回府第自缢，被部将解救，押至应天后终不肯开口，最终自缢而死。",
       "claimIds": [
         "ym-claim-bio-zhang-shicheng",
         "ym-claim-polity-zhang-wu",
+        "ym-claim-participant-gaoyou-1354-zhang-shicheng",
         "ym-claim-participant-pingjiang-1366-1367-zhang-shicheng"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·张士诚传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4474,12 +4832,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-fang-guozhen",
-      "text": "元末据浙东海上的割据者。至正二十七年部众为朱元璋军击败，随即归降。",
+      "text": "方国珍是浙东海上的割据者，黄岩人。《明史》说他长身黑面，力能追奔马，家里世代贩盐浮海为业。至正八年他因被仇家诬告通海盗，杀仇家后入海聚众，劫掠漕运，元朝屡次招抚又屡叛，一时据有温、台、庆元三郡。他在元与朱元璋、张士诚之间首鼠两端，至正二十七年朱元璋派兵进攻，部众溃败，他遂投降。",
       "claimIds": [
-        "ym-claim-bio-fang-guozhen"
+        "ym-claim-bio-fang-guozhen",
+        "ym-claim-fang-hostile"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·方国珍传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4490,13 +4855,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-ming-yuzhen",
-      "text": "明夏的建立者。早年追随徐寿辉，后入蜀据重庆，至正二十二年称帝，国号夏，至正二十六年卒。",
+      "text": "明玉珍是明夏的建立者，随州人，身长八尺，目有重瞳。徐寿辉起兵时，他率乡里千余人结寨自保，后归徐寿辉，奉命入蜀，据有重庆。陈友谅弑徐寿辉后，他拒不附从，至正二十二年春在重庆称帝，国号夏，建元天统，仿周制设六卿，分蜀地为八道。至正二十六年他病逝，年三十六，临终嘱咐诸将同心辅佐幼子明升。",
       "claimIds": [
         "ym-claim-bio-ming-yuzhen",
+        "ym-claim-polity-ming-xia",
         "ym-claim-ruler-ming-xia"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·明玉珍传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4507,15 +4879,26 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-li-shanchang",
-      "text": "明初开国文臣。朱元璋略地滁阳时迎谒，留掌书记，负责谋划与馈饷；朱元璋称吴王后任相国，入明为左丞相，封韩国公，洪武四年致仕。",
+      "text": "李善长是明朝开国文臣之首，字百室，定远人，少读书，有智计，习法家之学。朱元璋略地滁阳时他前来迎谒，从此掌书记、筹馈饷，凡事多由他谋划，被比作萧何。朱元璋称吴王后他任相国，入明为左丞相，封韩国公，在开国六公中位居第一。他外表宽和，内心忌刻，洪武四年以病致仕。胡惟庸案后，他因亲属牵连屡被追究，洪武二十三年年已七十有七，终以胡党之罪被诛。",
       "claimIds": [
         "ems-claim-li-shanchang-joins",
         "ym-claim-bio-li-shanchang",
         "ym-claim-served-li-shanchang",
-        "ym-claim-title-li-shanchang-nobleTitle"
+        "ym-claim-title-li-shanchang-nobleTitle",
+        "ems-claim-hu-li-marriage"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷127",
+          "locator": "卷一百二十七·李善长传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷308",
+          "locator": "卷三百八·奸臣传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4526,15 +4909,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-liu-ji",
-      "text": "明初谋臣，字伯温，青田人。元朝进士；朱元璋攻下金华、平定括苍后以币礼聘请，经孙炎再三致书才出仕，参与谋议。正德八年追谥文成。",
+      "text": "刘基，字伯温，青田人，元朝进士。他博通经史，尤精天文象纬，被人比作诸葛孔明。朱元璋攻下金华、平定括苍后以币礼相聘，他起初不肯，经孙炎再三致书才出山，一到便陈时务十八策。此后他力主先灭陈友谅、再取张士诚，参与鄱阳湖等大战的谋划。洪武三年封诚意伯，不久告老还乡。晚年与胡惟庸不和，病中服胡惟庸带来的医生所开之药，腹中如有石块，洪武八年卒，年六十五。正德八年追谥文成。",
       "claimIds": [
         "mr-claim-liu-ji-courtesyName",
         "ym-claim-bio-liu-ji",
         "ems-claim-liu-ji-joins",
         "mr-claim-liu-ji-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷128",
+          "locator": "卷一百二十八·刘基传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4545,15 +4934,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-tang-he",
-      "text": "明初将领，字鼎臣，与朱元璋同乡。郭子兴初起时率十余人归附，后以征西将军征蜀，平定明夏。卒后追封东瓯王，谥襄武。",
+      "text": "汤和，字鼎臣，濠州人，与朱元璋同乡。他幼有奇志，长大后身长七尺，倜傥多计略。郭子兴初起时，他带十余名壮士投军，比朱元璋资历还老，后来却最早对朱元璋执礼甚恭。他随征四方，洪武三年封中山侯，四年以征西将军率舟师伐夏，十一年进封信国公。晚年主动交还兵权，又奉命在浙东沿海筑城设戍防倭，嘉靖年间倭患大作时，浙人仍赖这些城堡自保。洪武功臣多死于党案，唯独他以功名善终，洪武二十八年卒，年七十，追封东瓯王，谥襄武。",
       "claimIds": [
         "mr-claim-tang-he-courtesyName",
         "ems-claim-tang-joins",
         "ym-claim-participant-xia-surrender-1371-tang-he",
         "mr-claim-tang-he-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷126",
+          "locator": "卷一百二十六·汤和传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4564,15 +4963,27 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-lan-yu",
-      "text": "明初大将，常遇春的妻弟，起初隶常遇春帐下。参与征云南，洪武二十一年率军出塞，在捕鱼儿海袭破元嗣君；洪武二十六年被告谋反处死，株连甚广。",
+      "text": "蓝玉是明初最后一位统兵大将，定远人，开平王常遇春的妻弟，起初在常遇春帐下作战，临敌勇敢，所向皆捷。他随傅友德征云南，洪武二十一年以大将军率十五万众出塞，在捕鱼儿海袭破元嗣君营帐，俘获元宗室、部众无数，朱元璋把他比作卫青、李靖，封凉国公。此后他日益骄横，自恃功高。洪武二十六年二月，锦衣卫指挥蒋瓛告他谋反，蓝玉被诛，株连者一万五千余人，开国功臣宿将几乎为之一空。",
       "claimIds": [
         "ems-claim-lan-chang-kin",
         "ym-claim-participant-yunnan-1381-1382-lan-yu",
         "ym-claim-bio-lan-yu",
-        "ym-claim-event-lan-case-1393"
+        "ym-claim-participant-buyur-1388-lan-yu",
+        "ym-claim-event-lan-case-1393",
+        "ym-claim-outcome-lan-case-1393"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷132",
+          "locator": "卷一百三十二·蓝玉传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4583,14 +4994,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-hu-weiyong",
-      "text": "明朝最后一位丞相，定远人。洪武六年拜右丞相，后进左丞相；洪武十三年以谋反罪被诛，此后明朝罢中书省、废丞相。",
+      "text": "胡惟庸是明朝最后一位丞相，定远人。他在和州归附朱元璋，从小吏做起，经李善长举荐入中书省，洪武六年拜右丞相，后进左丞相。他以曲谨迎合上意，独相数年，生杀黜陟有时不奏而行，各衙门奏章须先经他过目。洪武十二年占城来贡，他未及时上报，朱元璋大怒；次年正月涂节告他谋反，胡惟庸被诛。朱元璋随即罢中书省、废丞相，此后又不断追查“胡党”，前后坐诛者三万余人。",
       "claimIds": [
         "ym-claim-bio-hu-weiyong",
         "ym-claim-served-hu-weiyong",
-        "ym-claim-event-hu-case-1380"
+        "ym-claim-event-hu-case-1380",
+        "ym-claim-abolish-secretariat"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷308",
+          "locator": "卷三百八·胡惟庸传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4601,15 +5023,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-fu-youde",
-      "text": "明初将领。先后跟随刘福通部、明玉珍、陈友谅，后归朱元璋；鄱阳湖之战中以轻舟挫陈友谅前锋，负伤仍战。后以征虏前将军入蜀、以征南将军征云南。",
+      "text": "傅友德祖籍宿州，后迁砀山，是辗转多主的猛将。元末他先随刘福通部将李喜喜入蜀，又投明玉珍、陈友谅，都不被重用，最后归附朱元璋。鄱阳湖之战中他以轻舟挫败陈友谅前锋，身受数伤仍力战不退。入明后他以征虏前将军领秦陇一路入蜀灭夏，又以征南将军与蓝玉、沐英平定云南，封颍国公，是洪武中期最能打的将领之一。蓝玉案后不久，他也被赐死。",
       "claimIds": [
         "ym-claim-bio-fu-youde",
         "ym-claim-poyang-fu",
         "ym-claim-participant-xia-surrender-1371-fu-youde",
         "ym-claim-participant-yunnan-1381-1382-fu-youde"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷129",
+          "locator": "卷一百二十九·傅友德传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4620,15 +5052,26 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-mu-ying",
-      "text": "明初将领。幼年孤苦，由朱元璋与马皇后收养，改从朱姓，后复姓沐。参与征云南并留镇，封西平侯；洪武二十五年卒于云南，追封黔宁王，谥昭靖。",
+      "text": "沐英，字文英，定远人，是朱元璋与马皇后收养的义子。他幼年丧父，随母避兵，母亲又死，被朱元璋夫妇收养，改从朱姓，十八岁授帐前都尉，后来复姓沐。他随军西征有功，封西平侯；洪武十四年随傅友德、蓝玉征云南，平定后奉命留镇，开垦屯田、安抚诸部，从此沐氏世代镇守云南。洪武二十五年皇太子朱标去世，他哭至呕血，不久卒于云南，年四十八，追封黔宁王，谥昭靖。",
       "claimIds": [
         "ems-claim-mu-ying-adopted",
         "ym-claim-bio-mu-ying",
+        "ym-claim-participant-yunnan-1381-1382-mu-ying",
         "ym-claim-life-mu-ying-death",
         "mr-claim-mu-ying-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷126",
+          "locator": "卷一百二十六·沐英传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4639,14 +5082,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-zhu-biao",
-      "text": "朱元璋长子。至正十五年生，洪武元年立为皇太子；洪武二十五年先于父亲去世，谥懿文。其子朱允炆后来继位。",
+      "text": "朱标是朱元璋长子，母为马皇后，至正十五年生于太平。朱元璋称吴王时立他为世子，从宋濂受经；洪武元年立为皇太子，此后奉命协理政务，太祖用法严峻，他常从中宽解。洪武二十四年他奉命巡抚陕西，考察迁都之地，回京后病倒，次年四月去世，谥懿文。他死后，朱元璋立其次子朱允炆为皇太孙，这一安排最终引出了靖难之役。",
       "claimIds": [
         "ym-claim-bio-zhu-biao",
         "mr-claim-zhu-biao-posthumousName",
-        "ym-claim-kin-zhu-yunwen"
+        "ym-claim-kin-zhu-yunwen",
+        "ym-claim-bio-zhu-yunwen"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷115",
+          "locator": "卷一百一十五·兴宗孝康皇帝传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷4",
+          "locator": "卷四·恭闵帝本纪"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4657,16 +5111,28 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-person-zhu-yunwen",
-      "text": "明朝第二位皇帝，朱标次子，年号建文。洪武二十五年立为皇太孙，三十一年祖父去世后即位；建文四年燕兵入城，宫中火起，下落不明，《明史》并记火中出尸与地道出亡两说。",
+      "text": "朱允炆是明朝第二位皇帝，年号建文，懿文太子朱标次子。洪武二十五年父亲去世后被立为皇太孙，洪武三十一年闰五月祖父驾崩，他即皇帝位。他任用齐泰、黄子澄、方孝孺等文臣，推行宽政，同时削夺诸王封国，周、齐、湘、代、岷诸王相继被废。建文元年七月燕王朱棣起兵“靖难”，战事持续四年，建文四年六月谷王、李景隆开金川门纳燕兵，宫中起火，皇帝不知所终。《明史》一面记燕王从火中寻出帝后之尸，一面也记录了他由地道出亡的传说。",
       "claimIds": [
         "ym-claim-bio-zhu-yunwen",
         "mr-claim-zhu-yunwen-eraName",
         "m10-claim-early-yunwen-reign",
+        "m10-claim-early-jingnan-opening",
+        "m10-claim-early-jingnan-ending",
         "m10-claim-early-yunwen-fire-record",
         "m10-claim-early-yunwen-escape-record"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷4",
+          "locator": "卷四·恭闵帝本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-005",
+          "locator": "卷五"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4677,7 +5143,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-di",
-      "text": "明成祖，太祖第四子，年号永乐。建文元年以“靖难”为名起兵，建文四年攻入京师即位；在位时遣郑和出使西洋，并改以北京为京师。永乐二十二年崩于榆木川。",
+      "text": "朱棣是明成祖，年号永乐，太祖第四子。洪武三年封燕王，十三年就藩北平，《明史》说他相貌奇伟，美髭髯，智勇有大略。建文帝削藩，他于建文元年七月以“靖难”为名起兵，转战四年，建文四年六月渡江攻入京师，在奉天殿即位。在位期间他命郑和率舟师出使西洋，派人纂修《永乐大典》，又于永乐十八年改以北京为京师，并五次亲征漠北。永乐二十二年七月，他在北征回师途中崩于榆木川，年六十五。",
       "claimIds": [
         "mr-claim-zhu-di-templeName",
         "m10-claim-early-di-identity",
@@ -4687,8 +5153,26 @@
         "m10-claim-early-voyage-dispatch",
         "m10-claim-early-beijing-capital-decree"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-005",
+          "locator": "卷五"
+        },
+        {
+          "editionId": "m10-edition-mingshi-007",
+          "locator": "卷七"
+        },
+        {
+          "editionId": "m10-edition-mingshi-006",
+          "locator": "卷六"
+        },
+        {
+          "editionId": "m10-edition-mingshi-145",
+          "locator": "卷一百四十五·姚广孝传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4699,15 +5183,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-gaochi",
-      "text": "明仁宗，成祖长子，年号洪熙。永乐二十二年八月即位，次年五月就去世，在位不满一年。",
+      "text": "朱高炽是明仁宗，年号洪熙，成祖长子。靖难时他留守北平，以万人抵御李景隆数十万大军围城。成祖在位期间他长期以太子监国，处理日常政务。永乐二十二年八月即位后，他释放夏原吉等因谏阻北征下狱的大臣，罢下西洋与采买，与民休息；但在位不满一年，洪熙元年五月就崩于钦安殿。",
       "claimIds": [
         "mr-claim-zhu-gaochi-templeName",
         "m10-claim-early-gaochi-identity",
         "mr-claim-zhu-gaochi-eraName",
         "m10-claim-early-gaochi-reign"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-008",
+          "locator": "卷八·仁宗本纪"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4718,15 +5208,26 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-zhanji",
-      "text": "明宣宗，仁宗长子，年号宣德。洪熙元年六月受遗诏即位，宣德十年正月崩于乾清宫。",
+      "text": "朱瞻基是明宣宗，年号宣德，仁宗长子。洪熙元年六月他从南京赶回，在良乡受遗诏，随即即位。宣德元年八月叔父汉王高煦在乐安起兵，他亲率大军征讨，高煦出降。他在位十年，倚重杨士奇、杨荣、杨溥等阁臣，与仁宗一朝并称“仁宣之治”；宣德五年又派郑和最后一次出使西洋。宣德十年正月崩于乾清宫。",
       "claimIds": [
         "mr-claim-zhu-zhanji-templeName",
         "m10-claim-early-zhanji-identity",
         "mr-claim-zhu-zhanji-eraName",
-        "m10-claim-early-zhanji-reign"
+        "m10-claim-early-zhanji-reign",
+        "m10-claim-people-zheng-he-xuande-voyage"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-009",
+          "locator": "卷九·宣宗本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-304",
+          "locator": "卷三百零四·郑和传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4737,18 +5238,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-qizhen",
-      "text": "明英宗，宣宗长子，一生两次即位。宣德十年即位，年号正统；正统十四年车驾行至土木被围，师溃被俘，弟郕王即位。景泰八年石亨等迎他复位，改元天顺，天顺八年崩。",
+      "text": "朱祁镇是明英宗，宣宗长子，一生两次即位。宣德十年他九岁即位，年号正统，即位不久宦官王振掌司禮監，逐渐专权。正统十四年瓦剌也先入寇，他在王振怂恿下亲征，八月回师至土木被围，次日军溃，被俘北去，弟郕王即位，遥尊他为太上皇。次年他被放归，幽居南宫七年。景泰八年正月，石亨、徐有贞等乘景帝病重，以兵迎他出南宫复位，改元天顺，随后杀于谦。天顺八年正月他崩于宫中，遗诏罢除宫妃殉葬。",
       "claimIds": [
         "mr-claim-zhu-qizhen-templeName",
         "m10-claim-early-qizhen-identity",
         "mr-claim-zhu-qizhen-eraName",
         "m10-claim-early-tumu-campaign",
         "m10-claim-early-qizhen-first-reign",
-        "m10-claim-early-qizhen-second-reign",
-        "mr-claim-zhu-qizhen-eraName-2"
+        "m10-claim-early-duomen-return",
+        "mr-claim-zhu-qizhen-eraName-2",
+        "m10-claim-early-qizhen-second-reign"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-010",
+          "locator": "卷十·英宗前纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-012",
+          "locator": "卷十二·英宗后纪"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4759,15 +5271,27 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-qiyu",
-      "text": "明景帝，宣宗次子，年号景泰。土木之变后以郕王即位，遥尊英宗为太上皇；景泰八年正月英宗复位，二月他被废为郕王，不久死于西宫。",
+      "text": "朱祁钰是明景帝，年号景泰，宣宗次子，原封郕王。土木之变英宗被俘，京师震动，他先以监国身份主持朝政，正统十四年九月即皇帝位，遥尊英宗为太上皇，以于谦为兵部尚书，打退了也先对北京的进攻。英宗被放归后，他把兄长幽居南宫，又废英宗之子见深的太子位，改立己子。景泰八年正月他病重之际，石亨等发动夺门之变迎英宗复位，二月他被废为郕王，不久死于西宫，年三十，最初得到的谥号是“戾”。",
       "claimIds": [
         "m10-claim-early-qiyu-identity",
         "mr-claim-zhu-qiyu-eraName",
         "m10-claim-early-qiyu-reign",
+        "m10-claim-people-yu-qian-office",
+        "m10-claim-early-qiyu-qizhen",
         "m10-claim-early-qiyu-death"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-011",
+          "locator": "卷十一·景帝本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-170",
+          "locator": "卷一百七十·于谦传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4778,15 +5302,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-jianshen",
-      "text": "明宪宗，英宗长子，初名见濬，年号成化。天顺八年正月即位，成化二十三年八月崩。",
+      "text": "朱见深是明宪宗，年号成化，英宗长子，初名见濬。土木之变后他被立为太子，景泰年间又被废为沂王，英宗复辟后复立。天顺八年正月即位，在位二十三年。成化十三年他设西厂，命宦官汪直提督刺事，宦官势力由此大盛。成化二十三年八月崩。",
       "claimIds": [
         "mr-claim-zhu-jianshen-templeName",
         "m10-claim-early-jianshen-identity",
         "mr-claim-zhu-jianshen-eraName",
         "m10-claim-early-jianshen-reign"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-013",
+          "locator": "卷十三"
+        },
+        {
+          "editionId": "m10-edition-mingshi-014",
+          "locator": "卷十四"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4797,7 +5331,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-youtang",
-      "text": "明孝宗，宪宗第三子，年号弘治。成化六年生于西宫，成化二十三年九月即位，弘治十八年五月崩于乾清宫。",
+      "text": "朱祐樘是明孝宗，年号弘治，宪宗第三子，成化六年七月生于西宫。他在宫中隐秘长大，六岁才与父亲相认。成化二十三年九月即位后，驱逐宪宗朝的佞幸，任用贤臣，《明史》称他“恭俭有制，勤政爱民”，使朝政清明、百姓安乐，史称“弘治中兴”。弘治十八年五月崩于乾清宫。",
       "claimIds": [
         "mr-claim-zhu-youtang-templeName",
         "m10-claim-early-youtang-identity",
@@ -4805,8 +5339,14 @@
         "m10-claim-early-youtang-birth",
         "m10-claim-early-youtang-reign"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-015",
+          "locator": "卷十五·孝宗本纪"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4817,17 +5357,28 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-houzhao",
-      "text": "明武宗，孝宗长子，年号正德。弘治十八年即位；正德十四年宁王宸濠起兵，被王守仁平定。正德十六年崩于豹房，没有子嗣。",
+      "text": "朱厚照是明武宗，年号正德，孝宗长子。弘治十八年即位，即位不久便宠信刘瑾等宦官，刘健、谢迁等老臣相继离朝。他在宫外修建豹房居住，好游猎巡边，还自封“总督军务威武大将军总兵官朱寿”，加封自己为镇国公。正德十四年宁王宸濠在江西起兵，他执意亲征，此时王守仁已平定叛乱。正德十六年三月他崩于豹房，没有子嗣，由堂弟兴王朱厚熜入继。",
       "claimIds": [
         "mr-claim-zhu-houzhao-templeName",
         "m10-claim-late-houzhao-identity",
         "mr-claim-zhu-houzhao-eraName",
         "m10-claim-late-houzhao-reign",
         "m10-claim-late-ningwang-rise",
+        "m10-claim-late-ningwang-defeat",
         "m10-claim-late-succession-houzhao-houcong"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-016",
+          "locator": "卷十六·武宗本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-017",
+          "locator": "卷十七"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4838,17 +5389,37 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-houcong",
-      "text": "明世宗，宪宗之孙、兴献王之子，年号嘉靖。武宗无嗣，他由藩王入继，即位后为生父的尊号与廷臣反复争执，即大礼议；嘉靖四十五年十二月崩。",
+      "text": "朱厚熜是明世宗，年号嘉靖，宪宗之孙、兴献王祐杬之子。武宗死后无嗣，他以藩王身份入继大统，正德十六年四月即位。即位之初，他坚持尊崇生父，与杨廷和等廷臣反复争执，以张璁等新进支持，终在嘉靖三年定生父为皇考，这场“大礼议”改变了朝局。中年以后他崇道修玄，久居西苑，严嵩专权二十年，北有俺答屡犯京畿，南有倭寇侵扰东南。嘉靖四十五年户部主事海瑞上疏直斥其失，被下诏狱；同年十二月他服丹药病重，自西苑还乾清宫，当日崩。",
       "claimIds": [
         "mr-claim-zhu-houcong-templeName",
         "m10-claim-late-houcong-identity",
         "mr-claim-zhu-houcong-eraName",
         "m10-claim-late-succession-houzhao-houcong",
         "m10-claim-late-rites-start",
+        "m10-claim-late-rites-controversy",
+        "m10-claim-people-late-hai-rui-memorial",
         "m10-claim-late-houcong-death"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-017",
+          "locator": "卷十七"
+        },
+        {
+          "editionId": "m10-edition-mingshi-226",
+          "locator": "卷二百二十六·海瑞传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-018",
+          "locator": "卷十八"
+        },
+        {
+          "editionId": "m10-edition-mingshi-213",
+          "locator": "卷二百一十三·徐阶传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4859,7 +5430,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-zaiji",
-      "text": "明穆宗，世宗第三子，嘉靖十八年封裕王，年号隆庆。嘉靖四十五年十二月即位；隆庆五年封俺答为顺义王，隆庆六年五月崩。",
+      "text": "明穆宗朱载垕，年号隆庆，世宗第三子，嘉靖十八年封裕王。他在藩邸多年，以高拱为讲官。嘉靖四十五年十二月即位，由徐阶草拟遗诏，罢斋醮、土木，起用因言获罪的大臣，朝野称快。隆庆五年他听从高拱、张居正之议，封俺答为顺义王，开放互市，北边从此安定数十年。隆庆六年五月崩于乾清宫。",
       "claimIds": [
         "mr-claim-zhu-zaiji-templeName",
         "m10-claim-late-zaiji-identity",
@@ -4867,8 +5438,18 @@
         "m10-claim-late-zaiji-reign",
         "m10-claim-late-altan-title"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-019",
+          "locator": "卷十九·穆宗本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-213",
+          "locator": "卷二百一十三·徐阶传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4879,17 +5460,32 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-yijun",
-      "text": "明神宗，穆宗第三子，年号万历，在位四十八年。万历二十年起出兵援朝，万历四十七年四路出塞，在萨尔浒一带战败。",
+      "text": "朱翊钧是明神宗，年号万历，穆宗第三子，十岁即位，在位四十八年，是明朝在位最久的皇帝。前十年由张居正主政，推行考成法等，国库充盈；张居正死后，他追夺其官爵、抄没其家，此后长期深居宫中，又派宦官四出征收矿税，群臣交章请罢皆不听。万历年间先后有宁夏、援朝、播州三大征，万历二十年起援朝抗倭历时七年；万历四十七年杨镐四路出师征讨后金，在萨尔浒大败。万历四十八年七月崩。",
       "claimIds": [
         "mr-claim-zhu-yijun-templeName",
         "m10-claim-late-yijun-identity",
         "mr-claim-zhu-yijun-eraName",
         "m10-claim-late-yijun-reign",
         "m10-claim-late-korea-start",
+        "m10-claim-late-korea-end",
         "m10-claim-late-sarhu-armies"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-020",
+          "locator": "卷二十"
+        },
+        {
+          "editionId": "m10-edition-mingshi-021",
+          "locator": "卷二十一"
+        },
+        {
+          "editionId": "m10-edition-mingshi-213",
+          "locator": "卷二百一十三·张居正传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4900,15 +5496,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-changluo",
-      "text": "明光宗，神宗长子，年号泰昌。万历四十八年八月初一即位，九月初一就崩于乾清宫，在位一月。",
+      "text": "朱常洛是明光宗，年号泰昌，神宗长子。神宗偏爱郑贵妃之子，他迟迟未被立为太子，朝臣为此争了十几年，史称“国本之争”。万历四十八年八月初一他即位，发帑金百万犒赏边军，罢除矿税；不久病重，鸿胪寺官李可灼进献红丸，九月初一他崩于乾清宫，在位仅一个月，年三十九。熹宗即位后，把这一年八月以后改称泰昌元年。",
       "claimIds": [
         "mr-claim-zhu-changluo-templeName",
         "m10-claim-late-changluo-identity",
         "mr-claim-zhu-changluo-eraName",
         "m10-claim-late-changluo-reign"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-021",
+          "locator": "卷二十一·光宗本纪"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4919,7 +5521,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-youxiao",
-      "text": "明熹宗，光宗长子，年号天启。万历四十八年九月即位，天启七年八月崩，遗诏由弟信王由检继位。",
+      "text": "朱由校是明熹宗，年号天启，光宗长子。万历四十八年九月光宗暴崩，他在一片混乱中即位。在位期间宦官魏忠贤与乳母客氏得宠，魏忠贤天启三年总督东厂，结党专权，大兴诏狱，东林党人多被迫害致死，辽东又接连失地。天启七年八月他崩于乾清宫，遗诏由弟信王朱由检继位。",
       "claimIds": [
         "mr-claim-zhu-youxiao-templeName",
         "m10-claim-late-youxiao-identity",
@@ -4927,8 +5529,18 @@
         "m10-claim-late-youxiao-reign",
         "m10-claim-late-succession-youxiao-youjian"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-022",
+          "locator": "卷二十二·熹宗本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-023",
+          "locator": "卷二十三"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4939,16 +5551,35 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-youjian",
-      "text": "明朝最后一位皇帝，光宗第五子，年号崇祯，谥庄烈愍皇帝。天启七年八月即位；崇祯十七年三月李自成攻破北京内城，他登煤山自缢。",
+      "text": "朱由检是明朝最后一位皇帝，年号崇祯，光宗第五子，谥庄烈愍皇帝。天启七年八月他以信王即位，三个月后便安置魏忠贤于凤阳，魏忠贤途中自缢。他勤于政事，但猜忌多疑，十七年间更换内阁首辅、兵部尚书极为频繁，又误杀督师袁崇焕。外有后金屡次入关，内有李自成、张献忠转战各省。崇祯十七年三月李自成攻破北京内城，他登煤山自缢，衣襟上写着“朕凉德藐躬……然皆诸臣误朕……任贼分裂，无伤百姓一人”。",
       "claimIds": [
         "m10-claim-late-youjian-identity",
-        "mr-claim-zhu-youjian-eraName",
         "mr-claim-zhu-youjian-posthumousName",
+        "mr-claim-zhu-youjian-eraName",
         "m10-claim-late-youjian-reign",
+        "m10-claim-people-late-yuan-chonghuan-death",
         "m10-claim-terminal-beijing-fall-event"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-023",
+          "locator": "卷二十三"
+        },
+        {
+          "editionId": "m10-edition-mingshi-024",
+          "locator": "卷二十四"
+        },
+        {
+          "editionId": "m10-edition-mingshi-259",
+          "locator": "卷二百五十九·袁崇焕传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·李自成传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4959,15 +5590,22 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-yao-guangxiao",
-      "text": "辅佐燕王起兵的僧人，长洲人，出家名道衍，字斯道。燕王起兵时辅世子留守；永乐二年拜太子少师，复姓并赐名广孝。卒后追赠荣国公，谥恭靖。",
+      "text": "姚广孝是辅佐燕王夺位的僧人谋臣，长洲人，本是医家子，十四岁出家，法名道衍，字斯道，又从道士学阴阳术数。相士袁珙说他“目三角，形如病虎，性必嗜杀”，是刘秉忠一流人物。他随燕王到北平，住持庆寿寺，密劝燕王起兵，在后苑练兵铸器。靖难之役中他辅佐世子留守北平，战守机事多由他决断，成祖称他是定策首功。成祖即位后他拜太子少师，复姓赐名广孝，却不受府第宫人，仍穿僧衣，又监修《太祖实录》、与解缙等纂修《永乐大典》。永乐十六年卒，年八十四，追赠荣国公，谥恭靖。",
       "claimIds": [
         "m10-claim-people-yao-guangxiao-identity",
         "m10-claim-people-yao-guangxiao-jingnan",
         "m10-claim-people-yao-guangxiao-office",
+        "m10-claim-people-yao-guangxiao-death",
         "mr-claim-yao-guangxiao-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-145",
+          "locator": "卷一百四十五·姚广孝传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4978,15 +5616,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-xie-jin",
-      "text": "明初文臣，字大绅，吉水人。成祖入京后与杨士奇等同直文渊阁，参预机务；永乐二年进翰林学士。永乐十三年被纪纲灌醉，埋于积雪中而死。",
+      "text": "解缙，字大绅，吉水人，自幼聪颖，洪武二十一年中进士，深得太祖喜爱。太祖让他知无不言，他当天就上了万言书，痛陈朝政。成祖入京后，他被擢为侍读，与杨士奇等同直文渊阁，参预机务，是明代内阁的最早成员之一，又主持纂修大书。他才高敢言，好评论人物，又因立储之事支持朱高炽，为汉王朱高煦所忌，屡遭贬谪，最终下狱。永乐十三年，锦衣卫指挥纪纲把他灌醉，埋在雪中冻死，年四十七。",
       "claimIds": [
         "m10-claim-people-xie-jin-identity",
         "m10-claim-people-xie-jin-cabinet",
         "m10-claim-people-xie-jin-office",
         "m10-claim-people-xie-jin-death"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-147",
+          "locator": "卷一百四十七·解缙传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -4997,15 +5641,22 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-yang-shiqi",
-      "text": "明初阁臣，名寓，以字行，泰和人。永乐二年选为东宫左中允，仁宗即位后任礼部侍郎兼华盖殿大学士；正统九年卒，谥文贞。",
+      "text": "杨士奇，名寓，以字行，泰和人。他幼年丧父，随母改嫁，家贫，靠教书自给，以文学被召入翰林。成祖时入阁，永乐二年选为东宫左中允，长期辅导太子朱高炽；仁宗即位后擢礼部侍郎兼华盖殿大学士，此后历仕仁宗、宣宗、英宗四朝，主持内阁四十余年。他与杨荣、杨溥同心辅政，天下称为“三杨”，他住在西边，人称“西杨”。正统九年三月卒，年八十，赠太师，谥文贞。",
       "claimIds": [
         "m10-claim-people-yang-shiqi-identity",
         "m10-claim-people-yang-shiqi-office",
         "m10-claim-people-yang-shiqi-renzong-office",
+        "m10-claim-people-yang-shiqi-death",
         "mr-claim-yang-shiqi-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-148",
+          "locator": "卷一百四十八·杨士奇传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5016,15 +5667,26 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zheng-he",
-      "text": "明初宦官，云南人，世称三保太监。永乐三年奉命率舟师通使西洋；洪熙元年守备南京；宣德五年再度奉使，历忽鲁谟斯等十七国而还。",
+      "text": "郑和是云南人，世称三保太监，早年侍奉燕王，随军起兵有功，升为太监。永乐三年六月，成祖命他与王景弘率二万七千八百余人、六十二艘长四十四丈的大船出使西洋，从苏州刘家河出海，经占城遍历诸国，宣示天子诏令。此后他先后七次奉使，到过占城、爪哇、满剌加、苏门答剌、锡兰、古里、忽鲁谟斯、天方等三十余国，途中擒获旧港的陈祖义、锡兰山国王，诸国使节随船来朝。洪熙元年他守备南京，宣德五年又最后一次奉使，《明史》说“自宣德以还，远方时有至者，要不如永乐时”。",
       "claimIds": [
         "m10-claim-people-zheng-he-identity",
         "m10-claim-people-zheng-he-first-voyage",
+        "m10-claim-early-voyage-return",
         "m10-claim-people-zheng-he-nanjing",
         "m10-claim-people-zheng-he-xuande-voyage"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-304",
+          "locator": "卷三百零四·郑和传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-006",
+          "locator": "卷六"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5035,18 +5697,33 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-yu-qian",
-      "text": "明代名臣，字廷益，钱塘人。土木之变后反对南迁，以兵部尚书提督各营，亲自在德胜门外督战，击退也先。英宗复辟后以谋逆定罪处死；弘治二年谥肃愍，万历中改谥忠肃。",
+      "text": "于谦，字廷益，钱塘人，永乐十九年进士。宣德年间他以御史随宣宗平定汉王之乱，后以兵部右侍郎巡抚河南、山西近二十年，深得民心。正统十四年英宗在土木被俘，京师震动，侍讲徐珵主张南迁，于谦厉声说“言南迁者，可斩也”，力主坚守。他升任兵部尚书，提督各营，亲自与石亨在德胜门外迎敌，下令临阵退缩者斩，终于击退也先，保住了北京。英宗复辟后，石亨、徐有贞诬他谋立外藩，于谦以谋逆罪被杀。抄家时家中别无余财，只有景帝所赐的蟒衣、剑器，“天下冤之”。弘治二年谥肃愍，万历中改谥忠肃。",
       "claimIds": [
         "m10-claim-people-yu-qian-identity",
         "m10-claim-early-tumu-reaction",
         "m10-claim-people-yu-qian-office",
         "m10-claim-people-yu-qian-defense",
+        "m10-claim-early-beijing-defense-retreat",
         "m10-claim-people-yu-qian-death",
         "mr-claim-yu-qian-posthumousName",
         "mr-claim-yu-qian-posthumousName-2"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-170",
+          "locator": "卷一百七十·于谦传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-010",
+          "locator": "卷十·英宗前纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-011",
+          "locator": "卷十一·景帝本纪"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5057,16 +5734,27 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-wang-shouren",
-      "text": "明代思想家，字伯安，余姚人，其学世称阳明学，为教专主“致良知”。正德元年因上疏被廷杖，谪贵州龙场驿丞；正德十四年平定宁王之乱。隆庆初追谥文成。",
+      "text": "王守仁，字伯安，余姚人，曾筑室阳明洞中，世称阳明先生。他少年好言兵，弘治十二年中进士。正德元年他上疏营救被宦官刘瑾逮捕的言官戴铣等人，被廷杖四十，谪为贵州龙场驿丞。龙场万山丛薄，苗、僚杂居，他在困厄中“忽悟格物致知，当自求诸心”，从此形成自己的学说。后来他巡抚南赣，平定多处山民起事；正德十四年宁王宸濠起兵，他调兵直捣南昌，在樵舍大破叛军，前后三十五日平乱，封新建伯。他为学专以“致良知”为宗，弟子遍天下，世称阳明学。隆庆初追赠新建侯，谥文成。",
       "claimIds": [
         "m10-claim-people-wang-shouren-identity",
-        "m10-claim-people-wang-shouren-teaching",
         "m10-claim-people-wang-shouren-longchang",
         "m10-claim-people-wang-shouren-ningwang",
+        "m10-claim-late-ningwang-defeat",
+        "m10-claim-people-wang-shouren-teaching",
         "mr-claim-wang-shouren-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-195",
+          "locator": "卷一百九十五·王守仁传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-016",
+          "locator": "卷十六·武宗本纪"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5077,7 +5765,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-xu-jie",
-      "text": "嘉靖、隆庆间的首辅，字子升，松江华亭人。嘉靖二年以进士第三人授翰林院编修，严嵩致仕后继任首辅；万历十一年卒，谥文贞。",
+      "text": "徐阶，字子升，松江华亭人，嘉靖二年以进士第三人授翰林院编修。他在严嵩当国时隐忍周旋，入阁后逐渐取得世宗信任。嘉靖四十一年严嵩致仕，他继任首辅，在直庐中写下“以威福还主上，以政务还诸司，以用舍刑赏还公论”。海瑞上疏触怒世宗，是他力救得免。世宗死时，他起草遗诏，罢斋醮、土木，起用因言获罪诸臣，朝野称快。隆庆初他与高拱相争，致仕归乡。万历十年他年届八十，皇帝遣使存问，次年卒，赠太师，谥文贞。",
       "claimIds": [
         "m10-claim-people-late-xu-jie-identity",
         "m10-claim-people-late-xu-jie-hanlin",
@@ -5085,8 +5773,14 @@
         "m10-claim-people-late-xu-jie-death",
         "mr-claim-xu-jie-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-213",
+          "locator": "卷二百一十三·徐阶传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5097,7 +5791,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-gao-gong",
-      "text": "嘉靖末、隆庆朝的大学士，字肃卿，新郑人。嘉靖四十五年入阁，隆庆三年以大学士兼掌吏部；离朝后居家数年而卒，谥文襄。",
+      "text": "高拱，字肃卿，新郑人，嘉靖二十年进士。穆宗在裕王府时，他任讲官九年，深受信赖。嘉靖四十五年他拜文渊阁大学士入阁，不久与徐阶相争而去；隆庆三年冬又被召回，以大学士兼掌吏部，与张居正一同促成俺答封贡。他性格刚直而傲，同僚多不能忍。穆宗死后，张居正与宦官冯保联手，以他在内阁中“十岁孩子如何治天下”之语激怒两宫，高拱被逐回乡，居家数年而卒。后来廷议追论其功，赠太师，谥文襄。",
       "claimIds": [
         "m10-claim-people-late-gao-gong-identity",
         "m10-claim-people-late-gao-gong-cabinet",
@@ -5105,8 +5799,14 @@
         "m10-claim-people-late-gao-gong-death",
         "mr-claim-gao-gong-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-213",
+          "locator": "卷二百一十三·高拱传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5117,7 +5817,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhang-juzheng",
-      "text": "明代政治家，字叔大，江陵人，嘉靖二十六年进士。设考成法，按公事大小缓急定限督办，误期者抵罪。卒后赠上柱国、谥文忠，随后又被夺谥。",
+      "text": "张居正，字叔大，江陵人，少年颖敏绝伦，嘉靖二十六年中进士。隆庆年间入阁，万历初联合宦官冯保逐走高拱，出任首辅，辅佐十岁的神宗主政十年。他立考成法，以期限考核各衙门公事，误期者问罪，政令为之一新；又整顿漕运、边防，使太仓存粮可支十年。万历五年父丧，他听从“夺情”之议不回乡守制，遭到不少朝臣抨击。万历十年他病逝，赠上柱国，谥文忠；但死后不久，神宗听信弹劾，夺其官爵与谥号，抄没其家，家人有饿死者。",
       "claimIds": [
         "m10-claim-people-late-zhang-juzheng-identity",
         "m10-claim-people-late-zhang-juzheng-jinshi",
@@ -5125,8 +5825,14 @@
         "m10-claim-people-late-zhang-juzheng-death",
         "mr-claim-zhang-juzheng-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-213",
+          "locator": "卷二百一十三·张居正传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5137,7 +5843,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-hai-rui",
-      "text": "明代官员，字汝贤，琼山人。嘉靖四十五年上疏直言世宗求长生与用人诸事，被下诏狱；隆庆三年巡抚应天十府。万历十五年卒于任上，谥忠介。",
+      "text": "海瑞，字汝贤，琼山人，以举人出仕。任南平教谕时，御史来学宫，属吏都跪拜，只有他长揖不拜；任淳安知县时，他穿布袍、吃粗米，让老仆种菜自给，总督胡宗宪说听闻“海令为母寿，市肉二斤矣”。嘉靖四十五年二月，他上疏直斥世宗求长生、不理朝政，被下锦衣卫诏狱，世宗死后才获释。隆庆三年他巡抚应天十府，力压豪强，令侵占民田者退还。万历十五年他卒于南京任上，同僚入视，只见葛帏旧箱，寒士都不如，凑钱为他入殓。出殡时，百姓身着白衣夹岸相送，绵延百里。谥忠介。",
       "claimIds": [
         "m10-claim-people-late-hai-rui-identity",
         "m10-claim-people-late-hai-rui-memorial",
@@ -5145,8 +5851,14 @@
         "m10-claim-people-late-hai-rui-death",
         "mr-claim-hai-rui-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-226",
+          "locator": "卷二百二十六·海瑞传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5157,15 +5869,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-qi-jiguang",
-      "text": "明代将领，字元敬，家世为登州卫指挥佥事。调任浙江后招募三千人，教以击刺之法，长短兵器交替使用；嘉靖四十二年率浙兵援福建，合攻平海，随后接替俞大猷为总兵官。",
+      "text": "戚继光，字元敬，世袭登州卫指挥佥事，是明代最著名的抗倭将领。他被调往浙江，任参将，分守宁波、绍兴、台州三郡，见卫所兵不堪用，便招募义乌等地农民三千人，教以击刺之法，长短兵器交替配合，又按东南多沼泽的地形创制阵法，“戚家军”由此名闻天下。嘉靖四十年倭寇大掠台州，他九战皆捷，浙东平定；四十二年又率浙兵援福建，与刘显、俞大猷合攻平海，此后代俞大猷为总兵官。隆庆二年他调任总理蓟州、昌平、保定三镇练兵，镇守北边十六年，边备修饬。",
       "claimIds": [
         "m10-claim-people-late-qi-jiguang-identity",
         "m10-claim-people-late-qi-jiguang-zhejiang",
         "m10-claim-people-late-qi-jiguang-recruit",
         "m10-claim-people-late-qi-jiguang-pinghai"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-212",
+          "locator": "卷二百一十二·戚继光传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5176,7 +5894,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-xu-guangqi",
-      "text": "明末学者、大学士，字子先，上海人。跟随利玛窦学习天文、历算、火器，又遍习兵机、屯田、盐策、水利；崇祯五年兼东阁大学士入阁，次年卒，谥文定。",
+      "text": "徐光启，字子先，上海人，万历二十五年乡试第一，又七年中进士。他跟随西洋传教士利玛窦学习天文、历算、火器，尽得其术，又遍习兵机、屯田、盐策、水利诸书，是最早系统吸收西学的中国士大夫之一。萨尔浒战败后，他自请练兵，主张多造西洋大炮。崇祯年间他主持修订历法，崇祯五年以礼部尚书兼东阁大学士入阁。次年十月卒，身后囊无余赀，御史以此请求优恤，以愧贪墨者，崇祯帝乃谥他为文定。",
       "claimIds": [
         "m10-claim-people-late-xu-guangqi-identity",
         "m10-claim-people-late-xu-guangqi-study",
@@ -5184,8 +5902,14 @@
         "m10-claim-people-late-xu-guangqi-death",
         "mr-claim-xu-guangqi-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-251",
+          "locator": "卷二百五十一·徐光启传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5196,15 +5920,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-yuan-chonghuan",
-      "text": "明末督师，字元素，东莞人。万历四十七年进士；崇祯元年以兵部尚书督师蓟辽，兼督登莱、天津军务。崇祯三年被法司以谋叛论罪，磔于市。",
+      "text": "袁崇焕，字元素，东莞人，万历四十七年进士，授邵武知县。他喜谈兵事，辽东接连失地后自请守边，单骑出关察看形势，主持修筑宁远城。天启六年后金大军围攻宁远，他凭坚城、用西洋大炮固守，挫败了强敌。崇祯元年他以兵部尚书督师蓟辽，许诺五年复辽，次年擅杀皮岛总兵毛文龙。崇祯二年后金绕道蒙古突入关内、兵临北京，他率兵入援，却被指纵敌，下狱后法司以谋叛定罪，崇祯三年八月磔于市。他没有儿子，家中也别无余财，“天下冤之”。",
       "claimIds": [
         "m10-claim-people-late-yuan-chonghuan-identity",
         "m10-claim-people-late-yuan-chonghuan-jinshi",
         "m10-claim-people-late-yuan-chonghuan-command",
         "m10-claim-people-late-yuan-chonghuan-death"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-259",
+          "locator": "卷二百五十九·袁崇焕传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5215,7 +5945,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-gu-xiancheng",
-      "text": "晚明士人，字叔时，无锡人。万历八年进士；与弟允成倡修东林书院，与同道在其中讲学。万历四十年卒于家，崇祯初追谥端文。",
+      "text": "顾宪成，字叔时，无锡人，万历八年进士，授户部主事。他在吏部任职时多次推举不合神宗之意的人选，最终被削籍回乡。无锡原有宋代杨时讲学的东林书院，他与弟弟顾允成倡议重修，落成后与高攀龙、钱一本等在其中讲学，学者称他泾阳先生。他们讲学之余讽议朝政、品评人物，在野士大夫纷纷呼应，“东林”之名由此而来，后来被对手指为“东林党”。万历四十年他卒于家，魏忠贤当权时被追夺，崇祯初追赠吏部右侍郎，谥端文。",
       "claimIds": [
         "m10-claim-people-late-gu-xiancheng-identity",
         "m10-claim-people-late-gu-xiancheng-jinshi",
@@ -5223,8 +5953,14 @@
         "m10-claim-people-late-gu-xiancheng-death",
         "mr-claim-gu-xiancheng-posthumousName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-231",
+          "locator": "卷二百三十一·顾宪成传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5235,7 +5971,7 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-li-zicheng",
-      "text": "明末起事的首领，米脂人，曾充银川驿卒。崇祯十六年自称新顺王；十七年正月在西安称王，国号大顺，三月攻破北京，四月在武英殿称帝。顺治二年死于九宫山，死因有自缢与被村民击杀两说。",
+      "text": "李自成是明末农民军首领，米脂人，世居怀远堡李继迁寨，少年时充当银川驿卒，善骑射，因犯法逃亡。崇祯初年陕西饥荒，盗贼蜂起，他投奔舅父“闯王”高迎祥，高迎祥死后继称闯王。崇祯十三年后他得到李岩等文士辅佐，以“迎闯王，不纳粮”之谣聚众，连破河南、湖广，十六年称新顺王。崇祯十七年正月在西安建国大顺，改元永昌，三月攻破北京，崇祯帝自缢；四月在武英殿称帝。随即山海关总兵吴三桂降清，他东征兵败，弃北京西走，顺治二年死于湖北九宫山，死因有自缢、被村民击杀两说。",
       "claimIds": [
         "m10-claim-terminal-li-identity",
         "m10-claim-terminal-li-xinshun-title",
@@ -5245,8 +5981,18 @@
         "m10-claim-terminal-li-death-hanging",
         "m10-claim-terminal-li-death-hoeing"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·李自成传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-024",
+          "locator": "卷二十四"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5257,15 +6003,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhang-xianzhong",
-      "text": "明末起事的首领，延安卫柳树涧人，曾在延绥镇当兵。崇祯十六年据武昌，铸“西王之宝”；后入成都称大西国王，以成都为西京。顺治三年中箭被擒，被斩。",
+      "text": "张献忠是明末农民军首领，延安卫柳树涧人，早年在延绥镇当兵。他黄面长身，人称“黄虎”，与李自成同时起事，屡降屡叛，转战陕西、湖广、四川各地。崇祯十六年他攻占武昌，改为天授府，据楚王府，铸“西王之宝”；随后入川攻破成都，称大西国王，改元大顺，以蜀王府为宫，名成都为西京。《明史》说他性狡谲，嗜杀，曾假借开科取士，把应试士子聚于青羊宫尽杀之。顺治三年他在凤凰坡遇清兵，中箭坠马，被擒斩。",
       "claimIds": [
         "m10-claim-terminal-zhang-identity",
         "m10-claim-terminal-zhang-wuchang-title",
         "m10-claim-terminal-zhang-reign",
         "m10-claim-terminal-zhang-death"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·张献忠传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5276,14 +6028,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-yousong",
-      "text": "南明弘光帝，福王常洵世子。北京失陷后入南京，崇祯十七年五月称监国，随即自立，号弘光；次年五月离开南京后被执。",
+      "text": "朱由崧是南明第一位皇帝，福王朱常洵的世子，崇祯十六年袭封福王。崇祯十七年三月北京失守，他与潞王避难淮安，四月被凤阳总督马士英等迎入南京，五月称监国，随即即位，号弘光，以史可法、高弘图、马士英为大学士。弘光朝廷内斗不断，马士英专权，史可法督师江北。次年五月清兵渡江，他出奔芜湖，被执送南京，九月押往北京。",
       "claimIds": [
         "m10-claim-terminal-fu-identity",
         "m10-claim-terminal-fu-reign",
-        "mr-claim-zhu-yousong-eraName"
+        "mr-claim-zhu-yousong-eraName",
+        "m10-claim-terminal-south-foundation"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-120",
+          "locator": "卷一百二十·福王传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5294,14 +6053,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-yujian",
-      "text": "南明隆武帝，唐王世子器墭之子。顺治二年闰六月在福州被拥立，改福州为天兴府；次年八月出走汀州被执，死于福州。",
+      "text": "朱聿键是南明隆武帝，唐王世子器墭之子，崇祯五年袭封唐王，曾因擅自起兵勤王被废为庶人。弘光朝覆灭后，他在杭州遇郑鸿逵等，被奉入福建，由郑芝龙、黄道周等拥立，顺治二年闰六月在福州即位，号隆武，改福州为天兴府。隆武朝倚靠郑芝龙的兵力，郑芝龙却暗中通清。次年八月清兵入闽，他出走汀州，与曾妃一同被执，死于福州。",
       "claimIds": [
         "m10-claim-terminal-tang-identity",
         "m10-claim-terminal-tang-reign",
+        "m10-claim-terminal-tang-seat",
         "mr-claim-zhu-yujian-eraName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-118",
+          "locator": "卷一百一十八·唐王传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5312,14 +6078,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-yuyue",
-      "text": "南明绍武帝，隆武帝聿键之弟。顺治三年十一月在广州被拥立，与肇庆的永历帝相拒；不久清兵攻取广州，他被执。",
+      "text": "朱聿𨮁是南明绍武帝，隆武帝朱聿键之弟。隆武帝在汀州被执后，他由福建浮海逃到广州，大学士苏观生等谋立他为帝。顺治三年十一月他在广州即位，号绍武，与同月在肇庆称帝的桂王朱由榔互不相让，双方甚至兵戎相见。不到一个月，清兵奇袭广州，他被执。",
       "claimIds": [
         "m10-claim-terminal-shao-identity",
         "m10-claim-terminal-shao-reign",
         "mr-claim-zhu-yuyue-eraName"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-120",
+          "locator": "卷一百二十·桂王传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5330,14 +6102,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-youlang",
-      "text": "南明永历帝，桂王常瀛次子，崇祯时封永明王。顺治三年十一月在肇庆自立；后被缅人送交清军，次年四月死于云南。",
+      "text": "朱由榔是南明永历帝，桂王朱常瀛次子，崇祯时封永明王。顺治三年十月他在肇庆称监国，十一月称帝，号永历，是南明坚持最久的政权。他在两广、云贵间辗转流离，先后依靠瞿式耜、孙可望、李定国等，朝中党争不息。顺治十六年清军入滇，他逃入缅甸，十八年被缅人送交清军，次年四月死于云南。",
       "claimIds": [
         "m10-claim-terminal-gui-identity",
         "m10-claim-terminal-gui-reign",
-        "mr-claim-zhu-youlang-eraName"
+        "mr-claim-zhu-youlang-eraName",
+        "m10-claim-terminal-south-terminal"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-120",
+          "locator": "卷一百二十·桂王传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5348,14 +6127,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-person-zhu-yihai",
-      "text": "南明鲁监国。兄鲁王以派被执死后，他辗转台州，被张国维等迎居绍兴，号鲁监国；顺治三年清兵克绍兴，他遁入海上。《明史》记他后居金门，被郑成功派人沉于海中。",
+      "text": "朱以海是南明的鲁监国。崇祯十五年清兵攻克兖州，其兄鲁王朱以派被执而死，他辗转逃到台州。弘光朝覆灭后，张国维等把他迎到绍兴，号鲁监国，与福州的隆武朝廷并立。顺治三年六月清兵攻克绍兴，他遁入海上，此后在浙闽沿海漂泊多年。晚年居于金门，郑成功起初礼待甚恭，后渐怠慢，他准备前往南澳，《明史》记郑成功派人把他沉入海中。",
       "claimIds": [
         "m10-claim-terminal-lu-monitor",
         "m10-claim-terminal-lu-flight",
         "m10-claim-terminal-lu-death-record"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-116",
+          "locator": "卷一百一十六·鲁王传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5366,14 +6151,30 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-poyang-1363",
-      "text": "朱元璋与陈友谅在鄱阳湖的大规模水战。至正二十三年七月陈友谅解洪都之围前来迎战，双方在康郎山、湖口、泾江一带交锋；八月陈友谅中流矢而死，张定边携陈理退往武昌。",
+      "text": "鄱阳湖之战是朱元璋与陈友谅争夺长江的决战，也是元末规模最大的水战。至正二十三年四月，陈友谅率巨舰围攻洪都，守将朱文正坚守三个月；七月朱元璋亲率大军来救，陈友谅撤围东出鄱阳湖，两军在康郎山相遇。陈友谅的巨舰连锁为阵，朱元璋军仰攻不利，连战三日险些失败，后乘东北风起，纵火焚烧敌船，陈友谅之弟友仁等被烧死。此后两军相持于湖口一带，八月在泾江口激战，陈友谅从舟中探头指挥，被流矢贯穿眼睛和颅骨而死，汉军大溃，张定边护陈理逃回武昌。",
       "claimIds": [
         "ym-claim-poyang-time",
         "ym-claim-poyang-location",
+        "ym-claim-poyang-zhu",
+        "ym-claim-poyang-chang",
         "ym-claim-poyang-outcome"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷125",
+          "locator": "卷一百二十五·常遇春传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5384,13 +6185,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-red-turban-1351",
-      "text": "元末红巾起事的开端。至正十一年五月刘福通以红巾为号起兵，攻陷颍州；同谋的韩山童在起兵前事泄被捕。",
+      "text": "颍州红巾起事是元末大乱的开端。韩山童、刘福通等以白莲会宣称“天下当大乱，弥勒佛下生”，又称韩山童是宋徽宗八世孙，当主中国，在河南、江淮间聚众。至正十一年他们谋划起兵，事泄后韩山童被捕遇害，五月刘福通以红巾为号起兵，攻陷颍州。此后各地纷纷响应，徐寿辉起于蕲、黄，芝麻李起于丰、沛，郭子兴据濠州，时人统称为“红军”或“香军”。",
       "claimIds": [
         "ym-claim-event-red-turban-1351",
-        "ym-claim-outcome-red-turban-1351"
+        "ym-claim-outcome-red-turban-1351",
+        "ym-claim-bio-han-shantong"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷042",
+          "locator": "卷四十二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5401,14 +6213,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-gaoyou-1354",
-      "text": "至正十四年脱脱率元军围攻张士诚据守的高邮。元军连战获捷之际，脱脱被解除兵柄，张士诚乘机反击，围城元军溃散。",
+      "text": "高邮之战是元朝最后一次集结重兵镇压起事的大战。至正十四年张士诚据高邮称王，元丞相脱脱亲统大军南下，围攻高邮，连战获捷，城中危急。就在此时，朝中有人弹劾脱脱劳师费财，顺帝下诏解除他的兵权，大军随之溃散。张士诚乘势反击，转危为安，元朝从此再难组织大规模攻势，江淮局势就此失控。",
       "claimIds": [
         "ym-claim-event-gaoyou-1354",
         "ym-claim-gaoyou-mingshi",
         "ym-claim-outcome-gaoyou-1354"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷138",
+          "locator": "卷一百三十八·脱脱传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·张士诚传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5419,12 +6241,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-han-enthronement-1355",
-      "text": "至正十五年二月刘福通迎韩林儿到亳州，立为皇帝，国号宋，建元龙凤。",
+      "text": "韩林儿称帝标志着北方红巾军有了自己的朝廷。至正十五年二月，刘福通在砀山夹河找到韩山童之子韩林儿，迎到亳州，立为皇帝，号小明王，国号宋，建元龙凤，并拆鹿邑太清宫的木材在亳州修建宫阙。刘福通自为丞相、太保，大权独揽。朱元璋起初也遥奉龙凤年号。",
       "claimIds": [
-        "ym-claim-event-han-enthronement-1355"
+        "ym-claim-event-han-enthronement-1355",
+        "ym-claim-participant-han-enthronement-1355-liu"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5435,14 +6264,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-jiqing-1356",
-      "text": "至正十六年三月朱元璋攻取集庆路，改名应天府；徐达、常遇春从征。",
+      "text": "朱元璋取集庆是他事业的转折。至正十五年他率军渡江，攻取采石、太平；次年三月攻下集庆路，改名应天府，从此以这座江南重镇为根据地，东可图张士诚，西可拒陈友谅。徐达、常遇春都参与了这次战役。",
       "claimIds": [
         "ym-claim-event-jiqing-1356",
+        "ym-claim-outcome-jiqing-1356",
         "ym-claim-participant-jiqing-1356-xu",
         "ym-claim-participant-jiqing-1356-chang"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷125",
+          "locator": "卷一百二十五·徐达传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5453,12 +6293,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-longwan-1360",
-      "text": "至正二十年朱元璋军在龙湾以水陆夹击击败陈友谅军。",
+      "text": "龙湾之战是朱元璋以计诱敌的一仗。至正二十年陈友谅弑主称帝，想东取应天，朱元璋担心他与张士诚联手，便让陈友谅的旧识康茂才写信诈降，诱其速来。陈友谅果然率舟师东下，在龙湾遭朱元璋军水陆夹击，大败而走，朱元璋乘胜收复太平等地。",
       "claimIds": [
-        "ym-claim-event-longwan-1360"
+        "ym-claim-event-longwan-1360",
+        "ym-claim-outcome-longwan-1360",
+        "ym-claim-participant-longwan-1360-zhu",
+        "ym-claim-participant-longwan-1360-chen"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5469,13 +6322,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-anfeng-1363",
-      "text": "至正二十三年吕珍攻破安丰，韩林儿被围。朱元璋亲率军赴援，击退吕珍，把韩林儿迎往滁州。",
+      "text": "安丰之战是朱元璋救援韩林儿之役。至正二十三年张士诚部将吕珍攻破韩宋所在的安丰，韩林儿被围。朱元璋不顾刘基劝阻，亲率徐达、常遇春赴援，击退吕珍，把韩林儿迎出，安置在滁州。他率主力北上期间，陈友谅乘虚围攻洪都，随后引出了鄱阳湖之战。关于刘福通是否死于此役，史书记载不一。",
       "claimIds": [
         "ym-claim-event-anfeng-1363",
-        "ym-claim-participant-anfeng-1363-han"
+        "ym-claim-outcome-anfeng-1363",
+        "ym-claim-participant-anfeng-1363-han",
+        "ym-claim-liu-death-1363"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷128",
+          "locator": "卷一百二十八·刘基传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5486,13 +6355,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-pingjiang-1366-1367",
-      "text": "明军攻灭张士诚之战。至正二十六年十一月徐达、常遇春率军围平江，次年九月城破，张士诚被执。",
+      "text": "平江之战是朱元璋消灭张士诚的最后一战。至正二十六年十一月，徐达、常遇春率军包围张士诚的都城平江，四面筑垒，架设木塔与炮台日夜攻城，围困长达十个月。次年九月城破，张士诚收拾余众在万寿寺东街巷战失败，回府自缢，被部将救下，随后被押往应天。平定张士诚后，朱元璋据有江南全境，随即北伐。",
       "claimIds": [
         "ym-claim-event-pingjiang-1366-1367",
-        "ym-claim-outcome-pingjiang-1366-1367"
+        "ym-claim-outcome-pingjiang-1366-1367",
+        "ym-claim-participant-pingjiang-1366-1367-xu",
+        "ym-claim-participant-pingjiang-1366-1367-chang"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·张士诚传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5503,12 +6384,25 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-dadu-1368",
-      "text": "洪武元年八月徐达率明军进入元都，元帝此前已北走。",
+      "text": "徐达入大都结束了元朝在中原的统治。洪武元年闰七月，徐达、常遇春率北伐军沿运河北上，元顺帝在明军逼近前夜开健德门北走。八月明军进入元都，徐达封存府库，派兵守护宫人、妃主，禁止士卒侵暴，市面照常营业。朱元璋随后下诏改元都为北平府。",
       "claimIds": [
-        "ym-claim-event-dadu-1368"
+        "ym-claim-event-dadu-1368",
+        "ym-claim-outcome-dadu-1368",
+        "ym-claim-participant-dadu-1368-xu",
+        "ym-claim-participant-dadu-1368-chang"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷125",
+          "locator": "卷一百二十五·常遇春传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5519,13 +6413,21 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-xia-surrender-1371",
-      "text": "洪武四年汤和、傅友德分路征蜀，六月明升在重庆投降，明夏亡。",
+      "text": "明夏归降是明朝平定四川之役。洪武四年，汤和为征西将军，率廖永忠等溯长江西上，傅友德为征虏前将军，由秦陇一路南下，两路伐蜀。傅友德一路攻破阶州、汉州，长驱直入；汤和水军也突破瞿塘峡天险。六月大军抵重庆，夏主明升出降，明夏灭亡，四川归入明朝版图。",
       "claimIds": [
         "ym-claim-event-xia-surrender-1371",
-        "ym-claim-outcome-xia-surrender-1371"
+        "ym-claim-outcome-xia-surrender-1371",
+        "ym-claim-participant-xia-surrender-1371-tang-he",
+        "ym-claim-participant-xia-surrender-1371-fu-youde"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5536,13 +6438,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-hu-case-1380",
-      "text": "洪武十三年丞相胡惟庸等以谋反罪被诛。明朝随即罢中书省、废丞相，政务分归六部。",
+      "text": "胡惟庸案是洪武朝改变政治制度的大案。丞相胡惟庸独揽中书省多年，生杀黜陟往往不奏即行。洪武十二年占城来贡，中书省未及时上报，朱元璋大怒；次年正月涂节告胡惟庸谋反，胡惟庸及陈宁等被诛。朱元璋随即罢中书省、废丞相，把权力分给六部，直接对皇帝负责，此后明朝再未设丞相。案子此后又不断扩大，前后坐诛者三万余人，李善长等开国功臣也被牵连。",
       "claimIds": [
         "ym-claim-event-hu-case-1380",
-        "ym-claim-institution-secretariat"
+        "ym-claim-outcome-hu-case-1380",
+        "ym-claim-institution-secretariat",
+        "ym-claim-abolish-secretariat"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷72",
+          "locator": "卷七十二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷308",
+          "locator": "卷三百八·胡惟庸传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5553,13 +6471,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-yunnan-1381-1382",
-      "text": "洪武十四年傅友德、蓝玉、沐英奉命征云南，当年克曲靖，十五年云南诸路降，随后又取大理等地。",
+      "text": "明军征云南是统一西南的战役。云南在元亡后仍由元梁王镇守。洪武十四年九月，朱元璋命傅友德为征南将军，蓝玉、沐英为左右副将军，率大军出征，当年在曲靖白石江大破元军，梁王兵败自杀；洪武十五年云南诸路相继归降，蓝玉、沐英又攻取大理等地。战后沐英奉命留镇，此后沐氏世守云南直至明末。",
       "claimIds": [
         "ym-claim-event-yunnan-1381-1382",
-        "ym-claim-yunnan-1382"
+        "ym-claim-yunnan-1382",
+        "ym-claim-outcome-yunnan-1381-1382",
+        "ym-claim-participant-yunnan-1381-1382-mu-ying"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷3",
+          "locator": "卷三"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷126",
+          "locator": "卷一百二十六·沐英传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5570,12 +6504,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-buyur-1388",
-      "text": "洪武二十一年蓝玉率军出塞，在捕鱼儿海袭破元嗣君的军队，俘获元宗室与部众。",
+      "text": "捕鱼儿海之战是明初对北元的一次重大胜利。洪武二十一年，蓝玉以大将军率十五万大军出塞，深入漠北，在捕鱼儿海附近乘风沙蔽天突袭元嗣君脱古思帖木儿的营帐，元主仅与太子等数十骑逃走，明军俘获元宗室、后妃、官属和部众数万人及大量牲畜。朱元璋把蓝玉比作卫青、李靖，进封凉国公。",
       "claimIds": [
-        "ym-claim-event-buyur-1388"
+        "ym-claim-event-buyur-1388",
+        "ym-claim-outcome-buyur-1388",
+        "ym-claim-participant-buyur-1388-lan-yu"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷3",
+          "locator": "卷三"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷132",
+          "locator": "卷一百三十二·蓝玉传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5586,13 +6532,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-lan-case-1393",
-      "text": "洪武二十六年大将蓝玉被告谋反而诛，株连甚广，此后才有赦胡、蓝余党之诏。",
+      "text": "蓝玉案是洪武末年清洗开国武将的大狱。蓝玉自恃战功，骄横日甚，常因所请不遂而怏怏不乐。洪武二十六年二月，锦衣卫指挥蒋瓛告他谋反，蓝玉下狱被诛，供词牵连景川侯曹震、鹤庆侯张翼等一大批公侯，株连者一万五千余人。此案与胡惟庸案合称“胡蓝之狱”，此后才有赦免胡、蓝余党之诏。",
       "claimIds": [
         "ym-claim-event-lan-case-1393",
-        "ym-claim-outcome-lan-case-1393"
+        "ym-claim-outcome-lan-case-1393",
+        "ym-claim-participant-lan-case-1393-lan-yu"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷132",
+          "locator": "卷一百三十二·蓝玉传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5603,14 +6556,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-event-han-death-1366",
-      "text": "至正二十六年韩林儿在被迎归途中死于江上。《明史》以“或曰”记廖永忠迎归时在瓜步覆舟，《庚申外史》记在瓜州渡遇风浪舟没，《国初群雄事略》转引《通鉴博论》记廖永忠沉舟。",
+      "text": "韩林儿之死是元末明初的一桩疑案。安丰之战后韩林儿被安置在滁州，朱元璋名义上仍奉龙凤年号。至正二十六年冬，朱元璋派廖永忠迎他到应天，船行至瓜步一带沉没，韩林儿溺死，第二年朱元璋便不再用龙凤年号。几种史书说法不同：《明史》以“或曰”记他在瓜步覆舟沉江，《庚申外史》说是在瓜州渡遇风浪舟没，同行的刘太保也一同遇难，《国初群雄事略》转引《通鉴博论》则说是廖永忠故意沉舟。",
       "claimIds": [
         "ym-claim-event-han-death-1366",
         "ym-claim-han-event-storm",
-        "ym-claim-han-event-deliberate"
+        "ym-claim-han-event-deliberate",
+        "ym-claim-outcome-han-death-1366"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        },
+        {
+          "editionId": "ym-edition-gengshen-卷下",
+          "locator": "卷下"
+        },
+        {
+          "editionId": "ym-edition-qunxiong-卷01",
+          "locator": "卷一"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5621,14 +6589,33 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-jingnan",
-      "text": "燕王朱棣起兵夺位之战。建文元年七月燕王举兵，自称其师为“靖难”；建文四年六月谷王、李景隆开门纳燕兵，京师陷落，朱棣即位。",
+      "text": "靖难之役是燕王朱棣起兵夺取皇位的内战。建文帝即位后与齐泰、黄子澄谋削藩，周、齐、湘、代、岷诸王相继被废，燕王也受到监视。建文元年七月，燕王以诛齐、黄“清君侧”为名在北平起兵，自称其师为“靖难”。朝廷先后派耿炳文、李景隆率大军北伐，都被燕军击败，燕王一度在济南城下受阻。建文三年后燕军改变策略，避开坚城直趋南京，四年六月渡江，谷王、李景隆开金川门迎降，京师陷落，宫中火起，建文帝不知所终，朱棣即皇帝位。",
       "claimIds": [
         "m10-claim-early-jingnan-opening",
         "m10-claim-early-jingnan-ending",
-        "m10-claim-early-di-reign"
+        "m10-claim-early-di-reign",
+        "m10-claim-early-yunwen-reign"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-005",
+          "locator": "卷五"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷4",
+          "locator": "卷四·恭闵帝本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-007",
+          "locator": "卷七"
+        },
+        {
+          "editionId": "m10-edition-mingshi-145",
+          "locator": "卷一百四十五·姚广孝传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5639,13 +6626,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-zheng-he-voyage-1405",
-      "text": "郑和第一次出使西洋。永乐三年六月中官郑和率舟师出使西洋诸国，永乐五年九月还。",
+      "text": "郑和首次奉使西洋是七下西洋的开端。永乐三年六月，成祖命郑和与王景弘率将士二万七千八百余人，乘长四十四丈、宽十八丈的大船六十二艘，携带大量金币出使西洋。船队从苏州刘家河出海，至福建五虎门扬帆，首达占城，依次遍历诸国，宣示诏令，赏赐君长，不服者以武力慑之。《明史》说成祖此举一是怀疑建文帝逃亡海外，想追寻踪迹，二是要“耀兵异域，示中国富强”。永乐五年九月船队回国，各国使节随行朝贡，郑和还擒获旧港海盗首领陈祖义献俘。",
       "claimIds": [
         "m10-claim-early-voyage-dispatch",
+        "m10-claim-people-zheng-he-first-voyage",
         "m10-claim-early-voyage-return"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-006",
+          "locator": "卷六"
+        },
+        {
+          "editionId": "m10-edition-mingshi-304",
+          "locator": "卷三百零四·郑和传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5656,13 +6654,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-beijing-capital",
-      "text": "明朝改以北京为京师。永乐十八年九月诏自明年起北京为京师、原京师改称南京，十一月诏告天下；十九年正月成祖在奉天殿受朝贺。",
+      "text": "北京建都是明朝政治重心的北移。朱棣以北平为根基起家，即位后于永乐元年改北平为北京，此后多年营建北京宫殿城池，迁徙富户、调运漕粮以充实北方。永乐十八年九月，他下诏自明年起改京师为南京、以北京为京师，十一月正式以迁都北京诏告天下；十九年正月奉安五庙神主于太庙，成祖在奉天殿接受群臣朝贺。此后北京作为明清两代都城达五百年。",
       "claimIds": [
+        "m10-claim-early-beijing-name",
         "m10-claim-early-beijing-capital-decree",
         "m10-claim-early-beijing-capital-court"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-006",
+          "locator": "卷六"
+        },
+        {
+          "editionId": "m10-edition-mingshi-007",
+          "locator": "卷七"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5673,13 +6682,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-tumu",
-      "text": "正统十四年八月英宗车驾行至土木被围，次日师溃，英宗被俘。败报传到京师，徐珵主张南迁，兵部侍郎于谦反对。",
+      "text": "土木之变是明朝由盛转衰的标志。正统十四年七月瓦剌也先大举入寇，英宗在宦官王振怂恿下仓促亲征，五十万大军出居庸关至大同，见形势不利又仓皇回师。八月车驾行至土木堡，被瓦剌军包围，堡中缺水，次日军溃，随驾的英国公张辅等数十名大臣战死，王振也死于乱军之中，英宗被俘北去，史书讳称“北狩”。败报传到京师，朝野震恐，侍讲徐珵主张南迁，兵部侍郎于谦坚决反对，力主固守北京。",
       "claimIds": [
         "m10-claim-early-tumu-campaign",
-        "m10-claim-early-tumu-reaction"
+        "m10-claim-early-tumu-reaction",
+        "m10-claim-early-qizhen-first-reign"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-010",
+          "locator": "卷十·英宗前纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-170",
+          "locator": "卷一百七十·于谦传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5690,13 +6710,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-beijing-defense-1449",
-      "text": "土木之变后的京师守卫战。正统十四年十月也先进逼北京，于谦提督诸营，石亨等分守九门，在彰义门和城下连败也先，敌军退出紫荆关。",
+      "text": "北京保卫战是土木之变后的京师守卫战。郕王即位后，于谦升任兵部尚书，调集各地兵马入卫，整顿京营。正统十四年十月，也先挟持英宗进逼北京，于谦提督各营二十二万人，分守九门，自己与石亨率军列阵德胜门外，下令临阵将领不顾军队先退者斩，城门全部关闭以示必死。明军在德胜门、彰义门等处连败瓦剌，也先见无机可乘，五日后拥英宗出紫荆关北去，北京转危为安。",
       "claimIds": [
         "m10-claim-early-beijing-defense-command",
-        "m10-claim-early-beijing-defense-retreat"
+        "m10-claim-early-beijing-defense-retreat",
+        "m10-claim-people-yu-qian-defense"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-011",
+          "locator": "卷十一·景帝本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-170",
+          "locator": "卷一百七十·于谦传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5707,13 +6738,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-duomen",
-      "text": "英宗复辟之变。景泰八年正月石亨等率兵到南宫迎出英宗，英宗在奉天殿复位，随即改元天顺，论夺门迎复之功。",
+      "text": "夺门复辟是英宗重夺帝位的宫廷政变。英宗从瓦剌放归后被景帝幽禁在南宫七年。景泰八年正月景帝病重，武清侯石亨、副都御史徐有贞与宦官曹吉祥等连夜率兵撞开南宫宫门，迎出英宗，拥至奉天殿即位。英宗随即改景泰八年为天顺元年，论“夺门迎复”之功大封石亨等人，于谦、王文则以谋立外藩的罪名被杀，景帝被废为郕王，不久去世。",
       "claimIds": [
         "m10-claim-early-duomen-return",
-        "m10-claim-early-duomen-change-era"
+        "m10-claim-early-duomen-change-era",
+        "m10-claim-early-qiyu-qizhen",
+        "m10-claim-people-yu-qian-death"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-012",
+          "locator": "卷十二·英宗后纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-011",
+          "locator": "卷十一·景帝本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-170",
+          "locator": "卷一百七十·于谦传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5724,13 +6771,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-ningwang-rebellion",
-      "text": "正德十四年六月宁王宸濠起兵，江西巡抚孙燧等遇害；七月王守仁率兵收复南昌，在樵舍击败并擒获宸濠。",
+      "text": "宁王之乱是正德年间藩王的一次叛乱。宁王朱宸濠久蓄异志，交结朝中权幸。正德十四年六月他在南昌起兵，杀江西巡抚孙燧、副使许逵，号称十万，顺江而下攻安庆，意图直取南京。当时正在赣南的王守仁闻变，一面发檄文虚张声势，拖住宸濠，一面集合吉安等地兵马，七月乘虚收复南昌；宸濠回救，在樵舍被王守仁以火攻大败，宸濠与诸妃被擒，前后仅三十五日叛乱即平。武宗此时仍执意南下“亲征”。",
       "claimIds": [
         "m10-claim-late-ningwang-rise",
-        "m10-claim-late-ningwang-defeat"
+        "m10-claim-late-ningwang-defeat",
+        "m10-claim-people-wang-shouren-ningwang"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-016",
+          "locator": "卷十六·武宗本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-195",
+          "locator": "卷一百九十五·王守仁传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5741,13 +6799,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-great-rites",
-      "text": "世宗即位后为生父兴献王的尊号引起的朝争。正德十六年起集议，嘉靖三年七月廷臣伏阙力争，多人下狱、受廷杖；九月定孝宗为皇伯考、兴献帝为皇考。",
+      "text": "大礼议是嘉靖初年关于皇帝生父名分的朝争。武宗无子，以堂弟兴王朱厚熜入继，首辅杨廷和等主张世宗应以孝宗为皇考，改称生父兴献王为“皇叔父”。正德十六年七月，新科进士张璁上疏说世宗是“继统不继嗣”，应尊崇生父，世宗大喜。双方争执三年，嘉靖三年七月二百多名廷臣跪伏左顺门哭谏，世宗大怒，下狱、廷杖者众多，有十余人被打死；九月最终定孝宗为“皇伯考”、生父为“皇考”。这场争论使张璁、桂萼等新进得势，也让世宗从此独断专行。",
       "claimIds": [
         "m10-claim-late-rites-start",
         "m10-claim-late-rites-controversy"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-017",
+          "locator": "卷十七"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5758,12 +6822,22 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-altan-shunyi",
-      "text": "隆庆五年三月明朝封俺答为顺义王，六月俺答贡马，九月三镇贡市成。",
+      "text": "俺答受封顺义王是明朝与蒙古的议和。俺答汗在嘉靖年间屡犯边境，二十九年甚至兵临北京城下。隆庆四年，俺答之孙把汉那吉因家事投奔明朝，宣大总督王崇古借机与俺答交涉。隆庆五年三月，朝廷采纳高拱、张居正的主张，封俺答为顺义王，六月俺答贡马，九月大同、宣府、山西三镇开放互市，史称“俺答封贡”。此后北边烽火渐息，双方保持了数十年的和平贸易。",
       "claimIds": [
         "m10-claim-late-altan-title"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-019",
+          "locator": "卷十九·穆宗本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-213",
+          "locator": "卷二百一十三·高拱传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5774,13 +6848,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-korea-aid",
-      "text": "明朝出兵援助朝鲜抗倭。万历二十年七月祖承训在平壤初战失利，十月以李如松为总兵官救朝鲜；万历二十六年倭军弃蔚山，陈璘破倭于乙山，朝鲜平。",
+      "text": "万历援朝是明朝出兵帮助朝鲜抵抗日本入侵的战争，前后七年。万历二十年日本丰臣秀吉派兵侵入朝鲜，朝鲜国王逃到义州求援。七月副总兵祖承训率军入朝，在平壤与倭军交战失利；十月改派李如松为总兵官，次年正月收复平壤。此后双方议和不成，万历二十五年日军再度大举进攻，明军增兵再援。万历二十六年丰臣秀吉死，倭军撤退，十一月弃蔚山而走，陈璘率水师破倭于乙山，朝鲜平定。",
       "claimIds": [
         "m10-claim-late-korea-start",
+        "m10-claim-late-pyongyang-place",
         "m10-claim-late-korea-end"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-020",
+          "locator": "卷二十"
+        },
+        {
+          "editionId": "m10-edition-mingshi-021",
+          "locator": "卷二十一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5791,12 +6876,23 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-sarhu",
-      "text": "万历四十七年杨镐誓师，四路明军分道出塞；三月杜松在吉林崖遇大清兵战死，马林军败，刘綎也战死。",
+      "text": "萨尔浒之战是明朝与后金的关键一战。万历四十六年努尔哈齐起兵攻破抚顺，次年二月辽东经略杨镐誓师，集结十余万大军，分四路出塞，企图合围赫图阿拉。三月西路杜松孤军冒进，在萨尔浒、吉林崖一带遇大清兵，全军覆没，杜松战死；北路马林随即兵败，东路刘綎深入后中伏战死，只有南路李如柏奉命撤回。四路大军五天内败三路，辽东局势从此逆转，明朝转入守势。",
       "claimIds": [
-        "m10-claim-late-sarhu-armies"
+        "m10-claim-late-sarhu-armies",
+        "m10-claim-late-jilin-place"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-021",
+          "locator": "卷二十一"
+        },
+        {
+          "editionId": "m10-edition-mingshi-259",
+          "locator": "卷二百五十九·杨镐传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5807,13 +6903,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-event-beijing-fall-1644",
-      "text": "崇祯十七年三月李自成军攻破北京内城，庄烈帝登煤山自缢，《明史》以此记明亡。",
+      "text": "北京失陷与庄烈帝自缢是明朝灭亡的一刻。崇祯十七年正月李自成在西安建国大顺，随即东征，沿途州县望风而降，三月十七日兵临北京，十八日外城陷落。十九日凌晨内城失守，庄烈帝逃出宫门不成，登上煤山，在山亭自缢，太监王承恩从死。他在衣襟上写道：“朕凉德藐躬，上干天咎，然皆诸臣误朕。朕死无面目见祖宗，自去冠冕，以发覆面。任贼分裂，无伤百姓一人。”《明史》以此记为明亡。",
       "claimIds": [
         "m10-claim-terminal-beijing-fall-event",
-        "m10-claim-terminal-ming-terminal"
+        "m10-claim-terminal-ming-terminal",
+        "m10-claim-terminal-meishan-place"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-024",
+          "locator": "卷二十四"
+        },
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·李自成传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5824,13 +6931,20 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-poyang",
-      "text": "至正二十三年朱元璋与陈友谅水战所在的湖区，战事涉及康郎山、湖口和泾江。",
+      "text": "鄱阳湖在江西北部，是长江中游的大湖。至正二十三年七八月间，朱元璋与陈友谅在湖上展开元末最大的一场水战：双方先在康郎山一带交锋，朱元璋军纵火焚毁陈友谅连锁的巨舰，此后两军相持于湖口，最后在泾江口一战，陈友谅中流矢身亡。",
       "claimIds": [
         "ym-claim-poyang-place",
-        "ym-claim-poyang-location"
+        "ym-claim-poyang-location",
+        "ym-claim-poyang-outcome"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5841,13 +6955,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-yingtian",
-      "text": "元称集庆路。至正十六年朱元璋攻取后改为应天府；洪武元年朱元璋在此即位，定为南京。",
+      "text": "应天即今南京，元代称集庆路。至正十六年朱元璋攻取集庆后改为应天府，以此为根据地平定群雄。洪武元年他在应天即皇帝位，以应天为南京，宫城和孝陵都建在这里。永乐十八年迁都北京后，这里改称南京，仍保留六部等一套官署，作为留都。",
       "claimIds": [
         "ym-claim-yingtian-name",
-        "ym-claim-ming-capital"
+        "ym-claim-event-jiqing-1356",
+        "ym-claim-ming-capital",
+        "m10-claim-early-beijing-capital-decree"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "m10-edition-mingshi-007",
+          "locator": "卷七"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5858,13 +6988,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-yingzhou",
-      "text": "元末红巾起事之地。至正十一年刘福通以红巾为号起兵，攻陷颍州。",
+      "text": "颍州在淮河北岸，是元末红巾起事的爆发地。至正十一年五月，刘福通在这里以红巾为号起兵，攻陷州城，揭开了元末群雄并起的序幕。",
       "claimIds": [
         "ym-claim-place-red-turban-1351",
         "ym-claim-event-red-turban-1351"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷042",
+          "locator": "卷四十二"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5875,15 +7011,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-haozhou",
-      "text": "郭子兴起兵之地。至正十二年郭子兴据濠州，朱元璋来此投奔；徐达、汤和也是濠州人。",
+      "text": "濠州是朱元璋的家乡，也是明朝的龙兴之地。至正十二年郭子兴在这里起兵，朱元璋前来投奔，从此开始了他的军旅生涯；徐达、汤和也都是濠州人。朱元璋称帝后把这里升为临濠府，后改称凤阳，营建中都。",
       "claimIds": [
         "ym-claim-historical-place-haozhou",
         "ems-claim-zhu-joins-guo",
         "ym-claim-bio-xu",
         "ym-claim-bio-tang-he"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·郭子兴传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷125",
+          "locator": "卷一百二十五·徐达传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷126",
+          "locator": "卷一百二十六·汤和传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5894,13 +7044,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-gaoyou",
-      "text": "张士诚起家据守之地。至正十四年脱脱率元军在此围攻，张士诚乘元军罢帅之机反击。",
+      "text": "高邮在大运河边，是张士诚起家称王之地。至正十三年张士诚占据高邮，建号大周；次年元丞相脱脱率大军围城，眼看城破之际脱脱被朝廷罢免，元军溃散，张士诚由此转危为安。",
       "claimIds": [
         "ym-claim-place-gaoyou-1354",
+        "ym-claim-event-gaoyou-1354",
         "ym-claim-gaoyou-mingshi"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷138",
+          "locator": "卷一百三十八·脱脱传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·张士诚传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5911,13 +7072,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-bozhou",
-      "text": "至正十五年刘福通在此拥立韩林儿称帝，国号宋。",
+      "text": "亳州是韩宋政权的第一个都城。至正十五年二月，刘福通在这里拥立韩林儿称帝，国号宋，并拆鹿邑太清宫的木材修建宫阙。后来元军围攻亳州，刘福通挟韩林儿退往安丰。",
       "claimIds": [
         "ym-claim-place-han-enthronement-1355",
         "ym-claim-event-han-enthronement-1355"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5928,13 +7095,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-anfeng",
-      "text": "至正二十三年吕珍攻破安丰，韩林儿被围，朱元璋亲率军赴援。",
+      "text": "安丰在今安徽寿县一带，是韩宋后期的驻地。刘福通从亳州挟韩林儿退居于此。至正二十三年张士诚部将吕珍攻破安丰，韩林儿被围，朱元璋亲率大军来救，把韩林儿迎往滁州。",
       "claimIds": [
         "ym-claim-place-anfeng-1363",
-        "ym-claim-event-anfeng-1363"
+        "ym-claim-event-anfeng-1363",
+        "ym-claim-participant-anfeng-1363-han"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5945,13 +7123,23 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-pingjiang",
-      "text": "张士诚在吴中据守的平江城，即苏州。至正二十七年被徐达、常遇春攻破。",
+      "text": "平江即苏州，元末是张士诚政权的都城，城高池深，物产富庶。至正二十六年十一月起，徐达、常遇春率军围城十个月，次年九月城破，张士诚被执，江南全境归于朱元璋。",
       "claimIds": [
         "ym-claim-historical-place-pingjiang",
         "ym-claim-event-pingjiang-1366-1367"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·张士诚传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5962,14 +7150,43 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-dadu",
-      "text": "元朝都城。洪武元年元帝北走，徐达入城；永乐元年改北平为北京，永乐十八年定为京师。",
+      "text": "这座城市在元代称大都，是元朝都城。洪武元年元顺帝北走，徐达率明军入城，改为北平府；燕王朱棣就藩于此，并从这里起兵靖难。永乐元年朱棣改北平为北京，此后大兴土木营建宫城，永乐十八年下诏以北京为京师。正统十四年于谦在这里击退瓦剌，崇祯十七年李自成攻破这里，明朝灭亡。",
       "claimIds": [
         "ym-claim-historical-place-dadu",
+        "ym-claim-event-dadu-1368",
         "m10-claim-early-beijing-name",
-        "m10-claim-early-beijing-capital-decree"
+        "m10-claim-early-beijing-capital-decree",
+        "m10-claim-early-beijing-defense-command",
+        "m10-claim-terminal-beijing-fall-event"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "m10-edition-mingshi-006",
+          "locator": "卷六"
+        },
+        {
+          "editionId": "m10-edition-mingshi-007",
+          "locator": "卷七"
+        },
+        {
+          "editionId": "m10-edition-mingshi-011",
+          "locator": "卷十一·景帝本纪"
+        },
+        {
+          "editionId": "m10-edition-mingshi-024",
+          "locator": "卷二十四"
+        },
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·李自成传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5980,13 +7197,28 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-wuchang",
-      "text": "陈汉的退守之地。鄱阳湖战后张定边携陈理退往武昌，陈理在此继位。",
+      "text": "武昌在长江中游，元末是陈汉的根据地。至正二十三年陈友谅在鄱阳湖战死，张定边护着陈理逃回武昌，立为汉主；次年朱元璋亲征围城，陈理出降。崇祯十六年张献忠也曾攻占武昌，改为天授府。",
       "claimIds": [
         "ym-claim-poyang-outcome",
-        "ym-claim-bio-chen-li"
+        "ym-claim-bio-chen-li",
+        "m10-claim-terminal-zhang-wuchang-title"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·陈友谅传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·张献忠传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -5997,13 +7229,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-nanchang",
-      "text": "元末称洪都。至正二十三年陈友谅围攻洪都，朱元璋亲率军来救，随后在鄱阳湖交战。",
+      "text": "洪都即南昌，元末朱元璋取得后由侄子朱文正驻守。至正二十三年陈友谅以巨舰围攻洪都，城中坚守三个月未下，朱元璋亲率大军来救，由此引发鄱阳湖之战。正德十四年宁王宸濠也在南昌起兵，王守仁乘虚收复了这座城。",
       "claimIds": [
         "ym-claim-poyang-location",
-        "ym-claim-poyang-zhu"
+        "ym-claim-poyang-zhu",
+        "m10-claim-late-ningwang-defeat"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        },
+        {
+          "editionId": "m10-edition-mingshi-016",
+          "locator": "卷十六·武宗本纪"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6014,13 +7257,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-buyur",
-      "text": "洪武二十一年蓝玉率军出塞，在此袭破元嗣君的军队。",
+      "text": "捕鱼儿海是漠北的大湖。洪武二十一年蓝玉率十五万大军出塞，深入至此，乘风沙突袭北元嗣君的营帐，元主仅率数十骑逃走，明军俘获元宗室与部众数万人。",
       "claimIds": [
         "ym-claim-historical-place-buyur",
+        "ym-claim-event-buyur-1388",
         "ym-claim-bio-lan-yu"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷132",
+          "locator": "卷一百三十二·蓝玉传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷3",
+          "locator": "卷三"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6031,14 +7285,33 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-yunnan",
-      "text": "洪武十四至十五年明军征讨的地区。傅友德、蓝玉、沐英取云南诸路与大理，沐英此后留镇，卒于云南。",
+      "text": "云南在元亡后仍由元梁王镇守。洪武十四至十五年，傅友德、蓝玉、沐英率明军出征，先取曲靖，云南诸路相继投降，又攻取大理等地。此后沐英奉命留镇，沐氏世代镇守云南。南明永历帝最后也在这里被清军处死。",
       "claimIds": [
         "ym-claim-historical-place-yunnan",
         "ym-claim-event-yunnan-1381-1382",
-        "ym-claim-bio-mu-ying"
+        "ym-claim-bio-mu-ying",
+        "m10-claim-terminal-south-terminal"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷3",
+          "locator": "卷三"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷126",
+          "locator": "卷一百二十六·沐英传"
+        },
+        {
+          "editionId": "m10-edition-mingshi-120",
+          "locator": "卷一百二十·桂王传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6049,12 +7322,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-place-guazhou",
-      "text": "韩林儿死难之处。《明史》作瓜步，《庚申外史》作瓜州渡。",
+      "text": "瓜步、瓜州都在长江下游的渡口一带，是韩林儿溺亡之处。至正二十六年韩林儿被迎往应天，船行至此沉没。《明史》写作瓜步，《庚申外史》写作瓜州渡，两种说法的死因也不一样。",
       "claimIds": [
-        "ym-claim-historical-place-guazhou"
+        "ym-claim-historical-place-guazhou",
+        "ym-claim-han-death-violence",
+        "ym-claim-han-death-storm"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷122",
+          "locator": "卷一百二十二·韩林儿传"
+        },
+        {
+          "editionId": "ym-edition-gengshen-卷下",
+          "locator": "卷下"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6065,13 +7350,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "chgis-tgaz-hvd_96622",
-      "text": "明玉珍称帝之地。至正二十二年明玉珍在重庆称帝，国号夏；洪武四年其子明升在此降明。",
+      "text": "重庆在长江与嘉陵江交汇处，元末是明夏的都城。明玉珍入蜀后据有重庆，至正二十二年在这里称帝，国号夏。洪武四年汤和、傅友德两路伐蜀，夏主明升在重庆出降，四川由此归入明朝。",
       "claimIds": [
         "ym-claim-polity-ming-xia",
+        "ym-claim-bio-ming-yuzhen",
         "ym-claim-event-xia-surrender-1371"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷123",
+          "locator": "卷一百二十三·明玉珍传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6082,13 +7378,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-place-tumu",
-      "text": "正统十四年八月英宗车驾行至此地被围，次日师溃，英宗被俘。",
+      "text": "土木堡在居庸关外、怀来城东，是土木之变的战场。正统十四年八月英宗回师行至此地，被瓦剌军包围，堡中无水，次日全军溃败，英宗被俘，随行大臣多人战死。",
       "claimIds": [
         "m10-claim-early-tumu-place",
         "m10-claim-early-tumu-campaign"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-010",
+          "locator": "卷十·英宗前纪"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6099,13 +7401,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-place-nangong-beijing",
-      "text": "北京宫中的南宫。天顺元年正月石亨等率兵到这里迎出英宗，英宗随即复位。",
+      "text": "南宫是北京皇城中的一处宫苑。英宗从瓦剌放归后被景帝幽禁在此七年。景泰八年正月石亨、徐有贞等率兵撞开南宫宫门，迎出英宗复位，史称夺门之变。",
       "claimIds": [
         "m10-claim-early-nangong-place",
         "m10-claim-early-duomen-return"
       ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-012",
+          "locator": "卷十二·英宗后纪"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6116,12 +7424,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-place-qiaoshe",
-      "text": "正德十四年七月王守仁在此击败并擒获宁王宸濠。",
+      "text": "樵舍在南昌附近的赣江边，是平定宁王之乱的决战之地。正德十四年七月宁王宸濠回救南昌，王守仁在这里以火攻大破其舟师，擒获宸濠。",
       "claimIds": [
-        "m10-claim-late-qiaoshe-place"
+        "m10-claim-late-qiaoshe-place",
+        "m10-claim-late-ningwang-defeat"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-016",
+          "locator": "卷十六·武宗本纪"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6132,12 +7447,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-place-pyongyang",
-      "text": "朝鲜城市。万历二十年七月祖承训援朝，在此与倭军交战失利。",
+      "text": "平壤是朝鲜旧都，万历援朝之战的首个战场。万历二十年七月祖承训率明军入朝，在平壤与倭军交战失利；次年正月李如松率大军攻城，收复平壤。",
       "claimIds": [
-        "m10-claim-late-pyongyang-place"
+        "m10-claim-late-pyongyang-place",
+        "m10-claim-late-korea-start"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-020",
+          "locator": "卷二十"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6148,12 +7470,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-place-jilin-cliff",
-      "text": "萨尔浒之战中杜松军遇大清兵之地，杜松在此战死。",
+      "text": "吉林崖在辽东萨尔浒附近，是萨尔浒之战中西路明军覆没之地。万历四十七年三月，总兵杜松率军冒进，在吉林崖遇大清兵，力战而死，全军溃散。",
       "claimIds": [
-        "m10-claim-late-jilin-place"
+        "m10-claim-late-jilin-place",
+        "m10-claim-late-sarhu-armies"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-021",
+          "locator": "卷二十一"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6164,12 +7493,23 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "m10-place-meishan",
-      "text": "崇祯十七年三月庄烈帝自缢之地。《明史》本纪称万岁山，李自成传称煤山。",
+      "text": "煤山即紫禁城北面的万岁山（今景山）。崇祯十七年三月十九日北京内城陷落，庄烈帝登上煤山，在山亭自缢，太监王承恩从死。《明史》本纪称万岁山，李自成传称煤山。",
       "claimIds": [
-        "m10-claim-terminal-meishan-place"
+        "m10-claim-terminal-meishan-place",
+        "m10-claim-terminal-beijing-fall-event"
+      ],
+      "passages": [
+        {
+          "editionId": "m10-edition-mingshi-024",
+          "locator": "卷二十四"
+        },
+        {
+          "editionId": "m10-edition-mingshi-309",
+          "locator": "卷三百九·李自成传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6180,13 +7520,33 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-institution-secretariat",
-      "text": "明初承前代所设的中枢机构。洪武十三年胡惟庸案后被革除，职权分归六部，丞相一职从此废除。",
+      "text": "中书省是明初沿袭元制设立的最高行政机构，由左右丞相统领百官，李善长、胡惟庸等都曾任丞相。丞相权重，与皇权屡生摩擦。洪武十三年胡惟庸案发，朱元璋随即革除中书省，废丞相，把权力分给吏、户、礼、兵、刑、工六部，由皇帝直接统辖，并规定后世子孙不得再议设丞相。此后明朝的中枢逐渐演变为由内阁大学士辅政的格局。",
       "claimIds": [
         "ym-claim-institution-secretariat",
-        "ym-claim-abolish-secretariat"
+        "ym-claim-abolish-secretariat",
+        "ym-claim-served-li-shanchang",
+        "ym-claim-served-hu-weiyong"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷72",
+          "locator": "卷七十二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷2",
+          "locator": "卷二"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷127",
+          "locator": "卷一百二十七·李善长传"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷308",
+          "locator": "卷三百八·胡惟庸传"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6197,17 +7557,29 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-institution-wei-suo",
-      "text": "明朝的军事编制。兵员出自从征、归附、谪发，世代承袭军籍；大致五千六百人为一卫，一千一百二十人为一千户所，军士分守城与屯种两部分。洪武二十六年定天下卫三百二十九、守御千户所六十五。",
+      "text": "卫所制是明朝的军事制度。明初在全国要害之地设卫，下设千户所、百户所，大致五千六百人为一卫，一千一百二十人为一千户所，一百一十二人为一百户所，百户所下又有总旗二、小旗十。兵员来自从征、归附、谪发三途，军士编入世袭的军籍，世代为兵，与民户、匠户分开登记。卫所军就地屯田自养：边地军士三分守城、七分屯种，内地二分守城、八分屯种，每名军士授田五十亩。洪武二十六年定天下都司十七、留守司一、内外卫三百二十九、守御千户所六十五，成祖以后屡有增改。",
       "claimIds": [
         "ym-claim-institution-wei-suo",
-        "ems-claim-weisuo-recruit",
         "ems-claim-weisuo-size",
+        "ems-claim-weisuo-recruit",
+        "ems-claim-household-classes",
         "ems-claim-military-farms",
+        "ems-claim-count-dusi-1393",
         "ems-claim-count-wei-1393",
         "ems-claim-count-suo-1393"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷90",
+          "locator": "卷九十"
+        },
+        {
+          "editionId": "ym-edition-mingshi-卷77",
+          "locator": "卷七十七"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6218,14 +7590,24 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-institution-yellow-registers",
-      "text": "明初的户籍与赋役制度。洪武十四年编赋役黄册，以一百一十户为一里、分十甲，按丁粮轮流应役，十年一周；黄册每十年重造，上户部的一本以黄纸为封面，故名黄册。",
+      "text": "黄册与里甲是明朝管理户口和赋役的基础制度。明初先给民户发放户帖，登记姓名、年岁、居地；洪武十四年诏天下编赋役黄册，以一百一十户为一里，其中丁粮多的十户轮做里长，其余一百户分为十甲，每年由一名里长、一名甲首应役，十年轮遍一周，称为排年。城中称坊、近城称厢、乡村称里，鳏寡孤独附在十甲之后，称为畸零。黄册每十年重造一次，一式四份，上交户部的一份用黄纸作封面，因此得名，集中收藏在南京后湖的册库中。每里还设老人，劝导乡民、调解争讼。到明代后期黄册渐成具文，地方另造白册征税派役。",
       "claimIds": [
         "ym-claim-institution-yellow-registers",
+        "ems-claim-hutie",
         "ems-claim-painian",
-        "ems-claim-four-copies"
+        "ems-claim-jiling",
+        "ems-claim-four-copies",
+        "ems-claim-village-elders",
+        "ems-claim-white-registers"
+      ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷77",
+          "locator": "卷七十七"
+        }
       ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6236,12 +7618,18 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-work-mingshi",
-      "text": "记明朝一代的纪传体正史，题张廷玉等撰，凡三百三十二卷，分本纪、志、表、列传。",
+      "text": "《明史》是记载明朝一代历史的纪传体正史，清朝官修，题张廷玉等撰，凡三百三十二卷，分本纪、志、表、列传四部分。清初开明史馆，前后修撰近百年，乾隆初年刊行，以体例严整、叙事简洁著称。它对清朝入关前后的史事多有回护，例如称后金为“大清兵”。本库明代的绝大多数记载都出自此书。",
       "claimIds": [
         "ym-claim-work-ym-source-mingshi"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-mingshi-卷1",
+          "locator": "卷一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6252,12 +7640,18 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-work-yuanshi",
-      "text": "记元朝一代的正史，题宋濂撰。",
+      "text": "《元史》是记载元朝一代历史的纪传体正史，题宋濂撰。明朝洪武初年下诏修撰，前后两次开局，用时不满一年即成书，因成书仓促，历来被认为是二十四史中质量较弱的一部，但保存了大量元代原始文献。本库元末史事多据其中的顺帝本纪与脱脱等列传。",
       "claimIds": [
         "ym-claim-work-yuanshi"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-yuanshi-卷138",
+          "locator": "卷一百三十八"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6268,13 +7662,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-work-gengshen",
-      "text": "记元顺帝一朝史事的书，分上下两卷，按干支逐年记事；所记韩林儿之死与《明史》不同。",
+      "text": "《庚申外史》是记元顺帝一朝史事的私家著作，分上下两卷，按干支逐年记事，作者一般认为是元末明初人权衡。元顺帝生于庚申年，书名即由此而来。书中多记宫廷秘闻和朝野传说，与官修正史常有出入，例如韩林儿之死，它记作瓜州渡遇风浪舟没。",
       "claimIds": [
         "ym-claim-work-ym-source-gengshen",
         "ym-claim-han-death-storm"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-gengshen-卷下",
+          "locator": "卷下"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }
@@ -6285,13 +7685,19 @@
       "updatedAt": "2026-11-08T12:00:00Z",
       "importBatchId": "ming-refinement-v1",
       "objectId": "ym-work-qunxiong",
-      "text": "汇辑元末群雄事迹的书，题钱谦益撰；卷一记宋小明王韩林儿，并转引《通鉴博论》的沉舟之说。",
+      "text": "《国初群雄事略》是汇辑元末群雄事迹的史料集，题钱谦益撰，按人物分卷，第一卷记宋小明王韩林儿，以下依次是滁阳王郭子兴、陈友谅、张士诚等。书中广引《明实录》与各家私史，原文并列，便于比较。关于韩林儿之死，它转引了《通鉴博论》中廖永忠沉舟的说法。",
       "claimIds": [
         "ym-claim-work-qunxiong",
         "ym-claim-han-death-deliberate"
       ],
+      "passages": [
+        {
+          "editionId": "ym-edition-qunxiong-卷01",
+          "locator": "卷一"
+        }
+      ],
       "authoring": {
-        "method": "Claude 依所引主张整理成概述，只概括已收录的记载",
+        "method": "Claude 依所引主张与所据篇章撰写的概述",
         "aiAssisted": true,
         "note": ""
       }

@@ -61,7 +61,8 @@ export interface Evidence {
 export interface Edition { id: string; sourceId: string; label: string; publisher?: string | null; publication?: string | null; url?: string | null }
 export interface Source { id: string; title: string; creators: string[]; sourceType: string; url?: string | null; coverage: string }
 /** 对象概述：整理文字，只概括所引主张。 */
-export interface ObjectDescription { id: string; objectId: string; text: string; claimIds: string[] }
+export interface Passage { editionId: string; locator: string }
+export interface ObjectDescription { id: string; objectId: string; text: string; claimIds: string[]; passages?: Passage[] }
 export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null }
 export interface Participation { role: string; sideId?: string | null }
 export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
@@ -147,27 +148,49 @@ export const evidenceRelationLabel: Record<Evidence['relation'], { char: string;
 export interface RelationRow { relation: Relation; otherId: string; other?: KnowledgeObject; current: boolean; span: string; role?: string; side?: string }
 export interface RelationGroup { label: string; rows: RelationRow[] }
 
-/** 按关系名分组；对象处在关系终点时用反向名称（如"下辖"）。本年有效的排在前面。 */
+/* 关系的重要程度：越靠前越先列出；未列出的排在最后。 */
+const relationImportance = ['ruled', 'succeeded_by', 'kin', 'established', 'abolished', 'participated', 'followed', 'taught',
+  'hostile', 'served', 'member_of', 'authored', 'occurred_at', 'part_of', 'located_in', 'records', 'recorded_under'];
+
+/**
+ * 按关系名分组；对象处在关系终点时用反向名称（如"下辖"）。分组按关系的重要程度排列。
+ * 同组里同一个对象的多条关系并成一行，年代取并集；行按对方的重要程度（本库收录的记载多少）排列。
+ */
 export function relationGroups(focusId: string, related: RelatedObjects, registry: ObjectTypeRegistry | null, year: number): RelationGroup[] {
   const objects = new Map(related.objects.map(item => [item.id, item]));
-  const groups = new Map<string, RelationRow[]>();
+  const groups = new Map<string, { rank: number; rows: Map<string, RelationRow & { start: number | null; end: number | null }> }>();
   for (const relation of related.items) {
     const outgoing = relation.fromId === focusId;
     const definition = registry?.relationTypes.find(item => item.id === relation.relationType);
     const label = definition ? (outgoing ? definition.label : definition.inverseLabel) : relation.relationType;
     const otherId = outgoing ? relation.toId : relation.fromId;
-    const rows = groups.get(label) || [];
+    const rank = (relationImportance.indexOf(relation.relationType) + 1 || 99) * 2 + (outgoing ? 0 : 1);
+    const group = groups.get(label) || { rank, rows: new Map() };
+    const bounds = timeBounds(relation.validTime);
     const sideId = relation.participation?.sideId;
-    rows.push({
-      relation, otherId, other: objects.get(otherId), current: covers(relation.validTime, year), span: timeLabel(relation.validTime),
-      role: relation.participation?.role, side: sideId ? `${objects.get(sideId)?.name || sideId}方` : undefined,
-    });
-    groups.set(label, rows);
+    const previous = group.rows.get(otherId);
+    if (previous) {
+      const starts = [previous.start, bounds?.start ?? null].filter((item): item is number => item !== null);
+      const ends = [previous.end, bounds?.end ?? null].filter((item): item is number => item !== null);
+      previous.start = starts.length ? Math.min(...starts) : null;
+      previous.end = ends.length ? Math.max(...ends) : null;
+      previous.current = previous.current || covers(relation.validTime, year);
+      previous.span = previous.start !== null && previous.end !== null ? spanLabel(previous.start, previous.end) : previous.span;
+    } else {
+      group.rows.set(otherId, {
+        relation, otherId, other: objects.get(otherId), current: covers(relation.validTime, year), span: timeLabel(relation.validTime),
+        role: relation.participation?.role, side: sideId ? `${objects.get(sideId)?.name || sideId}方` : undefined,
+        start: bounds?.start ?? null, end: bounds?.end ?? null,
+      });
+    }
+    groups.set(label, group);
   }
-  return [...groups.entries()].map(([label, rows]) => ({
-    label,
-    rows: rows.sort((a, b) => Number(b.current) - Number(a.current) || (timeBounds(a.relation.validTime)?.start ?? 0) - (timeBounds(b.relation.validTime)?.start ?? 0)),
-  }));
+  return [...groups.entries()]
+    .sort(([, a], [, b]) => a.rank - b.rank)
+    .map(([label, group]) => ({
+      label,
+      rows: [...group.rows.values()].sort((a, b) => (b.other?.claimIds.length ?? 0) - (a.other?.claimIds.length ?? 0) || (a.start ?? Infinity) - (b.start ?? Infinity)),
+    }));
 }
 
 /** 对象的点位。strict 时只取本年有效的一条（用于移动镜头：不飞到本年地图上没有标记的地方）。 */

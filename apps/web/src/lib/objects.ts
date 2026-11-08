@@ -203,7 +203,8 @@ export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTy
     ...titleProperties.flatMap(id => valuesOf(id, true))];
   const otherNames = [...new Set(object.names.filter(name => covers(name.validTime, year) || !name.validTime).map(name => name.name))].filter(name => name !== title);
   const facts: ObjectFact[] = [];
-  if (isMapType) {
+  /* 有概述的对象由概述说明它是什么，不再列“本年有无记录”这类提示 */
+  if (isMapType && !dossier.description) {
     facts.push({ label: '本年', value: here ? '有收录记录' : '本年无收录记录', missing: !here });
     if (first !== null && last !== null) facts.push({ label: '记录覆盖', value: spanLabel(first, last), note: !here && first <= year && year <= last ? '其间有缺年' : undefined });
     if (object.type === 'polity' && !object.footprints.some(item => item.form === 'region')) facts.push({ label: '疆域', value: '本库无疆域记录', missing: true });
