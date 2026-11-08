@@ -5,7 +5,7 @@ import { useTerritories, useTerritoryIndex, type Territory } from './territories
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
 import { activeEntries, eraAt, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
 import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, withKnowledge, type ObjectView } from './lib/objects';
-import { covers, pointNear, timeBounds, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTour, useTours, type KnowledgeObject, type TimelineEntry } from './lib/knowledge';
+import { covers, pointNear, timeBounds, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTopic, useTour, useTours, type KnowledgeObject, type TimelineEntry, type TopicNode } from './lib/knowledge';
 import { compactYear } from './lib/time';
 import { Folio, type DossierState } from './components/Folio';
 import { NowPanel, type PolityRow, type RegimeChip } from './components/NowPanel';
@@ -14,7 +14,7 @@ import { TimeSpine, type YearRange } from './components/TimeSpine';
 import { AboutPanel } from './components/AboutPanel';
 import { ChronicleLens, PeopleLens, SourcesLens } from './components/Lenses';
 import { PeriodsLens } from './components/Periods';
-import { CultureLens } from './components/Topics';
+import { CultureLens, NodeSection, nodeContext } from './components/Topics';
 import { TourBar } from './components/TourBar';
 import { RedSeal } from './components/marks';
 
@@ -384,6 +384,21 @@ export function App() {
   };
   const closeTour = () => update({ tour: '', step: 1 });
 
+  /* 文明：专题树的节点即对象。点节点：年份到节点处，焦点设为对象，有例证点位时镜头随行 */
+  const { data: topicView, error: topicError } = useTopic(state.lens === 'culture' && state.topic ? state.topic : null);
+  const openTopic = (id: string) => update({ topic: id });
+  const openNode = (node: TopicNode) => {
+    if (!node.objectId || !topicView) return;
+    const year = topicView.years[node.id] ?? node.year ?? null;
+    setTrail([]);
+    update(year !== null && year !== state.year ? { focus: node.objectId, year } : { focus: node.objectId });
+    const context = nodeContext(topicView, node.objectId);
+    const candidates = [topicView.objects.find(item => item.id === node.objectId), ...(context?.exemplars || [])];
+    const point = candidates.map(item => (item ? pointNear(item, year ?? state.year) : null)).find(Boolean);
+    if (point) focus({ point, zoom: 5 });
+  };
+  const nodeHere = state.lens === 'culture' ? nodeContext(topicView, focusId) : null;
+
   return <main className={`atlas-app ${view ? 'has-folio' : ''} ${state.lens !== 'map' ? 'has-lens' : ''} ${tourActive ? 'has-tour' : ''}`}>
     <HistoryMap
       places={showPlaces || query ? (query ? placeMatches : activePlaces) : []} territories={mapTerritories} divisions={divisionFrame.features}
@@ -396,7 +411,7 @@ export function App() {
     />
 
     <header className="topbar">
-      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera, lens: 'map', tour: '', step: 1 }); }}>
+      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera, lens: 'map', tour: '', step: 1, topic: '' }); }}>
         <RedSeal chars={['长', '九', '歌', '州']} label="九州长歌" />
         <span><b>九州长歌</b><small>史前至一九一二 · 中国及周边</small></span>
       </a>
@@ -424,8 +439,8 @@ export function App() {
       onOpen={openFromLens} onClose={() => setLensView('map')} />}
     {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} range={eraRange} eraName={era?.name || ''} registry={registry}
       onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}
-    {state.lens === 'culture' && <CultureLens registry={registry} year={state.year} onOpen={id => openFromLens(id)}
-      onYear={year => setYear(year)} onClose={() => setLensView('map')} />}
+    {state.lens === 'culture' && <CultureLens registry={registry} year={state.year} chronology={chronology} topicId={state.topic} view={topicView} viewError={topicError}
+      focusId={focusId} onTopic={openTopic} onNode={openNode} onOpen={id => openFromLens(id)} onYear={year => setYear(year)} onClose={() => setLensView('map')} />}
     {state.lens === 'periods' && <PeriodsLens year={state.year} registry={registry}
       onGo={(start, end, hasRecords) => { setLens({ start, end }); update({ year: start, lens: hasRecords ? 'chronicle' : 'map' }); }} onClose={() => setLensView('map')} />}
     {state.lens === 'sources' && <SourcesLens registry={registry} onOpen={id => openFromLens(id)} onClose={() => setLensView('map')} />}
@@ -443,7 +458,8 @@ export function App() {
 
     {view && <Folio view={view} registry={registry} year={state.year} dossier={dossier} dossierState={dossierState} related={related}
       back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio} onYear={year => setYear(year)}
-      onClose={closeFolio} onFocus={() => focus(view.focus)} />}
+      onClose={closeFolio} onFocus={() => focus(view.focus)}
+      lead={nodeHere ? <NodeSection context={nodeHere} registry={registry} onNode={openNode} onOpen={openFromFolio} onTopic={id => update({ topic: id })} /> : undefined} />}
 
     <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={index?.changeYears || []} onYear={setYear}
       lens={lens} onLens={setLens} suggestedLens={suggestedLens} events={lens ? timeline?.items || [] : []} eraEventCount={!lens ? timeline?.total || 0 : 0}

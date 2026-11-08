@@ -1175,7 +1175,9 @@
         "method": "依本库已收录的主张编写导语与分节文字，每节列出所据主张；只概括和串联，不新增史实，不引用原文。",
         "aiAssisted": true,
         "note": "由 Claude 整理。"
-      }
+      },
+      "order": 1,
+      "plate": "media/plates/registers.webp"
     },
     {
       "id": "ems-topic-garrisons",
@@ -1231,7 +1233,9 @@
         "method": "依本库已收录的主张编写导语与分节文字，每节列出所据主张；只概括和串联，不新增史实，不引用原文。",
         "aiAssisted": true,
         "note": "由 Claude 整理。"
-      }
+      },
+      "order": 2,
+      "plate": "media/plates/garrisons.webp"
     }
   ],
   "tours": [

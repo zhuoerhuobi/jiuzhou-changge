@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "claims": [
+    {
+      "id": "sc-t-claim-qin-script-small-seal",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "statement": "《说文解字·叙》记秦统一后罢除不与秦文相合的写法，李斯等取《史籀》大篆省改为小篆。",
+      "kind": "source_record",
+      "subjectId": "sc-culture-small-seal",
+      "relatedIds": [
+        "sc-culture-qin-script",
+        "sc-work-shuowen"
+      ],
+      "evidenceIds": [
+        "sc-t-evidence-qin-script-small-seal"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "sc-t-claim-guwen-end",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "statement": "《说文解字·叙》记秦有隶书以后，古文由此断绝。",
+      "kind": "source_record",
+      "subjectId": "sc-culture-qin-clerical",
+      "relatedIds": [
+        "sc-work-shuowen"
+      ],
+      "evidenceIds": [
+        "sc-t-evidence-guwen-end"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "sc-t-claim-woodblock-movable",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "statement": "《梦溪笔谈·技艺》记五代以后典籍皆为版本，庆历中布衣毕昇又作活版。",
+      "kind": "source_record",
+      "subjectId": "sc-culture-movable-type",
+      "relatedIds": [
+        "sc-culture-woodblock",
+        "sc-person-bi-sheng"
+      ],
+      "evidenceIds": [
+        "sc-t-evidence-woodblock-movable"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    }
+  ],
+  "relations": [
+    {
+      "id": "sc-t-relation-qin-small-seal",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "relationType": "evolved_into",
+      "fromId": "sc-culture-qin-script",
+      "toId": "sc-culture-small-seal",
+      "claimIds": [
+        "sc-t-claim-qin-script-small-seal"
+      ]
+    },
+    {
+      "id": "sc-t-relation-small-seal-qin-clerical",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "relationType": "evolved_into",
+      "fromId": "sc-culture-small-seal",
+      "toId": "sc-culture-qin-clerical",
+      "claimIds": [
+        "sc-m-claim-qin-clerical-reason"
+      ]
+    },
+    {
+      "id": "sc-t-relation-qin-han-clerical",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "relationType": "evolved_into",
+      "fromId": "sc-culture-qin-clerical",
+      "toId": "sc-culture-han-clerical",
+      "claimIds": [
+        "sc-m-claim-han-clerical-use"
+      ]
+    },
+    {
+      "id": "sc-t-relation-woodblock-movable",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "relationType": "evolved_into",
+      "fromId": "sc-culture-woodblock",
+      "toId": "sc-culture-movable-type",
+      "claimIds": [
+        "sc-t-claim-woodblock-movable"
+      ]
+    },
+    {
+      "id": "sc-t-relation-manchu-points",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "relationType": "evolved_into",
+      "fromId": "sc-culture-manchu-unpointed",
+      "toId": "sc-culture-manchu-pointed",
+      "claimIds": [
+        "sc-l-claim-manchu-point-execution"
+      ]
+    },
+    {
+      "id": "sc-t-relation-shuowen-kangxi",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "relationType": "influenced",
+      "fromId": "sc-work-shuowen",
+      "toId": "sc-work-kangxi-zidian",
+      "claimIds": [
+        "sc-l-claim-kangxi-sources"
+      ]
+    },
+    {
+      "id": "sc-t-relation-yupian-kangxi",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "relationType": "influenced",
+      "fromId": "sc-work-yupian",
+      "toId": "sc-work-kangxi-zidian",
+      "claimIds": [
+        "sc-l-claim-kangxi-sources"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "sc-t-evidence-qin-script-small-seal",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "claimId": "sc-t-claim-qin-script-small-seal",
+      "editionId": "sc-e-edition-shuowen-015",
+      "locator": "卷十五·叙·“其后诸侯力政”段",
+      "relation": "supports",
+      "excerpt": "罷其不與秦文合者",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607988"
+    },
+    {
+      "id": "sc-t-evidence-guwen-end",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "claimId": "sc-t-claim-guwen-end",
+      "editionId": "sc-e-edition-shuowen-015",
+      "locator": "卷十五·叙·“是时，秦烧灭经书”段",
+      "relation": "supports",
+      "excerpt": "而古文由此絕矣",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607988"
+    },
+    {
+      "id": "sc-t-evidence-woodblock-movable",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "claimId": "sc-t-claim-woodblock-movable",
+      "editionId": "sc-m-edition-7260838",
+      "locator": "卷十八·技艺·“版印書籍，唐人尚未盛為之”段",
+      "relation": "supports",
+      "excerpt": "慶曆中，有布衣畢昇，又為活版",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7260838"
+    }
+  ],
+  "topics": [
+    {
+      "id": "sc-topic-script",
+      "createdAt": "2026-11-08T16:00:00Z",
+      "updatedAt": "2026-11-08T16:00:00Z",
+      "importBatchId": "sc-t-curation-v1",
+      "title": "文字",
+      "researchQuestion": "从龟甲到印版，汉字的样子为什么一直在变？",
+      "summary": "一个字从刻在龟甲上，到铸在青铜里、写在竹简上、刻进石碑、印上纸页，每换一种书写的材料和用途，字的样子就跟着变。秦人统一了写法，书吏为了快把篆写成隶，隶又和草书一起磨出了楷书。契丹、西夏、女真照着汉字造字，元朝和满洲另造拼读字音的新字，几种文字在同一片土地上并行。",
+      "scope": "上起新石器时代刻画符号，下至《康熙字典》成书（1716）。字体与器物的年代取馆藏著录与传世文献，字体之间的演变只连有材料记载或研究出处的；节点的纵向位置只用于排布。",
+      "order": 0,
+      "plate": "media/plates/script.webp",
+      "nodes": [
+        {
+          "id": "q-who",
+          "kind": "question",
+          "title": "文字是一个人造出来的吗？",
+          "text": "书里说，文字是仓颉造的；地下挖出来的，却是几千年前无名者刻下的符号。两种来历并排放着。",
+          "lane": 1,
+          "attach": [
+            "n-cangjie",
+            "n-neolithic"
+          ],
+          "claimIds": []
+        },
+        {
+          "id": "n-cangjie",
+          "objectId": "sc-person-cangjie",
+          "lane": 0,
+          "text": "荀子说，爱写字的人很多，唯独仓颉的名字传了下来。韩非子借“私”“公”两个字的写法，讲仓颉造字时的用意。到许慎写《说文解字·叙》，仓颉成了黄帝的史官：他看见鸟兽留下的足迹，才想到造出书契。",
+          "claimIds": [
+            "sc-e-claim-cangjie-xunzi",
+            "sc-e-claim-cangjie-hanfeizi",
+            "sc-e-claim-cangjie-shuowen"
+          ],
+          "main": true
+        },
+        {
+          "id": "n-neolithic",
+          "objectId": "sc-culture-neolithic-symbols",
+          "lane": 1,
+          "text": "公元前六千多年，有人在贾湖的一片龟甲上刻下一个眼睛形状的符号。山东陵阳河出土的大汶口陶尊上，也刻着像山上长树的图形。这些符号和后来的文字是什么关系，博物馆的著录也说还有待讨论。",
+          "claimIds": [
+            "sc-a-claim-jiahu-tortoise-provenance",
+            "sc-a-claim-jiahu-tortoise-script",
+            "sc-a-claim-dawenkou-signs-script"
+          ],
+          "main": false,
+          "year": -6600
+        },
+        {
+          "id": "q-symbol",
+          "kind": "question",
+          "title": "符号要到什么程度，才算文字？",
+          "text": "陶寺扁壶上的朱书，有人读作“文”，有人读作“尧”或“邑”，也有学者认为它只是符号。",
+          "lane": 2,
+          "attach": [
+            "n-neolithic",
+            "n-oracle"
+          ],
+          "claimIds": [
+            "sc-a-claim-taosi-flask-script"
+          ],
+          "year": -2000
+        },
+        {
+          "id": "n-oracle",
+          "objectId": "sc-culture-oracle-bone",
+          "lane": 0,
+          "text": "商代晚期，商王遇事先占卜：出猎能不能获得鹿、麋、兕，结果刻在龟甲上。这片编号《丙》0086 的龟腹甲，出自安阳小屯的 YH127 坑。",
+          "claimIds": [
+            "sc-a-claim-oracle-bone-bing-0086-script",
+            "sc-a-claim-oracle-bone-bing-0086-provenance"
+          ],
+          "main": true,
+          "year": -1250
+        },
+        {
+          "id": "q-parallel",
+          "kind": "question",
+          "title": "甲骨和青铜上的字，是先后两种，还是同一种字写在两样东西上？",
+          "text": "研究者把龟甲上的刻写和青铜礼器上的铸铭，都算作早期汉字的载体。",
+          "lane": 2,
+          "attach": [
+            "n-oracle",
+            "n-bronze"
+          ],
+          "claimIds": [
+            "sc-r-claim-early-surfaces"
+          ],
+          "year": -1150
+        },
+        {
+          "id": "n-bronze",
+          "objectId": "sc-culture-bronze",
+          "lane": 1,
+          "text": "铸在青铜礼器上的字叫金文。何尊内底一百二十二字，记周成王营建洛邑，其中有“宅兹中国”四个字。西周晚期的毛公鼎铭文多达五百字，是周王对毛公的训命。",
+          "claimIds": [
+            "sc-a-claim-he-zun-script",
+            "sc-a-claim-mao-gong-ding-script",
+            "sc-a-claim-mao-gong-ding-provenance"
+          ],
+          "main": true,
+          "year": -1040
+        },
+        {
+          "id": "n-zhouwen",
+          "objectId": "sc-culture-zhouwen",
+          "lane": 1,
+          "text": "许慎说，周宣王的太史籀写了大篆十五篇，和更早的古文有些不同，后人称为籀文。秦国石鼓上刻着游猎诗，有些字的写法就和籀文一样。",
+          "claimIds": [
+            "sc-e-claim-shuowen-zhouwen",
+            "sc-a-claim-stone-drums-script"
+          ],
+          "main": false,
+          "year": -800
+        },
+        {
+          "id": "n-qin-script",
+          "objectId": "sc-culture-qin-script",
+          "lane": 0,
+          "text": "石鼓文是秦国文字的材料。许慎记秦书有八体：大篆、小篆、刻符、虫书、摹印、署书、殳书、隶书。",
+          "claimIds": [
+            "sc-a-claim-stone-drums-script",
+            "sc-e-claim-shuowen-eight"
+          ],
+          "main": false,
+          "year": -770
+        },
+        {
+          "id": "n-six-states",
+          "objectId": "sc-culture-six-states",
+          "lane": 2,
+          "text": "诸侯分为七国，许慎说那时“言语异声，文字异形”。晋地的侯马盟书写在玉石片上，字体介于大篆与小篆之间；楚地郭店出土的竹简，用的是楚系文字。",
+          "claimIds": [
+            "sc-e-claim-shuowen-six-states",
+            "sc-a-claim-houma-covenants-script",
+            "sc-a-claim-guodian-slips-script"
+          ],
+          "main": false,
+          "year": -475
+        },
+        {
+          "id": "n-small-seal",
+          "objectId": "sc-culture-small-seal",
+          "lane": 0,
+          "text": "秦始皇兼并天下，李斯奏请统一文字，凡与秦文不合的写法一概废除。李斯等人编字书，取《史籀》大篆略加省改，这就是小篆。琅琊台刻石上的秦篆，相传出自李斯之手。",
+          "claimIds": [
+            "sc-e-claim-shuowen-unification",
+            "sc-e-claim-shiji-unification",
+            "sc-e-claim-shuowen-small-seal",
+            "sc-a-claim-langyatai-inscription-script"
+          ],
+          "main": true,
+          "year": -221
+        },
+        {
+          "id": "q-unify",
+          "kind": "question",
+          "title": "书同文，是统一，还是消灭？",
+          "text": "许慎说，秦有了隶书以后，古文从此断绝。",
+          "lane": 3,
+          "attach": [
+            "n-six-states",
+            "n-small-seal"
+          ],
+          "claimIds": [
+            "sc-t-claim-guwen-end"
+          ],
+          "year": -221
+        },
+        {
+          "id": "n-qin-clerical",
+          "objectId": "sc-culture-qin-clerical",
+          "lane": 0,
+          "text": "秦代官府事务繁多，篆字写起来太慢，就让徒隶帮着书写，这种字叫隶书。另有一说，隶字是程邈定下的。云梦睡虎地出土的《秦律十八种》竹简，写的正是秦隶。",
+          "claimIds": [
+            "sc-m-claim-qin-clerical-reason",
+            "sc-e-claim-hanshu-clerical",
+            "sc-m-claim-chengmiao-clerical",
+            "sc-a-claim-shuihudi-slips-script"
+          ],
+          "main": true,
+          "year": -217
+        },
+        {
+          "id": "n-han-clerical",
+          "objectId": "sc-culture-han-clerical",
+          "lane": 0,
+          "text": "汉朝接着用隶书，只有符节、印玺、幡信和题署还用篆。东汉熹平四年，蔡邕等人奏请校正经书文字，刻石立在太学门外；石经初立时，来观看、摹写的车每天有一千多辆。",
+          "claimIds": [
+            "sc-m-claim-han-clerical-use",
+            "sc-m-claim-xiping-petition",
+            "sc-m-claim-xiping-copyists",
+            "sc-b-claim-xiping-script"
+          ],
+          "main": true,
+          "year": -202
+        },
+        {
+          "id": "n-cao",
+          "objectId": "sc-culture-cao",
+          "lane": 1,
+          "text": "汉朝一兴起就有了草书，卫恒说不知道是谁创的。西晋陆机的《平复帖》，故宫著录为草隶书。",
+          "claimIds": [
+            "sc-m-claim-cursive-unknown-founder",
+            "sc-b-claim-pingfu"
+          ],
+          "main": false,
+          "year": -200
+        },
+        {
+          "id": "n-shuowen",
+          "objectId": "sc-work-shuowen",
+          "lane": 2,
+          "text": "东汉许慎编《说文解字》，以小篆为主，参合古文、籀文，按部首归类：十四篇，五百四十部，九千三百五十三字。不知道的，他宁可空着。",
+          "claimIds": [
+            "sc-e-claim-shuowen-method",
+            "sc-e-claim-shuowen-count",
+            "sc-e-claim-shuowen-unknown",
+            "sc-e-claim-shuowen-xushen"
+          ],
+          "main": false,
+          "year": 100
+        },
+        {
+          "id": "n-paper",
+          "objectId": "sc-culture-papermaking",
+          "lane": 3,
+          "text": "东汉元兴元年，蔡伦上奏他造的纸：用树皮、麻头、破布和渔网做原料。天下称之为“蔡侯纸”。",
+          "claimIds": [
+            "sc-m-claim-paper-presented",
+            "sc-m-claim-paper-materials",
+            "sc-m-claim-paper-name"
+          ],
+          "main": false,
+          "year": 105
+        },
+        {
+          "id": "n-stone-classics",
+          "objectId": "sc-culture-stone-classics",
+          "lane": 3,
+          "text": "把经书刻在石上，立在太学门外，让读书人照着校对、摹写。东汉熹平石经刻成四十六碑；唐代开成石经一百一十四石，收十二部儒家经书。",
+          "claimIds": [
+            "sc-m-claim-xiping-writing",
+            "sc-b-claim-xiping-date",
+            "sc-b-claim-kaicheng"
+          ],
+          "main": false,
+          "year": 175
+        },
+        {
+          "id": "n-running",
+          "objectId": "sc-culture-running",
+          "lane": 1,
+          "text": "魏初钟、胡两家都学刘德升，写出了行书。王羲之在兰亭宴集时自作的那篇序，今天能见到的是唐以来流传的摹本；所谓“神龙本”为冯承素所摹，故宫认为并不可信。",
+          "claimIds": [
+            "sc-m-claim-running-zhonghu",
+            "sc-m-claim-wang-lanting",
+            "sc-b-claim-lanting",
+            "sc-b-claim-lanting-attribution"
+          ],
+          "main": false,
+          "year": 220
+        },
+        {
+          "id": "n-regular",
+          "objectId": "sc-culture-regular",
+          "lane": 0,
+          "text": "研究者认为，隶书的笔画吸收了草书流动、不对称的写法，就成了楷书。",
+          "claimIds": [
+            "sc-r-claim-regular-formation"
+          ],
+          "main": true,
+          "year": 220
+        },
+        {
+          "id": "n-yupian",
+          "objectId": "sc-work-yupian",
+          "lane": 1,
+          "text": "梁代顾野王撰《玉篇》三十卷。唐人孙强增补字数，宋代陈彭年等人又重修。",
+          "claimIds": [
+            "sc-m-claim-yupian-gu",
+            "sc-m-claim-yupian-revised"
+          ],
+          "main": false,
+          "year": 543
+        },
+        {
+          "id": "n-woodblock",
+          "objectId": "sc-culture-woodblock",
+          "lane": 3,
+          "text": "敦煌莫高窟出土的这卷《金刚经》，纪年是咸通九年，是印在纸上的雕版经卷。沈括说唐人还不常印书，五代冯瀛王印了五经以后，典籍才都用版印。",
+          "claimIds": [
+            "sc-b-claim-diamond",
+            "sc-b-claim-diamond-find",
+            "sc-m-claim-woodblock-before-bi"
+          ],
+          "main": true,
+          "year": 868
+        },
+        {
+          "id": "n-khitan",
+          "objectId": "sc-culture-khitan-large",
+          "lane": 4,
+          "text": "辽太祖神册五年正月开始造契丹大字，九月制成颁行。耶律迭剌向回鹘使者学了语言文字，又造出契丹小字，字数少而能贯通。",
+          "claimIds": [
+            "sc-l-claim-khitan-start",
+            "sc-l-claim-khitan-promulgation",
+            "sc-l-claim-khitan-small-maker",
+            "sc-l-claim-khitan-small-structure"
+          ],
+          "main": false,
+          "year": 920
+        },
+        {
+          "id": "n-tangut",
+          "objectId": "sc-culture-tangut",
+          "lane": 4,
+          "text": "元昊自制蕃书，命野利仁荣推演成十二卷，教国人用它记事，还把《孝经》《尔雅》译成蕃语。宋人说这种字方方正正，像八分，笔画重叠。",
+          "claimIds": [
+            "sc-l-claim-tangut-maker",
+            "sc-l-claim-tangut-translation",
+            "sc-l-claim-tangut-shape"
+          ],
+          "main": false,
+          "year": 1038
+        },
+        {
+          "id": "n-movable",
+          "objectId": "sc-culture-movable-type",
+          "lane": 3,
+          "text": "宋仁宗庆历年间，平民毕昇用胶泥刻字，一字一印，烧硬后排在铁板上印书；两块铁板轮流，一块在印，一块在排。他死后，这些字印由沈括的族人收着。",
+          "claimIds": [
+            "sc-m-claim-bisheng-clay",
+            "sc-m-claim-movable-two-plates",
+            "sc-m-claim-bisheng-types-heirs"
+          ],
+          "main": false,
+          "year": 1041
+        },
+        {
+          "id": "n-jurchen",
+          "objectId": "sc-culture-jurchen",
+          "lane": 4,
+          "text": "金人和邻国往来，原先用契丹字。完颜希尹依照汉人的楷字、借用契丹字的制度，配上本族语言造出女真字，天辅三年颁行。后来熙宗又造了小字，两种并用。",
+          "claimIds": [
+            "sc-l-claim-jurchen-prior",
+            "sc-l-claim-jurchen-model",
+            "sc-l-claim-jurchen-promulgation",
+            "sc-l-claim-jurchen-two-scripts"
+          ],
+          "main": false,
+          "year": 1119
+        },
+        {
+          "id": "q-imitate",
+          "kind": "question",
+          "title": "借汉字的样子写自己的语言，行得通吗？",
+          "text": "契丹、西夏、女真都照着汉字造过字，宋人说西夏字“类八分”，金人说女真字“依仿汉人楷字”。",
+          "lane": 5,
+          "attach": [
+            "n-khitan",
+            "n-tangut",
+            "n-jurchen"
+          ],
+          "claimIds": [
+            "sc-l-claim-tangut-shape",
+            "sc-l-claim-jurchen-model"
+          ],
+          "year": 1100
+        },
+        {
+          "id": "n-phags-pa",
+          "objectId": "sc-culture-phags-pa",
+          "lane": 5,
+          "text": "忽必烈命八思巴造蒙古新字，四十一个字母，以拼合字音为主。至元六年下诏：颁发的玺书都用新字书写，再用各地原有的文字副写。",
+          "claimIds": [
+            "sc-l-claim-phags-pa-command",
+            "sc-l-claim-phags-pa-sounds",
+            "sc-l-claim-phags-pa-edict"
+          ],
+          "main": false,
+          "year": 1269
+        },
+        {
+          "id": "n-print-type",
+          "objectId": "sc-culture-print-type",
+          "lane": 0,
+          "text": "清人钱泳在《履园丛话》里说，到了明代中叶，写书的工匠改用方笔。",
+          "claimIds": [
+            "sc-r-claim-print-square-strokes"
+          ],
+          "main": true,
+          "year": 1500
+        },
+        {
+          "id": "q-print",
+          "kind": "question",
+          "title": "刻在木板上的字，和写在纸上的字，是同一种字吗？",
+          "text": "钱泳只说，明代中叶写书的工匠改用了方笔。",
+          "lane": 3,
+          "attach": [
+            "n-regular",
+            "n-woodblock",
+            "n-print-type"
+          ],
+          "claimIds": [
+            "sc-r-claim-print-square-strokes"
+          ],
+          "year": 1400
+        },
+        {
+          "id": "n-manchu",
+          "objectId": "sc-culture-manchu-unpointed",
+          "lane": 5,
+          "text": "满文创制以前，满洲的往来文书要靠蒙古文和蒙古语转译。己亥年二月，努尔哈赤与额尔德尼、噶盖商议，用蒙古字拼写本族语言，颁行了满文。",
+          "claimIds": [
+            "sc-l-claim-manchu-prior-use",
+            "sc-l-claim-manchu-creation"
+          ],
+          "main": false,
+          "year": 1599
+        },
+        {
+          "id": "n-manchu-pointed",
+          "objectId": "sc-culture-manchu-pointed",
+          "lane": 5,
+          "text": "天聪六年，皇太极指出满文十二字头没有圈点，上下字形雷同，命达海在字旁加圈点。达海又补了对译汉字读音的“外字”。",
+          "claimIds": [
+            "sc-l-claim-manchu-unpointed",
+            "sc-l-claim-manchu-point-command",
+            "sc-l-claim-manchu-point-execution",
+            "sc-l-claim-manchu-extra-letters"
+          ],
+          "main": false,
+          "year": 1632
+        },
+        {
+          "id": "q-sound",
+          "kind": "question",
+          "title": "八思巴字、满文都拼读字音，汉字为什么没走这条路？",
+          "text": "至元六年的诏书规定，玺书用蒙古新字书写，再以各地原有的文字副写。",
+          "lane": 6,
+          "attach": [
+            "n-phags-pa",
+            "n-manchu-pointed",
+            "n-kangxi"
+          ],
+          "claimIds": [
+            "sc-l-claim-phags-pa-edict"
+          ],
+          "year": 1640
+        },
+        {
+          "id": "n-kangxi",
+          "objectId": "sc-work-kangxi-zidian",
+          "lane": 2,
+          "text": "康熙皇帝命儒臣汇集旧籍，以《说文》《玉篇》为本，编了五年，康熙五十五年书成，定名《字典》。",
+          "claimIds": [
+            "sc-l-claim-kangxi-compile",
+            "sc-l-claim-kangxi-sources",
+            "sc-l-claim-kangxi-completion"
+          ],
+          "main": true,
+          "year": 1716
+        }
+      ],
+      "authoring": {
+        "method": "依本库已收录的主张整理各节文字，排定专题树的列与主干；新增三条材料记载主张与七条关系，逐条核对维基文库固定版本原文。",
+        "aiAssisted": true,
+        "note": ""
+      }
+    }
+  ],
+  "batches": [
+    {
+      "id": "sc-t-curation-v1",
+      "importedAt": "2026-11-08T16:00:00Z",
+      "method": "Claude 整理文字专题：核对《说文解字·叙》《梦溪笔谈·技艺》固定版本原文，补材料记载主张与演变、影响关系；写各节整理文字。",
+      "inputs": {
+        "說文解字/15@oldid=2607988": "7603db31c1f6f7dc37ef9addddbf5f81404df83083a5adbb011a5423d5f3c90c",
+        "夢溪筆談/卷18@oldid=7260838": "3bf3249cf99a66696a60b8ed53d0686e6d7ca474f31e5e6cc4dddfe2582f53b0"
+      },
+      "note": "整理文字只依所引主张，不新增史实；节点纵向年份只用于排布。"
+    }
+  ]
+}
