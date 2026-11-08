@@ -62,6 +62,8 @@ HistoricalObject ── type → 对象类型登记表（data/object-types.json�
 ObjectDescription → 对象 + 概述（整理文字 + 所据主张）
 Topic → 研究问题 + 口径说明 + 对象 + 分节（整理文字 + 所据主张）
 Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并引用主张
+Media → 对象的图片：文件地址、来源页、说明与许可
+CivilizationDomain → 文明线：核心问题 + 节点（对象节点或问题节点）；边由节点对象之间的关系推出
 ```
 
 | 对象 | 主要字段 / 职责 |
@@ -73,6 +75,8 @@ Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并�
 | Evidence / Edition / Source | 证据定位到卷、篇、页与版本；来源与版本分别登记权利 |
 | ObjectDescription | objectId、text、claimIds（至少一条）、passages（所据篇章：editionId + 卷与篇名）、authoring；用一段叙事说明这个对象是什么，依所引主张与所据篇章撰写 |
 | Topic / Tour | 专题与导览，引用对象和主张；`authoring` 记录整理方法与是否由 AI 辅助 |
+| Media | objectId、kind、imageUrl、pageUrl、caption、creator、license、sourceId；文件留在来源处，库里只存引用 |
+| CivilizationDomain | 一条文明线：title、question、summary、order、plate、nodes、authoring |
 
 **类型登记表**列出对象类型（id、名称、单字类型印、时间形态、空间形态、常用属性）与关系类型（名称、反向名称、允许的起止类型、是否对称）。新增类型只改登记表，接口校验 id 与类型印唯一、属性和关系引用的类型都已登记。首批对象类型：
 
@@ -98,6 +102,10 @@ Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并�
 `participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。`succeeded_by`（后继为）也可连接两个人物，表示材料记载的君主继位，证据主张须记载继位本身。`followed`（归附）连接两个人物，只表示材料记载的投奔、追随或受聘，不推定此后始终从属。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
 
 Topic 字段：title、researchQuestion、summary、scope（地域、年代与统计口径的总说明）、year（打开专题时的页面纪年，可空）、objectIds、sections、authoring。每节 `{title, text, claimIds}`，claimIds 至少一条；text 是整理文字，不是史料原文。Tour 字段：title、summary、topicId（可空）、steps（至少一步）、reviewStatus、authoring；每步 `{title, text, year, focusId, objectIds, claimIds}`，text 只串联所引主张，不新增史实，year 不为 0。`authoring` 为 `{method, aiAssisted, note}`，记录整理方法，界面不显示。导入时校验专题、导览引用的对象、主张、专题与批次都已收录。
+
+**文明线。** 文明线是共享对象图上的一个整理视图，不另存一套图。节点为对象节点 `{id, objectId, text, claimIds, lane, main, year?, topicId?}` 或问题节点 `{id, kind: "question", title, text, lane, year?, attach}`。对象节点的 text 是整理文字，至少引一条主张；问题节点是思辨入口，不进知识库，不需要主张，`attach` 指向本线的其他节点。`lane` 是列号（0—12，0 为主干），`main` 标记主干；`year` 是纵向位置的页面纪年，对象节点缺省取对象起年。树上的边不存在文明线里，而是取节点对象之间的 `evolved_into`（演变为 / 源出）与 `influenced`（影响 / 受其影响）关系：多条进入同一对象即合流，一个对象发出多条即分叉。`exemplified_by`（例见 / 例证）把“隶书”这类抽象对象连到具体的器物、文献、地点或事件，地图落点取例证对象的足迹，抽象对象本身不补坐标。“演变为”“影响”多为研究判断，所引主张标为 `interpretation`。导入校验：节点 ID 在线内唯一，同一对象在一条线上只出现一次，问题节点的 attach 指向本线的其他节点，各线 order 不重复。
+
+**图片。** Media 挂在对象上，`imageUrl` 与 `pageUrl` 均须 https。文件留在来源处（如维基共享资源、博物馆开放数据），不提交原始扫描件；`license` 照来源页原样记录，`caption` 平实写明是什么、年代、出土地或藏处。
 
 关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空；所据篇章的版本与来源并入 editions、sources）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称。
 
@@ -168,6 +176,8 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/topics/{id} | 专题及其引用的对象、主张、证据、版本与来源 |
 | GET /api/v1/tours | 全部导览（不展开） |
 | GET /api/v1/tours/{id} | 导览及其各步引用的对象、主张、证据、版本与来源 |
+| GET /api/v1/domains | 文明线列表：id、title、question、summary、order、plate、nodeCount、startYear、endYear（由节点纪年推出，可空），按 order 排列 |
+| GET /api/v1/domains/{id} | 文明线及其节点纪年（`years`，节点 ID → 页面纪年或 null）、节点与例证对象、线内的演变 / 影响关系与例证关系、所引主张与追溯链、图片（`media`），以及 `alsoIn`（对象 ID → 收录它的其他文明线与节点） |
 | GET /docs | FastAPI 交互式接口文档 |
 
 对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。

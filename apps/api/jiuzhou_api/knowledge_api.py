@@ -13,12 +13,14 @@ from pydantic import AfterValidator
 from jiuzhou_api.atlas import nonzero_year
 from jiuzhou_api.catalog import load_object_types
 from jiuzhou_api.domain import (
+    CivilizationDomain,
     Claim,
     Contract,
     Edition,
     Evidence,
     HistoricalObject,
     HistoricalTime,
+    Media,
     ObjectDescription,
     ObjectName,
     Relation,
@@ -421,3 +423,47 @@ def tour(tour_id: str, store: Store) -> dict[str, Any]:
         raise HTTPException(status_code=404, detail="本库尚未收录这条导览。")
     return result
 
+
+
+class DomainSummary(Contract):
+    id: str
+    title: str
+    question: str
+    summary: str
+    order: int
+    plate: str | None
+    node_count: int
+    start_year: int | None
+    end_year: int | None
+
+
+class DomainCrossing(Contract):
+    domain_id: str
+    title: str
+    node_id: str
+
+
+class DomainView(Contract):
+    domain: CivilizationDomain
+    years: dict[str, int | None]
+    objects: list[HistoricalObject]
+    relations: list[Relation]
+    claims: list[Claim]
+    evidence: list[Evidence]
+    editions: list[Edition]
+    sources: list[Source]
+    media: list[Media]
+    also_in: dict[str, list[DomainCrossing]]
+
+
+@router.get("/domains", response_model=list[DomainSummary])
+def domains(store: Store) -> list[dict[str, Any]]:
+    return store.domain_summaries()
+
+
+@router.get("/domains/{domain_id}", response_model=DomainView)
+def domain(domain_id: str, store: Store) -> dict[str, Any]:
+    result = store.domain_view(domain_id)
+    if result is None:
+        raise HTTPException(status_code=404, detail="本库尚未收录这条文明线。")
+    return result

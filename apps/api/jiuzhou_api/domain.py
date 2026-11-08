@@ -414,3 +414,72 @@ class Tour(Record):
     steps: list[TourStep] = Field(min_length=1)
     review_status: ReviewStatus = "draft"
     authoring: Authoring
+
+
+# Civilisation lines --------------------------------------------------------------------------
+
+
+class Media(Record):
+    """An image of an object. The file stays at its source; only the reference is kept."""
+
+    object_id: Identifier
+    kind: Literal["photo", "rubbing", "drawing", "scan", "map", "other"]
+    image_url: str = Field(min_length=1, description="图片文件地址")
+    page_url: str = Field(min_length=1, description="来源页：文件说明页、馆藏条目或数据库记录")
+    caption: str = Field(min_length=1, description="平实说明：是什么、何时、何地、藏于何处")
+    creator: str = ""
+    license: str = Field(min_length=1, description="许可，如 Public domain、CC BY-SA 4.0")
+    source_id: Identifier | None = None
+    rights: UsageRights = Field(default_factory=UsageRights)
+
+    @model_validator(mode="after")
+    def validate_urls(self) -> Self:
+        if not self.image_url.startswith("https://") or not self.page_url.startswith("https://"):
+            raise ValueError("Media URLs must use https")
+        return self
+
+
+class DomainNode(Contract):
+    """A node on a civilisation line: a recorded object with curated text, or an open question."""
+
+    id: Identifier
+    kind: Literal["object", "question"] = "object"
+    object_id: Identifier | None = None
+    title: str = Field(default="", description="问题节点的问题")
+    text: str = Field(default="", description="整理文字；对象节点依所引主张撰写，不新增史实")
+    lane: int = Field(ge=0, le=12, description="所在列，0 为主干")
+    main: bool = Field(default=False, description="是否在主干上，顺读沿主干前进")
+    year: int | None = Field(
+        default=None, description="纵向位置的页面纪年；对象节点缺省取对象起年，无公元0年"
+    )
+    attach: list[Identifier] = Field(default_factory=list, description="问题节点所追问的节点")
+    claim_ids: list[Identifier] = Field(default_factory=list)
+    topic_id: Identifier | None = Field(default=None, description="本节的专论")
+
+    @model_validator(mode="after")
+    def validate_node(self) -> Self:
+        check_page_year(self.year)
+        if self.kind == "object":
+            if not self.object_id or not self.text.strip() or not self.claim_ids:
+                raise ValueError("Object nodes need an object, curated text and cited claims")
+            if self.title or self.attach:
+                raise ValueError("Only question nodes carry a title or attachments")
+        else:
+            if not self.title.strip():
+                raise ValueError("Question nodes need a question")
+            if self.object_id or self.main or self.topic_id:
+                raise ValueError("Question nodes do not carry an object, a topic or the main line")
+        return self
+
+
+class CivilizationDomain(Record):
+    """One civilisation line. Its edges are the evolved_into / influenced relations between
+    its nodes' objects, so the tree is a curated view over the shared graph."""
+
+    title: str = Field(min_length=1)
+    question: str = Field(min_length=1, description="核心问题")
+    summary: str = ""
+    order: int = Field(ge=0, description="首页排列顺序")
+    plate: str | None = Field(default=None, description="图版图片路径")
+    nodes: list[DomainNode] = Field(min_length=1)
+    authoring: Authoring

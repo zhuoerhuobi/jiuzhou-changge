@@ -15,7 +15,7 @@ from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 SCHEMA_VERSION = 2
 LABEL_PROPERTIES = ("templeName", "eraName", "imperialTitle", "nobleTitle", "title")
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
-               "topics", "tours", "descriptions")
+               "topics", "tours", "descriptions", "media", "domains")
 SCHEMA = """
 CREATE TABLE metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE records (
@@ -594,6 +594,70 @@ class KnowledgeStore:
         return {kind[:-1]: item, "objects": self.many("objects", object_ids), "claims": claims,
                 "evidence": evidence, "editions": editions,
                 "sources": self.many("sources", [entry["sourceId"] for entry in editions])}
+
+    def node_year(self, node: dict[str, Any]) -> int | None:
+        if node.get("year") is not None:
+            return node["year"]
+        obj = self.get("objects", node["objectId"]) if node.get("objectId") else None
+        if obj and obj.get("validTime"):
+            return time_bounds(HistoricalTime.model_validate(obj["validTime"]))[0]
+        return None
+
+    def domain_summaries(self) -> list[dict[str, Any]]:
+        """Civilisation lines for the opening plates: node count and the years they span."""
+        result = []
+        for domain in self.listing("domains"):
+            years = [year for node in domain["nodes"] if (year := self.node_year(node)) is not None]
+            result.append({
+                **{key: domain[key] for key in ("id", "title", "question", "summary", "order")},
+                "plate": domain.get("plate"), "nodeCount": len(domain["nodes"]),
+                "startYear": min(years, default=None), "endYear": max(years, default=None),
+            })
+        return sorted(result, key=lambda item: item["order"])
+
+    def domain_view(self, ident: str) -> dict[str, Any] | None:
+        """A line with its objects, the edges among them, exemplars, images and provenance."""
+        domain = self.get("domains", ident)
+        if domain is None:
+            return None
+        node_ids = list(dict.fromkeys(n["objectId"] for n in domain["nodes"] if n.get("objectId")))
+        marks = ",".join("?" * len(node_ids))
+        edges = [row[0] for row in self.connection.execute(
+            f"SELECT id FROM relations WHERE relation_type IN ('evolved_into','influenced') "
+            f"AND from_id IN ({marks}) AND to_id IN ({marks}) ORDER BY id", [*node_ids, *node_ids],
+        )] if node_ids else []
+        examples = [row[0] for row in self.connection.execute(
+            f"SELECT id FROM relations WHERE relation_type='exemplified_by' "
+            f"AND from_id IN ({marks}) ORDER BY id", node_ids,
+        )] if node_ids else []
+        relations = self.many("relations", [*edges, *examples])
+        exemplar_ids = [item["toId"] for item in relations
+                        if item["relationType"] == "exemplified_by"]
+        claims = self.many("claims", [
+            *[cid for node in domain["nodes"] for cid in node["claimIds"]],
+            *[cid for item in relations for cid in item["claimIds"]],
+        ])
+        evidence = self.many("evidence", [eid for claim in claims for eid in claim["evidenceIds"]])
+        editions = self.many("editions", [entry["editionId"] for entry in evidence])
+        pictured = {*node_ids, *exemplar_ids}
+        others = {}
+        for other in self.listing("domains"):
+            if other["id"] == ident:
+                continue
+            for node in other["nodes"]:
+                if node.get("objectId") in pictured:
+                    others.setdefault(node["objectId"], []).append(
+                        {"domainId": other["id"], "title": other["title"], "nodeId": node["id"]})
+        return {
+            "domain": domain,
+            "years": {node["id"]: self.node_year(node) for node in domain["nodes"]},
+            "objects": self.many("objects", [*node_ids, *exemplar_ids,
+                                             *[claim["subjectId"] for claim in claims]]),
+            "relations": relations, "claims": claims, "evidence": evidence, "editions": editions,
+            "sources": self.many("sources", [entry["sourceId"] for entry in editions]),
+            "media": [item for item in self.listing("media") if item["objectId"] in pictured],
+            "alsoIn": others,
+        }
 
 
 @contextmanager
