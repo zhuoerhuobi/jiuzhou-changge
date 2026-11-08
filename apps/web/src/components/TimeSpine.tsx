@@ -32,6 +32,7 @@ const ERA_Y = 10;
 const TRACK_TOP = 14;
 const BAND_TOP = 25;
 const BAND_HEIGHT = 11;
+const ERA_BOTTOM = BAND_TOP + BAND_HEIGHT + 3;
 const MIN_SPAN = 20;
 const MAX_SPAN = 600;
 
@@ -180,6 +181,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
   const gap = 1;
   const trackHeight = (BAND_HEIGHT - gap * (trackCount - 1)) / trackCount;
   const cursorX = scale ? scale.toX(year) + (lens ? scale.toX(year + 1) - scale.toX(year) : 0) / 2 : 0;
+  const currentEra = eraAt(chronology?.eras, year);
   const x0 = 6;
   const x1 = width - 6;
   const clipX = (value: number) => Math.max(x0, Math.min(x1, value));
@@ -208,14 +210,20 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
         onDoubleClick={event => { if (!lens) { const at = yearAt(event); if (at !== null) onLens(eraRange(at)); } }}
         onPointerUp={() => { dragging.current = false; }} onPointerLeave={() => setHover(null)} onKeyDown={onKeyDown}>
         {chronology && scale && layout && <>
-          {chronology.eras.filter(era => inLens(era.startYear, era.endYear)).map((era, index) => {
-            const a = clipX(scale.toX(era.startYear));
-            const b = clipX(scale.toX(era.endYear));
-            return <g key={era.name}>
-              {(lens ? era.startYear >= lens.start : index > 0) && <path d={`M${a} ${ERA_Y + 2}l2.2 2.2l-2.2 2.2l-2.2 -2.2z`} className="spine-diamond" />}
-              {b - a > era.name.length * 12 + 4 && <text x={(a + b) / 2} y={ERA_Y} className="spine-era">{era.name}</text>}
-            </g>;
-          })}
+          {/* 朝代分格：每段一格，深浅相间、竖线分隔，当前朝代染赭 */}
+          <g className="spine-eras">
+            {chronology.eras.map((era, index) => {
+              if (!inLens(era.startYear, era.endYear)) return null;
+              const a = clipX(scale.toX(era.startYear));
+              const b = clipX(scale.toX(era.endYear));
+              const current = era === currentEra;
+              return <g key={era.name}>
+                <rect x={a} y={0} width={Math.max(0, b - a)} height={ERA_BOTTOM} className={`spine-era-cell${index % 2 ? ' is-alt' : ''}${current ? ' is-current' : ''}`} />
+                {(lens ? era.startYear > lens.start : index > 0) && <line x1={a} x2={a} y1={0} y2={ERA_BOTTOM} className="spine-era-rule" />}
+                {b - a > era.name.length * 12 + 4 && <text x={(a + b) / 2} y={ERA_Y} className={`spine-era${current ? ' is-current' : ''}`}>{era.name}</text>}
+              </g>;
+            })}
+          </g>
           <g className="spine-bands">
             {layout.segments.filter(segment => inLens(segment.start, segment.end)).map(segment => {
               const x = clipX(scale.toX(segment.start));

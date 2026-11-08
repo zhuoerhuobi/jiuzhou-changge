@@ -339,7 +339,11 @@ svg { flex-shrink: 0; }
 .spine-track svg { display: block; width: 100%; height: 56px; cursor: pointer; touch-action: none; }
 .spine-track svg:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 .spine-era { font: 400 11.5px var(--font-song); fill: var(--ink-3); text-anchor: middle; letter-spacing: 0.12em; }
-.spine-diamond { fill: var(--ochre); opacity: 0.7; }
+.spine-era.is-current { fill: var(--ink); font-weight: 700; }
+.spine-era-cell { fill: transparent; }
+.spine-era-cell.is-alt { fill: var(--ink); fill-opacity: 0.045; }
+.spine-era-cell.is-current { fill: var(--ochre); fill-opacity: 0.16; }
+.spine-era-rule { stroke: var(--ink-3); stroke-width: 1; stroke-opacity: 0.55; }
 .spine-bands rect { fill-opacity: 0.78; }
 .spine-bands rect.is-period { fill-opacity: 0.45; }
 .spine-cursor { stroke: var(--zhu); stroke-width: 2; }
