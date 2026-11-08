@@ -145,6 +145,6 @@
     { "id": "located_in", "label": "位于", "inverseLabel": "境内", "fromTypes": ["artifact", "place"], "toTypes": ["place", "division", "polity"] },
     { "id": "evolved_into", "label": "演变为", "inverseLabel": "源出", "fromTypes": ["culture", "institution", "artifact", "work"], "toTypes": ["culture", "institution", "artifact", "work"], "description": "前一形态发展为后一形态。多条进入同一对象即合流，一个对象发出多条即分叉。" },
     { "id": "influenced", "label": "影响", "inverseLabel": "受其影响", "fromTypes": ["culture", "institution", "artifact", "work", "event", "person"], "toTypes": ["culture", "institution", "artifact", "work"], "description": "不构成演变的旁支影响。" },
-    { "id": "exemplified_by", "label": "例见", "inverseLabel": "例证", "fromTypes": ["culture", "institution"], "toTypes": ["artifact", "work", "place", "event"], "description": "抽象对象的具体例证；文明线在地图上的落点取例证对象的足迹。" }
+    { "id": "exemplified_by", "label": "例见", "inverseLabel": "例证", "fromTypes": ["culture", "institution"], "toTypes": ["artifact", "work", "place", "event"], "description": "抽象对象的具体例证；专题树在地图上的落点取例证对象的足迹。" }
   ]
 }

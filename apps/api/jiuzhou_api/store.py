@@ -15,7 +15,7 @@ from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 SCHEMA_VERSION = 2
 LABEL_PROPERTIES = ("templeName", "eraName", "imperialTitle", "nobleTitle", "title")
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
-               "topics", "tours", "descriptions", "media", "domains")
+               "topics", "tours", "descriptions", "media")
 SCHEMA = """
 CREATE TABLE metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE records (
@@ -578,11 +578,11 @@ class KnowledgeStore:
         )]
 
     def composition(self, kind: str, ident: str) -> dict[str, Any] | None:
-        """A topic or tour with every object and claim it cites, plus their provenance."""
+        """A tour with every object and claim it cites, plus their provenance."""
         item = self.get(kind, ident)
         if item is None:
             return None
-        parts = item["sections"] if kind == "topics" else item["steps"]
+        parts = item["steps"]
         claims = self.many("claims", [cid for part in parts for cid in part["claimIds"]])
         object_ids = [*item.get("objectIds", [])]
         for part in parts:
@@ -603,24 +603,23 @@ class KnowledgeStore:
             return time_bounds(HistoricalTime.model_validate(obj["validTime"]))[0]
         return None
 
-    def domain_summaries(self) -> list[dict[str, Any]]:
-        """Civilisation lines for the opening plates: node count and the years they span."""
+    def topic_listing(self) -> list[dict[str, Any]]:
+        """Topics for the civilisation plates, with node count and the years the tree spans."""
         result = []
-        for domain in self.listing("domains"):
-            years = [year for node in domain["nodes"] if (year := self.node_year(node)) is not None]
-            result.append({
-                **{key: domain[key] for key in ("id", "title", "question", "summary", "order")},
-                "plate": domain.get("plate"), "nodeCount": len(domain["nodes"]),
-                "startYear": min(years, default=None), "endYear": max(years, default=None),
-            })
-        return sorted(result, key=lambda item: item["order"])
+        for topic in self.listing("topics"):
+            years = [year for node in topic["nodes"] if (year := self.node_year(node)) is not None]
+            result.append({**topic, "nodeCount": len(topic["nodes"]),
+                           "startYear": min(years, default=None),
+                           "endYear": max(years, default=None)})
+        return sorted(result, key=lambda item: (
+            item.get("order") is None, item.get("order") or 0, item.get("year") or 0, item["id"]))
 
-    def domain_view(self, ident: str) -> dict[str, Any] | None:
-        """A line with its objects, the edges among them, exemplars, images and provenance."""
-        domain = self.get("domains", ident)
-        if domain is None:
+    def topic_view(self, ident: str) -> dict[str, Any] | None:
+        """A topic with its objects, the tree edges among them, exemplars, images and provenance."""
+        topic = self.get("topics", ident)
+        if topic is None:
             return None
-        node_ids = list(dict.fromkeys(n["objectId"] for n in domain["nodes"] if n.get("objectId")))
+        node_ids = list(dict.fromkeys(n["objectId"] for n in topic["nodes"] if n.get("objectId")))
         marks = ",".join("?" * len(node_ids))
         edges = [row[0] for row in self.connection.execute(
             f"SELECT id FROM relations WHERE relation_type IN ('evolved_into','influenced') "
@@ -634,31 +633,30 @@ class KnowledgeStore:
         exemplar_ids = [item["toId"] for item in relations
                         if item["relationType"] == "exemplified_by"]
         claims = self.many("claims", [
-            *[cid for node in domain["nodes"] for cid in node["claimIds"]],
+            *[cid for part in [*topic["sections"], *topic["nodes"]] for cid in part["claimIds"]],
             *[cid for item in relations for cid in item["claimIds"]],
         ])
         evidence = self.many("evidence", [eid for claim in claims for eid in claim["evidenceIds"]])
         editions = self.many("editions", [entry["editionId"] for entry in evidence])
         pictured = {*node_ids, *exemplar_ids}
-        others = {}
-        for other in self.listing("domains"):
+        others: dict[str, list[dict[str, str]]] = {}
+        for other in self.listing("topics"):
             if other["id"] == ident:
                 continue
             for node in other["nodes"]:
                 if node.get("objectId") in pictured:
                     others.setdefault(node["objectId"], []).append(
-                        {"domainId": other["id"], "title": other["title"], "nodeId": node["id"]})
+                        {"topicId": other["id"], "title": other["title"], "nodeId": node["id"]})
         return {
-            "domain": domain,
-            "years": {node["id"]: self.node_year(node) for node in domain["nodes"]},
-            "objects": self.many("objects", [*node_ids, *exemplar_ids,
+            "topic": topic,
+            "years": {node["id"]: self.node_year(node) for node in topic["nodes"]},
+            "objects": self.many("objects", [*topic["objectIds"], *node_ids, *exemplar_ids,
                                              *[claim["subjectId"] for claim in claims]]),
             "relations": relations, "claims": claims, "evidence": evidence, "editions": editions,
             "sources": self.many("sources", [entry["sourceId"] for entry in editions]),
             "media": [item for item in self.listing("media") if item["objectId"] in pictured],
             "alsoIn": others,
         }
-
 
 @contextmanager
 def open_store(path: Path | None = None) -> Iterator[KnowledgeStore]:

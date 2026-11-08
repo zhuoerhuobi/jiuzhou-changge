@@ -375,22 +375,6 @@ def check_page_year(year: int | None) -> None:
         raise ValueError("Historical year notation has no year zero")
 
 
-class Topic(Record):
-    title: str = Field(min_length=1)
-    research_question: str = Field(min_length=1)
-    summary: str = ""
-    scope: str = Field(default="", description="地域、年代与统计口径的总说明")
-    year: int | None = Field(default=None, description="打开专题时的页面纪年，无公元0年")
-    object_ids: list[Identifier] = Field(default_factory=list)
-    sections: list[TopicSection] = Field(default_factory=list)
-    authoring: Authoring
-
-    @model_validator(mode="after")
-    def validate_year(self) -> Self:
-        check_page_year(self.year)
-        return self
-
-
 class TourStep(Contract):
     """A step sets the shared coordinate (year, focus) and cites the claims it relies on."""
 
@@ -416,7 +400,7 @@ class Tour(Record):
     authoring: Authoring
 
 
-# Civilisation lines --------------------------------------------------------------------------
+# Media and topic trees --------------------------------------------------------------------------
 
 
 class Media(Record):
@@ -439,8 +423,8 @@ class Media(Record):
         return self
 
 
-class DomainNode(Contract):
-    """A node on a civilisation line: a recorded object with curated text, or an open question."""
+class TopicNode(Contract):
+    """A node on a topic tree: a recorded object with curated text, or an open question."""
 
     id: Identifier
     kind: Literal["object", "question"] = "object"
@@ -454,7 +438,6 @@ class DomainNode(Contract):
     )
     attach: list[Identifier] = Field(default_factory=list, description="问题节点所追问的节点")
     claim_ids: list[Identifier] = Field(default_factory=list)
-    topic_id: Identifier | None = Field(default=None, description="本节的专论")
 
     @model_validator(mode="after")
     def validate_node(self) -> Self:
@@ -467,19 +450,31 @@ class DomainNode(Contract):
         else:
             if not self.title.strip():
                 raise ValueError("Question nodes need a question")
-            if self.object_id or self.main or self.topic_id:
-                raise ValueError("Question nodes do not carry an object, a topic or the main line")
+            if self.object_id or self.main:
+                raise ValueError("Question nodes do not carry an object or the main line")
         return self
 
 
-class CivilizationDomain(Record):
-    """One civilisation line. Its edges are the evolved_into / influenced relations between
-    its nodes' objects, so the tree is a curated view over the shared graph."""
+class Topic(Record):
+    """A topic under the civilisation lens. Its tree edges are the evolved_into / influenced
+    relations between its nodes' objects, so the tree is a curated view over the shared graph;
+    sections hold article-style prose."""
 
     title: str = Field(min_length=1)
-    question: str = Field(min_length=1, description="核心问题")
+    research_question: str = Field(min_length=1)
     summary: str = ""
-    order: int = Field(ge=0, description="首页排列顺序")
+    scope: str = Field(default="", description="地域、年代与统计口径的总说明")
+    year: int | None = Field(default=None, description="打开专题时的页面纪年，无公元0年")
+    order: int | None = Field(default=None, ge=0, description="文明首页排列顺序")
     plate: str | None = Field(default=None, description="图版图片路径")
-    nodes: list[DomainNode] = Field(min_length=1)
+    object_ids: list[Identifier] = Field(default_factory=list)
+    sections: list[TopicSection] = Field(default_factory=list)
+    nodes: list[TopicNode] = Field(default_factory=list)
     authoring: Authoring
+
+    @model_validator(mode="after")
+    def validate_topic(self) -> Self:
+        check_page_year(self.year)
+        if not self.sections and not self.nodes:
+            raise ValueError("A topic needs sections or tree nodes")
+        return self

@@ -13,7 +13,6 @@ from pydantic import AfterValidator
 from jiuzhou_api.atlas import nonzero_year
 from jiuzhou_api.catalog import load_object_types
 from jiuzhou_api.domain import (
-    CivilizationDomain,
     Claim,
     Contract,
     Edition,
@@ -380,15 +379,6 @@ def source_record(source_id: str, store: Store) -> dict[str, Any]:
     return record(store, "sources", source_id)
 
 
-class TopicView(Contract):
-    topic: Topic
-    objects: list[HistoricalObject]
-    claims: list[Claim]
-    evidence: list[Evidence]
-    editions: list[Edition]
-    sources: list[Source]
-
-
 class TourView(Contract):
     tour: Tour
     objects: list[HistoricalObject]
@@ -396,19 +386,6 @@ class TourView(Contract):
     evidence: list[Evidence]
     editions: list[Edition]
     sources: list[Source]
-
-
-@router.get("/topics", response_model=list[Topic])
-def topics(store: Store) -> list[dict[str, Any]]:
-    return store.listing("topics")
-
-
-@router.get("/topics/{topic_id}", response_model=TopicView)
-def topic(topic_id: str, store: Store) -> dict[str, Any]:
-    result = store.composition("topics", topic_id)
-    if result is None:
-        raise HTTPException(status_code=404, detail="本库尚未收录这个专题。")
-    return result
 
 
 @router.get("/tours", response_model=list[Tour])
@@ -425,26 +402,20 @@ def tour(tour_id: str, store: Store) -> dict[str, Any]:
 
 
 
-class DomainSummary(Contract):
-    id: str
-    title: str
-    question: str
-    summary: str
-    order: int
-    plate: str | None
+class TopicListing(Topic):
     node_count: int
     start_year: int | None
     end_year: int | None
 
 
-class DomainCrossing(Contract):
-    domain_id: str
+class TopicCrossing(Contract):
+    topic_id: str
     title: str
     node_id: str
 
 
-class DomainView(Contract):
-    domain: CivilizationDomain
+class TopicView(Contract):
+    topic: Topic
     years: dict[str, int | None]
     objects: list[HistoricalObject]
     relations: list[Relation]
@@ -453,17 +424,17 @@ class DomainView(Contract):
     editions: list[Edition]
     sources: list[Source]
     media: list[Media]
-    also_in: dict[str, list[DomainCrossing]]
+    also_in: dict[str, list[TopicCrossing]]
 
 
-@router.get("/domains", response_model=list[DomainSummary])
-def domains(store: Store) -> list[dict[str, Any]]:
-    return store.domain_summaries()
+@router.get("/topics", response_model=list[TopicListing])
+def topics(store: Store) -> list[dict[str, Any]]:
+    return store.topic_listing()
 
 
-@router.get("/domains/{domain_id}", response_model=DomainView)
-def domain(domain_id: str, store: Store) -> dict[str, Any]:
-    result = store.domain_view(domain_id)
+@router.get("/topics/{topic_id}", response_model=TopicView)
+def topic(topic_id: str, store: Store) -> dict[str, Any]:
+    result = store.topic_view(topic_id)
     if result is None:
-        raise HTTPException(status_code=404, detail="本库尚未收录这条文明线。")
+        raise HTTPException(status_code=404, detail="本库尚未收录这个专题。")
     return result

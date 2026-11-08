@@ -7,7 +7,6 @@ from pydantic import Field, model_validator
 
 from jiuzhou_api.atlas import AtlasYear
 from jiuzhou_api.domain import (
-    CivilizationDomain,
     Claim,
     Contract,
     Edition,
@@ -105,7 +104,6 @@ class KnowledgeBundle(Contract):
     tours: list[Tour] = Field(default_factory=list)
     descriptions: list[ObjectDescription] = Field(default_factory=list)
     media: list[Media] = Field(default_factory=list)
-    domains: list[CivilizationDomain] = Field(default_factory=list)
     batches: list[ImportBatch] = Field(default_factory=list)
 
     def validate_graph(self, registry: ObjectTypeRegistry) -> None:
@@ -127,7 +125,6 @@ class KnowledgeBundle(Contract):
         index(self.tours, "tour")
         index(self.descriptions, "description")
         index(self.media, "media")
-        domains = index(self.domains, "domain")
         types = {item.id: item for item in registry.types}
         relation_types = {item.id: item for item in registry.relation_types}
 
@@ -136,7 +133,7 @@ class KnowledgeBundle(Contract):
                 raise ValueError(f"{context}: unknown reference {ident}")
             return collection[ident]
 
-        for collection in (objects, claims, sources, editions, evidence, topics, domains):
+        for collection in (objects, claims, sources, editions, evidence, topics):
             for item in collection.values():
                 if item.import_batch_id:
                     require(item.import_batch_id, batches, item.id)
@@ -258,24 +255,22 @@ class KnowledgeBundle(Contract):
             require(item.object_id, objects, item.id)
             if item.source_id:
                 require(item.source_id, sources, item.id)
-        orders = [domain.order for domain in self.domains]
+        orders = [topic.order for topic in self.topics if topic.order is not None]
         if len(set(orders)) != len(orders):
-            raise ValueError("Civilisation domains need distinct orders")
-        for domain in self.domains:
-            nodes = {node.id: node for node in domain.nodes}
-            if len(nodes) != len(domain.nodes):
-                raise ValueError(f"{domain.id}: duplicate node identifiers")
-            placed = [node.object_id for node in domain.nodes if node.object_id]
+            raise ValueError("Topics need distinct orders")
+        for topic in self.topics:
+            nodes = {node.id: node for node in topic.nodes}
+            if len(nodes) != len(topic.nodes):
+                raise ValueError(f"{topic.id}: duplicate node identifiers")
+            placed = [node.object_id for node in topic.nodes if node.object_id]
             if len(set(placed)) != len(placed):
-                raise ValueError(f"{domain.id}: an object appears twice on one line")
-            for node in domain.nodes:
-                context = f"{domain.id}/{node.id}"
+                raise ValueError(f"{topic.id}: an object appears twice in one tree")
+            for node in topic.nodes:
+                context = f"{topic.id}/{node.id}"
                 if node.object_id:
                     require(node.object_id, objects, context)
-                if node.topic_id:
-                    require(node.topic_id, topics, context)
                 for ident in node.claim_ids:
                     require(ident, claims, context)
                 for ident in node.attach:
                     if ident not in nodes or ident == node.id:
-                        raise ValueError(f"{context}: attachment must be another node on this line")
+                        raise ValueError(f"{context}: attachment must be another node in this tree")
