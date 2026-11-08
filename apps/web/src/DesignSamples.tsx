@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useObjectTypes } from './lib/catalog';
 import { EvidenceMark, Eyebrow, Ornament, RedSeal, SampleTag, Seal, VariantMark } from './components/marks';
 import { ganzhi } from './lib/time';
@@ -52,6 +53,8 @@ export function DesignSamples() {
       </div>
     </section>
 
+    <MotionSamples />
+
     <section className="design-block paper">
       <Eyebrow>确定程度用形状表达</Eyebrow>
       <div className="certainty-row">
@@ -62,4 +65,35 @@ export function DesignSamples() {
       </div>
     </section>
   </main>;
+}
+
+/** 基础动效样张：纸、墨、印三种进场可重放，化（换年溶解）可来回切换。 */
+function MotionSamples() {
+  const [run, setRun] = useState(0);
+  const [later, setLater] = useState(false);
+  return <section className="design-block paper">
+    <Eyebrow aside={<button type="button" className="text-button" onClick={() => setRun(run + 1)}>重放</button>}>动 · 全站统一，不随朝代变</Eyebrow>
+    <div className="motion-row" key={run}>
+      <figure><div className="motion-stage"><div className="motion-paper paper">卷宗</div></div><figcaption><b>纸</b>面板进场 · 200ms</figcaption></figure>
+      <figure><div className="motion-stage"><p className="motion-ink">天下形势，诸国并立</p></div><figcaption><b>墨</b>内容替换 · 160ms</figcaption></figure>
+      <figure><div className="motion-stage"><span className="map-mark is-event"><span className="map-mark-seal">事</span><span className="map-mark-name">靖难之役</span></span></div><figcaption><b>印</b>印记压下 · 240ms</figcaption></figure>
+      <figure>
+        <button type="button" className="motion-stage" onClick={() => setLater(!later)} aria-label="切换年份">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <g className={`motion-frame${later ? '' : ' is-on'}`}>
+              <path d="M12 18 L96 14 L104 58 L92 106 L16 100 Z" fill={pigments[0]} stroke={pigments[0]} />
+              <path d="M96 14 L188 22 L184 102 L92 106 L104 58 Z" fill={pigments[1]} stroke={pigments[1]} />
+            </g>
+            <g className={`motion-frame${later ? ' is-on' : ''}`}>
+              <path d="M12 18 L96 14 L142 36 L134 96 L92 106 L16 100 Z" fill={pigments[0]} stroke={pigments[0]} />
+              <path d="M96 14 L188 22 L184 102 L92 106 L134 96 L142 36 Z" fill={pigments[1]} stroke={pigments[1]} />
+            </g>
+          </svg>
+          <span className="motion-year">{later ? '1403' : '1398'}</span>
+        </button>
+        <figcaption><b>化</b>换年溶解 · 400ms，点图切换</figcaption>
+      </figure>
+    </div>
+    <small>移：镜头 700ms 缓出。应：悬停变色 120ms，按下下沉 1px。系统开启“减少动态效果”时全部瞬时。</small>
+  </section>;
 }
