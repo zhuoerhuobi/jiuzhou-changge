@@ -1,15 +1,10 @@
 import { useEffect, useState } from 'react';
 import type { ObjectTypeRegistry } from '../lib/catalog';
-import { citationsOf, timeLabel, useTopic, useTopics, type Authoring, type Claim, type Composition } from '../lib/knowledge';
+import { citationsOf, timeLabel, useTopic, useTopics, type Claim, type Composition } from '../lib/knowledge';
 import { compactYear } from '../lib/time';
 import { LensSheet } from './Lenses';
 import { Seal, VariantMark } from './marks';
 
-/** AI 整理的文字另加标识，不冒充史料原文；方法写在旁边。 */
-export function AuthoringTag({ authoring }: { authoring: Authoring }) {
-  if (!authoring.aiAssisted) return null;
-  return <span className="ai-tag" title={authoring.method}>AI 整理</span>;
-}
 
 /** 一组主张及其出处，数据取自专题或导览的组合结果。 */
 export function CitedClaims({ claims, view }: { claims: Claim[]; view: Composition }) {
@@ -58,9 +53,9 @@ export function CultureLens({ registry, year, onOpen, onYear, onClose }: {
   const objects = new Map((view?.objects || []).map(item => [item.id, item]));
   const topic = view?.topic;
 
-  return <LensSheet title="文明" note="制度与生活专题。数字注明单位、年代与口径；叙述是整理文字，出处可逐条查证" onClose={onClose}>
-    {error && <p className="lens-muted">知识库暂不可用，专题无法列出。地图仍可使用。</p>}
-    {topics && !topics.length && <p className="lens-muted">本库还没有收录专题。</p>}
+  return <LensSheet title="文明" onClose={onClose}>
+    {error && <p className="lens-muted">专题暂不可读。</p>}
+    {topics && !topics.length && <p className="lens-muted">暂无专题。</p>}
     {topics && topics.length > 1 && <div className="lens-tabs" role="tablist">
       {topics.map((item, index) => <span key={item.id} className="lens-tab-item">
         {index > 0 && <i aria-hidden="true" />}
@@ -70,7 +65,7 @@ export function CultureLens({ registry, year, onOpen, onYear, onClose }: {
     {viewError && <p className="lens-muted">这个专题暂不可读。</p>}
     {topic && view && <article className="topic">
       <header>
-        <h3>{topic.title}<AuthoringTag authoring={topic.authoring} /></h3>
+        <h3>{topic.title}</h3>
         <p className="topic-question">{topic.researchQuestion}</p>
         {topic.summary && <p className="topic-summary">{topic.summary}</p>}
         {topic.scope && <p className="folio-note"><b>口径</b>{topic.scope}</p>}
@@ -98,7 +93,6 @@ export function CultureLens({ registry, year, onOpen, onYear, onClose }: {
           </button>)}
         </div>
       </section>}
-      <p className="lens-foot">整理方式：{topic.authoring.method}{topic.authoring.note && ` ${topic.authoring.note}`}</p>
     </article>}
   </LensSheet>;
 }

@@ -89,7 +89,7 @@ export function NowPanel(props: Props) {
     {tab && <div className="now-drawer">
       {tab === 'events' && <section aria-label="本年事件">
         {props.eventState === 'loading' ? <p className="now-message" role="status"><span className="loading-dot" />正在查找 {compactYear(year)} 年的事件</p>
-          : props.eventState === 'unavailable' ? <p className="now-message">知识库暂不可用，无法列出事件。</p>
+          : props.eventState === 'unavailable' ? <p className="now-message">事件暂不可读。</p>
             : events.length === 0 ? <p className="now-message">本库尚未收录 {compactYear(year)} 年的事件。没有收录不表示这一年无事。</p>
               : <>
                 <ul className="event-list">
@@ -101,16 +101,15 @@ export function NowPanel(props: Props) {
                     </button>
                   </li>)}
                 </ul>
-                {events.length > 1 && <p className="now-hint">同年事件的排列不表示先后。</p>}
               </>}
       </section>}
 
       {tab === 'polities' && <section aria-label="视野内的政权与势力">
         {absent.length > 0 && <p className="gap-note">本年存续而本库无疆域记录：{absent.map(chip => chip.name).join('、')}。地图上不补画。</p>}
-        {props.coverageGaps.length > 0 && <p className="gap-note">本年缺图：{props.coverageGaps.slice(0, 4).join('、')}{props.coverageGaps.length > 4 ? '等' : ''}。没有用前后年份补画。</p>}
+        {props.coverageGaps.length > 0 && <p className="gap-note">本年缺图：{props.coverageGaps.slice(0, 4).join('、')}{props.coverageGaps.length > 4 ? '等' : ''}。</p>}
         {props.polityState === 'error' ? <p className="now-message">疆域资料加载失败。<button type="button" className="text-button" onClick={props.onRetry}>重新加载</button></p>
           : props.polityState === 'loading' ? <p className="now-message" role="status"><span className="loading-dot" />正在展开 {compactYear(year)} 年</p>
-            : polities.length === 0 ? <p className="now-message">这片视野内没有疆域记录。空白不表示无人管辖。</p>
+            : polities.length === 0 ? <p className="now-message">视野内暂无疆域。</p>
               : <ul className="polity-list">
                 {polities.slice(0, limit).map(row => {
                   const item = row.territory.properties;
@@ -129,9 +128,9 @@ export function NowPanel(props: Props) {
 
       {tab === 'divisions' && <section aria-label="内部区划">
         {props.divisionLabel && <p className="now-hint">当前层级：{props.divisionLabel}</p>}
-        {props.divisionState === 'error' ? <p className="now-message">本地区划资料未载入。运行区划导入脚本后可用。</p>
+        {props.divisionState === 'error' ? <p className="now-message">区划资料未载入。</p>
           : props.divisionState === 'loading' ? <p className="now-message" role="status"><span className="loading-dot" />正在载入区划</p>
-            : divisions.length === 0 ? <p className="now-message">这一视野与年份暂无区划记录；放大地图可看到更细一级。</p>
+            : divisions.length === 0 ? <p className="now-message">暂无区划。</p>
               : <ul className="division-list">
                 {divisions.slice(0, divisionLimit).map(division => {
                   const item = division.properties;

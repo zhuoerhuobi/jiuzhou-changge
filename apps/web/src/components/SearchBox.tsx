@@ -52,7 +52,7 @@ export function SearchBox(props: Props) {
     </label>
     {show && <div className="search-results paper" role="listbox" aria-label={`${compactYear(props.year)} 年的搜索结果`}>
       <p className="search-scope">{compactYear(props.year)} 年 · {total} 项</p>
-      {total === 0 && <p className="now-message">没有匹配的对象。换个名称或年份试试。</p>}
+      {total === 0 && <p className="now-message">没有匹配。</p>}
       {props.objects.length > 0 && <p className="search-scope">人物 · 事件 · 其他（不限年份）</p>}
       {props.objects.map(item => <button type="button" role="option" aria-selected={false} key={item.id} className="result-row" onClick={() => pick(() => props.onPickObject(item.id))}>
         <Seal registry={registry} type={item.type} size="sm" /><span>{item.name}</span><small>{registry?.types.find(type => type.id === item.type)?.label || ''}</small>

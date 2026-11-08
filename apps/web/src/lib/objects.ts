@@ -110,9 +110,7 @@ export function divisionView(division: Division): ObjectView {
       ...(item.parentName ? [{ label: '上级', value: item.parentName }] : []),
       ...(item.provinceName && item.provinceName !== item.parentName ? [{ label: '所属', value: item.provinceName }] : []),
     ],
-    notes: !item.snapshotYear && item.level !== 'polity'
-      ? [{ label: '覆盖', text: '连续时期的区划资料主要收录华南及东南地区，其他地区缺图不表示没有建置。' }]
-      : [],
+    notes: [],
     sources: source ? [{ title: item.sourceLabel, url: source, detail: 'CHGIS', dataset: true }] : [{ title: item.sourceLabel, dataset: true }],
     focus: { bounds: item.bbox, maxZoom: item.level === 'county' ? 8 : item.level === 'prefecture' ? 7 : 6 },
   };
@@ -142,7 +140,6 @@ const titleProperties = ['imperialTitle', 'nobleTitle', 'title'];
 
 /**
  * 知识库里的对象（人物、事件、制度，以及本年地图上没有记录的政权、地点）只用卷宗说话。
- * 记录覆盖年代不等于存续，缺记录也不表示历史上不存在，文案须说清这一点。
  */
 export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTypeRegistry | null, related: RelatedObjects | null): ObjectView {
   const object = dossier.object;
@@ -166,7 +163,7 @@ export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTy
   const facts: ObjectFact[] = [];
   if (isMapType) {
     facts.push({ label: '本年', value: here ? '有收录记录' : '本年无收录记录', missing: !here });
-    if (first !== null && last !== null) facts.push({ label: '记录覆盖', value: spanLabel(first, last), note: !here && first <= year && year <= last ? '其间有缺年' : '不等于存续' });
+    if (first !== null && last !== null) facts.push({ label: '记录覆盖', value: spanLabel(first, last), note: !here && first <= year && year <= last ? '其间有缺年' : undefined });
     if (object.type === 'polity' && !object.footprints.some(item => item.form === 'region')) facts.push({ label: '疆域', value: '本库无疆域记录', missing: true });
   }
   if (object.type === 'event' && related) {
@@ -194,7 +191,7 @@ export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTy
     versions: isMapType && ranges.length > 1 && first !== null && last !== null ? {
       label: `收录记录 · ${ranges.length} 段`, start: first, end: last, current: year, items: ranges,
     } : undefined,
-    notes: isMapType && !here ? [{ label: '缺录', text: '本库没有这个对象在本年的记录，地图上因此不显示。没有记录不表示它在这一年不存在。' }] : [],
+    notes: [],
     sources: [],
     focus: strictPoint ? { point: strictPoint, zoom: 6 } : undefined,
     nearestYear: nearestYear ?? undefined,

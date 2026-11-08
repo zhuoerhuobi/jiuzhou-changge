@@ -9,7 +9,6 @@ import type { CareerStep, PropertyFact, Side } from '../lib/knowledge';
 import { compactYear, spanLabel } from '../lib/time';
 import { safeSourceUrl } from '../atlas';
 import { CrossIcon, EvidenceMark, Eyebrow, Ornament, Portrait, RedSeal, Seal, VariantMark } from './marks';
-import { hasPortrait } from '../lib/portraits';
 
 type Tab = 'summary' | 'relations' | 'evidence';
 export type DossierState = 'loading' | 'ready' | 'unavailable';
@@ -52,7 +51,7 @@ function ClaimEvidence({ claim, dossier }: { claim: Claim; dossier: Dossier }) {
     sources: new Map(dossier.sources.map(item => [item.id, item])),
   }), [dossier]);
   const items = claim.evidenceIds.map(id => lookup.evidence.get(id)).filter(item => item !== undefined);
-  if (!items.length) return <p className="claim-empty">这条陈述尚未登记证据。</p>;
+  if (!items.length) return <p className="claim-empty">暂无证据。</p>;
   return <ul className="evidence-list">
     {items.map(item => {
       const edition = lookup.editions.get(item.editionId);
@@ -101,12 +100,11 @@ function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | nul
   }, [dossier, year]);
   return <>
     {state === 'loading' && <p className="folio-quiet">正在调取证据…</p>}
-    {dossier && <p className="evidence-rule">“记载”只说明某部材料这样写，不等于事实已经证实；说法不同时并列，本库不作裁定。</p>}
-    {state === 'unavailable' && <p className="folio-quiet">知识库暂不可用或尚未收录这个对象，下面只列出图层出处。</p>}
+    {state === 'unavailable' && <p className="folio-quiet">暂无收录，下面是图层出处。</p>}
     {dossier && <>
       <Eyebrow aside={<span className="count">{current.length}</span>}>{compactYear(year)} 年的记载</Eyebrow>
       {current.length ? current.map(claim => <ClaimCard key={claim.id} claim={claim} dossier={dossier} />)
-        : <p className="folio-quiet">本年没有关于这个对象的收录陈述。</p>}
+        : <p className="folio-quiet">本年暂无记载。</p>}
       {others.length > 0 && <details className="claim-others">
         <summary>其他年份 · {others.length} 条</summary>
         {others.map(claim => <details key={claim.id} className="claim-row">
@@ -120,7 +118,7 @@ function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | nul
       <Eyebrow>{dossier ? '参考' : '出处'}</Eyebrow>
       <SourceList sources={extra} />
     </>}
-    {!dossier && state !== 'loading' && extra.length === 0 && <p className="folio-quiet">本条目尚未登记出处。</p>}
+    {!dossier && state !== 'loading' && extra.length === 0 && <p className="folio-quiet">暂无出处。</p>}
   </>;
 }
 
@@ -237,10 +235,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
     </header>
     <div className="folio-head">
-      {view.type === 'person' && <figure className="folio-portrait">
-        <Portrait id={view.ref.id} name={view.title} />
-        {hasPortrait(view.ref.id) && <figcaption>AI 示意</figcaption>}
-      </figure>}
+      {view.type === 'person' && <Portrait id={view.ref.id} name={view.title} />}
       <h2 className={titleClass}>{view.title}</h2>
       {definition && <RedSeal chars={[definition.seal]} label={definition.label} />}
     </div>
