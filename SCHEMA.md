@@ -62,7 +62,7 @@ HistoricalObject ── type → 对象类型登记表（data/object-types.json�
 ObjectDescription → 对象 + 概述（整理文字 + 所据主张）
 Topic → 研究问题 + 口径说明 + 对象 + 分节（整理文字 + 所据主张）和 / 或专题树节点
 Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并引用主张
-Media → 对象的图片：文件地址、来源页、说明与许可
+Media → 对象的图片（主图存仓库）或外部图文链接：来源页、说明与许可
 ```
 
 | 对象 | 主要字段 / 职责 |
@@ -74,7 +74,7 @@ Media → 对象的图片：文件地址、来源页、说明与许可
 | Evidence / Edition / Source | 证据定位到卷、篇、页与版本；来源与版本分别登记权利 |
 | ObjectDescription | objectId、text、claimIds（至少一条）、passages（所据篇章：editionId + 卷与篇名）、authoring；用一段叙事说明这个对象是什么，依所引主张与所据篇章撰写 |
 | Topic / Tour | 专题与导览，引用对象和主张；专题可带分节文章、专题树或两者；`authoring` 记录整理方法与是否由 AI 辅助 |
-| Media | objectId、kind、imageUrl、pageUrl、caption、creator、license、sourceId；文件留在来源处，库里只存引用 |
+| Media | objectId、kind、file、sourceUrl、pageUrl、caption、creator、license、primary、sourceId；有 file 的是存在仓库里的图片，没有的是外部链接 |
 
 **类型登记表**列出对象类型（id、名称、单字类型印、时间形态、空间形态、常用属性）与关系类型（名称、反向名称、允许的起止类型、是否对称）。新增类型只改登记表，接口校验 id 与类型印唯一、属性和关系引用的类型都已登记。首批对象类型：
 
@@ -103,7 +103,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 **专题树。** 文明透镜下一级是专题，如“文字”。专题树是共享对象图上的一个整理视图，不另存一套图。节点为对象节点 `{id, objectId, text, claimIds, lane, main, year?}` 或问题节点 `{id, kind: "question", title, text, lane, year?, attach}`。对象节点的 text 是整理文字，至少引一条主张；问题节点是思辨入口，不进知识库，不需要主张，`attach` 指向本专题的其他节点。`lane` 是列号（0—12，0 为主干），`main` 标记主干；`year` 是纵向位置的页面纪年，对象节点缺省取对象起年。树上的边不存在专题里，而是取节点对象之间的 `evolved_into`（演变为 / 源出）与 `influenced`（影响 / 受其影响）关系：多条进入同一对象即合流，一个对象发出多条即分叉。`exemplified_by`（例见 / 例证）把“隶书”这类抽象对象连到具体的器物、文献、地点或事件，地图落点取例证对象的足迹，抽象对象本身不补坐标。“演变为”“影响”多为研究判断，所引主张标为 `interpretation`。导入校验：节点 ID 在专题内唯一，同一对象在一个专题树上只出现一次，问题节点的 attach 指向本专题的其他节点，各专题的 order 不重复。
 
-**图片。** Media 挂在对象上，`imageUrl` 与 `pageUrl` 均须 https。文件留在来源处（如维基共享资源、博物馆开放数据），不提交原始扫描件；`license` 照来源页原样记录，`caption` 平实写明是什么、年代、出土地或藏处。
+**图片。** Media 挂在对象上，分两种。页面上展示的图片存进仓库：`file` 是相对 `apps/web/public` 的路径（`media/<专题或批次>/<名称>.webp`），由 `uv run scripts/fetch_media.py` 从 `sourceUrl`（原图文件地址）下载，转为长边不超过 1600px 的 WebP、去掉元数据；`license` 必填，照来源页原样记录。`primary` 标记对象的主图，每个对象至多一张。长篇文章、馆藏图集等图很多的页面不下载，只记 `pageUrl`，`kind` 为 article 或 gallery，界面以外链打开。`pageUrl`、`sourceUrl` 均须 https；`caption` 平实写明是什么、年代、出土地或藏处。导入时检查 file 指向的图片已在仓库里，同一文件不被两条记录共用。
 
 关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空；所据篇章的版本与来源并入 editions、sources）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称。
 
