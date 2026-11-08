@@ -8,7 +8,8 @@ import type { ObjectVersions, ObjectView, SourceLink } from '../lib/objects';
 import type { CareerStep, PropertyFact, Side } from '../lib/knowledge';
 import { compactYear, spanLabel } from '../lib/time';
 import { safeSourceUrl } from '../atlas';
-import { CrossIcon, EvidenceMark, Eyebrow, Ornament, RedSeal, Seal, VariantMark } from './marks';
+import { CrossIcon, EvidenceMark, Eyebrow, Ornament, Portrait, RedSeal, Seal, VariantMark } from './marks';
+import { hasPortrait } from '../lib/portraits';
 
 type Tab = 'summary' | 'relations' | 'evidence';
 export type DossierState = 'loading' | 'ready' | 'unavailable';
@@ -236,6 +237,10 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
     </header>
     <div className="folio-head">
+      {view.type === 'person' && <figure className="folio-portrait">
+        <Portrait id={view.ref.id} name={view.title} />
+        {hasPortrait(view.ref.id) && <figcaption>AI 示意</figcaption>}
+      </figure>}
       <h2 className={titleClass}>{view.title}</h2>
       {definition && <RedSeal chars={[definition.seal]} label={definition.label} />}
     </div>

@@ -1,5 +1,13 @@
 import type { ReactNode } from 'react';
 import { objectType, type ObjectTypeRegistry } from '../lib/catalog';
+import { hasPortrait, portraitUrl } from '../lib/portraits';
+
+/** 人物画像：AI 生成示意；没有画像时显示默认头像。 */
+export function Portrait({ id, name, size = 'md' }: { id: string; name: string; size?: 'sm' | 'md' }) {
+  const own = hasPortrait(id);
+  const label = own ? `${name}画像（AI 生成示意）` : '默认头像';
+  return <img className={`portrait portrait-${size}${own ? '' : ' is-default'}`} src={portraitUrl(id)} alt={label} title={label} loading="lazy" decoding="async" />;
+}
 
 /** 类型印：用登记表里的单字标出对象类型。 */
 export function Seal({ registry, type, size = 'md' }: { registry: ObjectTypeRegistry | null; type: string; size?: 'sm' | 'md' | 'lg' }) {
