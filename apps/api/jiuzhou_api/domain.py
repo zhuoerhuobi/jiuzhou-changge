@@ -404,22 +404,41 @@ class Tour(Record):
 
 
 class Media(Record):
-    """An image of an object. The file stays at its source; only the reference is kept."""
+    """An image or an outbound picture-rich page about an object.
+
+    Images shown in the app live in the repository (apps/web/public/<file>, processed by
+    scripts/fetch_media.py from sourceUrl). Long articles and galleries stay outside as links.
+    """
 
     object_id: Identifier
-    kind: Literal["photo", "rubbing", "drawing", "scan", "map", "other"]
-    image_url: str = Field(min_length=1, description="图片文件地址")
-    page_url: str = Field(min_length=1, description="来源页：文件说明页、馆藏条目或数据库记录")
+    kind: Literal["photo", "rubbing", "drawing", "scan", "map", "other", "article", "gallery"]
+    file: str | None = Field(
+        default=None, pattern=r"^media/[a-z0-9][a-z0-9/_-]*\.webp$",
+        description="仓库内图片，相对 apps/web/public；为空时本条是外部链接",
+    )
+    source_url: str | None = Field(default=None, description="原图文件地址")
+    page_url: str = Field(min_length=1, description="来源页：文件说明页、馆藏条目或外部文章")
     caption: str = Field(min_length=1, description="平实说明：是什么、何时、何地、藏于何处")
     creator: str = ""
-    license: str = Field(min_length=1, description="许可，如 Public domain、CC BY-SA 4.0")
+    license: str = Field(default="", description="许可，照来源页原样记录")
+    primary: bool = Field(default=False, description="对象的主图")
     source_id: Identifier | None = None
     rights: UsageRights = Field(default_factory=UsageRights)
 
     @model_validator(mode="after")
-    def validate_urls(self) -> Self:
-        if not self.image_url.startswith("https://") or not self.page_url.startswith("https://"):
+    def validate_media(self) -> Self:
+        urls = [self.page_url, *([self.source_url] if self.source_url else [])]
+        if not all(url.startswith("https://") for url in urls):
             raise ValueError("Media URLs must use https")
+        if self.file:
+            if not self.source_url or not self.license.strip():
+                raise ValueError("Stored images need the original file URL and a licence")
+            if self.kind in {"article", "gallery"}:
+                raise ValueError("Articles and galleries are links, not stored images")
+            if self.file.count("..") or "//" in self.file:
+                raise ValueError("Media file paths stay inside the media directory")
+        elif self.primary or self.source_url:
+            raise ValueError("A primary image or an original file URL needs a stored file")
         return self
 
 
