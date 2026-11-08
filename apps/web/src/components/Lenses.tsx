@@ -5,7 +5,7 @@ import {
   useTimeline, useTimelineOf, type ClaimEntry, type Edition, type TimelineEntry,
 } from '../lib/knowledge';
 import { compactYear, ganzhi, spanLabel } from '../lib/time';
-import { CrossIcon, Seal, VariantMark } from './marks';
+import { CrossIcon, Portrait, Seal, VariantMark } from './marks';
 
 export type YearRange = { start: number; end: number };
 
@@ -153,7 +153,7 @@ export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, o
         {!person && people && people.items.length > 0 && <p className="lens-muted">从人物索引里选一位，这里列出这位人物与其他人物的关系。</p>}
         {person && <>
           <div className="people-head">
-            <h3><Seal registry={registry} type="person" size="sm" />{person.name}</h3>
+            <h3><Portrait id={person.id} name={person.name} size="sm" />{person.name}</h3>
             <label><input type="checkbox" checked={onlyCurrent} onChange={event => setOnlyCurrent(event.target.checked)} /> 只看 {compactYear(year)} 年有效</label>
           </div>
           {related && !groups.length && <p className="lens-muted">{onlyCurrent ? '这一年没有有效的人物关系记录。' : '本库还没有收录这位人物与其他人物的关系。'}</p>}
