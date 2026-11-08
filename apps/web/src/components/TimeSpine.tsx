@@ -253,7 +253,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
                 <rect x={x - 3} y={TRACK_TOP - 2} width={w + 6} height={11} className="spine-event-hit" />
                 <rect x={x} y={TRACK_TOP} width={w} height={7} />
                 {group.items.length > 1 && <circle cx={x + 1} cy={TRACK_TOP - 1.5} r={1.6} />}
-                <title>{`${compactYear(group.start)} 年：${names}${group.items.length > 1 ? '（同年，不排先后）' : ''}`}</title>
+                <title>{`${compactYear(group.start)} 年：${names}`}</title>
               </g>;
             })}
           </g>}

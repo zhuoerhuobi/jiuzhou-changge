@@ -91,7 +91,7 @@ Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并�
 
 `participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。`succeeded_by`（后继为）也可连接两个人物，表示材料记载的君主继位，证据主张须记载继位本身。`followed`（归附）连接两个人物，只表示材料记载的投奔、追随或受聘，不推定此后始终从属。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
 
-Topic 字段：title、researchQuestion、summary、scope（地域、年代与统计口径的总说明）、year（打开专题时的页面纪年，可空）、objectIds、sections、authoring。每节 `{title, text, claimIds}`，claimIds 至少一条；text 是整理文字，不是史料原文。Tour 字段：title、summary、topicId（可空）、steps（至少一步）、reviewStatus、authoring；每步 `{title, text, year, focusId, objectIds, claimIds}`，text 只串联所引主张，不新增史实，year 不为 0。`authoring` 为 `{method, aiAssisted, note}`，界面据 aiAssisted 标“AI 整理”。导入时校验专题、导览引用的对象、主张、专题与批次都已收录。
+Topic 字段：title、researchQuestion、summary、scope（地域、年代与统计口径的总说明）、year（打开专题时的页面纪年，可空）、objectIds、sections、authoring。每节 `{title, text, claimIds}`，claimIds 至少一条；text 是整理文字，不是史料原文。Tour 字段：title、summary、topicId（可空）、steps（至少一步）、reviewStatus、authoring；每步 `{title, text, year, focusId, objectIds, claimIds}`，text 只串联所引主张，不新增史实，year 不为 0。`authoring` 为 `{method, aiAssisted, note}`，记录整理方法，界面不显示。导入时校验专题、导览引用的对象、主张、专题与批次都已收录。
 
 关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称。
 
@@ -103,7 +103,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 ## 时期目录
 
-`data/periods.json` 保存时期目录的说明文字：`{note, authoring, periods: [{era, summary, scope, gaps[]}]}`。`era` 必须是年表 eras 中的名称，每段最多一条；`summary` 可空，`scope` 写收录范围，`gaps` 列已知缺口。说明由 Claude 撰写，`authoring` 记录整理方法，界面据 `aiAssisted` 标“AI 整理”。没有说明的分段照常列出。
+`data/periods.json` 保存时期目录的说明文字：`{note, authoring, periods: [{era, summary, scope, gaps[]}]}`。`era` 必须是年表 eras 中的名称，每段最多一条；`summary` 可空，`scope` 写收录范围，`gaps` 列已知缺口。说明由 Claude 撰写，`authoring` 记录整理方法，界面不显示。没有说明的分段照常列出。
 
 `GET /api/v1/periods` 按 eras 顺序返回 `{era, startYear, endYear, note, coverage}`。coverage 只统计有文字材料出处（sourceType 为 text）的主张：对象的某条这类主张（按主张自身年代：时间值，否则 validTime），或引用这类主张的关系，其年代与分段相交，该对象就计入这一段；地图记录的覆盖年代不计。单侧开放的年代按已知一端计，不视为延续到底。分段共用边界年，边界年归后一段，最后一段含终年；一个对象可计入多段。没有已知年代的对象（如夏、商诸王）按年表锚定：年表中带 `objectId` 的政权条目，若该政权自身的文字材料主张都无年代，或某对象只经引用文字材料的关系与该政权相连，就按这条年表的起止中点计入一段。coverage 含 `objectTypes`（类型 → 对象数）、`claims`（这些对象的文字材料主张数）、`disputedClaims` 与 `works`（来源及引用的主张数，按条数降序）。条数表示收录量，不表示历史本身的多少。
 
