@@ -8,7 +8,7 @@
   "packageManager": "npm@11.19.1",
   "scripts": {
     "dev": "npm run dev --workspace @jiuzhou/web",
-    "dev:api": "uv run --project apps/api uvicorn jiuzhou_api.main:app --app-dir apps/api --host 127.0.0.1 --port 8000 --reload",
+    "dev:api": "npm run import:knowledge && uv run --project apps/api uvicorn jiuzhou_api.main:app --app-dir apps/api --host 127.0.0.1 --port 8000 --reload",
     "import:knowledge": "PYTHONPATH=apps/api uv run --project apps/api python -m jiuzhou_api.ingest",
     "build": "npm run build --workspace @jiuzhou/web",
     "typecheck": "npm run typecheck --workspace @jiuzhou/web",
