@@ -50,7 +50,7 @@ npm run import:knowledge
 - 第三条导入内部区划，需要系统有 `bsdtar` 或支持 RAR 的 `tar`。边界包和生成的几何放在 `.local/`，不进仓库。
 - 第四条从仓库里的资料建立知识查询库 `.local/knowledge.sqlite3`，不联网，输入没变时不重建。没有导入区划时也能运行，只是知识库里不含区划。可用 `KNOWLEDGE_DB_PATH` 换位置。
 
-然后在两个终端分别启动 API 和网页：
+然后在两个终端分别启动 API 和网页（`dev:api` 启动前会先检查知识库，资料或代码有变化时自动重建）：
 
 ```bash
 npm run dev:api
