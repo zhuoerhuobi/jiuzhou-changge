@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-06",
+  "version": "2026-11-08",
   "note": "对象类型与关系类型登记表。新增类型只改本文件；属性以带证据的主张（Claim.property）记录，不写死为对象字段。有发生时间的改革归入事件，长期存续的安排归入制度，二者用关系连接。",
   "types": [
     {
@@ -49,12 +49,16 @@
       "temporal": "span",
       "spatial": ["point", "route"],
       "properties": [
+        { "id": "courtesyName", "label": "字", "valueType": "text" },
+        { "id": "nativePlace", "label": "籍贯", "valueType": "text", "description": "材料所记籍贯，用当时地名" },
         { "id": "birth", "label": "生年", "valueType": "time" },
         { "id": "death", "label": "卒年", "valueType": "time" },
-        { "id": "birthplace", "label": "籍贯", "valueType": "object", "objectTypes": ["place"] },
+        { "id": "templeName", "label": "庙号", "valueType": "text" },
+        { "id": "eraName", "label": "年号", "valueType": "text" },
         { "id": "title", "label": "称号", "valueType": "text" },
         { "id": "nobleTitle", "label": "爵位", "valueType": "text" },
         { "id": "imperialTitle", "label": "帝号", "valueType": "text" },
+        { "id": "posthumousName", "label": "谥号", "valueType": "text" },
         { "id": "deathCircumstances", "label": "死亡记载", "valueType": "text" }
       ]
     },

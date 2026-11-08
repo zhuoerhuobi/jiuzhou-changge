@@ -202,14 +202,14 @@
         {
           "name": "应天府",
           "validTime": {
-            "originalText": "CHGIS原记录 1356—1644；本切片只取1351—1398的交集",
+            "originalText": "CHGIS 原记录 1356—1644",
             "start": {
               "era": "CE",
               "year": 1356
             },
             "end": {
               "era": "CE",
-              "year": 1398
+              "year": 1644
             },
             "precision": "range",
             "certainty": "approximate",
@@ -222,10 +222,10 @@
         {
           "name": "集庆路",
           "validTime": {
-            "originalText": "CHGIS原记录 1329—1355；本切片只取1351—1398的交集",
+            "originalText": "CHGIS 原记录 1329—1355",
             "start": {
               "era": "CE",
-              "year": 1351
+              "year": 1329
             },
             "end": {
               "era": "CE",
@@ -334,7 +334,7 @@
       "name": "天完",
       "names": [],
       "validTime": {
-        "originalText": "1351年至1360（材料与分期口径见主张）",
+        "originalText": "至正十一年至二十年",
         "start": {
           "era": "CE",
           "year": 1351
@@ -359,7 +359,7 @@
       "name": "韩宋",
       "names": [],
       "validTime": {
-        "originalText": "1355年至1366（材料与分期口径见主张）",
+        "originalText": "至正十五年至二十六年",
         "start": {
           "era": "CE",
           "year": 1355
@@ -445,7 +445,7 @@
         }
       ],
       "validTime": {
-        "originalText": "1353年至1367（材料与分期口径见主张）",
+        "originalText": "至正十三年至二十七年",
         "start": {
           "era": "CE",
           "year": 1353
@@ -470,7 +470,7 @@
       "name": "明夏",
       "names": [],
       "validTime": {
-        "originalText": "1362年至1371（材料与分期口径见主张）",
+        "originalText": "至正二十二年至洪武四年",
         "start": {
           "era": "CE",
           "year": 1362
@@ -495,7 +495,7 @@
       "name": "北元",
       "names": [],
       "validTime": {
-        "originalText": "1368年至终年未定（材料与分期口径见主张）",
+        "originalText": "洪武元年以后",
         "start": {
           "era": "CE",
           "year": 1368
@@ -517,7 +517,7 @@
       "names": [],
       "externalIds": {},
       "validTime": {
-        "originalText": "生卒见本对象 birth/death 主张的两端证据",
+        "originalText": "延祐七年至洪武三年",
         "start": {
           "era": "CE",
           "year": 1320
@@ -751,7 +751,7 @@
       "names": [],
       "externalIds": {},
       "validTime": {
-        "originalText": "生卒见本对象 birth/death 主张的两端证据",
+        "originalText": "至正十五年至洪武二十五年",
         "start": {
           "era": "CE",
           "year": 1355
@@ -1061,7 +1061,60 @@
       "importBatchId": "yuan-ming-curation-v2",
       "type": "place",
       "name": "大都",
-      "names": [],
+      "names": [
+        {
+          "name": "大都",
+          "validTime": {
+            "originalText": "至洪武元年元帝北走",
+            "end": {
+              "era": "CE",
+              "year": 1368
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "按洪武元年1368、永乐元年1403对应公元年。"
+          },
+          "claimIds": [
+            "ym-claim-historical-place-dadu"
+          ]
+        },
+        {
+          "name": "北平",
+          "validTime": {
+            "originalText": "洪武元年至永乐元年改称北京",
+            "start": {
+              "era": "CE",
+              "year": 1369
+            },
+            "end": {
+              "era": "CE",
+              "year": 1402
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "按洪武元年1368、永乐元年1403对应公元年。"
+          },
+          "claimIds": [
+            "m10-claim-early-beijing-name"
+          ]
+        },
+        {
+          "name": "北京",
+          "validTime": {
+            "originalText": "永乐元年正月以北平为北京",
+            "start": {
+              "era": "CE",
+              "year": 1403
+            },
+            "precision": "range",
+            "certainty": "certain",
+            "conversionBasis": "按洪武元年1368、永乐元年1403对应公元年。"
+          },
+          "claimIds": [
+            "m10-claim-early-beijing-name"
+          ]
+        }
+      ],
       "externalIds": {},
       "validTime": null,
       "footprints": [],
@@ -1223,7 +1276,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "type": "place",
-      "name": "瓜步／瓜州（异名待核）",
+      "name": "瓜步／瓜州",
       "names": [],
       "externalIds": {},
       "validTime": null,
@@ -2155,7 +2208,7 @@
         "certainty": "certain",
         "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
       },
-      "qualifiers": "“或曰”是传闻之辞；朱元璋命人迎归，不等于下令杀害。与《庚申外史》风浪舟没之说并列。",
+      "qualifiers": "",
       "certainty": "disputed",
       "reviewStatus": "draft",
       "evidenceIds": [
@@ -2215,7 +2268,7 @@
         "certainty": "certain",
         "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
       },
-      "qualifiers": "与《庚申外史》1366 年随小明王溺亡之说不同，本库不作取舍。",
+      "qualifiers": "",
       "certainty": "disputed",
       "reviewStatus": "draft",
       "evidenceIds": [
@@ -2257,7 +2310,7 @@
         "certainty": "certain",
         "conversionBasis": "元至正元年=1341年；明洪武元年=1368年，按年号序数对应公元年，仅保留年精度，不换算月日。"
       },
-      "qualifiers": "书中的“刘太保”即前文自称太保的刘福通。此说与《明史》1363 年安丰被杀之说不同。",
+      "qualifiers": "书中的“刘太保”即前文自称太保的刘福通。",
       "certainty": "disputed",
       "reviewStatus": "draft",
       "evidenceIds": [
@@ -2283,7 +2336,7 @@
       "createdAt": "2026-11-06T08:40:00Z",
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
-      "statement": "本库引用《明史》各条均注明卷次和所据的数字转录版本。",
+      "statement": "《明史》题张廷玉等撰，凡三百三十二卷，分本纪、志、表、列传。",
       "kind": "source_record",
       "subjectId": "ym-work-mingshi",
       "validTime": null,
@@ -2302,7 +2355,7 @@
       "createdAt": "2026-11-06T08:40:00Z",
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
-      "statement": "本库引用《庚申外史》各条均注明卷次和所据的数字转录版本。",
+      "statement": "《庚申外史》分上下两卷，按干支逐年记元顺帝一朝史事。",
       "kind": "source_record",
       "subjectId": "ym-work-gengshen",
       "validTime": null,
@@ -2322,7 +2375,7 @@
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
       "subjectId": "ym-place-poyang",
-      "statement": "地图上的鄱阳湖标记取今湖面中部，只是现代地理参照，不代表 1363 年的湖岸、康郎山或实际交战地点。",
+      "statement": "鄱阳湖的位置取今湖面中部。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -2396,7 +2449,7 @@
       "relatedIds": [
         "ym-work-mingshi"
       ],
-      "qualifiers": "“韩宋”是本库为区别赵宋所用的称呼。"
+      "qualifiers": "“韩宋”是为区别赵宋的称呼。"
     },
     {
       "id": "ym-claim-polity-zhang-wu",
@@ -2428,7 +2481,7 @@
       "relatedIds": [
         "ym-work-mingshi"
       ],
-      "qualifiers": "起年 1353 依《明史》本传，不排除别有异说。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-polity-ming-xia",
@@ -2460,7 +2513,7 @@
       "relatedIds": [
         "ym-work-mingshi"
       ],
-      "qualifiers": "起年 1362 依《明史》本传，并非定论。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-polity-northern-yuan",
@@ -2488,7 +2541,7 @@
       "relatedIds": [
         "ym-work-mingshi"
       ],
-      "qualifiers": "“北元”是本库对元廷北走以后的称呼，并非 1368 年另立的新政权；终年未定。"
+      "qualifiers": "“北元”指元廷北走以后。"
     },
     {
       "id": "ym-claim-bio-toghon-temur",
@@ -2901,7 +2954,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "谋反是官修史书所载的罪名，本库不作裁断。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-bio-hu-weiyong"
       ],
@@ -3762,7 +3815,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-gaoyou-1354",
-      "statement": "《元史》记脱脱被解兵柄；元军溃散结果另见《明史》张士诚传。",
+      "statement": "《元史》记脱脱被解兵柄；《明史》记围城元军随后溃散。",
       "kind": "source_record",
       "validTime": {
         "originalText": "至正十四年十一月至十二月",
@@ -3784,7 +3837,7 @@
       "property": "outcome",
       "value": {
         "valueType": "text",
-        "text": "脱脱被解兵柄，围城元军溃散；两项结果分别存证。"
+        "text": "脱脱被解兵柄，围城元军溃散。"
       }
     },
     {
@@ -4065,7 +4118,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "刘福通是否死于此役，另有异说。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-event-anfeng-1363"
       ],
@@ -4093,14 +4146,14 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "刘福通的结局另有异说。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-outcome-anfeng-1363"
       ],
       "property": "outcome",
       "value": {
         "valueType": "text",
-        "text": "朱元璋击退吕珍，韩林儿移居滁州；刘福通结局有异说。"
+        "text": "朱元璋击退吕珍，韩林儿移居滁州。"
       }
     },
     {
@@ -4421,7 +4474,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "谋反是官修史书所载的罪名，本库不作裁断。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-event-hu-case-1380"
       ],
@@ -4524,7 +4577,7 @@
       "property": "outcome",
       "value": {
         "valueType": "text",
-        "text": "明军进入云南诸路，大理等地随后被取；不将整个云南视为同一战场点。"
+        "text": "明军进入云南诸路，随后取大理等地。"
       }
     },
     {
@@ -4593,7 +4646,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-buyur-1388",
-      "statement": "元嗣君军败。",
+      "statement": "元嗣君军败，宗室与部众被俘。",
       "kind": "source_record",
       "validTime": {
         "originalText": "洪武二十一年四月",
@@ -4607,14 +4660,14 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "不能据此认为元廷或蒙古诸部就此消亡。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-outcome-buyur-1388"
       ],
       "property": "outcome",
       "value": {
         "valueType": "text",
-        "text": "元嗣君军败；不据此认定蒙古诸部或元廷后续政治活动消失。"
+        "text": "元嗣君军败，宗室与部众被俘。"
       }
     },
     {
@@ -4665,7 +4718,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "谋反是官修史书所载的罪名，本库不作裁断。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-event-lan-case-1393"
       ],
@@ -4738,7 +4791,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-han-death-1366",
-      "statement": "韩林儿死，死因与同行者记载不一。",
+      "statement": "韩林儿死于江上，死因记载不一。",
       "kind": "source_record",
       "validTime": {
         "originalText": "至正二十六年",
@@ -4760,7 +4813,7 @@
       "property": "outcome",
       "value": {
         "valueType": "text",
-        "text": "韩林儿死亡；死因及同行者记载有分歧。"
+        "text": "韩林儿死于江上，死因记载不一。"
       }
     },
     {
@@ -4769,7 +4822,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-han-death-1366",
-      "statement": "《明史》记此事发生于瓜步／瓜州（异名待核）。",
+      "statement": "《明史》记此事发生于瓜步。",
       "kind": "source_record",
       "validTime": {
         "originalText": "至正二十六年",
@@ -4847,7 +4900,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-han-death-1366",
-      "statement": "《庚申外史》记小明王与刘太保在瓜州渡遇风浪舟没；与《明史》传中或曰段并列。",
+      "statement": "《庚申外史》记小明王与刘太保在瓜州渡遇风浪舟没。",
       "kind": "source_record",
       "validTime": {
         "originalText": "1366年",
@@ -5801,7 +5854,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-person-han-liner",
-      "statement": "据《明史》，韩林儿死于此事，死因诸说并列。",
+      "statement": "据《明史》，韩林儿死于此事。",
       "kind": "source_record",
       "validTime": {
         "originalText": "至正二十六年",
@@ -6069,7 +6122,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "此条关系截至 1368 年北走，并非其卒年。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-ruler-toghon-yuan",
         "ym-evidence-second-ruler-toghon-yuan"
@@ -6452,7 +6505,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-place-yingzhou",
-      "statement": "颍州在地图上取 CHGIS 所记颍州治所（1265—1723 年记录），为城市级近似点，不代表辖域。",
+      "statement": "颍州的位置取 CHGIS 所记颍州治所（1265—1723 年记录）。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6473,7 +6526,7 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_43415"
       ],
-      "qualifiers": "地名经人工核对时期与上下文后关联，未按同名自动合并。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-geography-hvd_33306",
@@ -6481,7 +6534,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-place-gaoyou",
-      "statement": "高邮在地图上取 CHGIS 所记高邮府治所（1291—1367 年记录），为城市级近似点，不代表辖域。",
+      "statement": "高邮的位置取 CHGIS 所记高邮府治所（1291—1367 年记录）。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6502,7 +6555,7 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_33306"
       ],
-      "qualifiers": "地名经人工核对时期与上下文后关联，未按同名自动合并。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-geography-hvd_32593",
@@ -6510,7 +6563,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-place-nanchang",
-      "statement": "洪都／南昌在地图上取 CHGIS 所记南昌府治所（1363—1911 年记录），为城市级近似点，不代表辖域。",
+      "statement": "洪都／南昌的位置取 CHGIS 所记南昌府治所（1363—1911 年记录）。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6531,7 +6584,7 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_32593"
       ],
-      "qualifiers": "地名经人工核对时期与上下文后关联，未按同名自动合并。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-geography-hvd_32287",
@@ -6539,7 +6592,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-place-yingtian",
-      "statement": "集庆／应天在地图上取 CHGIS 所记应天府治所（1356—1644 年记录），为城市级近似点，不代表辖域。",
+      "statement": "集庆／应天的位置取 CHGIS 所记应天府治所（1356—1644 年记录）。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6560,7 +6613,7 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_32287"
       ],
-      "qualifiers": "地名经人工核对时期与上下文后关联，未按同名自动合并。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-geography-hvd_33476",
@@ -6568,7 +6621,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-place-anfeng",
-      "statement": "安丰在地图上取 CHGIS 所记安丰路治所（1277—1366 年记录），为城市级近似点，不代表辖域。",
+      "statement": "安丰的位置取 CHGIS 所记安丰路治所（1277—1366 年记录）。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6589,7 +6642,7 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_33476"
       ],
-      "qualifiers": "地名经人工核对时期与上下文后关联，未按同名自动合并。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-geography-hvd_32288",
@@ -6597,7 +6650,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-place-yingtian",
-      "statement": "集庆／应天在地图上取 CHGIS 所记集庆路治所（1329—1355 年记录），为城市级近似点，不代表辖域。",
+      "statement": "集庆／应天的位置取 CHGIS 所记集庆路治所（1329—1355 年记录）。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6618,7 +6671,7 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_32288"
       ],
-      "qualifiers": "地名经人工核对时期与上下文后关联，未按同名自动合并。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-geography-hvd_43406",
@@ -6626,7 +6679,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-place-bozhou",
-      "statement": "亳州在地图上取 CHGIS 所记亳州治所（1271—1367 年记录），为城市级近似点，不代表辖域。",
+      "statement": "亳州的位置取 CHGIS 所记亳州治所（1271—1367 年记录）。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6647,7 +6700,7 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_43406"
       ],
-      "qualifiers": "地名经人工核对时期与上下文后关联，未按同名自动合并。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-geography-hvd_34300",
@@ -6655,7 +6708,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-place-wuchang",
-      "statement": "武昌在地图上取 CHGIS 所记武昌府治所（1364—1911 年记录），为城市级近似点，不代表辖域。",
+      "statement": "武昌的位置取 CHGIS 所记武昌府治所（1364—1911 年记录）。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6676,7 +6729,7 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_34300"
       ],
-      "qualifiers": "地名经人工核对时期与上下文后关联，未按同名自动合并。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-historical-place-haozhou",
@@ -6689,7 +6742,7 @@
       "validTime": null,
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "暂无可靠的当年点位，地图上不标。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-historical-place-haozhou"
       ],
@@ -6721,7 +6774,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "指苏州平江，不是湖南岳州路的平江州。",
+      "qualifiers": "即苏州。",
       "evidenceIds": [
         "ym-evidence-historical-place-pingjiang"
       ],
@@ -6750,7 +6803,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "大都坐标尚未核实，地图上暂不标。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-historical-place-dadu"
       ],
@@ -6779,7 +6832,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "交战地点尚未核实，地图上不标。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-historical-place-buyur"
       ],
@@ -6812,7 +6865,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "云南是区域地名，不以今省会代为标点。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-historical-place-yunnan"
       ],
@@ -6841,7 +6894,7 @@
       },
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "二者是否同指一地，尚待核实。",
+      "qualifiers": "",
       "evidenceIds": [
         "ym-evidence-historical-place-guazhou",
         "ym-evidence-second-historical-place-guazhou"
@@ -6857,7 +6910,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-red-turban-1351",
-      "statement": "颍州红巾起事的地图标记取同年 CHGIS 所记颍州治所，为城市级近似点，不代表确切地点或战场范围。",
+      "statement": "颍州红巾起事的位置取同年 CHGIS 所记颍州治所。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6886,7 +6939,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-gaoyou-1354",
-      "statement": "高邮之战的地图标记取同年 CHGIS 所记高邮府治所，为城市级近似点，不代表确切地点或战场范围。",
+      "statement": "高邮之战的位置取同年 CHGIS 所记高邮府治所。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6915,7 +6968,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-han-enthronement-1355",
-      "statement": "韩林儿称帝的地图标记取同年 CHGIS 所记亳州治所，为城市级近似点，不代表确切地点或战场范围。",
+      "statement": "韩林儿称帝的位置取同年 CHGIS 所记亳州治所。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6944,7 +6997,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-jiqing-1356",
-      "statement": "朱元璋取集庆的地图标记取同年 CHGIS 所记应天府治所，为城市级近似点，不代表确切地点或战场范围。",
+      "statement": "朱元璋取集庆的位置取同年 CHGIS 所记应天府治所。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -6973,7 +7026,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-anfeng-1363",
-      "statement": "安丰之战的地图标记取同年 CHGIS 所记安丰路治所，为城市级近似点，不代表确切地点或战场范围。",
+      "statement": "安丰之战的位置取同年 CHGIS 所记安丰路治所。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -7002,7 +7055,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-xia-surrender-1371",
-      "statement": "明夏归降的地图标记取同年 CHGIS 所记重庆府治所，为城市级近似点，不代表确切地点或战场范围。",
+      "statement": "明夏归降的位置取同年 CHGIS 所记重庆府治所。",
       "kind": "interpretation",
       "certainty": "approximate",
       "reviewStatus": "draft",
@@ -7031,7 +7084,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-work-yuanshi",
-      "statement": "本库引用《元史》顺帝本纪与脱脱传，各条注明卷次、原始纪年和所据的数字转录版本。",
+      "statement": "《元史》题宋濂撰。",
       "kind": "source_record",
       "validTime": null,
       "certainty": "certain",
@@ -7066,7 +7119,7 @@
       },
       "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "此为转引，尚未核对《通鉴博论》原书；不能据此认定朱元璋指使。",
+      "qualifiers": "",
       "relatedIds": [
         "ym-work-qunxiong"
       ],
@@ -7080,7 +7133,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-event-han-death-1366",
-      "statement": "《国初群雄事略》转引《通鉴博论》的廖永忠沉舟之说，与《庚申外史》风浪舟没之说并列，死因未定。",
+      "statement": "《国初群雄事略》转引《通鉴博论》，记廖永忠沉舟；同卷并列《庚申外史》风浪舟没之说。",
       "kind": "source_record",
       "validTime": {
         "originalText": "丙午岁（至正二十六年）",
@@ -7101,7 +7154,7 @@
       "evidenceIds": [
         "ym-evidence-han-event-deliberate"
       ],
-      "qualifiers": "《通鉴博论》只见于转引，未核对原书。"
+      "qualifiers": ""
     },
     {
       "id": "ym-claim-work-qunxiong",
@@ -7109,7 +7162,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "subjectId": "ym-work-qunxiong",
-      "statement": "本库引用《国初群雄事略》卷一关于韩林儿之死的转引材料，并注明转引出处。",
+      "statement": "《国初群雄事略》题钱谦益撰，卷一记宋小明王韩林儿。",
       "kind": "source_record",
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -10201,7 +10254,7 @@
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一 · oldid 2594614（底本待核）",
+      "label": "维基文库 · 卷一 · oldid 2594614",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594614",
@@ -10217,7 +10270,7 @@
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百二十三 · oldid 2607463（底本待核）",
+      "label": "维基文库 · 卷一百二十三 · oldid 2607463",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2607463",
@@ -10233,7 +10286,7 @@
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百二十五 · oldid 2602117（底本待核）",
+      "label": "维基文库 · 卷一百二十五 · oldid 2602117",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2602117",
@@ -10249,7 +10302,7 @@
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百二十二 · oldid 2594741（底本待核）",
+      "label": "维基文库 · 卷一百二十二 · oldid 2594741",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594741",
@@ -10265,7 +10318,7 @@
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
       "sourceId": "ym-source-gengshen",
-      "label": "维基文库数字转录 · 卷下 · oldid 314445（底本待核）",
+      "label": "维基文库 · 卷下 · oldid 314445",
       "publisher": "维基文库贡献者",
       "publication": "固定页面修订号，不推定原刻底本",
       "url": "https://zh.wikisource.org/w/index.php?oldid=314445",
@@ -10290,7 +10343,7 @@
       "updatedAt": "2026-11-06T08:40:00Z",
       "importBatchId": "yuan-ming-curation-v1",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷二 · oldid 2594615（底本待核）",
+      "label": "维基文库 · 卷二 · oldid 2594615",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594615",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10304,7 +10357,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-yuanshi",
-      "label": "维基文库数字转录 · 卷三十八 · oldid 2642605（底本待核）",
+      "label": "维基文库 · 卷三十八 · oldid 2642605",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2642605",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10318,7 +10371,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-yuanshi",
-      "label": "维基文库数字转录 · 卷一百三十八 · oldid 2201474（底本待核）",
+      "label": "维基文库 · 卷一百三十八 · oldid 2201474",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2201474",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10332,7 +10385,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百二十四 · oldid 2594743（底本待核）",
+      "label": "维基文库 · 卷一百二十四 · oldid 2594743",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594743",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10346,7 +10399,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-yuanshi",
-      "label": "维基文库数字转录 · 卷四十二 · oldid 1814439（底本待核）",
+      "label": "维基文库 · 卷四十二 · oldid 1814439",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1814439",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10360,7 +10413,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百二十七 · oldid 2602740（底本待核）",
+      "label": "维基文库 · 卷一百二十七 · oldid 2602740",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2602740",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10374,7 +10427,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百二十八 · oldid 2594748（底本待核）",
+      "label": "维基文库 · 卷一百二十八 · oldid 2594748",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594748",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10388,7 +10441,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百二十六 · oldid 2594745（底本待核）",
+      "label": "维基文库 · 卷一百二十六 · oldid 2594745",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594745",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10402,7 +10455,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百三十二 · oldid 7903358（底本待核）",
+      "label": "维基文库 · 卷一百三十二 · oldid 7903358",
       "url": "https://zh.wikisource.org/w/index.php?oldid=7903358",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10416,7 +10469,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷三百零八 · oldid 11119350（底本待核）",
+      "label": "维基文库 · 卷三百零八 · oldid 11119350",
       "url": "https://zh.wikisource.org/w/index.php?oldid=11119350",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10430,7 +10483,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百二十九 · oldid 2594749（底本待核）",
+      "label": "维基文库 · 卷一百二十九 · oldid 2594749",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594749",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10444,7 +10497,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷一百一十五 · oldid 2594732（底本待核）",
+      "label": "维基文库 · 卷一百一十五 · oldid 2594732",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594732",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10458,7 +10511,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷四 · oldid 2594634（底本待核）",
+      "label": "维基文库 · 卷四 · oldid 2594634",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594634",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10472,7 +10525,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷三 · oldid 2597561（底本待核）",
+      "label": "维基文库 · 卷三 · oldid 2597561",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2597561",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10486,7 +10539,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷七十二 · oldid 11119353（底本待核）",
+      "label": "维基文库 · 卷七十二 · oldid 11119353",
       "url": "https://zh.wikisource.org/w/index.php?oldid=11119353",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10500,7 +10553,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷九十 · oldid 2594709（底本待核）",
+      "label": "维基文库 · 卷九十 · oldid 2594709",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594709",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10514,7 +10567,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-mingshi",
-      "label": "维基文库数字转录 · 卷七十七 · oldid 2594693（底本待核）",
+      "label": "维基文库 · 卷七十七 · oldid 2594693",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594693",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10542,7 +10595,7 @@
       "updatedAt": "2026-11-06T08:48:46Z",
       "importBatchId": "yuan-ming-curation-v2",
       "sourceId": "ym-source-qunxiong",
-      "label": "维基文库数字转录 · 卷一 · oldid 2274521（底本待核）",
+      "label": "维基文库 · 卷一 · oldid 2274521",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2274521",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -10765,10 +10818,11 @@
       "importBatchId": "yuan-ming-curation-v1",
       "claimId": "ym-claim-work-ym-source-mingshi",
       "editionId": "ym-edition-mingshi-卷1",
-      "locator": "卷一·太祖本纪一·至正二十三年七月、八月条",
+      "locator": "卷一·页首·目录校勘注",
       "relation": "supports",
       "interpretation": "",
-      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2594614",
+      "excerpt": "凡三百三十二卷"
     },
     {
       "id": "ym-evidence-work-ym-source-gengshen",
@@ -10777,7 +10831,7 @@
       "importBatchId": "yuan-ming-curation-v1",
       "claimId": "ym-claim-work-ym-source-gengshen",
       "editionId": "ym-edition-gengshen-卷下",
-      "locator": "卷下·丙午至正二十六年·小明王瓜州渡段",
+      "locator": "卷下·乙未至正十五年以下各条",
       "relation": "supports",
       "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=314445"
@@ -10791,7 +10845,7 @@
       "editionId": "ym-edition-natural-earth-lakes",
       "locator": "ne_50m_lakes / name=Poyang Hu；本地 apps/web/public/atlas/lakes.geojson",
       "relation": "qualifies",
-      "interpretation": "仅支持现代湖区参照位置，不能据此复原古湖岸或战场；湖区事件关联另见明史证据。",
+      "interpretation": "",
       "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-lakes/"
     },
     {
@@ -10803,7 +10857,7 @@
       "editionId": "ym-edition-mingshi-卷123",
       "locator": "卷一百二十三·陈友谅传·徐寿辉建天完与被杀段",
       "relation": "supports",
-      "interpretation": "只说明年代与名称，不提供疆域。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
     },
     {
@@ -10815,7 +10869,7 @@
       "editionId": "ym-edition-mingshi-卷122",
       "locator": "卷一百二十二·韩林儿传·称帝建宋至卒年段",
       "relation": "supports",
-      "interpretation": "只说明年代与名称，不提供疆域。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594741"
     },
     {
@@ -10827,7 +10881,7 @@
       "editionId": "ym-edition-mingshi-卷123",
       "locator": "卷一百二十三·张士诚传·自称诚王至平江失守段",
       "relation": "supports",
-      "interpretation": "只说明年代与名称，不提供疆域。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
     },
     {
@@ -10839,7 +10893,7 @@
       "editionId": "ym-edition-mingshi-卷123",
       "locator": "卷一百二十三·明玉珍传·至正二十二年称帝及洪武四年明升降附段",
       "relation": "supports",
-      "interpretation": "只说明年代与名称，不提供疆域。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
     },
     {
@@ -10851,7 +10905,7 @@
       "editionId": "ym-edition-mingshi-卷2",
       "locator": "卷二·太祖本纪二·洪武元年七月至八月元帝北走、徐达入大都条",
       "relation": "supports",
-      "interpretation": "只说明年代与名称，不提供疆域。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594615"
     },
     {
@@ -12459,7 +12513,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_43415 / spellings、temporal、spatial、historical_context；原始 body 及 SHA-256 见 raw/chgis-yuan-ming.json",
       "relation": "qualifies",
-      "interpretation": "提供治所的名称、年代与近似点位，不能证明战场的确切位置。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/json/hvd_43415"
     },
     {
@@ -12471,7 +12525,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_33306 / spellings、temporal、spatial、historical_context；原始 body 及 SHA-256 见 raw/chgis-yuan-ming.json",
       "relation": "qualifies",
-      "interpretation": "提供治所的名称、年代与近似点位，不能证明战场的确切位置。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/json/hvd_33306"
     },
     {
@@ -12483,7 +12537,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_32593 / spellings、temporal、spatial、historical_context；原始 body 及 SHA-256 见 raw/chgis-yuan-ming.json",
       "relation": "qualifies",
-      "interpretation": "提供治所的名称、年代与近似点位，不能证明战场的确切位置。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/json/hvd_32593"
     },
     {
@@ -12495,7 +12549,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_32287 / spellings、temporal、spatial、historical_context；原始 body 及 SHA-256 见 raw/chgis-yuan-ming.json",
       "relation": "qualifies",
-      "interpretation": "提供治所的名称、年代与近似点位，不能证明战场的确切位置。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/json/hvd_32287"
     },
     {
@@ -12507,7 +12561,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_33476 / spellings、temporal、spatial、historical_context；原始 body 及 SHA-256 见 raw/chgis-yuan-ming.json",
       "relation": "qualifies",
-      "interpretation": "提供治所的名称、年代与近似点位，不能证明战场的确切位置。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/json/hvd_33476"
     },
     {
@@ -12519,7 +12573,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_32288 / spellings、temporal、spatial、historical_context；原始 body 及 SHA-256 见 raw/chgis-yuan-ming.json",
       "relation": "qualifies",
-      "interpretation": "提供治所的名称、年代与近似点位，不能证明战场的确切位置。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/json/hvd_32288"
     },
     {
@@ -12531,7 +12585,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_43406 / spellings、temporal、spatial、historical_context；原始 body 及 SHA-256 见 raw/chgis-yuan-ming.json",
       "relation": "qualifies",
-      "interpretation": "提供治所的名称、年代与近似点位，不能证明战场的确切位置。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/json/hvd_43406"
     },
     {
@@ -12543,7 +12597,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_34300 / spellings、temporal、spatial、historical_context；原始 body 及 SHA-256 见 raw/chgis-yuan-ming.json",
       "relation": "qualifies",
-      "interpretation": "提供治所的名称、年代与近似点位，不能证明战场的确切位置。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/json/hvd_34300"
     },
     {
@@ -12627,7 +12681,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_43415 / temporal、spatial，点位有效期 1265—1723",
       "relation": "qualifies",
-      "interpretation": "地名记录只提供城市级参照点；事件发生地另据史书记载。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/hvd_43415"
     },
     {
@@ -12639,7 +12693,7 @@
       "editionId": "ym-edition-yuanshi-卷042",
       "locator": "卷四十二·至正十一年五月辛亥条",
       "relation": "supports",
-      "interpretation": "史书记事件发生于此地；地图上只标城市级近似点位。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1814439"
     },
     {
@@ -12651,7 +12705,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_33306 / temporal、spatial，点位有效期 1291—1367",
       "relation": "qualifies",
-      "interpretation": "地名记录只提供城市级参照点；事件发生地另据史书记载。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/hvd_33306"
     },
     {
@@ -12663,7 +12717,7 @@
       "editionId": "ym-edition-yuanshi-卷138",
       "locator": "卷一百三十八·脱脱传·至正十四年高邮出师及解兵柄段",
       "relation": "supports",
-      "interpretation": "史书记事件发生于此地；地图上只标城市级近似点位。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2201474"
     },
     {
@@ -12675,7 +12729,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_43406 / temporal、spatial，点位有效期 1271—1367",
       "relation": "qualifies",
-      "interpretation": "地名记录只提供城市级参照点；事件发生地另据史书记载。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/hvd_43406"
     },
     {
@@ -12687,7 +12741,7 @@
       "editionId": "ym-edition-mingshi-卷122",
       "locator": "卷一百二十二·韩林儿传·至正十五年二月条",
       "relation": "supports",
-      "interpretation": "史书记事件发生于此地；地图上只标城市级近似点位。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594741"
     },
     {
@@ -12699,7 +12753,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_32287 / temporal、spatial，点位有效期 1356—1644",
       "relation": "qualifies",
-      "interpretation": "地名记录只提供城市级参照点；事件发生地另据史书记载。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/hvd_32287"
     },
     {
@@ -12711,7 +12765,7 @@
       "editionId": "ym-edition-mingshi-卷1",
       "locator": "卷一·至正十六年三月条",
       "relation": "supports",
-      "interpretation": "史书记事件发生于此地；地图上只标城市级近似点位。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
     },
     {
@@ -12723,7 +12777,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_33476 / temporal、spatial，点位有效期 1277—1366",
       "relation": "qualifies",
-      "interpretation": "地名记录只提供城市级参照点；事件发生地另据史书记载。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/hvd_33476"
     },
     {
@@ -12735,7 +12789,7 @@
       "editionId": "ym-edition-mingshi-卷1",
       "locator": "卷一·至正二十三年二月至三月条",
       "relation": "supports",
-      "interpretation": "史书记事件发生于此地；地图上只标城市级近似点位。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594614"
     },
     {
@@ -12747,7 +12801,7 @@
       "editionId": "ym-edition-chgis-yuan-ming",
       "locator": "hvd_96622 / temporal、spatial，点位有效期 1371—1911",
       "relation": "qualifies",
-      "interpretation": "地名记录只提供城市级参照点；事件发生地另据史书记载。",
+      "interpretation": "",
       "url": "https://chgis.hudci.org/tgaz/placename/hvd_96622"
     },
     {
@@ -12759,7 +12813,7 @@
       "editionId": "ym-edition-mingshi-卷2",
       "locator": "卷二·洪武四年正月至六月征蜀条",
       "relation": "supports",
-      "interpretation": "史书记事件发生于此地；地图上只标城市级近似点位。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594615"
     },
     {
@@ -12771,7 +12825,7 @@
       "editionId": "ym-edition-mingshi-卷123",
       "locator": "卷一百二十三·张士诚传·脱脱被罢与元兵溃去段",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
     },
     {
@@ -12783,7 +12837,7 @@
       "editionId": "ym-edition-mingshi-卷123",
       "locator": "卷一百二十三·张士诚传·脱脱被罢与元兵溃去段",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2607463"
     },
     {
@@ -12795,7 +12849,7 @@
       "editionId": "ym-edition-mingshi-卷3",
       "locator": "卷三·洪武十五年正月与闰二月条",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2597561"
     },
     {
@@ -12807,7 +12861,7 @@
       "editionId": "ym-edition-mingshi-卷3",
       "locator": "卷三·洪武十五年正月与闰二月条",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2597561"
     },
     {
@@ -12819,7 +12873,7 @@
       "editionId": "ym-edition-gengshen-卷下",
       "locator": "卷下·丙午至正二十六年·小明王与刘太保俱亡段",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=314445"
     },
     {
@@ -12831,7 +12885,7 @@
       "editionId": "ym-edition-gengshen-卷下",
       "locator": "卷下·丙午至正二十六年·小明王与刘太保俱亡段",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=314445"
     },
     {
@@ -12843,7 +12897,7 @@
       "editionId": "ym-edition-gengshen-卷下",
       "locator": "卷下·丙午至正二十六年·瓜州渡段",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=314445"
     },
     {
@@ -12855,7 +12909,7 @@
       "editionId": "ym-edition-mingshi-卷3",
       "locator": "卷三·洪武三十一年闰五月条",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2597561"
     },
     {
@@ -12867,7 +12921,7 @@
       "editionId": "ym-edition-mingshi-卷2",
       "locator": "卷二·洪武元年元帝北走段",
       "relation": "supports",
-      "interpretation": "补充另一材料或其后的结果；不同说法各自保留。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2594615"
     },
     {
@@ -12877,7 +12931,7 @@
       "importBatchId": "yuan-ming-curation-v2",
       "claimId": "ym-claim-work-yuanshi",
       "editionId": "ym-edition-yuanshi-卷138",
-      "locator": "卷一百三十八·脱脱传·高邮出师与罢军段",
+      "locator": "卷一百三十八·页首署名",
       "relation": "supports",
       "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2201474"
@@ -12892,7 +12946,7 @@
       "locator": "卷一·宋小明王·十二月宋主小明王韩林儿殂条，转引《通鉴博论》",
       "relation": "supports",
       "excerpt": "廖永忠沉韓林兒於瓜埠。",
-      "interpretation": "支持“本书转引了故意沉舟的说法”；不是独立核定的原书原本，更不能证明幕后指使。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2274521"
     },
     {
@@ -12904,7 +12958,7 @@
       "editionId": "ym-edition-qunxiong-卷01",
       "locator": "卷一·宋小明王·丙午十二月条并列两说",
       "relation": "supports",
-      "interpretation": "转引的故意沉舟说与风浪说并列；不裁定。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2274521"
     },
     {
@@ -12914,9 +12968,9 @@
       "importBatchId": "yuan-ming-curation-v2",
       "claimId": "ym-claim-work-qunxiong",
       "editionId": "ym-edition-qunxiong-卷01",
-      "locator": "卷一·宋小明王·丙午十二月条",
+      "locator": "卷一·页首署名·宋小明王",
       "relation": "supports",
-      "interpretation": "只核对本卷转引，不冒称查过被引原本。",
+      "interpretation": "",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2274521"
     }
   ],

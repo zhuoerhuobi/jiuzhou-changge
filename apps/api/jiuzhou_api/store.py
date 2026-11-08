@@ -12,9 +12,10 @@ from typing import Any
 from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegistry
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
+LABEL_PROPERTIES = ("templeName", "eraName", "imperialTitle", "nobleTitle", "title")
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
-               "topics", "tours")
+               "topics", "tours", "descriptions")
 SCHEMA = """
 CREATE TABLE metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE records (
@@ -32,6 +33,9 @@ CREATE TABLE relations (
 );
 CREATE INDEX relations_from ON relations(from_id, relation_type);
 CREATE INDEX relations_to ON relations(to_id, relation_type);
+CREATE TABLE descriptions (
+  id TEXT PRIMARY KEY, object_id TEXT NOT NULL UNIQUE REFERENCES objects(id)
+);
 CREATE TABLE editions (id TEXT PRIMARY KEY, source_id TEXT NOT NULL);
 CREATE TABLE evidence (id TEXT PRIMARY KEY, claim_id TEXT NOT NULL, edition_id TEXT NOT NULL);
 CREATE INDEX evidence_claim ON evidence(claim_id);
@@ -147,6 +151,9 @@ def rebuild(
                         [(ident, *time_bounds(relation.valid_time))
                          for ident in {relation.from_id, relation.to_id}],
                     )
+            connection.executemany("INSERT INTO descriptions VALUES (?, ?)", [
+                (item.id, item.object_id) for item in bundle.descriptions
+            ])
             connection.executemany("INSERT INTO editions VALUES (?, ?)", [
                 (item.id, item.source_id) for item in bundle.editions
             ])
@@ -342,7 +349,24 @@ class KnowledgeStore:
         neighbors.extend(item["participation"]["sideId"] for item in items
                          if item.get("participation") and item["participation"].get("sideId"))
         return {"items": items, "objects": self.many("objects", neighbors),
+                "labels": self.labels(neighbors),
                 "total": total, "limit": limit, "offset": offset}
+
+    def labels(self, identifiers: list[str]) -> list[dict[str, Any]]:
+        """Short text properties (temple names, era names, titles) of neighbouring objects."""
+        if not identifiers:
+            return []
+        unique = list(dict.fromkeys(identifiers))
+        marks = ",".join("?" * len(unique))
+        claim_ids = [row[0] for row in self.connection.execute(
+            f"SELECT id FROM claims WHERE subject_id IN ({marks}) ORDER BY id", unique
+        )]
+        return [
+            {"subjectId": claim["subjectId"], "property": claim["property"],
+             "text": claim["value"]["text"], "validTime": claim.get("validTime")}
+            for claim in self.many("claims", claim_ids)
+            if claim.get("property") in LABEL_PROPERTIES and claim["value"].get("text")
+        ]
 
     def map_page(
         self, object_id: str, *, year: int | None = None, limit: int = 30, offset: int = 0,
@@ -373,8 +397,15 @@ class KnowledgeStore:
         editions = self.many("editions", [item["editionId"] for item in evidence])
         source_ids = [item["sourceId"] for item in editions]
         source_ids.extend(item["sourceId"] for item in obj["footprints"] if item.get("sourceId"))
+        row = self.connection.execute(
+            "SELECT id FROM descriptions WHERE object_id=?", (object_id,)
+        ).fetchone()
+        references = [claim["value"]["objectId"] for claim in claims
+                      if claim.get("value") and claim["value"].get("objectId")]
         return {"object": obj, "claims": claims, "evidence": evidence, "editions": editions,
-                "sources": self.many("sources", source_ids)}
+                "sources": self.many("sources", source_ids),
+                "references": self.many("objects", references),
+                "description": self.get("descriptions", row[0]) if row else None}
 
 
     def claim_page(self, *, start: int | None, end: int | None, types: list[str] | None,

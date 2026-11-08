@@ -15,6 +15,7 @@ from jiuzhou_api.domain import (
     HistoricalTime,
     HistoricalYear,
     Identifier,
+    ObjectDescription,
     ObjectTypeRegistry,
     Relation,
     Source,
@@ -100,6 +101,7 @@ class KnowledgeBundle(Contract):
     map_records: list[MapRecord] = Field(default_factory=list)
     topics: list[Topic] = Field(default_factory=list)
     tours: list[Tour] = Field(default_factory=list)
+    descriptions: list[ObjectDescription] = Field(default_factory=list)
     batches: list[ImportBatch] = Field(default_factory=list)
 
     def validate_graph(self, registry: ObjectTypeRegistry) -> None:
@@ -119,6 +121,7 @@ class KnowledgeBundle(Contract):
         index(self.relations, "relation")
         topics = index(self.topics, "topic")
         index(self.tours, "tour")
+        index(self.descriptions, "description")
         types = {item.id: item for item in registry.types}
         relation_types = {item.id: item for item in registry.relation_types}
 
@@ -221,6 +224,16 @@ class KnowledgeBundle(Contract):
             for section in topic.sections:
                 for ident in section.claim_ids:
                     require(ident, claims, topic.id)
+        described: set[str] = set()
+        for description in self.descriptions:
+            if description.import_batch_id:
+                require(description.import_batch_id, batches, description.id)
+            require(description.object_id, objects, description.id)
+            if description.object_id in described:
+                raise ValueError(f"{description.object_id} has more than one description")
+            described.add(description.object_id)
+            for ident in description.claim_ids:
+                require(ident, claims, description.id)
         for tour in self.tours:
             if tour.import_batch_id:
                 require(tour.import_batch_id, batches, tour.id)

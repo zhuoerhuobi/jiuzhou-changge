@@ -60,10 +60,14 @@ export interface Evidence {
 }
 export interface Edition { id: string; sourceId: string; label: string; publisher?: string | null; publication?: string | null; url?: string | null }
 export interface Source { id: string; title: string; creators: string[]; sourceType: string; url?: string | null; coverage: string }
-export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[] }
+/** 对象概述：整理文字，只概括所引主张。 */
+export interface ObjectDescription { id: string; objectId: string; text: string; claimIds: string[] }
+export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null }
 export interface Participation { role: string; sideId?: string | null }
 export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
-export interface RelatedObjects { items: Relation[]; total: number; objects: KnowledgeObject[] }
+/** 相邻对象的短属性（庙号、年号、称号），供世系等列表直接显示。 */
+export interface ObjectLabel { subjectId: string; property: string; text: string; validTime?: HistoricalTime | null }
+export interface RelatedObjects { items: Relation[]; total: number; objects: KnowledgeObject[]; labels?: ObjectLabel[] }
 
 function isDossier(value: unknown): value is Dossier {
   return isRecord(value) && isRecord(value.object) && typeof value.object.id === 'string'
@@ -228,10 +232,14 @@ export function propertyFacts(dossier: Dossier, registry: ObjectTypeRegistry | n
     .map(([id, claims]) => {
       const values = claims
         .sort((a, b) => (timeBounds(a.validTime)?.start ?? 0) - (timeBounds(b.validTime)?.start ?? 0))
-        .map(claim => ({
-          claimId: claim.id, text: valueText(claim.value!, names), span: claim.value!.time ? '' : timeLabel(claim.validTime),
-          source: claimSource(claim, lookup), current: covers(claim.validTime, year), disputed: claim.certainty === 'disputed',
-        }));
+        .map(claim => {
+          /* 没有年代的属性（如字、庙号）对任何年份都适用，也不写“年代未详” */
+          const timeless = !timeBounds(claim.validTime);
+          return {
+            claimId: claim.id, text: valueText(claim.value!, names), span: claim.value!.time || timeless ? '' : timeLabel(claim.validTime),
+            source: claimSource(claim, lookup), current: timeless || covers(claim.validTime, year), disputed: claim.certainty === 'disputed',
+          };
+        });
       return { id, label: definition?.properties.find(item => item.id === id)?.label || id, values, disputed: values.some(item => item.disputed) };
     });
 }
@@ -259,7 +267,7 @@ export function eventSides(eventId: string, related: RelatedObjects): Side[] {
     .sort((a, b) => Number(a.id === null) - Number(b.id === null));
 }
 
-export interface CareerStep { id: string; name: string; type: string; role?: string; side?: string; start: number | null; span: string; current: boolean }
+export interface CareerStep { id: string; key?: string; name: string; type: string; role?: string; side?: string; start: number | null; span: string; current: boolean }
 
 /** 人物、政权、群体参与过的事件，按年代排成经历。同年的不暗示先后。 */
 export function careerSteps(subjectId: string, related: RelatedObjects, year: number): CareerStep[] {
@@ -271,8 +279,46 @@ export function careerSteps(subjectId: string, related: RelatedObjects, year: nu
       const time = event?.validTime || relation.validTime;
       const sideId = relation.participation?.sideId;
       return {
-        id: relation.toId, name: event?.name || relation.toId, type: event?.type || 'event', role: relation.participation?.role,
+        id: relation.toId, key: relation.id, name: event?.name || relation.toId, type: event?.type || 'event', role: relation.participation?.role,
         side: sideId && sideId !== subjectId ? `${objects.get(sideId)?.name || sideId}方` : undefined,
+        start: timeBounds(time)?.start ?? null, span: timeLabel(time), current: covers(time, year),
+      };
+    })
+    .sort((a, b) => (a.start ?? 0) - (b.start ?? 0));
+}
+
+/** 政权的世系：统治者按即位先后排列，附庙号与年号；同一人两次在位分列两行。 */
+export function lineageSteps(polityId: string, related: RelatedObjects, year: number): CareerStep[] {
+  const objects = new Map(related.objects.map(item => [item.id, item]));
+  const labels = related.labels || [];
+  const label = (id: string) => {
+    const own = labels.filter(item => item.subjectId === id);
+    const pick = (property: string) => own.filter(item => item.property === property)
+      .sort((a, b) => (timeBounds(a.validTime)?.start ?? 0) - (timeBounds(b.validTime)?.start ?? 0)).map(item => item.text);
+    return [...new Set([...pick('templeName'), ...pick('eraName')])].join(' · ') || undefined;
+  };
+  return related.items
+    .filter(relation => relation.relationType === 'ruled' && relation.toId === polityId)
+    .map(relation => {
+      const ruler = objects.get(relation.fromId);
+      return {
+        id: relation.fromId, key: relation.id, name: ruler ? nameAt(ruler, year) : relation.fromId, type: ruler?.type || 'person', role: label(relation.fromId),
+        start: timeBounds(relation.validTime)?.start ?? null, span: timeLabel(relation.validTime), current: covers(relation.validTime, year),
+      };
+    })
+    .sort((a, b) => (a.start ?? 0) - (b.start ?? 0));
+}
+
+/** 地点上发生的事件（occurred_at 的反向）。 */
+export function placeEvents(placeId: string, related: RelatedObjects, year: number): CareerStep[] {
+  const objects = new Map(related.objects.map(item => [item.id, item]));
+  return related.items
+    .filter(relation => relation.relationType === 'occurred_at' && relation.toId === placeId)
+    .map(relation => {
+      const event = objects.get(relation.fromId);
+      const time = event?.validTime || relation.validTime;
+      return {
+        id: relation.fromId, key: relation.id, name: event?.name || relation.fromId, type: event?.type || 'event',
         start: timeBounds(time)?.start ?? null, span: timeLabel(time), current: covers(time, year),
       };
     })
