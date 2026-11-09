@@ -672,8 +672,8 @@
     {
       "id": "sc-artifact-dawenkou-signs",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "大汶口文化刻画符号陶尊（陵阳河）",
       "externalIds": {},
@@ -683,11 +683,32 @@
         "certainty": "approximate",
         "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 118.88663,
+          "latitude": 35.54285,
+          "validTime": {
+            "originalText": "新石器时代·大汶口文化",
+            "precision": "unknown",
+            "certainty": "approximate",
+            "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+          },
+          "claimIds": [
+            "sc-a-claim-dawenkou-signs-provenance",
+            "sc-loc-claim-dawenkou-signs"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-dawenkou-signs-provenance",
-        "sc-a-claim-dawenkou-signs-script"
-      ]
+        "sc-a-claim-dawenkou-signs-script",
+        "sc-loc-claim-dawenkou-signs"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-taosi-flask",
@@ -775,8 +796,8 @@
     {
       "id": "sc-artifact-he-zun",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "何尊",
       "externalIds": {},
@@ -786,17 +807,38 @@
         "certainty": "approximate",
         "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 107.20426,
+          "latitude": 34.45241,
+          "validTime": {
+            "originalText": "西周成王时期",
+            "precision": "unknown",
+            "certainty": "approximate",
+            "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+          },
+          "claimIds": [
+            "sc-a-claim-he-zun-provenance",
+            "sc-loc-claim-he-zun"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-he-zun-provenance",
-        "sc-a-claim-he-zun-script"
-      ]
+        "sc-a-claim-he-zun-script",
+        "sc-loc-claim-he-zun"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-da-yu-ding",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "大盂鼎",
       "externalIds": {},
@@ -806,17 +848,38 @@
         "certainty": "approximate",
         "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 107.83358,
+          "latitude": 34.27062,
+          "validTime": {
+            "originalText": "西周康王二十三年",
+            "precision": "unknown",
+            "certainty": "approximate",
+            "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+          },
+          "claimIds": [
+            "sc-a-claim-da-yu-ding-provenance",
+            "sc-loc-claim-da-yu-ding"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-da-yu-ding-provenance",
-        "sc-a-claim-da-yu-ding-script"
-      ]
+        "sc-a-claim-da-yu-ding-script",
+        "sc-loc-claim-da-yu-ding"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-mao-gong-ding",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "毛公鼎",
       "externalIds": {
@@ -836,18 +899,47 @@
           "year": 782
         }
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 107.84141,
+          "latitude": 34.49002,
+          "validTime": {
+            "originalText": "西周晚期·西元前827—782年",
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。",
+            "start": {
+              "era": "BCE",
+              "year": 827
+            },
+            "end": {
+              "era": "BCE",
+              "year": 782
+            }
+          },
+          "claimIds": [
+            "sc-a-claim-mao-gong-ding-findspot",
+            "sc-loc-claim-mao-gong-ding"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-mao-gong-ding-provenance",
         "sc-a-claim-mao-gong-ding-findspot",
-        "sc-a-claim-mao-gong-ding-script"
-      ]
+        "sc-a-claim-mao-gong-ding-script",
+        "sc-loc-claim-mao-gong-ding"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-san-shi-pan",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "散氏盘",
       "externalIds": {
@@ -867,18 +959,47 @@
           "year": 701
         }
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 107.39494,
+          "latitude": 34.52178,
+          "validTime": {
+            "originalText": "西周晚期·西元前九至八世纪",
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "依馆方“西元前9—8世纪”记为前900—前701年的世纪范围，不指定作器年份。",
+            "start": {
+              "era": "BCE",
+              "year": 900
+            },
+            "end": {
+              "era": "BCE",
+              "year": 701
+            }
+          },
+          "claimIds": [
+            "sc-a-claim-san-shi-pan-findspot",
+            "sc-loc-claim-san-shi-pan"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-san-shi-pan-provenance",
         "sc-a-claim-san-shi-pan-findspot",
-        "sc-a-claim-san-shi-pan-script"
-      ]
+        "sc-a-claim-san-shi-pan-script",
+        "sc-loc-claim-san-shi-pan"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-stone-drums",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "秦石鼓",
       "externalIds": {
@@ -890,17 +1011,38 @@
         "certainty": "approximate",
         "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 107.18248,
+          "latitude": 34.34256,
+          "validTime": {
+            "originalText": "秦国；具体年代有异说",
+            "precision": "unknown",
+            "certainty": "approximate",
+            "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+          },
+          "claimIds": [
+            "sc-a-claim-stone-drums-provenance",
+            "sc-loc-claim-stone-drums"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-stone-drums-provenance",
-        "sc-a-claim-stone-drums-script"
-      ]
+        "sc-a-claim-stone-drums-script",
+        "sc-loc-claim-stone-drums"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-houma-covenants",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "侯马盟书",
       "externalIds": {},
@@ -910,17 +1052,38 @@
         "certainty": "approximate",
         "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 111.34032,
+          "latitude": 35.60619,
+          "validTime": {
+            "originalText": "东周；主盟人和确年有异说",
+            "precision": "unknown",
+            "certainty": "approximate",
+            "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+          },
+          "claimIds": [
+            "sc-a-claim-houma-covenants-provenance",
+            "sc-loc-claim-houma-covenants"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-houma-covenants-provenance",
-        "sc-a-claim-houma-covenants-script"
-      ]
+        "sc-a-claim-houma-covenants-script",
+        "sc-loc-claim-houma-covenants"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-guodian-slips",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "郭店楚简《太一生水》",
       "externalIds": {},
@@ -938,17 +1101,46 @@
           "year": 221
         }
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 112.1843,
+          "latitude": 30.51794,
+          "validTime": {
+            "originalText": "战国·馆藏条目475BC—221BC",
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。",
+            "start": {
+              "era": "BCE",
+              "year": 475
+            },
+            "end": {
+              "era": "BCE",
+              "year": 221
+            }
+          },
+          "claimIds": [
+            "sc-a-claim-guodian-slips-provenance",
+            "sc-loc-claim-guodian-slips"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-guodian-slips-provenance",
-        "sc-a-claim-guodian-slips-script"
-      ]
+        "sc-a-claim-guodian-slips-script",
+        "sc-loc-claim-guodian-slips"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-shuihudi-slips",
       "createdAt": "2026-11-08T12:00:00Z",
-      "updatedAt": "2026-11-08T12:00:00Z",
-      "importBatchId": "sc-a-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "睡虎地秦简《秦律十八种》",
       "externalIds": {},
@@ -966,11 +1158,40 @@
           "year": 207
         }
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 113.73270833333333,
+          "latitude": 31.02392777777778,
+          "validTime": {
+            "originalText": "秦·馆藏条目221BC—207BC",
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。",
+            "start": {
+              "era": "BCE",
+              "year": 221
+            },
+            "end": {
+              "era": "BCE",
+              "year": 207
+            }
+          },
+          "claimIds": [
+            "sc-a-claim-shuihudi-slips-provenance",
+            "sc-loc-claim-shuihudi-slips"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-a-claim-shuihudi-slips-provenance",
-        "sc-a-claim-shuihudi-slips-script"
-      ]
+        "sc-a-claim-shuihudi-slips-script",
+        "sc-loc-claim-shuihudi-slips"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-liye-slips",
@@ -1124,8 +1345,8 @@
     {
       "id": "sc-artifact-juyan-slips",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "居延汉简（史语所藏出土简牍）",
       "names": [],
@@ -1135,16 +1356,36 @@
         "precision": "unknown",
         "certainty": "approximate"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 100.948733,
+          "latitude": 41.7934,
+          "validTime": {
+            "originalText": "汉代",
+            "precision": "unknown",
+            "certainty": "approximate"
+          },
+          "claimIds": [
+            "sc-b-claim-juyan",
+            "sc-loc-claim-juyan-slips"
+          ],
+          "sourceId": "sc-loc-source-juyan"
+        }
+      ],
       "claimIds": [
-        "sc-b-claim-juyan"
-      ]
+        "sc-b-claim-juyan",
+        "sc-loc-claim-juyan-slips"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-xiping-classics",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "熹平石经残石（国博藏）",
       "names": [],
@@ -1163,17 +1404,46 @@
         },
         "conversionBasis": "熹平四年=175年；光和六年=183年，按馆方著录，不换算月日。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 112.618301,
+          "latitude": 34.719483,
+          "validTime": {
+            "originalText": "馆方记熹平四年开始、光和六年刻成",
+            "precision": "range",
+            "certainty": "certain",
+            "start": {
+              "era": "CE",
+              "year": 175
+            },
+            "end": {
+              "era": "CE",
+              "year": 183
+            },
+            "conversionBasis": "熹平四年=175年；光和六年=183年，按馆方著录，不换算月日。"
+          },
+          "claimIds": [
+            "sc-b-claim-xiping-script",
+            "sc-loc-claim-xiping-classics"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-b-claim-xiping-script",
-        "sc-b-claim-xiping-date"
-      ]
+        "sc-b-claim-xiping-date",
+        "sc-loc-claim-xiping-classics"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-cao-quan-stele",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "曹全碑",
       "names": [],
@@ -1188,17 +1458,42 @@
         },
         "conversionBasis": "中平二年按馆方著录对应185年，只保留年精度。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 110.32721,
+          "latitude": 35.13857,
+          "validTime": {
+            "originalText": "灵帝中平二年十月",
+            "precision": "year",
+            "certainty": "certain",
+            "start": {
+              "era": "CE",
+              "year": 185
+            },
+            "conversionBasis": "中平二年按馆方著录对应185年，只保留年精度。"
+          },
+          "claimIds": [
+            "sc-b-claim-caoquan-find",
+            "sc-loc-claim-cao-quan-stele"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-b-claim-caoquan",
-        "sc-b-claim-caoquan-find"
-      ]
+        "sc-b-claim-caoquan-find",
+        "sc-loc-claim-cao-quan-stele"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-zhang-qian-stele",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "张迁碑",
       "names": [],
@@ -1213,11 +1508,35 @@
         },
         "conversionBasis": "中平三年按馆方著录对应186年，只保留年精度。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 116.23873,
+          "latitude": 36.12754,
+          "validTime": {
+            "originalText": "灵帝中平三年二月",
+            "precision": "year",
+            "certainty": "certain",
+            "start": {
+              "era": "CE",
+              "year": 186
+            },
+            "conversionBasis": "中平三年按馆方著录对应186年，只保留年精度。"
+          },
+          "claimIds": [
+            "sc-loc-claim-zhang-qian-stele"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-b-claim-zhangqian",
-        "sc-b-claim-zhangqian-survival"
-      ]
+        "sc-b-claim-zhangqian-survival",
+        "sc-loc-claim-zhang-qian-stele"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-pingfu-tie",
@@ -1265,8 +1584,8 @@
     {
       "id": "sc-artifact-duobao-pagoda-stele",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "多宝塔感应碑",
       "names": [],
@@ -1281,17 +1600,42 @@
         },
         "conversionBasis": "天宝十一年按馆方著录对应752年，只保留年精度。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 108.905844,
+          "latitude": 34.278059,
+          "validTime": {
+            "originalText": "唐天宝十一年四月",
+            "precision": "year",
+            "certainty": "certain",
+            "start": {
+              "era": "CE",
+              "year": 752
+            },
+            "conversionBasis": "天宝十一年按馆方著录对应752年，只保留年精度。"
+          },
+          "claimIds": [
+            "sc-b-claim-duobao-place",
+            "sc-loc-claim-duobao-pagoda-stele"
+          ],
+          "sourceId": "sc-loc-source-dila"
+        }
+      ],
       "claimIds": [
         "sc-b-claim-duobao",
-        "sc-b-claim-duobao-place"
-      ]
+        "sc-b-claim-duobao-place",
+        "sc-loc-claim-duobao-pagoda-stele"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-kaicheng-classics",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "开成石经",
       "names": [],
@@ -1306,10 +1650,34 @@
         },
         "conversionBasis": "开成二年按馆方著录对应837年。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 108.94235,
+          "latitude": 34.25314,
+          "validTime": {
+            "originalText": "唐开成二年",
+            "precision": "year",
+            "certainty": "certain",
+            "start": {
+              "era": "CE",
+              "year": 837
+            },
+            "conversionBasis": "开成二年按馆方著录对应837年。"
+          },
+          "claimIds": [
+            "sc-loc-claim-kaicheng-classics"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
-        "sc-b-claim-kaicheng"
-      ]
+        "sc-b-claim-kaicheng",
+        "sc-loc-claim-kaicheng-classics"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-diamond-sutra-868",
@@ -1365,8 +1733,8 @@
     {
       "id": "sc-artifact-khitan-elegy",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "宣懿皇后契丹文哀册",
       "names": [],
@@ -1378,17 +1746,36 @@
         "precision": "unknown",
         "certainty": "disputed"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 118.442488,
+          "latitude": 44.273143,
+          "validTime": {
+            "originalText": "著录并列“乾统二年六月二十三日”与“1101.7.20”；年号与公元年不合，未规范化",
+            "precision": "unknown",
+            "certainty": "disputed"
+          },
+          "claimIds": [
+            "sc-loc-claim-khitan-elegy"
+          ],
+          "sourceId": "sc-a-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sc-b-claim-khitan",
-        "sc-b-claim-khitan-date-conflict"
-      ]
+        "sc-b-claim-khitan-date-conflict",
+        "sc-loc-claim-khitan-elegy"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-liangzhou-stele",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "凉州重修护国寺感通塔碑",
       "names": [],
@@ -1403,11 +1790,35 @@
         },
         "conversionBasis": "分别采用国立故宫与国家图书馆著录的1094年，只保留年精度。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 102.6347,
+          "latitude": 37.92692,
+          "validTime": {
+            "originalText": "西夏崇宗天佑民安五年",
+            "precision": "year",
+            "certainty": "certain",
+            "start": {
+              "era": "CE",
+              "year": 1094
+            },
+            "conversionBasis": "分别采用国立故宫与国家图书馆著录的1094年，只保留年精度。"
+          },
+          "claimIds": [
+            "sc-loc-claim-liangzhou-stele"
+          ],
+          "sourceId": "chgis-tgaz"
+        }
+      ],
       "claimIds": [
         "sc-b-claim-liangzhou-han",
-        "sc-b-claim-liangzhou-tangut"
-      ]
+        "sc-b-claim-liangzhou-tangut",
+        "sc-loc-claim-liangzhou-stele"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-artifact-deshengtuo-stele",
@@ -1491,8 +1902,8 @@
     {
       "id": "sc-artifact-song-edition-yijing",
       "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
       "type": "artifact",
       "name": "南宋建刊《纂图互注周易》",
       "names": [],
@@ -1513,10 +1924,39 @@
         },
         "conversionBasis": "采用馆藏目录制作时间字段，不把整个区间理解为多次印刷的连续记录。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "nature": "location",
+          "precision": "approximate",
+          "longitude": 118.10537,
+          "latitude": 27.33988,
+          "validTime": {
+            "originalText": "馆藏制作时间1127—1279；南宋建刊本",
+            "precision": "range",
+            "certainty": "approximate",
+            "start": {
+              "era": "CE",
+              "year": 1127
+            },
+            "end": {
+              "era": "CE",
+              "year": 1279
+            },
+            "conversionBasis": "采用馆藏目录制作时间字段，不把整个区间理解为多次印刷的连续记录。"
+          },
+          "claimIds": [
+            "sc-b-claim-song-yijing",
+            "sc-loc-claim-song-edition-yijing"
+          ],
+          "sourceId": "chgis-tgaz"
+        }
+      ],
       "claimIds": [
-        "sc-b-claim-song-yijing"
-      ]
+        "sc-b-claim-song-yijing",
+        "sc-loc-claim-song-edition-yijing"
+      ],
+      "revision": 2
     },
     {
       "id": "sc-culture-cao",
@@ -1817,6 +2257,481 @@
     }
   ],
   "claims": [
+    {
+      "id": "sc-loc-claim-dawenkou-signs",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-dawenkou-signs",
+      "statement": "国博记陶尊出土于莒县陵阳河，取 Wikidata 所录陵阳街道坐标表示出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-dawenkou-signs"
+      ],
+      "validTime": {
+        "originalText": "新石器时代·大汶口文化",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "街道级参照，陵阳河遗址的墓葬位置未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-he-zun",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-he-zun",
+      "statement": "宝鸡市文物局记何尊出土于贾村镇，取 Wikidata 所录贾村镇坐标表示出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-he-zun"
+      ],
+      "validTime": {
+        "originalText": "西周成王时期",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "镇级参照。"
+    },
+    {
+      "id": "sc-loc-claim-da-yu-ding",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-da-yu-ding",
+      "statement": "国博记大盂鼎出土于郿县礼村。宝鸡市文物局将其对应到今眉县常兴镇杨家村一组，另载岐山县礼村说。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-da-yu-ding",
+        "sc-loc-evidence-da-yu-ding-2"
+      ],
+      "validTime": {
+        "originalText": "西周康王二十三年",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "采用郿县礼村说，取 Wikidata 的常兴镇点作镇级参照，李家村出土点未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-mao-gong-ding",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-mao-gong-ding",
+      "statement": "毛公鼎国宝指定公告记其出土于陕西岐山周原，取 Wikidata 所录周原遗址坐标表示出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-mao-gong-ding"
+      ],
+      "validTime": {
+        "originalText": "西周晚期·西元前827—782年",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。",
+        "start": {
+          "era": "BCE",
+          "year": 827
+        },
+        "end": {
+          "era": "BCE",
+          "year": 782
+        }
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "遗址范围参照，出土位置未精确到村或坑。"
+    },
+    {
+      "id": "sc-loc-claim-san-shi-pan",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-san-shi-pan",
+      "statement": "史语所拓片目录记散氏盘原器出土于陕西凤翔县，取 Wikidata 所录今凤翔区点表示出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-san-shi-pan"
+      ],
+      "validTime": {
+        "originalText": "西周晚期·西元前九至八世纪",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方“西元前9—8世纪”记为前900—前701年的世纪范围，不指定作器年份。",
+        "start": {
+          "era": "BCE",
+          "year": 900
+        },
+        "end": {
+          "era": "BCE",
+          "year": 701
+        }
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "区县级参照，目录未载村址。"
+    },
+    {
+      "id": "sc-loc-claim-stone-drums",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-stone-drums",
+      "statement": "故宫馆藏著录称秦石鼓发现于天兴三畤原，故宫讲坛资料对应到陈仓山，即今宝鸡石鼓山。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-stone-drums",
+        "sc-loc-evidence-stone-drums-2"
+      ],
+      "validTime": {
+        "originalText": "秦国；具体年代有异说",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "依陈仓山说，取 Wikidata 石鼓山商周墓地点表示石鼓山一带，初发现点未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-houma-covenants",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-houma-covenants",
+      "statement": "侯马盟书出于侯马晋国遗址的盟誓遗址，取 Wikidata 所录侯马晋国遗址坐标表示出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-houma-covenants"
+      ],
+      "validTime": {
+        "originalText": "东周；主盟人和确年有异说",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "遗址群参照，盟书出土坑位未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-guodian-slips",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-guodian-slips",
+      "statement": "湖北省博物馆记《太一生水》简出自郭店一号楚墓，取 Wikidata 所录纪山楚墓群坐标表示出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-guodian-slips"
+      ],
+      "validTime": {
+        "originalText": "战国·馆藏条目475BC—221BC",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。",
+        "start": {
+          "era": "BCE",
+          "year": 475
+        },
+        "end": {
+          "era": "BCE",
+          "year": 221
+        }
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "墓群参照，一号墓墓穴位置未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-shuihudi-slips",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-shuihudi-slips",
+      "statement": "湖北省博物馆记《秦律十八种》出于云梦睡虎地十一号墓。睡虎地墓地在云梦站北侧一带，以 Wikidata 的云梦站坐标作邻近参照。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-shuihudi-slips",
+        "sc-loc-evidence-shuihudi-slips-2"
+      ],
+      "validTime": {
+        "originalText": "秦·馆藏条目221BC—207BC",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "只保留来源的制作年代范围；不以出土年份替代制作年代。",
+        "start": {
+          "era": "BCE",
+          "year": 221
+        },
+        "end": {
+          "era": "BCE",
+          "year": 207
+        }
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位精度限于云梦城西睡虎地一带，墓穴位置未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-juyan-slips",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-juyan-slips",
+      "statement": "史语所藏居延汉简出自多处遗址，破城子（A8）是主要出土点之一，坐标取《居延漢代烽燧・城邑遺址等踏查記》的实测栏。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-juyan-slips",
+        "sc-loc-evidence-juyan-slips-2"
+      ],
+      "validTime": {
+        "originalText": "汉代",
+        "precision": "unknown",
+        "certainty": "approximate"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "以破城子作为专题文物组的代表点。史语所藏简另有金关、地湾、大湾等出土地。"
+    },
+    {
+      "id": "sc-loc-claim-xiping-classics",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-xiping-classics",
+      "statement": "熹平石经原立于东汉雒阳城南郊太学，故宫研究将遗址对应今太学村，取 Wikidata 的汉魏洛阳故城点作区域参照。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-xiping-classics",
+        "sc-loc-evidence-xiping-classics-2"
+      ],
+      "validTime": {
+        "originalText": "馆方记熹平四年开始、光和六年刻成",
+        "precision": "range",
+        "certainty": "certain",
+        "start": {
+          "era": "CE",
+          "year": 175
+        },
+        "end": {
+          "era": "CE",
+          "year": 183
+        },
+        "conversionBasis": "熹平四年=175年；光和六年=183年，按馆方著录，不换算月日。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "故城及南郊范围参照，太学讲堂前的碑位未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-cao-quan-stele",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-cao-quan-stele",
+      "statement": "故宫著录曹全碑出土于合阳莘里村，《合阳县志》将莘里村一带记为洽川，取 Wikidata 所录洽川镇点表示出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-cao-quan-stele",
+        "sc-loc-evidence-cao-quan-stele-2"
+      ],
+      "validTime": {
+        "originalText": "灵帝中平二年十月",
+        "precision": "year",
+        "certainty": "certain",
+        "start": {
+          "era": "CE",
+          "year": 185
+        },
+        "conversionBasis": "中平二年按馆方著录对应185年，只保留年精度。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "镇级参照，莘里村的出土井址未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-zhang-qian-stele",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-zhang-qian-stele",
+      "statement": "《京杭运河东平卷》记张迁碑明代出土于今东平县旧县村，取 Wikidata 所录旧县乡点表示出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-zhang-qian-stele",
+        "sc-loc-evidence-zhang-qian-stele-2"
+      ],
+      "validTime": {
+        "originalText": "灵帝中平三年二月",
+        "precision": "year",
+        "certainty": "certain",
+        "start": {
+          "era": "CE",
+          "year": 186
+        },
+        "conversionBasis": "中平三年按馆方著录对应186年，只保留年精度。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "乡级参照，出土点未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-duobao-pagoda-stele",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-duobao-pagoda-stele",
+      "statement": "山东省情资料库记多宝塔感应碑原立于唐长安安定坊千福寺，取法鼓文理学院地名规范资料库所录千福寺估计坐标。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-duobao-pagoda-stele",
+        "sc-loc-evidence-duobao-pagoda-stele-2"
+      ],
+      "validTime": {
+        "originalText": "唐天宝十一年四月",
+        "precision": "year",
+        "certainty": "certain",
+        "start": {
+          "era": "CE",
+          "year": 752
+        },
+        "conversionBasis": "天宝十一年按馆方著录对应752年，只保留年精度。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "寺址级参照，原碑在寺内的具体位置未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-kaicheng-classics",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-kaicheng-classics",
+      "statement": "西安碑林博物馆记开成石经原立于唐长安务本坊国子监，今址约在西安永宁门外长安路北段偏东，取 Wikidata 所录永宁门点作邻近参照。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-kaicheng-classics",
+        "sc-loc-evidence-kaicheng-classics-2",
+        "sc-loc-evidence-kaicheng-classics-3"
+      ],
+      "validTime": {
+        "originalText": "唐开成二年",
+        "precision": "year",
+        "certainty": "certain",
+        "start": {
+          "era": "CE",
+          "year": 837
+        },
+        "conversionBasis": "开成二年按馆方著录对应837年。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位精度限于西安城南门外务本坊一带，国子监内原碑位置未精确定位。"
+    },
+    {
+      "id": "sc-loc-claim-khitan-elegy",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-khitan-elegy",
+      "statement": "辽庆陵研究将宣懿皇后与辽道宗同葬的陵墓记为永福陵，取 Wikidata 所录辽庆陵坐标表示哀册出土区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-khitan-elegy",
+        "sc-loc-evidence-khitan-elegy-2"
+      ],
+      "validTime": {
+        "originalText": "著录并列“乾统二年六月二十三日”与“1101.7.20”；年号与公元年不合，未规范化",
+        "precision": "unknown",
+        "certainty": "disputed"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "陵群范围参照，未细定到单座陵墓。"
+    },
+    {
+      "id": "sc-loc-claim-liangzhou-stele",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-liangzhou-stele",
+      "statement": "宿白《武威行》将感通塔碑原立处考为今武威旧城东北隅大云寺西北的清应寺一带，取 CHGIS 所录西凉府治点表示凉州城内的原立区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-liangzhou-stele",
+        "sc-loc-evidence-liangzhou-stele-2"
+      ],
+      "validTime": {
+        "originalText": "西夏崇宗天佑民安五年",
+        "precision": "year",
+        "certainty": "certain",
+        "start": {
+          "era": "CE",
+          "year": 1094
+        },
+        "conversionBasis": "分别采用国立故宫与国家图书馆著录的1094年，只保留年精度。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "城址级参照，护国寺及其塔的确切位置有异说。"
+    },
+    {
+      "id": "sc-loc-claim-song-edition-yijing",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "subjectId": "sc-artifact-song-edition-yijing",
+      "statement": "国家图书馆将该版本出版地记为建阳，取 CHGIS 所录南宋建阳县治点表示刊印区域。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sc-loc-evidence-song-edition-yijing",
+        "sc-loc-evidence-song-edition-yijing-2"
+      ],
+      "validTime": {
+        "originalText": "馆藏制作时间1127—1279；南宋建刊本",
+        "precision": "range",
+        "certainty": "approximate",
+        "start": {
+          "era": "CE",
+          "year": 1127
+        },
+        "end": {
+          "era": "CE",
+          "year": 1279
+        },
+        "conversionBasis": "采用馆藏目录制作时间字段，不把整个区间理解为多次印刷的连续记录。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "县域参照。南宋末改名嘉禾县，治点坐标相同，刊印书坊未定位。"
+    },
     {
       "id": "sc-e-claim-cangjie-xunzi",
       "createdAt": "2026-11-08T10:00:00Z",
@@ -6643,6 +7558,162 @@
   ],
   "sources": [
     {
+      "id": "sc-loc-source-dayuding",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "宝鸡市文物局《首批禁止出国（境）展览文物——大盂鼎》",
+      "creators": [
+        "宝鸡市文物局"
+      ],
+      "sourceType": "research",
+      "url": "https://wwj.baoji.gov.cn/col1892/col17273/202412/t20241216_904702.html"
+    },
+    {
+      "id": "sc-loc-source-stone",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "故宫讲坛《第一百一十三讲》",
+      "creators": [
+        "故宫博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://www.dpm.org.cn/gugongforum/detail/245912.html"
+    },
+    {
+      "id": "sc-loc-source-yunmengloc",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "《睡虎遗墨：简牍里的凡人悲欢》",
+      "creators": [
+        "晨曦"
+      ],
+      "sourceType": "research",
+      "url": "https://www.eeo.com.cn/2026/0604/901889.shtml"
+    },
+    {
+      "id": "sc-loc-source-juyan",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "《居延漢代烽燧・城邑遺址等踏查記》",
+      "creators": [
+        "水間大輔、柿沼陽平、川村潮、楯身智志"
+      ],
+      "sourceType": "research",
+      "url": "https://yohey.w.waseda.jp/wp-content/uploads/2024/04/shizhao2007033.pdf"
+    },
+    {
+      "id": "sc-loc-source-juyanihp",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "《居延漢簡──漢帝國的防衛線》",
+      "creators": [
+        "中央研究院歷史語言研究所歷史文物陳列館"
+      ],
+      "sourceType": "research",
+      "url": "https://museum.sinica.edu.tw/exhibitions/38/"
+    },
+    {
+      "id": "sc-loc-source-taixue",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "故宫博物院《黄易与东汉熹平石经》",
+      "creators": [
+        "故宫博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://www.dpm.org.cn/study_detail/100168.html"
+    },
+    {
+      "id": "sc-loc-source-cao",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "《合阳县志》",
+      "creators": [
+        "合阳县志编纂委员会"
+      ],
+      "sourceType": "research",
+      "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/wns_16202/201405/P020240923620886329413.pdf"
+    },
+    {
+      "id": "sc-loc-source-zhang",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "《京杭运河东平卷》",
+      "creators": [
+        "东平县地方史志编纂委员会办公室"
+      ],
+      "sourceType": "research",
+      "url": "https://shandong-chorography.org/database/f063/section/38/article/34/"
+    },
+    {
+      "id": "sc-loc-source-duobaogaz",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "山东省情资料库·颜真卿库",
+      "creators": [
+        "山东省地方史志编纂委员会"
+      ],
+      "sourceType": "research",
+      "url": "https://shandong-chorography.org/database/a/section/85/article/23/"
+    },
+    {
+      "id": "sc-loc-source-kaichengloc",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "《唐中宗时国子监制度成熟 延续千年至清朝废科举时》",
+      "creators": [
+        "人民日报海外版"
+      ],
+      "sourceType": "research",
+      "url": "https://culture.people.com.cn/n/2014/0217/c172318-24377894.html"
+    },
+    {
+      "id": "sc-loc-source-khitan",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "辽庆陵考古研究",
+      "creators": [
+        "故宫博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/4796/T00128_00.pdf"
+    },
+    {
+      "id": "sc-loc-source-liangzhou",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "《武威行》",
+      "creators": [
+        "宿白"
+      ],
+      "sourceType": "research",
+      "url": "https://www.sohu.com/a/891529826_121124776"
+    },
+    {
+      "id": "sc-loc-source-dila",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "title": "法鼓文理学院地名规范资料库",
+      "creators": [
+        "法鼓文理学院"
+      ],
+      "sourceType": "dataset",
+      "url": "https://authority.dila.edu.tw/place/"
+    },
+    {
       "id": "sc-e-source-xunzi",
       "createdAt": "2026-11-08T10:00:00Z",
       "updatedAt": "2026-11-08T10:00:00Z",
@@ -7277,6 +8348,285 @@
     }
   ],
   "editions": [
+    {
+      "id": "sc-loc-edition-dayuding",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-dayuding",
+      "label": "宝鸡市文物局《首批禁止出国（境）展览文物——大盂鼎》",
+      "url": "https://wwj.baoji.gov.cn/col1892/col17273/202412/t20241216_904702.html"
+    },
+    {
+      "id": "sc-loc-edition-stone",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-stone",
+      "label": "故宫讲坛《第一百一十三讲》",
+      "url": "https://www.dpm.org.cn/gugongforum/detail/245912.html"
+    },
+    {
+      "id": "sc-loc-edition-yunmengloc",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-yunmengloc",
+      "label": "《睡虎遗墨：简牍里的凡人悲欢》",
+      "url": "https://www.eeo.com.cn/2026/0604/901889.shtml"
+    },
+    {
+      "id": "sc-loc-edition-juyan",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-juyan",
+      "label": "《居延漢代烽燧・城邑遺址等踏查記》",
+      "url": "https://yohey.w.waseda.jp/wp-content/uploads/2024/04/shizhao2007033.pdf"
+    },
+    {
+      "id": "sc-loc-edition-juyanihp",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-juyanihp",
+      "label": "《居延漢簡──漢帝國的防衛線》",
+      "url": "https://museum.sinica.edu.tw/exhibitions/38/"
+    },
+    {
+      "id": "sc-loc-edition-taixue",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-taixue",
+      "label": "故宫博物院《黄易与东汉熹平石经》",
+      "url": "https://www.dpm.org.cn/study_detail/100168.html"
+    },
+    {
+      "id": "sc-loc-edition-cao",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-cao",
+      "label": "《合阳县志》",
+      "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/wns_16202/201405/P020240923620886329413.pdf"
+    },
+    {
+      "id": "sc-loc-edition-zhang",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-zhang",
+      "label": "《京杭运河东平卷》",
+      "url": "https://shandong-chorography.org/database/f063/section/38/article/34/"
+    },
+    {
+      "id": "sc-loc-edition-duobaogaz",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-duobaogaz",
+      "label": "山东省情资料库·颜真卿库",
+      "url": "https://shandong-chorography.org/database/a/section/85/article/23/"
+    },
+    {
+      "id": "sc-loc-edition-kaicheng",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-b-source-beilin",
+      "label": "西安碑林博物馆《古本之终 今本之祖——唐〈开成石经〉盛大出版》",
+      "url": "https://www.beilin-museum.com/index.php?a=index&aid=1474&c=View&m=home"
+    },
+    {
+      "id": "sc-loc-edition-kaichengloc",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-kaichengloc",
+      "label": "《唐中宗时国子监制度成熟 延续千年至清朝废科举时》",
+      "url": "https://culture.people.com.cn/n/2014/0217/c172318-24377894.html"
+    },
+    {
+      "id": "sc-loc-edition-khitan",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-khitan",
+      "label": "辽庆陵考古研究",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/4796/T00128_00.pdf"
+    },
+    {
+      "id": "sc-loc-edition-liangzhou",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-liangzhou",
+      "label": "《武威行》",
+      "url": "https://www.sohu.com/a/891529826_121124776"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q14791676",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q14791676 · 陵阳街道 · P625 · oldid 2526607518",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526607518"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q13693604",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q13693604 · 陈仓贾村镇 · P625 · oldid 2523441112",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2523441112"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q11060287",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q11060287 · 眉县常兴镇 · P625 · oldid 2523419946",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2523419946"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q198067",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q198067 · 周原遗址 · P625 · oldid 2517402221",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2517402221"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q1201619",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q1201619 · 凤翔区 · P625 · oldid 2526579361",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526579361"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q133309386",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q133309386 · 宝鸡石鼓山商周墓地 · P625 · oldid 2516031744",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2516031744"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q10887384",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q10887384 · 侯马晋国遗址 · P625 · oldid 2541476152",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2541476152"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q17041177",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q17041177 · 纪山楚墓群 · P625 · oldid 2515984135",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2515984135"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q10881247",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q10881247 · 云梦站 · P625 · oldid 2555246373",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2555246373"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q11133430",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q11133430 · 汉魏洛阳故城 · P625 · oldid 2474740835",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2474740835"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q11147625",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q11147625 · 合阳洽川镇 · P625 · oldid 2523436014",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2523436014"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q11086918",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q11086918 · 东平旧县乡 · P625 · oldid 2526567875",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526567875"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q11131546",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q11131546 · 西安永宁门 · P625 · oldid 2405146713",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2405146713"
+    },
+    {
+      "id": "sc-loc-edition-wd-Q24835549",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-a-source-wikidata",
+      "label": "Wikidata Q24835549 · 辽庆陵 · P625 · oldid 2515991911",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2515991911"
+    },
+    {
+      "id": "sc-loc-edition-dila-PL000000042321",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "sc-loc-source-dila",
+      "label": "PL000000042321 · 千福寺",
+      "url": "https://authority.dila.edu.tw/place/search.php?code=PL000000042321"
+    },
+    {
+      "id": "sc-loc-edition-hvd_115963",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "chgis-tgaz",
+      "label": "CHGIS TGAZ hvd_115963 · 西凉府（960—1277）",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_115963"
+    },
+    {
+      "id": "sc-loc-edition-hvd_40239",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "chgis-tgaz",
+      "label": "CHGIS TGAZ hvd_40239 · 建阳县（688—1259）",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_40239"
+    },
+    {
+      "id": "sc-loc-edition-hvd_40240",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "sourceId": "chgis-tgaz",
+      "label": "CHGIS TGAZ hvd_40240 · 嘉禾县（1260—1279）",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_40240"
+    },
     {
       "id": "sc-e-edition-xunzi-jiebi",
       "createdAt": "2026-11-08T10:00:00Z",
@@ -8344,6 +9694,347 @@
     }
   ],
   "evidence": [
+    {
+      "id": "sc-loc-evidence-dawenkou-signs",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-dawenkou-signs",
+      "editionId": "sc-loc-edition-wd-Q14791676",
+      "locator": "Q14791676 · P625 · oldid 2526607518",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526607518"
+    },
+    {
+      "id": "sc-loc-evidence-he-zun",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-he-zun",
+      "editionId": "sc-loc-edition-wd-Q13693604",
+      "locator": "Q13693604 · P625 · oldid 2523441112",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2523441112"
+    },
+    {
+      "id": "sc-loc-evidence-da-yu-ding",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-da-yu-ding",
+      "editionId": "sc-loc-edition-wd-Q11060287",
+      "locator": "Q11060287 · P625 · oldid 2523419946",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2523419946"
+    },
+    {
+      "id": "sc-loc-evidence-da-yu-ding-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-da-yu-ding",
+      "editionId": "sc-loc-edition-dayuding",
+      "locator": "2024-12-16·第5项大盂鼎·出土段",
+      "relation": "supports",
+      "url": "https://wwj.baoji.gov.cn/col1892/col17273/202412/t20241216_904702.html"
+    },
+    {
+      "id": "sc-loc-evidence-mao-gong-ding",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-mao-gong-ding",
+      "editionId": "sc-loc-edition-wd-Q198067",
+      "locator": "Q198067 · P625 · oldid 2517402221",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2517402221"
+    },
+    {
+      "id": "sc-loc-evidence-san-shi-pan",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-san-shi-pan",
+      "editionId": "sc-loc-edition-wd-Q1201619",
+      "locator": "Q1201619 · P625 · oldid 2526579361",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526579361"
+    },
+    {
+      "id": "sc-loc-evidence-stone-drums",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-stone-drums",
+      "editionId": "sc-loc-edition-wd-Q133309386",
+      "locator": "Q133309386 · P625 · oldid 2516031744",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2516031744"
+    },
+    {
+      "id": "sc-loc-evidence-stone-drums-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-stone-drums",
+      "editionId": "sc-loc-edition-stone",
+      "locator": "第一百一十三讲·陈仓山发现段",
+      "relation": "supports",
+      "url": "https://www.dpm.org.cn/gugongforum/detail/245912.html"
+    },
+    {
+      "id": "sc-loc-evidence-houma-covenants",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-houma-covenants",
+      "editionId": "sc-loc-edition-wd-Q10887384",
+      "locator": "Q10887384 · P625 · oldid 2541476152",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2541476152"
+    },
+    {
+      "id": "sc-loc-evidence-guodian-slips",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-guodian-slips",
+      "editionId": "sc-loc-edition-wd-Q17041177",
+      "locator": "Q17041177 · P625 · oldid 2515984135",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2515984135"
+    },
+    {
+      "id": "sc-loc-evidence-shuihudi-slips",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-shuihudi-slips",
+      "editionId": "sc-loc-edition-wd-Q10881247",
+      "locator": "Q10881247 · P625 · oldid 2555246373",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2555246373"
+    },
+    {
+      "id": "sc-loc-evidence-shuihudi-slips-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-shuihudi-slips",
+      "editionId": "sc-loc-edition-yunmengloc",
+      "locator": "睡虎地墓地与睡虎路、云梦火车站方位段",
+      "relation": "supports",
+      "url": "https://www.eeo.com.cn/2026/0604/901889.shtml"
+    },
+    {
+      "id": "sc-loc-evidence-juyan-slips",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-juyan-slips",
+      "editionId": "sc-loc-edition-juyan",
+      "locator": "《長江流域文化研究所年報》第5号（2007）·GPS坐标表·A8 EP 破城子城址行",
+      "relation": "supports",
+      "url": "https://yohey.w.waseda.jp/wp-content/uploads/2024/04/shizhao2007033.pdf"
+    },
+    {
+      "id": "sc-loc-evidence-juyan-slips-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-juyan-slips",
+      "editionId": "sc-loc-edition-juyanihp",
+      "locator": "展览38·1930至1931年发掘及A8、A32、A33、A35出土点段",
+      "relation": "supports",
+      "url": "https://museum.sinica.edu.tw/exhibitions/38/"
+    },
+    {
+      "id": "sc-loc-evidence-xiping-classics",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-xiping-classics",
+      "editionId": "sc-loc-edition-wd-Q11133430",
+      "locator": "Q11133430 · P625 · oldid 2474740835",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2474740835"
+    },
+    {
+      "id": "sc-loc-evidence-xiping-classics-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-xiping-classics",
+      "editionId": "sc-loc-edition-taixue",
+      "locator": "太学讲堂东西两侧及太学村段",
+      "relation": "supports",
+      "url": "https://www.dpm.org.cn/study_detail/100168.html"
+    },
+    {
+      "id": "sc-loc-evidence-cao-quan-stele",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-cao-quan-stele",
+      "editionId": "sc-loc-edition-wd-Q11147625",
+      "locator": "Q11147625 · P625 · oldid 2523436014",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2523436014"
+    },
+    {
+      "id": "sc-loc-evidence-cao-quan-stele-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-cao-quan-stele",
+      "editionId": "sc-loc-edition-cao",
+      "locator": "第一编·自然地理·水文·洽水及莘里村段",
+      "relation": "supports",
+      "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/wns_16202/201405/P020240923620886329413.pdf"
+    },
+    {
+      "id": "sc-loc-evidence-zhang-qian-stele",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-zhang-qian-stele",
+      "editionId": "sc-loc-edition-wd-Q11086918",
+      "locator": "Q11086918 · P625 · oldid 2526567875",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526567875"
+    },
+    {
+      "id": "sc-loc-evidence-zhang-qian-stele-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-zhang-qian-stele",
+      "editionId": "sc-loc-edition-zhang",
+      "locator": "第九节·古石刻·国宝《张迁碑》",
+      "relation": "supports",
+      "url": "https://shandong-chorography.org/database/f063/section/38/article/34/"
+    },
+    {
+      "id": "sc-loc-evidence-duobao-pagoda-stele",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-duobao-pagoda-stele",
+      "editionId": "sc-loc-edition-dila-PL000000042321",
+      "locator": "PL000000042321 · 经纬度（估计值）及唐西京安定坊注解",
+      "relation": "supports",
+      "url": "https://authority.dila.edu.tw/place/search.php?code=PL000000042321"
+    },
+    {
+      "id": "sc-loc-evidence-duobao-pagoda-stele-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-duobao-pagoda-stele",
+      "editionId": "sc-loc-edition-duobaogaz",
+      "locator": "颜真卿库·多宝塔碑·安定坊千福寺段",
+      "relation": "supports",
+      "url": "https://shandong-chorography.org/database/a/section/85/article/23/"
+    },
+    {
+      "id": "sc-loc-evidence-kaicheng-classics",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-kaicheng-classics",
+      "editionId": "sc-loc-edition-wd-Q11131546",
+      "locator": "Q11131546 · P625 · oldid 2405146713",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2405146713"
+    },
+    {
+      "id": "sc-loc-evidence-kaicheng-classics-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-kaicheng-classics",
+      "editionId": "sc-loc-edition-kaicheng",
+      "locator": "条目1474·务本坊国子监及宋时迁移段",
+      "relation": "supports",
+      "url": "https://www.beilin-museum.com/index.php?a=index&aid=1474&c=View&m=home"
+    },
+    {
+      "id": "sc-loc-evidence-kaicheng-classics-3",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-kaicheng-classics",
+      "editionId": "sc-loc-edition-kaichengloc",
+      "locator": "务本坊位置及今西安城永宁门外段",
+      "relation": "supports",
+      "url": "https://culture.people.com.cn/n/2014/0217/c172318-24377894.html"
+    },
+    {
+      "id": "sc-loc-evidence-khitan-elegy",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-khitan-elegy",
+      "editionId": "sc-loc-edition-wd-Q24835549",
+      "locator": "Q24835549 · P625 · oldid 2515991911",
+      "relation": "supports",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2515991911"
+    },
+    {
+      "id": "sc-loc-evidence-khitan-elegy-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-khitan-elegy",
+      "editionId": "sc-loc-edition-khitan",
+      "locator": "辽庆陵各陵概述·辽道宗及宣懿皇后永福陵",
+      "relation": "supports",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/4796/T00128_00.pdf"
+    },
+    {
+      "id": "sc-loc-evidence-liangzhou-stele",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-liangzhou-stele",
+      "editionId": "sc-loc-edition-hvd_115963",
+      "locator": "hvd_115963 · spatial info · 西凉府（960—1277）治所",
+      "relation": "supports",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_115963"
+    },
+    {
+      "id": "sc-loc-evidence-liangzhou-stele-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-liangzhou-stele",
+      "editionId": "sc-loc-edition-liangzhou",
+      "locator": "西夏时期的凉州遗迹·感通塔碑及清应寺段",
+      "relation": "supports",
+      "url": "https://www.sohu.com/a/891529826_121124776"
+    },
+    {
+      "id": "sc-loc-evidence-song-edition-yijing",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-song-edition-yijing",
+      "editionId": "sc-loc-edition-hvd_40239",
+      "locator": "hvd_40239 · spatial info · 建阳县（688—1259）治所",
+      "relation": "supports",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_40239"
+    },
+    {
+      "id": "sc-loc-evidence-song-edition-yijing-2",
+      "createdAt": "2026-11-09T03:43:43Z",
+      "updatedAt": "2026-11-09T03:43:43Z",
+      "importBatchId": "sc-artifact-locations-v1",
+      "claimId": "sc-loc-claim-song-edition-yijing",
+      "editionId": "sc-loc-edition-hvd_40240",
+      "locator": "hvd_40240 · spatial info · 嘉禾县（1260—1279）治所",
+      "relation": "supports",
+      "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_40240"
+    },
     {
       "id": "sc-e-evidence-cangjie-xunzi",
       "createdAt": "2026-11-08T10:00:00Z",
@@ -11890,6 +13581,39 @@
     }
   ],
   "batches": [
+    {
+      "id": "sc-artifact-locations-v1",
+      "importedAt": "2026-11-09T03:43:43Z",
+      "method": "核对馆藏著录、地方志与考古研究所记出土地或原立地；坐标取公开地名资料、遗址测量记录或有据可核的邻近参照。Wikidata 固定修订号；inputs 保存实际下载的 JSON、HTML 或 PDF 字节的 SHA-256。",
+      "inputs": {
+        "dayuding · https://wwj.baoji.gov.cn/col1892/col17273/202412/t20241216_904702.html": "1101fddeaf4a970062467419db452eef107a41fb9f4f89f01e6519508a7b89c5",
+        "stone · https://www.dpm.org.cn/gugongforum/detail/245912.html": "ea74e2b40f3ba0b7230c859bd2cac9818c8d1b98a9bb26b038c028b43f8bccc0",
+        "taixue · https://www.dpm.org.cn/study_detail/100168.html": "52ba4b12dafa6f01cdc89b352f0e01ea4b759d8965a2bb000a58103b40473fe6",
+        "cao · https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/wns_16202/201405/P020240923620886329413.pdf": "8167d10dd34919b792749d54171c36aac5f206bb54c3fe1f360877d21837ea83",
+        "zhang · https://shandong-chorography.org/database/f063/section/38/article/34/": "31e55fedfab4bfb3b54a01a05fdbe8290fb3e64ab5164481ba5649f555e2f312",
+        "duobaogaz · https://shandong-chorography.org/database/a/section/85/article/23/": "a6b19fc43b7832175f1eb475129f49cd0e09946e4acdf73fcb2d84809b363d26",
+        "khitan · https://www.dpm.org.cn/Uploads/pdf/4796/T00128_00.pdf": "941b92dd59b16c93b955d82842062cf490ac8ccc6a349e998fe2f392c9d2f7d7",
+        "Q14791676@revision=2526607518 · EntityData JSON": "0f6f21a57bd31eb4debd529f9a3ce1f0c644b4c460dbb9a4101df22353a5ecdd",
+        "Q13693604@revision=2523441112 · EntityData JSON": "92e5f08dee9a677e84eaf7d63be4cf53747e31ac62105ee93a1006e0faafa6cf",
+        "Q11060287@revision=2523419946 · EntityData JSON": "a4019073944f581b6b614732e27e8385ab827cd10b749f08edcd3fbfccb0ca3b",
+        "Q198067@revision=2517402221 · EntityData JSON": "f849bf6201505b72a0acf9c9978a43e719b994104182bddf6fbc56f5d44238bc",
+        "Q1201619@revision=2526579361 · EntityData JSON": "48d0673ae2404aed07f7b03ff0df656429ad48f3eb89cccce8cbe6c6b90133a1",
+        "Q133309386@revision=2516031744 · EntityData JSON": "1a3479e2e196b3546741c4e8cc4d75df9ca06452b8e6d320dbd1e6ee4d9e6947",
+        "Q10887384@revision=2541476152 · EntityData JSON": "ced13a561b8ac4a162f5d61d79726c6e749d37cd716ef41516d15e4c1d5646db",
+        "Q17041177@revision=2515984135 · EntityData JSON": "7688f9192a6cb28b93473611c0cbcb72de046850bd6f953e6f114d27adc8187b",
+        "Q10881247@revision=2555246373 · EntityData JSON": "262db9d0f207dd5986b1db1c0d1fc32290a64eca4d5867c1f7e79f9d6bc05f94",
+        "Q11133430@revision=2474740835 · EntityData JSON": "db84c7c3ff838423779fc41ca8d435885f2fe8feb4e2f86eab42067a31534fbb",
+        "Q11147625@revision=2523436014 · EntityData JSON": "bfb0abd07e765e8e6cd7da17571ea9d41bc18754e9607ccb6bce3eaec46fe8af",
+        "Q11086918@revision=2526567875 · EntityData JSON": "4e70a15afb9e078598f9478c049580a0e47a7a22adbce5fc1c9a9400f1aa1f4a",
+        "Q11131546@revision=2405146713 · EntityData JSON": "32f816ed07b773e6354c97d24794b371ce8c6e40c50b2aac43e67f21c6193bca",
+        "Q24835549@revision=2515991911 · EntityData JSON": "711f042a64bf511383bc3362cb9fbdb07e9968cadfb872a2487a83250bc37b8c",
+        "PL000000042321 · HTML": "a5a65d3abf481af5473fe8251585f6c12e3e727af78e3fda2849b9e7a81653a2",
+        "hvd_115963 · TGAZ JSON": "4433c386f6b1c25c064b0f264d8963ddd985e337d8d4c0614276d4cb5fb99dac",
+        "hvd_40239 · TGAZ JSON": "32f177bc6d772302904f232fc4c9bd24088d1495e30fe6c2bd5d10ecc5d7f886",
+        "hvd_40240 · TGAZ JSON": "29778e47934f18ca417311875167bd987c3f176df0b85094e7995015f2cd29c8"
+      },
+      "note": "各点均为近似位置，主张标明对应遗址、行政范围或邻近参照。足迹沿用器物制作或刊立年代。居延汉简以破城子代表多处出土点，建刊本采用已著录的刊印地。平复帖、兰亭序神龙本和大都会 1993.256 号八思巴文铁牌的出土地或原立地未核实，足迹留空。"
+    },
     {
       "id": "sc-e-batch-transmitted-v1",
       "importedAt": "2026-11-08T10:00:00Z",
