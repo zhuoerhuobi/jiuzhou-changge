@@ -105,7 +105,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 **图片。** Media 挂在对象上，分两种。页面上展示的图片存进仓库：`file` 是相对 `apps/web/public` 的路径（`media/<专题或批次>/<名称>.webp`），由 `uv run scripts/fetch_media.py` 从 `sourceUrl`（原图文件地址）下载，转为长边不超过 1600px 的 WebP、去掉元数据；`license` 必填，照来源页原样记录。`primary` 标记对象的主图，每个对象至多一张。长篇文章、馆藏图集等图很多的页面不下载，只记 `pageUrl`，`kind` 为 article 或 gallery，界面以外链打开。`pageUrl`、`sourceUrl` 均须 https；`caption` 平实写明是什么、年代、出土地或藏处。导入时检查 file 指向的图片已在仓库里，同一文件不被两条记录共用。
 
-关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空；所据篇章的版本与来源并入 editions、sources）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称。
+关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空；所据篇章的版本与来源并入 editions、sources）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称；另返回 `topics`：对象所在的专题树节点 `{topicId, title, nodeId, nodeName, via}`，对象本身是节点时 via 为空，作为某节点对象的例证时 via 为该节点对象的 ID。
 
 ## 历代年表
 

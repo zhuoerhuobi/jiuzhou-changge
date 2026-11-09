@@ -215,6 +215,8 @@ svg { flex-shrink: 0; }
 .passages .source-list { margin-bottom: 4px; }
 .folio-note { margin: 14px 0 0; padding: 9px 12px; font: 400 var(--text-sm)/1.8 var(--font-song); color: var(--ink-2); background: rgba(167, 131, 74, 0.1); border-left: 2px solid var(--ochre); }
 .folio-note b { margin-right: 6px; color: var(--ink); }
+.folio-topics { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 14px; }
+.folio-topics b { margin-right: 0; }
 .source-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .source-list li { display: grid; gap: 2px; padding-left: 16px; position: relative; font: 400 var(--text-md) var(--font-song); }
 .source-list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; border: 1px solid var(--ochre); transform: rotate(45deg); }
@@ -452,6 +454,10 @@ svg { flex-shrink: 0; }
 .map-mark-name { font: 700 12.5px/1.2 var(--font-song); color: var(--ink); white-space: nowrap; text-shadow: 0 0 3px var(--sheet), 0 0 6px var(--sheet); }
 .map-mark.is-trace .map-mark-seal { border-radius: 50%; font-family: var(--font-hei); font-size: 11px; }
 .map-mark:hover .map-mark-name { color: var(--zhu); }
+.map-mark.is-culture .map-mark-seal { border-color: var(--ink-2); font-weight: 400; }
+.map-mark.is-faint { opacity: 0.45; }
+.map-mark.is-faint .map-mark-name { font-weight: 400; }
+.map-mark.is-selected { opacity: 1; }
 .map-mark.is-selected .map-mark-seal { color: #fff3e2; background: var(--zhu); border-color: var(--zhu); }
 .map-mark.is-selected .map-mark-name { color: var(--zhu); }
 

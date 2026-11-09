@@ -409,7 +409,24 @@ class KnowledgeStore:
         return {"object": obj, "claims": claims, "evidence": evidence, "editions": editions,
                 "sources": self.many("sources", source_ids),
                 "references": self.many("objects", references),
-                "description": description}
+                "description": description, "topics": self.placements(object_id)}
+
+    def placements(self, object_id: str) -> list[dict[str, Any]]:
+        """Topic tree nodes holding this object, directly or through an exemplified_by relation."""
+        hosts = {row[0] for row in self.connection.execute(
+            "SELECT from_id FROM relations WHERE relation_type='exemplified_by' AND to_id=?",
+            (object_id,),
+        )}
+        result = []
+        for topic in self.listing("topics"):
+            for node in topic["nodes"]:
+                target = node.get("objectId")
+                if target == object_id or target in hosts:
+                    host = self.get("objects", target) or {}
+                    result.append({"topicId": topic["id"], "title": topic["title"],
+                                   "nodeId": node["id"], "nodeName": host.get("name", target),
+                                   "via": None if target == object_id else target})
+        return result
 
 
     def claim_page(self, *, start: int | None, end: int | None, types: list[str] | None,
