@@ -419,7 +419,7 @@ class KnowledgeStore:
         )}
         result = []
         for topic in self.listing("topics"):
-            for node in topic["nodes"]:
+            for node in topic.get("nodes", []):
                 target = node.get("objectId")
                 if target == object_id or target in hosts:
                     host = self.get("objects", target) or {}
@@ -624,8 +624,11 @@ class KnowledgeStore:
         """Topics for the civilisation plates, with node count and the years the tree spans."""
         result = []
         for topic in self.listing("topics"):
-            years = [year for node in topic["nodes"] if (year := self.node_year(node)) is not None]
-            result.append({**topic, "nodeCount": len(topic["nodes"]),
+            nodes = topic.get("nodes", [])
+            if not nodes and not topic["sections"]:
+                continue
+            years = [year for node in nodes if (year := self.node_year(node)) is not None]
+            result.append({**topic, "nodes": nodes, "nodeCount": len(nodes),
                            "startYear": min(years, default=None),
                            "endYear": max(years, default=None)})
         return sorted(result, key=lambda item: (
@@ -636,7 +639,10 @@ class KnowledgeStore:
         topic = self.get("topics", ident)
         if topic is None:
             return None
-        node_ids = list(dict.fromkeys(n["objectId"] for n in topic["nodes"] if n.get("objectId")))
+        nodes = topic.get("nodes", [])
+        if not nodes and not topic["sections"]:
+            return None
+        node_ids = list(dict.fromkeys(n["objectId"] for n in nodes if n.get("objectId")))
         marks = ",".join("?" * len(node_ids))
         edges = [row[0] for row in self.connection.execute(
             f"SELECT id FROM relations WHERE relation_type IN ('evolved_into','influenced') "
@@ -650,7 +656,7 @@ class KnowledgeStore:
         exemplar_ids = [item["toId"] for item in relations
                         if item["relationType"] == "exemplified_by"]
         claims = self.many("claims", [
-            *[cid for part in [*topic["sections"], *topic["nodes"]] for cid in part["claimIds"]],
+            *[cid for part in [*topic["sections"], *nodes] for cid in part["claimIds"]],
             *[cid for item in relations for cid in item["claimIds"]],
         ])
         evidence = self.many("evidence", [eid for claim in claims for eid in claim["evidenceIds"]])
@@ -660,13 +666,13 @@ class KnowledgeStore:
         for other in self.listing("topics"):
             if other["id"] == ident:
                 continue
-            for node in other["nodes"]:
+            for node in other.get("nodes", []):
                 if node.get("objectId") in pictured:
                     others.setdefault(node["objectId"], []).append(
                         {"topicId": other["id"], "title": other["title"], "nodeId": node["id"]})
         return {
-            "topic": topic,
-            "years": {node["id"]: self.node_year(node) for node in topic["nodes"]},
+            "topic": {**topic, "nodes": nodes},
+            "years": {node["id"]: self.node_year(node) for node in nodes},
             "objects": self.many("objects", [*topic["objectIds"], *node_ids, *exemplar_ids,
                                              *[claim["subjectId"] for claim in claims]]),
             "relations": relations, "claims": claims, "evidence": evidence, "editions": editions,

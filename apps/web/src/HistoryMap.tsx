@@ -113,7 +113,7 @@ const mapStyle: StyleSpecification = {
 /** 地图印记：事件（事）、人物经历（编号）、文明对象（类型印，如物、文）；faint 为读专题时本年之外的落点。 */
 export interface MapMark { key: string; objectId: string; lngLat: [number, number]; kind: 'event' | 'trace' | 'culture'; label: string; note?: string; order?: number; seal?: string; faint?: boolean; approximate: boolean; selected: boolean }
 
-export interface FocusRequest { bounds?: [number, number, number, number]; point?: [number, number]; zoom?: number; nonce: number; maximumZoom?: number }
+export interface FocusRequest { bounds?: [number, number, number, number]; point?: [number, number]; zoom?: number; nonce: number; maximumZoom?: number; fitVisibleMap?: boolean }
 interface Props {
   places: HistoricalPlace[];
   territories: Territory[];
@@ -490,14 +490,25 @@ export function HistoryMap(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready || !focusRequest) return;
-    const padding = latest.current.padding;
-    if (focusRequest.point) {
-      latest.current.onCamera({ lng: focusRequest.point[0], lat: focusRequest.point[1], zoom: Math.max(map.getZoom(), focusRequest.zoom || 6) });
+    const point = focusRequest.point;
+    const pointZoom = Math.max(map.getZoom(), focusRequest.zoom || 6);
+    if (point && !focusRequest.fitVisibleMap) {
+      latest.current.onCamera({ lng: point[0], lat: point[1], zoom: pointZoom });
       return;
     }
-    if (!focusRequest.bounds) return;
-    const [west, south, east, north] = focusRequest.bounds;
-    const target = map.cameraForBounds([[west, south], [east, north]], { padding, maxZoom: focusRequest.maximumZoom || 6 });
+    const bounds = focusRequest.bounds ?? (point ? [...point, ...point] : null);
+    if (!bounds) return;
+    const [west, south, east, north] = bounds;
+    let padding = latest.current.padding;
+    if (point) {
+      const canvas = map.getContainer();
+      const tree = canvas.closest('.atlas-app')?.querySelector<HTMLElement>('.lens-sheet.is-tree');
+      // 节点的卷宗可能还在取数，先给即将展开的面板留出位置。
+      padding = canvas.clientWidth >= 900 && tree
+        ? { ...padding, left: tree.offsetLeft + tree.offsetWidth + 24, right: 448 }
+        : { ...padding, bottom: Math.ceil(window.innerHeight * 0.52) + 96 };
+    }
+    const target = map.cameraForBounds([[west, south], [east, north]], { padding, maxZoom: point ? pointZoom : focusRequest.maximumZoom || 6 });
     if (!target || target.center === undefined || target.zoom === undefined) return;
     const center = LngLat.convert(target.center);
     latest.current.onCamera({ lng: Number(center.lng.toFixed(4)), lat: Number(center.lat.toFixed(4)), zoom: Number(Math.max(map.getMinZoom(), target.zoom).toFixed(2)) });
@@ -513,6 +524,7 @@ export function HistoryMap(props: Props) {
       if (!marker) {
         const element = document.createElement('button');
         element.type = 'button';
+        element.classList.add('map-mark');
         const seal = document.createElement('span');
         seal.className = 'map-mark-seal';
         const name = document.createElement('span');
@@ -522,7 +534,11 @@ export function HistoryMap(props: Props) {
         marker = new Marker({ element, anchor: 'left', offset: [-11, 0] }).setLngLat(mark.lngLat).addTo(map);
       }
       const element = marker.getElement();
-      element.className = `map-mark is-${mark.kind}${mark.approximate ? ' is-approx' : ''}${mark.faint ? ' is-faint' : ''}${mark.selected ? ' is-selected' : ''}`;
+      // MapLibre 在同一元素上维护定位类，更新印记样式时要保留它们。
+      for (const kind of ['event', 'trace', 'culture']) element.classList.toggle(`is-${kind}`, mark.kind === kind);
+      element.classList.toggle('is-approx', mark.approximate);
+      element.classList.toggle('is-faint', Boolean(mark.faint));
+      element.classList.toggle('is-selected', mark.selected);
       element.title = [mark.label, mark.note, mark.approximate ? '近似点位' : ''].filter(Boolean).join(' · ');
       element.dataset.objectId = mark.objectId;
       element.querySelector('.map-mark-seal')!.textContent = mark.kind === 'trace' ? String(mark.order ?? '') : mark.kind === 'culture' ? mark.seal || '物' : '事';
