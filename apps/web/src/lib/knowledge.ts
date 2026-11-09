@@ -63,7 +63,9 @@ export interface Source { id: string; title: string; creators: string[]; sourceT
 /** 对象概述：整理文字，只概括所引主张。 */
 export interface Passage { editionId: string; locator: string }
 export interface ObjectDescription { id: string; objectId: string; text: string; claimIds: string[]; passages?: Passage[] }
-export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null }
+/** 对象在专题树中的位置：本身是节点（via 为空），或是某节点对象的例证。 */
+export interface TopicPlacement { topicId: string; title: string; nodeId: string; nodeName: string; via?: string | null }
+export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null; topics?: TopicPlacement[] }
 export interface Participation { role: string; sideId?: string | null }
 export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
 /** 相邻对象的短属性（庙号、年号、称号），供世系等列表直接显示。 */
@@ -384,6 +386,11 @@ function isTimeline(value: unknown): value is TimelinePage {
 /** 本年有明确时间的事件点位；不沿用邻年位置。 */
 export function useEventPoints(year: number) {
   return useJson(`/api/v1/footprints?year=${year}&types=event`, isPoints);
+}
+
+/** 本年有点位的文明对象：器物与遗址、思想与文化。 */
+export function useCulturePoints(year: number) {
+  return useJson(`/api/v1/footprints?year=${year}&types=artifact,culture`, isPoints);
 }
 
 /** 区间内的事件条目（闭区间相交），供时间脊事件轨与此刻签使用。 */

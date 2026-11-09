@@ -110,7 +110,8 @@ const mapStyle: StyleSpecification = {
  * 地图上的对象印记。event：本年事件，纸签墨印"事"；trace：聚焦人物时其经历的编号点，不连线。
  * approximate 的点外加虚线晕，表示只是大致位置。
  */
-export interface MapMark { key: string; objectId: string; lngLat: [number, number]; kind: 'event' | 'trace'; label: string; note?: string; order?: number; approximate: boolean; selected: boolean }
+/** 地图印记：事件（事）、人物经历（编号）、文明对象（类型印，如物、文）；faint 为读专题时本年之外的落点。 */
+export interface MapMark { key: string; objectId: string; lngLat: [number, number]; kind: 'event' | 'trace' | 'culture'; label: string; note?: string; order?: number; seal?: string; faint?: boolean; approximate: boolean; selected: boolean }
 
 export interface FocusRequest { bounds?: [number, number, number, number]; point?: [number, number]; zoom?: number; nonce: number; maximumZoom?: number }
 interface Props {
@@ -521,10 +522,10 @@ export function HistoryMap(props: Props) {
         marker = new Marker({ element, anchor: 'left', offset: [-11, 0] }).setLngLat(mark.lngLat).addTo(map);
       }
       const element = marker.getElement();
-      element.className = `map-mark is-${mark.kind}${mark.approximate ? ' is-approx' : ''}${mark.selected ? ' is-selected' : ''}`;
+      element.className = `map-mark is-${mark.kind}${mark.approximate ? ' is-approx' : ''}${mark.faint ? ' is-faint' : ''}${mark.selected ? ' is-selected' : ''}`;
       element.title = [mark.label, mark.note, mark.approximate ? '近似点位' : ''].filter(Boolean).join(' · ');
       element.dataset.objectId = mark.objectId;
-      element.querySelector('.map-mark-seal')!.textContent = mark.kind === 'trace' ? String(mark.order ?? '') : '事';
+      element.querySelector('.map-mark-seal')!.textContent = mark.kind === 'trace' ? String(mark.order ?? '') : mark.kind === 'culture' ? mark.seal || '物' : '事';
       element.querySelector('.map-mark-name')!.textContent = mark.kind === 'trace' && mark.note ? `${mark.label} ${mark.note}` : mark.label;
       marker.setLngLat(mark.lngLat);
       next.set(mark.key, marker);
