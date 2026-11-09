@@ -513,6 +513,7 @@ export function HistoryMap(props: Props) {
       if (!marker) {
         const element = document.createElement('button');
         element.type = 'button';
+        element.classList.add('map-mark');
         const seal = document.createElement('span');
         seal.className = 'map-mark-seal';
         const name = document.createElement('span');
@@ -522,7 +523,11 @@ export function HistoryMap(props: Props) {
         marker = new Marker({ element, anchor: 'left', offset: [-11, 0] }).setLngLat(mark.lngLat).addTo(map);
       }
       const element = marker.getElement();
-      element.className = `map-mark is-${mark.kind}${mark.approximate ? ' is-approx' : ''}${mark.faint ? ' is-faint' : ''}${mark.selected ? ' is-selected' : ''}`;
+      // MapLibre 在同一元素上维护定位类，更新印记样式时要保留它们。
+      for (const kind of ['event', 'trace', 'culture']) element.classList.toggle(`is-${kind}`, mark.kind === kind);
+      element.classList.toggle('is-approx', mark.approximate);
+      element.classList.toggle('is-faint', Boolean(mark.faint));
+      element.classList.toggle('is-selected', mark.selected);
       element.title = [mark.label, mark.note, mark.approximate ? '近似点位' : ''].filter(Boolean).join(' · ');
       element.dataset.objectId = mark.objectId;
       element.querySelector('.map-mark-seal')!.textContent = mark.kind === 'trace' ? String(mark.order ?? '') : mark.kind === 'culture' ? mark.seal || '物' : '事';
