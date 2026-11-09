@@ -68,15 +68,16 @@ function Plates({ topics, onTopic }: { topics: TopicListing[]; onTopic: (id: str
 
 /* ---------- 专题树 ---------- */
 
-const ROW = 60;
+const ROW = 106;
 const LANE = 112;
-const NODE_W = 102;
-const NODE_H = 42;
-const GUTTER = 34;
+const GUTTER = 38;
+const MEDAL = 46;
+const MAIN_MEDAL = 54;
+const TOP = 12;
 
-interface Placed { node: TopicNode; year: number | null; row: number; x: number; y: number; width: number }
+interface Placed { node: TopicNode; year: number | null; row: number; cx: number; cy: number; r: number }
 
-/** 纵轴是时间：同年同排，按时代分段铺横带；列号由专题指定。 */
+/** 纵轴是时间：同年同排，按朝代分段；列号由专题指定。节点是圆形的印，圆心即连线的端点。 */
 function layoutTree(view: TopicView, eras: Chronology['eras'] | undefined) {
   const nodes = view.topic.nodes;
   const yearOf = (node: TopicNode) => view.years[node.id] ?? node.year ?? null;
@@ -94,9 +95,9 @@ function layoutTree(view: TopicView, eras: Chronology['eras'] | undefined) {
       placed.forEach(item => { if (item.row >= row) item.row += 1; });
     }
     span.forEach(lane => rows[row].lanes.add(lane));
-    placed.push({ node, year, row, x: 0, y: 0, width: node.kind === 'question' ? NODE_W + LANE : NODE_W });
+    placed.push({ node, year, row, cx: 0, cy: 0, r: (node.main ? MAIN_MEDAL : MEDAL) / 2 });
   }
-  placed.forEach(item => { item.x = GUTTER + item.node.lane * LANE + 6; item.y = item.row * ROW + 10; });
+  placed.forEach(item => { item.cx = GUTTER + item.node.lane * LANE + LANE / 2; item.cy = item.row * ROW + TOP + MAIN_MEDAL / 2; });
   const lanes = Math.max(0, ...nodes.map(node => node.lane + (node.kind === 'question' ? 2 : 1)));
   const bands: { name: string; from: number; to: number }[] = [];
   rows.forEach((row, index) => {
@@ -110,7 +111,8 @@ function layoutTree(view: TopicView, eras: Chronology['eras'] | undefined) {
 
 /** 当前年份在树里的纵向位置：在相邻两排之间按年份插值。 */
 function cursorY(rows: { year: number | null }[], year: number) {
-  const dated = rows.map((row, index) => ({ year: row.year, y: index * ROW + 10 + NODE_H / 2 })).filter(item => item.year !== null) as { year: number; y: number }[];
+  const centre = (index: number) => index * ROW + TOP + MAIN_MEDAL / 2;
+  const dated = rows.map((row, index) => ({ year: row.year, y: centre(index) })).filter(item => item.year !== null) as { year: number; y: number }[];
   if (!dated.length) return null;
   if (year < dated[0].year) return dated[0].y - ROW / 2;
   for (let i = 0; i < dated.length - 1; i += 1) {
@@ -121,10 +123,28 @@ function cursorY(rows: { year: number | null }[], year: number) {
   return year === last.year ? last.y : last.y + ROW / 2;
 }
 
+/** 节点的小图：对象自己的主图，没有时取第一件例证的图。 */
+function thumbnails(view: TopicView) {
+  const files = new Map<string, string>();
+  for (const item of [...view.media].sort((a, b) => Number(b.primary) - Number(a.primary))) {
+    if (item.file && !files.has(item.objectId)) files.set(item.objectId, item.file);
+  }
+  const result = new Map<string, string>();
+  for (const node of view.topic.nodes) {
+    if (!node.objectId) continue;
+    const own = files.get(node.objectId);
+    const example = view.relations.find(item => item.relationType === 'exemplified_by' && item.fromId === node.objectId && files.has(item.toId));
+    const file = own || (example ? files.get(example.toId) : undefined);
+    if (file) result.set(node.id, file);
+  }
+  return result;
+}
+
 function TopicTree({ view, registry, year, eras, selected, onNode }: {
   view: TopicView; registry: ObjectTypeRegistry | null; year: number; eras: Chronology['eras'] | undefined; selected: string; onNode: (node: TopicNode) => void;
 }) {
   const layout = useMemo(() => layoutTree(view, eras), [view, eras]);
+  const thumbs = useMemo(() => thumbnails(view), [view]);
   const [asked, setAsked] = useState('');
   const objects = useMemo(() => new Map(view.objects.map(item => [item.id, item])), [view]);
   const claims = useMemo(() => new Map(view.claims.map(item => [item.id, item])), [view]);
@@ -132,9 +152,10 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
   const byNode = new Map(layout.placed.map(item => [item.node.id, item]));
   const edges = view.relations.filter(item => item.relationType !== 'exemplified_by' && byObject.has(item.fromId) && byObject.has(item.toId));
   const cursor = cursorY(layout.rows, year);
-  const curve = (x1: number, y1: number, x2: number, y2: number) => {
-    const bend = Math.max(16, (y2 - y1) / 2);
-    return `M${x1},${y1} C${x1},${y1 + bend} ${x2},${y2 - bend} ${x2},${y2}`;
+  const stroke = (a: Placed, b: Placed) => {
+    const y1 = a.cy + a.r + 24, y2 = b.cy - b.r - 6;
+    const bend = Math.max(18, (y2 - y1) * 0.55);
+    return `M${a.cx},${y1} C${a.cx},${y1 + bend} ${b.cx},${y2 - bend} ${b.cx},${y2}`;
   };
   const question = layout.placed.find(item => item.node.id === asked);
   const box = useRef<HTMLDivElement>(null);
@@ -143,46 +164,62 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
   return <div className="tree-scroll" ref={box}>
     <div className="tree" style={{ width: layout.width, height: layout.height }}>
       <svg className="tree-lines" width={layout.width} height={layout.height} aria-hidden="true">
-        {layout.bands.map((band, index) => <g key={`${band.name}-${band.from}`} className={index % 2 ? 'band is-alt' : 'band'}>
-          <rect x={0} y={band.from * ROW} width={layout.width} height={(band.to - band.from + 1) * ROW + (index === layout.bands.length - 1 ? 16 : 0)} />
+        <defs>
+          <filter id="tree-ink" x="-5%" y="-5%" width="110%" height="110%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" />
+            <feDisplacementMap in="SourceGraphic" scale="2.6" />
+          </filter>
+        </defs>
+        {layout.bands.map((band, index) => <g key={`${band.name}-${band.from}`} className={index % 2 ? 'tree-band is-alt' : 'tree-band'}>
+          <rect x={GUTTER - 6} y={band.from * ROW} width={layout.width - GUTTER + 6} height={(band.to - band.from + 1) * ROW + (index === layout.bands.length - 1 ? 16 : 0)} />
+          {index > 0 && <><line x1={GUTTER - 6} x2={layout.width} y1={band.from * ROW} y2={band.from * ROW} /><path d={`M${GUTTER - 6},${band.from * ROW - 3.5} l3.5,3.5 l-3.5,3.5 l-3.5,-3.5z`} /></>}
         </g>)}
         {layout.placed.filter(item => item.node.kind === 'question').flatMap(item => (item.node.attach || []).map(id => {
           const target = byNode.get(id);
           if (!target) return null;
-          const from = { x: item.x + item.width / 2, y: item.y + NODE_H / 2 };
-          const to = { x: target.x + target.width / 2, y: target.y + NODE_H / 2 };
-          return <line key={`${item.node.id}-${id}`} className="tree-ask" x1={from.x} y1={from.y} x2={to.x} y2={to.y} />;
+          return <line key={`${item.node.id}-${id}`} className="tree-ask" x1={item.cx - LANE / 2 + 18} y1={item.cy} x2={target.cx} y2={target.cy} />;
         }))}
-        {edges.map(edge => {
-          const from = byObject.get(edge.fromId)!, to = byObject.get(edge.toId)!;
-          const interpreted = edge.claimIds.every(id => claims.get(id)?.kind === 'interpretation');
-          return <path key={edge.id} className={`tree-edge ${edge.relationType === 'influenced' ? 'is-influence' : ''} ${interpreted ? 'is-interpreted' : ''}`}
-            d={curve(from.x + NODE_W / 2, from.y + NODE_H, to.x + NODE_W / 2, to.y)} markerEnd="url(#tree-arrow)" />;
-        })}
-        <defs><marker id="tree-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" /></marker></defs>
-        {cursor !== null && <line className="tree-cursor" x1={0} x2={layout.width} y1={cursor} y2={cursor} />}
+        <g filter="url(#tree-ink)">
+          {edges.map(edge => {
+            const from = byObject.get(edge.fromId)!, to = byObject.get(edge.toId)!;
+            const interpreted = edge.claimIds.every(id => claims.get(id)?.kind === 'interpretation');
+            const d = stroke(from, to);
+            const kind = `${edge.relationType === 'influenced' ? 'is-influence' : ''} ${interpreted ? 'is-interpreted' : ''}`;
+            return <g key={edge.id} className={`tree-edge ${kind}`}>
+              <path className="tree-wash" d={d} />
+              <path className="tree-stroke" d={d} />
+              <circle className="tree-dot" cx={to.cx} cy={to.cy - to.r - 4} r={2.4} />
+            </g>;
+          })}
+        </g>
+        {cursor !== null && <line className="tree-cursor" x1={GUTTER - 6} x2={layout.width} y1={cursor} y2={cursor} />}
       </svg>
       {layout.bands.map(band => {
-        const height = (band.to - band.from + 1) * ROW - 12;
+        const height = (band.to - band.from + 1) * ROW - 16;
         return <span key={`${band.name}-${band.from}`} className="tree-era"
-          style={{ top: band.from * ROW + 6, height, fontSize: Math.min(13, Math.floor(height / Math.max(1, band.name.length))) }}>{band.name}</span>;
+          style={{ top: band.from * ROW + 10, height, fontSize: Math.min(15, Math.floor(height / Math.max(1, band.name.length))) }}>{band.name}</span>;
       })}
+      {cursor !== null && <span className="tree-year" style={{ top: cursor }}>{compactYear(year)}</span>}
       {layout.placed.map(item => {
         const later = item.year !== null && item.year > year;
         if (item.node.kind === 'question') {
           return <button key={item.node.id} type="button" className={`tree-ask-node ${asked === item.node.id ? 'is-open' : ''} ${later ? 'is-later' : ''}`}
-            style={{ left: item.x, top: item.y, width: item.width }} aria-expanded={asked === item.node.id}
+            style={{ left: item.cx - LANE / 2 + 6, top: item.cy - 16, width: LANE * 2 - 12 }} aria-expanded={asked === item.node.id}
             onClick={() => setAsked(asked === item.node.id ? '' : item.node.id)}>
             <i aria-hidden="true">问</i><span>{item.node.title}</span>
           </button>;
         }
         const object = item.node.objectId ? objects.get(item.node.objectId) : undefined;
-        return <button key={item.node.id} type="button" className={`tree-node ${item.node.main ? 'is-main' : ''} ${selected === item.node.objectId ? 'is-selected' : ''} ${later ? 'is-later' : ''}`}
-          style={{ left: item.x, top: item.y, width: NODE_W, height: NODE_H }} onClick={() => onNode(item.node)}>
-          <Seal registry={registry} type={object?.type || ''} size="sm" /><span>{object?.name || item.node.objectId}</span>
+        const thumb = thumbs.get(item.node.id);
+        const seal = registry?.types.find(type => type.id === object?.type)?.seal || '';
+        return <button key={item.node.id} type="button"
+          className={`tree-node ${item.node.main ? 'is-main' : ''} ${selected === item.node.objectId ? 'is-selected' : ''} ${later ? 'is-later' : ''}`}
+          style={{ left: item.cx - LANE / 2, top: item.cy - item.r, width: LANE, ['--medal' as string]: `${item.r * 2}px` }} onClick={() => onNode(item.node)}>
+          <span className="tree-medal">{thumb ? <img src={`/${thumb}`} alt="" loading="lazy" /> : <b>{seal}</b>}</span>
+          <span className="tree-name">{object?.name || item.node.objectId}</span>
         </button>;
       })}
-      {question && <div className="tree-ask-text paper" style={{ left: Math.min(question.x, layout.width - 260), top: question.y + NODE_H + 6 }}>
+      {question && <div className="tree-ask-text paper" style={{ left: Math.max(GUTTER, Math.min(question.cx - LANE / 2, layout.width - 268)), top: question.cy + 18 }}>
         <p>{question.node.text}</p>
         {question.node.claimIds.length > 0 && <CitedClaims claims={claimsOf(view, question.node.claimIds)} view={view} />}
       </div>}
