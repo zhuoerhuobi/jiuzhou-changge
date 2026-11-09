@@ -3,9 +3,9 @@ import { HistoryMap, type FocusRequest, type MapMark } from './HistoryMap';
 import { atlasUrl, defaultRegionBounds, homeCamera, readAtlasState, regionCamera, safeSourceUrl, useAtlas, type AtlasState, type Camera, type HistoricalPlace, type LensId } from './atlas';
 import { useTerritories, useTerritoryIndex, type Territory } from './territories';
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
-import { activeEntries, eraAt, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
+import { activeEntries, eraAt, objectType, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
 import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, withKnowledge, type ObjectView } from './lib/objects';
-import { covers, pointNear, timeBounds, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTopic, useTour, useTours, type KnowledgeObject, type TimelineEntry, type TopicNode } from './lib/knowledge';
+import { covers, pointNear, timeBounds, useCulturePoints, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTopic, useTour, useTours, type KnowledgeObject, type TimelineEntry, type TopicNode } from './lib/knowledge';
 import { compactYear } from './lib/time';
 import { Folio, type DossierState } from './components/Folio';
 import { NowPanel, type PolityRow, type RegimeChip } from './components/NowPanel';
@@ -271,6 +271,9 @@ export function App() {
   }, [state.year, lens, minYear, maxYear]);
 
   const { data: points } = useEventPoints(state.year);
+  const { data: culturePoints } = useCulturePoints(state.year);
+  /* 文明：读专题时取专题树；地图只亮本专题的落点 */
+  const { data: topicView, error: topicError } = useTopic(state.lens === 'culture' && state.topic ? state.topic : null);
   const pointOf = useCallback((id: string) => points?.features.find(feature => feature.properties.objectId === id)?.geometry.coordinates || null, [points]);
   /** 打开一个事件：时间跳到事件起年，镜头只在本年有点位时随行。 */
   const openEvent = (id: string, start: number | null) => {
@@ -300,6 +303,22 @@ export function App() {
 
   /* 地图印记：聚焦人物（或其他有经历的对象）时显示其经历编号点，不连线；否则显示本年事件 */
   const marks: MapMark[] = useMemo(() => {
+    const sealOf = (type: string) => objectType(registry, type)?.seal;
+    if (state.lens === 'culture' && topicView) {
+      const nodeIds = new Set(topicView.topic.nodes.flatMap(node => (node.objectId ? [node.objectId] : [])));
+      const shown = [...nodeIds, ...topicView.relations.filter(item => item.relationType === 'exemplified_by' && nodeIds.has(item.fromId)).map(item => item.toId)];
+      const objects = new Map(topicView.objects.map(item => [item.id, item]));
+      return [...new Set(shown)].flatMap(id => {
+        const target = objects.get(id);
+        const footprint = target?.footprints.find(item => item.form === 'point' && item.longitude != null && item.latitude != null);
+        if (!target || !footprint) return [];
+        return [{
+          key: `topic:${id}`, objectId: id, lngLat: [footprint.longitude!, footprint.latitude!] as [number, number], kind: 'culture' as const,
+          label: target.name, seal: sealOf(target.type), faint: !covers(footprint.validTime, state.year),
+          approximate: footprint.precision !== 'exact', selected: id === focusId,
+        }];
+      });
+    }
     const career = view?.career && view.type !== 'event' ? view.career : null;
     if (career && career.length && related) {
       const objects = new Map(related.objects.map(item => [item.id, item]));
@@ -315,7 +334,7 @@ export function App() {
       });
     }
     const seen = new Set<string>();
-    return (points?.features || []).flatMap(feature => {
+    const events = (points?.features || []).flatMap(feature => {
       const id = feature.properties.objectId;
       if (seen.has(id)) return [];
       seen.add(id);
@@ -324,7 +343,17 @@ export function App() {
         approximate: feature.properties.precision !== 'exact', selected: id === focusId,
       }];
     });
-  }, [view, related, points, focusId]);
+    const culture = (culturePoints?.features || []).flatMap(feature => {
+      const id = feature.properties.objectId;
+      if (seen.has(id)) return [];
+      seen.add(id);
+      return [{
+        key: feature.id, objectId: id, lngLat: feature.geometry.coordinates, kind: 'culture' as const, label: feature.properties.name,
+        seal: sealOf(feature.properties.type), approximate: feature.properties.precision !== 'exact', selected: id === focusId,
+      }];
+    });
+    return [...events, ...culture];
+  }, [view, related, points, culturePoints, focusId, registry, state.lens, state.year, topicView]);
   const onSelectMark = (id: string) => {
     const step = view?.career?.find(item => item.id === id);
     if (step) { openFromFolio(id, related?.objects.find(item => item.id === id)); return; }
@@ -385,7 +414,6 @@ export function App() {
   const closeTour = () => update({ tour: '', step: 1 });
 
   /* 文明：专题树的节点即对象。点节点：年份到节点处，焦点设为对象，有例证点位时镜头随行 */
-  const { data: topicView, error: topicError } = useTopic(state.lens === 'culture' && state.topic ? state.topic : null);
   const openTopic = (id: string) => update({ topic: id });
   const openNode = (node: TopicNode) => {
     if (!node.objectId || !topicView) return;
@@ -459,6 +487,7 @@ export function App() {
     {view && <Folio view={view} registry={registry} year={state.year} dossier={dossier} dossierState={dossierState} related={related}
       back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio} onYear={year => setYear(year)}
       onClose={closeFolio} onFocus={() => focus(view.focus)}
+      onTopic={place => { setTrail([]); update({ lens: 'culture', topic: place.topicId, focus: place.via || view.ref.id }); }}
       lead={nodeHere ? <NodeSection context={nodeHere} registry={registry} onNode={openNode} onOpen={openFromFolio} onTopic={id => update({ topic: id })} /> : undefined} />}
 
     <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={index?.changeYears || []} onYear={setYear}

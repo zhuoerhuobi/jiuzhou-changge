@@ -90,6 +90,16 @@ class ObjectSummary(Contract):
     valid_time: HistoricalTime | None
 
 
+class TopicPlacement(Contract):
+    """Where an object sits in a topic tree: as a node, or as an exemplar of a node's object."""
+
+    topic_id: str
+    title: str
+    node_id: str
+    node_name: str
+    via: str | None = None
+
+
 class Dossier(Contract):
     object: HistoricalObject
     claims: list[Claim]
@@ -98,6 +108,7 @@ class Dossier(Contract):
     sources: list[Source]
     references: list[HistoricalObject] = []
     description: ObjectDescription | None = None
+    topics: list[TopicPlacement] = []
 
 
 class ClaimProvenance(Contract):

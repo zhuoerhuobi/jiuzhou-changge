@@ -2,7 +2,7 @@ import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { objectType, type ObjectTypeRegistry } from '../lib/catalog';
 import {
   certaintyLabel, claimKindLabel, covers, evidenceRelationLabel, nameAt, relationGroups, timeBounds, timeLabel,
-  type Claim, type Dossier, type KnowledgeObject, type RelatedObjects,
+  type Claim, type Dossier, type KnowledgeObject, type RelatedObjects, type TopicPlacement,
 } from '../lib/knowledge';
 import type { ObjectVersions, ObjectView, SourceLink } from '../lib/objects';
 import type { CareerStep, Side } from '../lib/knowledge';
@@ -234,9 +234,10 @@ interface FolioProps {
   onFocus: () => void;
   /** 概要栏最上方的附加内容，如专题里的“本节”。 */
   lead?: ReactNode;
+  onTopic?: (place: TopicPlacement) => void;
 }
 
-export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onFocus, lead }: FolioProps) {
+export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onFocus, lead, onTopic }: FolioProps) {
   const [tab, setTab] = useState<Tab>('summary');
   useEffect(() => { setTab('summary'); }, [view.ref.id]);
   const definition = objectType(registry, view.type);
@@ -271,6 +272,10 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
     <div className="folio-body" key={`${view.ref.id}:${active}`}>
       {active === 'summary' && <>
         {lead}
+        {!lead && onTopic && dossier?.topics && dossier.topics.length > 0 && <p className="folio-note folio-topics"><b>专题</b>
+          {dossier.topics.map(place => <button key={`${place.topicId}:${place.nodeId}`} type="button" className="text-button" onClick={() => onTopic(place)}>
+            {place.title} · {place.via ? `${place.nodeName}之例` : place.nodeName}</button>)}
+        </p>}
         {view.description && <p className="folio-lede">{view.description}<EvidenceMark onClick={() => setTab('evidence')} label="查看依据" /></p>}
         <dl className="facts">
           {view.facts.map(fact => <div key={fact.label} className={fact.missing ? 'is-missing' : undefined}>

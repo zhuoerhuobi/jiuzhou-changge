@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { eraAt, type Chronology, type ObjectTypeRegistry } from '../lib/catalog';
 import {
   citationsOf, timeLabel, useTopics, type Claim, type Composition, type KnowledgeObject, type Media, type TopicListing, type TopicNode, type TopicView,
@@ -136,7 +136,10 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
     return `M${x1},${y1} C${x1},${y1 + bend} ${x2},${y2 - bend} ${x2},${y2}`;
   };
   const question = layout.placed.find(item => item.node.id === asked);
-  return <div className="tree-scroll">
+  const box = useRef<HTMLDivElement>(null);
+  /* 从卷宗或地图进入时，把选中的节点滚到视野里 */
+  useEffect(() => { box.current?.querySelector('.tree-node.is-selected')?.scrollIntoView({ block: 'center', inline: 'nearest' }); }, [selected, view]);
+  return <div className="tree-scroll" ref={box}>
     <div className="tree" style={{ width: layout.width, height: layout.height }}>
       <svg className="tree-lines" width={layout.width} height={layout.height} aria-hidden="true">
         {layout.bands.map((band, index) => <g key={`${band.name}-${band.from}`} className={index % 2 ? 'band is-alt' : 'band'}>
