@@ -105,7 +105,9 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     const era = eraAt(chronology?.eras, at);
     if (!era) return null;
     const span = astro(era.endYear) - astro(era.startYear);
-    return span >= MIN_SPAN ? { start: era.startYear, end: era.endYear } : lensAround(at, MIN_SPAN, minYear, maxYear);
+    if (span < MIN_SPAN) return lensAround(at, MIN_SPAN, minYear, maxYear);
+    if (span > MAX_SPAN) return lensAround(at, MAX_SPAN, minYear, maxYear);
+    return { start: era.startYear, end: era.endYear };
   }
   function onPointerDown(event: PointerEvent<SVGSVGElement>) {
     const value = yearAt(event);
