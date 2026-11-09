@@ -7472,18 +7472,6 @@
       ]
     },
     {
-      "id": "sc-b-relation-liangzhou-han",
-      "createdAt": "2026-11-08T13:55:06Z",
-      "updatedAt": "2026-11-08T13:55:06Z",
-      "importBatchId": "sc-b-artifacts-v1",
-      "relationType": "exemplified_by",
-      "fromId": "sc-culture-regular",
-      "toId": "sc-artifact-liangzhou-stele",
-      "claimIds": [
-        "sc-b-claim-liangzhou-han"
-      ]
-    },
-    {
       "id": "sc-b-relation-liangzhou-tangut",
       "createdAt": "2026-11-08T13:55:06Z",
       "updatedAt": "2026-11-08T13:55:06Z",

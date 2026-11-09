@@ -156,7 +156,7 @@
     { "id": "calibration", "title": "项目疆域勘正分期", "path": "data/territories/calibration.json" }
   ],
   "eras": [
-    { "name": "史前", "startYear": -3400, "endYear": -2070, "weight": 0.5 },
+    { "name": "史前", "startYear": -6600, "endYear": -2070, "weight": 0.5 },
     { "name": "夏商周", "startYear": -2070, "endYear": -770, "weight": 1.25 },
     { "name": "春秋战国", "startYear": -770, "endYear": -221, "weight": 1.75 },
     { "name": "秦", "startYear": -221, "endYear": -206, "weight": 0.5 },

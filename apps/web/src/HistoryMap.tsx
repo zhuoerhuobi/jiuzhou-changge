@@ -113,7 +113,7 @@ const mapStyle: StyleSpecification = {
 /** 地图印记：事件（事）、人物经历（编号）、文明对象（类型印，如物、文）；faint 为读专题时本年之外的落点。 */
 export interface MapMark { key: string; objectId: string; lngLat: [number, number]; kind: 'event' | 'trace' | 'culture'; label: string; note?: string; order?: number; seal?: string; faint?: boolean; approximate: boolean; selected: boolean }
 
-export interface FocusRequest { bounds?: [number, number, number, number]; point?: [number, number]; zoom?: number; nonce: number; maximumZoom?: number }
+export interface FocusRequest { bounds?: [number, number, number, number]; point?: [number, number]; zoom?: number; nonce: number; maximumZoom?: number; fitVisibleMap?: boolean }
 interface Props {
   places: HistoricalPlace[];
   territories: Territory[];
@@ -490,14 +490,25 @@ export function HistoryMap(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready || !focusRequest) return;
-    const padding = latest.current.padding;
-    if (focusRequest.point) {
-      latest.current.onCamera({ lng: focusRequest.point[0], lat: focusRequest.point[1], zoom: Math.max(map.getZoom(), focusRequest.zoom || 6) });
+    const point = focusRequest.point;
+    const pointZoom = Math.max(map.getZoom(), focusRequest.zoom || 6);
+    if (point && !focusRequest.fitVisibleMap) {
+      latest.current.onCamera({ lng: point[0], lat: point[1], zoom: pointZoom });
       return;
     }
-    if (!focusRequest.bounds) return;
-    const [west, south, east, north] = focusRequest.bounds;
-    const target = map.cameraForBounds([[west, south], [east, north]], { padding, maxZoom: focusRequest.maximumZoom || 6 });
+    const bounds = focusRequest.bounds ?? (point ? [...point, ...point] : null);
+    if (!bounds) return;
+    const [west, south, east, north] = bounds;
+    let padding = latest.current.padding;
+    if (point) {
+      const canvas = map.getContainer();
+      const tree = canvas.closest('.atlas-app')?.querySelector<HTMLElement>('.lens-sheet.is-tree');
+      // 节点的卷宗可能还在取数，先给即将展开的面板留出位置。
+      padding = canvas.clientWidth >= 900 && tree
+        ? { ...padding, left: tree.offsetLeft + tree.offsetWidth + 24, right: 448 }
+        : { ...padding, bottom: Math.ceil(window.innerHeight * 0.52) + 96 };
+    }
+    const target = map.cameraForBounds([[west, south], [east, north]], { padding, maxZoom: point ? pointZoom : focusRequest.maximumZoom || 6 });
     if (!target || target.center === undefined || target.zoom === undefined) return;
     const center = LngLat.convert(target.center);
     latest.current.onCamera({ lng: Number(center.lng.toFixed(4)), lat: Number(center.lat.toFixed(4)), zoom: Number(Math.max(map.getMinZoom(), target.zoom).toFixed(2)) });

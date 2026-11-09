@@ -53,6 +53,23 @@
       ],
       "certainty": "certain",
       "reviewStatus": "draft"
+    },
+    {
+      "id": "sc-t-claim-kaicheng-regular",
+      "createdAt": "2026-11-09T05:33:09Z",
+      "updatedAt": "2026-11-09T05:33:09Z",
+      "importBatchId": "sc-t-review-corrections-v1",
+      "statement": "西安碑林博物馆记《开成石经》由艾居晦等人用楷书分写，所刻典籍包括《周易》。",
+      "kind": "interpretation",
+      "subjectId": "sc-artifact-kaicheng-classics",
+      "relatedIds": [
+        "sc-culture-regular"
+      ],
+      "evidenceIds": [
+        "sc-t-evidence-kaicheng-regular"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
     }
   ],
   "relations": [
@@ -93,18 +110,6 @@
       ]
     },
     {
-      "id": "sc-t-relation-woodblock-movable",
-      "createdAt": "2026-11-08T16:00:00Z",
-      "updatedAt": "2026-11-08T16:00:00Z",
-      "importBatchId": "sc-t-curation-v1",
-      "relationType": "evolved_into",
-      "fromId": "sc-culture-woodblock",
-      "toId": "sc-culture-movable-type",
-      "claimIds": [
-        "sc-t-claim-woodblock-movable"
-      ]
-    },
-    {
       "id": "sc-t-relation-manchu-points",
       "createdAt": "2026-11-08T16:00:00Z",
       "updatedAt": "2026-11-08T16:00:00Z",
@@ -139,6 +144,45 @@
       "claimIds": [
         "sc-l-claim-kangxi-sources"
       ]
+    },
+    {
+      "id": "sc-t-relation-regular-kaicheng",
+      "createdAt": "2026-11-09T05:33:09Z",
+      "updatedAt": "2026-11-09T05:33:09Z",
+      "importBatchId": "sc-t-review-corrections-v1",
+      "relationType": "exemplified_by",
+      "fromId": "sc-culture-regular",
+      "toId": "sc-artifact-kaicheng-classics",
+      "claimIds": [
+        "sc-t-claim-kaicheng-regular"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-t-source-beilin-overview",
+      "createdAt": "2026-11-09T05:33:09Z",
+      "updatedAt": "2026-11-09T05:33:09Z",
+      "importBatchId": "sc-t-review-corrections-v1",
+      "title": "西安碑林博物馆",
+      "creators": [
+        "西安碑林博物馆"
+      ],
+      "sourceType": "research",
+      "url": "https://www.beilin-museum.com/index.php?a=index&aid=2452&c=View&m=home"
+    }
+  ],
+  "editions": [
+    {
+      "id": "sc-t-edition-beilin-overview-2452",
+      "createdAt": "2026-11-09T05:33:09Z",
+      "updatedAt": "2026-11-09T05:33:09Z",
+      "importBatchId": "sc-t-review-corrections-v1",
+      "sourceId": "sc-t-source-beilin-overview",
+      "label": "碑林简讯《西安碑林博物馆》·条目2452",
+      "url": "https://www.beilin-museum.com/index.php?a=index&aid=2452&c=View&m=home",
+      "publisher": "西安碑林博物馆",
+      "publication": "2006-06-21发布，2026-11-09查阅。"
     }
   ],
   "evidence": [
@@ -177,14 +221,27 @@
       "relation": "supports",
       "excerpt": "慶曆中，有布衣畢昇，又為活版",
       "url": "https://zh.wikisource.org/w/index.php?oldid=7260838"
+    },
+    {
+      "id": "sc-t-evidence-kaicheng-regular",
+      "createdAt": "2026-11-09T05:33:09Z",
+      "updatedAt": "2026-11-09T05:33:09Z",
+      "importBatchId": "sc-t-review-corrections-v1",
+      "claimId": "sc-t-claim-kaicheng-regular",
+      "editionId": "sc-t-edition-beilin-overview-2452",
+      "locator": "条目2452·“大量的石经”段",
+      "relation": "supports",
+      "url": "https://www.beilin-museum.com/index.php?a=index&aid=2452&c=View&m=home"
     }
   ],
   "topics": [
     {
       "id": "sc-topic-script",
       "createdAt": "2026-11-08T16:00:00Z",
-      "updatedAt": "2026-11-08T16:00:00Z",
-      "importBatchId": "sc-t-curation-v1",
+      "updatedAt": "2026-11-09T05:33:09Z",
+      "importBatchId": "sc-t-review-corrections-v1",
+      "revision": 2,
+      "revisionNote": "补楷书例证依据，保留活版记载并撤下雕版至活字的演变关系。",
       "title": "文字",
       "researchQuestion": "从龟甲到印版，汉字的样子为什么一直在变？",
       "summary": "一个字从刻在龟甲上，到铸在青铜里、写在竹简上、刻进石碑、印上纸页，每换一种书写的材料和用途，字的样子就跟着变。秦人统一了写法，书吏为了快把篆写成隶，隶又和草书一起磨出了楷书。契丹、西夏、女真照着汉字造字，元朝和满洲另造拼读字音的新字，几种文字在同一片土地上并行。",
@@ -450,7 +507,8 @@
           "lane": 0,
           "text": "研究者认为，隶书的笔画吸收了草书流动、不对称的写法，就成了楷书。",
           "claimIds": [
-            "sc-r-claim-regular-formation"
+            "sc-r-claim-regular-formation",
+            "sc-t-claim-kaicheng-regular"
           ],
           "main": true,
           "year": 220
@@ -513,6 +571,7 @@
           "lane": 3,
           "text": "宋仁宗庆历年间，平民毕昇用胶泥刻字，一字一印，烧硬后排在铁板上印书；两块铁板轮流，一块在印，一块在排。他死后，这些字印由沈括的族人收着。",
           "claimIds": [
+            "sc-t-claim-woodblock-movable",
             "sc-m-claim-bisheng-clay",
             "sc-m-claim-movable-two-plates",
             "sc-m-claim-bisheng-types-heirs"
@@ -648,7 +707,7 @@
         }
       ],
       "authoring": {
-        "method": "依本库已收录的主张整理各节文字，排定专题树的列与主干；新增三条材料记载主张与七条关系，逐条核对维基文库固定版本原文。",
+        "method": "依本库已收录的主张整理各节文字，排定专题树的列与主干；核对维基文库固定版本原文与馆方说明。",
         "aiAssisted": true,
         "note": ""
       }
@@ -664,6 +723,13 @@
         "夢溪筆談/卷18@oldid=7260838": "3bf3249cf99a66696a60b8ed53d0686e6d7ca474f31e5e6cc4dddfe2582f53b0"
       },
       "note": "整理文字只依所引主张，不新增史实；节点纵向年份只用于排布。"
+    },
+    {
+      "id": "sc-t-review-corrections-v1",
+      "importedAt": "2026-11-09T05:33:09Z",
+      "method": "据西安碑林博物馆介绍核对开成石经书体，复核《梦溪笔谈·技艺》所载雕版和活版。",
+      "inputs": {},
+      "note": "楷书以开成石经为例，使用已入库的《周易》石刻照片。"
     }
   ]
 }

@@ -61,7 +61,7 @@ def convert(data: bytes, target: Path) -> int:
     return target.stat().st_size
 
 
-def main() -> None:
+def main() -> int:
     parser = argparse.ArgumentParser(description="下载资料包中需要入库的图片，转为 WebP")
     parser.add_argument("--force", action="store_true", help="已有文件也重新下载")
     args = parser.parse_args()
@@ -80,7 +80,8 @@ def main() -> None:
         done += 1
         print(f"写入 {item['file']}（{size // 1024} KB）")
     print(f"完成：新写入 {done}，已存在 {skipped}，失败 {failed}")
+    return int(failed > 0)
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

@@ -117,7 +117,8 @@ function cursorY(rows: { year: number | null }[], year: number) {
     const a = dated[i], b = dated[i + 1];
     if (year >= a.year && year < b.year) return b.year === a.year ? a.y : a.y + ((year - a.year) / (b.year - a.year)) * (b.y - a.y);
   }
-  return dated[dated.length - 1].y + ROW / 2;
+  const last = dated[dated.length - 1];
+  return year === last.year ? last.y : last.y + ROW / 2;
 }
 
 function TopicTree({ view, registry, year, eras, selected, onNode }: {
@@ -302,6 +303,7 @@ export function NodeSection({ context, registry, onNode, onOpen, onTopic }: {
   const shown = [node.objectId!, ...context.exemplars.map(item => item.id)];
   const images = shown.flatMap(id => view.media.filter(item => item.objectId === id && item.file)
     .sort((a, b) => Number(b.primary) - Number(a.primary)).map(item => ({ item, owner: id })));
+  const unillustrated = context.exemplars.filter(item => !images.some(({ owner }) => owner === item.id));
   const links = shown.flatMap(id => view.media.filter(item => item.objectId === id && !item.file));
   const also = view.alsoIn[node.objectId!] || [];
   return <section className="node-section">
@@ -318,8 +320,8 @@ export function NodeSection({ context, registry, onNode, onOpen, onTopic }: {
         <button type="button" onClick={() => onNode(item.node)}><Seal registry={registry} type={objects.get(item.node.objectId!)?.type || ''} size="sm" />{nameOf(item.node)}</button>
       </li>)}
     </ul>}
-    {context.exemplars.length > 0 && images.every(({ owner }) => owner === node.objectId) && <p className="node-examples">
-      <small>例见</small>{context.exemplars.map(item => <button key={item.id} type="button" className="text-button" onClick={() => onOpen(item.id)}>{item.name}</button>)}
+    {unillustrated.length > 0 && <p className="node-examples">
+      <small>例见</small>{unillustrated.map(item => <button key={item.id} type="button" className="text-button" onClick={() => onOpen(item.id)}>{item.name}</button>)}
     </p>}
     {links.length > 0 && <ul className="node-links">
       {links.map(item => { const url = safeSourceUrl(item.pageUrl); return url ? <li key={item.id}><a href={url} target="_blank" rel="noreferrer">{item.caption} ↗</a></li> : null; })}

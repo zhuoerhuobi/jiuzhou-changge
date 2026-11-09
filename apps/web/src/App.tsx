@@ -5,7 +5,7 @@ import { useTerritories, useTerritoryIndex, type Territory } from './territories
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
 import { activeEntries, eraAt, objectType, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
 import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, withKnowledge, type ObjectView } from './lib/objects';
-import { covers, pointNear, timeBounds, useCulturePoints, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTopic, useTour, useTours, type KnowledgeObject, type TimelineEntry, type TopicNode } from './lib/knowledge';
+import { covers, nearestRecordedYear, pointNear, timeBounds, useCulturePoints, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTopic, useTour, useTours, type Footprint, type KnowledgeObject, type TimelineEntry, type TopicNode } from './lib/knowledge';
 import { compactYear } from './lib/time';
 import { Folio, type DossierState } from './components/Folio';
 import { NowPanel, type PolityRow, type RegimeChip } from './components/NowPanel';
@@ -65,6 +65,19 @@ function useWide() {
     return () => media.removeEventListener('change', listener);
   }, []);
   return wide;
+}
+
+/** 优先取本年有效的点；其余点按离本年最近的已知纪年排列，年代未详的点排在最后。 */
+function topicFootprint(objects: (KnowledgeObject | undefined)[], year: number) {
+  const points = objects.flatMap(object => object?.footprints || []).filter(
+    (item): item is Footprint & { longitude: number; latitude: number } => item.form === 'point' && item.longitude != null && item.latitude != null,
+  );
+  const current = points.find(item => covers(item.validTime, year));
+  if (current) return current;
+  return points.map(point => {
+    const recorded = nearestRecordedYear([point.validTime], year);
+    return { point, distance: recorded === null ? Infinity : Math.abs(recorded - year) };
+  }).sort((a, b) => a.distance - b.distance)[0]?.point;
 }
 
 export function App() {
@@ -178,8 +191,8 @@ export function App() {
     update({ focus: id, legacy: undefined }, true);
   }, [state.legacy, frame.loading, frame.features, divisionFrame.loading, divisionFrame.features, placeData, index, divisionIndex, update]);
 
-  const minYear = index?.dataset.minYear ?? -3400;
-  const maxYear = index?.dataset.maxYear ?? 1912;
+  const minYear = chronology?.eras[0]?.startYear ?? index?.dataset.minYear ?? -3400;
+  const maxYear = chronology?.eras.at(-1)?.endYear ?? index?.dataset.maxYear ?? 1912;
   const loading = !indexError && frame.loading;
   const loadError = indexError || frame.error;
   const divisionState = !showDivisions ? 'off' : divisionIndexError || divisionFrame.error ? 'error' : divisionFrame.loading ? 'loading' : 'ready';
@@ -191,9 +204,9 @@ export function App() {
   const sameIds = (previous: string[], ids: string[]) => previous.length === ids.length && previous.every((id, i) => id === ids[i]);
   const onVisibleTerritories = useCallback((ids: string[]) => { ids.sort(); setVisibleIds(previous => sameIds(previous, ids) ? previous : ids); }, []);
   const onVisibleDivisions = useCallback((ids: string[]) => { ids.sort(); setVisibleDivisionIds(previous => sameIds(previous, ids) ? previous : ids); }, []);
-  const focus = useCallback((target: ObjectView['focus']) => {
+  const focus = useCallback((target: ObjectView['focus'], fitVisibleMap = false) => {
     if (!target) return;
-    setFocusRequest('bounds' in target ? { bounds: target.bounds, maximumZoom: target.maxZoom, nonce: ++focusNonce.current } : { point: target.point, zoom: target.zoom, nonce: ++focusNonce.current });
+    setFocusRequest('bounds' in target ? { bounds: target.bounds, maximumZoom: target.maxZoom, nonce: ++focusNonce.current } : { point: target.point, zoom: target.zoom, fitVisibleMap, nonce: ++focusNonce.current });
   }, []);
   const open = useCallback((id: string) => { setTrail([]); update({ focus: id, legacy: undefined }); setNowOpen(false); }, [update]);
   const placesById = useMemo(() => new Map(activePlaces.map(place => [place.id, place])), [activePlaces]);
@@ -248,14 +261,14 @@ export function App() {
   const suggestedLens = useMemo(() => {
     const starts = (!lens && timeline?.items || []).flatMap(entry => (entry.startYear === null ? [] : [entry.startYear]));
     const ends = (!lens && timeline?.items || []).flatMap(entry => (entry.endYear ?? entry.startYear ?? null) === null ? [] : [(entry.endYear ?? entry.startYear)!]);
-    if (!starts.length) return eraRange;
+    if (!starts.length) return null;
     const first = Math.min(...starts);
     const last = Math.max(...ends, ...starts);
     const pad = Math.max(6, Math.ceil((40 - (last - first)) / 2));
     const start = Math.max(minYear, first - pad);
     const end = Math.min(maxYear, last + pad);
     return { start: start === 0 ? -1 : start, end: end === 0 ? 1 : end };
-  }, [timeline, lens, eraRange, minYear, maxYear]);
+  }, [timeline, lens, minYear, maxYear]);
   /* 首次打开时，若当前朝代已有收录事件，直接进入近景，事件刻度才看得见 */
   useEffect(() => {
     if (autoLens.current || !timeline || !eraRange) return;
@@ -310,10 +323,10 @@ export function App() {
       const objects = new Map(topicView.objects.map(item => [item.id, item]));
       return [...new Set(shown)].flatMap(id => {
         const target = objects.get(id);
-        const footprint = target?.footprints.find(item => item.form === 'point' && item.longitude != null && item.latitude != null);
+        const footprint = topicFootprint([target], state.year);
         if (!target || !footprint) return [];
         return [{
-          key: `topic:${id}`, objectId: id, lngLat: [footprint.longitude!, footprint.latitude!] as [number, number], kind: 'culture' as const,
+          key: `topic:${id}`, objectId: id, lngLat: [footprint.longitude, footprint.latitude] as [number, number], kind: 'culture' as const,
           label: target.name, seal: sealOf(target.type), faint: !covers(footprint.validTime, state.year),
           approximate: footprint.precision !== 'exact', selected: id === focusId,
         }];
@@ -422,12 +435,13 @@ export function App() {
     update(year !== null && year !== state.year ? { focus: node.objectId, year } : { focus: node.objectId });
     const context = nodeContext(topicView, node.objectId);
     const candidates = [topicView.objects.find(item => item.id === node.objectId), ...(context?.exemplars || [])];
-    const point = candidates.map(item => (item ? pointNear(item, year ?? state.year) : null)).find(Boolean);
-    if (point) focus({ point, zoom: 5 });
+    const point = topicFootprint(candidates, year ?? state.year);
+    if (point) focus({ point: [point.longitude, point.latitude], zoom: 5 }, true);
   };
   const nodeHere = state.lens === 'culture' ? nodeContext(topicView, focusId) : null;
+  const topicFocus = state.lens === 'culture' && topicView?.topic.nodes.length && focusId;
 
-  return <main className={`atlas-app ${view ? 'has-folio' : ''} ${state.lens !== 'map' ? 'has-lens' : ''} ${tourActive ? 'has-tour' : ''}`}>
+  return <main className={`atlas-app ${view ? 'has-folio' : ''} ${state.lens !== 'map' ? 'has-lens' : ''} ${tourActive ? 'has-tour' : ''} ${topicFocus ? 'has-topic-focus' : ''}`}>
     <HistoryMap
       places={showPlaces || query ? (query ? placeMatches : activePlaces) : []} territories={mapTerritories} divisions={divisionFrame.features}
       selected={selectedPlace?.id || ''} selectedTerritory={selectedTerritory?.properties.id || ''} selectedDivision={selectedDivision?.properties.id || ''}

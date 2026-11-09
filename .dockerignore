@@ -10,7 +10,8 @@
 data/raw
 data/private
 data/processed
-data/atlas/raw
+data/atlas/raw/*
+!data/atlas/raw/details
 backups
 .local
 .DS_Store
