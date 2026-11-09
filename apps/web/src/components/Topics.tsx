@@ -255,7 +255,7 @@ export function CultureLens({ registry, year, chronology, topicId, view, viewErr
         <p className="topic-question">{topic.researchQuestion}</p>
         {topic.summary && <p className="topic-summary">{topic.summary}</p>}
         <div className="topic-actions">
-          {first && <button type="button" className="brush-button" onClick={() => onNode(first)}>顺 读</button>}
+          {first && <button type="button" className="seal-button" onClick={() => onNode(first)}>顺 读</button>}
           {!topic.nodes.length && topic.year != null && topic.year !== year && <button type="button" className="text-button" onClick={() => onYear(topic.year!)}>转到 {compactYear(topic.year)} 年</button>}
         </div>
       </header>

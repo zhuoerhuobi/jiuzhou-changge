@@ -12,6 +12,8 @@ export interface TerritoryProperties {
   startYear: number;
   endYear: number;
   color: string;
+  /** 本库年表收录的政权（前端按年表标记）：浓色、名号全尺寸；其余为周边，减一档。 */
+  core?: boolean;
   labelPoint: [number, number];
   bbox: [number, number, number, number];
   sourceUrl: string;

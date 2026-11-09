@@ -30,7 +30,7 @@ const divisionVisibleLayers = [...divisionHitLayers, 'division-selected-fill', '
  */
 const territoryLayers: LayerSpecification[] = [
   { id: 'relation-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.06 } },
-  { id: 'territory-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'polity'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.13 } },
+  { id: 'territory-fill', type: 'fill', source: 'territories', filter: ['==', ['get', 'kind'], 'polity'], paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.17 } },
   { id: 'territory-band', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': ['interpolate', ['linear'], ['zoom'], 3, 6, 7, 12], 'line-blur': ['interpolate', ['linear'], ['zoom'], 3, 5, 7, 10], 'line-opacity': 0.3 } },
   { id: 'territory-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'polity'], layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 1, 'line-opacity': 0.7 } },
   { id: 'relation-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'kind'], 'relation'], paint: { 'line-color': ['get', 'color'], 'line-width': 1.2, 'line-opacity': 0.7, 'line-dasharray': [4, 3] } },
@@ -39,7 +39,7 @@ const ghostLayers = territoryLayers.map(layer => ({ ...layer, id: `ghost-${layer
 /** 各疆域图层的满值不透明度；detail 是放大到区划层级时按缩放退淡的分档。 */
 const territoryOpacity: { layer: string; property: 'fill-opacity' | 'line-opacity'; base: number; detail?: number[] }[] = [
   { layer: 'relation-fill', property: 'fill-opacity', base: 0.06 },
-  { layer: 'territory-fill', property: 'fill-opacity', base: 0.13, detail: [4.5, 0.13, 6, 0.06, 8, 0.03] },
+  { layer: 'territory-fill', property: 'fill-opacity', base: 0.17, detail: [4.5, 0.17, 6, 0.07, 8, 0.03] },
   { layer: 'territory-band', property: 'line-opacity', base: 0.3, detail: [4.5, 0.3, 6, 0.12, 8, 0.05] },
   { layer: 'territory-edge', property: 'line-opacity', base: 0.7 },
   { layer: 'relation-edge', property: 'line-opacity', base: 0.7 },
@@ -239,13 +239,15 @@ export function HistoryMap(props: Props) {
     if (!map) return;
     const visible = latest.current.showTerritories && loadedTerritories.current !== null;
     const placed: [number, number, number, number][] = [];
-    const sorted = [...labels.current].sort((a, b) => b.anchor.radius - a.anchor.radius);
+    // 年表收录的政权先占位，周边政权的名号在剩下的空间里避让。
+    const sorted = [...labels.current].sort((a, b) => Number(Boolean(b.territory.properties.core)) - Number(Boolean(a.territory.properties.core)) || b.anchor.radius - a.anchor.radius);
     const worldSize = 512 * 2 ** map.getZoom();
     for (const entry of sorted) {
-      // 字号由最大内切圆决定：窄长的疆域（如列岛）字小，宽阔的疆域字大。
+      // 字号由最大内切圆决定：窄长的疆域（如列岛）字小，宽阔的疆域字大；周边政权字号封顶低一档。
+      const core = Boolean(entry.territory.properties.core);
       const radius = entry.anchor.radius * worldSize;
       const glyphs = Math.max(1, [...entry.element.textContent || ''].length);
-      const fitted = Math.min(46, radius * 1.5, (radius * 2.4) / (glyphs * 1.1));
+      const fitted = Math.min(core ? 46 : 26, radius * 1.5, (radius * 2.4) / (glyphs * 1.1));
       const size = Math.max(13, fitted);
       const point = map.project(entry.anchor.lngLat);
       const half = (size * glyphs * 1.1) / 2 + 4;
@@ -258,6 +260,7 @@ export function HistoryMap(props: Props) {
       entry.element.style.fontSize = `${Math.round(size)}px`;
       entry.element.hidden = !show;
       entry.element.classList.toggle('is-selected', entry.territory.properties.id === latest.current.selectedTerritory);
+      entry.element.classList.toggle('is-periphery', !core);
       if (show) placed.push(box);
     }
   }

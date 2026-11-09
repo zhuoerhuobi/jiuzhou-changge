@@ -56,10 +56,28 @@ export const placeObjectId = (place: HistoricalPlace) => place.objectId || `chgi
 
 /* 矿彩按对象稳定分配：同一政权跨年份同色；同一年邻接的政权在地图层再错开。 */
 export const pigments = ['#345896', '#c47034', '#d6a62c', '#b64a6e', '#3a78aa', '#8260a0', '#aa5c4a', '#749c46', '#3c9278', '#6e7a88'];
-export function pigmentIndex(key: string) {
+/**
+ * 年表收录的政权取在纸面上立得住的颜色：胭脂、檀、汁绿、石绿、青莲按对象取色；
+ * 靛大面积淡铺会发灰，只在相邻几家把这些色系占满时后备。赭、藤黄太近纸色，黛与石青发灰，留给周边政权。
+ */
+export const corePrimary = [3, 6, 7, 8, 5];
+export const corePigments = [...corePrimary, 0];
+export const allPigments = pigments.map((_, index) => index);
+/** 色系：胭脂与檀、靛与石青、汁绿与石绿相邻时难分，错开时按同色处理。 */
+export const pigmentFamily = [0, 1, 2, 3, 0, 5, 3, 7, 7, 9];
+function hashKey(key: string) {
   let hash = 2166136261;
   for (let index = 0; index < key.length; index += 1) { hash ^= key.charCodeAt(index); hash = Math.imul(hash, 16777619); }
-  return Math.abs(hash) % pigments.length;
+  return Math.abs(hash);
+}
+export function pigmentIndex(key: string, palette: number[] = allPigments) {
+  return palette[hashKey(key) % palette.length];
+}
+/** 周边政权：矿彩向纸色退一半，填色与边线都淡一档。 */
+export function faded(hex: string, amount = 0.5) {
+  const paper = [0xee, 0xe4, 0xcd];
+  const rgb = [1, 3, 5].map((start, index) => Math.round(parseInt(hex.slice(start, start + 2), 16) * (1 - amount) + paper[index] * amount));
+  return `#${rgb.map(value => value.toString(16).padStart(2, '0')).join('')}`;
 }
 
 export function territoryView(territory: Territory, year: number, pigment: string, detail: TerritoryEntityDetail | null): ObjectView {

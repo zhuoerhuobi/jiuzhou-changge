@@ -250,7 +250,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
   return <section className="folio paper" aria-label={`${view.title}卷宗`}>
     {back && <button type="button" className="folio-back" onClick={onBack}><span aria-hidden="true">‹</span> {back}</button>}
     <header className="folio-top">
-      <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>
+      <span className="folio-type">{definition?.label || '对象'}</span>
       <span className="folio-kicker">卷 宗</span>
       <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
     </header>
@@ -293,7 +293,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       {active === 'evidence' && <EvidencePanel dossier={dossier} state={dossierState} year={year} extra={extra} />}
     </div>
     <footer className="folio-actions">
-      {view.focus && <button type="button" className="brush-button" onClick={onFocus}>定 位</button>}
+      {view.focus && <button type="button" className="seal-button" onClick={onFocus}>定 位</button>}
       {view.nearestYear !== undefined && <button type="button" className="text-button folio-goto" onClick={() => onYear(view.nearestYear!)}>转到 {compactYear(view.nearestYear)} 年<span aria-hidden="true"> ›</span></button>}
     </footer>
   </section>;

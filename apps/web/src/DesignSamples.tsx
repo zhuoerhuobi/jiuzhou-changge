@@ -47,7 +47,7 @@ export function DesignSamples() {
       <Ornament />
       <Eyebrow>操作</Eyebrow>
       <div className="seal-row">
-        <button type="button" className="brush-button">定 位</button>
+        <button type="button" className="seal-button">定 位</button>
         <button type="button" className="text-button">重新加载</button>
         <div className="layer-chips"><button type="button" aria-pressed="true">疆域</button><button type="button" aria-pressed="false">地名</button></div>
       </div>

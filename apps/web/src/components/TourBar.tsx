@@ -58,7 +58,7 @@ export function TourBar({ view, error, step, registry, onStep, onOpen, onClose }
     <footer className="tour-nav">
       <button type="button" className="text-button" disabled={index === 0} onClick={() => onStep(index)}>‹ 上一步</button>
       {index + 1 < tour.steps.length
-        ? <button type="button" className="brush-button" onClick={() => onStep(index + 2)}>下一步 ›</button>
+        ? <button type="button" className="seal-button" onClick={() => onStep(index + 2)}>下一步 ›</button>
         : <button type="button" className="text-button" onClick={onClose}>结束导览</button>}
     </footer>
   </aside>;

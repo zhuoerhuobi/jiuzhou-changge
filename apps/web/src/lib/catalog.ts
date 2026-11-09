@@ -83,7 +83,8 @@ export function eraHeading(chronology: Chronology | null, year: number) {
   return eraAt(chronology?.eras, year)?.name || '';
 }
 
-export interface BandSegment { entry: ChronologyEntry; start: number; end: number; track: number; full: boolean }
+/** lane/lanes：本段内的轨位与并立家数。按本段实际并立的家数分轨，轨位沿用全局先后，相对次序稳定。 */
+export interface BandSegment { entry: ChronologyEntry; start: number; end: number; track: number; full: boolean; lane: number; lanes: number }
 
 /** 并立政权分轨：只有一家存续的区间通栏显示，多家并立时按先后分轨。轨序不表示正统。 */
 export function layoutBands(entries: ChronologyEntry[]) {
@@ -102,11 +103,13 @@ export function layoutBands(entries: ChronologyEntry[]) {
     const start = points[index];
     const end = points[index + 1];
     const active = sorted.filter(entry => entry.startYear <= start && entry.endYear >= end);
+    const order = [...active].sort((a, b) => (tracks.get(a) || 0) - (tracks.get(b) || 0));
     for (const entry of active) {
       const full = active.length === 1;
+      const lane = order.indexOf(entry);
       const previous = [...segments].reverse().find(segment => segment.entry === entry);
-      if (previous && previous.end === start && previous.full === full) previous.end = end;
-      else segments.push({ entry, start, end, track: tracks.get(entry) || 0, full });
+      if (previous && previous.end === start && previous.lane === lane && previous.lanes === active.length) previous.end = end;
+      else segments.push({ entry, start, end, track: tracks.get(entry) || 0, full, lane, lanes: active.length });
     }
   }
   return { segments, trackCount: Math.max(1, ends.length) };

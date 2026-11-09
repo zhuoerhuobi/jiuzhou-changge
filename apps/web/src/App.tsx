@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { HistoryMap, type FocusRequest, type MapMark } from './HistoryMap';
-import { atlasUrl, defaultRegionBounds, homeCamera, readAtlasState, regionCamera, safeSourceUrl, useAtlas, type AtlasState, type Camera, type HistoricalPlace, type LensId } from './atlas';
+import { atlasUrl, defaultRegionBounds, homeCameraFor, readAtlasState, regionCamera, safeSourceUrl, useAtlas, type AtlasState, type Camera, type HistoricalPlace, type LensId } from './atlas';
 import { useTerritories, useTerritoryIndex, type Territory } from './territories';
 import { divisionLevelForZoom, useDivisionIndex, useDivisions, type Division, type DivisionLevel } from './divisions';
 import { activeEntries, eraAt, objectType, useChronology, useObjectTypes, useTerritoryEntity } from './lib/catalog';
-import { divisionObjectId, divisionView, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, withKnowledge, type ObjectView } from './lib/objects';
+import { allPigments, corePigments, corePrimary, pigmentFamily, divisionObjectId, divisionView, faded, knowledgeView, pigmentIndex, pigments, placeObjectId, placeView, territoryObjectId, territoryView, withKnowledge, type ObjectView } from './lib/objects';
 import { covers, nearestRecordedYear, pointNear, timeBounds, useCulturePoints, useDossier, useEventPoints, useObjectSearch, useRelations, useTimeline, useTopic, useTour, useTours, type Footprint, type KnowledgeObject, type TimelineEntry, type TopicNode } from './lib/knowledge';
 import { compactYear } from './lib/time';
 import { Folio, type DossierState } from './components/Folio';
@@ -37,19 +37,25 @@ function overlaps(a: [number, number, number, number], b: [number, number, numbe
   return a[0] <= b[2] && a[2] >= b[0] && a[1] <= b[3] && a[3] >= b[1];
 }
 
-/** 每个政权按名称稳定取一种矿彩；同一年范围相交的政权若撞色，依次错开。 */
-function assignPigments(features: Territory[]) {
-  const chosen = new Map<string, number>();
+/**
+ * 每个政权按对象 ID 稳定取一种矿彩，时间脊用同一规则，地图与时间脊同色。
+ * 年表收录的政权取浓色一组，周边政权取全组并向纸色退一半；同一年范围相交的若撞色（含相近色系），在本组内依次错开。
+ */
+function assignPigments(features: Territory[], core: Set<string>) {
+  const chosen = new Map<string, string>();
   const placed: { bbox: [number, number, number, number]; index: number }[] = [];
+  const isCore = (t: Territory) => core.has(territoryObjectId(t));
   const ordered = uniqueEntities(features).sort((a, b) => {
     const area = (t: Territory) => Math.abs((t.properties.bbox[2] - t.properties.bbox[0]) * (t.properties.bbox[3] - t.properties.bbox[1]));
-    return area(b) - area(a);
+    return Number(isCore(b)) - Number(isCore(a)) || area(b) - area(a);
   });
   for (const feature of ordered) {
-    let index = pigmentIndex(feature.properties.name);
-    const near = placed.filter(item => overlaps(item.bbox, feature.properties.bbox)).map(item => item.index);
-    for (let attempt = 0; attempt < pigments.length && near.includes(index); attempt += 1) index = (index + 1) % pigments.length;
-    chosen.set(feature.properties.entityId, index);
+    const palette = isCore(feature) ? corePigments : allPigments;
+    let slot = palette.indexOf(pigmentIndex(territoryObjectId(feature), isCore(feature) ? corePrimary : allPigments));
+    const near = placed.filter(item => overlaps(item.bbox, feature.properties.bbox)).map(item => pigmentFamily[item.index]);
+    for (let attempt = 0; attempt < palette.length && near.includes(pigmentFamily[palette[slot]]); attempt += 1) slot = (slot + 1) % palette.length;
+    const index = palette[slot];
+    chosen.set(feature.properties.entityId, isCore(feature) ? pigments[index] : faded(pigments[index]));
     placed.push({ bbox: feature.properties.bbox, index });
   }
   return chosen;
@@ -122,14 +128,23 @@ export function App() {
   }, []);
   useEffect(() => { document.title = `${compactYear(state.year)} 年 · 九州长歌`; }, [state.year]);
   useEffect(() => {
-    if (index && !new URLSearchParams(window.location.search).has('year')) update({ year: Math.max(index.dataset.minYear, Math.min(1820, index.dataset.maxYear)) }, true);
+    const params = new URLSearchParams(window.location.search);
+    /* 导览链接没写年份时由导览步骤定年份，不套默认年 */
+    if (index && !params.has('year') && !params.has('tour')) update({ year: Math.max(index.dataset.minYear, Math.min(1820, index.dataset.maxYear)) }, true);
   }, [index, update]);
 
-  const pigmentMap = useMemo(() => assignPigments(frame.features), [frame.features]);
+  /* 年表收录的政权是本库的叙述主体，地图上浓色、名号全尺寸；其余为周边，减一档。 */
+  const coreIds = useMemo(() => new Set((chronology?.entries || []).flatMap(entry => (entry.kind === 'regime' && entry.objectId ? [entry.objectId] : []))), [chronology]);
+  const pigmentMap = useMemo(() => assignPigments(frame.features, coreIds), [frame.features, coreIds]);
   const coloredTerritories = useMemo(() => frame.features.map(feature => ({
-    ...feature, properties: { ...feature.properties, color: pigments[pigmentMap.get(feature.properties.entityId) ?? 0] },
-  })), [frame.features, pigmentMap]);
-  const pigmentOf = useCallback((territory: Territory) => pigments[pigmentMap.get(territory.properties.entityId) ?? 0], [pigmentMap]);
+    ...feature, properties: { ...feature.properties, color: pigmentMap.get(feature.properties.entityId) ?? pigments[0], core: coreIds.has(territoryObjectId(feature)) },
+  })), [frame.features, pigmentMap, coreIds]);
+  const pigmentOf = useCallback((territory: Territory) => pigmentMap.get(territory.properties.entityId) ?? pigments[0], [pigmentMap]);
+  /* 时间脊条带与地图同色：本年在图上的取地图所用之色，其余按同一规则取色 */
+  const regimeColor = useCallback((key: string) => {
+    const territory = coloredTerritories.find(item => territoryObjectId(item) === key && item.properties.kind === 'polity');
+    return territory ? territory.properties.color : pigments[pigmentIndex(key, corePrimary)];
+  }, [coloredTerritories]);
   // 换年取数期间地图继续画上一帧，取到后再“化”过去（DESIGN.md“动效”），不闪空。
   const shownTerritories = useRef(coloredTerritories);
   if (!frame.loading) shownTerritories.current = coloredTerritories;
@@ -410,7 +425,9 @@ export function App() {
     const point = target ? pointNear(target, year, true) : null;
     if (point) focus({ point, zoom: 6 });
   };
-  const pendingStep = useRef(0);
+  /* 打开没写年份的导览链接时，导览载入后按当前步骤设定年份与焦点 */
+  const pendingStep = useRef(-1);
+  if (pendingStep.current < 0) pendingStep.current = state.tour && !new URLSearchParams(window.location.search).has('year') ? state.step : 0;
   useEffect(() => {
     if (!pendingStep.current || tourView?.tour.id !== state.tour) return;
     const index = pendingStep.current;
@@ -453,7 +470,7 @@ export function App() {
     />
 
     <header className="topbar">
-      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCamera, lens: 'map', tour: '', step: 1, topic: '' }); }}>
+      <a className="brand" href="/" onClick={event => { event.preventDefault(); setTrail([]); update({ query: '', focus: '', legacy: undefined, camera: homeCameraFor(), lens: 'map', tour: '', step: 1, topic: '' }); }}>
         <RedSeal chars={['长', '九', '歌', '州']} label="九州长歌" />
         <span><b>九州长歌</b><small>史前至一九一二 · 中国及周边</small></span>
       </a>
@@ -506,7 +523,7 @@ export function App() {
 
     <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={index?.changeYears || []} onYear={setYear}
       lens={lens} onLens={setLens} suggestedLens={suggestedLens} events={lens ? timeline?.items || [] : []} eraEventCount={!lens ? timeline?.total || 0 : 0}
-      focusId={focusId} focusSpan={focusSpan} onEvent={onSpineEvent} />
+      focusId={focusId} focusSpan={focusSpan} onEvent={onSpineEvent} colorOf={regimeColor} />
     {loading && <div className="map-toast" role="status"><span className="loading-dot" />正在展开 {compactYear(state.year)} 年</div>}
     <footer className="attribution">
       <a href={sourceUrl} target="_blank" rel="noreferrer">Cliopatria · CC BY 4.0</a>

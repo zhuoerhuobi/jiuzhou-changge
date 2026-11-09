@@ -83,6 +83,8 @@ export interface AtlasState { year: number; query: string; focus: string; legacy
 export type RegionBounds = [number, number, number, number];
 export const defaultRegionBounds: RegionBounds = [70, 10, 146, 60];
 export const homeCamera: Camera = { lng: 108, lat: 34, zoom: 4 };
+/** 窄屏视野小，默认镜头退远一级，让中国本部完整入画。 */
+export const homeCameraFor = (): Camera => (window.matchMedia('(max-width: 899px)').matches ? { ...homeCamera, zoom: 3 } : homeCamera);
 
 export function regionCamera(camera: Camera, bounds: RegionBounds = defaultRegionBounds): Camera {
   return {
@@ -111,10 +113,11 @@ function readLegacy(params: URLSearchParams): LegacyFocus | undefined {
 export function readAtlasState(): AtlasState {
   const params = new URLSearchParams(window.location.search);
   const year = numberParam(params, 'year', 1820, -10000, 1912);
+  const home = homeCameraFor();
   const camera = {
-    lng: numberParam(params, 'lng', homeCamera.lng, -180, 180),
-    lat: numberParam(params, 'lat', homeCamera.lat, -85, 85),
-    zoom: numberParam(params, 'z', homeCamera.zoom, 1, 10),
+    lng: numberParam(params, 'lng', home.lng, -180, 180),
+    lat: numberParam(params, 'lat', home.lat, -85, 85),
+    zoom: numberParam(params, 'z', home.zoom, 1, 10),
   };
   const insideRegion = camera.lng >= defaultRegionBounds[0] && camera.lng <= defaultRegionBounds[2]
     && camera.lat >= defaultRegionBounds[1] && camera.lat <= defaultRegionBounds[3] && camera.zoom >= 2;
@@ -123,7 +126,7 @@ export function readAtlasState(): AtlasState {
     query: (params.get('q') || '').slice(0, 100),
     focus: (params.get('focus') || '').slice(0, 200),
     legacy: readLegacy(params),
-    camera: insideRegion ? camera : { ...homeCamera },
+    camera: insideRegion ? camera : { ...home },
     lens: (lensIds as readonly string[]).includes(params.get('lens') || '') ? params.get('lens') as LensId : 'map',
     tour: (params.get('tour') || '').slice(0, 200),
     step: Math.max(1, Math.floor(numberParam(params, 'step', 1, 1, 999))),

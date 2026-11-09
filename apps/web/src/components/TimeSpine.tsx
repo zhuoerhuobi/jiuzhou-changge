@@ -2,7 +2,6 @@ import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEven
 import { eraAt, eraScale, layoutBands, type Chronology } from '../lib/catalog';
 import type { TimelineEntry } from '../lib/knowledge';
 import { compactYear, ganzhi, stepYear } from '../lib/time';
-import { pigments, pigmentIndex } from '../lib/objects';
 
 export interface YearRange { start: number; end: number }
 
@@ -25,13 +24,15 @@ interface Props {
   focusId: string;
   focusSpan?: YearRange;
   onEvent: (entry: TimelineEntry) => void;
+  /** 条带颜色：与地图同一规则，传对象 ID（没有时传名称）。 */
+  colorOf: (key: string) => string;
 }
 
 const HEIGHT = 56;
 const ERA_Y = 10;
 const TRACK_TOP = 14;
 const BAND_TOP = 25;
-const BAND_HEIGHT = 11;
+const BAND_HEIGHT = 9;
 const ERA_BOTTOM = BAND_TOP + BAND_HEIGHT + 3;
 const MIN_SPAN = 20;
 const MAX_SPAN = 600;
@@ -57,7 +58,7 @@ function lensAround(center: number, span: number, minYear: number, maxYear: numb
   return { start: signed(start), end: signed(Math.min(hi, start + span)) };
 }
 
-export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, lens, onLens, suggestedLens, events, eraEventCount, focusId, focusSpan, onEvent }: Props) {
+export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, lens, onLens, suggestedLens, events, eraEventCount, focusId, focusSpan, onEvent, colorOf }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [width, setWidth] = useState(800);
   const [hover, setHover] = useState<number | null>(null);
@@ -179,9 +180,6 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     return result;
   }, [lens, scale, width]);
 
-  const trackCount = layout?.trackCount || 1;
-  const gap = 1;
-  const trackHeight = (BAND_HEIGHT - gap * (trackCount - 1)) / trackCount;
   const cursorX = scale ? scale.toX(year) + (lens ? scale.toX(year + 1) - scale.toX(year) : 0) / 2 : 0;
   const currentEra = eraAt(chronology?.eras, year);
   const x0 = 6;
@@ -230,12 +228,14 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
             {layout.segments.filter(segment => inLens(segment.start, segment.end)).map(segment => {
               const x = clipX(scale.toX(segment.start));
               const w = Math.max(0.8, clipX(scale.toX(segment.end)) - x - 0.5);
-              const y = segment.full ? BAND_TOP : BAND_TOP + segment.track * (trackHeight + gap);
-              const h = segment.full ? BAND_HEIGHT : trackHeight;
+              // 并立时按本段家数均分条带高度，家多时去掉缝隙
+              const gap = segment.lanes > 3 ? 0 : 1;
+              const h = (BAND_HEIGHT - gap * (segment.lanes - 1)) / segment.lanes;
+              const y = BAND_TOP + segment.lane * (h + gap);
               const multi = segment.entry.kind === 'period';
               const focused = Boolean(segment.entry.objectId && segment.entry.objectId === focusId);
               return <rect key={`${segment.entry.id}-${segment.start}`} x={x} y={y} width={w} height={h}
-                style={{ fill: pigments[pigmentIndex(segment.entry.name)] }} className={`${multi ? 'is-period' : ''} ${focused ? 'is-focused' : ''}`}>
+                style={{ fill: colorOf(segment.entry.objectId || segment.entry.name) }} className={`${multi ? 'is-period' : ''} ${focused ? 'is-focused' : ''}`}>
                 <title>{`${segment.entry.name} ${compactYear(segment.entry.startYear)}—${compactYear(segment.entry.endYear)}${segment.entry.note ? `\n${segment.entry.note}` : ''}`}</title>
               </rect>;
             })}
@@ -255,14 +255,16 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
               if (x < x0 || x > x1) return null;
               const single = group.items.length === 1 ? group.items[0] : null;
               const end = single?.endYear ?? group.start;
-              const w = single && end > group.start ? Math.max(2, clipX(scale.toX(end + 1)) - x) : 2;
+              const spans = Boolean(single && end > group.start);
+              const w = spans ? Math.max(2, clipX(scale.toX(end + 1)) - x) : 1.5;
               const focused = group.items.some(item => item.object.id === focusId);
               const names = group.items.map(item => item.object.name).join('、');
               return <g key={group.start} className={`spine-event ${focused ? 'is-focused' : ''}`}
                 onPointerDown={event => { event.stopPropagation(); if (single) onEvent(single); else onYear(group.start); }}>
                 <rect x={x - 3} y={TRACK_TOP - 2} width={w + 6} height={11} className="spine-event-hit" />
-                <rect x={x} y={TRACK_TOP} width={w} height={7} />
-                {group.items.length > 1 && <circle cx={x + 1} cy={TRACK_TOP - 1.5} r={1.6} />}
+                {/* 单年事件是一笔细墨线，跨年事件是一道细条 */}
+                <rect x={x} y={spans ? TRACK_TOP + 2.5 : TRACK_TOP} width={w} height={spans ? 2.5 : 7.5} />
+                {group.items.length > 1 && <circle cx={x + 0.75} cy={TRACK_TOP - 1.5} r={1.4} />}
                 <title>{`${compactYear(group.start)} 年：${names}`}</title>
               </g>;
             })}
