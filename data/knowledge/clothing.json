@@ -1722,13 +1722,14 @@
     {
       "id": "cl-an-claim-tang-humao",
       "createdAt": "2026-11-09T15:55:32Z",
-      "updatedAt": "2026-11-09T15:55:32Z",
+      "updatedAt": "2026-11-09T18:00:00Z",
       "importBatchId": "cl-an-batch-transmitted-v1",
       "subjectId": "cl-culture-tang-women-hufu",
       "statement": "《旧唐书·舆服志》记开元初从驾宫人骑马皆着胡帽、露面，士庶之家仿效。",
       "kind": "source_record",
       "relatedIds": [
-        "st-work-jiutangshu"
+        "st-work-jiutangshu",
+        "cl-culture-hufu"
       ],
       "evidenceIds": [
         "cl-an-evidence-tang-humao"
@@ -1945,13 +1946,14 @@
     {
       "id": "cl-im-claim-mengxi-belt",
       "createdAt": "2026-11-09T15:56:35Z",
-      "updatedAt": "2026-11-09T15:56:35Z",
+      "updatedAt": "2026-11-09T18:00:00Z",
       "importBatchId": "cl-im-transmitted-v1",
       "subjectId": "cl-culture-diekua",
-      "statement": "《梦溪笔谈·故事一》记带上蹀躞用于佩弓剑、帉帨、算囊、刀砺，去蹀躞后仍留衔环，称为带銙。",
+      "statement": "《梦溪笔谈·故事一》记胡服带上所垂蹀躞用于佩弓剑、帉帨、算囊、刀砺，后来去掉蹀躞仍留衔环，即为带銙。",
       "kind": "source_record",
       "relatedIds": [
-        "sc-work-mengxi-bitan"
+        "sc-work-mengxi-bitan",
+        "cl-culture-hufu"
       ],
       "evidenceIds": [
         "cl-im-evidence-mengxi-belt"

@@ -1176,7 +1176,7 @@
         "aiAssisted": true,
         "note": "由 Claude 整理。"
       },
-      "order": 1,
+      "order": 2,
       "plate": "media/plates/registers.webp"
     },
     {
@@ -1234,7 +1234,7 @@
         "aiAssisted": true,
         "note": "由 Claude 整理。"
       },
-      "order": 2,
+      "order": 3,
       "plate": "media/plates/garrisons.webp"
     }
   ],
