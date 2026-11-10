@@ -1,8 +1,8 @@
-import type { HistoricalPlace } from '../atlas';
-import { placeType, safeSourceUrl } from '../atlas';
-import type { Division } from '../divisions';
-import { divisionType } from '../divisions';
-import type { Territory } from '../territories';
+import type { HistoricalPlace } from './atlas';
+import { placeType, safeSourceUrl } from './atlas';
+import type { Division } from './divisions';
+import { divisionType } from './divisions';
+import type { Territory } from './territories';
 import type { TerritoryEntityDetail } from './catalog';
 import type { ObjectTypeRegistry } from './catalog';
 import {

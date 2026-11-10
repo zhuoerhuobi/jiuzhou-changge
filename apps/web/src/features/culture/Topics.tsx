@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { eraAt, type Chronology, type ObjectTypeRegistry } from '../lib/catalog';
+import { eraAt, type Chronology, type ObjectTypeRegistry } from '@/lib/catalog';
 import {
   citationsOf, timeLabel, useTopics, type Claim, type Composition, type KnowledgeObject, type Media, type TopicListing, type TopicNode, type TopicView,
-} from '../lib/knowledge';
-import { compactYear, spanLabel } from '../lib/time';
-import { safeSourceUrl } from '../atlas';
-import { LensSheet } from './Lenses';
-import { EvidenceMark, Eyebrow, Seal, VariantMark } from './marks';
+} from '@/lib/knowledge';
+import { compactYear, spanLabel } from '@/lib/time';
+import { safeSourceUrl } from '@/lib/atlas';
+import { Page } from '@/ui/Page';
+import { EvidenceMark, Eyebrow, Seal, VariantMark } from '@/ui/marks';
 
 
 /** 一组主张及其出处，数据取自专题或导览的组合结果。 */
@@ -57,9 +57,9 @@ function Plates({ topics, onTopic }: { topics: TopicListing[]; onTopic: (id: str
       return <button key={topic.id} type="button" className="plate" onClick={() => onTopic(topic.id)}>
         <span className="plate-image">{topic.plate ? <img src={`/${topic.plate}`} alt="" loading="lazy" /> : <span className="plate-blank" aria-hidden="true">{topic.title.slice(0, 1)}</span>}</span>
         <span className="plate-text">
+          <small>{[span, count].filter(Boolean).join(' · ')}</small>
           <b>{topic.title}</b>
           <span className="plate-question">{topic.researchQuestion}</span>
-          <small>{[span, count].filter(Boolean).join(' · ')}</small>
         </span>
       </button>;
     })}
@@ -219,7 +219,7 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
           <span className="tree-name">{object?.name || item.node.objectId}</span>
         </button>;
       })}
-      {question && <div className="tree-ask-text paper" style={{ left: Math.max(GUTTER, Math.min(question.cx - LANE / 2, layout.width - 268)), top: question.cy + 18 }}>
+      {question && <div className="tree-ask-text" style={{ left: Math.max(GUTTER, Math.min(question.cx - LANE / 2, layout.width - 268)), top: question.cy + 18 }}>
         <p>{question.node.text}</p>
         {question.node.claimIds.length > 0 && <CitedClaims claims={claimsOf(view, question.node.claimIds)} view={view} />}
       </div>}
@@ -236,26 +236,24 @@ export function CultureLens({ registry, year, chronology, topicId, view, viewErr
   const [open, setOpen] = useState<number | null>(null);
   const topic = view?.topic.id === topicId ? view.topic : null;
   if (!topicId) {
-    return <LensSheet title="文明" onClose={onClose} className="is-wide">
+    return <Page title="文明" onClose={onClose} className="is-gallery">
       {error && <p className="lens-muted">专题暂不可读。</p>}
       {listed && !listed.length && <p className="lens-muted">暂无专题。</p>}
       {listed && listed.length > 0 && <Plates topics={listed} onTopic={onTopic} />}
-    </LensSheet>;
+    </Page>;
   }
   const first = topic?.nodes.filter(node => node.main && node.objectId)
     .sort((a, b) => (view!.years[a.id] ?? -Infinity) - (view!.years[b.id] ?? -Infinity))[0];
-  return <LensSheet title="文明" onClose={onClose} className={topic?.nodes.length ? 'is-tree' : undefined}>
-    <button type="button" className="text-button topic-home" onClick={() => onTopic('')}><span aria-hidden="true">‹</span> 全部专题</button>
+  return <Page title={topic?.title || ''} onClose={onClose} className={topic?.nodes.length ? 'is-tree' : 'is-article'} back={{ label: '文明', onClick: () => onTopic('') }}>
     {viewError && <p className="lens-muted">这个专题暂不可读。</p>}
     {!topic && !viewError && <p className="lens-muted">正在展开专题…</p>}
     {topic && view && <article className="topic">
       <header className={topic.plate ? 'has-plate' : undefined}>
         {topic.plate && <img className="topic-plate" src={`/${topic.plate}`} alt="" />}
-        <h3>{topic.title}</h3>
         <p className="topic-question">{topic.researchQuestion}</p>
         {topic.summary && <p className="topic-summary">{topic.summary}</p>}
         <div className="topic-actions">
-          {first && <button type="button" className="brush-button" onClick={() => onNode(first)}>顺 读</button>}
+          {first && <button type="button" className="button is-primary" onClick={() => onNode(first)}>顺读</button>}
           {!topic.nodes.length && topic.year != null && topic.year !== year && <button type="button" className="text-button" onClick={() => onYear(topic.year!)}>转到 {compactYear(topic.year)} 年</button>}
         </div>
       </header>
@@ -285,7 +283,7 @@ export function CultureLens({ registry, year, chronology, topicId, view, viewErr
         </div>
       </section>}
     </article>}
-  </LensSheet>;
+  </Page>;
 }
 
 /* ---------- 卷宗里的“本节” ---------- */
@@ -345,7 +343,7 @@ export function NodeSection({ context, registry, onNode, onOpen, onTopic }: {
   const also = view.alsoIn[node.objectId!] || [];
   return <section className="node-section">
     <Eyebrow aside={<span className="count">{context.index}/{context.total}</span>}>{view.topic.title} · 本节</Eyebrow>
-    <p className="node-text">{node.text}<EvidenceMark onClick={() => setCited(!cited)} label="查看所据" /></p>
+    <p className="node-text">{node.text}<EvidenceMark onClick={() => setCited(!cited)} label="查看所据" expanded={cited} /></p>
     {cited && <CitedClaims claims={claimsOf(view, node.claimIds)} view={view} />}
     {images.length > 0 && <div className="node-figures">
       {images.map(({ item, owner }) => <Figure key={item.id} item={item}

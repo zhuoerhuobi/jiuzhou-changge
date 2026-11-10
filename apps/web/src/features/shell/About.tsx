@@ -1,11 +1,12 @@
 import { useEffect } from 'react';
-import type { AtlasData } from '../atlas';
-import { safeSourceUrl } from '../atlas';
-import type { Chronology } from '../lib/catalog';
-import type { TerritoryIndex } from '../territories';
-import type { DivisionIndex } from '../divisions';
-import { compactYear } from '../lib/time';
-import { CrossIcon, Eyebrow } from './marks';
+import type { AtlasData } from '@/lib/atlas';
+import { safeSourceUrl } from '@/lib/atlas';
+import type { Chronology } from '@/lib/catalog';
+import type { TerritoryIndex } from '@/lib/territories';
+import type { DivisionIndex } from '@/lib/divisions';
+import { compactYear } from '@/lib/time';
+import type { LensId } from '@/app/state';
+import { CrossIcon, Eyebrow } from '@/ui/marks';
 
 interface Props {
   onClose: () => void;
@@ -13,22 +14,23 @@ interface Props {
   divisionIndex: DivisionIndex | null;
   places: AtlasData | null;
   chronology: Chronology | null;
+  onLens: (id: LensId) => void;
 }
 
 /** 收录说明：这里有什么、缺什么、来自哪里，以及尚未开始的板块。 */
-export function AboutPanel({ onClose, territoryIndex, divisionIndex, places, chronology }: Props) {
+export function About({ onClose, territoryIndex, divisionIndex, places, chronology, onLens }: Props) {
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') onClose(); };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [onClose]);
   return <div className="about-backdrop" onClick={onClose}>
-    <section className="about paper" role="dialog" aria-modal="true" aria-label="数据说明" onClick={event => event.stopPropagation()}>
+    <section className="about" role="dialog" aria-modal="true" aria-label="数据说明" onClick={event => event.stopPropagation()}>
       <header className="about-head">
         <h2>数据说明</h2>
         <button type="button" className="icon-button" onClick={onClose} aria-label="关闭数据说明"><CrossIcon /></button>
       </header>
-            <div className="about-grid">
+      <div className="about-grid">
         <article>
           <Eyebrow>疆域</Eyebrow>
           {territoryIndex ? <>
@@ -68,7 +70,11 @@ export function AboutPanel({ onClose, territoryIndex, divisionIndex, places, chr
         </article>
         <article>
           <Eyebrow>收录范围</Eyebrow>
-          <p>人物、事件与史料按时期逐段收录，各时期的收录见顶栏“目录”。</p>
+          <p>人物、事件与史料按时期逐段收录。</p>
+          <p className="about-links">
+            <button type="button" className="text-button" onClick={() => onLens('periods')}>时期目录</button>
+            <button type="button" className="text-button" onClick={() => onLens('sources')}>史料与异说</button>
+          </p>
         </article>
       </div>
     </section>

@@ -5,11 +5,20 @@ import '@fontsource/noto-serif-sc/700.css';
 import '@fontsource/noto-serif-sc/900.css';
 import '@fontsource/noto-sans-sc/400.css';
 import '@fontsource/noto-sans-sc/500.css';
-import '@fontsource/ma-shan-zheng/400.css';
+import '@fontsource-variable/eb-garamond/wght.css';
+import 'lxgw-wenkai-screen-webfont/lxgwwenkaiscreen.css';
 import './styles/tokens.css';
-import './styles/app.css';
-import { App } from './App';
-import { DesignSamples } from './DesignSamples';
+import './styles/base.css';
+import './styles/shell.css';
+import './styles/map.css';
+import './styles/spine.css';
+import './styles/folio.css';
+import './styles/pages.css';
+import './styles/culture.css';
+import './styles/cover.css';
+import './styles/design.css';
+import { App } from './app/App';
+import { DesignSamples } from './features/shell/DesignSamples';
 
 const view = new URLSearchParams(window.location.search).get('view');
 

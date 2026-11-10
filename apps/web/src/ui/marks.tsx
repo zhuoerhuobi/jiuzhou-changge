@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
-import { objectType, type ObjectTypeRegistry } from '../lib/catalog';
-import { hasPortrait, portraitUrl } from '../lib/portraits';
+import { objectType, type ObjectTypeRegistry } from '@/lib/catalog';
+import { hasPortrait, portraitUrl } from '@/lib/portraits';
 
 /** 人物绣像：刻本版框里的竖幅画像，没有画像时用默认剪影。 */
 export function Portrait({ id, name, size = 'md' }: { id: string; name: string; size?: 'sm' | 'md' }) {
@@ -16,16 +16,16 @@ export function Seal({ registry, type, size = 'md' }: { registry: ObjectTypeRegi
   return <span className={`seal seal-${size}`} title={definition.label} aria-label={definition.label}>{definition.seal}</span>;
 }
 
-/** 朱印：品牌与卷宗标题旁的方印，文字从右向左、自上而下排列。 */
+/** 朱印：品牌方印，文字从右向左、自上而下排列。全站只有这一处用朱色作装饰。 */
 export function RedSeal({ chars, label }: { chars: string[]; label?: string }) {
   return <span className={`red-seal red-seal-${chars.length}`} aria-label={label} role={label ? 'img' : undefined}>
     {chars.map((char, index) => <span key={index} aria-hidden="true">{char}</span>)}
   </span>;
 }
 
-/** 证：陈述有出处可查。点击打开卷宗的"出处"。 */
-export function EvidenceMark({ onClick, label = '查看出处' }: { onClick?: () => void; label?: string }) {
-  return <button type="button" className="mark-zheng" onClick={onClick} aria-label={label} title={label}><span>证</span></button>;
+/** 证：陈述有出处可查。点击转到出处。 */
+export function EvidenceMark({ onClick, label = '查看出处', expanded }: { onClick?: () => void; label?: string; expanded?: boolean }) {
+  return <button type="button" className="mark-zheng" onClick={onClick} aria-label={label} aria-expanded={expanded} title={label}>证</button>;
 }
 
 /** 异：存在不同记载或口径。 */
@@ -33,10 +33,12 @@ export function VariantMark({ title }: { title: string }) {
   return <span className="mark-yi" title={title} aria-label={`异说：${title}`}>异</span>;
 }
 
+/** 界行：段落之间的一道细线。 */
 export function Ornament() {
-  return <div className="ornament" aria-hidden="true"><i /></div>;
+  return <hr className="ornament" aria-hidden="true" />;
 }
 
+/** 栏目名：鱼尾、名称、细线，条数靠右。 */
 export function Eyebrow({ children, aside }: { children: ReactNode; aside?: ReactNode }) {
   return <div className="eyebrow"><span>{children}</span>{aside}</div>;
 }
@@ -45,9 +47,10 @@ export function SampleTag({ children = '示意' }: { children?: ReactNode }) {
   return <span className="sample-tag">{children}</span>;
 }
 
-export function CrossIcon() {
-  return <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>;
-}
-export function SearchIcon() {
-  return <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" /><path d="m15.5 15.5 4.5 4.5" /></svg>;
-}
+const icon = (path: ReactNode) => <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">{path}</svg>;
+export const CrossIcon = () => icon(<path d="m6 6 12 12M18 6 6 18" />);
+export const SearchIcon = () => icon(<><circle cx="10.5" cy="10.5" r="6" /><path d="m15.5 15.5 4.5 4.5" /></>);
+export const LayersIcon = () => icon(<><path d="m12 4 8 4.2-8 4.2-8-4.2z" /><path d="m4 12.2 8 4.2 8-4.2M4 16 12 20.2 20 16" /></>);
+export const InfoIcon = () => icon(<><circle cx="12" cy="12" r="8" /><path d="M12 11v5.5M12 7.6v.4" /></>);
+export const PlayIcon = () => icon(<path d="M8.5 6v12l10-6z" />);
+export const PauseIcon = () => icon(<path d="M8.5 6v12M15.5 6v12" />);

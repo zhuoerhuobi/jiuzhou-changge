@@ -1,14 +1,14 @@
-import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { objectType, type ObjectTypeRegistry } from '../lib/catalog';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { objectType, type ObjectTypeRegistry } from '@/lib/catalog';
 import {
   certaintyLabel, claimKindLabel, covers, evidenceRelationLabel, nameAt, relationGroups, timeBounds, timeLabel,
   type Claim, type Dossier, type KnowledgeObject, type RelatedObjects, type TopicPlacement,
-} from '../lib/knowledge';
-import type { ObjectVersions, ObjectView, SourceLink } from '../lib/objects';
-import type { CareerStep, Side } from '../lib/knowledge';
-import { compactYear, spanLabel } from '../lib/time';
-import { safeSourceUrl } from '../atlas';
-import { CrossIcon, EvidenceMark, Eyebrow, Ornament, Portrait, RedSeal, Seal } from './marks';
+} from '@/lib/knowledge';
+import type { ObjectVersions, ObjectView, SourceLink } from '@/lib/objects';
+import type { CareerStep, Side } from '@/lib/knowledge';
+import { compactYear, spanLabel } from '@/lib/time';
+import { safeSourceUrl } from '@/lib/atlas';
+import { CrossIcon, EvidenceMark, Eyebrow, Ornament, Portrait, Seal } from '@/ui/marks';
 
 type Tab = 'summary' | 'relations' | 'evidence';
 const RELATION_FOLD = 6;
@@ -183,7 +183,7 @@ function RelationsPanel({ focusId, related, registry, year, onOpen }: {
 /** 对阵：两方时左右对列，中间一道细线；其余情况逐方列出。阵营只对本次事件成立。 */
 function Sides({ sides, registry, onOpen }: { sides: Side[]; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void }) {
   return <section className="sides-block">
-    <Eyebrow aside={<span className="count">{sides.reduce((sum, side) => sum + side.members.length, 0)}</span>}>{sides.length === 2 ? '对 阵' : '参与者'}</Eyebrow>
+    <Eyebrow aside={<span className="count">{sides.reduce((sum, side) => sum + side.members.length, 0)}</span>}>{sides.length === 2 ? '对阵' : '参与者'}</Eyebrow>
     <div className={sides.length === 2 ? 'sides is-versus' : 'sides'}>
       {sides.map(side => <div key={side.id || 'none'} className="side">
         {(side.id || sides.length > 1) && <h3>{side.name}</h3>}
@@ -246,28 +246,30 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
   const hasRelations = Boolean(related && related.total > 0);
   const active = tab === 'relations' && !hasRelations ? 'summary' : tab;
   const openById = (id: string) => onOpen(id, related?.objects.find(item => item.id === id));
-  const titleClass = view.title.length <= 2 ? 'folio-title is-short' : view.title.length <= 4 ? 'folio-title' : 'folio-title is-long';
-  return <section className="folio paper" aria-label={`${view.title}卷宗`}>
-    {back && <button type="button" className="folio-back" onClick={onBack}><span aria-hidden="true">‹</span> {back}</button>}
+  /* 人物名竖排在绣像旁，像刻本绣像页的题名；其余对象横排。字号随字数收放 */
+  const person = view.type === 'person';
+  const glyphs = [...view.title].length;
+  const upright = person && glyphs <= 6;
+  const size = upright ? [0, 54, 54, 46, 38, 30, 25][glyphs] : glyphs <= 2 ? 68 : glyphs <= 4 ? 50 : glyphs <= 7 ? 38 : glyphs <= 11 ? 30 : 24;
+  return <section className="folio" aria-label={`${view.title}卷宗`}>
     <header className="folio-top">
-      <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>
-      <span className="folio-kicker">卷 宗</span>
+      {back ? <button type="button" className="folio-back" onClick={onBack}><span aria-hidden="true">‹</span>{back}</button>
+        : <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
       <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
     </header>
-    <Fragment key={view.ref.id}>
-    <div className="folio-head">
-      {view.type === 'person' && <Portrait id={view.ref.id} name={view.title} />}
-      <h2 className={titleClass}>{view.title}</h2>
-      {definition && <RedSeal chars={[definition.seal]} label={definition.label} />}
+    <div className={`folio-head ${person ? 'is-person' : ''} ${upright ? 'is-upright' : ''}`} key={view.ref.id}>
+      {person && <Portrait id={view.ref.id} name={view.title} />}
+      <h2 className="folio-title" style={{ fontSize: size }}>{view.title}</h2>
+      <div className="folio-meta">
+        {back && <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
+        {view.subtitle && <p className="folio-subtitle">{view.subtitle}</p>}
+        {view.span && <p className="folio-span">{view.span.label} {view.span.original && <span className="folio-original">{view.span.original} · </span>}{spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => setTab('evidence')} label="查看依据" />}</p>}
+      </div>
     </div>
-    {view.subtitle && <p className="folio-subtitle">{view.subtitle}</p>}
-    {view.span && <p className="folio-span">{view.span.label} {view.span.original && <span className="folio-original">{view.span.original} · </span>}{spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => setTab('evidence')} label="查看依据" />}</p>}
-    </Fragment>
-    <div className="folio-tabs" role="tablist" aria-label="卷宗内容">
+    <div className="tabs folio-tabs" role="tablist" aria-label="卷宗内容">
       <button type="button" role="tab" aria-selected={active === 'summary'} onClick={() => setTab('summary')}>概要</button>
-      {hasRelations && <><i aria-hidden="true" /><button type="button" role="tab" aria-selected={active === 'relations'} onClick={() => setTab('relations')}>关系 {related!.total}</button></>}
-      <i aria-hidden="true" />
-      <button type="button" role="tab" aria-selected={active === 'evidence'} onClick={() => setTab('evidence')}>证据 {evidenceCount}</button>
+      {hasRelations && <button type="button" role="tab" aria-selected={active === 'relations'} onClick={() => setTab('relations')}>关系<small>{related!.total}</small></button>}
+      <button type="button" role="tab" aria-selected={active === 'evidence'} onClick={() => setTab('evidence')}>证据<small>{evidenceCount}</small></button>
     </div>
     <div className="folio-body" key={`${view.ref.id}:${active}`}>
       {active === 'summary' && <>
@@ -283,8 +285,8 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
           </div>)}
         </dl>
         {view.sides && view.sides.length > 0 && <Sides sides={view.sides} registry={registry} onOpen={openById} />}
-        {view.lineage && view.lineage.length > 0 && <Career title="世 系" steps={view.lineage} registry={registry} onOpen={openById} />}
-        {view.career && view.career.length > 0 && <Career title="经 历" steps={view.career} registry={registry} onOpen={openById} />}
+        {view.lineage && view.lineage.length > 0 && <Career title="世系" steps={view.lineage} registry={registry} onOpen={openById} />}
+        {view.career && view.career.length > 0 && <Career title="经历" steps={view.career} registry={registry} onOpen={openById} />}
         {view.here && view.here.length > 0 && <Career title="此地发生" steps={view.here} registry={registry} onOpen={openById} />}
         {view.versions && <><Ornament /><VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} /></>}
         {view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('evidence')} />}</p>)}
@@ -293,7 +295,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       {active === 'evidence' && <EvidencePanel dossier={dossier} state={dossierState} year={year} extra={extra} />}
     </div>
     <footer className="folio-actions">
-      {view.focus && <button type="button" className="brush-button" onClick={onFocus}>定 位</button>}
+      {view.focus && <button type="button" className="button" onClick={onFocus}>定位</button>}
       {view.nearestYear !== undefined && <button type="button" className="text-button folio-goto" onClick={() => onYear(view.nearestYear!)}>转到 {compactYear(view.nearestYear)} 年<span aria-hidden="true"> ›</span></button>}
     </footer>
   </section>;

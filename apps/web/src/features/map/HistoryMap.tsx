@@ -3,11 +3,12 @@ import { LngLat, Map, Marker, setWorkerUrl, type ExpressionSpecification, type G
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import type { FeatureCollection, Point } from 'geojson';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import type { Camera, HistoricalPlace, RegionBounds } from './atlas';
-import type { Territory } from './territories';
-import type { Division } from './divisions';
-import { labelAnchor, type LabelAnchor } from './lib/polylabel';
-import { easeInOut, motionMs } from './lib/motion';
+import type { Camera, HistoricalPlace, RegionBounds } from '@/lib/atlas';
+import type { Territory } from '@/lib/territories';
+import type { Division } from '@/lib/divisions';
+import { labelAnchor, type LabelAnchor } from '@/lib/polylabel';
+import { easeInOut, motionMs } from '@/lib/motion';
+import { FOLIO } from '@/app/layout';
 
 setWorkerUrl(workerUrl);
 
@@ -238,7 +239,13 @@ export function HistoryMap(props: Props) {
     const map = mapRef.current;
     if (!map) return;
     const visible = latest.current.showTerritories && loadedTerritories.current !== null;
-    const placed: [number, number, number, number][] = [];
+    const canvas = map.getContainer();
+    const frame = canvas.getBoundingClientRect();
+    /* 题签等压在地图上的界面元素先占位，政权名不写到它们底下 */
+    const placed: [number, number, number, number][] = [...document.querySelectorAll('[data-map-avoid]')].map(element => {
+      const box = element.getBoundingClientRect();
+      return [box.left - frame.left - 12, box.top - frame.top - 8, box.right - frame.left + 12, box.bottom - frame.top + 8];
+    });
     const sorted = [...labels.current].sort((a, b) => b.anchor.radius - a.anchor.radius);
     const worldSize = 512 * 2 ** map.getZoom();
     for (const entry of sorted) {
@@ -252,7 +259,6 @@ export function HistoryMap(props: Props) {
       const box: [number, number, number, number] = [point.x - half, point.y - size / 2, point.x + half, point.y + size / 2];
       const overlaps = placed.some(other => box[0] < other[2] && box[2] > other[0] && box[1] < other[3] && box[3] > other[1]);
       const safe = latest.current.padding;
-      const canvas = map.getContainer();
       const inside = box[0] > safe.left - 40 && box[2] < canvas.clientWidth - safe.right + 40 && box[1] > safe.top - 30 && box[3] < canvas.clientHeight - safe.bottom + 20;
       const show = visible && fitted >= 13 && inside && !overlaps;
       entry.element.style.fontSize = `${Math.round(size)}px`;
@@ -501,12 +507,10 @@ export function HistoryMap(props: Props) {
     const [west, south, east, north] = bounds;
     let padding = latest.current.padding;
     if (point) {
-      const canvas = map.getContainer();
-      const tree = canvas.closest('.atlas-app')?.querySelector<HTMLElement>('.lens-sheet.is-tree');
-      // 节点的卷宗可能还在取数，先给即将展开的面板留出位置。
-      padding = canvas.clientWidth >= 900 && tree
-        ? { ...padding, left: tree.offsetLeft + tree.offsetWidth + 24, right: 448 }
-        : { ...padding, bottom: Math.ceil(window.innerHeight * 0.52) + 96 };
+      // 节点的卷宗可能还在取数，先给即将展开的卷宗留出位置。
+      padding = map.getContainer().clientWidth >= 900
+        ? { ...padding, right: Math.max(padding.right, FOLIO + 48) }
+        : { ...padding, bottom: Math.ceil(window.innerHeight * 0.54) - 44 };
     }
     const target = map.cameraForBounds([[west, south], [east, north]], { padding, maxZoom: point ? pointZoom : focusRequest.maximumZoom || 6 });
     if (!target || target.center === undefined || target.zoom === undefined) return;
