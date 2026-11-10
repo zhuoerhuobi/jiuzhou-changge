@@ -39,6 +39,8 @@ METADATA = ROOT / "data" / "china-divisions"
 SOURCE_PAGE = "https://yugong.fudan.edu.cn/CHGIS/sjxz.htm"
 TERMS_URL = "https://yugong.fudan.edu.cn/CHGIS/bqsm.htm"
 BASE_URL = "https://yugong.fudan.edu.cn/"
+V6_URL = "https://dataverse.harvard.edu/api/access/datafile/2966510"
+V6_SHA256 = "d3aa9f397916f3ca017b9b6379854796846e2348d7303afc47375984a7e12f72"
 TOLERANCE = 0.002
 LEVEL_LABELS = {
     "polity": "政权/势力",
@@ -220,6 +222,8 @@ def main() -> None:
                 else:
                     start = 1 if raw_start == 0 else raw_start
                     end = -1 if raw_end == 0 else raw_end
+                    if layer_id == "ts-prefecture":
+                        end = min(end, 1349)
                     if (raw_start, raw_end) != (start, end):
                         statistics["zeroYearNormalized"] += 1
                 if start > end:
@@ -261,6 +265,52 @@ def main() -> None:
             source_metadata["coordinateOperation"] = transformer.description
             sources.append(source_metadata)
             print(f"{layer_id}: {len(layer_features)} polygon records", flush=True)
+
+    v6_archive = CACHE / "v6_time_pref_pgn_utf_wgs84.zip"
+    if not v6_archive.exists():
+        with urllib.request.urlopen(V6_URL, timeout=120) as response:
+            data = response.read()
+        if hashlib.sha256(data).hexdigest() != V6_SHA256:
+            raise RuntimeError("CHGIS V6 archive SHA-256 does not match")
+        v6_archive.write_bytes(data)
+    if hashlib.sha256(v6_archive.read_bytes()).hexdigest() != V6_SHA256:
+        raise RuntimeError("Cached CHGIS V6 archive SHA-256 does not match")
+    v6_path = "/vsizip/" + str(v6_archive)
+    v6_meta, _, v6_geometries, v6_columns = read(v6_path)
+    v6_features = []
+    for row_index, wkb in enumerate(v6_geometries):
+        raw = {str(key): values[row_index]
+               for key, values in zip(v6_meta["fields"], v6_columns, strict=True)}
+        name = text(raw.get("NAME_CH"))
+        raw_start, raw_end = integer(raw.get("BEG_YR")), integer(raw.get("END_YR"))
+        start, end = max(raw_start, 1350), min(raw_end, 1911)
+        if not name or start > end:
+            continue
+        geometry = prepare_geometry(from_wkb(wkb) if wkb else None, None, statistics)
+        if geometry is None:
+            continue
+        source_id = str(integer(raw.get("SYS_ID")))
+        properties = {
+            "id": f"chgis-v6-ts-prefecture-{source_id}-{row_index}",
+            "entityId": f"chgis-v6-prefecture-{source_id}",
+            "name": name, "romanizedName": text(raw.get("NAME_PY")),
+            "level": "prefecture", "startYear": start, "endYear": end,
+            "snapshotYear": None, "rawFromYear": raw_start, "rawToYear": raw_end,
+            "sourceId": source_id, "sourceUrl": "https://doi.org/10.7910/DVN/I0Q7SM",
+            "archiveUrl": V6_URL, "sourceLabel": "CHGIS V6 · 府/州/郡 · 时间序列",
+            "typeName": text(raw.get("TYPE_CH")), "parentName": None,
+            "provinceName": None, "noteId": integer(raw.get("NOTE_ID")),
+            "beginRule": text(raw.get("BEG_RULE")), "endRule": text(raw.get("END_RULE")),
+        }
+        v6_features.append(feature(properties, geometry))
+    features.extend(v6_features)
+    layers.append(layer_metadata("v6-ts-prefecture", "prefecture", None, v6_features))
+    sources.append({"id": "v6-ts-prefecture", "archiveUrl": V6_URL,
+                    "sha256": V6_SHA256, "archiveBytes": v6_archive.stat().st_size,
+                    "sourceCrs": v6_meta["crs"], "sourceFeatureCount": len(v6_geometries),
+                    "sourceFields": [str(name) for name in v6_meta["fields"]],
+                    "convertedFeatureCount": len(v6_features), "selectedYears": [1350, 1911]})
+    print(f"v6-ts-prefecture: {len(v6_features)} polygon records", flush=True)
 
     if need_1820_province:
         groups: dict[str, list] = defaultdict(list)
@@ -326,13 +376,13 @@ def main() -> None:
             "id": "chgis-v4-china-divisions",
             "title": "CHGIS 中国历史行政区划",
             "sourceUrl": SOURCE_PAGE,
-            "attribution": "中国历史地理信息系统（CHGIS V4）· 复旦大学 / 哈佛大学",
+            "attribution": "中国历史地理信息系统（CHGIS V4、V6）· 复旦大学 / 哈佛大学",
             "license": "CHGIS 非商业研究与教育用途条款；几何数据仅保存在本地",
             "licenseUrl": TERMS_URL,
             "minYear": minimum,
             "maxYear": maximum,
             "recordCount": len(features),
-            "coverage": "时间序列以华南、东南部分区域为主；1820年省府层及1911年府县层另列截面。",
+            "coverage": "1350—1911年府级连续数据采用CHGIS V6；1820年省府层及1911年省府县层另列截面。",
         },
         "changeYears": sorted(year for year in changes if minimum <= year <= maximum + 1),
         "levels": levels,

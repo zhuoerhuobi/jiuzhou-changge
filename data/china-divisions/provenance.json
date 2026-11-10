@@ -317,6 +317,44 @@
       ],
       "convertedFeatureCount": 1499,
       "coordinateOperation": "unavailable until proj_trans is called"
+    },
+    {
+      "id": "v6-ts-prefecture",
+      "archiveUrl": "https://dataverse.harvard.edu/api/access/datafile/2966510",
+      "sha256": "d3aa9f397916f3ca017b9b6379854796846e2348d7303afc47375984a7e12f72",
+      "archiveBytes": 31098173,
+      "sourceCrs": "EPSG:4326",
+      "sourceFeatureCount": 3830,
+      "sourceFields": [
+        "NAME_PY",
+        "NAME_CH",
+        "NAME_FT",
+        "X_COOR",
+        "Y_COOR",
+        "PERS_LOC",
+        "TYPE_PY",
+        "TYPE_CH",
+        "LEV_RANK",
+        "BEG_YR",
+        "BEG_RULE",
+        "END_YR",
+        "END_RULE",
+        "NOTE_ID",
+        "OBJ_TYPE",
+        "SYS_ID",
+        "GEO_SRC",
+        "COMPILER",
+        "GECOMPLR",
+        "CHECKER",
+        "ENT_DATE",
+        "BEG_CHG_TY",
+        "END_CHG_TY"
+      ],
+      "convertedFeatureCount": 1611,
+      "selectedYears": [
+        1350,
+        1911
+      ]
     }
   ],
   "versions": {
@@ -335,7 +373,8 @@
   "timeProcessing": {
     "timeSeries": "Inclusive source BEG_YR to END_YR, with raw values retained",
     "snapshot": "The official layer year is the valid year; never extended to other years",
-    "zeroBoundary": "Start 0 maps to 1, end 0 maps to -1 in the no-year-zero display domain"
+    "zeroBoundary": "Start 0 maps to 1, end 0 maps to -1 in the no-year-zero display domain",
+    "prefectureTransition": "V4 through 1349; V6 from 1350 through 1911"
   },
   "statistics": {
     "repairedGeometry": 154,
@@ -345,8 +384,8 @@
   },
   "output": {
     "path": ".local/china-divisions/divisions.geojson.gz",
-    "recordCount": 4644,
-    "compressedBytes": 11185885,
-    "sha256": "ef90c7939964cf0ee6b6810f480e9fd26f82193e5e9cc68365566b74c79d9754"
+    "recordCount": 5919,
+    "compressedBytes": 12971856,
+    "sha256": "17362c01b5a0e9c6d1223c5d47eb42ba2c1ad0151ae309801829dbcd0b4c20c5"
   }
 }
