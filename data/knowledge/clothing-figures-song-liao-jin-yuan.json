@@ -1,0 +1,2358 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "cl-fg-sl-artifact-met-39657",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "琉璃堂人物图卷",
+      "externalIds": {
+        "met": "39657",
+        "accessionNumber": "1977.49"
+      },
+      "validTime": {
+        "originalText": "late 13th century",
+        "start": {
+          "era": "CE",
+          "year": 1267
+        },
+        "end": {
+          "era": "CE",
+          "year": 1299
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-39657"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-39935",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "宫女浴婴图卷",
+      "externalIds": {
+        "met": "39935",
+        "accessionNumber": "40.148"
+      },
+      "validTime": {
+        "originalText": "11th century",
+        "start": {
+          "era": "CE",
+          "year": 1000
+        },
+        "end": {
+          "era": "CE",
+          "year": 1099
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-39935"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-39938",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "猎鹿图卷",
+      "externalIds": {
+        "met": "39938",
+        "accessionNumber": "1982.3.1"
+      },
+      "validTime": {
+        "originalText": "Northern Song (960–1127) or Jin (1115–1234) dynasty",
+        "start": {
+          "era": "CE",
+          "year": 960
+        },
+        "end": {
+          "era": "CE",
+          "year": 1234
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-39938"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-40507",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "人马图卷",
+      "externalIds": {
+        "met": "40507",
+        "accessionNumber": "1988.135"
+      },
+      "validTime": {
+        "originalText": "dated 1296 and 1359",
+        "start": {
+          "era": "CE",
+          "year": 1296
+        },
+        "end": {
+          "era": "CE",
+          "year": 1359
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-40507"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-46606",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "女子立像",
+      "externalIds": {
+        "met": "46606",
+        "accessionNumber": "18.56.50"
+      },
+      "validTime": {
+        "originalText": "12th–13th century",
+        "start": {
+          "era": "CE",
+          "year": 1115
+        },
+        "end": {
+          "era": "CE",
+          "year": 1234
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-46606"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-46607",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "侍从立像",
+      "externalIds": {
+        "met": "46607",
+        "accessionNumber": "26.292.66"
+      },
+      "validTime": {
+        "originalText": "12th–13th century",
+        "start": {
+          "era": "CE",
+          "year": 1115
+        },
+        "end": {
+          "era": "CE",
+          "year": 1234
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-46607"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-46740",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "文官立像",
+      "externalIds": {
+        "met": "46740",
+        "accessionNumber": "1974.356.80"
+      },
+      "validTime": {
+        "originalText": "12th–13th century",
+        "start": {
+          "era": "CE",
+          "year": 1100
+        },
+        "end": {
+          "era": "CE",
+          "year": 1299
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-46740"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-50239",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "女子坐像",
+      "externalIds": {
+        "met": "50239",
+        "accessionNumber": "55.135.3"
+      },
+      "validTime": {
+        "originalText": "13th–14th century",
+        "start": {
+          "era": "CE",
+          "year": 1200
+        },
+        "end": {
+          "era": "CE",
+          "year": 1399
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-50239"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-72606",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "睢阳五老图之毕世长像",
+      "externalIds": {
+        "met": "72606",
+        "accessionNumber": "17.170.1"
+      },
+      "validTime": {
+        "originalText": "before 1056",
+        "start": {
+          "era": "CE",
+          "year": 960
+        },
+        "end": {
+          "era": "CE",
+          "year": 1055
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-72606"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-74174",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "蒙古人俑",
+      "externalIds": {
+        "met": "74174",
+        "accessionNumber": "2008.9"
+      },
+      "validTime": {
+        "originalText": "14th century",
+        "start": {
+          "era": "CE",
+          "year": 1300
+        },
+        "end": {
+          "era": "CE",
+          "year": 1399
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-74174"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-met-74175",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "蒙古人俑",
+      "externalIds": {
+        "met": "74175",
+        "accessionNumber": "2008.10"
+      },
+      "validTime": {
+        "originalText": "14th century",
+        "start": {
+          "era": "CE",
+          "year": 1300
+        },
+        "end": {
+          "era": "CE",
+          "year": 1399
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-met-74175"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-cma-111789",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "秋猎图册页",
+      "externalIds": {
+        "cma": "111789",
+        "accessionNumber": "1930.314"
+      },
+      "validTime": {
+        "originalText": "c. 1201–4",
+        "start": {
+          "era": "CE",
+          "year": 1196
+        },
+        "end": {
+          "era": "CE",
+          "year": 1209
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用入藏年或摄影年。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-cma-111789"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-cma-136295",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "三马四圉图卷",
+      "externalIds": {
+        "cma": "136295",
+        "accessionNumber": "1960.181"
+      },
+      "validTime": {
+        "originalText": "c. 1320s",
+        "start": {
+          "era": "CE",
+          "year": 1310
+        },
+        "end": {
+          "era": "CE",
+          "year": 1327
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用入藏年或摄影年。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-cma-136295"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-cma-139824",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "货郎图册页",
+      "externalIds": {
+        "cma": "139824",
+        "accessionNumber": "1963.582"
+      },
+      "validTime": {
+        "originalText": "1212",
+        "start": {
+          "era": "CE",
+          "year": 1212
+        },
+        "end": {
+          "era": "CE",
+          "year": 1212
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用入藏年或摄影年。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-cma-139824"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-2534239",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "清明上河图局部",
+      "externalIds": {
+        "commonsPageId": "2534239",
+        "commonsFile": "File:Along the River During the Qingming Festival (detail of original).jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明记《清明上河图》原卷木桥场景局部，日期字段1085，当前未核定该数字所指制作期。",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-2534239"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-106318876",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "宋仁宗后像",
+      "externalIds": {
+        "commonsPageId": "106318876",
+        "commonsFile": "File:Empress of Renzong of Song (1).jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名记宋仁宗皇后像，说明记原为清宫南薰殿旧藏，称像主应为曹皇后，描绘皇后褘衣、钗冠及两名侍女；日期字段记宋代。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 960
+        },
+        "end": {
+          "era": "CE",
+          "year": 1279
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-106318876"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-27290969",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "宝山辽墓颂经图壁画",
+      "externalIds": {
+        "commonsPageId": "27290969",
+        "commonsFile": "File:Fresco Songjingtu, Liao Dynasty Tomb at Baoshan.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名记宝山辽墓颂经图，说明记内蒙古阿鲁科尔沁宝山辽墓壁画，日期字段记辽代。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 907
+        },
+        "end": {
+          "era": "CE",
+          "year": 1125
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-27290969"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-2226314",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "元世祖出猎图局部",
+      "externalIds": {
+        "commonsPageId": "2226314",
+        "commonsFile": "File:Liu-Kuan-Tao-Jagd.JPG"
+      },
+      "validTime": {
+        "originalText": "文件说明记刘贯道1280年所绘忽必烈骑猎图，绢本手卷局部；图题所记年代与摄影日期分开。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1280
+        },
+        "end": {
+          "era": "CE",
+          "year": 1280
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-2226314"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-4126236",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "元世祖半身像册页",
+      "externalIds": {
+        "commonsPageId": "4126236",
+        "commonsFile": "File:YuanEmperorAlbumKhubilaiFull.jpg",
+        "inventoryNumber": "中畫000324"
+      },
+      "validTime": {
+        "originalText": "文件说明记元世祖忽必烈半身像册页，绢本设色，台北故宫藏，馆藏号中画000324，日期字段记十四世纪。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1301
+        },
+        "end": {
+          "era": "CE",
+          "year": 1399
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-4126236"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-102526939",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "元代陶俑（图号19219066754）",
+      "externalIds": {
+        "commonsPageId": "102526939",
+        "commonsFile": "File:Yuan Pottery Figure (19219066754).jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名记元代陶俑，说明记图摄于呼和浩特内蒙古博物院历史陈列。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1271
+        },
+        "end": {
+          "era": "CE",
+          "year": 1368
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-102526939"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-102526928",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "元代陶俑（图号19219075794）",
+      "externalIds": {
+        "commonsPageId": "102526928",
+        "commonsFile": "File:Yuan Pottery Figure (19219075794).jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名记元代陶俑，说明记图摄于呼和浩特内蒙古博物院历史陈列。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1271
+        },
+        "end": {
+          "era": "CE",
+          "year": 1368
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-102526928"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-101263178",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "元代陶俑（图号9948391536）",
+      "externalIds": {
+        "commonsPageId": "101263178",
+        "commonsFile": "File:Yuan Pottery Figure (9948391536).jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名记元代陶俑，说明记图摄于西安陕西历史博物馆唐及以后朝代陈列。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1271
+        },
+        "end": {
+          "era": "CE",
+          "year": 1368
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-101263178"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-101263175",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "元代陶俑（图号9948496483）",
+      "externalIds": {
+        "commonsPageId": "101263175",
+        "commonsFile": "File:Yuan Pottery Figure (9948496483).jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名记元代陶俑，说明记图摄于西安陕西历史博物馆唐及以后朝代陈列。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1271
+        },
+        "end": {
+          "era": "CE",
+          "year": 1368
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-101263175"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-128219687",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "听琴图轴",
+      "externalIds": {
+        "commonsPageId": "128219687",
+        "commonsFile": "File:赵佶听琴图轴.png"
+      },
+      "validTime": {
+        "originalText": "文件题名记《赵佶听琴图轴》，当前元数据未给可核制作日期。",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-128219687"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-4126696",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "元世祖后察必半身像",
+      "externalIds": {
+        "commonsPageId": "4126696",
+        "commonsFile": "File:YuanEmpressAlbumChabi.jpg",
+        "inventoryNumber": "中畫000325"
+      },
+      "validTime": {
+        "originalText": "文件说明记忽必烈皇后察必像，绢本设色，由元代帝后半身像册页裁出，台北故宫藏，馆藏号中画000325；当前元数据未给制作日期。",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。"
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-4126696"
+      ]
+    },
+    {
+      "id": "cl-fg-sl-artifact-commons-181162523",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "type": "artifact",
+      "name": "宣化辽墓割股疗亲壁画",
+      "externalIds": {
+        "commonsPageId": "181162523",
+        "commonsFile": "File:Liao dynasty tomb mural Cutting flesh to heal a parent Xuanhua.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明将图像记为宣化下八里二区一号辽墓割股疗亲壁画，列1998年发掘，文物年代记辽代。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 907
+        },
+        "end": {
+          "era": "CE",
+          "year": 1125
+        }
+      },
+      "claimIds": [
+        "cl-fg-sl-claim-commons-181162523"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-fg-sl-claim-met-39657",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-39657",
+      "statement": "大都会艺术博物馆以馆藏号1977.49著录《Scholars of the Liuli Hall》，年代记为“late 13th century”，材质记为“Handscroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-39657"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-39935",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-39935",
+      "statement": "大都会艺术博物馆以馆藏号40.148著录《Palace ladies bathing children》，年代记为“11th century”，材质记为“Handscroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-39935"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-39938",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-39938",
+      "statement": "大都会艺术博物馆以馆藏号1982.3.1著录《Stag Hunt》，年代记为“Northern Song (960–1127) or Jin (1115–1234) dynasty”，材质记为“Handscroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-39938"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-40507",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-40507",
+      "statement": "大都会艺术博物馆以馆藏号1988.135著录《Grooms and horses》，年代记为“dated 1296 and 1359”，材质记为“Handscroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-40507"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-46606",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-46606",
+      "statement": "大都会艺术博物馆以馆藏号18.56.50著录《Figure of a standing lady》，年代记为“12th–13th century”，材质记为“Stoneware with polychrome enamels (Cizhou type ware)”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-46606"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-46607",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-46607",
+      "statement": "大都会艺术博物馆以馆藏号26.292.66著录《Figure of a standing servant》，年代记为“12th–13th century”，材质记为“Stoneware painted with polychrome enamels (Cizhou type ware)”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-46607"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-46740",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-46740",
+      "statement": "大都会艺术博物馆以馆藏号1974.356.80著录《Standing civil official》，年代记为“12th–13th century”，材质记为“Stoneware painted in polychrome enamels (Cizhou ware)”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-46740"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-50239",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-50239",
+      "statement": "大都会艺术博物馆以馆藏号55.135.3著录《Seated lady》，年代记为“13th–14th century”，材质记为“Stoneware painted in underglaze black, overglaze polychrome enamels (Cizhou ware)”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-50239"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-72606",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-72606",
+      "statement": "大都会艺术博物馆以馆藏号17.170.1著录《Portrait of Bi Shichang, from the set Five Old Men of Suiyang》，年代记为“before 1056”，材质记为“Album leaf; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-72606"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-74174",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-74174",
+      "statement": "大都会艺术博物馆以馆藏号2008.9著录《Figure of Mongol》，年代记为“14th century”，材质记为“Earthenware with burnishing”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-74174"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-met-74175",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-met-74175",
+      "statement": "大都会艺术博物馆以馆藏号2008.10著录《Figure of Mongol》，年代记为“14th century”，材质记为“Earthenware with burnishing”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-met-74175"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-sl-claim-cma-111789",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-cma-111789",
+      "statement": "克利夫兰艺术博物馆以馆藏号1930.314著录《The Autumn Hunt》，年代记为“c. 1201–4”，材质记为“album leaf, ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-cma-111789"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1196/1209，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-sl-claim-cma-136295",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-cma-136295",
+      "statement": "克利夫兰艺术博物馆以馆藏号1960.181著录《Three Horses and Four Grooms》，年代记为“c. 1320s”，材质记为“handscroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-cma-136295"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1310/1327，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-sl-claim-cma-139824",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-cma-139824",
+      "statement": "克利夫兰艺术博物馆以馆藏号1963.582著录《The Knickknack Peddler》，年代记为“1212”，材质记为“Album leaf; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-cma-139824"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1212/1212，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-sl-claim-cma-156749",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-artifact-liao-short-boots",
+      "statement": "克利夫兰艺术博物馆以馆藏号1992.349著录《Pair of Boots》，年代记为“1000–1125”，材质记为“Silk: compound twill; silk and gold: tapestry; silk: tabby, gauze, batting; leather”，现藏于该馆。馆方说明靴筒用纹样丝织物、靴足用缂丝，两者以珍贵织物余料拼接；馆方判断此靴应为宫廷官员而非皇族使用。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-cma-156749"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1000/1125，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-2534239",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-2534239",
+      "statement": "维基共享资源《Along the River During the Qingming Festival (detail of original).jpg》文件说明记《清明上河图》原卷木桥场景局部，日期字段1085，当前未核定该数字所指制作期。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-2534239"
+      ],
+      "qualifiers": "图像说明：Along the River During the Qingming Festival, detail of the original version showing wooden bridge；日期字段：1085。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-106318876",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-106318876",
+      "statement": "维基共享资源《Empress of Renzong of Song (1).jpg》文件题名记宋仁宗皇后像，说明记原为清宫南薰殿旧藏，称像主应为曹皇后，描绘皇后褘衣、钗冠及两名侍女；日期字段记宋代。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-106318876"
+      ],
+      "qualifiers": "图像说明：​本幅原屬清宮南薰殿舊藏，畫上無款印，但畫中人物相貌傳神，絕非憑空想像之作，而且用筆精準、賦色細膩，具備第一流的水準，應出自當時名家之筆。\n宋仁宗先後曾立兩位皇后，其一為郭皇后，另一為慈聖光獻曹皇后。由於郭后被廢，故此像應是畫曹后。畫像中，不僅皇后身著的褘衣和釵冠，描繪得華麗無比，連身側兩名侍女，同樣衣飾妍麗，滿頭簪花，與院藏僅繪皇后獨自端坐的圖像相比，顯得格外高貴而出眾，洵為宋代寫真藝術的卓越代表。；日期字段：Song dynasty   (960-1279)。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-27290969",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-27290969",
+      "statement": "维基共享资源《Fresco Songjingtu, Liao Dynasty Tomb at Baoshan.jpg》文件题名记宝山辽墓颂经图，说明记内蒙古阿鲁科尔沁宝山辽墓壁画，日期字段记辽代。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-27290969"
+      ],
+      "qualifiers": "图像说明：Fresco from Liao Dynasy Tomb at Baoshan, Ar Horqin, Inner Mongolia, China.；日期字段：Liao Dynasty。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-2226314",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-2226314",
+      "statement": "维基共享资源《Liu-Kuan-Tao-Jagd.JPG》文件说明记刘贯道1280年所绘忽必烈骑猎图，绢本手卷局部；图题所记年代与摄影日期分开。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-2226314"
+      ],
+      "qualifiers": "图像说明：Kublai Khan  on a hunting expedition, painted on a silk handscroll (fragment). This was painted in the year 1280 by the Chinese court artist Liu Guandao. Notice how Kublai Khan is wearing distinct Mongolian-style furs over Chinese Han silk brocades. A description of this image is featured on page 174 of Patricia Ebrey's  Cambridge Illustrated History of China . Scroll painting is located at the National Palace Museum,  Taipei .；日期字段：circa 1280 date QS:P571,+1280-00-00T00:00:00Z/9,P1480,Q5727902  (至元17年)。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-4126236",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-4126236",
+      "statement": "维基共享资源《YuanEmperorAlbumKhubilaiFull.jpg》文件说明记元世祖忽必烈半身像册页，绢本设色，台北故宫藏，馆藏号中画000324，日期字段记十四世纪。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-4126236"
+      ],
+      "qualifiers": "图像说明：Shizu, better known as Khubilai. Page from an album depicting several Yuan emperors (Yuandai di banshenxiang), now located in the National Palace Museum in Taipei (inv. nr. zhonghua 000324). Original size is 116.1 cm wide and 74.1 cm high. Paint and ink on silk. For the portrait cropped out, see  Image:YuanEmperorAlbumKhubilaiPortrait.jpg .；日期字段：14 th  century date QS:P571,+1350-00-00T00:00:00Z/7。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-102526939",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-102526939",
+      "statement": "维基共享资源《Yuan Pottery Figure (19219066754).jpg》文件题名记元代陶俑，说明记图摄于呼和浩特内蒙古博物院历史陈列。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-102526939"
+      ],
+      "qualifiers": "图像说明：Inner Mongolian History Gallery, Inner Mongolia Museum, Hohhot, China. Complete indexed photo collection at WorldHistoryPics.com.；日期字段：2015-07-14 15:04。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-102526928",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-102526928",
+      "statement": "维基共享资源《Yuan Pottery Figure (19219075794).jpg》文件题名记元代陶俑，说明记图摄于呼和浩特内蒙古博物院历史陈列。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-102526928"
+      ],
+      "qualifiers": "图像说明：Inner Mongolian History Gallery, Inner Mongolia Museum, Hohhot, China. Complete indexed photo collection at WorldHistoryPics.com.；日期字段：2015-07-14 15:04。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-101263178",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-101263178",
+      "statement": "维基共享资源《Yuan Pottery Figure (9948391536).jpg》文件题名记元代陶俑，说明记图摄于西安陕西历史博物馆唐及以后朝代陈列。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-101263178"
+      ],
+      "qualifiers": "图像说明：Shaanxi Provincial Museum, Xi'an, Tang and Following Dynasties Gallery, 2009 visit. Complete indexed photo collection at WorldHistoryPics.com.；日期字段：2009-01-01 00:00。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-101263175",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-101263175",
+      "statement": "维基共享资源《Yuan Pottery Figure (9948496483).jpg》文件题名记元代陶俑，说明记图摄于西安陕西历史博物馆唐及以后朝代陈列。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-101263175"
+      ],
+      "qualifiers": "图像说明：Shaanxi Provincial Museum, Xi'an, Tang and Following Dynasties Gallery, 2009 visit. Complete indexed photo collection at WorldHistoryPics.com.；日期字段：2009-01-01 00:00。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-128219687",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-128219687",
+      "statement": "维基共享资源《赵佶听琴图轴.png》文件题名记《赵佶听琴图轴》，当前元数据未给可核制作日期。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-128219687"
+      ],
+      "qualifiers": "图像说明：；日期字段：。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-4126696",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-4126696",
+      "statement": "维基共享资源《YuanEmpressAlbumChabi.jpg》文件说明记忽必烈皇后察必像，绢本设色，由元代帝后半身像册页裁出，台北故宫藏，馆藏号中画000325；当前元数据未给制作日期。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-4126696"
+      ],
+      "qualifiers": "图像说明：Chabi, wife of Khubilai (a.k.a. Shizu). Paint and ink on silk. Portrait cropped out of a page from an album depicting several consorts of Yuan emperors (Yuandai dihou banshenxiang), now located in the National Palace Museum in Taipei (inv. nr. zhonghua 000325). Original size is 48 cm wide and 61.5 cm high.；日期字段：。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    },
+    {
+      "id": "cl-fg-sl-claim-commons-181162523",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "subjectId": "cl-fg-sl-artifact-commons-181162523",
+      "statement": "维基共享资源《Liao dynasty tomb mural Cutting flesh to heal a parent Xuanhua.jpg》文件说明将图像记为宣化下八里二区一号辽墓割股疗亲壁画，列1998年发掘，文物年代记辽代。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-sl-evidence-commons-181162523"
+      ],
+      "qualifiers": "图像说明：Tomb-mural scene illustrating the filial piety motif  割股疗亲  (“cutting flesh to heal a parent”). Reported as coming from a Liao-dynasty tomb: Xuanhua, Xiabali Area II, Tomb No. 1 (excavated 1998).；日期字段：Liao dynasty (approx. 907–1125)。图像说明是文件页说法，不冒称馆方人工著录；未核原馆藏号者不补造。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-fg-sl-evidence-met-39657",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-39657",
+      "editionId": "cl-fg-sl-edition-met-39657",
+      "locator": "馆藏号1977.49·对象39657·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39657"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-39935",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-39935",
+      "editionId": "cl-fg-sl-edition-met-39935",
+      "locator": "馆藏号40.148·对象39935·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39935"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-39938",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-39938",
+      "editionId": "cl-fg-sl-edition-met-39938",
+      "locator": "馆藏号1982.3.1·对象39938·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39938"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-40507",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-40507",
+      "editionId": "cl-fg-sl-edition-met-40507",
+      "locator": "馆藏号1988.135·对象40507·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/40507"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-46606",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-46606",
+      "editionId": "cl-fg-sl-edition-met-46606",
+      "locator": "馆藏号18.56.50·对象46606·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/46606"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-46607",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-46607",
+      "editionId": "cl-fg-sl-edition-met-46607",
+      "locator": "馆藏号26.292.66·对象46607·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/46607"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-46740",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-46740",
+      "editionId": "cl-fg-sl-edition-met-46740",
+      "locator": "馆藏号1974.356.80·对象46740·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/46740"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-50239",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-50239",
+      "editionId": "cl-fg-sl-edition-met-50239",
+      "locator": "馆藏号55.135.3·对象50239·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/50239"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-72606",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-72606",
+      "editionId": "cl-fg-sl-edition-met-72606",
+      "locator": "馆藏号17.170.1·对象72606·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/72606"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-74174",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-74174",
+      "editionId": "cl-fg-sl-edition-met-74174",
+      "locator": "馆藏号2008.9·对象74174·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/74174"
+    },
+    {
+      "id": "cl-fg-sl-evidence-met-74175",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-met-74175",
+      "editionId": "cl-fg-sl-edition-met-74175",
+      "locator": "馆藏号2008.10·对象74175·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/74175"
+    },
+    {
+      "id": "cl-fg-sl-evidence-cma-111789",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-cma-111789",
+      "editionId": "cl-fg-sl-edition-cma-111789",
+      "locator": "馆藏号1930.314·对象111789·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1930.314"
+    },
+    {
+      "id": "cl-fg-sl-evidence-cma-136295",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-cma-136295",
+      "editionId": "cl-fg-sl-edition-cma-136295",
+      "locator": "馆藏号1960.181·对象136295·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1960.181"
+    },
+    {
+      "id": "cl-fg-sl-evidence-cma-139824",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-cma-139824",
+      "editionId": "cl-fg-sl-edition-cma-139824",
+      "locator": "馆藏号1963.582·对象139824·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1963.582"
+    },
+    {
+      "id": "cl-fg-sl-evidence-cma-156749",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-cma-156749",
+      "editionId": "cl-fg-sl-edition-cma-156749",
+      "locator": "馆藏号1992.349·对象156749·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1992.349"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-2534239",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-2534239",
+      "editionId": "cl-fg-sl-edition-commons-2534239",
+      "locator": "File:Along the River During the Qingming Festival (detail of original).jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1087006275"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-106318876",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-106318876",
+      "editionId": "cl-fg-sl-edition-commons-106318876",
+      "locator": "File:Empress of Renzong of Song (1).jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1228959528"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-27290969",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-27290969",
+      "editionId": "cl-fg-sl-edition-commons-27290969",
+      "locator": "File:Fresco Songjingtu, Liao Dynasty Tomb at Baoshan.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1261450804"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-2226314",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-2226314",
+      "editionId": "cl-fg-sl-edition-commons-2226314",
+      "locator": "File:Liu-Kuan-Tao-Jagd.JPG·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1037794066"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-4126236",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-4126236",
+      "editionId": "cl-fg-sl-edition-commons-4126236",
+      "locator": "File:YuanEmperorAlbumKhubilaiFull.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1042853662"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-102526939",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-102526939",
+      "editionId": "cl-fg-sl-edition-commons-102526939",
+      "locator": "File:Yuan Pottery Figure (19219066754).jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1197116436"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-102526928",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-102526928",
+      "editionId": "cl-fg-sl-edition-commons-102526928",
+      "locator": "File:Yuan Pottery Figure (19219075794).jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1172806304"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-101263178",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-101263178",
+      "editionId": "cl-fg-sl-edition-commons-101263178",
+      "locator": "File:Yuan Pottery Figure (9948391536).jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=967497627"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-101263175",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-101263175",
+      "editionId": "cl-fg-sl-edition-commons-101263175",
+      "locator": "File:Yuan Pottery Figure (9948496483).jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1159464650"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-128219687",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-128219687",
+      "editionId": "cl-fg-sl-edition-commons-128219687",
+      "locator": "File:赵佶听琴图轴.png·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1275590035"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-4126696",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-4126696",
+      "editionId": "cl-fg-sl-edition-commons-4126696",
+      "locator": "File:YuanEmpressAlbumChabi.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1017223220"
+    },
+    {
+      "id": "cl-fg-sl-evidence-commons-181162523",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "claimId": "cl-fg-sl-claim-commons-181162523",
+      "editionId": "cl-fg-sl-edition-commons-181162523",
+      "locator": "File:Liao dynasty tomb mural Cutting flesh to heal a parent Xuanhua.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1265445094"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-fg-sl-source-met",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "title": "大都会艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "大都会艺术博物馆"
+      ],
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/"
+    },
+    {
+      "id": "cl-fg-sl-source-cma",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "title": "克利夫兰艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "克利夫兰艺术博物馆"
+      ],
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/"
+    },
+    {
+      "id": "cl-fg-sl-source-commons",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "title": "Wikimedia Commons宋辽金元文物图像说明与许可",
+      "sourceType": "other",
+      "url": "https://commons.wikimedia.org/"
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-fg-sl-edition-met-39657",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1977.49",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39657"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-39935",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号40.148",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39935"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-39938",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1982.3.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39938"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-40507",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1988.135",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/40507"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-46606",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号18.56.50",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/46606"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-46607",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号26.292.66",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/46607"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-46740",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1974.356.80",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/46740"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-50239",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号55.135.3",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/50239"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-72606",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号17.170.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/72606"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-74174",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2008.9",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/74174"
+    },
+    {
+      "id": "cl-fg-sl-edition-met-74175",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2008.10",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/74175"
+    },
+    {
+      "id": "cl-fg-sl-edition-cma-111789",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1930.314",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1930.314"
+    },
+    {
+      "id": "cl-fg-sl-edition-cma-136295",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1960.181",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1960.181"
+    },
+    {
+      "id": "cl-fg-sl-edition-cma-139824",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1963.582",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1963.582"
+    },
+    {
+      "id": "cl-fg-sl-edition-cma-156749",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1992.349",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1992.349"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-2534239",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Along the River During the Qingming Festival (detail of original).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1087006275"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-106318876",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Empress of Renzong of Song (1).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1228959528"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-27290969",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Fresco Songjingtu, Liao Dynasty Tomb at Baoshan.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1261450804"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-2226314",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Liu-Kuan-Tao-Jagd.JPG固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1037794066"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-4126236",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:YuanEmperorAlbumKhubilaiFull.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1042853662"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-102526939",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Yuan Pottery Figure (19219066754).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1197116436"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-102526928",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Yuan Pottery Figure (19219075794).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1172806304"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-101263178",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Yuan Pottery Figure (9948391536).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=967497627"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-101263175",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Yuan Pottery Figure (9948496483).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1159464650"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-128219687",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:赵佶听琴图轴.png固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1275590035"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-4126696",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:YuanEmpressAlbumChabi.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1017223220"
+    },
+    {
+      "id": "cl-fg-sl-edition-commons-181162523",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "sourceId": "cl-fg-sl-source-commons",
+      "label": "File:Liao dynasty tomb mural Cutting flesh to heal a parent Xuanhua.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1265445094"
+    }
+  ],
+  "media": [
+    {
+      "id": "cl-fg-sl-media-met-39657-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-39657",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-39657-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-19580-001.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/39657",
+      "caption": "琉璃堂人物图卷。late 13th century。大都会艺术博物馆藏，馆藏号1977.49。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-39935-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-39935",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-39935-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP214285_CRD.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/39935",
+      "caption": "宫女浴婴图卷。11th century。大都会艺术博物馆藏，馆藏号40.148。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-39938-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-39938",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-39938-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP204851_CRD.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/39938",
+      "caption": "猎鹿图卷。Northern Song (960–1127) or Jin (1115–1234) dynasty。大都会艺术博物馆藏，馆藏号1982.3.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-40507-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-40507",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-40507-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP213981_CRD.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/40507",
+      "caption": "人马图卷。dated 1296 and 1359。大都会艺术博物馆藏，馆藏号1988.135。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-40507-2",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-40507",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-40507-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-18595-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/40507",
+      "caption": "人马图卷。dated 1296 and 1359。大都会艺术博物馆藏，馆藏号1988.135。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-46606-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-46606",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-46606-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/39072.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/46606",
+      "caption": "女子立像。12th–13th century。大都会艺术博物馆藏，馆藏号18.56.50。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-46607-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-46607",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-46607-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/26_292_66_O1_sf.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/46607",
+      "caption": "侍从立像。12th–13th century。大都会艺术博物馆藏，馆藏号26.292.66。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-46740-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-46740",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-46740-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1974_356_80_O1_sf.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/46740",
+      "caption": "文官立像。12th–13th century。大都会艺术博物馆藏，馆藏号1974.356.80。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-46740-2",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-46740",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-46740-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1974_356_80_O2_sf.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/46740",
+      "caption": "文官立像。12th–13th century。大都会艺术博物馆藏，馆藏号1974.356.80。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-46740-3",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-46740",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-46740-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1974_356_80_O3_sf.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/46740",
+      "caption": "文官立像。12th–13th century。大都会艺术博物馆藏，馆藏号1974.356.80。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-50239-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-50239",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-50239-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/159953.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/50239",
+      "caption": "女子坐像。13th–14th century。大都会艺术博物馆藏，馆藏号55.135.3。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-72606-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-72606",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-72606-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP275671.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/72606",
+      "caption": "睢阳五老图之毕世长像。before 1056。大都会艺术博物馆藏，馆藏号17.170.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-72606-2",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-72606",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-72606-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-19285-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/72606",
+      "caption": "睢阳五老图之毕世长像。before 1056。大都会艺术博物馆藏，馆藏号17.170.1。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-74174-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-74174",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-74174-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP156771.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/74174",
+      "caption": "蒙古人俑。14th century。大都会艺术博物馆藏，馆藏号2008.9。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-74174-2",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-74174",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-74174-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP156772.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/74174",
+      "caption": "蒙古人俑。14th century。大都会艺术博物馆藏，馆藏号2008.9。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-74174-3",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-74174",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-74174-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP156773.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/74174",
+      "caption": "蒙古人俑。14th century。大都会艺术博物馆藏，馆藏号2008.9。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-74175-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-74175",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-74175-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP156776.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/74175",
+      "caption": "蒙古人俑。14th century。大都会艺术博物馆藏，馆藏号2008.10。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-74175-2",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-74175",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-74175-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP156777.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/74175",
+      "caption": "蒙古人俑。14th century。大都会艺术博物馆藏，馆藏号2008.10。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-met-74175-3",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-met-74175",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-met-74175-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP156778.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/74175",
+      "caption": "蒙古人俑。14th century。大都会艺术博物馆藏，馆藏号2008.10。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-sl-source-met"
+    },
+    {
+      "id": "cl-fg-sl-media-cma-111789-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-cma-111789",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-cma-111789-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1930.314/1930.314_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1930.314",
+      "caption": "秋猎图册页。c. 1201–4。克利夫兰艺术博物馆藏，馆藏号1930.314。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-cma"
+    },
+    {
+      "id": "cl-fg-sl-media-cma-136295-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-cma-136295",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-cma-136295-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1960.181/1960.181_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1960.181",
+      "caption": "三马四圉图卷。c. 1320s。克利夫兰艺术博物馆藏，馆藏号1960.181。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-cma"
+    },
+    {
+      "id": "cl-fg-sl-media-cma-139824-1",
+      "createdAt": "2026-11-10T20:03:51.316525+00:00",
+      "updatedAt": "2026-11-10T20:03:51.316525+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-cma-139824",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-cma-139824-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1963.582/1963.582_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1963.582",
+      "caption": "货郎图册页。1212。克利夫兰艺术博物馆藏，馆藏号1963.582。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-cma"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-2534239-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-2534239",
+      "kind": "scan",
+      "file": "media/clothing/fg-sl-commons-2534239-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Along_the_River_During_the_Qingming_Festival_%28detail_of_original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1087006275",
+      "caption": "清明上河图局部。年代、存藏和图像版本依来源说明。",
+      "creator": "Zhang Zeduan",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-106318876-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-106318876",
+      "kind": "scan",
+      "file": "media/clothing/fg-sl-commons-106318876-1.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Empress_of_Renzong_of_Song_%281%29.jpg/1920px-Empress_of_Renzong_of_Song_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1228959528",
+      "caption": "宋仁宗后像。年代、存藏和图像版本依来源说明。 原图16421×17163像素，入库使用Commons官方派生图并缩至1600px。",
+      "creator": "Unknown author Unknown author",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-27290969-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-27290969",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-commons-27290969-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fresco_Songjingtu%2C_Liao_Dynasty_Tomb_at_Baoshan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1261450804",
+      "caption": "宝山辽墓颂经图壁画。年代、存藏和图像版本依来源说明。",
+      "creator": "Unknown author Unknown author",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-2226314-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-2226314",
+      "kind": "scan",
+      "file": "media/clothing/fg-sl-commons-2226314-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Liu-Kuan-Tao-Jagd.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1037794066",
+      "caption": "元世祖出猎图局部。年代、存藏和图像版本依来源说明。",
+      "creator": "Liu Guandao",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-4126236-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-4126236",
+      "kind": "scan",
+      "file": "media/clothing/fg-sl-commons-4126236-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/YuanEmperorAlbumKhubilaiFull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1042853662",
+      "caption": "元世祖半身像册页。年代、存藏和图像版本依来源说明。",
+      "creator": "Araniko",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-102526939-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-102526939",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-commons-102526939-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Yuan_Pottery_Figure_%2819219066754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1197116436",
+      "caption": "元代陶俑（图号19219066754）。年代、存藏和图像版本依来源说明。",
+      "creator": "Gary Todd  from Xinzheng, China",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-102526928-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-102526928",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-commons-102526928-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Yuan_Pottery_Figure_%2819219075794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1172806304",
+      "caption": "元代陶俑（图号19219075794）。年代、存藏和图像版本依来源说明。",
+      "creator": "Gary Todd  from Xinzheng, China",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-101263178-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-101263178",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-commons-101263178-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Yuan_Pottery_Figure_%289948391536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=967497627",
+      "caption": "元代陶俑（图号9948391536）。年代、存藏和图像版本依来源说明。",
+      "creator": "Gary Todd  from Xinzheng, China",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-101263175-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-101263175",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-commons-101263175-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Yuan_Pottery_Figure_%289948496483%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1159464650",
+      "caption": "元代陶俑（图号9948496483）。年代、存藏和图像版本依来源说明。",
+      "creator": "Gary Todd  from Xinzheng, China",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-128219687-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-128219687",
+      "kind": "scan",
+      "file": "media/clothing/fg-sl-commons-128219687-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E8%B5%B5%E4%BD%B6%E5%90%AC%E7%90%B4%E5%9B%BE%E8%BD%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1275590035",
+      "caption": "听琴图轴。年代、存藏和图像版本依来源说明。",
+      "creator": "Emperor Huizong of Song",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-4126696-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-4126696",
+      "kind": "scan",
+      "file": "media/clothing/fg-sl-commons-4126696-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/YuanEmpressAlbumChabi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1017223220",
+      "caption": "元世祖后察必半身像。年代、存藏和图像版本依来源说明。",
+      "creator": "Araniko",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    },
+    {
+      "id": "cl-fg-sl-media-commons-181162523-1",
+      "createdAt": "2026-11-10T20:04:49.947188+00:00",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
+      "importBatchId": "cl-fg-sl-batch-v1",
+      "objectId": "cl-fg-sl-artifact-commons-181162523",
+      "kind": "photo",
+      "file": "media/clothing/fg-sl-commons-181162523-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Liao_dynasty_tomb_mural_Cutting_flesh_to_heal_a_parent_Xuanhua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1265445094",
+      "caption": "宣化辽墓割股疗亲壁画。年代、存藏和图像版本依来源说明。",
+      "creator": "Unknown (Liao dynasty)",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-sl-source-commons"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-fg-sl-batch-v1",
+      "importedAt": "2026-11-10T20:03:51.316525+00:00",
+      "method": "逐项读取馆方官方API，核对馆藏号、题名、年代、材质、公有领域标记及取图地址；保留响应SHA-256。AI辅助翻译题名与材质，不作服饰归类或看图推断，不建立例见关系。",
+      "inputs": {
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/39657": "639b91928ba37b78790a0e4fef0b250691ccb0a5008f6638b8eefb2680fdfb97",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/39935": "49ac94456ce53bcba15307ea20c121f5b699ec47049237241b70740ebbccb025",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/39938": "b7f4c4c39f7436512383fe480ef92f3c4e4e3ebd39e2acaf9ecb7919736fbae8",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/40507": "7eda2d01a14a5305f09791a006aadf413aa41954a892999644c6f8a3172b8b42",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/46606": "f7c30e2a334fd2aae866f88f24fec7071234ac42d617bdc3302cf34473a23c4b",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/46607": "5b5d166af651289d68745bd08ca14b99509b112fc7449a1742c0ca94a74228b7",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/46740": "7cadcf10a5cb22773227b9fa994c3f87728c66e446d5f6ae19398099b2c861d2",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/50239": "2c7838ff17b20ce2712d10c57c7628b449f877e0deaecbaafd527f94d538ed6b",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/72606": "c8e75b873f8be8aa478d09acd9c0d07f7c8993cc85748642fba57e837870623a",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/74174": "784b939b37a15a44b6f8dc49966bfc894cfcbb79319b72eb57746949b7bfcee0",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/74175": "2a1f81df7b9c62bcfd4438404e2a48635da0483f6fa2569e17eacc455e9201d5",
+        "https://openaccess-api.clevelandart.org/api/artworks/1930.314": "1d2fbc64a80cbeef7063b8a99b987a3071cd4721e0093655334294749f5a7d00",
+        "https://openaccess-api.clevelandart.org/api/artworks/1960.181": "115379e495f35ef82062a1fde830a3760a6f39f889cb1f15017d1a68b0ff77f2",
+        "https://openaccess-api.clevelandart.org/api/artworks/1963.582": "7c5bb56c85e1db1cec9644d728b037712b8c2a9f76dea72ad6a8b795fe82cff4",
+        "https://openaccess-api.clevelandart.org/api/artworks/1992.349": "8ed637cb60b753b176ac1a19255c4bb199da86d694bc217c03d03c7581a59ba2",
+        "Commons metadata commons.json": "c9af9a8df63ddfa095139f2ab10dc1b54a7d47cd231357e1f891d6288ac62def",
+        "Commons metadata commons-extra.json": "75720dddb4d45cfdd2e9f955f4dcf065ed7762b4ab1eb56ee7f1bac13714fd9d",
+        "Commons empress 1600px derivative metadata": "cfee1f96337622a3cd7388b76a92e30b182db3c2d5b9036f79b678405d3a07cb",
+        "retrieval search-en-3.json": "53ea22669f05390b5a2e5c2a44964f0bfe96dce54e4aad9dfae8403e9300241f",
+        "retrieval search-en-2.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+        "retrieval jobs.json": "343401305dfe1599846fe2cb1e8d50d71d4eabe49779bdd478fe24995c0eaeb1",
+        "retrieval search-3.json": "5b8e54dc23a56e026b02ae74f8284bccaf4329fd8613b3275118aeb34b1cbc93",
+        "retrieval search-2.json": "55c754e9b871e46ed17dec7e051d47dc8680d6524985ad5e027c7af4fccd027a",
+        "retrieval search-1.json": "028d98bfe5abeec0be663bfab0ed6985acd840bee2c05423b3794f84c7a426c8",
+        "retrieval commons-extra.json": "75720dddb4d45cfdd2e9f955f4dcf065ed7762b4ab1eb56ee7f1bac13714fd9d",
+        "retrieval search-en-0.json": "5e2356a93f91a3db733fbb22e4126b7b7b39f06c858adba830de2a9d45f4fbf8",
+        "retrieval search-en-1.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+        "retrieval empress-derivative.json": "cfee1f96337622a3cd7388b76a92e30b182db3c2d5b9036f79b678405d3a07cb",
+        "retrieval commons.json": "c9af9a8df63ddfa095139f2ab10dc1b54a7d47cd231357e1f891d6288ac62def",
+        "retrieval search-0.json": "9a7437a2bb07631260525acc879318bf96c0fa9de31bf5989acc7df9791b2dd9",
+        "processed WebP media/clothing/fg-sl-met-39657-1.webp": "71ccb6362c5fb9471526ceb54cf627ad80ab217838590d50badef04cd08ff852",
+        "processed WebP media/clothing/fg-sl-met-39935-1.webp": "852b6646c33475498c46c1bf6c74d838c305637f189b200b568bea5026999a22",
+        "processed WebP media/clothing/fg-sl-met-39938-1.webp": "9213f8ee309b1acec7ad54b3427b9fa8442294b939c3155fb7d952c1f7d08f86",
+        "processed WebP media/clothing/fg-sl-met-40507-1.webp": "9d2664898fd32d76c1e2d2696156992dd39832fe8694ea64b454864f6f8da97c",
+        "processed WebP media/clothing/fg-sl-met-40507-2.webp": "2085a599d633a690cb8302b1b4a3b2bf53a3485eaa0169be926ff967ce01dae1",
+        "processed WebP media/clothing/fg-sl-met-46606-1.webp": "969bf4c79bca186a33dc37cd1e499d3b7d570f9fc0c303c8438ebaccd99d5ec8",
+        "processed WebP media/clothing/fg-sl-met-46607-1.webp": "b0f1ca1bcc17350595b1c64ba948e5648f4825194badd8eaf66492fe4474742d",
+        "processed WebP media/clothing/fg-sl-met-46740-1.webp": "bd4ed6de5e885a1ad660d68531a5055334ad2c3a09cfb9dc77d0fbdb71635e23",
+        "processed WebP media/clothing/fg-sl-met-46740-2.webp": "9909112a894a37563c104f5b1ff62b44245f65042e231c9e237e83f5356916f2",
+        "processed WebP media/clothing/fg-sl-met-46740-3.webp": "3c17d98e11b0128d4aaaf86be96102ccc9c092a5e39cf54c806231ca71728dd0",
+        "processed WebP media/clothing/fg-sl-met-50239-1.webp": "5347e07b366f22f4b59ea67f07acfa0a9f1f1016864b9511b3e705493a342397",
+        "processed WebP media/clothing/fg-sl-met-72606-1.webp": "a34955995644274a139261ed52f638956c54a579b9a1550eb3e738db096e0334",
+        "processed WebP media/clothing/fg-sl-met-72606-2.webp": "b7b089048863c42688d4332f0a7fc14c948cc8a3025482e90acb26e530aa017d",
+        "processed WebP media/clothing/fg-sl-met-74174-1.webp": "78af66d9c082ace2f70502dd66d227540c237a9399a371b84aeafbe59abcbd9f",
+        "processed WebP media/clothing/fg-sl-met-74174-2.webp": "a83c29ff7878c5a7867b5987e8ab04a0bef945ef5937432adcbe5fb6d1e35e0a",
+        "processed WebP media/clothing/fg-sl-met-74174-3.webp": "d2ab38f348b82411b0b03254efa35dd9ceaa1c4db1d90042d8948186c61f75cf",
+        "processed WebP media/clothing/fg-sl-met-74175-1.webp": "09ea79f1e19c194aee33659d93593ca70f14739e3ac3c2467ce0fdab990b11f9",
+        "processed WebP media/clothing/fg-sl-met-74175-2.webp": "b5b6b03f15c3faf4e232533f7a1c871f17168ca4741871140d6fd19cc559e2c0",
+        "processed WebP media/clothing/fg-sl-met-74175-3.webp": "d6bacea07bc5d7e60e96e2bf7c415b949156b1f0b08132dcffff1865f62ae489",
+        "processed WebP media/clothing/fg-sl-cma-111789-1.webp": "ae3ae92faa05905e2e338964fb48d1172c2ff400f20f73aa1600cc60aa632f97",
+        "processed WebP media/clothing/fg-sl-cma-136295-1.webp": "7659f33be415c17f9816aed9942edc0416fdf8c387c172effc4e5c22c0339e13",
+        "processed WebP media/clothing/fg-sl-cma-139824-1.webp": "8a09a6cb563e959e82647cd09b5893f0a82205a663bd7ba715718b95eb7d58ad",
+        "processed WebP media/clothing/fg-sl-commons-2534239-1.webp": "2746ffa02f7bc9eeb881ec1e5ac8d913c4d98b760bd06a3a96373cb18d26a4c4",
+        "processed WebP media/clothing/fg-sl-commons-106318876-1.webp": "976a0c70af1c39405235f37c3a2aa677ca3a62b2cbffbdb8733d07bdaaa0efee",
+        "processed WebP media/clothing/fg-sl-commons-27290969-1.webp": "8951c4866a8bac4307ac6b83e50fd3dd8c8ea14ae4d2196a00b16dfbeddb5311",
+        "processed WebP media/clothing/fg-sl-commons-2226314-1.webp": "2eebd0373b014d805c357397dafd6c1f1414559b0291164acb66ee8e022fa867",
+        "processed WebP media/clothing/fg-sl-commons-4126236-1.webp": "6c741f6b60504536098a07981b5215479773529b24003bf394969c3677d88933",
+        "processed WebP media/clothing/fg-sl-commons-102526939-1.webp": "264c58df09f3a11186f7f370c9805cb3338404ddb9c7982c6a2da9b2991adb21",
+        "processed WebP media/clothing/fg-sl-commons-102526928-1.webp": "7168e0222876736900c5b0efb3126c65b54e541aad8b5ee0e426de9f679ef2c2",
+        "processed WebP media/clothing/fg-sl-commons-101263178-1.webp": "a75e72de3162b767f86a5eb3efbc420334ea98eb717d154c1f88bbe2599283e8",
+        "processed WebP media/clothing/fg-sl-commons-101263175-1.webp": "784035635333088c899fa973d3f39aa10f61968b76fa7d3c63b81e4561a39ddb",
+        "processed WebP media/clothing/fg-sl-commons-128219687-1.webp": "fcc98644b92f5e35416c86e07a458b030308a79f6074038d5d298576e9b2aa9a",
+        "processed WebP media/clothing/fg-sl-commons-4126696-1.webp": "4bbc2107d093ac94e2d67e794ce9ba403a5c8bfbac0d4af92e340337f8585d67",
+        "processed WebP media/clothing/fg-sl-commons-181162523-1.webp": "5359afa048bebd2ff748f5d35f88fc5d656e3ac7565326579d87c0a13fe3edb6"
+      },
+      "note": "第四批清单15件全部逐项核验，辽靴复用原有对象，按本轮API重新核对许可、年代及材料。未取得确切出土地著录和点位，不加足迹。馆方API未提供可引用的衣着正文，不采未经人工复核的图片替代文字。"
+    }
+  ]
+}
