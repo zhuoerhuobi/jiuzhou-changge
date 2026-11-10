@@ -783,6 +783,89 @@
       "claimIds": [
         "cl-fg-ns-claim-commons-20081323"
       ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-17862305",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "type": "artifact",
+      "name": "徐显秀墓西壁壁画",
+      "externalIds": {
+        "commonsPageId": "17862305",
+        "commonsFile": "File:Paintings on west wall of Xu Xianxiu Tomb.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名与说明将其记为北齐徐显秀墓西壁壁画，日期字段为北齐。",
+        "start": {
+          "era": "CE",
+          "year": 550
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页原作年代或题名中的所用刻本纪年换算，摄影时间、上传年份与所画历史人物的时代不作制作年。",
+        "end": {
+          "era": "CE",
+          "year": 577
+        }
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-17862305"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-17862486",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "type": "artifact",
+      "name": "徐显秀墓甬道口东侧门吏壁画",
+      "externalIds": {
+        "commonsPageId": "17862486",
+        "commonsFile": "File:徐顯秀墓壁畫甬道口東側門吏-1.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名为徐顯秀墓壁畫甬道口東側門吏，说明将其记为北齐徐显秀墓壁画，日期字段为北齐。",
+        "start": {
+          "era": "CE",
+          "year": 550
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页原作年代或题名中的所用刻本纪年换算，摄影时间、上传年份与所画历史人物的时代不作制作年。",
+        "end": {
+          "era": "CE",
+          "year": 577
+        }
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-17862486"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-95372362",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "type": "artifact",
+      "name": "娄睿墓甬道鼓吹图",
+      "externalIds": {
+        "commonsPageId": "95372362",
+        "commonsFile": "File:鼓吹图.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明记此为娄睿墓甬道壁画，描绘吹号者，藏山西博物院；日期字段为570年，来源链接指向山西博物院。",
+        "start": {
+          "era": "CE",
+          "year": 570
+        },
+        "precision": "year",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页原作年代或题名中的所用刻本纪年换算，摄影时间、上传年份与所画历史人物的时代不作制作年。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-95372362"
+      ]
     }
   ],
   "claims": [
@@ -1190,6 +1273,51 @@
         "cl-fg-ns-evidence-commons-20081323"
       ],
       "qualifiers": "图像说明：Nymph of the Luo River , handscroll, ink and colors on silk, 27.1x572.8 cm, Palace Museum, Beijing. A copy of the original painting by Gu Kaizhi from the Southern Song Dynasty.；日期字段：between 960 and 1279。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-17862305",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "subjectId": "cl-fg-ns-artifact-commons-17862305",
+      "statement": "维基共享资源《Paintings on west wall of Xu Xianxiu Tomb.jpg》文件题名与说明将其记为北齐徐显秀墓西壁壁画，日期字段为北齐。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-17862305"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：Northern Qi Dynasty。墓内具体画面位置依文件题名定位，未补墓址坐标。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-17862486",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "subjectId": "cl-fg-ns-artifact-commons-17862486",
+      "statement": "维基共享资源《徐顯秀墓壁畫甬道口東側門吏-1.jpg》文件题名为徐顯秀墓壁畫甬道口東側門吏，说明将其记为北齐徐显秀墓壁画，日期字段为北齐。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-17862486"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：Northern Qi Dynasty。墓内具体画面位置依文件题名定位，未补墓址坐标。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-95372362",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "subjectId": "cl-fg-ns-artifact-commons-95372362",
+      "statement": "维基共享资源《鼓吹图.jpg》文件说明记此为娄睿墓甬道壁画，描绘吹号者，藏山西博物院；日期字段为570年，来源链接指向山西博物院。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-95372362"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：0570。墓内具体画面位置依文件题名定位，未补墓址坐标。"
     }
   ],
   "evidence": [
@@ -1489,6 +1617,39 @@
       "locator": "File:Gu Kaizhi-Nymph of the Luo River (full), Palace Museum, Beijing.jpg·题名与Description、Date、Source、License",
       "relation": "supports",
       "url": "https://commons.wikimedia.org/w/index.php?oldid=1143763843"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-17862305",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "claimId": "cl-fg-ns-claim-commons-17862305",
+      "editionId": "cl-fg-ns-edition-commons-17862305",
+      "locator": "File:Paintings on west wall of Xu Xianxiu Tomb.jpg·题名、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=693135867"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-17862486",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "claimId": "cl-fg-ns-claim-commons-17862486",
+      "editionId": "cl-fg-ns-edition-commons-17862486",
+      "locator": "File:徐顯秀墓壁畫甬道口東側門吏-1.jpg·题名、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1276638713"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-95372362",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "claimId": "cl-fg-ns-claim-commons-95372362",
+      "editionId": "cl-fg-ns-edition-commons-95372362",
+      "locator": "File:鼓吹图.jpg·题名、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1084324170"
     }
   ],
   "sources": [
@@ -1782,6 +1943,33 @@
       "sourceId": "cl-fg-ns-source-commons",
       "label": "File:Gu Kaizhi-Nymph of the Luo River (full), Palace Museum, Beijing.jpg固定修订",
       "url": "https://commons.wikimedia.org/w/index.php?oldid=1143763843"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-17862305",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Paintings on west wall of Xu Xianxiu Tomb.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=693135867"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-17862486",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:徐顯秀墓壁畫甬道口東側門吏-1.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1276638713"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-95372362",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:鼓吹图.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1084324170"
     }
   ],
   "media": [
@@ -2296,6 +2484,54 @@
       "license": "Public domain",
       "primary": true,
       "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-17862305-1",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "objectId": "cl-fg-ns-artifact-commons-17862305",
+      "kind": "scan",
+      "file": "media/clothing/fg-ns-commons-17862305-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Paintings_on_west_wall_of_Xu_Xianxiu_Tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=693135867",
+      "caption": "徐显秀墓西壁壁画。制作年代与图像版本依文件页说明。",
+      "creator": "Ancient Chinese Tomb Painter",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-17862486-1",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "objectId": "cl-fg-ns-artifact-commons-17862486",
+      "kind": "scan",
+      "file": "media/clothing/fg-ns-commons-17862486-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%E5%BE%90%E9%A1%AF%E7%A7%80%E5%A2%93%E5%A3%81%E7%95%AB%E7%94%AC%E9%81%93%E5%8F%A3%E6%9D%B1%E5%81%B4%E9%96%80%E5%90%8F-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1276638713",
+      "caption": "徐显秀墓甬道口东侧门吏壁画。制作年代与图像版本依文件页说明。",
+      "creator": "Ancient Chinese Tomb Painter",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-95372362-1",
+      "createdAt": "2026-11-10T23:13:32.578376+00:00",
+      "updatedAt": "2026-11-10T23:13:32.578376+00:00",
+      "importBatchId": "cl-fg-ns-commons-supplement-v2",
+      "objectId": "cl-fg-ns-artifact-commons-95372362",
+      "kind": "scan",
+      "file": "media/clothing/fg-ns-commons-95372362-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/%E9%BC%93%E5%90%B9%E5%9B%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1084324170",
+      "caption": "娄睿墓甬道鼓吹图。制作年代与图像版本依文件页说明。",
+      "creator": "Anonymous artists",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
     }
   ],
   "batches": [
@@ -2359,6 +2595,26 @@
         "processed WebP media/clothing/fg-ns-commons-20081323-1.webp": "8e5eee38dc69d766f9d006d0500f0909cac240321954770f00d57e3ae90771e4"
       },
       "note": "第二批清单13件：大都会11件与克利夫兰2件逐项核验。未取得确切出土地著录和点位，不加足迹。馆方API未提供可引用的衣着正文，不采未经人工复核的图片替代文字。 另收入14件Commons图像，各保留文件名、pageid、固定oldid、许可与说明。北齐校书图文件日期/作者与计划宋摹说法不一致，暂缓；南朝画像砖03只有凤鸟纹，无人物，本轮不作穿着像收入。"
+    },
+    {
+      "id": "cl-fg-ns-commons-supplement-v2",
+      "importedAt": "2026-11-10T23:13:32.578376+00:00",
+      "method": "补核清单末尾候选，逐文件读取固定版本、许可和元数据；AI辅助著录材料说法，无服饰关系。",
+      "inputs": {
+        "Commons metadata-4.json": "8c51c4ba80eaf518b15fea2ece49954569b1e87860f64144db5c947c6e029544",
+        "WebP media/clothing/fg-ns-commons-17862305-1.webp": "82f2f88009d2241b0a468efcda4f7a7ee0de5e4e3096266d7a6d50fe4cbb6cd9",
+        "WebP media/clothing/fg-ns-commons-17862486-1.webp": "acbcc130dad38b30e18bff0d30a292d93622784502c69b4b6f7f99ae7c24cc21",
+        "WebP media/clothing/fg-ns-commons-95372362-1.webp": "f1335564d76306c1c4dd29d0caf3f43fec45a9151dd253517c3a0108b27306f1",
+        "Candidate query search-final-0.json": "24a56c10b238ae997a4ff023dfe2f8c103dc91e6ff3cc9b6f9931f591d231ab5",
+        "Candidate query search-final-1.json": "da4bff04619e159be8607eaa34b3ea311951a5fae212b07f074ef88f5e0ec83e",
+        "Candidate query search-final-2.json": "b2b1ba4fdf08e14cc8b00e069492d2e8709c057291cd35a40857c3fb0cd397dd",
+        "Candidate query search-final-3.json": "d52b5c8551fbc876a03b9c5d66e4053b237cacd264c4811135d5591afc2d7158",
+        "Candidate query search-final-4.json": "a08d5448d04578301f518a87fbfad30092f549b86029dff4bb8ed8a255f1d6fa",
+        "Candidate query search-final-5.json": "265b39f7ea13ef0f2db9805ef52e4ab3281d4d797e09493fb68f7da21376d925",
+        "Candidate query search-final-6.json": "5fd0759d3da5463a835172039a086a171cd77cde932b0defa4fdbe173632de8d",
+        "Candidate query search-final-7.json": "ded2616f74b1c568f08dc53684a99136ce1907adc6f324899a50357f1f315b07"
+      },
+      "note": "按原时期PR补核候选，未核馆号与详细材质保持未知；目视检查只确认图片对应题名及完整度，不据图判断衣着。"
     }
   ]
 }
