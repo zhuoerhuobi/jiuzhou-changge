@@ -350,9 +350,9 @@
         "BEG_CHG_TY",
         "END_CHG_TY"
       ],
-      "convertedFeatureCount": 1611,
+      "convertedFeatureCount": 3829,
       "selectedYears": [
-        1350,
+        -221,
         1911
       ]
     }
@@ -374,7 +374,7 @@
     "timeSeries": "Inclusive source BEG_YR to END_YR, with raw values retained",
     "snapshot": "The official layer year is the valid year; never extended to other years",
     "zeroBoundary": "Start 0 maps to 1, end 0 maps to -1 in the no-year-zero display domain",
-    "prefectureTransition": "V4 through 1349; V6 from 1350 through 1911"
+    "prefectureTransition": "V4 through 222 BCE; V6 from 221 BCE through 1911"
   },
   "statistics": {
     "repairedGeometry": 154,
@@ -384,8 +384,8 @@
   },
   "output": {
     "path": ".local/china-divisions/divisions.geojson.gz",
-    "recordCount": 5919,
-    "compressedBytes": 12971856,
-    "sha256": "17362c01b5a0e9c6d1223c5d47eb42ba2c1ad0151ae309801829dbcd0b4c20c5"
+    "recordCount": 6461,
+    "compressedBytes": 13130755,
+    "sha256": "b332856311d30620b01aa8444ac0613eeee53fc6d6287798af22d2c3ef3851da"
   }
 }

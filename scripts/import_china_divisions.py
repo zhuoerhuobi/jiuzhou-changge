@@ -223,7 +223,7 @@ def main() -> None:
                     start = 1 if raw_start == 0 else raw_start
                     end = -1 if raw_end == 0 else raw_end
                     if layer_id == "ts-prefecture":
-                        end = min(end, 1349)
+                        end = min(end, -222)
                     if (raw_start, raw_end) != (start, end):
                         statistics["zeroYearNormalized"] += 1
                 if start > end:
@@ -283,7 +283,8 @@ def main() -> None:
                for key, values in zip(v6_meta["fields"], v6_columns, strict=True)}
         name = text(raw.get("NAME_CH"))
         raw_start, raw_end = integer(raw.get("BEG_YR")), integer(raw.get("END_YR"))
-        start, end = max(raw_start, 1350), min(raw_end, 1911)
+        start = max(1 if raw_start == 0 else raw_start, -221)
+        end = min(-1 if raw_end == 0 else raw_end, 1911)
         if not name or start > end:
             continue
         geometry = prepare_geometry(from_wkb(wkb) if wkb else None, None, statistics)
@@ -309,7 +310,7 @@ def main() -> None:
                     "sha256": V6_SHA256, "archiveBytes": v6_archive.stat().st_size,
                     "sourceCrs": v6_meta["crs"], "sourceFeatureCount": len(v6_geometries),
                     "sourceFields": [str(name) for name in v6_meta["fields"]],
-                    "convertedFeatureCount": len(v6_features), "selectedYears": [1350, 1911]})
+                    "convertedFeatureCount": len(v6_features), "selectedYears": [-221, 1911]})
     print(f"v6-ts-prefecture: {len(v6_features)} polygon records", flush=True)
 
     if need_1820_province:
@@ -382,7 +383,7 @@ def main() -> None:
             "minYear": minimum,
             "maxYear": maximum,
             "recordCount": len(features),
-            "coverage": "1350—1911年府级连续数据采用CHGIS V6；1820年省府层及1911年省县层采用截面。",
+            "coverage": "前221—1911年府级连续数据采用CHGIS V6；1820年省府层及1911年省县层采用截面。",
         },
         "changeYears": sorted(year for year in changes if minimum <= year <= maximum + 1),
         "levels": levels,
