@@ -14,8 +14,9 @@
 .spine-era-cell.is-current { fill: var(--ochre); fill-opacity: 0.15; }
 .spine-era-rule { stroke: var(--ink-3); stroke-width: 1; stroke-opacity: 0.5; }
 .spine-bands rect { fill-opacity: 0.8; }
-.spine-bands rect.is-period { fill-opacity: 0.42; }
-.spine-bands rect.is-focused { stroke: var(--zhu); stroke-width: 1.2; fill-opacity: 0.95; }
+.spine-bands rect.is-plural { fill: var(--ink-3); fill-opacity: 0.5; }
+.spine-band-hit { fill: transparent; }
+.spine-band-focus { fill: none; stroke: var(--zhu); stroke-width: 1.2; pointer-events: none; }
 .spine-cursor { stroke: var(--zhu); stroke-width: 1.5; }
 .spine-flag { position: absolute; top: -21px; z-index: 1; transform: translateX(-50%); padding: 2px 8px 1px; font: 600 14px/1.25 var(--font-num); letter-spacing: 0.02em; color: var(--on-ink); background: var(--zhu); white-space: nowrap; pointer-events: none; }
 .spine-hover line { stroke: var(--ink-3); stroke-dasharray: 2 2; }
@@ -23,13 +24,8 @@
 .spine-ticks line { stroke: var(--ink-3); stroke-width: 0.8; }
 .spine-ticks text { font: 400 11px var(--font-num); fill: var(--ink-3); text-anchor: middle; }
 .spine.is-near .spine-hover text { display: none; }
-.spine-events rect:not(.spine-event-hit), .spine-events circle { fill: var(--ink); }
-.spine-event-hit { fill: transparent; cursor: pointer; }
-.spine-event:hover rect:not(.spine-event-hit) { fill: var(--ink-3); }
-.spine-event.is-focused rect:not(.spine-event-hit), .spine-event.is-focused circle { fill: var(--zhu); }
 .spine-focus-span { fill: var(--zhu); opacity: 0.75; }
 .spine-lens { display: grid; justify-items: center; gap: 3px; min-width: 42px; border: 0; border-left: 1px solid var(--rule-strong); background: none; padding: 4px 0 4px 18px; font: 700 var(--text-sm)/1.2 var(--font-song); letter-spacing: 0.2em; color: var(--ink-2); transition: color var(--dur-fast); }
-.spine-lens small { font: 400 11px var(--font-hei); letter-spacing: 0; color: var(--ink-3); }
 .spine-lens:hover { color: var(--ink); }
 
 @media (max-width: 899px) {
