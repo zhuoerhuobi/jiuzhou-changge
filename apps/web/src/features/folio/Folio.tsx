@@ -274,6 +274,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
     <div className="folio-body" key={`${view.ref.id}:${active}`}>
       {active === 'summary' && <>
         {lead}
+        {view.versions && <VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} />}
         {!lead && onTopic && dossier?.topics && dossier.topics.length > 0 && <p className="folio-note folio-topics"><b>专题</b>
           {dossier.topics.map(place => <button key={`${place.topicId}:${place.nodeId}`} type="button" className="text-button" onClick={() => onTopic(place)}>
             {place.title} · {place.via ? `${place.nodeName}之例` : place.nodeName}</button>)}
@@ -288,7 +289,6 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
         {view.lineage && view.lineage.length > 0 && <Career title="世系" steps={view.lineage} registry={registry} onOpen={openById} />}
         {view.career && view.career.length > 0 && <Career title="经历" steps={view.career} registry={registry} onOpen={openById} />}
         {view.here && view.here.length > 0 && <Career title="此地发生" steps={view.here} registry={registry} onOpen={openById} />}
-        {view.versions && <><Ornament /><VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} /></>}
         {view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('evidence')} />}</p>)}
       </>}
       {active === 'relations' && related && <RelationsPanel focusId={view.ref.id} related={related} registry={registry} year={year} onOpen={onOpen} />}

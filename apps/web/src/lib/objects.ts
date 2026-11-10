@@ -70,8 +70,6 @@ export function territoryView(territory: Territory, year: number, pigment: strin
   const wiki = safeSourceUrl(item.wikipediaUrl || undefined);
   const refs = (period?.sources || item.calibrationSources || []).map(ref => ({ title: ref.title, url: safeSourceUrl(ref.url || undefined) }));
   const notes: ObjectNote[] = [];
-  const note = period?.note || item.calibrationNote;
-  if (note) notes.push({ label: '勘正', text: note, refs });
   if (item.kind === 'relation') notes.push({ label: '性质', text: '势力范围：影响或羁縻所及，不等同于直接管辖的疆域。' });
   return {
     ref: { type: 'polity', id: territoryObjectId(territory) },
@@ -79,12 +77,8 @@ export function territoryView(territory: Territory, year: number, pigment: strin
     title: item.name,
     subtitle: item.nativeName && item.nativeName !== item.name ? item.nativeName : undefined,
     pigment,
-    span: period ? { label: '勘正分期', start: period.startYear, end: period.endYear, hasEvidence: period.sources.length > 0 } : undefined,
-    facts: [
-      { label: '本年所示疆域', value: spanLabel(item.startYear, item.endYear) },
-      { label: '边界性质', value: item.kind === 'relation' ? '势力范围概图' : '来源概图' },
-      ...(period ? [] : [{ label: '分期', value: '分期待补', missing: true }]),
-    ],
+    span: period ? { label: '分期', start: period.startYear, end: period.endYear, hasEvidence: period.sources.length > 0 } : undefined,
+    facts: period ? [] : [{ label: '分期', value: '分期待补', missing: true }],
     versions: detail && detail.records.length > 1 ? {
       label: `疆域版本 · ${detail.records.length} 条源图记录`,
       start: detail.records[0].startYear,
