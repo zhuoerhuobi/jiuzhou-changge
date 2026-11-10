@@ -172,14 +172,15 @@
     {
       "id": "cl-culture-tang-women-hufu",
       "createdAt": "2026-11-09T15:55:32Z",
-      "updatedAt": "2026-11-09T15:55:32Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
       "importBatchId": "cl-an-batch-transmitted-v1",
       "type": "culture",
       "name": "唐代妇人胡服男装",
       "claimIds": [
         "cl-an-claim-tang-humao",
         "cl-an-claim-tang-male-clothes",
-        "cl-an-claim-tang-wire-shoes"
+        "cl-an-claim-tang-wire-shoes",
+        "cl-t-claim-tang-hufu-fashion"
       ]
     },
     {
@@ -354,7 +355,7 @@
     {
       "id": "cl-culture-futou",
       "createdAt": "2026-11-09T15:56:35Z",
-      "updatedAt": "2026-11-09T15:56:35Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
       "importBatchId": "cl-im-transmitted-v1",
       "type": "culture",
       "name": "幞头",
@@ -363,19 +364,21 @@
         "cl-im-claim-mengxi-futou-types",
         "cl-im-claim-song-futou-origin",
         "cl-im-claim-song-futou-feet",
-        "cl-im-claim-ming-futou"
+        "cl-im-claim-ming-futou",
+        "cl-t-claim-tang-futou-zhou"
       ]
     },
     {
       "id": "cl-culture-hufu",
       "createdAt": "2026-11-09T15:56:35Z",
-      "updatedAt": "2026-11-09T15:56:35Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
       "importBatchId": "cl-im-transmitted-v1",
       "type": "culture",
       "name": "胡服",
       "claimIds": [
         "cl-im-claim-mengxi-hufu",
-        "cl-im-claim-mengxi-riding"
+        "cl-im-claim-mengxi-riding",
+        "cl-t-claim-tang-northern-dress"
       ]
     },
     {
@@ -393,13 +396,14 @@
     {
       "id": "cl-culture-yuanlingpao",
       "createdAt": "2026-11-09T15:56:35Z",
-      "updatedAt": "2026-11-09T15:56:35Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
       "importBatchId": "cl-im-transmitted-v1",
       "type": "culture",
       "name": "圆领袍衫",
       "claimIds": [
         "cl-im-claim-ming-yuanling",
-        "cl-im-claim-qing-ming-style"
+        "cl-im-claim-qing-ming-style",
+        "cl-t-claim-tang-changfu-origin"
       ]
     },
     {
