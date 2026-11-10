@@ -2434,13 +2434,14 @@
     {
       "id": "cl-qa-claim-cma-163632",
       "createdAt": "2026-11-09T15:57:27Z",
-      "updatedAt": "2026-11-09T15:57:27Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
       "importBatchId": "cl-qa-open-museum-artifacts-v1",
       "subjectId": "cl-artifact-cma-163632",
       "kind": "interpretation",
       "statement": "克利夫兰艺术博物馆著录清代女子婚服（龙纹袄、褶裙与褂）（2005.135），断代为1800s，材质与技法栏记“Silk, gilt-metal thread; embroidery”。",
       "relatedIds": [
-        "cl-culture-silk"
+        "cl-culture-silk",
+        "cl-culture-qunru"
       ],
       "evidenceIds": [
         "cl-qa-evidence-cma-163632"
@@ -3779,12 +3780,14 @@
     {
       "id": "cl-ea-claim-tang-seated-court-lady-form",
       "createdAt": "2026-11-09T15:58:58Z",
-      "updatedAt": "2026-11-09T15:58:58Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
       "importBatchId": "cl-ea-artifacts-v1",
       "subjectId": "cl-artifact-tang-seated-court-lady",
       "statement": "大都会艺术博物馆将馆藏2010.120三彩仕女俑断为八世纪，记其衣着包括上衣、腰带和裙。",
       "kind": "interpretation",
-      "relatedIds": [],
+      "relatedIds": [
+        "cl-culture-qunru"
+      ],
       "validTime": {
         "originalText": "8th century",
         "precision": "range",
@@ -4124,12 +4127,14 @@
     {
       "id": "cl-ea-claim-sima-jinlong-screen-form",
       "createdAt": "2026-11-09T15:58:58Z",
-      "updatedAt": "2026-11-09T15:58:58Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
       "importBatchId": "cl-ea-artifacts-v1",
       "subjectId": "cl-artifact-sima-jinlong-screen",
       "statement": "良渚博物院展览著录司马金龙墓漆画屏风为北魏、大同出土、山西博物院藏，并描述画中人物的长裙与裙带。",
       "kind": "interpretation",
-      "relatedIds": [],
+      "relatedIds": [
+        "cl-culture-qunru"
+      ],
       "validTime": {
         "originalText": "北魏",
         "precision": "unknown",
@@ -4146,12 +4151,14 @@
     {
       "id": "cl-ea-claim-yongtai-gongnv-form",
       "createdAt": "2026-11-09T15:58:58Z",
-      "updatedAt": "2026-11-09T15:58:58Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
       "importBatchId": "cl-ea-artifacts-v1",
       "subjectId": "cl-artifact-yongtai-gongnv",
       "statement": "陕西历史博物馆将《宫女图》定为唐代，记录其出自永泰公主墓前室东壁，并描述人物的高髻、披帛和长裙。",
       "kind": "interpretation",
-      "relatedIds": [],
+      "relatedIds": [
+        "cl-culture-qunru"
+      ],
       "validTime": {
         "originalText": "唐代",
         "precision": "range",

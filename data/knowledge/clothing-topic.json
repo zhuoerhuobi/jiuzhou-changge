@@ -1,6 +1,99 @@
 {
   "schemaVersion": 1,
-  "claims": [],
+  "claims": [
+    {
+      "id": "cl-t-claim-tang-northern-dress",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "subjectId": "cl-culture-hufu",
+      "statement": "《旧唐书·舆服志》记常服在江南用巾褐裙襦，北朝则杂以戎夷之制；北齐有长帽短靴、合袴袄子。",
+      "kind": "source_record",
+      "relatedIds": [
+        "st-work-jiutangshu",
+        "cl-culture-qunru"
+      ],
+      "evidenceIds": [
+        "cl-t-evidence-tang-northern-dress"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-t-claim-tang-changfu-origin",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "subjectId": "cl-culture-yuanlingpao",
+      "statement": "《旧唐书·舆服志》记唐代常服为赤黄袍衫、折上头巾、九环带、六合靴，都起自魏、周，便于戎事；贞观以后除元日、冬至受朝及大祭祀，都穿常服。",
+      "kind": "source_record",
+      "relatedIds": [
+        "st-work-jiutangshu",
+        "cl-culture-hufu",
+        "cl-culture-futou"
+      ],
+      "evidenceIds": [
+        "cl-t-evidence-tang-changfu-origin"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-t-claim-tang-futou-zhou",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "subjectId": "cl-culture-futou",
+      "statement": "《旧唐书·舆服志》记隋代乌纱帽渐废，贵贱通服折上巾，其制为周武帝建德年间所造。",
+      "kind": "source_record",
+      "relatedIds": [
+        "st-work-jiutangshu",
+        "cl-culture-wushamao",
+        "ns-person-yuwen-yong"
+      ],
+      "evidenceIds": [
+        "cl-t-evidence-tang-futou-zhou"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-t-claim-tang-hufu-fashion",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "subjectId": "cl-culture-tang-women-hufu",
+      "statement": "《旧唐书·舆服志》记开元以来士女竞穿胡服，并称范阳羯胡之乱的征兆早已见于这种好尚。",
+      "kind": "source_record",
+      "relatedIds": [
+        "st-work-jiutangshu",
+        "cl-culture-hufu"
+      ],
+      "evidenceIds": [
+        "cl-t-evidence-tang-hufu-fashion"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-t-claim-tang-qunru-court",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "subjectId": "cl-culture-qunru",
+      "statement": "《旧唐书·舆服志》记唐太宗制翼善冠，朔、望视朝时与常服及帛练裙襦通著。",
+      "kind": "source_record",
+      "relatedIds": [
+        "st-work-jiutangshu",
+        "st-person-li-shimin"
+      ],
+      "evidenceIds": [
+        "cl-t-evidence-tang-qunru-court"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    }
+  ],
   "relations": [
     {
       "id": "cl-t-relation-shenyi-paofu",
@@ -61,17 +154,150 @@
       "claimIds": [
         "cl-tx-claim-huang-tools"
       ]
+    },
+    {
+      "id": "cl-t-relation-qunru-sima-jinlong-screen",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-qunru",
+      "toId": "cl-artifact-sima-jinlong-screen",
+      "claimIds": [
+        "cl-ea-claim-sima-jinlong-screen-form"
+      ]
+    },
+    {
+      "id": "cl-t-relation-qunru-yongtai-gongnv",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-qunru",
+      "toId": "cl-artifact-yongtai-gongnv",
+      "claimIds": [
+        "cl-ea-claim-yongtai-gongnv-form"
+      ]
+    },
+    {
+      "id": "cl-t-relation-qunru-tang-seated-court-lady",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-qunru",
+      "toId": "cl-artifact-tang-seated-court-lady",
+      "claimIds": [
+        "cl-ea-claim-tang-seated-court-lady-form"
+      ]
+    },
+    {
+      "id": "cl-t-relation-qunru-cma-163632",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-qunru",
+      "toId": "cl-artifact-cma-163632",
+      "claimIds": [
+        "cl-qa-claim-cma-163632"
+      ]
+    },
+    {
+      "id": "cl-t-relation-hufu-yuanling",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "relationType": "evolved_into",
+      "fromId": "cl-culture-hufu",
+      "toId": "cl-culture-yuanlingpao",
+      "claimIds": [
+        "cl-t-claim-tang-changfu-origin"
+      ]
+    },
+    {
+      "id": "cl-t-relation-hufu-futou",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "relationType": "influenced",
+      "fromId": "cl-culture-hufu",
+      "toId": "cl-culture-futou",
+      "claimIds": [
+        "cl-t-claim-tang-changfu-origin"
+      ]
     }
   ],
   "sources": [],
   "editions": [],
-  "evidence": [],
+  "evidence": [
+    {
+      "id": "cl-t-evidence-tang-northern-dress",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "claimId": "cl-t-claim-tang-northern-dress",
+      "editionId": "cl-an-edition-tang",
+      "locator": "卷四十五·舆服志·宴服，蓋古之褻服也",
+      "relation": "supports",
+      "excerpt": "北朝則雜以戎夷之制",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2376572"
+    },
+    {
+      "id": "cl-t-evidence-tang-changfu-origin",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "claimId": "cl-t-claim-tang-changfu-origin",
+      "editionId": "cl-an-edition-tang",
+      "locator": "卷四十五·舆服志·太宗又制翼善冠",
+      "relation": "supports",
+      "excerpt": "皆起自魏、周，便於戎事",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2376572"
+    },
+    {
+      "id": "cl-t-evidence-tang-futou-zhou",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "claimId": "cl-t-claim-tang-futou-zhou",
+      "editionId": "cl-an-edition-tang",
+      "locator": "卷四十五·舆服志·宴服，蓋古之褻服也",
+      "relation": "supports",
+      "excerpt": "其制周武帝建德年所造也",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2376572"
+    },
+    {
+      "id": "cl-t-evidence-tang-hufu-fashion",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "claimId": "cl-t-claim-tang-hufu-fashion",
+      "editionId": "cl-an-edition-tang",
+      "locator": "卷四十五·舆服志·開元來，婦人例著線鞋",
+      "relation": "supports",
+      "excerpt": "士女皆竟衣胡服",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2376572"
+    },
+    {
+      "id": "cl-t-evidence-tang-qunru-court",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "claimId": "cl-t-claim-tang-qunru-court",
+      "editionId": "cl-an-edition-tang",
+      "locator": "卷四十五·舆服志·太宗又制翼善冠",
+      "relation": "supports",
+      "excerpt": "以常服及帛練裙襦通著之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2376572"
+    }
+  ],
   "topics": [
     {
       "id": "cl-topic-clothing",
       "createdAt": "2026-11-09T18:00:00Z",
-      "updatedAt": "2026-11-09T18:00:00Z",
-      "importBatchId": "cl-t-curation-v1",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
       "title": "服饰",
       "researchQuestion": "穿什么，为什么从来不只是自己的事？",
       "summary": "《舆服志》是正史里最琐碎的篇目之一，记的是冠用几梁、袍用何色、哪一品许绣哪种鸟。琐碎背后的用意却很明确：让人一眼看出彼此的位置。衣服的样子也早早和华夷之辨缠在了一起。孔子以“被发左衽”形容夷狄，此后每逢改朝换代，朝廷常要在衣冠上表明立场。规定和实际之间始终隔着一段距离。沈括在《梦溪笔谈》里说，宋人日常穿的窄袖、短衣和长靴，都是北齐以来的胡服，图的是骑马、走草地方便。朝廷反复申明的华夷之别，和日常早已穿惯的胡服，就这样并存了很久。这个专题想弄清楚的，是两者怎样相处。",
@@ -283,10 +509,11 @@
           "id": "n-hufu",
           "objectId": "cl-culture-hufu",
           "lane": 1,
-          "text": "北宋的沈括说得很直白：“中国衣冠，自北齐以来，乃全用胡服。”他举出窄袖、绯绿短衣、长靿靴和蹀躞带，说窄袖便于骑马射箭，短衣长靴便于在草地上行走。这段话出自一位宋朝大臣，说的是当时中国通行的衣冠。孔子以衣冠分华夷，照沈括的说法，到宋代，华夏衣冠的底子早已是胡服。",
+          "text": "北宋的沈括说得很直白：“中国衣冠，自北齐以来，乃全用胡服。”他举出窄袖、绯绿短衣、长靿靴和蹀躞带，说窄袖便于骑马射箭，短衣长靴便于在草地上行走。《旧唐书·舆服志》也说，常服在北朝杂以戎夷之制，北齐有长帽短靴、合袴袄子。沈括的话出自一位宋朝大臣，说的是当时中国通行的衣冠。孔子以衣冠分华夷，照沈括的说法，到宋代，华夏衣冠的底子早已是胡服。",
           "claimIds": [
             "cl-im-claim-mengxi-hufu",
-            "cl-im-claim-mengxi-riding"
+            "cl-im-claim-mengxi-riding",
+            "cl-t-claim-tang-northern-dress"
           ],
           "main": true,
           "year": 560
@@ -295,9 +522,11 @@
           "id": "n-futou",
           "objectId": "cl-culture-futou",
           "lane": 2,
-          "text": "幞头起初是一块包头的巾。《宋史·舆服志》说它又名折上巾，起于北周，隋代用桐木作衬，唐代改用罗。沈括解释“四脚”的来历：巾上有四条带子，两条系在脑后，两条反折系在头顶。宋代君臣都戴平脚幞头，后来用漆刷硬，去掉藤衬，以铁为脚，软巾就成了硬帽。沈括记宋代幞头有直脚、局脚、交脚、朝天、顺风五等，只有直脚贵贱通用。到明代，公服幞头的展角长达一尺二寸。",
+          "text": "幞头起初是一块包头的巾。《宋史·舆服志》说它又名折上巾，起于北周，隋代用桐木作衬，唐代改用罗。《旧唐书·舆服志》说得更具体：隋代乌纱帽渐废，贵贱通服折上巾，其制是周武帝建德年间所造；唐代常服的折上头巾，和袍衫一样“起自魏、周，便于戎事”。沈括解释“四脚”的来历：巾上有四条带子，两条系在脑后，两条反折系在头顶。宋代君臣都戴平脚幞头，后来用漆刷硬，去掉藤衬，以铁为脚，软巾就成了硬帽，分直脚、局脚、交脚、朝天、顺风五等，只有直脚贵贱通用。到明代，公服幞头的展角长达一尺二寸。",
           "claimIds": [
             "cl-im-claim-song-futou-origin",
+            "cl-t-claim-tang-futou-zhou",
+            "cl-t-claim-tang-changfu-origin",
             "cl-im-claim-mengxi-futou-ties",
             "cl-im-claim-song-futou-feet",
             "cl-im-claim-mengxi-futou-types",
@@ -342,11 +571,12 @@
           "id": "n-tang-women",
           "objectId": "cl-culture-tang-women-hufu",
           "lane": 1,
-          "text": "开元前后，女子的衣着变化很快。《旧唐书·舆服志》记，开元初随驾的宫人骑马都戴胡帽，露出面孔，士人庶民之家随即仿效；后来又有女子穿男子的衣服和靴衫。脚上也变了，妇人大多穿线鞋，只有侍女还穿履。变化从宫中骑马的宫人开始，民间跟在后面。",
+          "text": "开元前后，女子的衣着变化很快。《旧唐书·舆服志》记，开元初随驾的宫人骑马都戴胡帽，露出面孔，士人庶民之家随即仿效；后来又有女子穿男子的衣服和靴衫。脚上也变了，妇人大多穿线鞋，只有侍女还穿履。变化从宫中骑马的宫人开始，民间跟在后面。同一篇里，修史的人还下了一句断语：开元以来士女竞穿胡服，范阳羯胡之乱的征兆早已见于这种好尚。衣着的风尚，到了五代史家笔下，成了安史之乱的先兆。",
           "claimIds": [
             "cl-an-claim-tang-humao",
             "cl-an-claim-tang-male-clothes",
-            "cl-an-claim-tang-wire-shoes"
+            "cl-an-claim-tang-wire-shoes",
+            "cl-t-claim-tang-hufu-fashion"
           ],
           "main": false,
           "year": 713
@@ -442,12 +672,11 @@
           "id": "n-restore",
           "objectId": "cl-event-hongwu-restore",
           "lane": 1,
-          "text": "洪武元年二月，朱元璋下诏“衣冠如唐制”。诏书要恢复的是唐代的衣冠，而不是更古的周汉之制。可是照沈括的说法，北齐以来的中国衣冠已经全用胡服，唐制本身就是胡汉相杂的。明初复古，复的是这样一个样子。此后洪武三年定常朝视事用乌纱帽、团领衫、束带，二十六年定公服用盘领右衽袍，明代官员的形象由此定型。",
+          "text": "洪武元年二月，朱元璋下诏“衣冠如唐制”。诏书要恢复的是唐代的衣冠，而不是更古的周汉之制。可是照沈括的说法，北齐以来的中国衣冠已经全用胡服；《旧唐书》也说，唐代常服的袍衫、头巾“皆起自魏、周，便于戎事”。唐制本身就是胡汉相杂的，明初复古，复的是这样一个样子。",
           "claimIds": [
             "cl-im-claim-ming-restore",
             "cl-im-claim-mengxi-hufu",
-            "cl-im-claim-ming-wushamao",
-            "cl-im-claim-ming-yuanling"
+            "cl-t-claim-tang-changfu-origin"
           ],
           "main": true
         },
@@ -537,13 +766,45 @@
           ],
           "main": false,
           "year": 1700
+        },
+        {
+          "id": "n-qunru",
+          "objectId": "cl-culture-qunru",
+          "lane": 3,
+          "year": 480,
+          "main": false,
+          "claimIds": [
+            "cl-t-claim-tang-northern-dress",
+            "cl-t-claim-tang-qunru-court",
+            "cl-ea-claim-sima-jinlong-screen-form",
+            "cl-ea-claim-yongtai-gongnv-form",
+            "cl-ea-claim-tang-seated-court-lady-form",
+            "cl-qa-claim-cma-163632"
+          ],
+          "text": "《旧唐书·舆服志》说，常服在江南是巾褐裙襦，北朝则杂以戎夷之制。裙襦在这里是南方的穿法，却没有被北方的戎服取代：唐太宗制翼善冠，朔、望视朝时与常服、帛练裙襦一同穿用。本节所列的女子衣着，从北魏到清代都有裙。大同司马金龙墓漆画屏风上的人物穿长裙、系裙带；永泰公主墓壁画里的宫女长裙曳地；唐三彩仕女俑上衣束带，下着裙；清代女子的婚服仍是袄、褶裙与褂。"
+        },
+        {
+          "id": "n-yuanling",
+          "objectId": "cl-culture-yuanlingpao",
+          "lane": 0,
+          "year": 618,
+          "main": true,
+          "claimIds": [
+            "cl-t-claim-tang-changfu-origin",
+            "cl-im-claim-ming-wushamao",
+            "cl-im-claim-ming-yuanling",
+            "cl-im-claim-qing-ming-style"
+          ],
+          "text": "《旧唐书·舆服志》说，唐代皇帝的常服是赤黄袍衫、折上头巾、九环带、六合靴，这一套“皆起自魏、周，便于戎事”。贞观以后，除了元日、冬至受朝和大祭祀，皇帝平日都穿常服。也就是说，唐代天子日常的样子，来自北朝的戎服。这件袍衫一路传到明代：洪武三年定常朝视事用乌纱帽、团领衫，二十六年定公服用盘领右衽袍。清军入关后，还有官员穿着纱帽圆领临民。一件源出北朝戎服的袍衫，到明代成了汉官威仪的样子，又在清初成了要被换掉的明式衣冠。"
         }
       ],
       "authoring": {
         "method": "依本库已收录的主张整理各节文字，排定专题树的列与主干；树上的连线只取同时说到两端的主张。",
         "aiAssisted": true,
         "note": ""
-      }
+      },
+      "revision": 2,
+      "revisionNote": "据《旧唐书·舆服志》补袍衫、幞头起自魏周与裙襦的记载，新增圆领袍衫、裙襦两节与两条连线。"
     }
   ],
   "batches": [
@@ -553,6 +814,26 @@
       "method": "Claude 整理服饰专题：排定专题树的列与主干，写各节整理文字与专题概述；统一两条主张的措辞，使其写明所涉胡服。",
       "inputs": {},
       "note": "整理文字只依所引主张，不新增史实；节点纵向年份只用于排布。"
+    },
+    {
+      "id": "cl-t-supplement-v1",
+      "importedAt": "2026-11-10T04:00:00Z",
+      "method": "Claude 核对维基文库《旧唐书·卷四十五·舆服志》固定修订原文，补材料记载主张、裙襦对象及其例证、胡服到袍衫与幞头的连线，改写相关各节。",
+      "inputs": {},
+      "note": "裙襦的例证取馆藏著录中写明裙的实物；连线所据主张同时涉及两端。"
+    }
+  ],
+  "objects": [
+    {
+      "id": "cl-culture-qunru",
+      "createdAt": "2026-11-10T04:00:00Z",
+      "updatedAt": "2026-11-10T04:00:00Z",
+      "importBatchId": "cl-t-supplement-v1",
+      "type": "culture",
+      "name": "裙襦",
+      "claimIds": [
+        "cl-t-claim-tang-qunru-court"
+      ]
     }
   ]
 }
