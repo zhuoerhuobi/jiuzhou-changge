@@ -382,13 +382,13 @@ def main() -> None:
             "minYear": minimum,
             "maxYear": maximum,
             "recordCount": len(features),
-            "coverage": "1350—1911年府级连续数据采用CHGIS V6；1820年省府层及1911年省府县层另列截面。",
+            "coverage": "1350—1911年府级连续数据采用CHGIS V6；1820年省府层及1911年省县层采用截面。",
         },
         "changeYears": sorted(year for year in changes if minimum <= year <= maximum + 1),
         "levels": levels,
         "snapshots": [1820, 1911],
         "snapshotLayers": {"1820": ["province", "prefecture"],
-                           "1911": ["province", "prefecture", "county"]},
+                           "1911": ["province", "county"]},
         "layers": layers,
     })
     write_json(METADATA / "provenance.json", {
