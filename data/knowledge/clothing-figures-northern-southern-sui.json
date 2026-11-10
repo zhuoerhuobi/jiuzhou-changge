@@ -1,0 +1,2326 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "cl-fg-ns-artifact-met-49541",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪中晚期彩绘骑马官员俑",
+      "externalIds": {
+        "met": "49541",
+        "accessionNumber": "1976.397"
+      },
+      "validTime": {
+        "originalText": "mid-to-late 6th century",
+        "start": {
+          "era": "CE",
+          "year": 550
+        },
+        "end": {
+          "era": "CE",
+          "year": 599
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-49541"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-49542",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪中晚期残彩官员立俑",
+      "externalIds": {
+        "met": "49542",
+        "accessionNumber": "1985.220.1"
+      },
+      "validTime": {
+        "originalText": "mid-to-late 6th century",
+        "start": {
+          "era": "CE",
+          "year": 535
+        },
+        "end": {
+          "era": "CE",
+          "year": 599
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-49542"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-49547",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "隋代彩釉女侍俑",
+      "externalIds": {
+        "met": "49547",
+        "accessionNumber": "23.180.10"
+      },
+      "validTime": {
+        "originalText": "late 6th–7th century",
+        "start": {
+          "era": "CE",
+          "year": 581
+        },
+        "end": {
+          "era": "CE",
+          "year": 618
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-49547"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-52560",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "三至四世纪骑者陶俑",
+      "externalIds": {
+        "met": "52560",
+        "accessionNumber": "64.69"
+      },
+      "validTime": {
+        "originalText": "3rd–4th century",
+        "start": {
+          "era": "CE",
+          "year": 220
+        },
+        "end": {
+          "era": "CE",
+          "year": 399
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-52560"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-54290",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "西魏石官员像",
+      "externalIds": {
+        "met": "54290",
+        "accessionNumber": "2000.212"
+      },
+      "validTime": {
+        "originalText": "Western Wei dynasty (535–557)",
+        "start": {
+          "era": "CE",
+          "year": 535
+        },
+        "end": {
+          "era": "CE",
+          "year": 556
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-54290"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-62848",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪彩绘文官俑（22.54.1）",
+      "externalIds": {
+        "met": "62848",
+        "accessionNumber": "22.54.1"
+      },
+      "validTime": {
+        "originalText": "6th century",
+        "start": {
+          "era": "CE",
+          "year": 500
+        },
+        "end": {
+          "era": "CE",
+          "year": 599
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-62848"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-62849",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪彩绘文官俑（22.54.2）",
+      "externalIds": {
+        "met": "62849",
+        "accessionNumber": "22.54.2"
+      },
+      "validTime": {
+        "originalText": "6th century",
+        "start": {
+          "era": "CE",
+          "year": 500
+        },
+        "end": {
+          "era": "CE",
+          "year": 599
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-62849"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-62850",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪彩绘文官俑（22.54.3）",
+      "externalIds": {
+        "met": "62850",
+        "accessionNumber": "22.54.3"
+      },
+      "validTime": {
+        "originalText": "6th century",
+        "start": {
+          "era": "CE",
+          "year": 500
+        },
+        "end": {
+          "era": "CE",
+          "year": 599
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-62850"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-62944",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪残彩琵琶女乐俑",
+      "externalIds": {
+        "met": "62944",
+        "accessionNumber": "34.141.1"
+      },
+      "validTime": {
+        "originalText": "6th century",
+        "start": {
+          "era": "CE",
+          "year": 581
+        },
+        "end": {
+          "era": "CE",
+          "year": 599
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-62944"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-73803",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪初残彩宫廷男侍俑",
+      "externalIds": {
+        "met": "73803",
+        "accessionNumber": "2007.220"
+      },
+      "validTime": {
+        "originalText": "early 6th century",
+        "start": {
+          "era": "CE",
+          "year": 500
+        },
+        "end": {
+          "era": "CE",
+          "year": 535
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-73803"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-met-748277",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "隋代釉陶武士俑",
+      "externalIds": {
+        "met": "748277",
+        "accessionNumber": "2019.193.9a, b"
+      },
+      "validTime": {
+        "originalText": "late 6th–7th century",
+        "start": {
+          "era": "CE",
+          "year": 581
+        },
+        "end": {
+          "era": "CE",
+          "year": 618
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-met-748277"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-cma-137280",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪初残彩文官俑",
+      "externalIds": {
+        "cma": "137280",
+        "accessionNumber": "1962.216"
+      },
+      "validTime": {
+        "originalText": "early 500s",
+        "start": {
+          "era": "CE",
+          "year": 500
+        },
+        "end": {
+          "era": "CE",
+          "year": 525
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；年代文字单独保留，不使用入藏年或摄影年。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-cma-137280"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-cma-145350",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "六世纪晚期至七世纪初彩绘马夫俑",
+      "externalIds": {
+        "cma": "145350",
+        "accessionNumber": "1970.58"
+      },
+      "validTime": {
+        "originalText": "late 500s–early 600s",
+        "start": {
+          "era": "CE",
+          "year": 575
+        },
+        "end": {
+          "era": "CE",
+          "year": 625
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；年代文字单独保留，不使用入藏年或摄影年。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-cma-145350"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-101585591",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "娄睿墓陶俑",
+      "externalIds": {
+        "commonsPageId": "101585591",
+        "commonsFile": "File:Northern Qi Pottery Figure, Tomb of Lou Rui, 570 AD (10100355856).jpg"
+      },
+      "validTime": {
+        "originalText": "File:Northern Qi Pottery Figure, Tomb of Lou Rui, 570 AD (10100355856).jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 570
+        },
+        "end": {
+          "era": "CE",
+          "year": 570
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-101585591"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-101585395",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "司马金龙墓坐姿陶俑",
+      "externalIds": {
+        "commonsPageId": "101585395",
+        "commonsFile": "File:Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100520026).jpg"
+      },
+      "validTime": {
+        "originalText": "File:Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100520026).jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 484
+        },
+        "end": {
+          "era": "CE",
+          "year": 484
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-101585395"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-101585367",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "司马金龙墓立姿陶俑",
+      "externalIds": {
+        "commonsPageId": "101585367",
+        "commonsFile": "File:Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100552803).jpg"
+      },
+      "validTime": {
+        "originalText": "File:Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100552803).jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 484
+        },
+        "end": {
+          "era": "CE",
+          "year": 484
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-101585367"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-101585467",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "宋绍祖墓陶俑",
+      "externalIds": {
+        "commonsPageId": "101585467",
+        "commonsFile": "File:Northern Wei Pottery Figure, Tomb of Song Shaoyu, 477 AD (10100450896).jpg"
+      },
+      "validTime": {
+        "originalText": "File:Northern Wei Pottery Figure, Tomb of Song Shaoyu, 477 AD (10100450896).jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 477
+        },
+        "end": {
+          "era": "CE",
+          "year": 477
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-101585467"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-44643226",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "南朝人物画像砖（19）",
+      "externalIds": {
+        "commonsPageId": "44643226",
+        "commonsFile": "File:Southern Dynasties Brick Relief 19.jpg"
+      },
+      "validTime": {
+        "originalText": "File:Southern Dynasties Brick Relief 19.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 420
+        },
+        "end": {
+          "era": "CE",
+          "year": 589
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-44643226"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-44643228",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "南朝人物画像砖（21）",
+      "externalIds": {
+        "commonsPageId": "44643228",
+        "commonsFile": "File:Southern Dynasties Brick Relief 21.jpg"
+      },
+      "validTime": {
+        "originalText": "File:Southern Dynasties Brick Relief 21.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 420
+        },
+        "end": {
+          "era": "CE",
+          "year": 589
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-44643228"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-44643232",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "南朝人物画像砖（24）",
+      "externalIds": {
+        "commonsPageId": "44643232",
+        "commonsFile": "File:Southern Dynasties Brick Relief 24.jpg"
+      },
+      "validTime": {
+        "originalText": "File:Southern Dynasties Brick Relief 24.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 420
+        },
+        "end": {
+          "era": "CE",
+          "year": 589
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-44643232"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-2610706",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "西晋墓砖画耕犁图",
+      "externalIds": {
+        "commonsPageId": "2610706",
+        "commonsFile": "File:魏晉墓磚畫 耕犁圖.jpg"
+      },
+      "validTime": {
+        "originalText": "File:魏晉墓磚畫 耕犁圖.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 265
+        },
+        "end": {
+          "era": "CE",
+          "year": 316
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-2610706"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-2610710",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "魏晋墓砖画采桑图",
+      "externalIds": {
+        "commonsPageId": "2610710",
+        "commonsFile": "File:魏晉墓磚畫 採桑圖.jpg"
+      },
+      "validTime": {
+        "originalText": "File:魏晉墓磚畫 採桑圖.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 220
+        },
+        "end": {
+          "era": "CE",
+          "year": 420
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-2610710"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-6500267",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "竹林七贤与荣启期砖画局部",
+      "externalIds": {
+        "commonsPageId": "6500267",
+        "commonsFile": "File:Shan Tao and Wang Rong.jpg"
+      },
+      "validTime": {
+        "originalText": "File:Shan Tao and Wang Rong.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 317
+        },
+        "end": {
+          "era": "CE",
+          "year": 589
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-6500267"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-7792176",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "女史箴图传摹卷",
+      "externalIds": {
+        "commonsPageId": "7792176",
+        "commonsFile": "File:Gu Kaizhi 001.jpg"
+      },
+      "validTime": {
+        "originalText": "File:Gu Kaizhi 001.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 401
+        },
+        "end": {
+          "era": "CE",
+          "year": 800
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-7792176"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-9997701",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "历代帝王图卷",
+      "externalIds": {
+        "commonsPageId": "9997701",
+        "commonsFile": "File:Yan Liben. Thirteen Emperors. Boston, Museum of the Fine Arts.jpg"
+      },
+      "validTime": {
+        "originalText": "File:Yan Liben. Thirteen Emperors. Boston, Museum of the Fine Arts.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 601
+        },
+        "end": {
+          "era": "CE",
+          "year": 700
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-9997701"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-17773043",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "宾阳中洞皇后礼佛浮雕",
+      "externalIds": {
+        "commonsPageId": "17773043",
+        "commonsFile": "File:Procession of the Empress as Donor with Her Court, Chinese, from the Binyang Cave, Longmen, Henan Province, Norther Wei Dynasty, about 522 - Nelson-Atkins Museum of Art - DSC09118.JPG"
+      },
+      "validTime": {
+        "originalText": "File:Procession of the Empress as Donor with Her Court, Chinese, from the Binyang Cave, Longmen, Henan Province, Norther Wei Dynasty, about 522 - Nelson-Atkins Museum of Art - DSC09118.JPG；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 522
+        },
+        "end": {
+          "era": "CE",
+          "year": 522
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-17773043"
+      ]
+    },
+    {
+      "id": "cl-fg-ns-artifact-commons-20081323",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "type": "artifact",
+      "name": "洛神赋图南宋摹卷",
+      "externalIds": {
+        "commonsPageId": "20081323",
+        "commonsFile": "File:Gu Kaizhi-Nymph of the Luo River (full), Palace Museum, Beijing.jpg"
+      },
+      "validTime": {
+        "originalText": "File:Gu Kaizhi-Nymph of the Luo River (full), Palace Museum, Beijing.jpg；文物年代依文件说明，非摄影日期",
+        "start": {
+          "era": "CE",
+          "year": 960
+        },
+        "end": {
+          "era": "CE",
+          "year": 1279
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
+      },
+      "claimIds": [
+        "cl-fg-ns-claim-commons-20081323"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-fg-ns-claim-met-49541",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-49541",
+      "statement": "大都会艺术博物馆以馆藏号1976.397著录《Official on Horseback》，年代记为“mid-to-late 6th century”，材质为施彩陶土（Earthenware with pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-49541"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-49542",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-49542",
+      "statement": "大都会艺术博物馆以馆藏号1985.220.1著录《Standing Official》，年代记为“mid-to-late 6th century”，材质为残存颜料的陶土（Earthenware with traces of pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-49542"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-49547",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-49547",
+      "statement": "大都会艺术博物馆以馆藏号23.180.10著录《Female attendant》，年代记为“late 6th–7th century”，材质为施釉与彩绘陶土（Glazed earthenware with pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-49547"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-52560",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-52560",
+      "statement": "大都会艺术博物馆以馆藏号64.69著录《Figure of a rider》，年代记为“3rd–4th century”，材质为陶土（Earthenware），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-52560"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-54290",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-54290",
+      "statement": "大都会艺术博物馆以馆藏号2000.212著录《Figure of a Civil Official》，年代记为“Western Wei dynasty (535–557)”，材质为石质（Stone），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-54290"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-62848",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-62848",
+      "statement": "大都会艺术博物馆以馆藏号22.54.1著录《Civil official》，年代记为“6th century”，材质为施彩陶土（Earthenware with pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-62848"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-62849",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-62849",
+      "statement": "大都会艺术博物馆以馆藏号22.54.2著录《Civil official》，年代记为“6th century”，材质为施彩陶土（Earthenware with pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-62849"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-62850",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-62850",
+      "statement": "大都会艺术博物馆以馆藏号22.54.3著录《Civil official》，年代记为“6th century”，材质为施彩陶土（Earthenware with pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-62850"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-62944",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-62944",
+      "statement": "大都会艺术博物馆以馆藏号34.141.1著录《Female musician with a lute》，年代记为“6th century”，材质为残存颜料的陶土（Earthenware with traces of pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-62944"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-73803",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-73803",
+      "statement": "大都会艺术博物馆以馆藏号2007.220著录《Male Palace Attendant》，年代记为“early 6th century”，材质为白色化妆土上残存颜料的陶土（Earthenware with traces of pigment over white slip），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-73803"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-met-748277",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-met-748277",
+      "statement": "大都会艺术博物馆以馆藏号2019.193.9a, b著录《Warrior》，年代记为“late 6th–7th century”，材质为釉陶（Glazed earthenware），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-met-748277"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-ns-claim-cma-137280",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-cma-137280",
+      "statement": "克利夫兰艺术博物馆以馆藏号1962.216著录《Court Official (Tomb Figure)》，年代记为“early 500s”，材质为残存多彩的灰陶（gray earthenware with traces of polychrome），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-cma-137280"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 500/525，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-ns-claim-cma-145350",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-cma-145350",
+      "statement": "克利夫兰艺术博物馆以馆藏号1970.58著录《Groom (Tomb Figure)》，年代记为“late 500s–early 600s”，材质为彩绘浅黄色陶土（buff earthenware with polychromy），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-cma-145350"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 575/625，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-101585591",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-101585591",
+      "statement": "维基共享资源文件页将此图题为《Northern Qi Pottery Figure, Tomb of Lou Rui, 570 AD (10100355856).jpg》。题名记陶俑所属墓葬及纪年，说明称图摄于太原山西博物院。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-101585591"
+      ],
+      "qualifiers": "图像说明：Shanxi Provincial Museum, Taiyuan. Complete indexed photo collection at WorldHistoryPics.com.；日期字段：2013-03-07 16:51。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-101585395",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-101585395",
+      "statement": "维基共享资源文件页将此图题为《Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100520026).jpg》。题名记陶俑所属墓葬及纪年，说明称图摄于太原山西博物院。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-101585395"
+      ],
+      "qualifiers": "图像说明：Shanxi Provincial Museum, Taiyuan. Complete indexed photo collection at WorldHistoryPics.com.；日期字段：2013-03-07 16:45。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-101585367",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-101585367",
+      "statement": "维基共享资源文件页将此图题为《Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100552803).jpg》。题名记陶俑所属墓葬及纪年，说明称图摄于太原山西博物院。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-101585367"
+      ],
+      "qualifiers": "图像说明：Shanxi Provincial Museum, Taiyuan. Complete indexed photo collection at WorldHistoryPics.com.；日期字段：2013-03-07 16:45。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-101585467",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-101585467",
+      "statement": "维基共享资源文件页将此图题为《Northern Wei Pottery Figure, Tomb of Song Shaoyu, 477 AD (10100450896).jpg》。题名记陶俑所属墓葬及纪年，说明称图摄于太原山西博物院。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-101585467"
+      ],
+      "qualifiers": "图像说明：Shanxi Provincial Museum, Taiyuan. Complete indexed photo collection at WorldHistoryPics.com.；日期字段：2013-03-07 16:49。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-44643226",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-44643226",
+      "statement": "维基共享资源文件页将此图题为《Southern Dynasties Brick Relief 19.jpg》。说明将其记为南朝画像砖，并列河南邓县、1958年及中国国家博物馆陈列信息；不将1958年作为制作年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-44643226"
+      ],
+      "qualifiers": "图像说明：A Southern Dynasty brick relief displayed in Dengxian, Henan, 1958. National Museum: China through the Ages, Exhibit 5.；日期字段：2011-09-02 11:23:55。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-44643228",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-44643228",
+      "statement": "维基共享资源文件页将此图题为《Southern Dynasties Brick Relief 21.jpg》。说明将其记为南朝画像砖，并列河南邓县、1958年及中国国家博物馆陈列信息；不将1958年作为制作年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-44643228"
+      ],
+      "qualifiers": "图像说明：A Southern Dynasty brick relief displayed in Dengxian, Henan, 1958. National Museum: China through the Ages, Exhibit 5.；日期字段：2011-09-02 11:23:55。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-44643232",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-44643232",
+      "statement": "维基共享资源文件页将此图题为《Southern Dynasties Brick Relief 24.jpg》。说明将其记为南朝画像砖，并列河南邓县、1958年及中国国家博物馆陈列信息；不将1958年作为制作年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-44643232"
+      ],
+      "qualifiers": "图像说明：A Southern Dynasty brick relief displayed in Dengxian, Henan, 1958. National Museum: China through the Ages, Exhibit 5.；日期字段：2011-09-02 11:23:55。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-2610706",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-2610706",
+      "statement": "维基共享资源《魏晉墓磚畫 耕犁圖.jpg》文件说明将其记为西晋（265—316年）墓葬彩绘砖画。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-2610706"
+      ],
+      "qualifiers": "图像说明：A painted tomb brick from the Western Jin Dynasty (265–316 CE)；日期字段：。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-2610710",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-2610710",
+      "statement": "维基共享资源《魏晉墓磚畫 採桑圖.jpg》文件说明将其记为魏或晋时期墓葬砖画。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-2610710"
+      ],
+      "qualifiers": "图像说明：Seidenraupen sammeln, Zeichnung auf einem Backstein in einem Grabmal der Wei oder Jin-Zeit.；日期字段：。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-6500267",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-6500267",
+      "statement": "维基共享资源《Shan Tao and Wang Rong.jpg》文件说明将其记为南京附近东晋或南朝墓出土《竹林七贤与荣启期》模印砖画的一部分，画中人物为山涛与王戎。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-6500267"
+      ],
+      "qualifiers": "图像说明：A part of molded-brick relief \"Seven Sages of the Bamboo Grove and Rong Qiqi\", found from an Eastern Jin or Southern dynasties tomb near Nanjing, which depicts Shan Tao (left) and Wang Rong (right).；日期字段：0400。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-7792176",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-7792176",
+      "statement": "维基共享资源《Gu Kaizhi 001.jpg》文件说明将其记为大英博物馆藏《女史箴图》，传统归顾恺之，制作年代记为五至八世纪。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-7792176"
+      ],
+      "qualifiers": "图像说明：Admonitions Scroll  , also known as the  Admonitions of the Court Instructress , from the British Museum. Traditionally ascribed to  Gu Kaizhi , created between the 5th to 8th century.；日期字段：5th to 8th century。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-9997701",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-9997701",
+      "statement": "维基共享资源《Yan Liben. Thirteen Emperors. Boston, Museum of the Fine Arts.jpg》文件题名将其记为波士顿美术馆藏《历代帝王图》，日期字段记七世纪。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-9997701"
+      ],
+      "qualifiers": "图像说明：Thirteen Emperors Scroll.；日期字段：7 th  century date QS:P571,+650-00-00T00:00:00Z/7。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-17773043",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-17773043",
+      "statement": "维基共享资源文件页将此图题为《Procession of the Empress as Donor with Her Court, Chinese, from the Binyang Cave, Longmen, Henan Province, Norther Wei Dynasty, about 522 - Nelson-Atkins Museum of Art - DSC09118.JPG》。题名记河南龙门宾阳洞北魏约522年的皇后及宫廷供养行列浮雕，说明记现展于纳尔逊－阿特金斯艺术博物馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-17773043"
+      ],
+      "qualifiers": "图像说明：Exhibit in the Nelson-Atkins Museum of Art, Kansas City, Missouri. This artwork is old enough so that it is in the public domain, and the museum permitted photography without restriction. I took this photograph and release it into the public domain.；日期字段：2011-11-04 21:00:34。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    },
+    {
+      "id": "cl-fg-ns-claim-commons-20081323",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "subjectId": "cl-fg-ns-artifact-commons-20081323",
+      "statement": "维基共享资源《Gu Kaizhi-Nymph of the Luo River (full), Palace Museum, Beijing.jpg》文件说明将其记为故宫博物院藏《洛神赋图》手卷，绢本水墨设色，称其为顾恺之原作的南宋摹本；日期字段另记960—1279年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-ns-evidence-commons-20081323"
+      ],
+      "qualifiers": "图像说明：Nymph of the Luo River , handscroll, ink and colors on silk, 27.1x572.8 cm, Palace Museum, Beijing. A copy of the original painting by Gu Kaizhi from the Southern Song Dynasty.；日期字段：between 960 and 1279。文件页题名/说明为来源，不冒称馆方人工著录；未核得原馆藏号。墓名已保留，具体墓址坐标未核，不用摄影地点GPS代替。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-fg-ns-evidence-met-49541",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-49541",
+      "editionId": "cl-fg-ns-edition-met-49541",
+      "locator": "馆藏号1976.397·对象49541·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49541"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-49542",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-49542",
+      "editionId": "cl-fg-ns-edition-met-49542",
+      "locator": "馆藏号1985.220.1·对象49542·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49542"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-49547",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-49547",
+      "editionId": "cl-fg-ns-edition-met-49547",
+      "locator": "馆藏号23.180.10·对象49547·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49547"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-52560",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-52560",
+      "editionId": "cl-fg-ns-edition-met-52560",
+      "locator": "馆藏号64.69·对象52560·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/52560"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-54290",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-54290",
+      "editionId": "cl-fg-ns-edition-met-54290",
+      "locator": "馆藏号2000.212·对象54290·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/54290"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-62848",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-62848",
+      "editionId": "cl-fg-ns-edition-met-62848",
+      "locator": "馆藏号22.54.1·对象62848·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62848"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-62849",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-62849",
+      "editionId": "cl-fg-ns-edition-met-62849",
+      "locator": "馆藏号22.54.2·对象62849·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62849"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-62850",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-62850",
+      "editionId": "cl-fg-ns-edition-met-62850",
+      "locator": "馆藏号22.54.3·对象62850·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62850"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-62944",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-62944",
+      "editionId": "cl-fg-ns-edition-met-62944",
+      "locator": "馆藏号34.141.1·对象62944·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62944"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-73803",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-73803",
+      "editionId": "cl-fg-ns-edition-met-73803",
+      "locator": "馆藏号2007.220·对象73803·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/73803"
+    },
+    {
+      "id": "cl-fg-ns-evidence-met-748277",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-met-748277",
+      "editionId": "cl-fg-ns-edition-met-748277",
+      "locator": "馆藏号2019.193.9a, b·对象748277·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/748277"
+    },
+    {
+      "id": "cl-fg-ns-evidence-cma-137280",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-cma-137280",
+      "editionId": "cl-fg-ns-edition-cma-137280",
+      "locator": "馆藏号1962.216·对象137280·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1962.216"
+    },
+    {
+      "id": "cl-fg-ns-evidence-cma-145350",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-cma-145350",
+      "editionId": "cl-fg-ns-edition-cma-145350",
+      "locator": "馆藏号1970.58·对象145350·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1970.58"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-101585591",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-101585591",
+      "editionId": "cl-fg-ns-edition-commons-101585591",
+      "locator": "File:Northern Qi Pottery Figure, Tomb of Lou Rui, 570 AD (10100355856).jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1298724400"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-101585395",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-101585395",
+      "editionId": "cl-fg-ns-edition-commons-101585395",
+      "locator": "File:Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100520026).jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=972738927"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-101585367",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-101585367",
+      "editionId": "cl-fg-ns-edition-commons-101585367",
+      "locator": "File:Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100552803).jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1117478649"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-101585467",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-101585467",
+      "editionId": "cl-fg-ns-edition-commons-101585467",
+      "locator": "File:Northern Wei Pottery Figure, Tomb of Song Shaoyu, 477 AD (10100450896).jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1157044744"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-44643226",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-44643226",
+      "editionId": "cl-fg-ns-edition-commons-44643226",
+      "locator": "File:Southern Dynasties Brick Relief 19.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=813034536"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-44643228",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-44643228",
+      "editionId": "cl-fg-ns-edition-commons-44643228",
+      "locator": "File:Southern Dynasties Brick Relief 21.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=813034594"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-44643232",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-44643232",
+      "editionId": "cl-fg-ns-edition-commons-44643232",
+      "locator": "File:Southern Dynasties Brick Relief 24.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=813034604"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-2610706",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-2610706",
+      "editionId": "cl-fg-ns-edition-commons-2610706",
+      "locator": "File:魏晉墓磚畫 耕犁圖.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1061384106"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-2610710",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-2610710",
+      "editionId": "cl-fg-ns-edition-commons-2610710",
+      "locator": "File:魏晉墓磚畫 採桑圖.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=683627304"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-6500267",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-6500267",
+      "editionId": "cl-fg-ns-edition-commons-6500267",
+      "locator": "File:Shan Tao and Wang Rong.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1266115613"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-7792176",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-7792176",
+      "editionId": "cl-fg-ns-edition-commons-7792176",
+      "locator": "File:Gu Kaizhi 001.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1286478586"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-9997701",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-9997701",
+      "editionId": "cl-fg-ns-edition-commons-9997701",
+      "locator": "File:Yan Liben. Thirteen Emperors. Boston, Museum of the Fine Arts.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1042841973"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-17773043",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-17773043",
+      "editionId": "cl-fg-ns-edition-commons-17773043",
+      "locator": "File:Procession of the Empress as Donor with Her Court, Chinese, from the Binyang Cave, Longmen, Henan Province, Norther Wei Dynasty, about 522 - Nelson-Atkins Museum of Art - DSC09118.JPG·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1286358921"
+    },
+    {
+      "id": "cl-fg-ns-evidence-commons-20081323",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "claimId": "cl-fg-ns-claim-commons-20081323",
+      "editionId": "cl-fg-ns-edition-commons-20081323",
+      "locator": "File:Gu Kaizhi-Nymph of the Luo River (full), Palace Museum, Beijing.jpg·题名与Description、Date、Source、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1143763843"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-fg-ns-source-met",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "title": "大都会艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "大都会艺术博物馆"
+      ],
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/"
+    },
+    {
+      "id": "cl-fg-ns-source-cma",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "title": "克利夫兰艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "克利夫兰艺术博物馆"
+      ],
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/"
+    },
+    {
+      "id": "cl-fg-ns-source-commons",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "title": "Wikimedia Commons文物图像说明与许可",
+      "sourceType": "other",
+      "url": "https://commons.wikimedia.org/"
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-fg-ns-edition-met-49541",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1976.397",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49541"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-49542",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1985.220.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49542"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-49547",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号23.180.10",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49547"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-52560",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号64.69",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/52560"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-54290",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2000.212",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/54290"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-62848",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号22.54.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62848"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-62849",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号22.54.2",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62849"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-62850",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号22.54.3",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62850"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-62944",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号34.141.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62944"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-73803",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2007.220",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/73803"
+    },
+    {
+      "id": "cl-fg-ns-edition-met-748277",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2019.193.9a, b",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/748277"
+    },
+    {
+      "id": "cl-fg-ns-edition-cma-137280",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1962.216",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1962.216"
+    },
+    {
+      "id": "cl-fg-ns-edition-cma-145350",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1970.58",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1970.58"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-101585591",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Northern Qi Pottery Figure, Tomb of Lou Rui, 570 AD (10100355856).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1298724400"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-101585395",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100520026).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=972738927"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-101585367",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Northern Wei Pottery Figure, Tomb of Sima Jinlong, 484 AD (10100552803).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1117478649"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-101585467",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Northern Wei Pottery Figure, Tomb of Song Shaoyu, 477 AD (10100450896).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1157044744"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-44643226",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Southern Dynasties Brick Relief 19.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=813034536"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-44643228",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Southern Dynasties Brick Relief 21.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=813034594"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-44643232",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Southern Dynasties Brick Relief 24.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=813034604"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-2610706",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:魏晉墓磚畫 耕犁圖.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1061384106"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-2610710",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:魏晉墓磚畫 採桑圖.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=683627304"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-6500267",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Shan Tao and Wang Rong.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1266115613"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-7792176",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Gu Kaizhi 001.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1286478586"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-9997701",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Yan Liben. Thirteen Emperors. Boston, Museum of the Fine Arts.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1042841973"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-17773043",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Procession of the Empress as Donor with Her Court, Chinese, from the Binyang Cave, Longmen, Henan Province, Norther Wei Dynasty, about 522 - Nelson-Atkins Museum of Art - DSC09118.JPG固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1286358921"
+    },
+    {
+      "id": "cl-fg-ns-edition-commons-20081323",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "sourceId": "cl-fg-ns-source-commons",
+      "label": "File:Gu Kaizhi-Nymph of the Luo River (full), Palace Museum, Beijing.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1143763843"
+    }
+  ],
+  "media": [
+    {
+      "id": "cl-fg-ns-media-met-49541-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-49541",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-49541-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1976_397.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49541",
+      "caption": "六世纪中晚期彩绘骑马官员俑。mid-to-late 6th century。大都会艺术博物馆藏，馆藏号1976.397。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-49542-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-49542",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-49542-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1985_220_1_O.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49542",
+      "caption": "六世纪中晚期残彩官员立俑。mid-to-late 6th century。大都会艺术博物馆藏，馆藏号1985.220.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-49547-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-49547",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-49547-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/53880.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49547",
+      "caption": "隋代彩釉女侍俑。late 6th–7th century。大都会艺术博物馆藏，馆藏号23.180.10。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-49547-2",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-49547",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-49547-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/53881.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49547",
+      "caption": "隋代彩釉女侍俑。late 6th–7th century。大都会艺术博物馆藏，馆藏号23.180.10。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-52560-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-52560",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-52560-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/64_69_179566.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/52560",
+      "caption": "三至四世纪骑者陶俑。3rd–4th century。大都会艺术博物馆藏，馆藏号64.69。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-54290-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-54290",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-54290-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP158750.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/54290",
+      "caption": "西魏石官员像。Western Wei dynasty (535–557)。大都会艺术博物馆藏，馆藏号2000.212。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-54290-2",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-54290",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-54290-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP158786.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/54290",
+      "caption": "西魏石官员像。Western Wei dynasty (535–557)。大都会艺术博物馆藏，馆藏号2000.212。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-54290-3",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-54290",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-54290-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP158787.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/54290",
+      "caption": "西魏石官员像。Western Wei dynasty (535–557)。大都会艺术博物馆藏，馆藏号2000.212。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-62848-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-62848",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-62848-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/50030.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/62848",
+      "caption": "六世纪彩绘文官俑（22.54.1）。6th century。大都会艺术博物馆藏，馆藏号22.54.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-62849-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-62849",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-62849-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/50029.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/62849",
+      "caption": "六世纪彩绘文官俑（22.54.2）。6th century。大都会艺术博物馆藏，馆藏号22.54.2。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-62850-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-62850",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-62850-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/50028.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/62850",
+      "caption": "六世纪彩绘文官俑（22.54.3）。6th century。大都会艺术博物馆藏，馆藏号22.54.3。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-62944-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-62944",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-62944-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/98682.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/62944",
+      "caption": "六世纪残彩琵琶女乐俑。6th century。大都会艺术博物馆藏，馆藏号34.141.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-73803-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-73803",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-73803-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP148410.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/73803",
+      "caption": "六世纪初残彩宫廷男侍俑。early 6th century。大都会艺术博物馆藏，馆藏号2007.220。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-73803-2",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-73803",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-73803-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP148414.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/73803",
+      "caption": "六世纪初残彩宫廷男侍俑。early 6th century。大都会艺术博物馆藏，馆藏号2007.220。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-748277-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-748277",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-748277-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-20779-001.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/748277",
+      "caption": "隋代釉陶武士俑。late 6th–7th century。大都会艺术博物馆藏，馆藏号2019.193.9a, b。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-met-748277-2",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-met-748277",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-met-748277-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-20779-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/748277",
+      "caption": "隋代釉陶武士俑。late 6th–7th century。大都会艺术博物馆藏，馆藏号2019.193.9a, b。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-ns-source-met"
+    },
+    {
+      "id": "cl-fg-ns-media-cma-137280-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-cma-137280",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-cma-137280-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1962.216/1962.216_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1962.216",
+      "caption": "六世纪初残彩文官俑。early 500s。克利夫兰艺术博物馆藏，馆藏号1962.216。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-cma"
+    },
+    {
+      "id": "cl-fg-ns-media-cma-145350-1",
+      "createdAt": "2026-11-10T18:02:39.558716+00:00",
+      "updatedAt": "2026-11-10T18:02:39.558716+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-cma-145350",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-cma-145350-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1970.58/1970.58_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1970.58",
+      "caption": "六世纪晚期至七世纪初彩绘马夫俑。late 500s–early 600s。克利夫兰艺术博物馆藏，馆藏号1970.58。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-cma"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-101585591-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-101585591",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-101585591-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Northern_Qi_Pottery_Figure%2C_Tomb_of_Lou_Rui%2C_570_AD_%2810100355856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1298724400",
+      "caption": "娄睿墓陶俑。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Gary Todd  from Xinzheng, China",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-101585395-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-101585395",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-101585395-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Northern_Wei_Pottery_Figure%2C_Tomb_of_Sima_Jinlong%2C_484_AD_%2810100520026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=972738927",
+      "caption": "司马金龙墓坐姿陶俑。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Gary Todd  from Xinzheng, China",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-101585367-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-101585367",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-101585367-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Northern_Wei_Pottery_Figure%2C_Tomb_of_Sima_Jinlong%2C_484_AD_%2810100552803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1117478649",
+      "caption": "司马金龙墓立姿陶俑。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Gary Todd  from Xinzheng, China",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-101585467-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-101585467",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-101585467-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Northern_Wei_Pottery_Figure%2C_Tomb_of_Song_Shaoyu%2C_477_AD_%2810100450896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1157044744",
+      "caption": "宋绍祖墓陶俑。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Gary Todd  from Xinzheng, China",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-44643226-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-44643226",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-44643226-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Southern_Dynasties_Brick_Relief_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=813034536",
+      "caption": "南朝人物画像砖（19）。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Flickr user Gary Todd",
+      "license": "CC BY-SA 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-44643228-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-44643228",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-44643228-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Southern_Dynasties_Brick_Relief_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=813034594",
+      "caption": "南朝人物画像砖（21）。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Flickr user Gary Todd",
+      "license": "CC BY-SA 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-44643232-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-44643232",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-44643232-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Southern_Dynasties_Brick_Relief_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=813034604",
+      "caption": "南朝人物画像砖（24）。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Flickr user Gary Todd",
+      "license": "CC BY-SA 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-2610706-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-2610706",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-2610706-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%E9%AD%8F%E6%99%89%E5%A2%93%E7%A3%9A%E7%95%AB_%E8%80%95%E7%8A%81%E5%9C%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1061384106",
+      "caption": "西晋墓砖画耕犁图。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-2610710-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-2610710",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-2610710-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%E9%AD%8F%E6%99%89%E5%A2%93%E7%A3%9A%E7%95%AB_%E6%8E%A1%E6%A1%91%E5%9C%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=683627304",
+      "caption": "魏晋墓砖画采桑图。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-6500267-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-6500267",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-6500267-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Shan_Tao_and_Wang_Rong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1266115613",
+      "caption": "竹林七贤与荣启期砖画局部。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Unknown author Unknown author",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-7792176-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-7792176",
+      "kind": "scan",
+      "file": "media/clothing/fg-ns-commons-7792176-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gu_Kaizhi_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1286478586",
+      "caption": "女史箴图传摹卷。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Gu Kaizhi",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-9997701-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-9997701",
+      "kind": "scan",
+      "file": "media/clothing/fg-ns-commons-9997701-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Yan_Liben._Thirteen_Emperors._Boston%2C_Museum_of_the_Fine_Arts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1042841973",
+      "caption": "历代帝王图卷。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Yan Liben",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-17773043-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-17773043",
+      "kind": "photo",
+      "file": "media/clothing/fg-ns-commons-17773043-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Procession_of_the_Empress_as_Donor_with_Her_Court%2C_Chinese%2C_from_the_Binyang_Cave%2C_Longmen%2C_Henan_Province%2C_Norther_Wei_Dynasty%2C_about_522_-_Nelson-Atkins_Museum_of_Art_-_DSC09118.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1286358921",
+      "caption": "宾阳中洞皇后礼佛浮雕。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Daderot",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    },
+    {
+      "id": "cl-fg-ns-media-commons-20081323-1",
+      "createdAt": "2026-11-10T18:04:46.152781+00:00",
+      "updatedAt": "2026-11-10T18:04:46.152781+00:00",
+      "importBatchId": "cl-fg-ns-batch-v1",
+      "objectId": "cl-fg-ns-artifact-commons-20081323",
+      "kind": "scan",
+      "file": "media/clothing/fg-ns-commons-20081323-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gu_Kaizhi-Nymph_of_the_Luo_River_%28full%29%2C_Palace_Museum%2C_Beijing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1143763843",
+      "caption": "洛神赋图南宋摹卷。文物年代及存藏说法见文件说明，摄影日期另列于来源。",
+      "creator": "Gu Kaizhi",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-ns-source-commons"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-fg-ns-batch-v1",
+      "importedAt": "2026-11-10T18:02:39.558716+00:00",
+      "method": "逐项读取馆方官方API，核对馆藏号、题名、年代、材质、公有领域标记及取图地址；保留响应SHA-256。AI辅助翻译题名与材质，不作服饰归类或看图推断，不建立例见关系。",
+      "inputs": {
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/49541": "38d05baeb6c3194a1a4744269a50a5feffb69af6388058ce1a40e73b75f67a36",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/49542": "74a5e00243a70475cf661a1a7a6042368855e9fc9ca0134aa747a43c5a38d649",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/49547": "50a0d315dea329ad3de494469533f3275dfcb921342b8cd18d5413684527a7e9",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/52560": "0acb553a971a9baa7d17d3bb6389dc7aa7d94e78a1221f5cc0c837cc5133469e",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/54290": "6a7e40a28f5501e2b29b864192ff29ba3e5ff029a19bbff1fb86afd5b5c50a69",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/62848": "e122ee4751909dc66184fbd3189ed97225380eae573199ad56fed9c4f21a5627",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/62849": "6aed48f71dc8334b45b61d05f4a698c36331d7981fd19f286ef0033286d4b76d",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/62850": "fe5d6fef98b9e6ff769d7a9ce96787da142a01bc7b3ef349d351612d5b4ea984",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/62944": "2022dd738afefc9a7bfec69fbfbdf9e0f1c15f86f1286fa8e46159544fb53fc6",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/73803": "a2a0515de8db03a2ceed08da07d182a19306477206a8573f148c1c16793c99a6",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/748277": "0ff419a035ec757032a86bd216f77c3b24363f5dddb6590fe43372d866869d63",
+        "https://openaccess-api.clevelandart.org/api/artworks/1962.216": "ac5bd769a6b5e7be5f286bd7d82d9166bd1cb3cb6d389e2e232063ed93eef841",
+        "https://openaccess-api.clevelandart.org/api/artworks/1970.58": "4f6590be1f5b9cae1e8318121c99d79b1058cee4d2c851af92d33ea8f643a48e",
+        "Commons API commons.json": "5d15d581da9359e1589bf82f63580754afedf76a906a25be0498729149e466d7",
+        "Commons API commons-extra.json": "9a91aaa8ec4367c5d60ebf628f284f1f9f637aaaf6382115a14ea3449e31ca3d"
+      },
+      "note": "第二批清单13件：大都会11件与克利夫兰2件逐项核验。未取得确切出土地著录和点位，不加足迹。馆方API未提供可引用的衣着正文，不采未经人工复核的图片替代文字。 另收入14件Commons图像，各保留文件名、pageid、固定oldid、许可与说明。北齐校书图文件日期/作者与计划宋摹说法不一致，暂缓；南朝画像砖03只有凤鸟纹，无人物，本轮不作穿着像收入。"
+    }
+  ]
+}
