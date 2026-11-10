@@ -1,31 +1,33 @@
 /*
  * 九州长歌设计 Token。规范说明见仓库根目录 DESIGN.md。
- * 纸本：界面与地图同一纸色；墨色写字；朱色只表示"此刻与焦点"；矿彩只用于历史内容。
+ * 刻本舆图：界面是一部摊开的书，地图是书页。纸色铺底，墨色写字与画线；
+ * 朱色只表示“此刻与焦点”；矿彩只用于历史内容。
  */
 :root {
   /* 纸 */
   --paper: #eee4cd;          /* 地图陆地与页面底色 */
-  --sheet: #f4ecdb;          /* 纸片面板 */
-  --sheet-strong: #f8f2e5;   /* 输入框、浮层 */
-  --sheet-deep: #e6d9bd;     /* 选中底、分组底 */
+  --sheet: #f6f0e2;          /* 书页：卷宗、透镜、书口、时间脊 */
+  --sheet-strong: #fbf7ec;   /* 题签、输入框、浮层 */
+  --sheet-deep: #eadfc8;     /* 悬停底、分组底 */
   --sea: #bcd3c8;            /* 平涂海面 */
-  --sea-deep: #a9c6bb;
   --river: #78a09e;
-  --coast: #5c756f;
 
   /* 墨 */
-  --ink: #2b241b;
-  --ink-2: #5a4e3e;
-  --ink-3: #7d705c;          /* 次要文字，纸面对比度 ≥ 4.5 */
-  --ink-4: #b3a68e;          /* 占位、缺项 */
-  --rule: rgba(90, 70, 40, 0.16);
-  --rule-strong: rgba(90, 70, 40, 0.32);
+  --ink: #221c15;
+  --ink-2: #554a3b;
+  --ink-3: #7b6f5c;          /* 次要文字，纸面对比度 ≥ 4.5 */
+  --ink-4: #b2a68f;          /* 占位、缺项 */
+  --rule: rgba(70, 52, 24, 0.15);          /* 界行：细分隔线 */
+  --rule-strong: rgba(70, 52, 24, 0.34);
+  --frame: #2b241b;                         /* 版框：书页的墨线 */
 
   /* 点缀 */
   --zhu: #b73a2a;            /* 朱：当前年份、游标、被选中的对象 */
-  --zhu-wash: rgba(183, 58, 42, 0.12);
-  --ochre: #a7834a;          /* 赭金：分隔线、菱形标记 */
-  --ochre-soft: rgba(167, 131, 74, 0.4);
+  --zhu-wash: rgba(183, 58, 42, 0.1);
+  --ochre: #a07b40;          /* 赭：出处、问题节点 */
+  --ochre-soft: rgba(160, 123, 64, 0.42);
+  --ochre-wash: rgba(160, 123, 64, 0.1);
+  --on-ink: #f6eedc;         /* 墨底、朱底上的字 */
 
   /* 矿彩：政权与专题的内容色，按对象稳定分配 */
   --pg-0: #345896; /* 靛 */
@@ -40,18 +42,18 @@
   --pg-9: #6e7a88; /* 黛 */
 
   /* 字 */
-  --font-brush: "Ma Shan Zheng", "Kaiti SC", "STKaiti", "KaiTi", serif;
-  --font-song: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif;
-  --font-kai: "Kaiti SC", "STKaiti", "KaiTi", "BiauKai", var(--font-song);   /* 史料原文摘录 */
-  --font-hei: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-song: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif;       /* 刻本的字：标题、名称、叙述 */
+  --font-kai: "LXGW WenKai Screen", "Kaiti SC", "STKaiti", "KaiTi", var(--font-song);      /* 手写的字：史料原文、问句 */
+  --font-hei: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; /* 界面、标签、数据 */
+  --font-num: "EB Garamond Variable", "EB Garamond", var(--font-song);                     /* 年份等大号数字 */
   --text-xs: 12px;
   --text-sm: 13px;
   --text-md: 15px;
   --text-lg: 17px;
   --text-xl: 20px;
-  --text-2xl: 24px;
-  --text-3xl: 32px;
-  --text-4xl: 44px;
+  --text-2xl: 26px;
+  --text-3xl: 34px;
+  --text-4xl: 46px;
 
   /* 距与形 */
   --space-1: 4px;
@@ -62,16 +64,27 @@
   --space-6: 32px;
   --space-7: 48px;
   --radius-control: 2px;
-  --shadow-float: 0 2px 4px rgba(80, 56, 24, 0.08), 0 10px 26px rgba(80, 56, 24, 0.16);
+  --shadow-page: 0 0 0 1px var(--rule), 0 10px 40px rgba(60, 40, 12, 0.14);    /* 书页压在地图上 */
+  --shadow-float: 0 0 0 1px var(--rule-strong), 0 12px 36px rgba(60, 40, 12, 0.22); /* 浮层 */
+
+  /* 版式：书口、地脚（时间脊）、卷宗的尺寸，与 app/layout.ts 一致。透镜页宽由脚本按透镜写入 --page-w */
+  --rail: 60px;
+  --head: 0px;           /* 窄屏时书口横放在顶部的高度 */
+  --foot: 78px;
+  --folio-w: 408px;
+  --page-w: 0px;
 
   /* 动（DESIGN.md“动效”）：应、墨、纸、印、化、移 */
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
   --dur-fast: 120ms;     /* 应：悬停、按下 */
   --dur-ink: 160ms;      /* 墨：内容替换，只淡入 */
-  --dur-panel: 200ms;    /* 纸：面板进场 */
+  --dur-panel: 220ms;    /* 纸：书页进场 */
   --dur-seal: 240ms;     /* 印：印记压下 */
   --dur-dissolve: 400ms; /* 化：换年时疆域溶解（地图脚本读取） */
   --dur-camera: 700ms;   /* 移：镜头（地图脚本读取） */
 
   color-scheme: light;
+}
+@media (max-width: 899px) {
+  :root { --rail: 0px; --head: 52px; --foot: 64px; }
 }

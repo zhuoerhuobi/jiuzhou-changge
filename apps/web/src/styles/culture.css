@@ -1,0 +1,109 @@
+/* 文明：图版墙、专题树、专题文章，以及卷宗里的“本节”。 */
+
+/* ---------- 图版墙：铺满地图的一面展墙 ---------- */
+.page.is-gallery { border-right: 0; box-shadow: none; }
+.page.is-gallery .page-head { padding-left: 56px; padding-right: 40px; }
+.page.is-gallery .page-body { padding: 0 56px 40px; }
+.plates { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 46px 44px; padding: 38px 0 12px; max-width: 1500px; }
+.plate { display: grid; grid-template-rows: auto 1fr; gap: 16px; padding: 0; border: 0; background: none; text-align: left; color: var(--ink); }
+/* 图版套刻本的版框：外粗内细 */
+.plate-image { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--sheet-deep); border: 1px solid var(--ink-2); box-shadow: 0 0 0 3px var(--sheet), 0 0 0 5px var(--frame); margin: 5px; }
+.plate-image img { display: block; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; transition: transform 600ms var(--ease-out); }
+.plate:hover .plate-image img { transform: scale(1.03); }
+.plate-blank { display: grid; place-items: center; height: 100%; font: 900 64px var(--font-song); color: var(--ink-4); }
+.plate-text { display: grid; align-content: start; gap: 6px; padding: 0 5px; }
+.plate-text small { font: 400 var(--text-sm) var(--font-num); letter-spacing: 0.04em; color: var(--ink-3); }
+.plate-text b { font: 900 var(--text-2xl)/1.3 var(--font-song); letter-spacing: 0.08em; transition: color var(--dur-fast); }
+.plate-question { font: 400 var(--text-md)/1.8 var(--font-kai); color: var(--ink-2); }
+.plate:hover .plate-text b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+
+/* ---------- 专题页眉与文章 ---------- */
+.topic header { padding-top: 20px; }
+.topic-plate { display: block; width: 100%; max-height: 132px; object-fit: cover; margin-bottom: 14px; mix-blend-mode: multiply; border-bottom: 1px solid var(--rule-strong); }
+.topic-question { margin: 0; font: 400 var(--text-xl)/1.6 var(--font-kai); color: var(--ink); }
+.topic-summary { margin: 8px 0 0; max-width: 46em; font: 400 var(--text-sm)/1.9 var(--font-song); color: var(--ink-2); }
+.topic-actions { display: flex; align-items: center; gap: 16px; margin-top: 14px; }
+.topic-actions:empty { display: none; }
+.topic .folio-note { font-size: var(--text-xs); }
+.topic-scope { margin-top: 16px; }
+.topic-section { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.topic-section h4 { margin: 0 0 8px; font: 700 var(--text-lg) var(--font-song); letter-spacing: 0.08em; }
+.topic-section > p { margin: 0; font: 400 var(--text-md)/2 var(--font-song); text-align: justify; }
+.topic-section .cited { margin-top: 4px; padding-left: 12px; border-left: 2px solid var(--ochre-soft); }
+.figures { width: 100%; margin: 12px 0 4px; border-collapse: collapse; font: 400 var(--text-sm) var(--font-song); }
+.figures th { padding: 5px 6px; text-align: left; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.16em; color: var(--ink-3); border-bottom: 1px solid var(--frame); }
+.figures td { padding: 7px 6px; border-bottom: 1px solid var(--rule); }
+.figures td b { font: 500 var(--text-lg) var(--font-num); }
+.figures caption { caption-side: bottom; padding-top: 6px; text-align: left; font: 400 var(--text-xs)/1.7 var(--font-hei); color: var(--ink-3); }
+
+/* ---------- 专题树：纵轴是时间，节点是圆形的印 ---------- */
+.tree-scroll { margin: 20px -30px 0; padding: 0 30px 6px; overflow-x: auto; }
+.tree { position: relative; }
+.tree-lines { position: absolute; inset: 0; overflow: visible; }
+.tree-band rect { fill: transparent; }
+.tree-band.is-alt rect { fill: rgba(160, 123, 64, 0.055); }
+.tree-band line { stroke: var(--rule-strong); stroke-width: 1; }
+.tree-band path { fill: var(--ink-3); }
+.tree-edge path { fill: none; stroke-linecap: round; }
+.tree-wash { stroke: var(--ink); stroke-width: 7; opacity: 0.08; }
+.tree-stroke { stroke: var(--ink); stroke-width: 1.8; opacity: 0.82; }
+.tree-dot { fill: var(--ink); opacity: 0.85; }
+.tree-edge.is-influence .tree-wash { stroke: var(--ochre); stroke-width: 5; opacity: 0.12; }
+.tree-edge.is-influence .tree-stroke { stroke: var(--ochre); stroke-width: 1.2; opacity: 0.9; }
+.tree-edge.is-influence .tree-dot { fill: var(--ochre); }
+.tree-edge.is-interpreted .tree-stroke { stroke-dasharray: 7 5; }
+.tree-ask { stroke: var(--ochre); stroke-width: 1; stroke-dasharray: 1 4; stroke-linecap: round; opacity: 0.8; }
+.tree-cursor { stroke: var(--zhu); stroke-width: 1.2; }
+.tree-year { position: absolute; left: 0; transform: translateY(-50%); padding: 1px 5px 0; font: 600 12px/1.3 var(--font-num); color: var(--on-ink); background: var(--zhu); pointer-events: none; }
+.tree-era { position: absolute; left: 4px; width: 22px; display: flex; align-items: flex-start; justify-content: center; overflow: hidden; writing-mode: vertical-rl; white-space: nowrap; font-family: var(--font-song); font-weight: 900; line-height: 1; letter-spacing: 0.14em; color: var(--ink-2); }
+.tree-node { position: absolute; display: grid; justify-items: center; align-content: start; gap: 6px; padding: 0; border: 0; background: none; color: var(--ink); transition: opacity var(--dur-ink); }
+.tree-medal { position: relative; display: grid; place-items: center; width: var(--medal); height: var(--medal); border-radius: 50%; overflow: hidden; background: var(--sheet-deep);
+  box-shadow: 0 0 0 1px var(--ink-2), 0 0 0 4px var(--sheet), 0 0 0 5px var(--rule-strong); transition: box-shadow var(--dur-fast); }
+.tree-medal img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) sepia(0.4) contrast(1.15) brightness(0.96); mix-blend-mode: multiply; transition: filter var(--dur-panel); }
+.tree-medal b { font: 700 19px/1 var(--font-song); color: var(--ink-3); }
+.tree-node.is-main .tree-medal { box-shadow: 0 0 0 1.5px var(--ink), 0 0 0 4px var(--sheet), 0 0 0 5.5px var(--ink-2); }
+.tree-node:hover .tree-medal img, .tree-node.is-selected .tree-medal img { filter: none; mix-blend-mode: normal; }
+.tree-node:hover .tree-medal { box-shadow: 0 0 0 1.5px var(--ink), 0 0 0 4px var(--sheet), 0 0 0 5.5px var(--ink); }
+.tree-node.is-selected .tree-medal { box-shadow: 0 0 0 2px var(--zhu), 0 0 0 4px var(--sheet), 0 0 0 6px var(--zhu-wash); }
+.tree-name { max-width: calc(100% - 6px); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font: 700 13px/1.3 var(--font-song); letter-spacing: 0.04em; text-align: center; text-shadow: 0 0 3px var(--sheet), 0 0 6px var(--sheet); transition: color var(--dur-fast); }
+.tree-node.is-main .tree-name { font-size: 14px; font-weight: 900; }
+.tree-node.is-selected .tree-name { color: var(--zhu); }
+.tree-node.is-later, .tree-ask-node.is-later { opacity: 0.4; }
+.tree-ask-node { position: absolute; display: flex; align-items: flex-start; gap: 8px; padding: 4px 6px; border: 0; background: none; text-align: left; font: 400 var(--text-md)/1.5 var(--font-kai); color: var(--ink-2); transition: color var(--dur-fast); }
+.tree-ask-node i { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border: 1px solid var(--ochre); font: 700 12px/1 var(--font-song); font-style: normal; color: var(--ochre); background: var(--sheet); transition: color var(--dur-fast), background var(--dur-fast); }
+.tree-ask-node span { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.tree-ask-node:hover, .tree-ask-node.is-open { color: var(--ink); }
+.tree-ask-node:hover i, .tree-ask-node.is-open i { color: var(--on-ink); background: var(--ochre); }
+.tree-ask-text { position: absolute; z-index: 2; width: 268px; padding: 12px 14px; background: var(--sheet-strong); box-shadow: var(--shadow-float); animation: ink-in var(--dur-ink) ease-out; }
+.tree-ask-text p { margin: 0; font: 400 var(--text-sm)/1.85 var(--font-song); }
+.tree-ask-text .cited { margin-top: 6px; }
+
+/* ---------- 卷宗里的“本节” ---------- */
+.node-section { margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--rule-strong); }
+.node-text { margin: 8px 0 12px; font: 400 var(--text-md)/2 var(--font-song); text-align: justify; }
+.node-section > .cited { margin-bottom: 12px; padding-left: 12px; border-left: 2px solid var(--ochre-soft); }
+.node-figures { display: grid; gap: 14px; margin: 4px 0 12px; }
+.node-figure { margin: 0; }
+.node-figure img { display: block; width: 100%; max-height: 280px; object-fit: contain; background: var(--sheet-deep); }
+.node-figure figcaption { display: grid; gap: 2px; margin-top: 6px; font: 400 var(--text-xs)/1.6 var(--font-song); color: var(--ink-2); }
+.node-figure figcaption .text-button { justify-self: start; font: 700 var(--text-sm) var(--font-song); }
+.node-figure small { font: 400 11px/1.5 var(--font-hei); color: var(--ink-3); }
+.node-figure small a { color: var(--ink-3); }
+.node-lines { list-style: none; margin: 0 0 8px; padding: 0; }
+.node-lines li { display: grid; grid-template-columns: 62px minmax(0, 1fr); align-items: center; border-bottom: 1px solid var(--rule); }
+.node-lines small, .node-examples small { font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.1em; color: var(--ink-3); }
+.node-lines button { display: flex; align-items: center; gap: 7px; padding: 6px 0; border: 0; background: none; font: 700 var(--text-sm) var(--font-song); color: var(--ink); text-align: left; }
+.node-lines button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.node-examples { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 8px 0; }
+.node-links { margin: 6px 0; padding-left: 16px; font: 400 var(--text-xs)/1.8 var(--font-song); }
+.node-links a { color: var(--ink-2); }
+.node-steps { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; }
+
+@media (max-width: 899px) {
+  .page.is-gallery .page-head { padding: 14px 8px 10px 18px; }
+  .page.is-gallery .page-body { padding: 0 18px 24px; }
+  .plates { grid-template-columns: minmax(0, 1fr); gap: 30px; padding-top: 22px; }
+  .plate-text b { font-size: var(--text-xl); }
+  .tree-scroll { margin: 16px -18px 0; padding: 0 18px 6px; }
+  .topic-question { font-size: var(--text-lg); }
+}
