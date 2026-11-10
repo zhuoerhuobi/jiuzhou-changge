@@ -1008,15 +1008,15 @@
         "originalText": "late 17th–early 18th century",
         "start": {
           "era": "CE",
-          "year": 1601
+          "year": 1651
         },
         "end": {
           "era": "CE",
-          "year": 1800
+          "year": 1750
         },
         "precision": "range",
         "certainty": "approximate",
-        "conversionBasis": "采用馆方明确年号年限；世纪断代取整世纪外包范围，early/late等修饰保留原文，不猜测其具体分界年。只作制作年代的宽约束。"
+        "conversionBasis": "馆方断代为17世纪晚期至18世纪早期，late取17世纪后半、early取18世纪前半，只作制作年代的宽约束。"
       },
       "footprints": [],
       "claimIds": [

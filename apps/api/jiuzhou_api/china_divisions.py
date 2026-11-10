@@ -3,6 +3,7 @@
 import gzip
 import json
 import os
+import re
 from functools import lru_cache
 from pathlib import Path
 from threading import RLock
@@ -23,6 +24,7 @@ DivisionYear = Annotated[int, Field(strict=True), AfterValidator(nonzero_year)]
 DivisionLevel = Literal["polity", "province", "prefecture", "county"]
 DivisionFilter = Literal["all", "polity", "province", "prefecture", "county"]
 FileVersion = tuple[str, int, int]
+PLACEHOLDER_SOURCE_ID = re.compile(r"-?0|-\d+")
 
 
 class DivisionDataset(Contract):
@@ -148,6 +150,10 @@ def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
         entity_id = feature["properties"].get("entityId")
         if not isinstance(entity_id, str) or not entity_id:
             raise ValueError("Division records require their source entityId")
+        if PLACEHOLDER_SOURCE_ID.fullmatch(str(feature["properties"].get("sourceId", ""))):
+            # Placeholder source ids (e.g. -9999) are shared by unrelated records.
+            entity_id = properties.id
+            feature["properties"]["entityId"] = entity_id
         feature["properties"]["objectId"] = entity_id
     _year_slice.cache_clear()
     return tuple(features)

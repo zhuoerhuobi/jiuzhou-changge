@@ -56,6 +56,8 @@ SOURCES = [
     ("1911-prefecture", "prefecture", 1911, "V4_Layer1911_Prefecture_Bou.rar"),
     ("1911-county", "county", 1911, "V4_Layer1911_County_Bou.rar"),
 ]
+# Source romanizations copied from a neighbouring record: (NAME_CH, NAME_PY) -> corrected pinyin.
+ROMANIZATION_FIXES = {("汝宁府", "Guide Fu"): "Runing Fu"}
 
 
 def text(value) -> str | None:
@@ -229,11 +231,17 @@ def main() -> None:
                 province = text(raw.get("LEV1_CH"))
                 parent = text(raw.get("LEV2_CH")) or province
                 time_label = f"{snapshot}年截面" if snapshot is not None else "时间序列"
+                record_id = f"chgis-v4-{layer_id}-{source_id}-{row_index}"
+                # Placeholder ids such as -9999 are shared by unrelated records; they are no identity.
+                entity_id = (f"chgis-v4-{level}-{source_id}" if integer(raw.get("SYS_ID")) > 0
+                             else record_id)
+                romanized = text(raw.get("NAME_PY"))
+                romanized = ROMANIZATION_FIXES.get((name, romanized), romanized)
                 properties = {
-                    "id": f"chgis-v4-{layer_id}-{source_id}-{row_index}",
-                    "entityId": f"chgis-v4-{level}-{source_id}",
+                    "id": record_id,
+                    "entityId": entity_id,
                     "name": name,
-                    "romanizedName": text(raw.get("NAME_PY")),
+                    "romanizedName": romanized,
                     "level": level,
                     "startYear": start,
                     "endYear": end,

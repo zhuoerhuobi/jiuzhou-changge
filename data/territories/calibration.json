@@ -45,7 +45,11 @@
     "goryeo-dates": { "title": "韩国国立中央博物馆 · 高丽、朝鲜与大韩帝国分期", "url": "https://www.museum.go.kr/ENG/contents/E0201040100.do?showHallId=759" },
     "korea-early": { "title": "旧金山亚洲艺术博物馆研究者 · 韩国艺术与历史年表", "url": "https://www.societyforasianart.org/sites/default/files/pdfs/Han_8.23.13.pdf" },
     "nanzhao-end": { "title": "新华网 · 大理太和城遗址与南诏年代", "url": "https://www.xinhuanet.com/politics/2016-02/05/c_128704004.htm" },
-    "uyghur-end": { "title": "张掖市史志办 · 甘州回鹘兴与衰", "url": "https://www.zhangye.gov.cn/szb/dzdt/gjzy/201912/t20191231_368026_ghb.html" }
+    "uyghur-end": { "title": "张掖市史志办 · 甘州回鹘兴与衰", "url": "https://www.zhangye.gov.cn/szb/dzdt/gjzy/201912/t20191231_368026_ghb.html" },
+    "tokugawa-dates": { "title": "江户幕府 · 1603年德川家康受封征夷大将军", "url": "https://zh.wikipedia.org/wiki/江戶幕府" },
+    "dzungar-dates": { "title": "准噶尔汗国 · 建立与灭亡年代", "url": "https://zh.wikipedia.org/wiki/準噶爾汗國" },
+    "khoshut-dates": { "title": "和硕特汗国 · 1642年固始汗建立汗廷", "url": "https://zh.wikipedia.org/wiki/和碩特汗國" },
+    "burma-ava-dates": { "title": "彬牙王国、实皆王国 · 1364—1365年为阿瓦王国取代", "url": "https://zh.wikipedia.org/wiki/阿瓦王國" }
   },
   "periods": [
     { "nativeName": "Shang Dynasty", "name": "商朝", "startYear": -1600, "endYear": -1046, "sources": ["early-chronology"], "note": "早期断代采用约前1600—前1046年的常用口径，仍有研究分歧；原图延至前1001年的部分不再作为商朝疆域。" },
@@ -124,7 +128,12 @@
     { "nativeName": "Goguryeo", "name": "高句丽", "startYear": -37, "endYear": 668, "sources": ["korea-early"], "note": "668年灭亡后，不继续显示延至681年的高句丽原图。" },
     { "nativeName": "Goryeo", "name": "高丽", "startYear": 918, "endYear": 1392, "sources": ["goryeo-dates"], "note": "1392年朝代更替后，不继续显示1393—1394年的高丽原图。" },
     { "nativeName": "Joseon", "name": "朝鲜王朝", "startYear": 1392, "endYear": 1897, "sources": ["goryeo-dates"], "note": "朝鲜王朝与大韩帝国分期；缺少1392—1394年的源图，不外推。" },
-    { "nativeName": "Korean Empire", "name": "大韩帝国", "startYear": 1897, "endYear": 1910, "sources": ["goryeo-dates"], "note": "1897年改号大韩帝国，源图从1898年开始，缺图不补绘。" }
+    { "nativeName": "Korean Empire", "name": "大韩帝国", "startYear": 1897, "endYear": 1910, "sources": ["goryeo-dates"], "note": "1897年改号大韩帝国，源图从1898年开始，缺图不补绘。" },
+    { "nativeName": "Tokugawa Shogunate", "name": "德川幕府", "entityName": "Tokugawa Shogunate", "startYear": 1603, "endYear": 1868, "sources": ["tokugawa-dates"], "note": "1603年德川家康受封征夷大将军，幕府自此建立；1600—1602年的原图撤下。" },
+    { "nativeName": "Dzungar Khanate", "name": "准噶尔汗国", "entityName": "Dzungar Khanate", "startYear": 1634, "endYear": 1757, "sources": ["dzungar-dates"], "note": "汗国约于1634年巴图尔珲台吉时形成，1609—1618年的原图早于建国，撤下。" },
+    { "nativeName": "Khoshut Khanate", "name": "和硕特汗国", "entityName": "Khoshut Khanate", "startYear": 1642, "endYear": 1717, "sources": ["khoshut-dates"], "note": "1642年固始汗建立汗廷；此前的原图属和硕特部活动范围，不作为汗国疆域。" },
+    { "nativeName": "Kingdom of Pinya", "name": "彬牙王国", "entityName": "Kingdom of Pinya", "startYear": 1313, "endYear": 1365, "sources": ["burma-ava-dates"], "note": "1365年为阿瓦王国取代，此后的原图撤下。" },
+    { "nativeName": "Sagaing Kingdom", "name": "实皆王国", "entityName": "Sagaing Kingdom", "startYear": 1315, "endYear": 1364, "sources": ["burma-ava-dates"], "note": "1364年为阿瓦王国取代，此后的原图撤下。" }
   ],
   "withdrawals": [
     { "nativeName": "Great Yuan", "coverageLabel": "费尔干纳一带", "note": "原记录位于费尔干纳却链接元朝，并出现在公元前110年至公元50年；实体识别冲突，暂撤，不能仅凭相似译音改作大宛。" },
