@@ -1392,6 +1392,31 @@
       "claimIds": [
         "cl-fg-qi-claim-commons-56702701"
       ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-commons-157256615",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "type": "artifact",
+      "name": "清康熙通志堂刻新定三礼图诸侯朝服图",
+      "externalIds": {
+        "commonsPageId": "157256615",
+        "commonsFile": "File:诸侯朝服.新定三礼图.20卷.宋聂崇义集注.清康熙12年通志堂刊.1673年.png"
+      },
+      "validTime": {
+        "originalText": "文件题名记此为宋聂崇义集注《新定三礼图》清康熙十二年通志堂刊本（1673）的诸侯朝服图，说明记为诸侯所着朝服；图源为书格所收版本。图像制作载体按清刻本著录，不以所绘服制的时代充作该刻本制作年。",
+        "start": {
+          "era": "CE",
+          "year": 1673
+        },
+        "precision": "year",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页原作年代或题名中的所用刻本纪年换算，摄影时间、上传年份与所画历史人物的时代不作制作年。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-commons-157256615"
+      ]
     }
   ],
   "claims": [
@@ -2114,6 +2139,21 @@
         "cl-fg-qi-evidence-commons-56702701"
       ],
       "qualifiers": "图像为文件页说法，不冒充馆方人工著录。文件页标原黑白图©Wellcome Trust，再摄文件开放许可为CC BY-SA4.0，原图与再摄版本分开。"
+    },
+    {
+      "id": "cl-fg-qi-claim-commons-157256615",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "subjectId": "cl-fg-qi-artifact-commons-157256615",
+      "statement": "维基共享资源《诸侯朝服.新定三礼图.20卷.宋聂崇义集注.清康熙12年通志堂刊.1673年.png》文件题名记此为宋聂崇义集注《新定三礼图》清康熙十二年通志堂刊本（1673）的诸侯朝服图，说明记为诸侯所着朝服；图源为书格所收版本。图像制作载体按清刻本著录，不以所绘服制的时代充作该刻本制作年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-commons-157256615"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：Song dynasty (Qing dynasty reprint)。未核图谱页码，图内题签与文件题名定位。"
     }
   ],
   "evidence": [
@@ -2644,6 +2684,17 @@
       "locator": "File:Manchu women being sold hair ornaments. John Thomson. China, 1869. The Wellcome Collection, London.jpg·Description、Date、Source、Author、License",
       "relation": "supports",
       "url": "https://commons.wikimedia.org/w/index.php?oldid=1111187821"
+    },
+    {
+      "id": "cl-fg-qi-evidence-commons-157256615",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "claimId": "cl-fg-qi-claim-commons-157256615",
+      "editionId": "cl-fg-qi-edition-commons-157256615",
+      "locator": "File:诸侯朝服.新定三礼图.20卷.宋聂崇义集注.清康熙12年通志堂刊.1673年.png·题名、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=976916001"
     }
   ],
   "sources": [
@@ -3168,6 +3219,15 @@
       "sourceId": "cl-fg-qi-source-commons",
       "label": "File:Manchu women being sold hair ornaments. John Thomson. China, 1869. The Wellcome Collection, London.jpg固定修订",
       "url": "https://commons.wikimedia.org/w/index.php?oldid=1111187821"
+    },
+    {
+      "id": "cl-fg-qi-edition-commons-157256615",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "sourceId": "cl-fg-qi-source-commons",
+      "label": "File:诸侯朝服.新定三礼图.20卷.宋聂崇义集注.清康熙12年通志堂刊.1673年.png固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=976916001"
     }
   ],
   "media": [
@@ -4242,6 +4302,22 @@
       "license": "CC BY-SA 4.0",
       "primary": true,
       "sourceId": "cl-fg-qi-source-commons"
+    },
+    {
+      "id": "cl-fg-qi-media-commons-157256615-1",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "objectId": "cl-fg-qi-artifact-commons-157256615",
+      "kind": "scan",
+      "file": "media/clothing/fg-qi-commons-157256615-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E8%AF%B8%E4%BE%AF%E6%9C%9D%E6%9C%8D.%E6%96%B0%E5%AE%9A%E4%B8%89%E7%A4%BC%E5%9B%BE.20%E5%8D%B7.%E5%AE%8B%E8%81%82%E5%B4%87%E4%B9%89%E9%9B%86%E6%B3%A8.%E6%B8%85%E5%BA%B7%E7%86%9912%E5%B9%B4%E9%80%9A%E5%BF%97%E5%A0%82%E5%88%8A.1673%E5%B9%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=976916001",
+      "caption": "清康熙通志堂刻新定三礼图诸侯朝服图。制作年代与图像版本依文件页说明。",
+      "creator": "Nie Chongyi 聂崇义",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-commons"
     }
   ],
   "batches": [
@@ -4385,6 +4461,24 @@
         "processed WebP media/clothing/fg-qi-commons-56702701-1.webp": "7a61f580083d9411a1e146260ad4bb79fb110ca117a9f8b3e0a06417dc78f903"
       },
       "note": "第六批清49件逐项核对：Met37件/CMA5件记录与许可已核，AIC6件官方API403逐件记原因；MIA610另按官方图像服务核验。未取得确切出土地著录和点位，不加足迹。馆方API未提供可引用的衣着正文，不采未经人工复核的图片替代文字。"
+    },
+    {
+      "id": "cl-fg-qi-commons-supplement-v2",
+      "importedAt": "2026-11-10T23:14:15.106584+00:00",
+      "method": "补核清单末尾候选，逐文件读取固定版本、许可和元数据；AI辅助著录材料说法，无服饰关系。",
+      "inputs": {
+        "Commons metadata-4.json": "8c51c4ba80eaf518b15fea2ece49954569b1e87860f64144db5c947c6e029544",
+        "WebP media/clothing/fg-qi-commons-157256615-1.webp": "4463068676003eec96ad32912ab458317cad0f8488a2e207fb94aca616c9f611",
+        "Candidate query search-final-0.json": "24a56c10b238ae997a4ff023dfe2f8c103dc91e6ff3cc9b6f9931f591d231ab5",
+        "Candidate query search-final-1.json": "da4bff04619e159be8607eaa34b3ea311951a5fae212b07f074ef88f5e0ec83e",
+        "Candidate query search-final-2.json": "b2b1ba4fdf08e14cc8b00e069492d2e8709c057291cd35a40857c3fb0cd397dd",
+        "Candidate query search-final-3.json": "d52b5c8551fbc876a03b9c5d66e4053b237cacd264c4811135d5591afc2d7158",
+        "Candidate query search-final-4.json": "a08d5448d04578301f518a87fbfad30092f549b86029dff4bb8ed8a255f1d6fa",
+        "Candidate query search-final-5.json": "265b39f7ea13ef0f2db9805ef52e4ab3281d4d797e09493fb68f7da21376d925",
+        "Candidate query search-final-6.json": "5fd0759d3da5463a835172039a086a171cd77cde932b0defa4fdbe173632de8d",
+        "Candidate query search-final-7.json": "ded2616f74b1c568f08dc53684a99136ce1907adc6f324899a50357f1f315b07"
+      },
+      "note": "按原时期PR补核候选，未核馆号与详细材质保持未知；目视检查只确认图片对应题名及完整度，不据图判断衣着。"
     }
   ]
 }
