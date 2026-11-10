@@ -46,7 +46,7 @@
     "coverageGaps": "Missing source geometry within polity periods; never interpolated"
   },
   "calibrationVersion": "2026-11-05",
-  "calibrationSha256": "e0a004004ab36ca5a0e6d5c40274288e3468b5b202cadd7e5c0cc386077a6270",
+  "calibrationSha256": "0da33d6379f92ed0821fb8730404faf91b8a664d020b802b357b919e6f735ece",
   "calibrationSources": {
     "museum-early": {
       "title": "国家博物馆 · 春秋战国时期",
@@ -163,6 +163,22 @@
     "uyghur-end": {
       "title": "张掖市史志办 · 甘州回鹘兴与衰",
       "url": "https://www.zhangye.gov.cn/szb/dzdt/gjzy/201912/t20191231_368026_ghb.html"
+    },
+    "tokugawa-dates": {
+      "title": "江户幕府 · 1603年德川家康受封征夷大将军",
+      "url": "https://zh.wikipedia.org/wiki/江戶幕府"
+    },
+    "dzungar-dates": {
+      "title": "准噶尔汗国 · 建立与灭亡年代",
+      "url": "https://zh.wikipedia.org/wiki/準噶爾汗國"
+    },
+    "khoshut-dates": {
+      "title": "和硕特汗国 · 1642年固始汗建立汗廷",
+      "url": "https://zh.wikipedia.org/wiki/和碩特汗國"
+    },
+    "burma-ava-dates": {
+      "title": "彬牙王国、实皆王国 · 1364—1365年为阿瓦王国取代",
+      "url": "https://zh.wikipedia.org/wiki/阿瓦王國"
     }
   },
   "corrections": {
@@ -1003,6 +1019,27 @@
         ]
       },
       {
+        "nativeName": "Kingdom of Pinya",
+        "calibrationPeriods": [
+          80
+        ],
+        "sourceRows": [
+          6181,
+          6227,
+          6561
+        ]
+      },
+      {
+        "nativeName": "Sagaing Kingdom",
+        "calibrationPeriods": [
+          81
+        ],
+        "sourceRows": [
+          6204,
+          6505
+        ]
+      },
+      {
         "nativeName": "Ming Dynasty",
         "calibrationPeriods": [
           68
@@ -1056,6 +1093,60 @@
           8854,
           11661,
           12132
+        ]
+      },
+      {
+        "nativeName": "Khoshut Khanate",
+        "calibrationPeriods": [
+          79
+        ],
+        "sourceRows": [
+          8400,
+          8518,
+          8592,
+          8813,
+          8913,
+          9009,
+          9242,
+          9271,
+          9329
+        ]
+      },
+      {
+        "nativeName": "Tokugawa Shogunate",
+        "calibrationPeriods": [
+          77
+        ],
+        "sourceRows": [
+          8502,
+          8549,
+          8581,
+          10503,
+          11087,
+          11593,
+          11742,
+          11767,
+          11772,
+          11839
+        ]
+      },
+      {
+        "nativeName": "Dzungar Khanate",
+        "calibrationPeriods": [
+          78
+        ],
+        "sourceRows": [
+          8587,
+          9194,
+          9249,
+          9278,
+          9322,
+          9368,
+          9497,
+          9579,
+          9624,
+          9668,
+          9880
         ]
       },
       {
@@ -1561,8 +1652,8 @@
   },
   "statistics": {
     "outsideFocusedScope": 10012,
-    "calibratedFeatures": 388,
-    "polity": 1654,
+    "calibratedFeatures": 418,
+    "polity": 1649,
     "diplomaticRelationsOmitted": 385,
     "aggregateContainersOmitted": 1348,
     "withdrawnSourceIntervals": 52,
@@ -1572,10 +1663,10 @@
   },
   "output": {
     "file": "territories.geojson.gz",
-    "featureCount": 1654,
+    "featureCount": 1649,
     "entityCount": 232,
-    "uncompressedBytes": 13325584,
-    "compressedBytes": 1742857,
-    "sha256": "cc9cf0c395ec400380fde2459f12022f61f35d513240be55ea44d09417341963"
+    "uncompressedBytes": 13307255,
+    "compressedBytes": 1742959,
+    "sha256": "17849a6575305e10090743956c2f1a2b2e0f3d6354f6ab8d6c3e88ad44172ee8"
   }
 }

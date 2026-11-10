@@ -30,6 +30,10 @@ OUTPUT = Path(__file__).resolve().parents[1] / "data" / "atlas"
 YEAR_RANGE = re.compile(r"^(-?\d+)\s*~\s*(-?\d+)$")
 EXCLUDED_RECORDS = json.loads((OUTPUT / "excluded-records.json").read_text(encoding="utf-8"))
 EXCLUDED_IDS = {record["id"] for record in EXCLUDED_RECORDS}
+CORRECTED_RECORDS = json.loads(
+    (OUTPUT / "corrected-records.json").read_text(encoding="utf-8")
+)
+CORRECTIONS = {record["id"]: record for record in CORRECTED_RECORDS}
 
 
 def normalize(record: dict[str, str]) -> tuple[dict | None, str | None]:
@@ -130,6 +134,12 @@ def normalize_detail(detail: dict) -> tuple[dict | None, str | None]:
     })
     if record is not None and date_rules & PERIOD_DATE_RULES:
         record["note"] = "起讫年代为约数，按来源所记时期范围展示。"
+    if record is not None:
+        # Documented year corrections; records that only flag a mismatched note keep their years.
+        correction = CORRECTIONS.get(record["id"], {})
+        for key in ("startYear", "endYear"):
+            if key in correction:
+                record[key] = correction[key]
     return record, reason
 
 
@@ -296,6 +306,7 @@ def main() -> None:
         "maxDetailRecords": MAX_DETAIL_RECORDS,
         "recordCount": len(places),
         "excludedRecords": EXCLUDED_RECORDS,
+        "correctedRecords": CORRECTED_RECORDS,
         "dateRules": {
             "periodBased": sorted(PERIOD_DATE_RULES),
             "definitionUrl": (

@@ -1,13 +1,13 @@
 {
   "dataset": {
-    "id": "cliopatria-v0.2.1-china-cc9cf0c395ec",
+    "id": "cliopatria-v0.2.1-china-17849a657530",
     "title": "中国及周边历史疆域",
     "sourceUrl": "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5",
     "attribution": "Cliopatria / Seshat Global History Databank · CC BY 4.0",
     "license": "CC BY 4.0",
     "minYear": -3400,
     "maxYear": 1912,
-    "recordCount": 1654,
+    "recordCount": 1649,
     "entityCount": 232
   },
   "regionBounds": [
@@ -291,6 +291,31 @@
       "name": "大韩帝国",
       "startYear": 1897,
       "endYear": 1897
+    },
+    {
+      "name": "准噶尔汗国",
+      "startYear": 1634,
+      "endYear": 1676
+    },
+    {
+      "name": "准噶尔汗国",
+      "startYear": 1757,
+      "endYear": 1757
+    },
+    {
+      "name": "和硕特汗国",
+      "startYear": 1696,
+      "endYear": 1717
+    },
+    {
+      "name": "彬牙王国",
+      "startYear": 1313,
+      "endYear": 1313
+    },
+    {
+      "name": "实皆王国",
+      "startYear": 1315,
+      "endYear": 1325
     },
     {
       "name": "徐国原图所涉区域",
@@ -816,6 +841,8 @@
     1344,
     1352,
     1363,
+    1365,
+    1366,
     1369,
     1375,
     1385,
@@ -859,6 +886,7 @@
     1595,
     1600,
     1602,
+    1603,
     1609,
     1612,
     1619,
@@ -948,6 +976,7 @@
     1865,
     1866,
     1868,
+    1869,
     1870,
     1871,
     1873,

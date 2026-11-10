@@ -4,7 +4,7 @@ import json
 import os
 import sqlite3
 import tempfile
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
@@ -54,6 +54,46 @@ CREATE TABLE map_records (
 CREATE INDEX maps_object ON map_records(object_id, start_year, end_year);
 """
 
+
+
+Span = tuple[int | None, int | None]
+
+
+def life_clipper(bundle: KnowledgeBundle) -> Callable[[str, int | None, int | None], Span | None]:
+    """Clip an object's time observations to its recorded birth and death years.
+
+    A title or posthumous honour recorded as "from 1370, end unknown" must not
+    list the person in later periods. Objects without birth or death claims are unchanged.
+    """
+    births: dict[str, int] = {}
+    deaths: dict[str, int] = {}
+    for claim in bundle.claims:
+        if claim.property not in ("birth", "death") or not claim.value or not claim.value.time:
+            continue
+        start, end = time_bounds(claim.value.time)
+        if claim.property == "birth" and start is not None:
+            births[claim.subject_id] = min(births.get(claim.subject_id, start), start)
+        elif claim.property == "death" and (end if end is not None else start) is not None:
+            last = end if end is not None else start
+            deaths[claim.subject_id] = max(deaths.get(claim.subject_id, last), last)
+
+    def clip(object_id: str, start: int | None, end: int | None) -> Span | None:
+        birth, death = births.get(object_id), deaths.get(object_id)
+        if start is None and end is None:
+            return start, end
+        if birth is not None and death is not None and birth > death:
+            return start, end
+        if birth is not None:
+            start = birth if start is None else max(start, birth)
+            if end is not None and end < birth:
+                return None
+        if death is not None:
+            end = death if end is None else min(end, death)
+            if start is not None and start > death:
+                return None
+        return start, end
+
+    return clip
 
 def database_path() -> Path:
     default = Path(__file__).resolve().parents[3] / ".local" / "knowledge.sqlite3"
@@ -106,6 +146,7 @@ def rebuild(
                      for item in getattr(bundle, collection)],
                 )
             maps = {item.id: item for item in bundle.map_records}
+            clip = life_clipper(bundle)
             for obj in bundle.objects:
                 search = " ".join([obj.id, obj.name, *[name.name for name in obj.names],
                                    *obj.external_ids.values()]).casefold()
@@ -130,14 +171,17 @@ def rebuild(
                     observations.append((start, end, *bbox, footprint.source_id))
                 connection.executemany(
                     "INSERT INTO observations VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                    [(obj.id, *item) for item in observations],
+                    [(obj.id, *span, *item[2:]) for item in observations
+                     if (span := clip(obj.id, item[0], item[1]))],
                 )
             for claim in bundle.claims:
                 connection.execute("INSERT INTO claims VALUES (?, ?)", (claim.id, claim.subject_id))
-                if claim.valid_time:
+                if claim.valid_time and (
+                    span := clip(claim.subject_id, *time_bounds(claim.valid_time))
+                ):
                     connection.execute(
                         "INSERT INTO observations VALUES (?, ?, ?, NULL, NULL, NULL, NULL, NULL)",
-                        (claim.subject_id, *time_bounds(claim.valid_time)),
+                        (claim.subject_id, *span),
                     )
             connection.executemany("INSERT INTO relations VALUES (?, ?, ?, ?, ?, ?)", [
                 (item.id, item.from_id, item.to_id, item.relation_type,
@@ -148,8 +192,8 @@ def rebuild(
                 if relation.valid_time:
                     connection.executemany(
                         "INSERT INTO observations VALUES (?, ?, ?, NULL, NULL, NULL, NULL, NULL)",
-                        [(ident, *time_bounds(relation.valid_time))
-                         for ident in {relation.from_id, relation.to_id}],
+                        [(ident, *span) for ident in {relation.from_id, relation.to_id}
+                         if (span := clip(ident, *time_bounds(relation.valid_time)))],
                     )
             connection.executemany("INSERT INTO descriptions VALUES (?, ?)", [
                 (item.id, item.object_id) for item in bundle.descriptions
