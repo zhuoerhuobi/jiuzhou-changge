@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent, type WheelEvent } from 'react';
 import { eraAt, eraScale, layoutBands, type Chronology } from '@/lib/catalog';
-import type { TimelineEntry } from '@/lib/knowledge';
 import type { YearRange } from '@/app/useSpineWindow';
 import { compactYear, stepYear } from '@/lib/time';
 import { pigments, pigmentIndex } from '@/lib/objects';
@@ -16,15 +15,8 @@ interface Props {
   /** 近景视窗；null 为全史。 */
   range: YearRange | null;
   onRange: (range: YearRange | null) => void;
-  /** "近景"按钮进入的视窗：当前朝代收录事件的分布范围。 */
-  suggested: YearRange | null;
-  /** 近景视窗（或当前朝代）内的事件条目。 */
-  events: TimelineEntry[];
-  /** 全史状态下，当前朝代收录的事件数，用来提示可以进入近景。 */
-  eraEventCount: number;
   focusId: string;
   focusSpan?: YearRange;
-  onEvent: (entry: TimelineEntry) => void;
 }
 
 const HEIGHT = 58;
@@ -57,7 +49,7 @@ function lensAround(center: number, span: number, minYear: number, maxYear: numb
   return { start: signed(start), end: signed(Math.min(hi, start + span)) };
 }
 
-export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, range: lens, onRange: onLens, suggested: suggestedLens, events, eraEventCount, focusId, focusSpan, onEvent }: Props) {
+export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, range: lens, onRange: onLens, focusId, focusSpan }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [width, setWidth] = useState(800);
   const [hover, setHover] = useState<number | null>(null);
@@ -143,16 +135,6 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     if (event.key === 'Home') { event.preventDefault(); onYear(minYear); }
     if (event.key === 'End') { event.preventDefault(); onYear(maxYear); }
   }
-  /* 事件轨：同一起年的事件合成一个刻度，不暗示先后 */
-  const groups = useMemo(() => {
-    const byYear = new Map<number, TimelineEntry[]>();
-    for (const entry of events) {
-      if (entry.startYear === null) continue;
-      byYear.set(entry.startYear, [...(byYear.get(entry.startYear) || []), entry]);
-    }
-    return [...byYear.entries()].map(([start, items]) => ({ start, items }));
-  }, [events]);
-
   /* 近景的年份刻度：按视窗宽度取 5/10/20/50/100 年 */
   const ticks = useMemo(() => {
     if (!lens || !scale) return [];
@@ -196,20 +178,31 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
               </g>;
             })}
           </g>
+          {/* 条带：一家存续时用它的矿彩；并立时合成一条墨色，悬停列出这一小段的各家 */}
           <g className="spine-bands">
             {bands.filter(segment => inLens(segment.start, segment.end)).map(segment => {
               const x = clipX(scale.toX(segment.start));
               const w = Math.max(0.8, clipX(scale.toX(segment.end)) - x - 0.5);
-              /* 并立家数多时行距收窄，保证每行都有高度 */
-              const gap = Math.min(1, BAND_HEIGHT / segment.rows / 4);
-              const h = (BAND_HEIGHT - gap * (segment.rows - 1)) / segment.rows;
-              const y = BAND_TOP + segment.row * (h + gap);
-              const multi = segment.entry.kind === 'period';
-              const focused = Boolean(segment.entry.objectId && segment.entry.objectId === focusId);
-              return <rect key={`${segment.entry.id}-${segment.start}`} x={x} y={y} width={w} height={h}
-                style={{ fill: pigments[pigmentIndex(segment.entry.name)] }} className={`${multi ? 'is-period' : ''} ${focused ? 'is-focused' : ''}`}>
-                <title>{`${segment.entry.name} ${compactYear(segment.entry.startYear)}—${compactYear(segment.entry.endYear)}${segment.entry.note ? `\n${segment.entry.note}` : ''}`}</title>
-              </rect>;
+              if (!segment.plural) {
+                const entry = segment.slices[0].entries[0];
+                return <rect key={`${entry.id}-${segment.start}`} x={x} y={BAND_TOP} width={w} height={BAND_HEIGHT}
+                  style={{ fill: pigments[pigmentIndex(entry.name)] }} className={entry.kind === 'period' ? 'is-period' : undefined}>
+                  <title>{`${entry.name} ${compactYear(entry.startYear)}—${compactYear(entry.endYear)}${entry.note ? `\n${entry.note}` : ''}`}</title>
+                </rect>;
+              }
+              return <g key={`plural-${segment.start}`}>
+                <rect x={x} y={BAND_TOP} width={w} height={BAND_HEIGHT} className="is-plural" />
+                {segment.slices.filter(slice => inLens(slice.start, slice.end)).map(slice => {
+                  const sx = clipX(scale.toX(slice.start));
+                  return <rect key={slice.start} x={sx} y={BAND_TOP} width={Math.max(0, clipX(scale.toX(slice.end)) - sx)} height={BAND_HEIGHT} className="spine-band-hit">
+                    <title>{`${slice.entries.map(entry => entry.name).join('、')}\n${compactYear(slice.start)}—${compactYear(slice.end)}`}</title>
+                  </rect>;
+                })}
+              </g>;
+            })}
+            {chronology.entries.filter(entry => entry.objectId && entry.objectId === focusId && inLens(entry.startYear, entry.endYear)).map(entry => {
+              const x = clipX(scale.toX(entry.startYear));
+              return <rect key={`focus-${entry.id}`} x={x} y={BAND_TOP} width={Math.max(0.8, clipX(scale.toX(entry.endYear)) - x - 0.5)} height={BAND_HEIGHT} className="spine-band-focus" />;
             })}
           </g>
           {lens && <g className="spine-ticks">
@@ -221,24 +214,6 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
           {lens && focusSpan && inLens(focusSpan.start, focusSpan.end) && <rect className="spine-focus-span"
             x={clipX(scale.toX(focusSpan.start))} y={TRACK_TOP + 8.5}
             width={Math.max(2, clipX(scale.toX(focusSpan.end + 1)) - clipX(scale.toX(focusSpan.start)))} height={1.6} />}
-          {lens && <g className="spine-events">
-            {groups.map(group => {
-              const x = scale.toX(group.start);
-              if (x < x0 || x > x1) return null;
-              const single = group.items.length === 1 ? group.items[0] : null;
-              const end = single?.endYear ?? group.start;
-              const w = single && end > group.start ? Math.max(2, clipX(scale.toX(end + 1)) - x) : 2;
-              const focused = group.items.some(item => item.object.id === focusId);
-              const names = group.items.map(item => item.object.name).join('、');
-              return <g key={group.start} className={`spine-event ${focused ? 'is-focused' : ''}`}
-                onPointerDown={event => { event.stopPropagation(); if (single) onEvent(single); else onYear(group.start); }}>
-                <rect x={x - 3} y={TRACK_TOP - 2} width={w + 6} height={11} className="spine-event-hit" />
-                <rect x={x} y={TRACK_TOP} width={w} height={7} />
-                {group.items.length > 1 && <circle cx={x + 1} cy={TRACK_TOP - 1.5} r={1.6} />}
-                <title>{`${compactYear(group.start)} 年：${names}`}</title>
-              </g>;
-            })}
-          </g>}
           {hover !== null && Math.abs(scale.toX(hover) - cursorX) > 30 && <g className="spine-hover">
             <line x1={scale.toX(hover)} x2={scale.toX(hover)} y1={TRACK_TOP} y2={HEIGHT - 12} />
             <text x={scale.toX(hover)} y={HEIGHT - 2}>{compactYear(hover)}</text>
@@ -251,9 +226,9 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
       {/* 游标上的年签：年份只在这里和题签上出现 */}
       {scale && (!lens || inLens(year, year)) && <span className="spine-flag" style={{ left: `${(cursorX / width) * 100}%` }} aria-hidden="true">{compactYear(year)}</span>}
     </div>
-    <button type="button" className="spine-lens" onClick={() => onLens(lens ? null : suggestedLens || eraRange(year))}
-      title={lens ? '回到全史' : '放大到当前朝代，显示事件'}>
-      {lens ? '全史' : <>近景{eraEventCount > 0 && <small>{eraEventCount} 事</small>}</>}
+    <button type="button" className="spine-lens" onClick={() => onLens(lens ? null : eraRange(year))}
+      title={lens ? '回到全史' : '放大到当前朝代'}>
+      {lens ? '全史' : '近景'}
     </button>
   </section>;
 }

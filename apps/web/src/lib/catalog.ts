@@ -83,38 +83,29 @@ export function eraHeading(chronology: Chronology | null, year: number) {
   return eraAt(chronology?.eras, year)?.name || '';
 }
 
-/** row：本区间内自上而下的行；rows：本区间并立的家数。 */
-export interface BandSegment { entry: ChronologyEntry; start: number; end: number; row: number; rows: number }
+/** 一段存续者不变的区间。 */
+export interface BandSlice { start: number; end: number; entries: ChronologyEntry[] }
+/** 条带的一段：只有一家存续时是这一家；并立时相邻区间合成一段，slices 记各小段的存续者。 */
+export interface BandSegment { start: number; end: number; plural: boolean; slices: BandSlice[] }
 
-/**
- * 并立政权分行：每个区间按并立家数均分条带，只有一家存续时通栏。
- * 行序沿用按先后分配的轨道，后起者接续前代的位置；行序不表示正统。
- */
+/** 条带分段：只有一家存续的区间用它的颜色，并立的区间不分家，合成一条。先后不表示正统。 */
 export function layoutBands(entries: ChronologyEntry[]) {
   const sorted = [...entries].sort((a, b) => a.startYear - b.startYear || b.endYear - a.endYear);
-  const ends: number[] = [];
-  const tracks = new Map<ChronologyEntry, number>();
-  for (const entry of sorted) {
-    let track = ends.findIndex(end => end <= entry.startYear);
-    if (track < 0) { track = ends.length; ends.push(0); }
-    ends[track] = entry.endYear;
-    tracks.set(entry, track);
-  }
   const points = [...new Set(sorted.flatMap(entry => [entry.startYear, entry.endYear]))].sort((a, b) => a - b);
   const segments: BandSegment[] = [];
-  const last = new Map<ChronologyEntry, BandSegment>();
   for (let index = 0; index < points.length - 1; index += 1) {
     const start = points[index];
     const end = points[index + 1];
-    const active = sorted.filter(entry => entry.startYear <= start && entry.endYear >= end)
-      .sort((a, b) => (tracks.get(a) || 0) - (tracks.get(b) || 0));
-    active.forEach((entry, row) => {
-      const previous = last.get(entry);
-      if (previous && previous.end === start && previous.row === row && previous.rows === active.length) { previous.end = end; return; }
-      const segment = { entry, start, end, row, rows: active.length };
-      segments.push(segment);
-      last.set(entry, segment);
-    });
+    const active = sorted.filter(entry => entry.startYear <= start && entry.endYear >= end);
+    if (!active.length) continue;
+    const plural = active.length > 1;
+    const previous = segments[segments.length - 1];
+    if (previous && previous.end === start && previous.plural === plural && (plural || previous.slices[0].entries[0] === active[0])) {
+      previous.end = end;
+      const last = previous.slices[previous.slices.length - 1];
+      if (last.entries.length === active.length && last.entries.every((entry, at) => entry === active[at])) last.end = end;
+      else previous.slices.push({ start, end, entries: active });
+    } else segments.push({ start, end, plural, slices: [{ start, end, entries: active }] });
   }
   return segments;
 }

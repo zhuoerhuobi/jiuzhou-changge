@@ -16,7 +16,7 @@ import type { Territory } from '@/lib/territories';
 import type { Division } from '@/lib/divisions';
 import { activeEntries, useChronology } from '@/lib/catalog';
 import { divisionObjectId, divisionView, placeObjectId, placeView, territoryObjectId, type ObjectView } from '@/lib/objects';
-import { covers, pointNear, timeBounds, useCulturePoints, useEventPoints, useTopic, useTour, useTours, type KnowledgeObject, type TimelineEntry, type TopicNode } from '@/lib/knowledge';
+import { covers, pointNear, timeBounds, useCulturePoints, useEventPoints, useTopic, useTour, useTours, type KnowledgeObject, type TopicNode } from '@/lib/knowledge';
 import { compactYear } from '@/lib/time';
 import { FOLIO, MASTHEAD, RAIL, mapPadding, pageWidth, useViewport, type PageKind } from './layout';
 import { useAtlasState, type AtlasState, type LensId } from './state';
@@ -265,9 +265,7 @@ export function App() {
       lead={nodeHere ? <NodeSection context={nodeHere} registry={registry} onNode={openNode} onOpen={openFromFolio} onTopic={id => update({ topic: id })} /> : undefined} />}
 
     <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={layers.index?.changeYears || []} onYear={setYear}
-      range={spine.range} onRange={spine.setRange} suggested={spine.suggested} events={spine.range ? spine.timeline?.items || [] : []}
-      eraEventCount={!spine.range ? spine.timeline?.total || 0 : 0} focusId={focusId} focusSpan={focusSpan}
-      onEvent={(entry: TimelineEntry) => openEvent(entry.object.id, entry.startYear)} />
+      range={spine.range} onRange={spine.setRange} focusId={focusId} focusSpan={focusSpan} />
 
     {layers.loading && !cover && <div className="map-toast" role="status"><span className="loading-dot" />正在展开 {compactYear(state.year)} 年</div>}
     <footer className="attribution">
