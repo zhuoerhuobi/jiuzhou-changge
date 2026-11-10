@@ -161,6 +161,43 @@ def layer_metadata(layer_id: str, level: str, snapshot: int | None, records: lis
     }
 
 
+def v6_calibration(rows: list[dict], geometries) -> tuple[dict, dict]:
+    path = METADATA / "calibration.json"
+    calibration = json.loads(path.read_text(encoding="utf-8"))
+    if calibration["archiveSha256"] != V6_SHA256:
+        raise ValueError("V6 calibration must match the source archive")
+    originals = {str(integer(raw["SYS_ID"])): (raw, geometries[i])
+                 for i, raw in enumerate(rows)}
+    rules = {}
+    for rule in calibration["rules"]:
+        source_id = rule["sourceId"]
+        if source_id in rules:
+            raise ValueError(f"Repeated V6 calibration for {source_id}")
+        raw, wkb = originals[source_id]
+        if any(raw.get(key) != value for key, value in rule["expected"].items()):
+            raise ValueError(f"V6 calibration source changed: {source_id}")
+        if replacement_id := rule.get("replacedBy"):
+            replacement, replacement_wkb = originals[replacement_id]
+            if any(replacement.get(key) != value
+                   for key, value in rule["replacementExpected"].items()):
+                raise ValueError(f"V6 replacement source changed: {replacement_id}")
+            if not from_wkb(wkb).equals(from_wkb(replacement_wkb)):
+                raise ValueError(f"V6 duplicate boundary changed: {source_id}")
+            if rule.get("exclude") and not (
+                raw["NAME_CH"] == replacement["NAME_CH"]
+                and raw["TYPE_CH"] == replacement["TYPE_CH"]
+                and replacement["BEG_YR"] <= raw["BEG_YR"]
+                and replacement["END_YR"] >= raw["END_YR"]
+            ):
+                raise ValueError(f"V6 duplicate is not contained in replacement: {source_id}")
+            if "endYear" in rule and rule["endYear"] + 1 != replacement["BEG_YR"]:
+                raise ValueError(f"V6 transition years do not join: {source_id}")
+        rules[source_id] = rule
+    return rules, {"path": str(path.relative_to(ROOT)),
+                   "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                   "rules": calibration["rules"]}
+
+
 def main() -> None:
     extractor = shutil.which("bsdtar")
     if extractor is None:
@@ -187,7 +224,10 @@ def main() -> None:
             if extraction.returncode:
                 if layer_id != "1820-province":
                     raise RuntimeError(f"Cannot extract {filename}: {extraction.stderr}")
-                source_metadata["conversionError"] = extraction.stderr.strip()
+                source_metadata["conversionError"] = (
+                    "File CRC error" if "File CRC error" in extraction.stderr
+                    else extraction.stderr.strip()
+                )
                 need_1820_province = True
                 sources.append(source_metadata)
                 continue
@@ -222,10 +262,13 @@ def main() -> None:
                 else:
                     start = 1 if raw_start == 0 else raw_start
                     end = -1 if raw_end == 0 else raw_end
-                    if layer_id == "ts-prefecture":
-                        end = min(end, -222)
                     if (raw_start, raw_end) != (start, end):
                         statistics["zeroYearNormalized"] += 1
+                    if layer_id == "ts-prefecture" and end >= -221:
+                        statistics["v4PrefectureReplacedByV6"] += 1
+                        if start >= -221:
+                            continue
+                        end = -222
                 if start > end:
                     statistics["emptyTimeInterval"] += 1
                     continue
@@ -277,20 +320,33 @@ def main() -> None:
         raise RuntimeError("Cached CHGIS V6 archive SHA-256 does not match")
     v6_path = "/vsizip/" + str(v6_archive)
     v6_meta, _, v6_geometries, v6_columns = read(v6_path)
+    v6_rows = [{str(key): values[row_index]
+                for key, values in zip(v6_meta["fields"], v6_columns, strict=True)}
+               for row_index in range(len(v6_geometries))]
+    calibration_rules, calibration_metadata = v6_calibration(v6_rows, v6_geometries)
+    duplicate_ids: dict[str, list[str]] = defaultdict(list)
+    for rule in calibration_rules.values():
+        if rule.get("exclude") and rule.get("replacedBy"):
+            duplicate_ids[rule["replacedBy"]].append(rule["sourceId"])
     v6_features = []
-    for row_index, wkb in enumerate(v6_geometries):
-        raw = {str(key): values[row_index]
-               for key, values in zip(v6_meta["fields"], v6_columns, strict=True)}
+    for row_index, (raw, wkb) in enumerate(zip(v6_rows, v6_geometries, strict=True)):
+        source_id = str(integer(raw.get("SYS_ID")))
+        rule = calibration_rules.get(source_id)
+        if rule and rule.get("exclude"):
+            statistics["v6ExcludedByCalibration"] += 1
+            continue
         name = text(raw.get("NAME_CH"))
         raw_start, raw_end = integer(raw.get("BEG_YR")), integer(raw.get("END_YR"))
         start = max(1 if raw_start == 0 else raw_start, -221)
         end = min(-1 if raw_end == 0 else raw_end, 1911)
+        if rule and "endYear" in rule:
+            end = rule["endYear"]
+            statistics["v6TimeCalibrated"] += 1
         if not name or start > end:
             continue
         geometry = prepare_geometry(from_wkb(wkb) if wkb else None, None, statistics)
         if geometry is None:
             continue
-        source_id = str(integer(raw.get("SYS_ID")))
         properties = {
             "id": f"chgis-v6-ts-prefecture-{source_id}-{row_index}",
             "entityId": f"chgis-v6-prefecture-{source_id}",
@@ -302,7 +358,17 @@ def main() -> None:
             "typeName": text(raw.get("TYPE_CH")), "parentName": None,
             "provinceName": None, "noteId": integer(raw.get("NOTE_ID")),
             "beginRule": text(raw.get("BEG_RULE")), "endRule": text(raw.get("END_RULE")),
+            "traditionalName": text(raw.get("NAME_FT")),
+            "sourceRank": text(raw.get("LEV_RANK")),
+            "beginChangeType": text(raw.get("BEG_CHG_TY")),
+            "endChangeType": text(raw.get("END_CHG_TY")),
+            "compiler": text(raw.get("COMPILER")),
+            "geometryCompiler": text(raw.get("GECOMPLR")),
         }
+        if rule:
+            properties["calibrationRuleId"] = rule["id"]
+        if source_id in duplicate_ids:
+            properties["duplicateSourceIds"] = duplicate_ids[source_id]
         v6_features.append(feature(properties, geometry))
     features.extend(v6_features)
     layers.append(layer_metadata("v6-ts-prefecture", "prefecture", None, v6_features))
@@ -412,8 +478,10 @@ def main() -> None:
             "zeroBoundary": (
                 "Start 0 maps to 1, end 0 maps to -1 in the no-year-zero display domain"
             ),
+            "prefectureTransition": "V4 through 222 BCE; V6 from 221 BCE through 1911",
         },
         "statistics": dict(statistics),
+        "calibration": calibration_metadata,
         "output": {"path": ".local/china-divisions/divisions.geojson.gz",
                    "recordCount": len(features), "compressedBytes": len(compressed),
                    "sha256": hashlib.sha256(compressed).hexdigest()},

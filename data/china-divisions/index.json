@@ -8,7 +8,7 @@
     "licenseUrl": "https://yugong.fudan.edu.cn/CHGIS/bqsm.htm",
     "minYear": -224,
     "maxYear": 1911,
-    "recordCount": 6461,
+    "recordCount": 6458,
     "coverage": "前221—1911年府级连续数据采用CHGIS V6；1820年省府层及1911年省县层采用截面。"
   },
   "changeYears": [
@@ -903,7 +903,7 @@
     {
       "id": "prefecture",
       "label": "府/州/郡",
-      "recordCount": 4418,
+      "recordCount": 4415,
       "minYear": -224,
       "maxYear": 1911
     },
@@ -1036,6 +1036,21 @@
       "sourceLabel": "CHGIS V4 · 县 · 1911年截面"
     },
     {
+      "id": "v6-ts-prefecture",
+      "level": "prefecture",
+      "snapshotYear": null,
+      "recordCount": 3826,
+      "minYear": -221,
+      "maxYear": 1911,
+      "bbox": [
+        89.41083,
+        18.16043,
+        135.10073,
+        53.5624
+      ],
+      "sourceLabel": "CHGIS V6 · 府/州/郡 · 时间序列"
+    },
+    {
       "id": "1820-province-derived",
       "level": "province",
       "snapshotYear": 1820,
@@ -1049,21 +1064,6 @@
         55.92444
       ],
       "sourceLabel": "CHGIS V4 · 1820年省级 · 府界按原隶属合并"
-    },
-    {
-      "id": "v6-ts-prefecture",
-      "level": "prefecture",
-      "snapshotYear": null,
-      "recordCount": 3829,
-      "minYear": -221,
-      "maxYear": 1911,
-      "bbox": [
-        89.41083,
-        18.16043,
-        135.10073,
-        53.5624
-      ],
-      "sourceLabel": "CHGIS V6 · 府/州/郡 · 时间序列"
     }
   ]
 }
