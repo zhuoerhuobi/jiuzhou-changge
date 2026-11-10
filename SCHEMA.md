@@ -34,7 +34,7 @@
 
 `data/atlas/places.json` 保存 dataset 和 places。每条地点记录包含 CHGIS 原始 id、name、romanizedName、kind、level、startYear/endYear、longitude/latitude、sourceUrl，以及可选 parentName/note。年份为无零年的带符号整数，筛选条件是 `startYear <= year <= endYear`。
 
-dataset 保存来源、归属、实际记录数量、年份范围、采集年份 queryYears 和覆盖说明 coverage。原始响应单独存入 `data/atlas/raw/`，可以重跑导入。地图不会把同名同坐标的不同历史记录自动合并，也不会补造缺失的年代或坐标。
+dataset 保存来源、归属、实际记录数量、年份范围、采集年份 queryYears 和覆盖说明 coverage。原始响应单独存入 `data/atlas/raw/`，可以重跑导入。地图不会把同名同坐标的不同历史记录自动合并，也不会补造缺失的年代或坐标。`data/atlas/corrected-records.json` 记录有文献依据的年代勘正和来源注记错配：导入时按其中的 startYear/endYear 改写起讫年，只标注错配的记录年代与坐标照旧，原始响应不改；provenance 的 correctedRecords 保存同一清单。
 
 ## 当前疆域记录
 
@@ -52,7 +52,7 @@ dataset 保存来源、归属、实际记录数量、年份范围、采集年份
 
 公开索引位于 `data/china-divisions/index.json`；几何位于 `.local/china-divisions/divisions.geojson.gz`，可由 `CHINA_DIVISIONS_PATH` 覆盖。每条保存 id、name、level、typeName、有效年代、隶属、出处、labelPoint、bbox 和 Polygon/MultiPolygon。
 
-level 包括 polity（局部政权）、province（州/路/省）、prefecture（府/州/郡）、county（县）。具体历史名称以 typeName 为准，不把古代所有一级区划称为省。截面记录有 snapshotYear 且仅当年生效；每个 level 独立优先当年截面，其他层仍可读取连续时期记录。
+level 包括 polity（局部政权）、province（州/路/省）、prefecture（府/州/郡）、county（县）。具体历史名称以 typeName 为准，不把古代所有一级区划称为省。截面记录有 snapshotYear 且仅当年生效；每个 level 独立优先当年截面，其他层仍可读取连续时期记录。源编号为占位值（如 -9999）的记录互不相干，不按源编号归并，以记录 id 作为 entityId；typeName 为“非政区国土”的记录按原类型显示，不归入府州郡级。
 
 ## 对象模型
 
@@ -180,7 +180,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/tours/{id} | 导览及其各步引用的对象、主张、证据、版本与来源 |
 | GET /docs | FastAPI 交互式接口文档 |
 
-对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
+对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；对象有生年或卒年主张时，其时间记录先按生卒年裁剪，生前身后的称号、追赠等记录不使对象匹配生卒年以外的年份；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
 
 点位 Feature 的 `id` 为 `<objectId>:point:<足迹序号>`；geometry 仅有 Point。properties 含 objectId、type、name（当年分期名称，未匹配则用对象名）、precision（exact/approximate/schematic）、nature、startYear/endYear、validTime、claimIds、sourceId。仅按足迹自己的 validTime 筛选，未知时间不返回，不沿用对象寿命或邻年位置；开放边界为 null，单年起讫相同。同对象可有多条足迹，序号随资料版本可变，焦点应保存 objectId。
 
