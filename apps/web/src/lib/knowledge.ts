@@ -393,7 +393,7 @@ export function useCulturePoints(year: number) {
   return useJson(`/api/v1/footprints?year=${year}&types=artifact,culture`, isPoints);
 }
 
-/** 区间内的事件条目（闭区间相交），供时间脊事件轨与此刻签使用。 */
+/** 区间内的事件条目（闭区间相交），供时间脊事件轨、此刻与年表使用。 */
 export function useTimeline(range: { start: number; end: number } | null) {
   return useJson(range ? `/api/v1/timeline?start=${range.start}&end=${range.end}&types=event&limit=100` : null, isTimeline);
 }

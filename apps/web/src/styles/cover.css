@@ -50,7 +50,7 @@ button.cover-door-name:hover { text-decoration: underline; text-underline-offset
 .on-cover .rail, .on-cover .spine { visibility: hidden; }
 
 @media (max-width: 899px) {
-  .cover { padding: 16px 14px 14px; overflow-y: auto; grid-template-rows: auto auto auto; align-content: start; }
+  .cover { display: block; padding: 16px 14px 14px; overflow-y: auto; }
   .cover-book { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; }
   .cover-title { display: flex; align-items: center; gap: 14px; padding: 18px 16px; border-right: 0; border-bottom: 1px solid var(--frame); }
   .cover-title h1 { writing-mode: horizontal-tb; font-size: 40px; letter-spacing: 0.08em; }
