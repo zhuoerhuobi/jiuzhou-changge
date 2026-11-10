@@ -1,0 +1,1722 @@
+{
+  "objects": [
+    {
+      "id": "cl-fg-wh-artifact-cma-151414",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "唐代高髻仕女俑",
+      "externalIds": {
+        "clevelandart": "151414",
+        "accessionNumber": "1983.25"
+      },
+      "validTime": {
+        "originalText": "c. 700–750",
+        "start": {
+          "era": "CE",
+          "year": 700
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-cma-151414"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-cma-140184",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "唐代女子马球俑",
+      "externalIds": {
+        "clevelandart": "140184",
+        "accessionNumber": "1964.181"
+      },
+      "validTime": {
+        "originalText": "late 600s-early 700s",
+        "start": {
+          "era": "CE",
+          "year": 675
+        },
+        "end": {
+          "era": "CE",
+          "year": 725
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-cma-140184"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-walters-49-2328",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "唐代女骑马俑（49.2328）",
+      "externalIds": {
+        "walters": "49.2328",
+        "accessionNumber": "49.2328"
+      },
+      "validTime": {
+        "originalText": "7th–8th century (Tang dynasty)",
+        "start": {
+          "era": "CE",
+          "year": 601
+        },
+        "end": {
+          "era": "CE",
+          "year": 800
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方七至八世纪范围；不以典型唐代形制反推更窄年代。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-walters-49-2328"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-walters-49-2329",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "唐代女骑马俑（49.2329）",
+      "externalIds": {
+        "walters": "49.2329",
+        "accessionNumber": "49.2329"
+      },
+      "validTime": {
+        "originalText": "7th–8th century (Tang dynasty)",
+        "start": {
+          "era": "CE",
+          "year": 601
+        },
+        "end": {
+          "era": "CE",
+          "year": 800
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方七至八世纪范围；不以典型唐代形制反推更窄年代。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-walters-49-2329"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-si-f1952-13",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "唐代女骑马俑（F1952.13）",
+      "externalIds": {
+        "smithsonian": "fsg_F1952.13",
+        "accessionNumber": "F1952.13"
+      },
+      "validTime": {
+        "originalText": "ca. 700–750",
+        "start": {
+          "era": "CE",
+          "year": 700
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-si-f1952-13"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-si-f2001-8",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "唐代持鸟坐姿仕女俑（F2001.8a-d）",
+      "externalIds": {
+        "smithsonian": "fsg_F2001.8a-d",
+        "accessionNumber": "F2001.8a-d"
+      },
+      "validTime": {
+        "originalText": "first half of 8th century",
+        "start": {
+          "era": "CE",
+          "year": 701
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-si-f2001-8"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-guimet-ma6106",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "唐代双环髻仕女俑（MA 6106）",
+      "externalIds": {
+        "guimet": "MA 6106",
+        "accessionNumber": "MA 6106"
+      },
+      "validTime": {
+        "originalText": "8th–9th century, Tang dynasty",
+        "start": {
+          "era": "CE",
+          "year": 701
+        },
+        "end": {
+          "era": "CE",
+          "year": 900
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-guimet-ma6106"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-nelson-15407",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "北魏摔跤俑（34-45/1）",
+      "externalIds": {
+        "nelsonAtkins": "15407",
+        "accessionNumber": "34-45/1 A,B"
+      },
+      "validTime": {
+        "originalText": "Northern Wei dynasty (386–534 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 534
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-nelson-15407"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-nelson-24125",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "北魏至西魏摔跤俑（34-45/2）",
+      "externalIds": {
+        "nelsonAtkins": "24125",
+        "accessionNumber": "34-45/2 A,B"
+      },
+      "validTime": {
+        "originalText": "Northern Wei (386–534 C.E.)–Western Wei dynasty (535–556 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 556
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-nelson-24125"
+      ]
+    },
+    {
+      "id": "cl-fg-wh-artifact-nelson-23400",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "type": "artifact",
+      "name": "北魏农夫俑（34-47/2）",
+      "externalIds": {
+        "nelsonAtkins": "23400",
+        "accessionNumber": "34-47/2"
+      },
+      "validTime": {
+        "originalText": "Northern Wei dynasty (386–534 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 534
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      },
+      "footprints": [],
+      "claimIds": [
+        "cl-fg-wh-claim-nelson-23400"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-fg-wh-claim-cma-151414",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-cma-151414",
+      "kind": "interpretation",
+      "statement": "克利夫兰艺术博物馆著录高髻仕女俑（1983.25）约作于700—750年；说明其窄长袖上衣为V领，上衣掖入高腰落地长裙，并有披帛。",
+      "relatedIds": [
+        "cl-culture-qunru"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-cma-151414"
+      ],
+      "validTime": {
+        "originalText": "c. 700–750",
+        "start": {
+          "era": "CE",
+          "year": 700
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-cma-140184",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-cma-140184",
+      "kind": "interpretation",
+      "statement": "克利夫兰艺术博物馆著录女子马球俑（1964.181）作于七世纪晚期至八世纪初，明确称骑手是穿男性骑装的女子。",
+      "relatedIds": [
+        "cl-culture-tang-women-hufu"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-cma-140184"
+      ],
+      "validTime": {
+        "originalText": "late 600s-early 700s",
+        "start": {
+          "era": "CE",
+          "year": 675
+        },
+        "end": {
+          "era": "CE",
+          "year": 725
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-walters-49-2328",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-walters-49-2328",
+      "kind": "interpretation",
+      "statement": "沃尔特斯艺术博物馆著录唐代女骑马俑（49.2328）作于七至八世纪；说明这一对女骑手穿骑裤与短上衣。",
+      "relatedIds": [
+        "cl-culture-ku"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-walters-49-2328"
+      ],
+      "validTime": {
+        "originalText": "7th–8th century (Tang dynasty)",
+        "start": {
+          "era": "CE",
+          "year": 601
+        },
+        "end": {
+          "era": "CE",
+          "year": 800
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方七至八世纪范围；不以典型唐代形制反推更窄年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-walters-49-2329",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-walters-49-2329",
+      "kind": "interpretation",
+      "statement": "沃尔特斯艺术博物馆著录唐代女骑马俑（49.2329）作于七至八世纪；说明这一对女骑手穿骑裤与短上衣。",
+      "relatedIds": [
+        "cl-culture-ku"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-walters-49-2329"
+      ],
+      "validTime": {
+        "originalText": "7th–8th century (Tang dynasty)",
+        "start": {
+          "era": "CE",
+          "year": 601
+        },
+        "end": {
+          "era": "CE",
+          "year": 800
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方七至八世纪范围；不以典型唐代形制反推更窄年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-si-f1952-13",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-si-f1952-13",
+      "kind": "interpretation",
+      "statement": "史密森尼国立亚洲艺术博物馆著录女骑马俑（F1952.13）约作于700—750年；教学页称女子梳高髻，穿彩色短袖上衣与绿色裤。",
+      "relatedIds": [
+        "cl-culture-ku"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-si-f1952-13"
+      ],
+      "validTime": {
+        "originalText": "ca. 700–750",
+        "start": {
+          "era": "CE",
+          "year": 700
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-si-f2001-8",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-si-f2001-8",
+      "kind": "interpretation",
+      "statement": "史密森尼国立亚洲艺术博物馆著录持鸟坐姿仕女俑（F2001.8a-d）作于八世纪上半叶；说明其胸前系短上衣，内着贴身长袖衣，长裙落地围绕云头鞋。",
+      "relatedIds": [
+        "cl-culture-qunru"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-si-f2001-8"
+      ],
+      "validTime": {
+        "originalText": "first half of 8th century",
+        "start": {
+          "era": "CE",
+          "year": 701
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-guimet-ma6106",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-guimet-ma6106",
+      "kind": "interpretation",
+      "statement": "吉美国立亚洲艺术博物馆著录仕女俑（MA 6106）作于八至九世纪；说明其穿胸下高腰长裙、V领宽袖上衣，梳双环髻。",
+      "relatedIds": [
+        "cl-culture-qunru"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-guimet-ma6106"
+      ],
+      "validTime": {
+        "originalText": "8th–9th century, Tang dynasty",
+        "start": {
+          "era": "CE",
+          "year": 701
+        },
+        "end": {
+          "era": "CE",
+          "year": 900
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-nelson-15407",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-nelson-15407",
+      "kind": "interpretation",
+      "statement": "纳尔逊－阿特金斯艺术博物馆著录摔跤俑（34-45/1 A,B）为北魏；说明其穿有领短袖上衣与裤，系宽腰带，衣服下摆掖在腰带内。",
+      "relatedIds": [
+        "cl-culture-ku"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-nelson-15407"
+      ],
+      "validTime": {
+        "originalText": "Northern Wei dynasty (386–534 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 534
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-nelson-24125",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-nelson-24125",
+      "kind": "interpretation",
+      "statement": "纳尔逊－阿特金斯艺术博物馆著录摔跤俑（34-45/2 A,B）为北魏至西魏；说明其穿有领短袖上衣与裤，系宽腰带，衣服下摆掖在腰带内。",
+      "relatedIds": [
+        "cl-culture-ku"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-nelson-24125"
+      ],
+      "validTime": {
+        "originalText": "Northern Wei (386–534 C.E.)–Western Wei dynasty (535–556 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 556
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-wh-claim-nelson-23400",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "subjectId": "cl-fg-wh-artifact-nelson-23400",
+      "kind": "interpretation",
+      "statement": "纳尔逊－阿特金斯艺术博物馆著录陶俑（34-47/2）为北魏男性农夫；说明其着长袖外衣，宽裤在膝处束起，并戴小帽。",
+      "relatedIds": [
+        "cl-culture-ku"
+      ],
+      "evidenceIds": [
+        "cl-fg-wh-evidence-nelson-23400"
+      ],
+      "validTime": {
+        "originalText": "Northern Wei dynasty (386–534 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 534
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      },
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    }
+  ],
+  "relations": [
+    {
+      "id": "cl-fg-wh-relation-cma-151414",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-qunru",
+      "toId": "cl-fg-wh-artifact-cma-151414",
+      "claimIds": [
+        "cl-fg-wh-claim-cma-151414"
+      ],
+      "validTime": {
+        "originalText": "c. 700–750",
+        "start": {
+          "era": "CE",
+          "year": 700
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-cma-140184",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-tang-women-hufu",
+      "toId": "cl-fg-wh-artifact-cma-140184",
+      "claimIds": [
+        "cl-fg-wh-claim-cma-140184"
+      ],
+      "validTime": {
+        "originalText": "late 600s-early 700s",
+        "start": {
+          "era": "CE",
+          "year": 675
+        },
+        "end": {
+          "era": "CE",
+          "year": 725
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-walters-49-2328",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-ku",
+      "toId": "cl-fg-wh-artifact-walters-49-2328",
+      "claimIds": [
+        "cl-fg-wh-claim-walters-49-2328"
+      ],
+      "validTime": {
+        "originalText": "7th–8th century (Tang dynasty)",
+        "start": {
+          "era": "CE",
+          "year": 601
+        },
+        "end": {
+          "era": "CE",
+          "year": 800
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方七至八世纪范围；不以典型唐代形制反推更窄年代。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-walters-49-2329",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-ku",
+      "toId": "cl-fg-wh-artifact-walters-49-2329",
+      "claimIds": [
+        "cl-fg-wh-claim-walters-49-2329"
+      ],
+      "validTime": {
+        "originalText": "7th–8th century (Tang dynasty)",
+        "start": {
+          "era": "CE",
+          "year": 601
+        },
+        "end": {
+          "era": "CE",
+          "year": 800
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方七至八世纪范围；不以典型唐代形制反推更窄年代。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-si-f1952-13",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-ku",
+      "toId": "cl-fg-wh-artifact-si-f1952-13",
+      "claimIds": [
+        "cl-fg-wh-claim-si-f1952-13"
+      ],
+      "validTime": {
+        "originalText": "ca. 700–750",
+        "start": {
+          "era": "CE",
+          "year": 700
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-si-f2001-8",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-qunru",
+      "toId": "cl-fg-wh-artifact-si-f2001-8",
+      "claimIds": [
+        "cl-fg-wh-claim-si-f2001-8"
+      ],
+      "validTime": {
+        "originalText": "first half of 8th century",
+        "start": {
+          "era": "CE",
+          "year": 701
+        },
+        "end": {
+          "era": "CE",
+          "year": 750
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-guimet-ma6106",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-qunru",
+      "toId": "cl-fg-wh-artifact-guimet-ma6106",
+      "claimIds": [
+        "cl-fg-wh-claim-guimet-ma6106"
+      ],
+      "validTime": {
+        "originalText": "8th–9th century, Tang dynasty",
+        "start": {
+          "era": "CE",
+          "year": 701
+        },
+        "end": {
+          "era": "CE",
+          "year": 900
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方制作年代，不使用入藏或摄影年代。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-nelson-15407",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-ku",
+      "toId": "cl-fg-wh-artifact-nelson-15407",
+      "claimIds": [
+        "cl-fg-wh-claim-nelson-15407"
+      ],
+      "validTime": {
+        "originalText": "Northern Wei dynasty (386–534 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 534
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-nelson-24125",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-ku",
+      "toId": "cl-fg-wh-artifact-nelson-24125",
+      "claimIds": [
+        "cl-fg-wh-claim-nelson-24125"
+      ],
+      "validTime": {
+        "originalText": "Northern Wei (386–534 C.E.)–Western Wei dynasty (535–556 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 556
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-relation-nelson-23400",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-ku",
+      "toId": "cl-fg-wh-artifact-nelson-23400",
+      "claimIds": [
+        "cl-fg-wh-claim-nelson-23400"
+      ],
+      "validTime": {
+        "originalText": "Northern Wei dynasty (386–534 C.E.)",
+        "start": {
+          "era": "CE",
+          "year": 386
+        },
+        "end": {
+          "era": "CE",
+          "year": 534
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "馆方仅给朝代，保留其断代范围，不据风格补更窄制作年份。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-fg-wh-source-cma",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "title": "克利夫兰艺术博物馆北朝唐代陶俑著录",
+      "creators": [
+        "The Cleveland Museum of Art"
+      ],
+      "sourceType": "research",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://www.clevelandart.org/open-access",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对CC0；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-source-walters",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "title": "沃尔特斯艺术博物馆唐代女骑俑著录",
+      "creators": [
+        "The Walters Art Museum"
+      ],
+      "sourceType": "research",
+      "url": "https://art.thewalters.org/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对Creative Commons Zero；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-source-si",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "title": "史密森尼国立亚洲艺术博物馆唐代陶俑著录",
+      "creators": [
+        "Smithsonian National Museum of Asian Art"
+      ],
+      "sourceType": "research",
+      "url": "https://asia.si.edu/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://www.si.edu/termsofuse",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-source-guimet",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "title": "吉美国立亚洲艺术博物馆唐代仕女俑著录",
+      "creators": [
+        "Musée Guimet"
+      ],
+      "sourceType": "research",
+      "url": "https://www.guimet.fr/en/our-collections/china/court-lady",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://www.guimet.fr/en/legal-information",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-source-nelson",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "title": "纳尔逊－阿特金斯艺术博物馆北魏陶俑著录",
+      "creators": [
+        "The Nelson-Atkins Museum of Art"
+      ],
+      "sourceType": "research",
+      "url": "https://art.nelson-atkins.org/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://art.nelson-atkins.org/rights",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-source-commons",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T16:00:49Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "title": "维基共享资源Guimet MA6106独立摄影",
+      "creators": [
+        "Wikimedia Commons contributors"
+      ],
+      "sourceType": "research",
+      "url": "https://commons.wikimedia.org/wiki/File:Court_lady_with_hair_bun_Guimet_MA6106_n01.jpg",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0",
+        "checkedAt": "2026-11-10T16:00:49Z",
+        "notes": "逐图核对CC BY 4.0；仅缩放并转为WebP，保留作者与来源。"
+      }
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-fg-wh-edition-cma-151414",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-cma",
+      "label": "官方API馆藏号1983.25",
+      "publisher": "The Cleveland Museum of Art",
+      "publication": "采集响应UTF-8字节SHA-256=c272dac2830981959c9a558263f6c23fe98dc322d2050fb451c9b3e0a75b09b1。updated_at=2026-07-17 11:04:03.223000。",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/151414",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://www.clevelandart.org/open-access",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对CC0；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-cma-140184",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-cma",
+      "label": "官方API馆藏号1964.181",
+      "publisher": "The Cleveland Museum of Art",
+      "publication": "采集响应UTF-8字节SHA-256=dea23a31b8bc691625e93f46fdc7e627ca263ec12c71688bc7cf931df6bdb183。updated_at=2026-05-29 07:11:10.450000。",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/140184",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://www.clevelandart.org/open-access",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对CC0；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-walters-49-2328",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-walters",
+      "label": "官网馆藏号49.2328",
+      "publisher": "The Walters Art Museum",
+      "publication": "采集响应UTF-8字节SHA-256=d3898ca4c1dddebd92c0163e91927cef823d12024855f729f27523ff41074244。",
+      "url": "https://art.thewalters.org/object/49.2328/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对Creative Commons Zero；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-walters-49-2329",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-walters",
+      "label": "官网馆藏号49.2329",
+      "publisher": "The Walters Art Museum",
+      "publication": "采集响应UTF-8字节SHA-256=9ac2eb133027e84c19c202144693dd484e5f5b38d23fd0d288841c76d4bb7cbf。",
+      "url": "https://art.thewalters.org/object/49.2329/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对Creative Commons Zero；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-si-f1952-13",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-si",
+      "label": "官网馆藏号F1952.13",
+      "publisher": "Smithsonian National Museum of Asian Art",
+      "publication": "采集响应UTF-8字节SHA-256=a91990d169069b951574dec38e6e040a3e09389a62a8b32d88b078e3d7254811。",
+      "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1952.13/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://www.si.edu/termsofuse",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-si-riders-education",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-si",
+      "label": "馆方教学页：男女骑马俑·Describe",
+      "publisher": "Smithsonian National Museum of Asian Art",
+      "publication": "采集响应UTF-8字节SHA-256=94ccc65f252deea1f9ee5e7d12a477d44013799fe6a2ee60c2b146ea653b5885。",
+      "url": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/tomb-figures-of-a-man-and-woman-on-horseback/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://www.si.edu/termsofuse",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-si-f2001-8",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-si",
+      "label": "官网馆藏号F2001.8a-d",
+      "publisher": "Smithsonian National Museum of Asian Art",
+      "publication": "采集响应UTF-8字节SHA-256=fa82aca1b18ed30db743cd5e5230a0f5ff673b0fb76db2ea80e168ac99d4eb11。",
+      "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F2001.8a-d/",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://www.si.edu/termsofuse",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-guimet-ma6106",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-guimet",
+      "label": "官网馆藏号MA 6106",
+      "publisher": "Musée Guimet",
+      "publication": "采集响应UTF-8字节SHA-256=7536d4d876e912c4473432cf26db349726b8aab2541b461c4be78b35c7b2a054。",
+      "url": "https://www.guimet.fr/en/our-collections/china/court-lady",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://www.guimet.fr/en/legal-information",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-commons-ma6106",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T16:00:49Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-commons",
+      "label": "Commons固定修订1296799486",
+      "publisher": "Wikimedia Commons contributors",
+      "publication": "采集响应UTF-8字节SHA-256=ecc3d58c0e9fcb145c8d20727e2399672c135c1340230ee755c511ef955545c0。图像SHA-1=e958ae46c41970f371ed5b81bb5a1aee44eac467；原图3681×7359。实际下载并检查为从首服到足部及底座的完整站姿三分之四侧像。",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:Court_lady_with_hair_bun_Guimet_MA6106_n01.jpg&oldid=1296799486",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0",
+        "checkedAt": "2026-11-10T16:00:49Z",
+        "notes": "逐图核对CC BY 4.0；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-nelson-15407",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-nelson",
+      "label": "官网馆藏号34-45/1 A,B",
+      "publisher": "The Nelson-Atkins Museum of Art",
+      "publication": "采集响应UTF-8字节SHA-256=35f5064d99914bf60dbf6fa4e4c5f1dcd0ec9777d3a7689978f0ce7ba46fda15。",
+      "url": "https://art.nelson-atkins.org/objects/15407/wrestler",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://art.nelson-atkins.org/rights",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-nelson-24125",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-nelson",
+      "label": "官网馆藏号34-45/2 A,B",
+      "publisher": "The Nelson-Atkins Museum of Art",
+      "publication": "采集响应UTF-8字节SHA-256=ec4b01547a1d25c34215bfd89d94fae13aa56a2780d5a60e67fc731d786c38b1。",
+      "url": "https://art.nelson-atkins.org/objects/24125/wrestler",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://art.nelson-atkins.org/rights",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-edition-nelson-23400",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "sourceId": "cl-fg-wh-source-nelson",
+      "label": "官网馆藏号34-47/2",
+      "publisher": "The Nelson-Atkins Museum of Art",
+      "publication": "采集响应UTF-8字节SHA-256=a40538a40cb525a5279ca93fd1a1f83191f1dc38f738ff23f252df2bfdcddc23。",
+      "url": "https://art.nelson-atkins.org/objects/23400/tomb-figurine",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": "https://art.nelson-atkins.org/rights",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "读取公开馆藏著录并自行整理；未把网页可访问视为图像开放许可。"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-fg-wh-evidence-cma-151414",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-cma-151414",
+      "editionId": "cl-fg-wh-edition-cma-151414",
+      "locator": "馆藏号1983.25·title / creation_date / description",
+      "relation": "supports",
+      "url": "https://clevelandart.org/art/1983.25",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-cma-140184",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-cma-140184",
+      "editionId": "cl-fg-wh-edition-cma-140184",
+      "locator": "馆藏号1964.181·title / creation_date / description",
+      "relation": "supports",
+      "url": "https://clevelandart.org/art/1964.181",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-walters-49-2328",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-walters-49-2328",
+      "editionId": "cl-fg-wh-edition-walters-49-2328",
+      "locator": "馆藏号49.2328·名称 / 断代 / 说明（riding trousers and a short jacket） / Creative Commons Zero",
+      "relation": "supports",
+      "url": "https://art.thewalters.org/object/49.2328/",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-walters-49-2329",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-walters-49-2329",
+      "editionId": "cl-fg-wh-edition-walters-49-2329",
+      "locator": "馆藏号49.2329·名称 / 断代 / 说明（riding trousers and a short jacket） / Creative Commons Zero",
+      "relation": "supports",
+      "url": "https://art.thewalters.org/object/49.2329/",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-si-f1952-13",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-si-f1952-13",
+      "editionId": "cl-fg-wh-edition-si-riders-education",
+      "locator": "F1952.13·Object Overview与Describe（short-sleeved jacket / green trousers）",
+      "relation": "supports",
+      "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1952.13/",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-si-f2001-8",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-si-f2001-8",
+      "editionId": "cl-fg-wh-edition-si-f2001-8",
+      "locator": "F2001.8a-d·Period / Description / Restrictions and Rights",
+      "relation": "supports",
+      "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F2001.8a-d/",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-guimet-ma6106",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-guimet-ma6106",
+      "editionId": "cl-fg-wh-edition-guimet-ma6106",
+      "locator": "MA 6106·年代 / Description / Object details",
+      "relation": "supports",
+      "url": "https://www.guimet.fr/en/our-collections/china/court-lady",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-nelson-15407",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-nelson-15407",
+      "editionId": "cl-fg-wh-edition-nelson-15407",
+      "locator": "馆藏号34-45/1 A,B·Date / Description / Provenance",
+      "relation": "supports",
+      "url": "https://art.nelson-atkins.org/objects/15407/wrestler",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-nelson-24125",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-nelson-24125",
+      "editionId": "cl-fg-wh-edition-nelson-24125",
+      "locator": "馆藏号34-45/2 A,B·Date / Description / Provenance",
+      "relation": "supports",
+      "url": "https://art.nelson-atkins.org/objects/24125/wrestler",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    },
+    {
+      "id": "cl-fg-wh-evidence-nelson-23400",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "claimId": "cl-fg-wh-claim-nelson-23400",
+      "editionId": "cl-fg-wh-edition-nelson-23400",
+      "locator": "馆藏号34-47/2·Date / Description / Provenance",
+      "relation": "supports",
+      "url": "https://art.nelson-atkins.org/objects/23400/tomb-figurine",
+      "interpretation": "按馆方文字整理人物身份、衣服结构与断代；例见关系只指该著录实际描述的形制，不由图像外观推定民族、官阶或裤褶名称。"
+    }
+  ],
+  "media": [
+    {
+      "id": "cl-fg-wh-link-cma-151414",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-cma-151414",
+      "kind": "article",
+      "pageUrl": "https://clevelandart.org/art/1983.25",
+      "caption": "The Cleveland Museum of Art馆藏著录，馆藏号1983.25。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-cma"
+    },
+    {
+      "id": "cl-fg-wh-media-cma-151414",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-cma-151414",
+      "kind": "photo",
+      "file": "media/clothing/fg-wh-cma-151414-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1983.25/1983.25_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1983.25",
+      "caption": "唐代高髻仕女俑。c. 700–750。The Cleveland Museum of Art藏，馆藏号1983.25。",
+      "creator": "The Cleveland Museum of Art",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-wh-source-cma",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://www.clevelandart.org/open-access",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对CC0；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-link-cma-140184",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-cma-140184",
+      "kind": "article",
+      "pageUrl": "https://clevelandart.org/art/1964.181",
+      "caption": "The Cleveland Museum of Art馆藏著录，馆藏号1964.181。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-cma"
+    },
+    {
+      "id": "cl-fg-wh-media-cma-140184",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-cma-140184",
+      "kind": "photo",
+      "file": "media/clothing/fg-wh-cma-140184-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1964.181/1964.181_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1964.181",
+      "caption": "唐代女子马球俑。late 600s-early 700s。The Cleveland Museum of Art藏，馆藏号1964.181。",
+      "creator": "The Cleveland Museum of Art",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-wh-source-cma",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://www.clevelandart.org/open-access",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对CC0；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-link-walters-49-2328",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-walters-49-2328",
+      "kind": "article",
+      "pageUrl": "https://art.thewalters.org/object/49.2328/",
+      "caption": "The Walters Art Museum馆藏著录，馆藏号49.2328。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-walters"
+    },
+    {
+      "id": "cl-fg-wh-media-walters-49-2328",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-walters-49-2328",
+      "kind": "photo",
+      "file": "media/clothing/fg-wh-walters-49-2328-1.webp",
+      "sourceUrl": "https://art.thewalters.org/object/49.2328/?download=PS4_49.2328_Fnt_DD_AT21_28205-tms.jpg",
+      "pageUrl": "https://art.thewalters.org/object/49.2328/",
+      "caption": "唐代女骑马俑（49.2328）。7th–8th century (Tang dynasty)。The Walters Art Museum藏，馆藏号49.2328。",
+      "creator": "The Walters Art Museum",
+      "license": "Creative Commons Zero",
+      "primary": true,
+      "sourceId": "cl-fg-wh-source-walters",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对Creative Commons Zero；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-link-walters-49-2329",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-walters-49-2329",
+      "kind": "article",
+      "pageUrl": "https://art.thewalters.org/object/49.2329/",
+      "caption": "The Walters Art Museum馆藏著录，馆藏号49.2329。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-walters"
+    },
+    {
+      "id": "cl-fg-wh-media-walters-49-2329",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-walters-49-2329",
+      "kind": "photo",
+      "file": "media/clothing/fg-wh-walters-49-2329-1.webp",
+      "sourceUrl": "https://art.thewalters.org/object/49.2329/?download=PS4_49.2329_Fnt3QtrLft_DD_AT21_28228-tms.jpg",
+      "pageUrl": "https://art.thewalters.org/object/49.2329/",
+      "caption": "唐代女骑马俑（49.2329）。7th–8th century (Tang dynasty)。The Walters Art Museum藏，馆藏号49.2329。",
+      "creator": "The Walters Art Museum",
+      "license": "Creative Commons Zero",
+      "primary": true,
+      "sourceId": "cl-fg-wh-source-walters",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对Creative Commons Zero；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-link-si-f1952-13",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-si-f1952-13",
+      "kind": "article",
+      "pageUrl": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1952.13/",
+      "caption": "Smithsonian National Museum of Asian Art馆藏著录，馆藏号F1952.13。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-si"
+    },
+    {
+      "id": "cl-fg-wh-media-si-f1952-13",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-si-f1952-13",
+      "kind": "photo",
+      "file": "media/clothing/fg-wh-si-f1952-13-1.webp",
+      "sourceUrl": "https://ids.si.edu/ids/download/id/FS-F1952.13_001",
+      "pageUrl": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1952.13/",
+      "caption": "唐代女骑马俑（F1952.13）。ca. 700–750。Smithsonian National Museum of Asian Art藏，馆藏号F1952.13。",
+      "creator": "Smithsonian National Museum of Asian Art",
+      "license": "CC0 - Creative Commons (CC0 1.0)",
+      "primary": true,
+      "sourceId": "cl-fg-wh-source-si",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://www.si.edu/termsofuse",
+        "checkedAt": "2026-11-10T15:54:26Z",
+        "notes": "逐图核对CC0 - Creative Commons (CC0 1.0)；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-link-si-f2001-8",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-si-f2001-8",
+      "kind": "article",
+      "pageUrl": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F2001.8a-d/",
+      "caption": "Smithsonian National Museum of Asian Art馆藏著录，馆藏号F2001.8a-d。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-si"
+    },
+    {
+      "id": "cl-fg-wh-link-guimet-ma6106",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-guimet-ma6106",
+      "kind": "article",
+      "pageUrl": "https://www.guimet.fr/en/our-collections/china/court-lady",
+      "caption": "Musée Guimet馆藏著录，馆藏号MA 6106。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-guimet"
+    },
+    {
+      "id": "cl-fg-wh-media-guimet-ma6106",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T16:00:49Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-guimet-ma6106",
+      "kind": "photo",
+      "file": "media/clothing/fg-wh-guimet-ma6106-full-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Court_lady_with_hair_bun_Guimet_MA6106_n01.jpg",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?title=File:Court_lady_with_hair_bun_Guimet_MA6106_n01.jpg&oldid=1296799486",
+      "caption": "唐代双环髻仕女俑（MA 6106）。8th–9th century, Tang dynasty。Musée Guimet藏，馆藏号MA 6106。",
+      "creator": "Jastrow / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-wh-source-commons",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "unknown",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0",
+        "checkedAt": "2026-11-10T16:00:49Z",
+        "notes": "逐图核对CC BY 4.0；仅缩放并转为WebP，保留作者与来源。"
+      }
+    },
+    {
+      "id": "cl-fg-wh-link-nelson-15407",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-nelson-15407",
+      "kind": "article",
+      "pageUrl": "https://art.nelson-atkins.org/objects/15407/wrestler",
+      "caption": "The Nelson-Atkins Museum of Art馆藏著录，馆藏号34-45/1 A,B。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-nelson"
+    },
+    {
+      "id": "cl-fg-wh-link-nelson-24125",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-nelson-24125",
+      "kind": "article",
+      "pageUrl": "https://art.nelson-atkins.org/objects/24125/wrestler",
+      "caption": "The Nelson-Atkins Museum of Art馆藏著录，馆藏号34-45/2 A,B。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-nelson"
+    },
+    {
+      "id": "cl-fg-wh-link-nelson-23400",
+      "createdAt": "2026-11-10T15:54:26Z",
+      "updatedAt": "2026-11-10T15:54:26Z",
+      "importBatchId": "cl-fg-wh-batch-v1",
+      "objectId": "cl-fg-wh-artifact-nelson-23400",
+      "kind": "article",
+      "pageUrl": "https://art.nelson-atkins.org/objects/23400/tomb-figurine",
+      "caption": "The Nelson-Atkins Museum of Art馆藏著录，馆藏号34-47/2。",
+      "primary": false,
+      "sourceId": "cl-fg-wh-source-nelson"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-fg-wh-batch-v1",
+      "importedAt": "2026-11-10T16:00:49Z",
+      "method": "AI辅助逐项读取CMA官方API、各馆馆藏官网及Smithsonian教学页；按实际著录整理人物身份和衣服结构。图片逐件核对许可；Guimet仕女仅用Jastrow独立摄影的CC BY 4.0版本，未使用馆方RMN照片。所有输入响应记录SHA-256；未核验馆方所列参考文献正文，不据图像外观补服饰名称。",
+      "inputs": {
+        "https://openaccess-api.clevelandart.org/api/artworks/151414 @ 2026-11-10T15:54:26Z": "c272dac2830981959c9a558263f6c23fe98dc322d2050fb451c9b3e0a75b09b1",
+        "https://openaccess-api.clevelandart.org/api/artworks/140184 @ 2026-11-10T15:54:26Z": "dea23a31b8bc691625e93f46fdc7e627ca263ec12c71688bc7cf931df6bdb183",
+        "https://art.thewalters.org/object/49.2328/ @ 2026-11-10T15:54:26Z": "d3898ca4c1dddebd92c0163e91927cef823d12024855f729f27523ff41074244",
+        "https://art.thewalters.org/object/49.2329/ @ 2026-11-10T15:54:26Z": "9ac2eb133027e84c19c202144693dd484e5f5b38d23fd0d288841c76d4bb7cbf",
+        "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1952.13/ @ 2026-11-10T15:54:26Z": "a91990d169069b951574dec38e6e040a3e09389a62a8b32d88b078e3d7254811",
+        "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/tomb-figures-of-a-man-and-woman-on-horseback/ @ 2026-11-10T15:54:26Z": "94ccc65f252deea1f9ee5e7d12a477d44013799fe6a2ee60c2b146ea653b5885",
+        "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F2001.8a-d/ @ 2026-11-10T15:54:26Z": "fa82aca1b18ed30db743cd5e5230a0f5ff673b0fb76db2ea80e168ac99d4eb11",
+        "https://www.guimet.fr/en/our-collections/china/court-lady @ 2026-11-10T15:54:26Z": "7536d4d876e912c4473432cf26db349726b8aab2541b461c4be78b35c7b2a054",
+        "https://art.nelson-atkins.org/objects/15407/wrestler @ 2026-11-10T15:54:26Z": "35f5064d99914bf60dbf6fa4e4c5f1dcd0ec9777d3a7689978f0ce7ba46fda15",
+        "https://art.nelson-atkins.org/objects/24125/wrestler @ 2026-11-10T15:54:26Z": "ec4b01547a1d25c34215bfd89d94fae13aa56a2780d5a60e67fc731d786c38b1",
+        "https://art.nelson-atkins.org/objects/23400/tomb-figurine @ 2026-11-10T15:54:26Z": "a40538a40cb525a5279ca93fd1a1f83191f1dc38f738ff23f252df2bfdcddc23",
+        "https://commons.wikimedia.org/w/index.php?title=File:Court_lady_with_hair_bun_Guimet_MA6106_n01.jpg&oldid=1296799486 @ 2026-11-10T16:00:49Z": "ecc3d58c0e9fcb145c8d20727e2399672c135c1340230ee755c511ef955545c0"
+      },
+      "note": "10件图像对象：6张开放许可主图，10条馆藏外链。4件仅存外链（Smithsonian持鸟仕女、Nelson两件摔跤俑与农夫俑），因图像未取得明确开放许可。裤褶、胡服、孝文帝改服未新增例证关系；普通穿裤不直接改称裤褶。CMA137280的形制仅见human_reviewed=false的图像替代文字，整件暂缓。Guimet MA6106原n02仅头胸特写，改为实际核对过的n01全身照（oldid1296799486，CC BY 4.0）；旧特写不收。无出土地坐标依据，足迹为空。"
+    }
+  ]
+}

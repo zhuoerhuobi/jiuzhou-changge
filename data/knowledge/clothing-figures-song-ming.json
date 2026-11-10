@@ -1,0 +1,1233 @@
+{
+  "objects": [
+    {
+      "id": "cl-fg-sm-artifact-song-taizu",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "type": "artifact",
+      "name": "宋太祖坐像",
+      "externalIds": {
+        "npm": "1864",
+        "inventoryNumber": "中畫000302N000000000",
+        "iiifCanvas": "C2A000302N000000000PAA"
+      },
+      "validTime": {
+        "originalText": "制作年代待核；著录所绘人物为宋太祖赵匡胤",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "馆藏页未给出制作纪年，不将画中人物生卒年、在位年或清代重装年代转换成画作制作年代。"
+      },
+      "claimIds": [
+        "cl-fg-sm-claim-song-taizu-catalog",
+        "cl-fg-sm-claim-song-taizu-robe",
+        "cl-fg-sm-claim-song-taizu-futou"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-artifact-song-huizong",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "type": "artifact",
+      "name": "宋徽宗坐像",
+      "externalIds": {
+        "npm": "1869",
+        "inventoryNumber": "中畫000307N000000000",
+        "iiifCanvas": "C2A000307N000000000PAA"
+      },
+      "validTime": {
+        "originalText": "制作年代待核；著录所绘人物为宋徽宗赵佶",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "馆藏页未给出制作纪年，不将画中人物生卒年、在位年或清代重装年代转换成画作制作年代。"
+      },
+      "claimIds": [
+        "cl-fg-sm-claim-song-huizong-catalog",
+        "cl-fg-sm-claim-song-huizong-robe",
+        "cl-fg-sm-claim-song-huizong-futou"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-artifact-song-taizong",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "type": "artifact",
+      "name": "宋太宗立像",
+      "externalIds": {
+        "npm": "1830",
+        "inventoryNumber": "中畫000268N000000000",
+        "iiifCanvas": "C2A000268N000000000PAA"
+      },
+      "validTime": {
+        "originalText": "制作年代待核；著录所绘人物为宋太宗",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "馆藏页未给出制作纪年，不将画中人物生卒年、在位年或清代重装年代转换成画作制作年代。"
+      },
+      "claimIds": [
+        "cl-fg-sm-claim-song-taizong-catalog",
+        "cl-fg-sm-claim-song-taizong-robe",
+        "cl-fg-sm-claim-song-taizong-futou"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-artifact-ming-chengzu",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "type": "artifact",
+      "name": "明成祖坐像",
+      "externalIds": {
+        "npm": "1874",
+        "inventoryNumber": "中畫000312N000000000",
+        "iiifCanvas": "C2A000312N000000000PAA"
+      },
+      "validTime": {
+        "originalText": "制作年代待核；著录所绘人物为明成祖朱棣",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "馆藏页未给出制作纪年，不将画中人物生卒年、在位年或清代重装年代转换成画作制作年代。"
+      },
+      "claimIds": [
+        "cl-fg-sm-claim-ming-chengzu-catalog",
+        "cl-fg-sm-claim-ming-chengzu-robe"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-artifact-ming-renzong",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "type": "artifact",
+      "name": "明仁宗坐像",
+      "externalIds": {
+        "npm": "1856",
+        "inventoryNumber": "中畫000294N000000000",
+        "iiifCanvas": "C2A000294N000000000PAB"
+      },
+      "validTime": {
+        "originalText": "制作年代待核；著录所绘人物为明仁宗朱高炽",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "馆藏页未给出制作纪年，不将画中人物生卒年、在位年或清代重装年代转换成画作制作年代。"
+      },
+      "claimIds": [
+        "cl-fg-sm-claim-ming-renzong-catalog",
+        "cl-fg-sm-claim-ming-renzong-robe"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-artifact-ming-xuanzong",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "type": "artifact",
+      "name": "明宣宗坐像（一）",
+      "externalIds": {
+        "npm": "1875",
+        "inventoryNumber": "中畫000313N000000000",
+        "iiifCanvas": "C2A000313N000000000PAA"
+      },
+      "validTime": {
+        "originalText": "制作年代待核；著录所绘人物为明宣宗朱瞻基",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "馆藏页未给出制作纪年，不将画中人物生卒年、在位年或清代重装年代转换成画作制作年代。"
+      },
+      "claimIds": [
+        "cl-fg-sm-claim-ming-xuanzong-catalog",
+        "cl-fg-sm-claim-ming-xuanzong-robe"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-fg-sm-source-research-4237",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "title": "南薰殿畫像中的衣裳服制",
+      "creators": [
+        "石釗釗"
+      ],
+      "sourceType": "research",
+      "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4237"
+    },
+    {
+      "id": "cl-fg-sm-source-research-4252",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "title": "秘藏的御容—兩件傳世明成祖朱棣像",
+      "creators": [
+        "石釗釗"
+      ],
+      "sourceType": "research",
+      "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4252"
+    },
+    {
+      "id": "cl-fg-sm-source-npm-1864",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "title": "国立故宫博物院典藏著录：宋太祖坐像",
+      "creators": [
+        "國立故宮博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1864?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-source-npm-1869",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "title": "国立故宫博物院典藏著录：宋徽宗坐像",
+      "creators": [
+        "國立故宮博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1869?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-source-npm-1830",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "title": "国立故宫博物院典藏著录：宋太宗立像",
+      "creators": [
+        "國立故宮博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1830?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-source-npm-1874",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "title": "国立故宫博物院典藏著录：明成祖坐像",
+      "creators": [
+        "國立故宮博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1874?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-source-npm-1856",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "title": "国立故宫博物院典藏著录：明仁宗坐像",
+      "creators": [
+        "國立故宮博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1856?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-source-npm-1875",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "title": "国立故宫博物院典藏著录：明宣宗坐像（一）",
+      "creators": [
+        "國立故宮博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1875?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-fg-sm-edition-research-4237",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "sourceId": "cl-fg-sm-source-research-4237",
+      "label": "《故宮文物月刊》第454期（2021年1月），页30—43，国立故宫博物院PDF",
+      "publisher": "國立故宮博物院",
+      "publication": "《故宮文物月刊》第454期（2021年1月），页30—43",
+      "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4237"
+    },
+    {
+      "id": "cl-fg-sm-edition-research-4252",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "sourceId": "cl-fg-sm-source-research-4252",
+      "label": "《故宮文物月刊》第455期（2021年2月），页70—81，国立故宫博物院PDF",
+      "publisher": "國立故宮博物院",
+      "publication": "《故宮文物月刊》第455期（2021年2月），页70—81",
+      "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4252"
+    },
+    {
+      "id": "cl-fg-sm-edition-npm-1864",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "sourceId": "cl-fg-sm-source-npm-1864",
+      "label": "国立故宫博物院典藏检索网页，2026年11月10日读取",
+      "publisher": "國立故宮博物院",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1864?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-edition-npm-1869",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "sourceId": "cl-fg-sm-source-npm-1869",
+      "label": "国立故宫博物院典藏检索网页，2026年11月10日读取",
+      "publisher": "國立故宮博物院",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1869?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-edition-npm-1830",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "sourceId": "cl-fg-sm-source-npm-1830",
+      "label": "国立故宫博物院典藏检索网页，2026年11月10日读取",
+      "publisher": "國立故宮博物院",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1830?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-edition-npm-1874",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "sourceId": "cl-fg-sm-source-npm-1874",
+      "label": "国立故宫博物院典藏检索网页，2026年11月10日读取",
+      "publisher": "國立故宮博物院",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1874?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-edition-npm-1856",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "sourceId": "cl-fg-sm-source-npm-1856",
+      "label": "国立故宫博物院典藏检索网页，2026年11月10日读取",
+      "publisher": "國立故宮博物院",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1856?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-edition-npm-1875",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "sourceId": "cl-fg-sm-source-npm-1875",
+      "label": "国立故宫博物院典藏检索网页，2026年11月10日读取",
+      "publisher": "國立故宮博物院",
+      "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1875?dep=P",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-fg-sm-claim-song-taizu-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-taizu",
+      "statement": "国立故宫博物院以文物统一编号中畫000302N000000000著录《宋太祖坐像》，画中人物为宋太祖赵匡胤。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-taizu-catalog"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-song-taizu-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-taizu",
+      "statement": "国立故宫博物院《宋太祖坐像》著录称，画中赵匡胤穿淡黄色圆领大袖宽衫，腰系玉装红束带，足穿皂纹靴。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-yuanlingpao"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-taizu-robe"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-song-taizu-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-taizu",
+      "statement": "国立故宫博物院《宋太祖坐像》著录将画中首服记作由软翅幞头改装的方形硬胎展翅乌纱帽，主题栏列“幞頭、黃袍朱帶”。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-futou"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-taizu-futou"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-song-huizong-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-huizong",
+      "statement": "国立故宫博物院以文物统一编号中畫000307N000000000著录《宋徽宗坐像》，画中人物为宋徽宗赵佶。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-huizong-catalog"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-song-huizong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-huizong",
+      "statement": "国立故宫博物院《宋徽宗坐像》著录称，画中赵佶穿圆领朱衫，足蹬黑色朝履。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-yuanlingpao"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-huizong-robe"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-song-huizong-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-huizong",
+      "statement": "国立故宫博物院《宋徽宗坐像》著录称，画中赵佶头戴黑纱幞头。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-futou"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-huizong-futou"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-song-taizong-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-taizong",
+      "statement": "国立故宫博物院以文物统一编号中畫000268N000000000著录《宋太宗立像》，画中人物为宋太宗。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-taizong-catalog"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-song-taizong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-taizong",
+      "statement": "石钊钊《南薰殿畫像中的衣裳服制》将《宋太宗立像》列作淡黄色大袖圆领常服的例子，记其腰系红带、膝下有横襕接片。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-yuanlingpao"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-taizong-robe"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-song-taizong-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-song-taizong",
+      "statement": "石钊钊《南薰殿畫像中的衣裳服制》记南薰殿奉藏两宋帝王像除宣祖外皆戴展脚幞头；《宋太宗立像》属该组图像。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-futou"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-song-taizong-futou"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-ming-chengzu-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-ming-chengzu",
+      "statement": "国立故宫博物院以文物统一编号中畫000312N000000000著录《明成祖坐像》，画中人物为明成祖朱棣。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-ming-chengzu-catalog"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-ming-chengzu-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-ming-chengzu",
+      "statement": "石钊钊《秘藏的御容—兩件傳世明成祖朱棣像》称，南薰殿奉藏的《明成祖坐像》中成祖戴乌纱翼善冠，穿织金四团龙圆领袍。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-yuanlingpao"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-ming-chengzu-robe"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-ming-renzong-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-ming-renzong",
+      "statement": "国立故宫博物院以文物统一编号中畫000294N000000000著录《明仁宗坐像》，画中人物为明仁宗朱高炽。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-ming-renzong-catalog"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-ming-renzong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-ming-renzong",
+      "statement": "石钊钊《秘藏的御容—兩件傳世明成祖朱棣像》称，南薰殿奉藏的《明仁宗坐像》中仁宗戴乌纱翼善冠，穿织金四团龙圆领袍。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-yuanlingpao"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-ming-renzong-robe"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-ming-xuanzong-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-ming-xuanzong",
+      "statement": "国立故宫博物院以文物统一编号中畫000313N000000000著录《明宣宗坐像（一）》，画中人物为明宣宗朱瞻基。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-ming-xuanzong-catalog"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-fg-sm-claim-ming-xuanzong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "subjectId": "cl-fg-sm-artifact-ming-xuanzong",
+      "statement": "石钊钊《秘藏的御容—兩件傳世明成祖朱棣像》称，南薰殿奉藏的《明宣宗坐像（一）》中宣宗戴乌纱翼善冠，穿织金四团龙圆领袍。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-yuanlingpao"
+      ],
+      "evidenceIds": [
+        "cl-fg-sm-evidence-ming-xuanzong-robe"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-fg-sm-evidence-song-taizu-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-taizu-catalog",
+      "editionId": "cl-fg-sm-edition-npm-1864",
+      "locator": "文物统一编号中畫000302N000000000·基本资料、主題",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-song-taizu-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-taizu-robe",
+      "editionId": "cl-fg-sm-edition-npm-1864",
+      "locator": "内容简介·“本幅畫太祖趙匡胤”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-song-taizu-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-taizu-futou",
+      "editionId": "cl-fg-sm-edition-npm-1864",
+      "locator": "主题·服飾（對人）；内容简介·“本幅畫太祖趙匡胤”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-song-huizong-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-huizong-catalog",
+      "editionId": "cl-fg-sm-edition-npm-1869",
+      "locator": "文物统一编号中畫000307N000000000·基本资料、主題",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-song-huizong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-huizong-robe",
+      "editionId": "cl-fg-sm-edition-npm-1869",
+      "locator": "内容简介·“本幅畫徽宗趙佶”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-song-huizong-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-huizong-futou",
+      "editionId": "cl-fg-sm-edition-npm-1869",
+      "locator": "内容简介·“本幅畫徽宗趙佶”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-song-taizong-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-taizong-catalog",
+      "editionId": "cl-fg-sm-edition-npm-1830",
+      "locator": "文物统一编号中畫000268N000000000·基本资料、主題",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-song-taizong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-taizong-robe",
+      "editionId": "cl-fg-sm-edition-research-4237",
+      "locator": "第34—35页·宋服礼式·“南薰殿奉藏宋代帝坐像中常見”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-song-taizong-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-song-taizong-futou",
+      "editionId": "cl-fg-sm-edition-research-4237",
+      "locator": "第33页·“南薰殿畫像中保存最完備”段；第34—35页《宋太宗立像》名目",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-ming-chengzu-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-ming-chengzu-catalog",
+      "editionId": "cl-fg-sm-edition-npm-1874",
+      "locator": "文物统一编号中畫000312N000000000·基本资料、主題",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-ming-chengzu-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-ming-chengzu-robe",
+      "editionId": "cl-fg-sm-edition-research-4252",
+      "locator": "第71页·“南薰殿奉藏明代帝坐像中”段；第72页·“畫中變像”首段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-ming-renzong-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-ming-renzong-catalog",
+      "editionId": "cl-fg-sm-edition-npm-1856",
+      "locator": "文物统一编号中畫000294N000000000·基本资料、主題",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-ming-renzong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-ming-renzong-robe",
+      "editionId": "cl-fg-sm-edition-research-4252",
+      "locator": "第71页·“南薰殿奉藏明代帝坐像中”段；第72页·“畫中變像”首段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-ming-xuanzong-catalog",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-ming-xuanzong-catalog",
+      "editionId": "cl-fg-sm-edition-npm-1875",
+      "locator": "文物统一编号中畫000313N000000000·基本资料、主題",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-fg-sm-evidence-ming-xuanzong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "claimId": "cl-fg-sm-claim-ming-xuanzong-robe",
+      "editionId": "cl-fg-sm-edition-research-4252",
+      "locator": "第71页·“南薰殿奉藏明代帝坐像中”段；第72页·“畫中變像”首段",
+      "relation": "supports"
+    }
+  ],
+  "relations": [
+    {
+      "id": "cl-fg-sm-relation-song-taizu-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-sm-artifact-song-taizu",
+      "claimIds": [
+        "cl-fg-sm-claim-song-taizu-robe"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-relation-song-taizu-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-futou",
+      "toId": "cl-fg-sm-artifact-song-taizu",
+      "claimIds": [
+        "cl-fg-sm-claim-song-taizu-futou"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-relation-song-huizong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-sm-artifact-song-huizong",
+      "claimIds": [
+        "cl-fg-sm-claim-song-huizong-robe"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-relation-song-huizong-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-futou",
+      "toId": "cl-fg-sm-artifact-song-huizong",
+      "claimIds": [
+        "cl-fg-sm-claim-song-huizong-futou"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-relation-song-taizong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-sm-artifact-song-taizong",
+      "claimIds": [
+        "cl-fg-sm-claim-song-taizong-robe"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-relation-song-taizong-futou",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-futou",
+      "toId": "cl-fg-sm-artifact-song-taizong",
+      "claimIds": [
+        "cl-fg-sm-claim-song-taizong-futou"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-relation-ming-chengzu-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-sm-artifact-ming-chengzu",
+      "claimIds": [
+        "cl-fg-sm-claim-ming-chengzu-robe"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-relation-ming-renzong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-sm-artifact-ming-renzong",
+      "claimIds": [
+        "cl-fg-sm-claim-ming-renzong-robe"
+      ]
+    },
+    {
+      "id": "cl-fg-sm-relation-ming-xuanzong-robe",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-sm-artifact-ming-xuanzong",
+      "claimIds": [
+        "cl-fg-sm-claim-ming-xuanzong-robe"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "cl-fg-sm-media-song-taizu",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-song-taizu",
+      "kind": "scan",
+      "file": "media/clothing/fg-sm-song-taizu-1.webp",
+      "sourceUrl": "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000302N000000000PAA/full/full/0/default.jpg",
+      "pageUrl": "https://digitalarchive.npm.gov.tw/Collection/Detail/1864?dep=P",
+      "caption": "宋太祖坐像。所绘人物为宋太祖赵匡胤，全身像，绢本；国立故宫博物院藏。",
+      "creator": "画者未署名；國立故宮博物院，臺北",
+      "license": "CC BY 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-sm-source-npm-1864",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-media-song-taizu-research",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-song-taizu",
+      "kind": "article",
+      "pageUrl": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4237",
+      "caption": "石钊钊服饰研究；宋代帝王像的幞头与圆领袍服。",
+      "creator": "石釗釗",
+      "sourceId": "cl-fg-sm-source-research-4237"
+    },
+    {
+      "id": "cl-fg-sm-media-song-huizong",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-song-huizong",
+      "kind": "scan",
+      "file": "media/clothing/fg-sm-song-huizong-1.webp",
+      "sourceUrl": "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000307N000000000PAA/full/full/0/default.jpg",
+      "pageUrl": "https://digitalarchive.npm.gov.tw/Collection/Detail/1869?dep=P",
+      "caption": "宋徽宗坐像。所绘人物为宋徽宗赵佶，全身像，绢本；国立故宫博物院藏。",
+      "creator": "画者未署名；國立故宮博物院，臺北",
+      "license": "CC BY 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-sm-source-npm-1869",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-media-song-huizong-research",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-song-huizong",
+      "kind": "article",
+      "pageUrl": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4237",
+      "caption": "石钊钊服饰研究；宋代帝王像的幞头与圆领袍服。",
+      "creator": "石釗釗",
+      "sourceId": "cl-fg-sm-source-research-4237"
+    },
+    {
+      "id": "cl-fg-sm-media-song-taizong",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-song-taizong",
+      "kind": "scan",
+      "file": "media/clothing/fg-sm-song-taizong-1.webp",
+      "sourceUrl": "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000268N000000000PAA/full/full/0/default.jpg",
+      "pageUrl": "https://digitalarchive.npm.gov.tw/Collection/Detail/1830?dep=P",
+      "caption": "宋太宗立像。所绘人物为宋太宗，全身像，绢本；国立故宫博物院藏。",
+      "creator": "画者未署名；國立故宮博物院，臺北",
+      "license": "CC BY 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-sm-source-npm-1830",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-media-song-taizong-research",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-song-taizong",
+      "kind": "article",
+      "pageUrl": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4237",
+      "caption": "石钊钊服饰研究；宋代帝王像的幞头与圆领袍服。",
+      "creator": "石釗釗",
+      "sourceId": "cl-fg-sm-source-research-4237"
+    },
+    {
+      "id": "cl-fg-sm-media-ming-chengzu",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-ming-chengzu",
+      "kind": "scan",
+      "file": "media/clothing/fg-sm-ming-chengzu-1.webp",
+      "sourceUrl": "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000312N000000000PAA/full/full/0/default.jpg",
+      "pageUrl": "https://digitalarchive.npm.gov.tw/Collection/Detail/1874?dep=P",
+      "caption": "明成祖坐像。所绘人物为明成祖朱棣，全身像，绢本；国立故宫博物院藏。",
+      "creator": "画者未署名；國立故宮博物院，臺北",
+      "license": "CC BY 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-sm-source-npm-1874",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-media-ming-chengzu-research",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-ming-chengzu",
+      "kind": "article",
+      "pageUrl": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4252",
+      "caption": "石钊钊服饰研究；明初帝王像的四团龙圆领袍与翼善冠。",
+      "creator": "石釗釗",
+      "sourceId": "cl-fg-sm-source-research-4252"
+    },
+    {
+      "id": "cl-fg-sm-media-ming-renzong",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-ming-renzong",
+      "kind": "scan",
+      "file": "media/clothing/fg-sm-ming-renzong-1.webp",
+      "sourceUrl": "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000294N000000000PAB/full/full/0/default.jpg",
+      "pageUrl": "https://digitalarchive.npm.gov.tw/Collection/Detail/1856?dep=P",
+      "caption": "明仁宗坐像。所绘人物为明仁宗朱高炽，全身像，绢本；国立故宫博物院藏。",
+      "creator": "画者未署名；國立故宮博物院，臺北",
+      "license": "CC BY 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-sm-source-npm-1856",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-media-ming-renzong-research",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-ming-renzong",
+      "kind": "article",
+      "pageUrl": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4252",
+      "caption": "石钊钊服饰研究；明初帝王像的四团龙圆领袍与翼善冠。",
+      "creator": "石釗釗",
+      "sourceId": "cl-fg-sm-source-research-4252"
+    },
+    {
+      "id": "cl-fg-sm-media-ming-xuanzong",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-ming-xuanzong",
+      "kind": "scan",
+      "file": "media/clothing/fg-sm-ming-xuanzong-1.webp",
+      "sourceUrl": "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000313N000000000PAA/full/full/0/default.jpg",
+      "pageUrl": "https://digitalarchive.npm.gov.tw/Collection/Detail/1875?dep=P",
+      "caption": "明宣宗坐像（一）。所绘人物为明宣宗朱瞻基，全身像，绢本；国立故宫博物院藏。",
+      "creator": "画者未署名；國立故宮博物院，臺北",
+      "license": "CC BY 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-sm-source-npm-1875",
+      "rights": {
+        "acquisition": "allowed",
+        "localProcessing": "allowed",
+        "externalModel": "allowed",
+        "publicDisplay": "allowed",
+        "redistribution": "allowed",
+        "commercialUse": "allowed",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "checkedAt": "2026-11-10T15:54:24Z",
+        "notes": "馆方典藏页标示中阶图像及网页文字为 CC BY 4.0；保留作品名及国立故宫博物院署名。"
+      }
+    },
+    {
+      "id": "cl-fg-sm-media-ming-xuanzong-research",
+      "createdAt": "2026-11-10T15:54:24Z",
+      "updatedAt": "2026-11-10T15:54:24Z",
+      "importBatchId": "cl-fg-sm-figures-v1",
+      "objectId": "cl-fg-sm-artifact-ming-xuanzong",
+      "kind": "article",
+      "pageUrl": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4252",
+      "caption": "石钊钊服饰研究；明初帝王像的四团龙圆领袍与翼善冠。",
+      "creator": "石釗釗",
+      "sourceId": "cl-fg-sm-source-research-4252"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-fg-sm-figures-v1",
+      "importedAt": "2026-11-10T15:54:24Z",
+      "method": "AI辅助逐项核对馆藏身份、馆藏服饰著录与已读研究正文；检查IIIF原图为全身像，形制判断均取著录或研究，不依看图自行归类。网页、IIIF清单、原图及研究PDF的SHA-256写入inputs。",
+      "inputs": {
+        "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4237": "f7fc939f7b297a5941fdd72c61637564084e26cd7f7e29c07e17cc55b356734a",
+        "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4252": "12877369dea976af334c67976896f3df58b5314a92ab0eb83dfb786856f239fe",
+        "https://digitalarchive.npm.gov.tw/Collection/Detail/1864?dep=P": "03e7afe5ed021c98068a650c51b9b73594a65dd036a612c7ad41712a1c1521bd",
+        "https://digitalarchive.npm.gov.tw/Integrate/GetJson?cid=1864&dept=P": "c8cf80f42a753fa7b6b5b73e571131283d430c3f9d1476683779c6603445cb0c",
+        "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000302N000000000PAA/full/full/0/default.jpg": "0f42dc644634068f5f660741f331ea6b8866c7dcc7bac2f106fdf4541d29f731",
+        "https://digitalarchive.npm.gov.tw/Collection/Detail/1869?dep=P": "60dac370f97b4c0277767684f2a76e7cc3c1f12232fef251c9490bab97a589fc",
+        "https://digitalarchive.npm.gov.tw/Integrate/GetJson?cid=1869&dept=P": "5db45f0de30007b841bc1d2b7a79106e6b1067878ffdbbe50512c3a64539765b",
+        "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000307N000000000PAA/full/full/0/default.jpg": "f0fe755eb39f3fb24c602c66399e69a4cf97f3245ce4c0b4e14869d38131c328",
+        "https://digitalarchive.npm.gov.tw/Collection/Detail/1830?dep=P": "ce04cd06fab5f8fd34893af9f737381d937413ab9a236afef6270bee4e6d4a4e",
+        "https://digitalarchive.npm.gov.tw/Integrate/GetJson?cid=1830&dept=P": "d712ffe0b7cb704ad77ba924878dab010808402bec200bb05a0811c2d3278196",
+        "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000268N000000000PAA/full/full/0/default.jpg": "737bd0462740c5f6544b37c7d9681a451fc04ed26001d635f768fdec5eed2cd7",
+        "https://digitalarchive.npm.gov.tw/Collection/Detail/1874?dep=P": "82b833578ac760cdad84d72524e610240a1723110c0ac8768d1b8d303bdb5a34",
+        "https://digitalarchive.npm.gov.tw/Integrate/GetJson?cid=1874&dept=P": "46e46f60f71ade5c4450be6fae4db86f477fd93a99aa236fdfe9ced6265405a6",
+        "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000312N000000000PAA/full/full/0/default.jpg": "c38caa09186369858c943af4405efefc353ef3a671e08f40d8fec28351a182aa",
+        "https://digitalarchive.npm.gov.tw/Collection/Detail/1856?dep=P": "085f65c93a88872324af4ef30d36e6c59c0045ba1f5c50b1ce3c529eacda3e9b",
+        "https://digitalarchive.npm.gov.tw/Integrate/GetJson?cid=1856&dept=P": "6fa9ac2ccd25d96c5b54a325c94e62a868ac3d759debe3f65802966eeaec51bc",
+        "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000294N000000000PAB/full/full/0/default.jpg": "5a7604ff85fa08722236d5fd1a29c0d39f526b2a011aa3a6d07c78fac1bed906",
+        "https://digitalarchive.npm.gov.tw/Collection/Detail/1875?dep=P": "f608efc5ad4d1a12ac9d9ca7b8c4c12c5e07f48846a9a2951840e6656f571d15",
+        "https://digitalarchive.npm.gov.tw/Integrate/GetJson?cid=1875&dept=P": "32acfb6334db45a2a075ca472a74c2405cd055d99f1a75da3e9b9e062d58bd42",
+        "https://iiifod.npm.gov.tw/iiif/2/C2A%2FC2A000313N000000000PAA/full/full/0/default.jpg": "246f0e39e9b04f386543038fc05d0e415b744f61632d550b1eafba8cd14e65da"
+      },
+      "note": "宋三件与明三件按画中服饰时代提供参考，制作纪年未核，不以人物生卒年替代；皆传世品，不设足迹。明初三帝翼善冠不据此建立官员乌纱帽例证，黄色龙袍不据此建立品色服例证。未重建现有对象，不写专题文字。"
+    }
+  ],
+  "schemaVersion": 1
+}

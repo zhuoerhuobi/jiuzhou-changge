@@ -1,0 +1,1188 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "cl-fg-nt-artifact-jiuyuangang",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "type": "artifact",
+      "name": "九原岗北朝墓人物壁画",
+      "validTime": {
+        "originalText": "北齐（依图像著录）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 550
+        },
+        "end": {
+          "era": "CE",
+          "year": 577
+        }
+      },
+      "claimIds": [
+        "cl-fg-nt-claim-jiuyuangang"
+      ],
+      "footprints": []
+    },
+    {
+      "id": "cl-fg-nt-artifact-bunian",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "type": "artifact",
+      "name": "步辇图卷",
+      "validTime": {
+        "originalText": "故宫著录为唐；有宋摹本等异说",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "保留馆方断代及研究提出的真迹、摹本分歧，不把画中641年历史场面当作画卷制作年。"
+      },
+      "claimIds": [
+        "cl-fg-nt-claim-bunian",
+        "cl-fg-nt-claim-bunian-catalogue",
+        "cl-fg-nt-claim-bunian-attribution"
+      ],
+      "footprints": []
+    },
+    {
+      "id": "cl-fg-nt-artifact-keshi",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "type": "artifact",
+      "name": "章怀太子墓客使图",
+      "validTime": {
+        "originalText": "唐，章怀太子墓壁画（图像著录706年）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 706
+        },
+        "end": {
+          "era": "CE",
+          "year": 706
+        }
+      },
+      "claimIds": [
+        "cl-fg-nt-claim-keshi"
+      ],
+      "footprints": []
+    },
+    {
+      "id": "cl-fg-nt-artifact-shuolie",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "type": "artifact",
+      "name": "章怀太子墓狩猎出行图",
+      "validTime": {
+        "originalText": "唐，章怀太子墓壁画",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "馆方网页仅标唐代；不将画中活动或文物出土年份当作制作年。"
+      },
+      "claimIds": [
+        "cl-fg-nt-claim-shuolie"
+      ],
+      "footprints": []
+    },
+    {
+      "id": "cl-fg-nt-artifact-nanliyong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "type": "artifact",
+      "name": "陶画彩男立俑（戴令言墓）",
+      "validTime": {
+        "originalText": "唐开元二年（714年）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 714
+        },
+        "end": {
+          "era": "CE",
+          "year": 714
+        }
+      },
+      "claimIds": [
+        "cl-fg-nt-claim-nanliyong"
+      ],
+      "footprints": []
+    },
+    {
+      "id": "cl-fg-nt-artifact-xinong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "type": "artifact",
+      "name": "陶戏弄俑",
+      "validTime": {
+        "originalText": "唐",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      },
+      "claimIds": [
+        "cl-fg-nt-claim-xinong"
+      ],
+      "footprints": []
+    },
+    {
+      "id": "cl-fg-nt-artifact-guobo-nan",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "type": "artifact",
+      "name": "陶男俑（中国国家博物馆）",
+      "validTime": {
+        "originalText": "唐（依馆方著录）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      },
+      "claimIds": [
+        "cl-fg-nt-claim-guobo-nan"
+      ],
+      "footprints": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-fg-nt-claim-jiuyuangang",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-jiuyuangang",
+      "statement": "宋丙玲《汉至唐服饰文化交流的考古学观察》称，九原岗北朝墓壁画中的武士、仪卫、侍从及女性均有穿着圆领窄袖袍的形象。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-yuanlingpao"
+      ],
+      "validTime": {
+        "originalText": "北齐（依图像著录）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 550
+        },
+        "end": {
+          "era": "CE",
+          "year": 577
+        }
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-jiuyuangang"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "研究对整组壁画的归纳，不将狩猎人物截取图的每个细节自行判读为服饰事实；狩猎局部不算独立图像对象。九原岗墓群Wikidata Q17163581当前无P625，暂不补造墓室坐标。"
+    },
+    {
+      "id": "cl-fg-nt-claim-bunian",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-bunian",
+      "statement": "宋丙玲《汉至唐服饰文化交流的考古学观察》以《步辇图》中吐蕃使臣禄东赞所穿小袖圆领锦袍为例，讨论朝廷赏赐蕃客袍带的服饰交流。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-yuanlingpao"
+      ],
+      "validTime": {
+        "originalText": "故宫著录为唐；有宋摹本等异说",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "保留馆方断代及研究提出的真迹、摹本分歧，不把画中641年历史场面当作画卷制作年。"
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-bunian"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "文章转述沈从文的判断；只记录已读宋丙玲文章，不伪称已读沈从文原著。原卷为传世品，不以画中长安场景增设足迹。"
+    },
+    {
+      "id": "cl-fg-nt-claim-bunian-catalogue",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-bunian",
+      "statement": "故宫博物院《阎立本步辇图卷》著录将此卷记为唐代阎立本作、绢本设色，画中前列三人为引见官员、吐蕃使臣禄东赞及穿白袍的内官。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "馆方断为唐",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。"
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-bunian-catalogue"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "作者与制作年代依此馆藏著录记录；不排除研究所论宋人摹本等异说。"
+    },
+    {
+      "id": "cl-fg-nt-claim-keshi",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-keshi",
+      "statement": "陕西历史博物馆《客使图》著录称，图中前三位为唐朝鸿胪寺官员，头戴笼冠，身着阔袖红袍、白裙，系绶带，足登朝天履。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-wuguan"
+      ],
+      "validTime": {
+        "originalText": "唐，章怀太子墓壁画（图像著录706年）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 706
+        },
+        "end": {
+          "era": "CE",
+          "year": 706
+        }
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-keshi"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "笼冠按既有武冠对象异名归入，不由图中官员身份推定为幞头或圆领袍。后列使者国属为馆方推断，本文不采其定论。暂未取得墓址P625，不用乾陵景区中心替代具体墓址。"
+    },
+    {
+      "id": "cl-fg-nt-claim-shuolie",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-shuolie",
+      "statement": "宋丙玲《汉至唐服饰文化交流的考古学观察》称，章怀太子墓《狩猎出行图》及过洞仪卫头戴幞头，身穿圆领窄袖袍，足蹬皂靴。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-yuanlingpao",
+        "cl-culture-futou"
+      ],
+      "validTime": {
+        "originalText": "唐，章怀太子墓壁画",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "馆方网页仅标唐代；不将画中活动或文物出土年份当作制作年。"
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-shuolie"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "馆方图像未核得开放许可，仅收外部图集；暂未取得墓址可靠坐标，不补造足迹。"
+    },
+    {
+      "id": "cl-fg-nt-claim-nanliyong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-nanliyong",
+      "statement": "故宫博物院《陶画彩男立俑》著录将此俑定为唐开元二年，称其头戴幞头，身穿圆领右衽衣，腰间系带，足穿高筒靴。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-yuanlingpao",
+        "cl-culture-futou"
+      ],
+      "validTime": {
+        "originalText": "唐开元二年（714年）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 714
+        },
+        "end": {
+          "era": "CE",
+          "year": 714
+        }
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-nanliyong"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "洛阳戴令言墓出土。只核到城市与墓名，不以城市中心冒充具体出土点。"
+    },
+    {
+      "id": "cl-fg-nt-claim-xinong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-xinong",
+      "statement": "故宫博物院《陶戏弄俑》著录称，俑头戴幞头，穿圆领窄袖长袍，腰系带，足穿靴，并据形象推测为参军戏俑。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-yuanlingpao",
+        "cl-culture-futou"
+      ],
+      "validTime": {
+        "originalText": "唐",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-xinong"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "俑的表演者身份为馆方推测，具体出土地未见著录。"
+    },
+    {
+      "id": "cl-fg-nt-claim-guobo-nan",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-guobo-nan",
+      "statement": "中国国家博物馆《陶男俑》著录称此俑着常服，并以幞头、圆领袍服及高制靴说明该装束，指出穿着者等级以袍色、纹饰、佩饰或质料区分。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-yuanlingpao",
+        "cl-culture-futou",
+        "cl-institution-pinse"
+      ],
+      "validTime": {
+        "originalText": "唐（依馆方著录）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-guobo-nan"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "只记录馆方对本件装束和服色制度的说明，不由照片颜色反推本俑的具体品级。出土地未见著录。"
+    },
+    {
+      "id": "cl-fg-nt-claim-bunian-attribution",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "subjectId": "cl-fg-nt-artifact-bunian",
+      "statement": "包铭新、崔圭顺《唐代礼官服色考——兼论〈步辇图〉的服色问题》在第113页列举《步辇图》为阎立本真迹、宋人摹本及对阎立本归属存疑的不同认识。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "传唐画；宋人摹本等说并存",
+        "precision": "unknown",
+        "certainty": "disputed",
+        "conversionBasis": "区分画中唐代场面与现存画卷制作年代；此处不裁定各说。"
+      },
+      "evidenceIds": [
+        "cl-fg-nt-evidence-bunian-attribution"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "只读到公开PDF首页，不将文中尚未展开的礼官服色结论录入。"
+    }
+  ],
+  "relations": [
+    {
+      "id": "cl-fg-nt-relation-jiuyuangang-culture-yuanlingpao",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-nt-artifact-jiuyuangang",
+      "claimIds": [
+        "cl-fg-nt-claim-jiuyuangang"
+      ],
+      "validTime": {
+        "originalText": "北齐（依图像著录）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 550
+        },
+        "end": {
+          "era": "CE",
+          "year": 577
+        }
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-bunian-culture-yuanlingpao",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-nt-artifact-bunian",
+      "claimIds": [
+        "cl-fg-nt-claim-bunian"
+      ],
+      "validTime": {
+        "originalText": "故宫著录为唐；有宋摹本等异说",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "保留馆方断代及研究提出的真迹、摹本分歧，不把画中641年历史场面当作画卷制作年。"
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-keshi-culture-wuguan",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-wuguan",
+      "toId": "cl-fg-nt-artifact-keshi",
+      "claimIds": [
+        "cl-fg-nt-claim-keshi"
+      ],
+      "validTime": {
+        "originalText": "唐，章怀太子墓壁画（图像著录706年）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 706
+        },
+        "end": {
+          "era": "CE",
+          "year": 706
+        }
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-shuolie-culture-yuanlingpao",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-nt-artifact-shuolie",
+      "claimIds": [
+        "cl-fg-nt-claim-shuolie"
+      ],
+      "validTime": {
+        "originalText": "唐，章怀太子墓壁画",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "馆方网页仅标唐代；不将画中活动或文物出土年份当作制作年。"
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-shuolie-culture-futou",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-futou",
+      "toId": "cl-fg-nt-artifact-shuolie",
+      "claimIds": [
+        "cl-fg-nt-claim-shuolie"
+      ],
+      "validTime": {
+        "originalText": "唐，章怀太子墓壁画",
+        "precision": "unknown",
+        "certainty": "approximate",
+        "conversionBasis": "馆方网页仅标唐代；不将画中活动或文物出土年份当作制作年。"
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-nanliyong-culture-yuanlingpao",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-nt-artifact-nanliyong",
+      "claimIds": [
+        "cl-fg-nt-claim-nanliyong"
+      ],
+      "validTime": {
+        "originalText": "唐开元二年（714年）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 714
+        },
+        "end": {
+          "era": "CE",
+          "year": 714
+        }
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-nanliyong-culture-futou",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-futou",
+      "toId": "cl-fg-nt-artifact-nanliyong",
+      "claimIds": [
+        "cl-fg-nt-claim-nanliyong"
+      ],
+      "validTime": {
+        "originalText": "唐开元二年（714年）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 714
+        },
+        "end": {
+          "era": "CE",
+          "year": 714
+        }
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-xinong-culture-yuanlingpao",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-nt-artifact-xinong",
+      "claimIds": [
+        "cl-fg-nt-claim-xinong"
+      ],
+      "validTime": {
+        "originalText": "唐",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-xinong-culture-futou",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-futou",
+      "toId": "cl-fg-nt-artifact-xinong",
+      "claimIds": [
+        "cl-fg-nt-claim-xinong"
+      ],
+      "validTime": {
+        "originalText": "唐",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-guobo-nan-culture-yuanlingpao",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yuanlingpao",
+      "toId": "cl-fg-nt-artifact-guobo-nan",
+      "claimIds": [
+        "cl-fg-nt-claim-guobo-nan"
+      ],
+      "validTime": {
+        "originalText": "唐（依馆方著录）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-guobo-nan-culture-futou",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-futou",
+      "toId": "cl-fg-nt-artifact-guobo-nan",
+      "claimIds": [
+        "cl-fg-nt-claim-guobo-nan"
+      ],
+      "validTime": {
+        "originalText": "唐（依馆方著录）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      }
+    },
+    {
+      "id": "cl-fg-nt-relation-guobo-nan-institution-pinse",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-institution-pinse",
+      "toId": "cl-fg-nt-artifact-guobo-nan",
+      "claimIds": [
+        "cl-fg-nt-claim-guobo-nan"
+      ],
+      "validTime": {
+        "originalText": "唐（依馆方著录）",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆藏著录或研究保留断代；朝代区间仅作近似纪年，不表示本件制作的精确年份。",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": {
+          "era": "CE",
+          "year": 907
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-fg-nt-source-dpm",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "title": "故宫博物院藏品著录",
+      "creators": [
+        "故宫博物院"
+      ],
+      "sourceType": "research",
+      "url": "https://www.dpm.org.cn/collections.html",
+      "rights": {
+        "checkedAt": "2026-11-10T15:58:29Z",
+        "notes": "只保存自行转述的短主张与定位；图像许可逐条核实，不从网页可访问性推定转载许可。"
+      }
+    },
+    {
+      "id": "cl-fg-nt-source-sxhm",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "title": "陕西历史博物馆藏品著录",
+      "creators": [
+        "陕西历史博物馆"
+      ],
+      "sourceType": "research",
+      "url": "https://www.sxhm.com/collections.html",
+      "rights": {
+        "checkedAt": "2026-11-10T15:58:29Z",
+        "notes": "只保存自行转述的短主张与定位；图像许可逐条核实，不从网页可访问性推定转载许可。"
+      }
+    },
+    {
+      "id": "cl-fg-nt-source-guobo",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "title": "中国国家博物馆藏品著录",
+      "creators": [
+        "中国国家博物馆"
+      ],
+      "sourceType": "research",
+      "url": "https://www.chnmuseum.cn/zp/",
+      "rights": {
+        "checkedAt": "2026-11-10T15:58:29Z",
+        "notes": "只保存自行转述的短主张与定位；图像许可逐条核实，不从网页可访问性推定转载许可。"
+      }
+    },
+    {
+      "id": "cl-fg-nt-source-commons",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "title": "Wikimedia Commons图像与许可记录",
+      "creators": [
+        "Wikimedia Commons contributors"
+      ],
+      "sourceType": "research",
+      "url": "https://commons.wikimedia.org/",
+      "rights": {
+        "checkedAt": "2026-11-10T15:58:29Z",
+        "notes": "只选文件页明示Public domain的古代二维作品数字复制，逐条保留文件页修订号和许可元数据。"
+      }
+    },
+    {
+      "id": "cl-fg-nt-source-bunian-study",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "title": "唐代礼官服色考——兼论《步辇图》的服色问题",
+      "creators": [
+        "包铭新",
+        "崔圭顺"
+      ],
+      "sourceType": "research",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/5060/T00113_00.pdf",
+      "rights": {
+        "checkedAt": "2026-11-10T15:58:29Z",
+        "notes": "只转述已读论文首页记载的作者归属与宋摹本争议；不保存论文正文，不据未读后文提取服色结论。"
+      }
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-fg-nt-edition-cssn",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-ln-source-song-bingling",
+      "label": "宋丙玲《汉至唐服饰文化交流的考古学观察》，中国社会科学报，2026年7月15日（网页读取2026-11-10）",
+      "url": "https://www.cssn.cn/skgz/bwyc/202607/t20260715_6059266.shtml"
+    },
+    {
+      "id": "cl-fg-nt-edition-bunian",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-dpm",
+      "label": "阎立本步辇图卷·故宫藏品网页（读取2026-11-10）",
+      "url": "https://www.dpm.org.cn/collection/paint/234620.html"
+    },
+    {
+      "id": "cl-fg-nt-edition-keshi",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-sxhm",
+      "label": "客使图·陕西历史博物馆藏品网页（读取2026-11-10）",
+      "url": "https://www.sxhm.com/collections/detail/468.html"
+    },
+    {
+      "id": "cl-fg-nt-edition-shuolie",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-sxhm",
+      "label": "狩猎出行图·陕西历史博物馆藏品网页（读取2026-11-10）",
+      "url": "https://www.sxhm.com/detail/515.html"
+    },
+    {
+      "id": "cl-fg-nt-edition-nanliyong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-dpm",
+      "label": "陶画彩男立俑（戴令言墓）·馆方藏品网页（读取2026-11-10）",
+      "url": "https://www.dpm.org.cn/collection/sculpture/230950.html"
+    },
+    {
+      "id": "cl-fg-nt-edition-xinong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-dpm",
+      "label": "陶戏弄俑·馆方藏品网页（读取2026-11-10）",
+      "url": "https://www.dpm.org.cn/collection/sculpture/229368.html"
+    },
+    {
+      "id": "cl-fg-nt-edition-guobo-nan",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-guobo",
+      "label": "陶男俑（中国国家博物馆）·馆方藏品网页（读取2026-11-10）",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252268.shtml"
+    },
+    {
+      "id": "cl-fg-nt-edition-jiuyuangang-1-license",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-commons",
+      "label": "File:Tomb of Northern Qi Dynasty in Jiuyuangang, Xinzhou, Mural 01 large.jpg · revision 1194738281",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1194738281"
+    },
+    {
+      "id": "cl-fg-nt-edition-jiuyuangang-2-license",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-commons",
+      "label": "File:Tomb of Northern Qi Dynasty in Jiuyuangang, Xinzhou, Mural 03.jpg · revision 1227224337",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1227224337"
+    },
+    {
+      "id": "cl-fg-nt-edition-bunian-1-license",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-commons",
+      "label": "File:Emperor Taizong gives an audience to the ambassador of Tibet.jpg · revision 1032630680",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1032630680"
+    },
+    {
+      "id": "cl-fg-nt-edition-keshi-1-license",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-commons",
+      "label": "File:Li Xian's tomb, ambassadors.jpg · revision 879641980",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=879641980"
+    },
+    {
+      "id": "cl-fg-nt-edition-bunian-study",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "sourceId": "cl-fg-nt-source-bunian-study",
+      "label": "故宫公开PDF，第113页（所取得文件仅含论文首页）",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/5060/T00113_00.pdf"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-fg-nt-evidence-jiuyuangang",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-jiuyuangang",
+      "editionId": "cl-fg-nt-edition-cssn",
+      "locator": "服饰形制的交融演进·段首“魏晋时期”",
+      "relation": "supports",
+      "url": "https://www.cssn.cn/skgz/bwyc/202607/t20260715_6059266.shtml"
+    },
+    {
+      "id": "cl-fg-nt-evidence-bunian",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-bunian",
+      "editionId": "cl-fg-nt-edition-cssn",
+      "locator": "服饰交融的主体差别·段首“统治者借助册封”",
+      "relation": "supports",
+      "url": "https://www.cssn.cn/skgz/bwyc/202607/t20260715_6059266.shtml"
+    },
+    {
+      "id": "cl-fg-nt-evidence-bunian-catalogue",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-bunian-catalogue",
+      "editionId": "cl-fg-nt-edition-bunian",
+      "locator": "阎立本步辇图卷·段首“《步辇图》卷”与“唐太宗面前站立三人”",
+      "relation": "supports",
+      "url": "https://www.dpm.org.cn/collection/paint/234620.html"
+    },
+    {
+      "id": "cl-fg-nt-evidence-keshi",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-keshi",
+      "editionId": "cl-fg-nt-edition-keshi",
+      "locator": "客使图·藏品介绍·段首“《客使图》位于章怀太子墓道东壁”",
+      "relation": "supports",
+      "url": "https://www.sxhm.com/collections/detail/468.html"
+    },
+    {
+      "id": "cl-fg-nt-evidence-shuolie",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-shuolie",
+      "editionId": "cl-fg-nt-edition-cssn",
+      "locator": "服饰形制的交融演进·段首“至隋唐一统”",
+      "relation": "supports",
+      "url": "https://www.cssn.cn/skgz/bwyc/202607/t20260715_6059266.shtml"
+    },
+    {
+      "id": "cl-fg-nt-evidence-nanliyong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-nanliyong",
+      "editionId": "cl-fg-nt-edition-nanliyong",
+      "locator": "藏品介绍·段首“男立俑头戴幞头”",
+      "relation": "supports",
+      "url": "https://www.dpm.org.cn/collection/sculpture/230950.html"
+    },
+    {
+      "id": "cl-fg-nt-evidence-xinong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-xinong",
+      "editionId": "cl-fg-nt-edition-xinong",
+      "locator": "藏品介绍·段首“俑头戴幞头”",
+      "relation": "supports",
+      "url": "https://www.dpm.org.cn/collection/sculpture/229368.html"
+    },
+    {
+      "id": "cl-fg-nt-evidence-guobo-nan",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-guobo-nan",
+      "editionId": "cl-fg-nt-edition-guobo-nan",
+      "locator": "藏品介绍·段首“此俑即着常服”",
+      "relation": "supports",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252268.shtml"
+    },
+    {
+      "id": "cl-fg-nt-evidence-bunian-attribution",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "claimId": "cl-fg-nt-claim-bunian-attribution",
+      "editionId": "cl-fg-nt-edition-bunian-study",
+      "locator": "第113页·段首“传阎立本《步辇图》”",
+      "relation": "supports",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/5060/T00113_00.pdf"
+    }
+  ],
+  "media": [
+    {
+      "id": "cl-fg-nt-link-jiuyuangang",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-jiuyuangang",
+      "kind": "article",
+      "pageUrl": "https://www.cssn.cn/skgz/bwyc/202607/t20260715_6059266.shtml",
+      "caption": "九原岗北朝墓人物壁画：馆方著录或研究。",
+      "creator": "宋丙玲",
+      "sourceId": "cl-ln-source-song-bingling"
+    },
+    {
+      "id": "cl-fg-nt-link-bunian",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-bunian",
+      "kind": "article",
+      "pageUrl": "https://www.dpm.org.cn/collection/paint/234620.html",
+      "caption": "步辇图卷：馆方著录或研究。",
+      "creator": "故宫博物院",
+      "sourceId": "cl-fg-nt-source-dpm"
+    },
+    {
+      "id": "cl-fg-nt-link-keshi",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-keshi",
+      "kind": "article",
+      "pageUrl": "https://www.sxhm.com/collections/detail/468.html",
+      "caption": "章怀太子墓客使图：馆方著录或研究。",
+      "creator": "陕西历史博物馆",
+      "sourceId": "cl-fg-nt-source-sxhm"
+    },
+    {
+      "id": "cl-fg-nt-link-shuolie",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-shuolie",
+      "kind": "article",
+      "pageUrl": "https://www.sxhm.com/detail/515.html",
+      "caption": "章怀太子墓狩猎出行图：馆方著录或研究。",
+      "creator": "陕西历史博物馆",
+      "sourceId": "cl-fg-nt-source-sxhm"
+    },
+    {
+      "id": "cl-fg-nt-link-nanliyong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-nanliyong",
+      "kind": "article",
+      "pageUrl": "https://www.dpm.org.cn/collection/sculpture/230950.html",
+      "caption": "陶画彩男立俑（戴令言墓）：馆方著录或研究。",
+      "creator": "故宫博物院",
+      "sourceId": "cl-fg-nt-source-dpm"
+    },
+    {
+      "id": "cl-fg-nt-link-xinong",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-xinong",
+      "kind": "article",
+      "pageUrl": "https://www.dpm.org.cn/collection/sculpture/229368.html",
+      "caption": "陶戏弄俑：馆方著录或研究。",
+      "creator": "故宫博物院",
+      "sourceId": "cl-fg-nt-source-dpm"
+    },
+    {
+      "id": "cl-fg-nt-link-guobo-nan",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-guobo-nan",
+      "kind": "article",
+      "pageUrl": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252268.shtml",
+      "caption": "陶男俑（中国国家博物馆）：馆方著录或研究。",
+      "creator": "中国国家博物馆",
+      "sourceId": "cl-fg-nt-source-guobo"
+    },
+    {
+      "id": "cl-fg-nt-media-jiuyuangang-1",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-jiuyuangang",
+      "kind": "scan",
+      "file": "media/clothing/jiuyuangang-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_01_large.jpg",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1194738281",
+      "caption": "九原岗北朝墓人物壁画长幅图。北齐，山西忻州。人物身份与服饰归类依宋丙玲研究；缩略图供定位，细部另见局部。",
+      "creator": "Paintings from Northern Qi Dynasty",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-nt-source-commons"
+    },
+    {
+      "id": "cl-fg-nt-media-jiuyuangang-2",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-jiuyuangang",
+      "kind": "scan",
+      "file": "media/clothing/jiuyuangang-2.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tomb_of_Northern_Qi_Dynasty_in_Jiuyuangang%2C_Xinzhou%2C_Mural_03.jpg",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1227224337",
+      "caption": "九原岗北朝墓人物壁画局部。北齐，山西忻州。图为骑乘人物局部；腿部受马体遮挡，不另计一件穿着像。",
+      "creator": "Paintings from Northern Qi Dynasty",
+      "license": "Public domain",
+      "primary": false,
+      "sourceId": "cl-fg-nt-source-commons"
+    },
+    {
+      "id": "cl-fg-nt-media-bunian-1",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-bunian",
+      "kind": "scan",
+      "file": "media/clothing/bunian-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Emperor_Taizong_gives_an_audience_to_the_ambassador_of_Tibet.jpg",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1032630680",
+      "caption": "《步辇图》卷。故宫博物院藏，馆方断唐、题阎立本作；作者与是否摹本有异说。图中含唐太宗、使臣及内官。",
+      "creator": "Yan Liben",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-nt-source-commons"
+    },
+    {
+      "id": "cl-fg-nt-media-keshi-1",
+      "createdAt": "2026-11-10T15:58:29Z",
+      "updatedAt": "2026-11-10T15:58:29Z",
+      "importBatchId": "cl-fg-nt-batch-v1",
+      "objectId": "cl-fg-nt-artifact-keshi",
+      "kind": "scan",
+      "file": "media/clothing/keshi-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Li_Xian%27s_tomb%2C_ambassadors.jpg",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=879641980",
+      "caption": "章怀太子墓《客使图》。唐，陕西乾县，陕西历史博物馆藏。图中含鸿胪寺官员及来使。",
+      "creator": "Unknown Tang-era tomb artist",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-nt-source-commons"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-fg-nt-batch-v1",
+      "importedAt": "2026-11-10T15:58:29Z",
+      "method": "逐件阅读馆方藏品网页与宋丙玲已公开研究；AI辅助自行转述；Commons API核对图像、许可、文件页固定修订号与原图尺寸，图片独立人工核看，不以看图推断代替著录。",
+      "inputs": {
+        "cssn.html": "365e25c21b8449b9d62643378f1982d0185c3f82159dca9881699632adf29238",
+        "bunian.txt": "704a06683e118ae747253762b0114f702c61ab1c85317505407765297645c985",
+        "keshi.html": "35d93261293835fb897354c7f60d8b005dfaf8af03de79b3c1fed97bdd6a5c83",
+        "shuolie.html": "4ba8b919d9cf3932f88466fa6e2e26b949b8f3671f352d1d6ed7b8b87613abea",
+        "nanliyong.html": "09903471c76fdfc78a48164701bbc204d729d37f45df97aa0640037405573969",
+        "dpm-xinong.html": "1a3b44a4f889f1f8311eb92d105b8143ed63ca441b47e81f8c57debf9eb0764f",
+        "guobo-nan.html": "b412cc30bc6f6f0dc6b6ea3a35c9052bba20efd7bea94c1652b9f306d96725e3",
+        "selected-images.json": "d159a9e6374a86b03f5d04a02eeb964329b7f82de714b42331374bfeecd1f55b",
+        "jiuyuangang-full-metadata.json": "132417cd6a78935c8254c83b304e30ec01c3ad7fba0cfcd7b8f8fe0f8d41a185",
+        "wd-jiuyuangang.json": "86006ef0170741d2b1a72dd3ae705b04fdc6ed3caf7b96266b55838f231c77b0",
+        "bunian-fuse.pdf": "6f91e8d3b12b8ea607d8578881ba3a796537520eaa64e2414c7950be993d0fe9",
+        "jiuyuangang-03-metadata.json": "274b9917526032037d94454a2351a941be127295f4bf59f9d7a8ed68b93c87e6"
+      },
+      "note": "第一优先级初批；新增7件图像对象，4张开放许可图片（九原岗长幅图及1张局部、步辇图、客使图）与7条著录/研究链接。狩猎出行图、戴令言墓男立俑、陶戏弄俑、国博陶男俑仅收外链，馆方图许可未明。九原岗骑乘局部的腿部受马体遮挡，不满足无遮挡全身要求，不计独立穿着像。具体出土地点无可靠坐标不补造；步辇图不以历史场面纪年等同制作年代。"
+    }
+  ]
+}
