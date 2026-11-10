@@ -14,7 +14,6 @@
 .spine-era-cell.is-current { fill: var(--ochre); fill-opacity: 0.15; }
 .spine-era-rule { stroke: var(--ink-3); stroke-width: 1; stroke-opacity: 0.5; }
 .spine-bands rect { fill-opacity: 0.8; }
-.spine-bands rect.is-period { fill-opacity: 0.42; }
 .spine-bands rect.is-plural { fill: var(--ink-3); fill-opacity: 0.5; }
 .spine-band-hit { fill: transparent; }
 .spine-band-focus { fill: none; stroke: var(--zhu); stroke-width: 1.2; pointer-events: none; }

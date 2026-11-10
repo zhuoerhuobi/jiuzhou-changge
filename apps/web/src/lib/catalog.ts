@@ -83,24 +83,31 @@ export function eraHeading(chronology: Chronology | null, year: number) {
   return eraAt(chronology?.eras, year)?.name || '';
 }
 
-/** 一段存续者不变的区间。 */
+/** 一段存续者不变的区间，起止年都含在内。 */
 export interface BandSlice { start: number; end: number; entries: ChronologyEntry[] }
-/** 条带的一段：只有一家存续时是这一家；并立时相邻区间合成一段，slices 记各小段的存续者。 */
+/** 条带的一段（起止年含在内）：只有一家存续时是这一家；并立时相邻区间合成一段，slices 记各小段的存续者。 */
 export interface BandSegment { start: number; end: number; plural: boolean; slices: BandSlice[] }
 
-/** 条带分段：只有一家存续的区间用它的颜色，并立的区间不分家，合成一条。先后不表示正统。 */
+const nextYear = (year: number) => (year === -1 ? 1 : year + 1);
+const previousYear = (year: number) => (year === 1 ? -1 : year - 1);
+
+/**
+ * 条带分段：只有一家存续的区间用它的颜色；多家并立，或处在春秋、十六国等并立时期（period）的区间不分家，合成一条。
+ * 条目年份含首含尾，与 activeEntries 一致。先后不表示正统。
+ */
 export function layoutBands(entries: ChronologyEntry[]) {
   const sorted = [...entries].sort((a, b) => a.startYear - b.startYear || b.endYear - a.endYear);
-  const points = [...new Set(sorted.flatMap(entry => [entry.startYear, entry.endYear]))].sort((a, b) => a - b);
+  /* 每家覆盖 [起年, 止年的下一年)，按这些边界切段 */
+  const points = [...new Set(sorted.flatMap(entry => [entry.startYear, nextYear(entry.endYear)]))].sort((a, b) => a - b);
   const segments: BandSegment[] = [];
   for (let index = 0; index < points.length - 1; index += 1) {
     const start = points[index];
-    const end = points[index + 1];
-    const active = sorted.filter(entry => entry.startYear <= start && entry.endYear >= end);
+    const end = previousYear(points[index + 1]);
+    const active = sorted.filter(entry => entry.startYear <= start && end <= entry.endYear);
     if (!active.length) continue;
-    const plural = active.length > 1;
+    const plural = active.length > 1 || active[0].kind === 'period';
     const previous = segments[segments.length - 1];
-    if (previous && previous.end === start && previous.plural === plural && (plural || previous.slices[0].entries[0] === active[0])) {
+    if (previous && nextYear(previous.end) === start && previous.plural === plural && (plural || previous.slices[0].entries[0] === active[0])) {
       previous.end = end;
       const last = previous.slices[previous.slices.length - 1];
       if (last.entries.length === active.length && last.entries.every((entry, at) => entry === active[at])) last.end = end;

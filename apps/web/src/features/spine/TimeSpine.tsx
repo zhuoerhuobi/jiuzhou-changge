@@ -178,15 +178,15 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
               </g>;
             })}
           </g>
-          {/* 条带：一家存续时用它的矿彩；并立时合成一条墨色，悬停列出这一小段的各家 */}
+          {/* 条带：一家存续时用它的矿彩；并立时合成一条墨色，悬停列出这一小段的各家。年份含首含尾，右缘画到止年的下一年 */}
           <g className="spine-bands">
             {bands.filter(segment => inLens(segment.start, segment.end)).map(segment => {
               const x = clipX(scale.toX(segment.start));
-              const w = Math.max(0.8, clipX(scale.toX(segment.end)) - x - 0.5);
+              const w = Math.max(0.8, clipX(scale.toX(stepYear(segment.end, 1))) - x - 0.5);
               if (!segment.plural) {
                 const entry = segment.slices[0].entries[0];
                 return <rect key={`${entry.id}-${segment.start}`} x={x} y={BAND_TOP} width={w} height={BAND_HEIGHT}
-                  style={{ fill: pigments[pigmentIndex(entry.name)] }} className={entry.kind === 'period' ? 'is-period' : undefined}>
+                  style={{ fill: pigments[pigmentIndex(entry.name)] }}>
                   <title>{`${entry.name} ${compactYear(entry.startYear)}—${compactYear(entry.endYear)}${entry.note ? `\n${entry.note}` : ''}`}</title>
                 </rect>;
               }
@@ -194,15 +194,15 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
                 <rect x={x} y={BAND_TOP} width={w} height={BAND_HEIGHT} className="is-plural" />
                 {segment.slices.filter(slice => inLens(slice.start, slice.end)).map(slice => {
                   const sx = clipX(scale.toX(slice.start));
-                  return <rect key={slice.start} x={sx} y={BAND_TOP} width={Math.max(0, clipX(scale.toX(slice.end)) - sx)} height={BAND_HEIGHT} className="spine-band-hit">
-                    <title>{`${slice.entries.map(entry => entry.name).join('、')}\n${compactYear(slice.start)}—${compactYear(slice.end)}`}</title>
+                  return <rect key={slice.start} x={sx} y={BAND_TOP} width={Math.max(0, clipX(scale.toX(stepYear(slice.end, 1))) - sx)} height={BAND_HEIGHT} className="spine-band-hit">
+                    <title>{slice.entries.map(entry => `${entry.name} ${compactYear(entry.startYear)}—${compactYear(entry.endYear)}`).join('\n')}</title>
                   </rect>;
                 })}
               </g>;
             })}
             {chronology.entries.filter(entry => entry.objectId && entry.objectId === focusId && inLens(entry.startYear, entry.endYear)).map(entry => {
               const x = clipX(scale.toX(entry.startYear));
-              return <rect key={`focus-${entry.id}`} x={x} y={BAND_TOP} width={Math.max(0.8, clipX(scale.toX(entry.endYear)) - x - 0.5)} height={BAND_HEIGHT} className="spine-band-focus" />;
+              return <rect key={`focus-${entry.id}`} x={x} y={BAND_TOP} width={Math.max(0.8, clipX(scale.toX(stepYear(entry.endYear, 1))) - x - 0.5)} height={BAND_HEIGHT} className="spine-band-focus" />;
             })}
           </g>
           {lens && <g className="spine-ticks">
