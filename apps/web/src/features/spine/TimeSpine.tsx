@@ -78,7 +78,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     if (lens) return linearScale(lens, 6, width - 12);
     return chronology ? eraScale(chronology, 6, width - 12) : null;
   }, [chronology, width, lens]);
-  const layout = useMemo(() => chronology ? layoutBands(chronology.entries) : null, [chronology]);
+  const bands = useMemo(() => chronology ? layoutBands(chronology.entries) : null, [chronology]);
   const clamp = (value: number) => Math.max(minYear, Math.min(maxYear, value === 0 ? 1 : value));
   const inLens = (start: number, end: number) => !lens || (end >= lens.start && start <= lens.end);
 
@@ -163,9 +163,6 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     return result;
   }, [lens, scale, width]);
 
-  const trackCount = layout?.trackCount || 1;
-  const gap = 1;
-  const trackHeight = (BAND_HEIGHT - gap * (trackCount - 1)) / trackCount;
   const cursorX = scale ? scale.toX(year) + (lens ? scale.toX(year + 1) - scale.toX(year) : 0) / 2 : 0;
   const currentEra = eraAt(chronology?.eras, year);
   const x0 = 6;
@@ -184,7 +181,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
         onPointerDown={onPointerDown} onPointerMove={onPointerMove} onWheel={onWheel}
         onDoubleClick={event => { if (!lens) { const at = yearAt(event); if (at !== null) onLens(eraRange(at)); } }}
         onPointerUp={() => { dragging.current = false; }} onPointerLeave={() => setHover(null)} onKeyDown={onKeyDown}>
-        {chronology && scale && layout && <>
+        {chronology && scale && bands && <>
           {/* 朝代分格：每段一格，深浅相间、竖线分隔，当前朝代染赭 */}
           <g className="spine-eras">
             {chronology.eras.map((era, index) => {
@@ -200,11 +197,13 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
             })}
           </g>
           <g className="spine-bands">
-            {layout.segments.filter(segment => inLens(segment.start, segment.end)).map(segment => {
+            {bands.filter(segment => inLens(segment.start, segment.end)).map(segment => {
               const x = clipX(scale.toX(segment.start));
               const w = Math.max(0.8, clipX(scale.toX(segment.end)) - x - 0.5);
-              const y = segment.full ? BAND_TOP : BAND_TOP + segment.track * (trackHeight + gap);
-              const h = segment.full ? BAND_HEIGHT : trackHeight;
+              /* 并立家数多时行距收窄，保证每行都有高度 */
+              const gap = Math.min(1, BAND_HEIGHT / segment.rows / 4);
+              const h = (BAND_HEIGHT - gap * (segment.rows - 1)) / segment.rows;
+              const y = BAND_TOP + segment.row * (h + gap);
               const multi = segment.entry.kind === 'period';
               const focused = Boolean(segment.entry.objectId && segment.entry.objectId === focusId);
               return <rect key={`${segment.entry.id}-${segment.start}`} x={x} y={y} width={w} height={h}

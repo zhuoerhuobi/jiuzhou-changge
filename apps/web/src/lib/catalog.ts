@@ -83,9 +83,13 @@ export function eraHeading(chronology: Chronology | null, year: number) {
   return eraAt(chronology?.eras, year)?.name || '';
 }
 
-export interface BandSegment { entry: ChronologyEntry; start: number; end: number; track: number; full: boolean }
+/** row：本区间内自上而下的行；rows：本区间并立的家数。 */
+export interface BandSegment { entry: ChronologyEntry; start: number; end: number; row: number; rows: number }
 
-/** 并立政权分轨：只有一家存续的区间通栏显示，多家并立时按先后分轨。轨序不表示正统。 */
+/**
+ * 并立政权分行：每个区间按并立家数均分条带，只有一家存续时通栏。
+ * 行序沿用按先后分配的轨道，后起者接续前代的位置；行序不表示正统。
+ */
 export function layoutBands(entries: ChronologyEntry[]) {
   const sorted = [...entries].sort((a, b) => a.startYear - b.startYear || b.endYear - a.endYear);
   const ends: number[] = [];
@@ -98,18 +102,21 @@ export function layoutBands(entries: ChronologyEntry[]) {
   }
   const points = [...new Set(sorted.flatMap(entry => [entry.startYear, entry.endYear]))].sort((a, b) => a - b);
   const segments: BandSegment[] = [];
+  const last = new Map<ChronologyEntry, BandSegment>();
   for (let index = 0; index < points.length - 1; index += 1) {
     const start = points[index];
     const end = points[index + 1];
-    const active = sorted.filter(entry => entry.startYear <= start && entry.endYear >= end);
-    for (const entry of active) {
-      const full = active.length === 1;
-      const previous = [...segments].reverse().find(segment => segment.entry === entry);
-      if (previous && previous.end === start && previous.full === full) previous.end = end;
-      else segments.push({ entry, start, end, track: tracks.get(entry) || 0, full });
-    }
+    const active = sorted.filter(entry => entry.startYear <= start && entry.endYear >= end)
+      .sort((a, b) => (tracks.get(a) || 0) - (tracks.get(b) || 0));
+    active.forEach((entry, row) => {
+      const previous = last.get(entry);
+      if (previous && previous.end === start && previous.row === row && previous.rows === active.length) { previous.end = end; return; }
+      const segment = { entry, start, end, row, rows: active.length };
+      segments.push(segment);
+      last.set(entry, segment);
+    });
   }
-  return { segments, trackCount: Math.max(1, ends.length) };
+  return segments;
 }
 
 /** 王朝导航比例：每段按权重分得宽度，段内按年份线性，不表示王朝独占天下。 */

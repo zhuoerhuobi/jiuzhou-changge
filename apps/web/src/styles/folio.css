@@ -39,7 +39,8 @@
 .folio-actions { display: flex; align-items: center; gap: 18px; margin: 0; padding: 12px 30px 14px; border-top: 1px solid var(--rule); }
 .folio-actions:empty { display: none; }
 
-/* 版本条：本库各段记录的覆盖年代，点一段转到那一年 */
+/* 版本条：本库各段记录的覆盖年代，点一段转到那一年；置于概要最前 */
+.versions { margin: 0 0 18px; }
 .versions-head { display: flex; justify-content: space-between; gap: 8px; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.08em; color: var(--ink-3); }
 .versions svg { display: block; width: 100%; height: 26px; margin-top: 6px; }
 .versions rect:not(.is-on) { cursor: pointer; }
