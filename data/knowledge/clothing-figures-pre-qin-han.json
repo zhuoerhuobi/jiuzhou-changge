@@ -290,6 +290,143 @@
       "claimIds": [
         "cl-fg-qh-claim-cma-151497"
       ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-mawangdui-banner",
+      "createdAt": "2026-11-10T23:06:44.940625+00:00",
+      "updatedAt": "2026-11-10T23:06:44.940625+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "type": "artifact",
+      "name": "马王堆一号汉墓T形帛画",
+      "externalIds": {
+        "commonsPageId": "35196310",
+        "commonsFile": "File:Mawangdui silk banner from tomb no1.jpg"
+      },
+      "validTime": {
+        "originalText": "circa 168 BC",
+        "start": {
+          "era": "BCE",
+          "year": 168
+        },
+        "precision": "year",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页文物日期约前168年；不将上传年、发掘年或数字展厅年代当制作年。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-mawangdui-banner"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-commons-29716076",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "type": "artifact",
+      "name": "人物御龙帛画",
+      "externalIds": {
+        "commonsPageId": "29716076",
+        "commonsFile": "File:Figure Driving a Dragon - Google Art Project.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名为Figure Driving a Dragon，日期字段记前475至前221年；图源记Google Cultural Institute（SAFcDilMMbW6pA）。",
+        "start": {
+          "era": "BCE",
+          "year": 475
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页文物年代换算，摄影时间、上传年、展览日期及人物在位年不当作制作年；文件页未核的馆号与更精确制作年代保持未核。",
+        "end": {
+          "era": "BCE",
+          "year": 221
+        }
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-commons-29716076"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-commons-51852582",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "type": "artifact",
+      "name": "打虎亭汉墓宴饮场景壁画",
+      "externalIds": {
+        "commonsPageId": "51852582",
+        "commonsFile": "File:Mural Painting of a Banquet Scene from the Han Dynasty Tomb of Ta-hu-t'ing.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明记此为河南打虎亭汉墓的东汉晚期宴饮、舞乐与百戏场景壁画，日期字段记25至220年；图片来源记Chinaculture.org。",
+        "start": {
+          "era": "CE",
+          "year": 25
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页文物年代换算，摄影时间、上传年、展览日期及人物在位年不当作制作年；文件页未核的馆号与更精确制作年代保持未核。",
+        "end": {
+          "era": "CE",
+          "year": 220
+        }
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-commons-51852582"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-commons-140552650",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "type": "artifact",
+      "name": "阳陵彩绘陶武士俑头部",
+      "externalIds": {
+        "commonsPageId": "140552650",
+        "commonsFile": "File:Painted earthenware tomb figurine of a warrior. From the tomb of Emperor Jing (reigned 157 BC - 141 BC). Yangling Mausoleum, Xianyang, Shaanxi, China.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明记此彩绘陶武士俑出自汉景帝陵（阳陵），藏阳陵博物院，并曾于纽约大都会艺术博物馆Age of Empires展览展出；文物年代记西汉前140年。",
+        "start": {
+          "era": "BCE",
+          "year": 140
+        },
+        "precision": "year",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页文物年代换算，摄影时间、上传年、展览日期及人物在位年不当作制作年；文件页未核的馆号与更精确制作年代保持未核。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-commons-140552650"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-commons-188369009",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "type": "artifact",
+      "name": "人物龙凤帛画",
+      "externalIds": {
+        "commonsPageId": "188369009",
+        "commonsFile": "File:Silk Painting Featuring Figure, Dragon and Phoenix.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名为Silk Painting Featuring Figure, Dragon and Phoenix，说明记为陈家大山楚墓出土的战国晚期帛画，日期字段给约前476至前221年，图源记Google Arts & Culture。",
+        "start": {
+          "era": "BCE",
+          "year": 476
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页文物年代换算，摄影时间、上传年、展览日期及人物在位年不当作制作年；文件页未核的馆号与更精确制作年代保持未核。",
+        "end": {
+          "era": "BCE",
+          "year": 221
+        }
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-commons-188369009"
+      ]
     }
   ],
   "claims": [
@@ -442,6 +579,81 @@
         "cl-fg-qh-evidence-cma-151497"
       ],
       "qualifiers": "馆方 creation_date_earliest/latest 为 -200/-100，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-qh-claim-mawangdui-banner",
+      "createdAt": "2026-11-10T23:06:44.940625+00:00",
+      "updatedAt": "2026-11-10T23:06:44.940625+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "subjectId": "cl-fg-qh-artifact-mawangdui-banner",
+      "statement": "维基共享资源《Mawangdui silk banner from tomb no1.jpg》将图像记为马王堆一号汉墓T形帛画，文物年代约前168年；文件说明将画中人物记为辛追及侍女、官吏等，图源为湖南省博物馆马王堆汉墓数字展厅的截图拼接。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-mawangdui-banner"
+      ],
+      "qualifiers": "文件页材料说法不冒充馆方独立考证；未核原馆藏号与具体墓位坐标，不以文件页拍摄/展示点GPS冒充墓址。"
+    },
+    {
+      "id": "cl-fg-qh-claim-commons-29716076",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "subjectId": "cl-fg-qh-artifact-commons-29716076",
+      "statement": "维基共享资源《Figure Driving a Dragon - Google Art Project.jpg》文件题名为Figure Driving a Dragon，日期字段记前475至前221年；图源记Google Cultural Institute（SAFcDilMMbW6pA）。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-commons-29716076"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：-0475/-0221。人物身份及衣着不凭图推断。"
+    },
+    {
+      "id": "cl-fg-qh-claim-commons-51852582",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "subjectId": "cl-fg-qh-artifact-commons-51852582",
+      "statement": "维基共享资源《Mural Painting of a Banquet Scene from the Han Dynasty Tomb of Ta-hu-t'ing.jpg》文件说明记此为河南打虎亭汉墓的东汉晚期宴饮、舞乐与百戏场景壁画，日期字段记25至220年；图片来源记Chinaculture.org。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-commons-51852582"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：25–220。人物身份及衣着不凭图推断。"
+    },
+    {
+      "id": "cl-fg-qh-claim-commons-140552650",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "subjectId": "cl-fg-qh-artifact-commons-140552650",
+      "statement": "维基共享资源《Painted earthenware tomb figurine of a warrior. From the tomb of Emperor Jing (reigned 157 BC - 141 BC). Yangling Mausoleum, Xianyang, Shaanxi, China.jpg》文件说明记此彩绘陶武士俑出自汉景帝陵（阳陵），藏阳陵博物院，并曾于纽约大都会艺术博物馆Age of Empires展览展出；文物年代记西汉前140年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-commons-140552650"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：2017-05-03 12:39:35。人物身份及衣着不凭图推断。"
+    },
+    {
+      "id": "cl-fg-qh-claim-commons-188369009",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "subjectId": "cl-fg-qh-artifact-commons-188369009",
+      "statement": "维基共享资源《Silk Painting Featuring Figure, Dragon and Phoenix.jpg》文件题名为Silk Painting Featuring Figure, Dragon and Phoenix，说明记为陈家大山楚墓出土的战国晚期帛画，日期字段给约前476至前221年，图源记Google Arts & Culture。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-commons-188369009"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：Late Warring States Period (c. 476 – 221 BCE)。人物身份及衣着不凭图推断。"
     }
   ],
   "evidence": [
@@ -554,6 +766,61 @@
       "locator": "馆藏号1983.6·对象151497·题名、年代、材质与藏处字段",
       "relation": "supports",
       "url": "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1983.6"
+    },
+    {
+      "id": "cl-fg-qh-evidence-mawangdui-banner",
+      "createdAt": "2026-11-10T23:06:44.940625+00:00",
+      "updatedAt": "2026-11-10T23:06:44.940625+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "claimId": "cl-fg-qh-claim-mawangdui-banner",
+      "editionId": "cl-fg-qh-edition-mawangdui-banner",
+      "locator": "File:Mawangdui silk banner from tomb no1.jpg·ObjectName、Description、Date、Source与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1005447975"
+    },
+    {
+      "id": "cl-fg-qh-evidence-commons-29716076",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "claimId": "cl-fg-qh-claim-commons-29716076",
+      "editionId": "cl-fg-qh-edition-commons-29716076",
+      "locator": "File:Figure Driving a Dragon - Google Art Project.jpg·ObjectName、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1229079558"
+    },
+    {
+      "id": "cl-fg-qh-evidence-commons-51852582",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "claimId": "cl-fg-qh-claim-commons-51852582",
+      "editionId": "cl-fg-qh-edition-commons-51852582",
+      "locator": "File:Mural Painting of a Banquet Scene from the Han Dynasty Tomb of Ta-hu-t'ing.jpg·ObjectName、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1266325198"
+    },
+    {
+      "id": "cl-fg-qh-evidence-commons-140552650",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "claimId": "cl-fg-qh-claim-commons-140552650",
+      "editionId": "cl-fg-qh-edition-commons-140552650",
+      "locator": "File:Painted earthenware tomb figurine of a warrior. From the tomb of Emperor Jing (reigned 157 BC - 141 BC). Yangling Mausoleum, Xianyang, Shaanxi, China.jpg·ObjectName、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1173847596"
+    },
+    {
+      "id": "cl-fg-qh-evidence-commons-188369009",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "claimId": "cl-fg-qh-claim-commons-188369009",
+      "editionId": "cl-fg-qh-edition-commons-188369009",
+      "locator": "File:Silk Painting Featuring Figure, Dragon and Phoenix.jpg·ObjectName、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1205229278"
     }
   ],
   "sources": [
@@ -580,6 +847,15 @@
         "克利夫兰艺术博物馆"
       ],
       "url": "https://openaccess-api.clevelandart.org/api/artworks/"
+    },
+    {
+      "id": "cl-fg-qh-source-commons",
+      "createdAt": "2026-11-10T23:06:44.940625+00:00",
+      "updatedAt": "2026-11-10T23:06:44.940625+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "title": "Wikimedia Commons先秦两汉文物图像说明及许可",
+      "sourceType": "other",
+      "url": "https://commons.wikimedia.org/"
     }
   ],
   "editions": [
@@ -682,6 +958,51 @@
       "label": "克利夫兰艺术博物馆官方API快照，馆藏号1983.6",
       "publisher": "克利夫兰艺术博物馆",
       "url": "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1983.6"
+    },
+    {
+      "id": "cl-fg-qh-edition-mawangdui-banner",
+      "createdAt": "2026-11-10T23:06:44.940625+00:00",
+      "updatedAt": "2026-11-10T23:06:44.940625+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "sourceId": "cl-fg-qh-source-commons",
+      "label": "File:Mawangdui silk banner from tomb no1.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1005447975"
+    },
+    {
+      "id": "cl-fg-qh-edition-commons-29716076",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "sourceId": "cl-fg-qh-source-commons",
+      "label": "File:Figure Driving a Dragon - Google Art Project.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1229079558"
+    },
+    {
+      "id": "cl-fg-qh-edition-commons-51852582",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "sourceId": "cl-fg-qh-source-commons",
+      "label": "File:Mural Painting of a Banquet Scene from the Han Dynasty Tomb of Ta-hu-t'ing.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1266325198"
+    },
+    {
+      "id": "cl-fg-qh-edition-commons-140552650",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "sourceId": "cl-fg-qh-source-commons",
+      "label": "File:Painted earthenware tomb figurine of a warrior. From the tomb of Emperor Jing (reigned 157 BC - 141 BC). Yangling Mausoleum, Xianyang, Shaanxi, China.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1173847596"
+    },
+    {
+      "id": "cl-fg-qh-edition-commons-188369009",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "sourceId": "cl-fg-qh-source-commons",
+      "label": "File:Silk Painting Featuring Figure, Dragon and Phoenix.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1205229278"
     }
   ],
   "media": [
@@ -1020,6 +1341,86 @@
       "license": "CC0",
       "primary": true,
       "sourceId": "cl-fg-qh-source-cma"
+    },
+    {
+      "id": "cl-fg-qh-media-mawangdui-banner-1",
+      "createdAt": "2026-11-10T23:06:44.940625+00:00",
+      "updatedAt": "2026-11-10T23:06:44.940625+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "objectId": "cl-fg-qh-artifact-mawangdui-banner",
+      "kind": "scan",
+      "file": "media/clothing/fg-qh-mawangdui-banner-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mawangdui_silk_banner_from_tomb_no1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1005447975",
+      "caption": "马王堆一号汉墓T形帛画。文件页断约前168年；图像由湖南省博物馆数字展厅截图拼接。",
+      "creator": "anonymous",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-commons"
+    },
+    {
+      "id": "cl-fg-qh-media-commons-29716076-1",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "objectId": "cl-fg-qh-artifact-commons-29716076",
+      "kind": "scan",
+      "file": "media/clothing/fg-qh-commons-29716076-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Figure_Driving_a_Dragon_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1229079558",
+      "caption": "人物御龙帛画。文物说明及年代依文件页著录，未以摄影日期作制作年。",
+      "creator": "Unknown",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-commons"
+    },
+    {
+      "id": "cl-fg-qh-media-commons-51852582-1",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "objectId": "cl-fg-qh-artifact-commons-51852582",
+      "kind": "scan",
+      "file": "media/clothing/fg-qh-commons-51852582-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Mural_Painting_of_a_Banquet_Scene_from_the_Han_Dynasty_Tomb_of_Ta-hu-t%27ing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1266325198",
+      "caption": "打虎亭汉墓宴饮场景壁画。文物说明及年代依文件页著录，未以摄影日期作制作年。",
+      "creator": "Unknown author Unknown author",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-commons"
+    },
+    {
+      "id": "cl-fg-qh-media-commons-140552650-1",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "objectId": "cl-fg-qh-artifact-commons-140552650",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-commons-140552650-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Painted_earthenware_tomb_figurine_of_a_warrior._From_the_tomb_of_Emperor_Jing_%28reigned_157_BC_-_141_BC%29._Yangling_Mausoleum%2C_Xianyang%2C_Shaanxi%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1173847596",
+      "caption": "阳陵彩绘陶武士俑头部局部，非完整立像。文件说明的文物年代为前140年；2017年为摄影时间。",
+      "creator": "James Glazier",
+      "license": "CC BY-SA 2.0",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-commons"
+    },
+    {
+      "id": "cl-fg-qh-media-commons-188369009-1",
+      "createdAt": "2026-11-10T23:10:49.971094+00:00",
+      "updatedAt": "2026-11-10T23:10:49.971094+00:00",
+      "importBatchId": "cl-fg-qh-commons-supplement-v1",
+      "objectId": "cl-fg-qh-artifact-commons-188369009",
+      "kind": "scan",
+      "file": "media/clothing/fg-qh-commons-188369009-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Silk_Painting_Featuring_Figure%2C_Dragon_and_Phoenix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1205229278",
+      "caption": "人物龙凤帛画。文物说明及年代依文件页著录，未以摄影日期作制作年。",
+      "creator": "Unknown author Unknown author",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-commons"
     }
   ],
   "batches": [
@@ -1037,9 +1438,78 @@
         "https://collectionapi.metmuseum.org/public/collection/v1/objects/52552": "08a240cccafe78d3a92b33d7564ffd670512a0b33d8594560ce3f3342d9049c3",
         "https://collectionapi.metmuseum.org/public/collection/v1/objects/53959": "b0b1d0effe577e409bd746e2d2bbf4395d0a7f7b19044f2ab46e4eca01de514b",
         "https://openaccess-api.clevelandart.org/api/artworks/1938.12": "f3d6068945f434561ee7b71280de85a01ab24f462f56bb52cd936db0330998ea",
-        "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1983.6": "0684bca66d5ff037af32c3838b4006572796ef7e26e42440f5c42c0ae599b306"
+        "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1983.6": "0684bca66d5ff037af32c3838b4006572796ef7e26e42440f5c42c0ae599b306",
+        "WebP media/clothing/fg-qh-met-39523-1.webp": "f91718d320db1a6dc3aefde4a594f17fd21db428cf6021d73824ded34894daf3",
+        "WebP media/clothing/fg-qh-met-39523-2.webp": "bb88eb394619b5587f0aee946de22666b95a8cd90ff5e719c48a74c98db055f5",
+        "WebP media/clothing/fg-qh-met-39523-3.webp": "08e94909a20425468e4276bdc977a845263d03a234f0643cb28fa34ff8d2c7c7",
+        "WebP media/clothing/fg-qh-met-42178-1.webp": "2ee785e78e26deab9885fcebae6a6249646f5e3875083c60e769414ad2dea393",
+        "WebP media/clothing/fg-qh-met-42178-2.webp": "30180f366218cfcced7c6a6b78a2d15b231643178cd664cca2dfb79fbf50ca23",
+        "WebP media/clothing/fg-qh-met-42178-3.webp": "8bbd7daa3654f656bef1d6384cce4b1ad78970e875ff767f230c91e027560fc6",
+        "WebP media/clothing/fg-qh-met-44410-1.webp": "27170de022cc1f729f02d6b699d0958a6ffffd3b58981882a36d492a7e987145",
+        "WebP media/clothing/fg-qh-met-44410-2.webp": "b53c7e5993494ce6d1a6214a7341403622f8412a748842fbbc9d8b036d7b478d",
+        "WebP media/clothing/fg-qh-met-44410-3.webp": "f11463ef7951dc4e9adb069b36ebfd957e3e26d69f9ddf917149dda9f9a4664e",
+        "WebP media/clothing/fg-qh-met-49516-1.webp": "217c84f68cc8dc9b7e8d7d1af858097e2f7ef3fcdcd39a9270b46c6de4906a7b",
+        "WebP media/clothing/fg-qh-met-49516-2.webp": "1994329d12f6ed79587868deb2437b9c9f1cd79000ce9d57d5309f98bcf5f5da",
+        "WebP media/clothing/fg-qh-met-49902-1.webp": "f460b9a0aa6a649e93f564622631d08fec2364f97845c12613d4c6d9b879751b",
+        "WebP media/clothing/fg-qh-met-49902-2.webp": "3b7cf99b6d7cc4bfc39db3b23a7ebcf8a8a545a49cc3550833a69056328c3249",
+        "WebP media/clothing/fg-qh-met-52551-1.webp": "1a0b422377535040903c7bf864c433d8c5d57050fe34a3ec6688be62d42b49ab",
+        "WebP media/clothing/fg-qh-met-52551-2.webp": "76bf014ed3612fc39ffbee7fa81d6204e9ab22103e8df92f0955e2c71c86b5d7",
+        "WebP media/clothing/fg-qh-met-52552-1.webp": "abae4f5272dac4eb308af2b0d4e46d718f84fe1eecf2f6f8bb23ee56a9c5a07a",
+        "WebP media/clothing/fg-qh-met-53959-1.webp": "928fa5fa57b891b748381a3c083c55f6477946987dc226f76d7273a95cdfca8e",
+        "WebP media/clothing/fg-qh-met-53959-2.webp": "e415a0f17b94c1f9d463a4cca4cdfc3404b81054c331c04670daf143e8877d3a",
+        "WebP media/clothing/fg-qh-met-53959-3.webp": "65178e90c3e96cee716923974b310a310f38438a5a8697c4953717b912fa0c3b",
+        "WebP media/clothing/fg-qh-cma-117454-1.webp": "10217dc723f48c5221f6189a04723ea43a5eb0d55d5d8ea89f80b2d7b5d2feec",
+        "WebP media/clothing/fg-qh-cma-151497-1.webp": "49e0ee61d3c5f9893591ba784d23deeb8df6e18d01d93e883c38984af025a113"
       },
       "note": "第一批清单13件：大都会8件与克利夫兰2件已核；芝加哥3件API返回Cloudflare 403 challenge，逐件列入PR跳过清单，不找替代。未取得确切出土地著录和点位，不加足迹。馆方API未提供可引用的衣着正文，不采未经人工复核的图片替代文字。"
+    },
+    {
+      "id": "cl-fg-qh-commons-supplement-v1",
+      "importedAt": "2026-11-10T23:06:44.940625+00:00",
+      "method": "补核先秦两汉清单Commons已确认候选，读取固定修订元数据、图源与逐图许可，AI辅助整理材料说法，不建服饰关系。",
+      "inputs": {
+        "Commons original API response retained in d4-batch2/commons.json": "5d15d581da9359e1589bf82f63580754afedf76a906a25be0498729149e466d7",
+        "extracted banner page metadata": "4370e247f7d494c08e2c782e0b91a823c114f1223e403ab4fde01aaeeb8cc628",
+        "Commons metadata metadata-1.json": "147d3887054627f2155a0909fc15f2271527171dbdaf64c20ca9617f281f6a7a",
+        "Commons metadata metadata-2.json": "c3e2021f9d1abda7c4c16ba64d269130a3122015765d6bdc31b869ef144ceb92",
+        "Final verification metadata-1.json": "147d3887054627f2155a0909fc15f2271527171dbdaf64c20ca9617f281f6a7a",
+        "Final verification metadata-2.json": "c3e2021f9d1abda7c4c16ba64d269130a3122015765d6bdc31b869ef144ceb92",
+        "Final verification metadata-3.json": "f8dad10621fc7558b7fc5dd4e88c054f8bc00e7326dcd87196db3ea3170ad23f",
+        "Final verification metadata-4.json": "8c51c4ba80eaf518b15fea2ece49954569b1e87860f64144db5c947c6e029544",
+        "Final verification search-0.json": "7d5805ce8702ba4dc8477f5694d5c444d36976d11d207c6227199092c653914b",
+        "Final verification search-1.json": "a9b3d14f1d1a17487ef410ecbebdbc7121fc3643a5f4b3f1d9a60a149e0f322e",
+        "Final verification search-2.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+        "Final verification search-3.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+        "Final verification search-4.json": "1957c946da934921b34fb1548e5aa998e979f401e634467a60a89b98fabcaacd",
+        "Final verification search-5.json": "7efc0f0a446426f56f350c74cb4c240717f584032660448b712d740bae953192",
+        "Final verification search-6.json": "4913776e63cf5568074fb22ccec4abe115a9c480ce4d5d63ddbceb02df5b785d",
+        "Final verification search-7.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+        "Final verification search-8.json": "b5ea21476198eff66db618408f5a2307fff13169c63bf65b2af15c8ae7c99388",
+        "Final verification search-9.json": "18387c0b48d270fc87476badf39485d4aeb7bc99975d52faf9875248c1bae1cb",
+        "Final verification search-final-0.json": "24a56c10b238ae997a4ff023dfe2f8c103dc91e6ff3cc9b6f9931f591d231ab5",
+        "Final verification search-final-1.json": "da4bff04619e159be8607eaa34b3ea311951a5fae212b07f074ef88f5e0ec83e",
+        "Final verification search-final-2.json": "b2b1ba4fdf08e14cc8b00e069492d2e8709c057291cd35a40857c3fb0cd397dd",
+        "Final verification search-final-3.json": "d52b5c8551fbc876a03b9c5d66e4053b237cacd264c4811135d5591afc2d7158",
+        "Final verification search-final-4.json": "a08d5448d04578301f518a87fbfad30092f549b86029dff4bb8ed8a255f1d6fa",
+        "Final verification search-final-5.json": "265b39f7ea13ef0f2db9805ef52e4ab3281d4d797e09493fb68f7da21376d925",
+        "Final verification search-final-6.json": "5fd0759d3da5463a835172039a086a171cd77cde932b0defa4fdbe173632de8d",
+        "Final verification search-final-7.json": "ded2616f74b1c568f08dc53684a99136ce1907adc6f324899a50357f1f315b07",
+        "Final verification search-mwd-0.json": "cc886ab78a7baf80f110f487cd5b80b617f7f67846a704c45b42551e089834da",
+        "Final verification search-mwd-1.json": "bfa87028e712e12c4483ae52f611d622acfe734aa0b1f7c40acd9e8298252530",
+        "Final verification search-mwd-2.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+        "Final verification search-slow-0.json": "55e2357edc651ef600e8355c4d78a3968ecd1e1a9d57d58fc63bfd9442bc8218",
+        "Final verification search-slow-1.json": "5f6707d85556be2eb0a7147cee51005b1713816d08650ea35a836ce9fdee10e2",
+        "Final verification search-slow-2.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+        "Final verification search-slow-3.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+        "Final verification search-slow-4.json": "8b3d7795017b81cc43ea438e2f2d6f3e05664c0b2d4a7b4b350c028fadd23682",
+        "Final verification search-slow-5.json": "9ede2b0164d0f49c53f5054feeb78d8c94447216dc2a289dc49dc0c55a980128",
+        "WebP media/clothing/fg-qh-mawangdui-banner-1.webp": "bf6a4d3bbff4df4c9fab6e11dc0d414ff13ea77f97b05bff5e6fdb62506311c0",
+        "WebP media/clothing/fg-qh-commons-29716076-1.webp": "d0e08d4dfdf0123cb62c21df07d33ca8c4842bfb0b77dea9723d518fc3729ab4",
+        "WebP media/clothing/fg-qh-commons-51852582-1.webp": "7dea120c8d587c2406caff8acd3a3a9a3328b34de95cbeb492831cec7adbd9a3",
+        "WebP media/clothing/fg-qh-commons-140552650-1.webp": "875c447083048ba9c93a24d592e7468c917b682f204c2d23f26f15b33f36f9eb",
+        "WebP media/clothing/fg-qh-commons-188369009-1.webp": "7da5dbc9bcb2a3d030c0b76d3b21348d470435377be68ec206f55ea03d8247ca"
+      },
+      "note": "第一批补入已核许可的T形帛画、人物御龙与龙凤帛画、阳陵陶俑、打虎亭壁画；同一帛画的其他文件不重复建对象。各项仅著录文件页材料说法，不据图认服饰；未核候选及检索记录列原批PR逐项交接。 图片已逐张目视核对题名及完整度：阳陵照片仅头部，不算完整穿着像；T形帛画为全图，壁画为横幅场景。马王堆曲裾袍/木俑所获泛称Gown/Painted Figurines文件未能核到指定曲裾形制、木质及一号墓编号，不凭图确认、不替代指定候选，详列PR。"
     }
   ]
 }
