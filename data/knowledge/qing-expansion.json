@@ -551,9 +551,13 @@
               "era": "CE",
               "year": 1661
             },
-            "precision": "year",
+            "end": {
+              "era": "CE",
+              "year": 1662
+            },
+            "precision": "range",
             "certainty": "certain",
-            "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+            "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1661年3月至1662年2月，跨两个公历年，仅保留年精度。"
           },
           "claimIds": [
             "qx-conquest-claim-zl-position",
@@ -576,9 +580,13 @@
           "era": "CE",
           "year": 1661
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1662
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1661年3月至1662年2月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -1505,11 +1513,11 @@
         "originalText": "雍正三年十二月",
         "start": {
           "era": "CE",
-          "year": 1725
+          "year": 1726
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1726年1月，仅保留年精度。"
       }
     },
     {
@@ -5239,11 +5247,11 @@
         "originalText": "宣統三年十二月二十五日",
         "start": {
           "era": "CE",
-          "year": 1911
+          "year": 1912
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1912年2月12日，仅保留年精度。"
       }
     },
     {
@@ -7519,9 +7527,13 @@
           "era": "CE",
           "year": 1650
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1651
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1650年12月至1651年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -9353,9 +9365,13 @@
           "era": "CE",
           "year": 1657
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1658
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1657年11月至1658年2月，跨两个公历年，仅保留年精度。"
       },
       "property": "nobleTitle",
       "value": {
@@ -10612,9 +10628,13 @@
           "era": "CE",
           "year": 1631
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1632
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "天聪元年=1627年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "天聪元年=1627年，按朔闰表核对，约当公历1631年12月至1632年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -11270,11 +11290,11 @@
         "originalText": "顺治十八年十二月",
         "start": {
           "era": "CE",
-          "year": 1661
+          "year": 1662
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1662年1月，仅保留年精度。"
       }
     },
     {
@@ -11305,9 +11325,13 @@
           "era": "CE",
           "year": 1661
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1662
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1661年12月至1662年2月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -11334,11 +11358,11 @@
         "originalText": "顺治十八年十二月丙午",
         "start": {
           "era": "CE",
-          "year": 1661
+          "year": 1662
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1662年1月20日，仅保留年精度。"
       }
     },
     {
@@ -11363,11 +11387,11 @@
         "originalText": "顺治十八年十二月戊申",
         "start": {
           "era": "CE",
-          "year": 1661
+          "year": 1662
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1662年1月22日，仅保留年精度。"
       }
     },
     {
@@ -11782,9 +11806,13 @@
           "era": "CE",
           "year": 1681
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1682
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1681年11月至1682年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -12257,11 +12285,11 @@
           "originalText": "康熙二十六年十二月己巳",
           "start": {
             "era": "CE",
-            "year": 1687
+            "year": 1688
           },
           "precision": "year",
           "certainty": "certain",
-          "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+          "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1688年1月27日，仅保留年精度。"
         }
       }
     },
@@ -12456,9 +12484,13 @@
           "era": "CE",
           "year": 1666
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1667
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1666年11月至1667年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -13151,11 +13183,11 @@
         "originalText": "康熙十四年十二月乙丑",
         "start": {
           "era": "CE",
-          "year": 1675
+          "year": 1676
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1676年1月26日，仅保留年精度。"
       }
     },
     {
@@ -13228,11 +13260,11 @@
         "originalText": "雍正二年十二月",
         "start": {
           "era": "CE",
-          "year": 1724
+          "year": 1725
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1725年1月，仅保留年精度。"
       },
       "property": "title",
       "value": {
@@ -13262,11 +13294,11 @@
           "originalText": "雍正二年十二月",
           "start": {
             "era": "CE",
-            "year": 1724
+            "year": 1725
           },
           "precision": "year",
           "certainty": "certain",
-          "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+          "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1725年1月，仅保留年精度。"
         }
       }
     },
@@ -13387,9 +13419,13 @@
           "era": "CE",
           "year": 1708
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1709
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1708年12月至1709年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -13630,9 +13666,13 @@
           "era": "CE",
           "year": 1722
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1723
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1722年12月至1723年2月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -13861,9 +13901,13 @@
           "era": "CE",
           "year": 1722
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1723
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1722年12月至1723年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -14263,11 +14307,11 @@
         "originalText": "雍正三年十二月",
         "start": {
           "era": "CE",
-          "year": 1725
+          "year": 1726
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1726年1月，仅保留年精度。"
       },
       "property": "deathCircumstances",
       "value": {
@@ -14297,11 +14341,11 @@
           "originalText": "雍正三年十二月",
           "start": {
             "era": "CE",
-            "year": 1725
+            "year": 1726
           },
           "precision": "year",
           "certainty": "certain",
-          "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+          "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1726年1月，仅保留年精度。"
         }
       }
     },
@@ -14327,11 +14371,11 @@
         "originalText": "雍正三年十二月甲戌",
         "start": {
           "era": "CE",
-          "year": 1725
+          "year": 1726
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1726年1月13日，仅保留年精度。"
       },
       "property": "outcome",
       "value": {
@@ -14363,11 +14407,11 @@
         "originalText": "雍正三年十二月",
         "start": {
           "era": "CE",
-          "year": 1725
+          "year": 1726
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1726年1月，仅保留年精度。"
       }
     },
     {
@@ -14421,11 +14465,11 @@
         "originalText": "雍正三年十二月",
         "start": {
           "era": "CE",
-          "year": 1725
+          "year": 1726
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1726年1月，仅保留年精度。"
       }
     },
     {
@@ -14667,9 +14711,13 @@
           "era": "CE",
           "year": 1737
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1738
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "乾隆元年=1736年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "乾隆元年=1736年，按朔闰表核对，约当公历1737年12月至1738年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -15542,9 +15590,13 @@
             "era": "CE",
             "year": 1773
           },
-          "precision": "year",
+          "end": {
+            "era": "CE",
+            "year": 1774
+          },
+          "precision": "range",
           "certainty": "certain",
-          "conversionBasis": "乾隆元年=1736年，按年号序数换算，仅保留年精度。"
+          "conversionBasis": "乾隆元年=1736年，按朔闰表核对，约当公历1773年12月至1774年1月，跨两个公历年，仅保留年精度。"
         }
       }
     },
@@ -16704,9 +16756,13 @@
           "era": "CE",
           "year": 1737
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1738
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "乾隆元年=1736年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "乾隆元年=1736年，按朔闰表核对，约当公历1737年12月至1738年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -17247,11 +17303,11 @@
         "originalText": "雍正十年十二月",
         "start": {
           "era": "CE",
-          "year": 1732
+          "year": 1733
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1733年1月，仅保留年精度。"
       }
     },
     {
@@ -17277,11 +17333,11 @@
         "originalText": "雍正十三年十二月",
         "start": {
           "era": "CE",
-          "year": 1735
+          "year": 1736
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "雍正元年=1723年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "雍正元年=1723年，按朔闰表核对，约当公历1736年1月，仅保留年精度。"
       },
       "property": "outcome",
       "value": {
@@ -17378,9 +17434,13 @@
           "era": "CE",
           "year": 1682
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1683
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1682年12月至1683年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -19173,11 +19233,11 @@
         "originalText": "康熙二十八年十二月",
         "start": {
           "era": "CE",
-          "year": 1689
+          "year": 1690
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1690年1月，仅保留年精度。"
       }
     },
     {
@@ -19205,11 +19265,11 @@
         "originalText": "康熙二十八年冬十二月",
         "start": {
           "era": "CE",
-          "year": 1689
+          "year": 1690
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1690年1月，仅保留年精度。"
       }
     },
     {
@@ -19506,9 +19566,13 @@
           "era": "CE",
           "year": 1695
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1696
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1695年12月至1696年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -20037,9 +20101,13 @@
           "era": "CE",
           "year": 1754
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1755
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "乾隆元年=1736年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "乾隆元年=1736年，按朔闰表核对，约当公历1754年12月至1755年1月，跨两个公历年，仅保留年精度。"
       },
       "property": "nobleTitle",
       "value": {
@@ -24542,11 +24610,11 @@
         "originalText": "（嘉庆七年）十二月癸丑",
         "start": {
           "era": "CE",
-          "year": 1802
+          "year": 1803
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "嘉庆元年=1796年，按年号序数换算，仅保留年精度。本纪此条在嘉庆七年下。"
+        "conversionBasis": "嘉庆元年=1796年，按朔闰表核对，约当公历1803年1月9日，仅保留年精度。本纪此条在嘉庆七年下。"
       }
     },
     {
@@ -25104,9 +25172,13 @@
           "era": "CE",
           "year": 1793
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1794
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "乾隆元年=1736年，按年号序数换算，仅保留年精度。《记英吉利》上文记乾隆五十八年六月使船北行，此为同年事。"
+        "conversionBasis": "乾隆元年=1736年，按朔闰表核对，约当公历1793年10月至1794年1月，跨两个公历年，仅保留年精度。《记英吉利》上文记乾隆五十八年六月使船北行，此为同年事。"
       }
     },
     {
@@ -25652,9 +25724,13 @@
           "era": "CE",
           "year": 1840
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1841
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "道光元年=1821年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "道光元年=1821年，按朔闰表核对，约当公历1840年12月至1841年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -25715,9 +25791,13 @@
           "era": "CE",
           "year": 1840
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1841
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "道光元年=1821年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "道光元年=1821年，按朔闰表核对，约当公历1840年12月至1841年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -25746,9 +25826,13 @@
           "era": "CE",
           "year": 1840
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1841
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "道光元年=1821年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "道光元年=1821年，按朔闰表核对，约当公历1840年12月至1841年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -25775,9 +25859,13 @@
           "era": "CE",
           "year": 1840
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1841
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "道光元年=1821年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "道光元年=1821年，按朔闰表核对，约当公历1840年12月至1841年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -26787,11 +26875,11 @@
         "originalText": "咸丰七年十二月",
         "start": {
           "era": "CE",
-          "year": 1857
+          "year": 1858
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "咸丰元年=1851年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "咸丰元年=1851年，按朔闰表核对，约当公历1858年1月，仅保留年精度。"
       },
       "property": "outcome",
       "value": {
@@ -35463,9 +35551,13 @@
             "era": "CE",
             "year": 1879
           },
-          "precision": "year",
+          "end": {
+            "era": "CE",
+            "year": 1880
+          },
+          "precision": "range",
           "certainty": "certain",
-          "conversionBasis": "光绪元年=1875年，按年号序数换算，仅保留年精度。"
+          "conversionBasis": "光绪元年=1875年，按朔闰表核对，约当公历1879年12月至1880年1月，跨两个公历年，仅保留年精度。"
         }
       }
     },
@@ -35584,9 +35676,13 @@
           "era": "CE",
           "year": 1875
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1876
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "光绪元年=1875年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "光绪元年=1875年，按朔闰表核对，约当公历1875年12月至1876年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -35615,9 +35711,13 @@
           "era": "CE",
           "year": 1882
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1883
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "光绪元年=1875年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "光绪元年=1875年，按朔闰表核对，约当公历1882年12月至1883年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -36655,11 +36755,11 @@
         "originalText": "咸豐十年十二月",
         "start": {
           "era": "CE",
-          "year": 1860
+          "year": 1861
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "咸丰元年=1851年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "咸丰元年=1851年，按朔闰表核对，约当公历1861年1月，仅保留年精度。"
       }
     },
     {
@@ -36714,11 +36814,11 @@
         "originalText": "咸豐十年十二月",
         "start": {
           "era": "CE",
-          "year": 1860
+          "year": 1861
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "咸丰元年=1851年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "咸丰元年=1851年，按朔闰表核对，约当公历1861年1月，仅保留年精度。"
       }
     },
     {
@@ -37198,9 +37298,13 @@
           "era": "CE",
           "year": 1888
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1889
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "光绪元年=1875年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "光绪元年=1875年，按朔闰表核对，约当公历1888年12月至1889年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -37971,9 +38075,13 @@
           "era": "CE",
           "year": 1903
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1904
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "光绪元年=1875年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "光绪元年=1875年，按朔闰表核对，约当公历1903年12月至1904年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -38458,9 +38566,13 @@
           "era": "CE",
           "year": 1911
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1912
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1911年12月至1912年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -38485,11 +38597,11 @@
         "originalText": "宣統三年十二月",
         "start": {
           "era": "CE",
-          "year": 1911
+          "year": 1912
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1912年1月，仅保留年精度。"
       }
     },
     {
@@ -38513,11 +38625,11 @@
         "originalText": "宣統三年十二月",
         "start": {
           "era": "CE",
-          "year": 1911
+          "year": 1912
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1912年1月，仅保留年精度。"
       }
     },
     {
@@ -38546,11 +38658,11 @@
         "originalText": "宣統三年十二月二十五日",
         "start": {
           "era": "CE",
-          "year": 1911
+          "year": 1912
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1912年2月12日，仅保留年精度。"
       }
     },
     {
@@ -38575,11 +38687,11 @@
         "originalText": "宣統三年十二月二十五日",
         "start": {
           "era": "CE",
-          "year": 1911
+          "year": 1912
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1912年2月12日，仅保留年精度。"
       },
       "property": "outcome",
       "value": {
@@ -39342,9 +39454,13 @@
             "era": "CE",
             "year": 1911
           },
-          "precision": "year",
+          "end": {
+            "era": "CE",
+            "year": 1912
+          },
+          "precision": "range",
           "certainty": "certain",
-          "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+          "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1911年12月至1912年1月，跨两个公历年，仅保留年精度。"
         }
       }
     },
@@ -39409,11 +39525,11 @@
         "originalText": "咸豐十年十二月",
         "start": {
           "era": "CE",
-          "year": 1860
+          "year": 1861
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "咸丰元年=1851年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "咸丰元年=1851年，按朔闰表核对，约当公历1861年1月，仅保留年精度。"
       }
     },
     {
@@ -42296,9 +42412,13 @@
           "era": "CE",
           "year": 1669
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1670
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "承上文康熙八年；康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "承上文康熙八年；康熙元年=1662年，按朔闰表核对，约当公历1669年12月至1670年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -43206,11 +43326,11 @@
         "originalText": "康熙六十一年十二月",
         "start": {
           "era": "CE",
-          "year": 1722
+          "year": 1723
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "世宗于康熙六十一年十一月即位，本纪此条承用康熙纪年；康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "世宗于康熙六十一年十一月即位，本纪此条承用康熙纪年；康熙元年=1662年，按朔闰表核对，约当公历1723年1月，仅保留年精度。"
       }
     },
     {
@@ -43422,11 +43542,11 @@
         "originalText": "康熙三年十二月",
         "start": {
           "era": "CE",
-          "year": 1664
+          "year": 1665
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1665年1月，仅保留年精度。"
       }
     },
     {
@@ -43546,9 +43666,13 @@
           "era": "CE",
           "year": 1668
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1669
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "承上段“是年”（原文作“唐熙七年”，即康熙七年）；康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "承上段“是年”（原文作“唐熙七年”，即康熙七年）；康熙元年=1662年，按朔闰表核对，约当公历1668年12月至1669年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -48879,11 +49003,11 @@
           "originalText": "同治十三年十二月",
           "start": {
             "era": "CE",
-            "year": 1874
+            "year": 1875
           },
           "precision": "year",
           "certainty": "certain",
-          "conversionBasis": "同治元年=1862年，按年号序数换算，仅保留年精度。"
+          "conversionBasis": "同治元年=1862年，按朔闰表核对，约当公历1875年1月，仅保留年精度。"
         }
       }
     },
@@ -49062,11 +49186,11 @@
         "originalText": "同治十三年十二月",
         "start": {
           "era": "CE",
-          "year": 1874
+          "year": 1875
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "同治元年=1862年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "同治元年=1862年，按朔闰表核对，约当公历1875年1月，仅保留年精度。"
       }
     },
     {
@@ -50054,9 +50178,13 @@
           "era": "CE",
           "year": 1901
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1902
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "光绪元年=1875年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "光绪元年=1875年，按朔闰表核对，约当公历1901年7月至1902年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -51581,9 +51709,13 @@
           "era": "CE",
           "year": 1648
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1649
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年，按朔闰表核对，约当公历1648年12月至1649年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -51608,9 +51740,13 @@
           "era": "CE",
           "year": 1650
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1651
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "顺治元年=1644年；本传上段起“七年正月”，此段记十二月薨、丧还诏追尊，其后接书“明年正月”，仅保留年精度。"
+        "conversionBasis": "顺治元年=1644年；本传上段起“七年正月”，此段记十二月薨、丧还诏追尊，其后接书“明年正月”，仅保留年精度；按朔闰表核对，约当公历1650年12月至1651年1月，跨两个公历年。"
       }
     },
     {
@@ -53180,9 +53316,13 @@
           "era": "CE",
           "year": 1755
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1756
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "乾隆元年=1736年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "乾隆元年=1736年，按朔闰表核对，约当公历1755年12月至1756年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -54630,9 +54770,13 @@
           "era": "CE",
           "year": 1908
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1909
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "光绪元年=1875年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "光绪元年=1875年，按朔闰表核对，约当公历1908年12月至1909年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -54714,9 +54858,13 @@
           "era": "CE",
           "year": 1911
         },
-        "precision": "year",
+        "end": {
+          "era": "CE",
+          "year": 1912
+        },
+        "precision": "range",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1911年12月至1912年1月，跨两个公历年，仅保留年精度。"
       }
     },
     {
@@ -54744,11 +54892,11 @@
         "originalText": "宣统三年十二月",
         "start": {
           "era": "CE",
-          "year": 1911
+          "year": 1912
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1912年1月，仅保留年精度。"
       }
     },
     {
@@ -54774,11 +54922,11 @@
         "originalText": "宣统三年十二月",
         "start": {
           "era": "CE",
-          "year": 1911
+          "year": 1912
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "宣统元年=1909年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "宣统元年=1909年，按朔闰表核对，约当公历1912年1月，仅保留年精度。"
       }
     },
     {
@@ -67308,11 +67456,11 @@
         "originalText": "康熙六十一年十二月",
         "start": {
           "era": "CE",
-          "year": 1722
+          "year": 1723
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1723年1月，仅保留年精度。"
       }
     },
     {
@@ -72736,11 +72884,11 @@
         "originalText": "康熙十二年十二月",
         "start": {
           "era": "CE",
-          "year": 1673
+          "year": 1674
         },
         "precision": "year",
         "certainty": "certain",
-        "conversionBasis": "康熙元年=1662年，按年号序数换算，仅保留年精度。"
+        "conversionBasis": "康熙元年=1662年，按朔闰表核对，约当公历1674年1月，仅保留年精度。"
       }
     },
     {
