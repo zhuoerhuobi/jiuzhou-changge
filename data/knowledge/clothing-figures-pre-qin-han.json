@@ -1,0 +1,1045 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "cl-fg-qh-artifact-met-39523",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "西汉彩绘大型女俑",
+      "externalIds": {
+        "met": "39523",
+        "accessionNumber": "1997.1.1"
+      },
+      "validTime": {
+        "originalText": "2nd century BCE",
+        "start": {
+          "era": "BCE",
+          "year": 206
+        },
+        "end": {
+          "era": "BCE",
+          "year": 1
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-met-39523"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-met-42178",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "西汉彩绘女舞俑",
+      "externalIds": {
+        "met": "42178",
+        "accessionNumber": "1992.165.19"
+      },
+      "validTime": {
+        "originalText": "2nd century BCE",
+        "start": {
+          "era": "BCE",
+          "year": 199
+        },
+        "end": {
+          "era": "BCE",
+          "year": 100
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-met-42178"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-met-44410",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "汉代彩绘骑兵与马俑",
+      "externalIds": {
+        "met": "44410",
+        "accessionNumber": "1994.605.110a, b"
+      },
+      "validTime": {
+        "originalText": "Han dynasty (206 BCE–220 CE)",
+        "start": {
+          "era": "BCE",
+          "year": 206
+        },
+        "end": {
+          "era": "CE",
+          "year": 220
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-met-44410"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-met-49516",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "西汉彩绘女侍立俑",
+      "externalIds": {
+        "met": "49516",
+        "accessionNumber": "2000.662.1a, b"
+      },
+      "validTime": {
+        "originalText": "2nd century BCE",
+        "start": {
+          "era": "BCE",
+          "year": 206
+        },
+        "end": {
+          "era": "BCE",
+          "year": 1
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-met-49516"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-met-49902",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "西汉残彩宫女立俑",
+      "externalIds": {
+        "met": "49902",
+        "accessionNumber": "20.39.1"
+      },
+      "validTime": {
+        "originalText": "2nd century BCE",
+        "start": {
+          "era": "BCE",
+          "year": 206
+        },
+        "end": {
+          "era": "BCE",
+          "year": 100
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-met-49902"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-met-52551",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "东汉残彩男俑",
+      "externalIds": {
+        "met": "52551",
+        "accessionNumber": "56.61.1"
+      },
+      "validTime": {
+        "originalText": "1st–2nd century",
+        "start": {
+          "era": "CE",
+          "year": 1
+        },
+        "end": {
+          "era": "CE",
+          "year": 220
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-met-52551"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-met-52552",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "东汉残彩女俑",
+      "externalIds": {
+        "met": "52552",
+        "accessionNumber": "56.61.2"
+      },
+      "validTime": {
+        "originalText": "1st–2nd century",
+        "start": {
+          "era": "CE",
+          "year": 1
+        },
+        "end": {
+          "era": "CE",
+          "year": 220
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-met-52552"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-met-53959",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "东周青铜御者像",
+      "externalIds": {
+        "met": "53959",
+        "accessionNumber": "1993.387.15"
+      },
+      "validTime": {
+        "originalText": "4th–3rd century BCE",
+        "start": {
+          "era": "BCE",
+          "year": 400
+        },
+        "end": {
+          "era": "BCE",
+          "year": 200
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-met-53959"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-cma-117454",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "战国残彩持剑木人",
+      "externalIds": {
+        "cma": "117454",
+        "accessionNumber": "1938.12"
+      },
+      "validTime": {
+        "originalText": "400–300 BCE",
+        "start": {
+          "era": "BCE",
+          "year": 400
+        },
+        "end": {
+          "era": "BCE",
+          "year": 300
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆方年代文字换算；200s BCE为前299—前200年。馆方数值字段范围另列于主张限定，不将其混同文字断代。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-cma-117454"
+      ]
+    },
+    {
+      "id": "cl-fg-qh-artifact-cma-151497",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "type": "artifact",
+      "name": "西汉彩绘女侍俑",
+      "externalIds": {
+        "cma": "151497",
+        "accessionNumber": "1983.6"
+      },
+      "validTime": {
+        "originalText": "200s BCE",
+        "start": {
+          "era": "BCE",
+          "year": 299
+        },
+        "end": {
+          "era": "BCE",
+          "year": 200
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "按馆方年代文字换算；200s BCE为前299—前200年。馆方数值字段范围另列于主张限定，不将其混同文字断代。"
+      },
+      "claimIds": [
+        "cl-fg-qh-claim-cma-151497"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-fg-qh-claim-met-39523",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-met-39523",
+      "statement": "大都会艺术博物馆以馆藏号1997.1.1著录《Large Figure of a Lady》，年代记为“2nd century BCE”，材质为彩绘陶土（Earthenware with painted decoration），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-met-39523"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qh-claim-met-42178",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-met-42178",
+      "statement": "大都会艺术博物馆以馆藏号1992.165.19著录《Female Dancer》，年代记为“2nd century BCE”，材质为施化妆土与彩绘的陶土（Earthenware with slip and pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-met-42178"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qh-claim-met-44410",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-met-44410",
+      "statement": "大都会艺术博物馆以馆藏号1994.605.110a, b著录《Horse and cavalry rider》，年代记为“Han dynasty (206 BCE–220 CE)”，材质为施彩陶土（Earthenware with pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-met-44410"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qh-claim-met-49516",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-met-49516",
+      "statement": "大都会艺术博物馆以馆藏号2000.662.1a, b著录《Standing lady attendant》，年代记为“2nd century BCE”，材质为施彩陶土（Earthenware with pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-met-49516"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qh-claim-met-49902",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-met-49902",
+      "statement": "大都会艺术博物馆以馆藏号20.39.1著录《Standing court lady》，年代记为“2nd century BCE”，材质为残存颜料的陶土（Earthenware with traces of pigments），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-met-49902"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qh-claim-met-52551",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-met-52551",
+      "statement": "大都会艺术博物馆以馆藏号56.61.1著录《Figure of a man》，年代记为“1st–2nd century”，材质为残存颜料的陶土（Earthenware with traces of pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-met-52551"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qh-claim-met-52552",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-met-52552",
+      "statement": "大都会艺术博物馆以馆藏号56.61.2著录《Figure of a woman》，年代记为“1st–2nd century”，材质为残存颜料的陶土（Earthenware with traces of pigment），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-met-52552"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qh-claim-met-53959",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-met-53959",
+      "statement": "大都会艺术博物馆以馆藏号1993.387.15著录《Figure of a charioteer》，年代记为“4th–3rd century BCE”，材质为青铜（Bronze），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-met-53959"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qh-claim-cma-117454",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-cma-117454",
+      "statement": "克利夫兰艺术博物馆以馆藏号1938.12著录《Figure with Sword》，年代记为“400–300 BCE”，材质为残存彩绘的木质（wood with traces of polychromy），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-cma-117454"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 -400/-200，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-qh-claim-cma-151497",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "subjectId": "cl-fg-qh-artifact-cma-151497",
+      "statement": "克利夫兰艺术博物馆以馆藏号1983.6著录《Female Attendant (Tomb Figurine)》，年代记为“200s BCE”，材质为施化妆土并残存多彩的灰陶（gray earthenware with slip coating and traces of polychromy），现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qh-evidence-cma-151497"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 -200/-100，与年代文字范围不同；本条保留两者。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-fg-qh-evidence-met-39523",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-met-39523",
+      "editionId": "cl-fg-qh-edition-met-39523",
+      "locator": "馆藏号1997.1.1·对象39523·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39523"
+    },
+    {
+      "id": "cl-fg-qh-evidence-met-42178",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-met-42178",
+      "editionId": "cl-fg-qh-edition-met-42178",
+      "locator": "馆藏号1992.165.19·对象42178·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42178"
+    },
+    {
+      "id": "cl-fg-qh-evidence-met-44410",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-met-44410",
+      "editionId": "cl-fg-qh-edition-met-44410",
+      "locator": "馆藏号1994.605.110a, b·对象44410·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/44410"
+    },
+    {
+      "id": "cl-fg-qh-evidence-met-49516",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-met-49516",
+      "editionId": "cl-fg-qh-edition-met-49516",
+      "locator": "馆藏号2000.662.1a, b·对象49516·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49516"
+    },
+    {
+      "id": "cl-fg-qh-evidence-met-49902",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-met-49902",
+      "editionId": "cl-fg-qh-edition-met-49902",
+      "locator": "馆藏号20.39.1·对象49902·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49902"
+    },
+    {
+      "id": "cl-fg-qh-evidence-met-52551",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-met-52551",
+      "editionId": "cl-fg-qh-edition-met-52551",
+      "locator": "馆藏号56.61.1·对象52551·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/52551"
+    },
+    {
+      "id": "cl-fg-qh-evidence-met-52552",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-met-52552",
+      "editionId": "cl-fg-qh-edition-met-52552",
+      "locator": "馆藏号56.61.2·对象52552·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/52552"
+    },
+    {
+      "id": "cl-fg-qh-evidence-met-53959",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-met-53959",
+      "editionId": "cl-fg-qh-edition-met-53959",
+      "locator": "馆藏号1993.387.15·对象53959·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53959"
+    },
+    {
+      "id": "cl-fg-qh-evidence-cma-117454",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-cma-117454",
+      "editionId": "cl-fg-qh-edition-cma-117454",
+      "locator": "馆藏号1938.12·对象117454·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1938.12"
+    },
+    {
+      "id": "cl-fg-qh-evidence-cma-151497",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "claimId": "cl-fg-qh-claim-cma-151497",
+      "editionId": "cl-fg-qh-edition-cma-151497",
+      "locator": "馆藏号1983.6·对象151497·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1983.6"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-fg-qh-source-met",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "title": "大都会艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "大都会艺术博物馆"
+      ],
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/"
+    },
+    {
+      "id": "cl-fg-qh-source-cma",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "title": "克利夫兰艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "克利夫兰艺术博物馆"
+      ],
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/"
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-fg-qh-edition-met-39523",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1997.1.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39523"
+    },
+    {
+      "id": "cl-fg-qh-edition-met-42178",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1992.165.19",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42178"
+    },
+    {
+      "id": "cl-fg-qh-edition-met-44410",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1994.605.110a, b",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/44410"
+    },
+    {
+      "id": "cl-fg-qh-edition-met-49516",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2000.662.1a, b",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49516"
+    },
+    {
+      "id": "cl-fg-qh-edition-met-49902",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号20.39.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49902"
+    },
+    {
+      "id": "cl-fg-qh-edition-met-52551",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号56.61.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/52551"
+    },
+    {
+      "id": "cl-fg-qh-edition-met-52552",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号56.61.2",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/52552"
+    },
+    {
+      "id": "cl-fg-qh-edition-met-53959",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1993.387.15",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53959"
+    },
+    {
+      "id": "cl-fg-qh-edition-cma-117454",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1938.12",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1938.12"
+    },
+    {
+      "id": "cl-fg-qh-edition-cma-151497",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "sourceId": "cl-fg-qh-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1983.6",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1983.6"
+    }
+  ],
+  "media": [
+    {
+      "id": "cl-fg-qh-media-met-39523-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-39523",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-39523-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1997_1_1_O1_sf.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/39523",
+      "caption": "西汉彩绘大型女俑。2nd century BCE。大都会艺术博物馆藏，馆藏号1997.1.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-39523-2",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-39523",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-39523-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1997_1_1_O3_sf.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/39523",
+      "caption": "西汉彩绘大型女俑。2nd century BCE。大都会艺术博物馆藏，馆藏号1997.1.1。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-39523-3",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-39523",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-39523-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1997_1_1_O2_sf.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/39523",
+      "caption": "西汉彩绘大型女俑。2nd century BCE。大都会艺术博物馆藏，馆藏号1997.1.1。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-42178-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-42178",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-42178-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-46738-001.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42178",
+      "caption": "西汉彩绘女舞俑。2nd century BCE。大都会艺术博物馆藏，馆藏号1992.165.19。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-42178-2",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-42178",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-42178-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-46738-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42178",
+      "caption": "西汉彩绘女舞俑。2nd century BCE。大都会艺术博物馆藏，馆藏号1992.165.19。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-42178-3",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-42178",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-42178-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-46738-003.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42178",
+      "caption": "西汉彩绘女舞俑。2nd century BCE。大都会艺术博物馆藏，馆藏号1992.165.19。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-44410-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-44410",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-44410-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/LC-1994_605_110ab_001.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/44410",
+      "caption": "汉代彩绘骑兵与马俑。Han dynasty (206 BCE–220 CE)。大都会艺术博物馆藏，馆藏号1994.605.110a, b。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-44410-2",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-44410",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-44410-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/LC-1994_605_110ab_002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/44410",
+      "caption": "汉代彩绘骑兵与马俑。Han dynasty (206 BCE–220 CE)。大都会艺术博物馆藏，馆藏号1994.605.110a, b。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-44410-3",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-44410",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-44410-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/LC-1994_605_110ab_003.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/44410",
+      "caption": "汉代彩绘骑兵与马俑。Han dynasty (206 BCE–220 CE)。大都会艺术博物馆藏，馆藏号1994.605.110a, b。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-49516-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-49516",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-49516-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/2000_662_1ab_O1.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49516",
+      "caption": "西汉彩绘女侍立俑。2nd century BCE。大都会艺术博物馆藏，馆藏号2000.662.1a, b。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-49516-2",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-49516",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-49516-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/2000_662_1ab_d1.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49516",
+      "caption": "西汉彩绘女侍立俑。2nd century BCE。大都会艺术博物馆藏，馆藏号2000.662.1a, b。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-49902-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-49902",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-49902-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/45382.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49902",
+      "caption": "西汉残彩宫女立俑。2nd century BCE。大都会艺术博物馆藏，馆藏号20.39.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-49902-2",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-49902",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-49902-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/272369.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49902",
+      "caption": "西汉残彩宫女立俑。2nd century BCE。大都会艺术博物馆藏，馆藏号20.39.1。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-52551-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-52551",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-52551-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/161055.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/52551",
+      "caption": "东汉残彩男俑。1st–2nd century。大都会艺术博物馆藏，馆藏号56.61.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-52551-2",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-52551",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-52551-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/32860.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/52551",
+      "caption": "东汉残彩男俑。1st–2nd century。大都会艺术博物馆藏，馆藏号56.61.1。馆方提供的X光影像。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-52552-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-52552",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-52552-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/161056.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/52552",
+      "caption": "东汉残彩女俑。1st–2nd century。大都会艺术博物馆藏，馆藏号56.61.2。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-53959-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-53959",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-53959-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DT7096.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/53959",
+      "caption": "东周青铜御者像。4th–3rd century BCE。大都会艺术博物馆藏，馆藏号1993.387.15。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-53959-2",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-53959",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-53959-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DT7095.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/53959",
+      "caption": "东周青铜御者像。4th–3rd century BCE。大都会艺术博物馆藏，馆藏号1993.387.15。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-met-53959-3",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-met-53959",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-met-53959-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DT7097.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/53959",
+      "caption": "东周青铜御者像。4th–3rd century BCE。大都会艺术博物馆藏，馆藏号1993.387.15。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qh-source-met"
+    },
+    {
+      "id": "cl-fg-qh-media-cma-117454-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-cma-117454",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-cma-117454-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1938.12/1938.12_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1938.12",
+      "caption": "战国残彩持剑木人。400–300 BCE。克利夫兰艺术博物馆藏，馆藏号1938.12。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-cma"
+    },
+    {
+      "id": "cl-fg-qh-media-cma-151497-1",
+      "createdAt": "2026-11-10T17:04:35.034049+00:00",
+      "updatedAt": "2026-11-10T17:04:35.034049+00:00",
+      "importBatchId": "cl-fg-qh-batch-v1",
+      "objectId": "cl-fg-qh-artifact-cma-151497",
+      "kind": "photo",
+      "file": "media/clothing/fg-qh-cma-151497-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1983.6/1983.6_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1983.6",
+      "caption": "西汉彩绘女侍俑。200s BCE。克利夫兰艺术博物馆藏，馆藏号1983.6。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-qh-source-cma"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-fg-qh-batch-v1",
+      "importedAt": "2026-11-10T17:04:35.034049+00:00",
+      "method": "逐项读取馆方官方API，核对馆藏号、题名、年代、材质、公有领域标记及取图地址；保留响应SHA-256。AI辅助翻译题名与材质，不作服饰归类或看图推断，不建立例见关系。",
+      "inputs": {
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/39523": "cd7e75f18d697baeebb51b2dd08a2d544cb5fbde32f3159c80eb782edce90af7",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/42178": "d1694a9169155c6b5ec4b316ec577fd5b3a62b522c1616534957404588097d79",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/44410": "adfbffa9c1c7acf353d7424e7f0c7abfcc6e43166c21968acdc2096713bf9539",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/49516": "f5f96db931c1be80ec5f3cfb0620a5e653b555f91296b0d54e8efe5b1ff4ec60",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/49902": "be0020fc91ce05cae9a1ded4debdbdd17e852fc479a1499c8ecc828ba749dab8",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/52551": "9288387aca4ba1694f36cfef636da8def5792ba766b15decf2a3173a09716324",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/52552": "08a240cccafe78d3a92b33d7564ffd670512a0b33d8594560ce3f3342d9049c3",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/53959": "b0b1d0effe577e409bd746e2d2bbf4395d0a7f7b19044f2ab46e4eca01de514b",
+        "https://openaccess-api.clevelandart.org/api/artworks/1938.12": "f3d6068945f434561ee7b71280de85a01ab24f462f56bb52cd936db0330998ea",
+        "https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1983.6": "0684bca66d5ff037af32c3838b4006572796ef7e26e42440f5c42c0ae599b306"
+      },
+      "note": "第一批清单13件：大都会8件与克利夫兰2件已核；芝加哥3件API返回Cloudflare 403 challenge，逐件列入PR跳过清单，不找替代。未取得确切出土地著录和点位，不加足迹。馆方API未提供可引用的衣着正文，不采未经人工复核的图片替代文字。"
+    }
+  ]
+}
