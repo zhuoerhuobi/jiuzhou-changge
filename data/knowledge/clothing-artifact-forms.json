@@ -136,10 +136,10 @@
     {
       "id": "cl-af-claim-sanxingdui-yishang",
       "createdAt": "2026-11-10T03:26:25Z",
-      "updatedAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T05:00:00Z",
       "importBatchId": "cl-af-artifact-forms-v1",
       "subjectId": "cl-artifact-sanxingdui-daliren",
-      "statement": "黄剑华《三星堆服饰文化探讨》援引一种衣裳分制的解读，将三星堆青铜大立人像的服装辨为单袖外衣与前后分片的下裳。",
+      "statement": "黄剑华《三星堆服饰文化探讨》引王予、王亚蓉的看法，将三星堆青铜大立人像的服装辨为单袖外衣与前后分片的下裳，属衣、裳分开的形制。",
       "kind": "interpretation",
       "relatedIds": [
         "cl-culture-yishang"
