@@ -9,7 +9,9 @@
       "type": "person",
       "name": "朱棣",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30151"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-early-di-identity",
@@ -25,7 +27,9 @@
       "type": "person",
       "name": "朱高炽",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30152"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-early-gaochi-identity",
@@ -41,7 +45,9 @@
       "type": "person",
       "name": "朱瞻基",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30153"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-early-zhanji-identity",
@@ -57,7 +63,9 @@
       "type": "person",
       "name": "朱祁镇",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30154"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-early-qizhen-identity",
@@ -75,7 +83,9 @@
       "type": "person",
       "name": "朱祁钰",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30155"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-early-qiyu-identity",
@@ -92,7 +102,9 @@
       "type": "person",
       "name": "朱见深",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30156"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-early-jianshen-identity",
@@ -108,7 +120,9 @@
       "type": "person",
       "name": "朱祐樘",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30157"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-early-youtang-identity",
@@ -183,7 +197,34 @@
       "name": "北京建都",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.4,
+          "latitude": 39.93333333333333,
+          "validTime": {
+            "originalText": "永乐十八年诏自明年北京为京师至十九年正月朝贺",
+            "start": {
+              "era": "CE",
+              "year": 1420
+            },
+            "precision": "range",
+            "certainty": "certain",
+            "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。",
+            "end": {
+              "era": "CE",
+              "year": 1421
+            }
+          },
+          "claimIds": [
+            "mx-geo-claim-dadu-position",
+            "m10-claim-early-beijing-capital-decree"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "m10-claim-early-beijing-capital-decree",
         "m10-claim-early-beijing-capital-court"
@@ -212,7 +253,30 @@
       "name": "土木之变",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 115.6075,
+          "latitude": 40.38,
+          "validTime": {
+            "originalText": "正统十四年八月辛酉壬戌",
+            "start": {
+              "era": "CE",
+              "year": 1449
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
+          },
+          "claimIds": [
+            "mx-geo-claim-tumu-position",
+            "m10-claim-early-tumu-campaign"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "m10-claim-early-tumu-campaign",
         "m10-claim-early-tumu-reaction"
@@ -237,7 +301,30 @@
       "name": "北京保卫战",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.4,
+          "latitude": 39.93333333333333,
+          "validTime": {
+            "originalText": "正统十四年十月京师战事",
+            "start": {
+              "era": "CE",
+              "year": 1449
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按本纪原年号及编年对应公元年：洪武元年1368、建文元年1399、永乐元年1403、洪熙元年1425、宣德元年1426、正统元年1436、景泰元年1450、天顺元年1457、成化元年1465、弘治元年1488。即位年与次年改元分开，复位另存；仅年精度，不换算月日，不由年龄倒推。"
+          },
+          "claimIds": [
+            "mx-geo-claim-dadu-position",
+            "m10-claim-early-beijing-defense-command"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "m10-claim-early-beijing-defense-command",
         "m10-claim-early-beijing-defense-retreat"
@@ -287,7 +374,29 @@
       "name": "土木",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 115.6075,
+          "latitude": 40.38,
+          "nature": "location",
+          "claimIds": [
+            "mx-geo-claim-tumu-position"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "validTime": {
+            "originalText": "正统十四年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1449
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与正统十四年土木之变分别存证，不推定古堡范围。"
+          }
+        }
+      ],
       "claimIds": [
         "m10-claim-early-tumu-place"
       ]
@@ -314,7 +423,9 @@
       "type": "person",
       "name": "朱厚照",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30158"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-late-houzhao-identity",
@@ -330,7 +441,9 @@
       "type": "person",
       "name": "朱厚熜",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30160"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-late-houcong-identity",
@@ -347,7 +460,9 @@
       "type": "person",
       "name": "明穆宗",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30161"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-late-zaiji-identity",
@@ -364,7 +479,9 @@
       "type": "person",
       "name": "朱翊钧",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30162"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-late-yijun-identity",
@@ -380,7 +497,9 @@
       "type": "person",
       "name": "朱常洛",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30163"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-late-changluo-identity",
@@ -396,7 +515,9 @@
       "type": "person",
       "name": "朱由校",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30164"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-late-youxiao-identity",
@@ -412,7 +533,9 @@
       "type": "person",
       "name": "朱由检",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30165"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-late-youjian-identity",
@@ -428,7 +551,34 @@
       "name": "宁王之乱",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 115.98462,
+          "latitude": 28.84985,
+          "validTime": {
+            "originalText": "正德十四年六月起兵至七月被擒",
+            "start": {
+              "era": "CE",
+              "year": 1519
+            },
+            "precision": "range",
+            "certainty": "certain",
+            "conversionBasis": "按本纪明代年号起年顺承对应公元年：弘治元年1488、正德元年1506、嘉靖元年1522、隆庆元年1567、万历元年1573、泰昌元年1620、天启元年1621、崇祯元年1628；即位年与次年改元分开，只到年精度，不换算月日，不由年龄倒算。",
+            "end": {
+              "era": "CE",
+              "year": 1519
+            }
+          },
+          "claimIds": [
+            "mx-geo-claim-qiaoshe-position",
+            "m10-claim-late-ningwang-defeat"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "m10-claim-late-ningwang-rise",
         "m10-claim-late-ningwang-defeat"
@@ -510,7 +660,34 @@
       "name": "万历援朝",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 125.7475,
+          "latitude": 39.016666666666666,
+          "validTime": {
+            "originalText": "万历二十年援朝至二十六年十二月朝鲜平",
+            "start": {
+              "era": "CE",
+              "year": 1592
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "万历二十年为1592年、二十六年为1598年；十二月终事未校公历日，终界保留1598—1599候选，事件范围1592—1599，不表示期间连续作战。",
+            "end": {
+              "era": "CE",
+              "year": 1599
+            }
+          },
+          "claimIds": [
+            "mx-geo-claim-pyongyang-position",
+            "m10-claim-late-korea-start"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "m10-claim-late-korea-start",
         "m10-claim-late-korea-end"
@@ -567,7 +744,29 @@
       "name": "樵舍",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 115.98462,
+          "latitude": 28.84985,
+          "nature": "location",
+          "claimIds": [
+            "mx-geo-claim-qiaoshe-position"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "validTime": {
+            "originalText": "正德十四年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1519
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与正德十四年擒宸濠之战分别存证，不推定明代地望。"
+          }
+        }
+      ],
       "claimIds": [
         "m10-claim-late-qiaoshe-place"
       ]
@@ -581,7 +780,29 @@
       "name": "平壤",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 125.7475,
+          "latitude": 39.016666666666666,
+          "nature": "location",
+          "claimIds": [
+            "mx-geo-claim-pyongyang-position"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "validTime": {
+            "originalText": "万历二十年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1592
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与万历二十年援朝之役分别存证，不推定古城范围。"
+          }
+        }
+      ],
       "claimIds": [
         "m10-claim-late-pyongyang-place"
       ]
@@ -608,7 +829,9 @@
       "type": "person",
       "name": "姚广孝",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "35140"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-yao-guangxiao-identity",
@@ -625,7 +848,9 @@
       "type": "person",
       "name": "解缙",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "34469"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-xie-jin-identity",
@@ -642,7 +867,9 @@
       "type": "person",
       "name": "杨士奇",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "28113"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-yang-shiqi-identity",
@@ -659,7 +886,9 @@
       "type": "person",
       "name": "郑和",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "132376"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-zheng-he-identity",
@@ -676,7 +905,9 @@
       "type": "person",
       "name": "于谦",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "34504"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-yu-qian-identity",
@@ -693,7 +924,9 @@
       "type": "person",
       "name": "王守仁",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30374"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-wang-shouren-identity",
@@ -710,7 +943,9 @@
       "type": "person",
       "name": "徐阶",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "68547"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-late-xu-jie-identity",
@@ -727,7 +962,9 @@
       "type": "person",
       "name": "高拱",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30847"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-late-gao-gong-identity",
@@ -744,7 +981,9 @@
       "type": "person",
       "name": "张居正",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "69011"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-late-zhang-juzheng-identity",
@@ -761,7 +1000,9 @@
       "type": "person",
       "name": "海瑞",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30284"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-late-hai-rui-identity",
@@ -778,7 +1019,9 @@
       "type": "person",
       "name": "戚继光",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "29605"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-late-qi-jiguang-identity",
@@ -795,7 +1038,9 @@
       "type": "person",
       "name": "徐光启",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30598"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-late-xu-guangqi-identity",
@@ -812,7 +1057,9 @@
       "type": "person",
       "name": "袁崇焕",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "61490"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-late-yuan-chonghuan-identity",
@@ -829,7 +1076,9 @@
       "type": "person",
       "name": "顾宪成",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "34742"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-people-late-gu-xiancheng-identity",
@@ -846,7 +1095,9 @@
       "type": "person",
       "name": "李自成",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65627"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-terminal-li-identity",
@@ -865,7 +1116,9 @@
       "type": "person",
       "name": "张献忠",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65903"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-terminal-zhang-identity",
@@ -882,7 +1135,9 @@
       "type": "person",
       "name": "朱由崧",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66009"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-terminal-fu-identity",
@@ -897,7 +1152,9 @@
       "type": "person",
       "name": "朱聿键",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66012"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-terminal-tang-identity",
@@ -913,7 +1170,9 @@
       "type": "person",
       "name": "朱聿𨮁",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "127248"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-terminal-shao-identity",
@@ -928,7 +1187,9 @@
       "type": "person",
       "name": "朱由榔",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66011"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-terminal-gui-identity",
@@ -943,7 +1204,9 @@
       "type": "person",
       "name": "朱以海",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66008"
+      },
       "footprints": [],
       "claimIds": [
         "m10-claim-terminal-lu-monitor",
@@ -975,7 +1238,30 @@
       "name": "北京失陷与庄烈帝自缢",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.39055555556,
+          "latitude": 39.923611111111,
+          "validTime": {
+            "originalText": "崇祯十七年三月丁未内城陷及帝崩",
+            "start": {
+              "era": "CE",
+              "year": 1644
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "依所引材料年号及上下文年次对应公元年：崇祯元年1628、顺治元年1644；仅按年整理，不换算公历月日，不由年龄倒推。"
+          },
+          "claimIds": [
+            "mx-geo-claim-meishan-position",
+            "m10-claim-terminal-beijing-fall-event"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "m10-claim-terminal-beijing-fall-event"
       ],
@@ -1006,7 +1292,29 @@
         }
       ],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.39055555556,
+          "latitude": 39.923611111111,
+          "nature": "location",
+          "claimIds": [
+            "mx-geo-claim-meishan-position"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "validTime": {
+            "originalText": "崇祯十七年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1644
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与崇祯十七年北京失陷分别存证，不推定明代苑囿范围。"
+          }
+        }
+      ],
       "claimIds": [
         "m10-claim-terminal-meishan-place"
       ]

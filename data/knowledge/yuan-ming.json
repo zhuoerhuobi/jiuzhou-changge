@@ -42,7 +42,9 @@
       "type": "person",
       "name": "朱元璋",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30148"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -55,7 +57,9 @@
       "type": "person",
       "name": "陈友谅",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66246"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -68,7 +72,9 @@
       "type": "person",
       "name": "徐达",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66290"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -81,7 +87,9 @@
       "type": "person",
       "name": "常遇春",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66291"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -94,7 +102,9 @@
       "type": "person",
       "name": "韩林儿",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66241"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -107,7 +117,9 @@
       "type": "person",
       "name": "刘福通",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "111415"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -515,7 +527,9 @@
       "type": "person",
       "name": "妥懽帖睦尔",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "100390"
+      },
       "validTime": {
         "originalText": "延祐七年至洪武三年",
         "start": {
@@ -541,7 +555,9 @@
       "type": "person",
       "name": "脱脱",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "28192"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -554,7 +570,9 @@
       "type": "person",
       "name": "扩廓帖木儿",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66283"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -567,7 +585,9 @@
       "type": "person",
       "name": "韩山童",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "523157"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -580,7 +600,9 @@
       "type": "person",
       "name": "郭子兴",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66234"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -593,7 +615,9 @@
       "type": "person",
       "name": "徐寿辉",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "105662"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -606,7 +630,9 @@
       "type": "person",
       "name": "陈理",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "107979"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -619,7 +645,9 @@
       "type": "person",
       "name": "张士诚",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "28669"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -632,7 +660,9 @@
       "type": "person",
       "name": "方国珍",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66270"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -645,7 +675,9 @@
       "type": "person",
       "name": "明玉珍",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66275"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -658,7 +690,9 @@
       "type": "person",
       "name": "李善长",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66289"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -671,7 +705,9 @@
       "type": "person",
       "name": "刘基",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "27948"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -684,7 +720,9 @@
       "type": "person",
       "name": "汤和",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "67385"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -697,7 +735,9 @@
       "type": "person",
       "name": "蓝玉",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66343"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -710,7 +750,9 @@
       "type": "person",
       "name": "胡惟庸",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "125388"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -723,7 +765,9 @@
       "type": "person",
       "name": "傅友德",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66245"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -736,7 +780,9 @@
       "type": "person",
       "name": "沐英",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66288"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -749,7 +795,9 @@
       "type": "person",
       "name": "朱标",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "67200"
+      },
       "validTime": {
         "originalText": "至正十五年至洪武二十五年",
         "start": {
@@ -775,7 +823,9 @@
       "type": "person",
       "name": "朱允炆",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30150"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": []
@@ -1117,7 +1167,29 @@
       ],
       "externalIds": {},
       "validTime": null,
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.4,
+          "latitude": 39.93333333333333,
+          "nature": "location",
+          "claimIds": [
+            "mx-geo-claim-dadu-position"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "validTime": {
+            "originalText": "洪武元年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1368
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与洪武元年徐达入大都分别存证，不推定元大都城垣范围。"
+          }
+        }
+      ],
       "claimIds": []
     },
     {
@@ -1254,7 +1326,29 @@
       "names": [],
       "externalIds": {},
       "validTime": null,
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 117.69222222222,
+          "latitude": 47.806944444444,
+          "nature": "location",
+          "claimIds": [
+            "mx-geo-claim-buyur-position"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "validTime": {
+            "originalText": "洪武二十一年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1388
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与洪武二十一年捕鱼儿海之战分别存证，地望比定另见主张限定。"
+          }
+        }
+      ],
       "claimIds": []
     },
     {
@@ -1570,7 +1664,30 @@
         "certainty": "certain",
         "conversionBasis": "按至正元年1341、洪武元年1368对应公元年；仅按年整理，不换算月日。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.4,
+          "latitude": 39.93333333333333,
+          "validTime": {
+            "originalText": "洪武元年八月",
+            "start": {
+              "era": "CE",
+              "year": 1368
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按至正元年1341、洪武元年1368对应公元年；仅按年整理，不换算月日。"
+          },
+          "claimIds": [
+            "mx-geo-claim-dadu-position",
+            "ym-claim-place-dadu-1368"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": []
     },
     {
@@ -1684,7 +1801,30 @@
         "certainty": "certain",
         "conversionBasis": "按至正元年1341、洪武元年1368对应公元年；仅按年整理，不换算月日。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 117.69222222222,
+          "latitude": 47.806944444444,
+          "validTime": {
+            "originalText": "洪武二十一年四月",
+            "start": {
+              "era": "CE",
+              "year": 1388
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按至正元年1341、洪武元年1368对应公元年；仅按年整理，不换算月日。"
+          },
+          "claimIds": [
+            "mx-geo-claim-buyur-position",
+            "ym-claim-place-buyur-1388"
+          ],
+          "sourceId": "mx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": []
     },
     {
@@ -10181,7 +10321,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/明史",
-      "coverage": "清张廷玉等所修，记明史事。本库收录太祖至庄烈帝诸帝本纪，福王、唐王、桂王、鲁王诸传，李自成、张献忠传，以及元末群雄、明初功臣和姚广孝、解缙、杨士奇、于谦、王守仁、徐阶、高拱、张居正、海瑞、戚继光、顾宪成、徐光启、袁崇焕、郑和等列传中的记载。所录是该书的说法，书中评价与指控不等于已经证实。",
+      "coverage": "清张廷玉等所修，记明史事。本库收录太祖至庄烈帝诸帝本纪；职官、食货、兵、刑法诸志中的内阁、司礼监、锦衣卫、东厂、赋役、盐法、市舶、九边等记载；诸王传中的福王、唐王、桂王、鲁王与郑王载堉；元末群雄与明初功臣，姚广孝、方孝孺、解缙、杨士奇、于谦、王守仁、杨廷和、杨继盛、徐阶、高拱、张居正、海瑞、戚继光、俞大猷、胡宗宪、朱纨、李成梁、顾宪成、杨涟、左光斗、孙承宗、徐光启、袁崇焕、熊廷弼、卢象升、孙传庭、史可法等列传；宦官、奸臣、文苑、隐逸、方伎、土司与日本、佛郎机、意大里亚、鞑靼诸传；以及李自成、张献忠传中的记载。所录是该书的说法，书中评价与指控不等于已经证实。",
       "objectId": "ym-work-mingshi",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
