@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "pq-polity-dai-zhao-jia",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "type": "polity",
+      "name": "代（赵嘉）",
+      "names": [],
+      "externalIds": {},
+      "footprints": [],
+      "claimIds": [
+        "pqm-claim-dai-establishment",
+        "pqm-claim-dai-end"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "pqm-claim-song-end",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "subjectId": "cliopatria-3b15e1e241dd4313",
+      "statement": "《史记·六国年表》在齐湣王三十八年记齐灭宋。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "pqm-evidence-song-end-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "validTime": {
+        "originalText": "齐湣王三十八年齐灭宋",
+        "start": {
+          "era": "BCE",
+          "year": 286
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "《六国年表》齐湣王三十八年与秦昭襄王二十一年同行；以秦昭襄王元年前306年换算为前286年。"
+      }
+    },
+    {
+      "id": "pqm-claim-zhao-handan",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "subjectId": "cliopatria-ac93a5303d6c8531",
+      "statement": "《史记·秦始皇本纪》记秦王政十九年王翦、羌瘣取赵地、俘赵王；《六国年表》同年记王迁在邯郸被俘。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "pqm-evidence-zhao-handan-1",
+        "pqm-evidence-zhao-handan-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "validTime": {
+        "originalText": "秦王政十九年得赵王",
+        "start": {
+          "era": "BCE",
+          "year": 228
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "以《六国年表》秦王政元年为公元前246年的换算锚，第19年换算至公元前228年；保存原王年，只到年精度。"
+      }
+    },
+    {
+      "id": "pqm-claim-dai-establishment",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "subjectId": "pq-polity-dai-zhao-jia",
+      "statement": "《史记·秦始皇本纪》记秦王政十九年赵公子嘉率宗族数百人到代，自立为代王，向东与燕合兵，驻军上谷。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cliopatria-ac93a5303d6c8531",
+        "cliopatria-e110e87b6787b4a5"
+      ],
+      "evidenceIds": [
+        "pqm-evidence-dai-establishment-1",
+        "pqm-evidence-dai-establishment-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "validTime": {
+        "originalText": "秦王政十九年公子嘉自立为代王",
+        "start": {
+          "era": "BCE",
+          "year": 228
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "以《六国年表》秦王政元年为公元前246年的换算锚，第19年换算至公元前228年；保存原王年，只到年精度。"
+      }
+    },
+    {
+      "id": "pqm-claim-dai-end",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "subjectId": "pq-polity-dai-zhao-jia",
+      "statement": "《史记·秦始皇本纪》记秦王政二十五年王贲攻代，俘代王嘉；《六国年表》代王嘉六年记其被俘。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "pqm-evidence-dai-end-1",
+        "pqm-evidence-dai-end-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "validTime": {
+        "originalText": "秦王政二十五年虏代王嘉",
+        "start": {
+          "era": "BCE",
+          "year": 222
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "以《六国年表》秦王政元年为公元前246年的换算锚，第25年换算至公元前222年；保存原王年，只到年精度。"
+      }
+    },
+    {
+      "id": "pqm-claim-yan-liaodong",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "subjectId": "cliopatria-e110e87b6787b4a5",
+      "statement": "《史记·秦始皇本纪》记秦王政二十一年秦取燕蓟城，燕王向东退至辽东继续为王。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "pqm-evidence-yan-liaodong-1",
+        "pqm-evidence-yan-liaodong-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "validTime": {
+        "originalText": "秦王政二十一年燕王东收辽东而王之",
+        "start": {
+          "era": "BCE",
+          "year": 226
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "以《六国年表》秦王政元年为公元前246年的换算锚，第21年换算至公元前226年；保存原王年，只到年精度。"
+      }
+    },
+    {
+      "id": "pqm-claim-wei-yewang",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "subjectId": "cliopatria-cd3cc6c4164dbdf6",
+      "statement": "《史记·六国年表》在秦王政六年同一行记卫从濮阳迁野王。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "pqm-evidence-wei-yewang-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "validTime": {
+        "originalText": "秦王政六年卫从濮阳徙野王",
+        "start": {
+          "era": "BCE",
+          "year": 241
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "以《六国年表》秦王政元年为公元前246年的换算锚，第6年换算至公元前241年；保存原王年，只到年精度。"
+      }
+    },
+    {
+      "id": "pqm-claim-wei-yewang-shijia",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "subjectId": "cliopatria-cd3cc6c4164dbdf6",
+      "statement": "《史记·卫康叔世家》在元君十四年记秦置东郡，迁卫至野王县，并濮阳入东郡。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": ["pqm-evidence-wei-yewang-2"],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "validTime": {
+        "originalText": "元君十四年秦初置东郡更徙卫野王县",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "保存本传元君十四年的记法，独立于《六国年表》秦王政六年的系年。"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "pqm-evidence-song-end-1",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-song-end",
+      "editionId": "pq-edition-shiji-015",
+      "locator": "卷十五·六国年表·齐湣王三十八年",
+      "relation": "supports",
+      "excerpt": "三十八。齊滅宋。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+    },
+    {
+      "id": "pqm-evidence-zhao-handan-1",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-zhao-handan",
+      "editionId": "qh-edition-shiji-006",
+      "locator": "卷六·秦始皇本纪·十九年",
+      "relation": "supports",
+      "excerpt": "十九年，王翦、羌瘣盡定取趙地東陽，得趙王。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7907969"
+    },
+    {
+      "id": "pqm-evidence-zhao-handan-2",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-zhao-handan",
+      "editionId": "pq-edition-shiji-015",
+      "locator": "卷十五·六国年表·秦王政十九年",
+      "relation": "supports",
+      "excerpt": "十九。王翦拔趙，虜王遷邯鄲。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+    },
+    {
+      "id": "pqm-evidence-dai-establishment-1",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-dai-establishment",
+      "editionId": "qh-edition-shiji-006",
+      "locator": "卷六·秦始皇本纪·十九年·赵公子嘉之代",
+      "relation": "supports",
+      "excerpt": "趙公子嘉率其宗數百人之代，自立為代王，東與燕合兵，軍上谷。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7907969"
+    },
+    {
+      "id": "pqm-evidence-dai-establishment-2",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-dai-establishment",
+      "editionId": "pq-edition-shiji-043",
+      "locator": "卷四十三·赵世家·太史公曰·秦既虏迁",
+      "relation": "supports",
+      "excerpt": "秦旣虜遷，趙之亡大夫共立嘉爲王，王代六歳，秦進兵破嘉，遂滅趙以爲郡。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7903603"
+    },
+    {
+      "id": "pqm-evidence-dai-end-1",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-dai-end",
+      "editionId": "qh-edition-shiji-006",
+      "locator": "卷六·秦始皇本纪·二十五年",
+      "relation": "supports",
+      "excerpt": "還攻代，虜代王嘉。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7907969"
+    },
+    {
+      "id": "pqm-evidence-dai-end-2",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-dai-end",
+      "editionId": "pq-edition-shiji-015",
+      "locator": "卷十五·六国年表·代王嘉六年",
+      "relation": "supports",
+      "excerpt": "六。秦將王賁虜王嘉，秦滅趙。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+    },
+    {
+      "id": "pqm-evidence-yan-liaodong-1",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-yan-liaodong",
+      "editionId": "qh-edition-shiji-006",
+      "locator": "卷六·秦始皇本纪·二十一年",
+      "relation": "supports",
+      "excerpt": "燕王東收遼東而王之。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7907969"
+    },
+    {
+      "id": "pqm-evidence-yan-liaodong-2",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-yan-liaodong",
+      "editionId": "pq-edition-shiji-015",
+      "locator": "卷十五·六国年表·燕王喜二十九年",
+      "relation": "supports",
+      "excerpt": "二十九。秦拔我薊，得太子丹。王徙遼東。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+    },
+    {
+      "id": "pqm-evidence-wei-yewang-1",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-wei-yewang",
+      "editionId": "pq-edition-shiji-015",
+      "locator": "卷十五·六国年表·魏景湣王二年",
+      "relation": "supports",
+      "excerpt": "二。秦拔我朝歌。衛從濮陽徙野王。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+    },
+    {
+      "id": "pqm-evidence-wei-yewang-2",
+      "createdAt": "2026-11-10T16:05:01Z",
+      "updatedAt": "2026-11-10T16:05:01Z",
+      "importBatchId": "pre-qin-map-refinement-v1",
+      "claimId": "pqm-claim-wei-yewang-shijia",
+      "editionId": "pq-edition-shiji-037",
+      "locator": "卷三十七·卫康叔世家·元君十四年",
+      "relation": "supports",
+      "excerpt": "元君十四年，秦拔魏東地，秦初置東郡，更徙衞野王縣，而并濮陽爲東郡。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=5977124"
+    }
+  ],
+  "batches": [
+    {
+      "id": "pre-qin-map-refinement-v1",
+      "importedAt": "2026-11-10T16:05:01Z",
+      "method": "核读维基文库固定修订《史记》正文与《六国年表》，复用既有资料包登记的来源版本与原wikitext哈希；记录年次换算依据，分别保留赵王迁被俘、公子嘉在代称王、宋灭、燕迁辽东与卫迁野王。",
+      "inputs": {
+        "史記/卷006@oldid=7907969": "c1c043110e1d21672f81508e7c34b382603d9e1609691b773457150f13625815",
+        "史記/卷015@oldid=2607002": "d3559a5421ece71e5aac57bef193258b320f32f2934cba97874d35eb02b64f6d",
+        "史記/卷037@oldid=5977124": "1ae1833c8170a432c461de501863e12057e8618b9952605268b651b43c11127c",
+        "史記/卷043@oldid=7903603": "f832d34fc2241bfc37897ab231c5b0a315c226fd6568c0c09f9868b643f0105d"
+      },
+      "note": "年次、城邑迁徙与地图适用期逐项关联。"
+    }
+  ]
+}

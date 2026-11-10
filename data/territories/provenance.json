@@ -6,18 +6,7 @@
   "downloadUrl": "https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/5f433377139a6eeaeacbdc894b70f8805b72c8b5/cliopatria.geojson.zip",
   "sourceArchiveSha256": "e10a4e429fca708788ff9e7572a95fce801fae55852d217cffabc1c59cd4eed4",
   "sourceArchiveBytes": 46005176,
-  "sourceEntry": {
-    "nativeName": "Korean Empire",
-    "calibrationPeriods": [
-      76
-    ],
-    "sourceRows": [
-      12170,
-      12188,
-      12241,
-      12277
-    ]
-  },
+  "sourceEntry": "cliopatria_polities_only_v021.geojson",
   "sourceFeatureCount": 13797,
   "sourceLicense": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -45,8 +34,8 @@
     "entityKey": "SHA-256 of type and calibrated identity; original nativeName retained",
     "coverageGaps": "Missing source geometry within polity periods; never interpolated"
   },
-  "calibrationVersion": "2026-11-05",
-  "calibrationSha256": "e0a004004ab36ca5a0e6d5c40274288e3468b5b202cadd7e5c0cc386077a6270",
+  "calibrationVersion": "2026-11-10",
+  "calibrationSha256": "756cc213d1d471d9f84e715fa8d0e7776390eec0e12dc72a39344d77d31591eb",
   "calibrationSources": {
     "museum-early": {
       "title": "国家博物馆 · 春秋战国时期",
@@ -163,6 +152,18 @@
     "uyghur-end": {
       "title": "张掖市史志办 · 甘州回鹘兴与衰",
       "url": "https://www.zhangye.gov.cn/szb/dzdt/gjzy/201912/t20191231_368026_ghb.html"
+    },
+    "preqin-shiji-006": {
+      "title": "《史记·秦始皇本纪》· 秦王政十九年至二十五年",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7907969"
+    },
+    "preqin-shiji-015": {
+      "title": "《史记·六国年表》· 齐湣王三十八年、秦王政十九年至二十五年",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+    },
+    "song-end-museum": {
+      "title": "国家博物馆 · “宋公栾”青铜戈",
+      "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247398.shtml"
     }
   },
   "corrections": {
@@ -227,6 +228,22 @@
           714,
           721,
           795
+        ]
+      },
+      {
+        "nativeName": "Song",
+        "calibrationPeriods": [
+          77
+        ],
+        "sourceRows": [
+          165,
+          306,
+          346,
+          359,
+          394,
+          398,
+          433,
+          540
         ]
       },
       {
@@ -313,6 +330,21 @@
           179,
           258,
           317
+        ]
+      },
+      {
+        "nativeName": "Zhao",
+        "calibrationPeriods": [
+          78
+        ],
+        "sourceRows": [
+          358,
+          397,
+          432,
+          448,
+          633,
+          655,
+          690
         ]
       },
       {
@@ -1117,6 +1149,25 @@
         "coverageLabel": "徐国原图所涉区域"
       },
       {
+        "sourceRow": 552,
+        "nativeName": "Yan",
+        "startYear": -225,
+        "endYear": -223,
+        "action": "withdraw",
+        "note": "秦王政二十一年（前226）取蓟，燕王退至辽东；前225—前223年不再沿用这条包含河北东部的燕国旧范围。",
+        "coverageLabel": "燕国迁辽东后的区域",
+        "sources": [
+          {
+            "title": "《史记·秦始皇本纪》· 秦王政十九年至二十五年",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=7907969"
+          },
+          {
+            "title": "《史记·六国年表》· 齐湣王三十八年、秦王政十九年至二十五年",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+          }
+        ]
+      },
+      {
         "sourceRow": 553,
         "nativeName": "Xu",
         "startYear": -291,
@@ -1561,11 +1612,11 @@
   },
   "statistics": {
     "outsideFocusedScope": 10012,
-    "calibratedFeatures": 388,
+    "calibratedFeatures": 403,
     "polity": 1654,
     "diplomaticRelationsOmitted": 385,
     "aggregateContainersOmitted": 1348,
-    "withdrawnSourceIntervals": 52,
+    "withdrawnSourceIntervals": 53,
     "zeroYearIntervalsNormalized": 1,
     "outsideRegion": 166,
     "outsideWindow": 173
@@ -1574,8 +1625,8 @@
     "file": "territories.geojson.gz",
     "featureCount": 1654,
     "entityCount": 232,
-    "uncompressedBytes": 13325584,
-    "compressedBytes": 1742857,
-    "sha256": "cc9cf0c395ec400380fde2459f12022f61f35d513240be55ea44d09417341963"
+    "uncompressedBytes": 13332053,
+    "compressedBytes": 1744439,
+    "sha256": "30ebcbe7c4d3bbb0b4a5217f16d87507555fdaa4909504a746c994c0e65f03c9"
   }
 }

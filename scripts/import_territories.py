@@ -37,6 +37,7 @@ OUTPUT = ROOT / "data" / "territories"
 CACHE = ROOT / ".local" / "cliopatria"
 VERSION = "v0.2.1"
 COMMIT = "5f433377139a6eeaeacbdc894b70f8805b72c8b5"
+SOURCE_SHA256 = "e10a4e429fca708788ff9e7572a95fce801fae55852d217cffabc1c59cd4eed4"
 REPOSITORY = "https://github.com/Seshat-Global-History-Databank/cliopatria"
 SOURCE_URL = f"{REPOSITORY}/tree/{COMMIT}"
 DOWNLOAD_URL = (
@@ -161,10 +162,14 @@ def calibrated_rows(source: dict, stats: Counter, corrections: list[dict]):
             first = max(start, withdrawal.get("startYear", start))
             if first > end:
                 continue
-            corrections.append({"sourceRow": source_row, "nativeName": name,
-                                "startYear": first, "endYear": end,
-                                "action": "withdraw", "note": withdrawal["note"],
-                                "coverageLabel": withdrawal.get("coverageLabel")})
+            correction = {"sourceRow": source_row, "nativeName": name,
+                          "startYear": first, "endYear": end,
+                          "action": "withdraw", "note": withdrawal["note"],
+                          "coverageLabel": withdrawal.get("coverageLabel")}
+            if withdrawal.get("sources"):
+                correction["sources"] = [CALIBRATION["sources"][key]
+                                         for key in withdrawal["sources"]]
+            corrections.append(correction)
             stats["withdrawnSourceIntervals"] += 1
             end = previous_year(first)
         if start > end:
@@ -227,12 +232,14 @@ def main() -> None:
                     output.write(chunk)
         temporary.replace(archive)
     source_sha = hashlib.sha256(archive.read_bytes()).hexdigest()
+    if source_sha != SOURCE_SHA256:
+        raise ValueError("Cliopatria source archive SHA-256 does not match the pinned release")
     with zipfile.ZipFile(archive) as zipped:
-        entry = next(
+        source_entry = next(
             name for name in zipped.namelist()
             if name.endswith(".geojson") and not name.startswith("__MACOSX")
         )
-        source = json.loads(zipped.read(entry))
+        source = json.loads(zipped.read(source_entry))
 
     names_path = OUTPUT / "names-zh.json"
     chinese_names = json.loads(names_path.read_text()) if names_path.exists() else {}
@@ -411,7 +418,7 @@ def main() -> None:
         "downloadUrl": DOWNLOAD_URL,
         "sourceArchiveSha256": source_sha,
         "sourceArchiveBytes": archive.stat().st_size,
-        "sourceEntry": entry,
+        "sourceEntry": source_entry,
         "sourceFeatureCount": len(source["features"]),
         "sourceLicense": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",

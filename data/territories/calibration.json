@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-05",
+  "version": "2026-11-10",
   "method": "只收录中国及直接周边的相关实体；年代勘正只收窄源图适用期，不向缺图年份外推疆域。名称分期不表示边界已复原。",
   "regionBounds": [70, 10, 146, 60],
   "scope": {
@@ -45,7 +45,10 @@
     "goryeo-dates": { "title": "韩国国立中央博物馆 · 高丽、朝鲜与大韩帝国分期", "url": "https://www.museum.go.kr/ENG/contents/E0201040100.do?showHallId=759" },
     "korea-early": { "title": "旧金山亚洲艺术博物馆研究者 · 韩国艺术与历史年表", "url": "https://www.societyforasianart.org/sites/default/files/pdfs/Han_8.23.13.pdf" },
     "nanzhao-end": { "title": "新华网 · 大理太和城遗址与南诏年代", "url": "https://www.xinhuanet.com/politics/2016-02/05/c_128704004.htm" },
-    "uyghur-end": { "title": "张掖市史志办 · 甘州回鹘兴与衰", "url": "https://www.zhangye.gov.cn/szb/dzdt/gjzy/201912/t20191231_368026_ghb.html" }
+    "uyghur-end": { "title": "张掖市史志办 · 甘州回鹘兴与衰", "url": "https://www.zhangye.gov.cn/szb/dzdt/gjzy/201912/t20191231_368026_ghb.html" },
+    "preqin-shiji-006": { "title": "《史记·秦始皇本纪》· 秦王政十九年至二十五年", "url": "https://zh.wikisource.org/w/index.php?oldid=7907969" },
+    "preqin-shiji-015": { "title": "《史记·六国年表》· 齐湣王三十八年、秦王政十九年至二十五年", "url": "https://zh.wikisource.org/w/index.php?oldid=2607002" },
+    "song-end-museum": { "title": "国家博物馆 · “宋公栾”青铜戈", "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247398.shtml" }
   },
   "periods": [
     { "nativeName": "Shang Dynasty", "name": "商朝", "startYear": -1600, "endYear": -1046, "sources": ["early-chronology"], "note": "早期断代采用约前1600—前1046年的常用口径，仍有研究分歧；原图延至前1001年的部分不再作为商朝疆域。" },
@@ -124,7 +127,9 @@
     { "nativeName": "Goguryeo", "name": "高句丽", "startYear": -37, "endYear": 668, "sources": ["korea-early"], "note": "668年灭亡后，不继续显示延至681年的高句丽原图。" },
     { "nativeName": "Goryeo", "name": "高丽", "startYear": 918, "endYear": 1392, "sources": ["goryeo-dates"], "note": "1392年朝代更替后，不继续显示1393—1394年的高丽原图。" },
     { "nativeName": "Joseon", "name": "朝鲜王朝", "startYear": 1392, "endYear": 1897, "sources": ["goryeo-dates"], "note": "朝鲜王朝与大韩帝国分期；缺少1392—1394年的源图，不外推。" },
-    { "nativeName": "Korean Empire", "name": "大韩帝国", "startYear": 1897, "endYear": 1910, "sources": ["goryeo-dates"], "note": "1897年改号大韩帝国，源图从1898年开始，缺图不补绘。" }
+    { "nativeName": "Korean Empire", "name": "大韩帝国", "startYear": 1897, "endYear": 1910, "sources": ["goryeo-dates"], "note": "1897年改号大韩帝国，源图从1898年开始，缺图不补绘。" },
+    { "nativeName": "Song", "name": "宋国", "entityName": "Song", "startYear": -750, "endYear": -286, "sources": ["preqin-shiji-015", "song-end-museum"], "note": "《六国年表》齐湣王三十八年记灭宋，对应前286年；结束源图在前285年的延续。" },
+    { "nativeName": "Zhao", "name": "赵国", "entityName": "Zhao", "startYear": -403, "endYear": -228, "sources": ["preqin-shiji-006", "preqin-shiji-015"], "note": "与年表中前403年列为诸侯、前228年赵王迁被俘的分期一致；此后公子嘉在代称王另作代（赵嘉）记录。" }
   ],
   "withdrawals": [
     { "nativeName": "Great Yuan", "coverageLabel": "费尔干纳一带", "note": "原记录位于费尔干纳却链接元朝，并出现在公元前110年至公元50年；实体识别冲突，暂撤，不能仅凭相似译音改作大宛。" },
@@ -139,6 +144,7 @@
     { "sourceRow": 1325, "startYear": 221, "coverageLabel": "汉末南方", "note": "汉朝灭亡后的源图仍以汉朝名义覆盖南方，暂撤越界时段。" },
     { "sourceRow": 1329, "coverageLabel": "汉末南方", "note": "224—237年源图仍将南方大片区域标作汉朝，归属不可靠，暂撤。" },
     { "sourceRow": 9161, "coverageLabel": "西南与台湾部分地区", "note": "1673—1676年南明源图把台湾明郑与西南起兵范围合成同一政权，归属混淆，暂撤。" },
-    { "sourceRow": 9180, "coverageLabel": "西南与台湾部分地区", "note": "1677—1682年南明源图把台湾明郑与西南起兵范围合成同一政权，归属混淆，暂撤。" }
+    { "sourceRow": 9180, "coverageLabel": "西南与台湾部分地区", "note": "1677—1682年南明源图把台湾明郑与西南起兵范围合成同一政权，归属混淆，暂撤。" },
+    { "sourceRow": 552, "nativeName": "Yan", "startYear": -225, "coverageLabel": "燕国迁辽东后的区域", "sources": ["preqin-shiji-006", "preqin-shiji-015"], "note": "秦王政二十一年（前226）取蓟，燕王退至辽东；前225—前223年不再沿用这条包含河北东部的燕国旧范围。" }
   ]
 }

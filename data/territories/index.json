@@ -1,6 +1,6 @@
 {
   "dataset": {
-    "id": "cliopatria-v0.2.1-china-cc9cf0c395ec",
+    "id": "cliopatria-v0.2.1-china-30ebcbe7c4d3",
     "title": "中国及周边历史疆域",
     "sourceUrl": "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5",
     "attribution": "Cliopatria / Seshat Global History Databank · CC BY 4.0",
@@ -39,7 +39,7 @@
     },
     {
       "name": "燕国",
-      "startYear": -222,
+      "startYear": -225,
       "endYear": -222
     },
     {
@@ -308,6 +308,11 @@
       "endYear": -292
     },
     {
+      "name": "燕国迁辽东后的区域",
+      "startYear": -225,
+      "endYear": -223
+    },
+    {
       "name": "徐国原图所涉区域",
       "startYear": -291,
       "endYear": -285
@@ -556,12 +561,14 @@
     -301,
     -295,
     -291,
+    -285,
     -284,
     -277,
     -256,
     -255,
     -247,
     -230,
+    -227,
     -225,
     -224,
     -223,
