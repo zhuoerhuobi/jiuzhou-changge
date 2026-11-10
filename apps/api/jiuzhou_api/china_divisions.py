@@ -171,16 +171,25 @@ def _year_slice(version: FileVersion, year: int, level: DivisionFilter) -> dict[
         if level != "all" and properties["level"] != level:
             continue
         features.append(feature)
+    prefer_v6_prefecture = year == 1911 and any(
+        feature["properties"]["level"] == "prefecture"
+        and feature["properties"]["id"].startswith("chgis-v6-")
+        for feature in features
+    )
     snapshot_levels = {
         feature["properties"]["level"]
         for feature in features
         if feature["properties"].get("snapshotYear") == year
+        and not (prefer_v6_prefecture and feature["properties"]["level"] == "prefecture")
     }
     selected = [
         feature
         for feature in features
-        if feature["properties"]["level"] not in snapshot_levels
-        or feature["properties"].get("snapshotYear") == year
+        if (prefer_v6_prefecture and feature["properties"]["level"] == "prefecture"
+            and feature["properties"]["id"].startswith("chgis-v6-"))
+        or (not (prefer_v6_prefecture and feature["properties"]["level"] == "prefecture")
+            and (feature["properties"]["level"] not in snapshot_levels
+                 or feature["properties"].get("snapshotYear") == year))
     ]
     return {"type": "FeatureCollection", "year": year, "features": selected}
 

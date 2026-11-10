@@ -125,7 +125,7 @@
         124.576195,
         35.726135
       ],
-      "convertedFeatureCount": 2016,
+      "convertedFeatureCount": 4,
       "coordinateOperation": "unavailable until proj_trans is called"
     },
     {
@@ -133,7 +133,7 @@
       "archiveUrl": "https://yugong.fudan.edu.cn/V4_Layer1820_Province_Bou.rar",
       "sha256": "c89b71892ac9c6e8b76a7ded9acadf979ec94ee0d45f0897b636bc6ee64612ad",
       "archiveBytes": 698493,
-      "conversionError": "PII_Boun_1820_Prov.MAP: File CRC error: Inappropriate file type or format\nbsdtar: Error exit delayed from previous errors."
+      "conversionError": "File CRC error"
     },
     {
       "id": "1820-prefecture",
@@ -317,6 +317,44 @@
       ],
       "convertedFeatureCount": 1499,
       "coordinateOperation": "unavailable until proj_trans is called"
+    },
+    {
+      "id": "v6-ts-prefecture",
+      "archiveUrl": "https://dataverse.harvard.edu/api/access/datafile/2966510",
+      "sha256": "d3aa9f397916f3ca017b9b6379854796846e2348d7303afc47375984a7e12f72",
+      "archiveBytes": 31098173,
+      "sourceCrs": "EPSG:4326",
+      "sourceFeatureCount": 3830,
+      "sourceFields": [
+        "NAME_PY",
+        "NAME_CH",
+        "NAME_FT",
+        "X_COOR",
+        "Y_COOR",
+        "PERS_LOC",
+        "TYPE_PY",
+        "TYPE_CH",
+        "LEV_RANK",
+        "BEG_YR",
+        "BEG_RULE",
+        "END_YR",
+        "END_RULE",
+        "NOTE_ID",
+        "OBJ_TYPE",
+        "SYS_ID",
+        "GEO_SRC",
+        "COMPILER",
+        "GECOMPLR",
+        "CHECKER",
+        "ENT_DATE",
+        "BEG_CHG_TY",
+        "END_CHG_TY"
+      ],
+      "convertedFeatureCount": 3826,
+      "selectedYears": [
+        -221,
+        1911
+      ]
     }
   ],
   "versions": {
@@ -335,18 +373,150 @@
   "timeProcessing": {
     "timeSeries": "Inclusive source BEG_YR to END_YR, with raw values retained",
     "snapshot": "The official layer year is the valid year; never extended to other years",
-    "zeroBoundary": "Start 0 maps to 1, end 0 maps to -1 in the no-year-zero display domain"
+    "zeroBoundary": "Start 0 maps to 1, end 0 maps to -1 in the no-year-zero display domain",
+    "prefectureTransition": "V4 through 222 BCE; V6 from 221 BCE through 1911"
   },
   "statistics": {
-    "repairedGeometry": 154,
+    "repairedGeometry": 238,
+    "v4PrefectureReplacedByV6": 2016,
     "missingName": 2,
     "snapshotDateFromLayer": 2,
+    "v6ExcludedByCalibration": 4,
+    "v6TimeCalibrated": 1,
     "provinceGroupsDerivedFrom1820Prefectures": 26
+  },
+  "calibration": {
+    "path": "data/china-divisions/calibration.json",
+    "sha256": "c419b0e52512e4cbc9920854431159c797267bd1c46aa86bd115865c06041560",
+    "rules": [
+      {
+        "id": "qinzhou-1604-transition",
+        "sourceId": "220042",
+        "expected": {
+          "NAME_CH": "沁州",
+          "TYPE_CH": "州",
+          "BEG_YR": 1368,
+          "END_YR": 1911
+        },
+        "endYear": 1603,
+        "replacedBy": "221252",
+        "replacementExpected": {
+          "NAME_CH": "沁州",
+          "TYPE_CH": "直隶州",
+          "BEG_YR": 1604,
+          "END_YR": 1911
+        },
+        "reason": "两条沁州记录边界相同；1604年恢复直隶后采用有考释的直隶州记录，结束旧记录的重复显示。",
+        "references": [
+          {
+            "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_94034",
+            "locator": "沁州（1604～1911年）治所和界线·建置沿革"
+          },
+          {
+            "url": "https://zh.wikisource.org/w/index.php?oldid=2613089",
+            "locator": "卷四十一·地理志二·沁州·万历三十二年仍直隶布政司"
+          }
+        ]
+      },
+      {
+        "id": "dongsheng-duplicate",
+        "sourceId": "220037",
+        "expected": {
+          "NAME_CH": "东胜厅",
+          "TYPE_CH": "直隶厅",
+          "BEG_YR": 1907,
+          "END_YR": 1911
+        },
+        "exclude": true,
+        "replacedBy": "220015",
+        "replacementExpected": {
+          "NAME_CH": "东胜厅",
+          "TYPE_CH": "直隶厅",
+          "BEG_YR": 1907,
+          "END_YR": 1911
+        },
+        "reason": "名称、类别、起止年与原始几何全部相同，地图采用220015。",
+        "references": [
+          {
+            "url": "https://doi.org/10.7910/DVN/I0Q7SM",
+            "locator": "V6 府级时序面·SYS_ID 220015、220037"
+          }
+        ]
+      },
+      {
+        "id": "mahu-duplicate",
+        "sourceId": "220748",
+        "expected": {
+          "NAME_CH": "马湖路",
+          "TYPE_CH": "路",
+          "BEG_YR": 1302,
+          "END_YR": 1371
+        },
+        "exclude": true,
+        "replacedBy": "220666",
+        "replacementExpected": {
+          "NAME_CH": "马湖路",
+          "TYPE_CH": "路",
+          "BEG_YR": 1302,
+          "END_YR": 1371
+        },
+        "reason": "名称、类别、起止年与原始几何全部相同，地图采用220666。",
+        "references": [
+          {
+            "url": "https://doi.org/10.7910/DVN/I0Q7SM",
+            "locator": "V6 府级时序面·SYS_ID 220666、220748"
+          }
+        ]
+      },
+      {
+        "id": "shenzhou-contained-duplicate",
+        "sourceId": "220192",
+        "expected": {
+          "NAME_CH": "深州",
+          "TYPE_CH": "州",
+          "BEG_YR": 983,
+          "END_YR": 984
+        },
+        "exclude": true,
+        "replacedBy": "220194",
+        "replacementExpected": {
+          "NAME_CH": "深州",
+          "TYPE_CH": "州",
+          "BEG_YR": 955,
+          "END_YR": 989
+        },
+        "reason": "同名同类别且原始几何相同，983—984年包含于220194的有效期；地图采用220194。",
+        "references": [
+          {
+            "url": "https://doi.org/10.7910/DVN/I0Q7SM",
+            "locator": "V6 府级时序面·SYS_ID 220192、220194"
+          }
+        ]
+      },
+      {
+        "id": "yongning-invalid-interval",
+        "sourceId": "220054",
+        "expected": {
+          "NAME_CH": "永宁军",
+          "TYPE_CH": "军",
+          "BEG_YR": 1129,
+          "END_YR": 1124
+        },
+        "exclude": true,
+        "reason": "原始起年晚于终年；登记原值及排除原因，等待校定。",
+        "references": [
+          {
+            "url": "https://doi.org/10.7910/DVN/I0Q7SM",
+            "locator": "V6 府级时序面·SYS_ID 220054"
+          }
+        ]
+      }
+    ]
   },
   "output": {
     "path": ".local/china-divisions/divisions.geojson.gz",
-    "recordCount": 4644,
-    "compressedBytes": 11185885,
-    "sha256": "ef90c7939964cf0ee6b6810f480e9fd26f82193e5e9cc68365566b74c79d9754"
+    "recordCount": 6458,
+    "compressedBytes": 13212264,
+    "sha256": "4da8c013d3c6327b5c2517264c51ae86076ef89ec325319eb2e2a1f6c6d74ef6"
   }
 }

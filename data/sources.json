@@ -65,6 +65,20 @@
     }
   },
   {
+    "id": "chgis-v6-prefecture-polygons",
+    "title": "CHGIS V6 历史府级时序边界",
+    "creators": ["复旦大学中国历史地理研究所", "Harvard University"],
+    "sourceType": "dataset",
+    "url": "https://doi.org/10.7910/DVN/I0Q7SM",
+    "coverage": "前221—1911年府级行政区时序边界。",
+    "createdAt": "2026-11-10T00:00:00Z",
+    "updatedAt": "2026-11-10T00:00:00Z",
+    "rights": {
+      "termsUrl": "https://chgis.fas.harvard.edu/data/chgis/v6/",
+      "notes": "CHGIS V6；原始包与边界几何在本地，保留源编号及来源。"
+    }
+  },
+  {
     "id": "terrain-tiles-terrarium",
     "title": "Terrain Tiles · Terrarium 高程瓦片",
     "creators": [

@@ -169,13 +169,19 @@ class AtlasImport:
     def divisions(self) -> None:
         dataset = load_division_index().dataset.model_dump(mode="json", by_alias=True)
         edition = self.edition("chgis-v4-china-divisions", dataset)
+        v6_source = "chgis-v6-prefecture-polygons"
+        v6_dataset = {"id": v6_source, "title": self.sources[v6_source].title,
+                      "sourceUrl": self.sources[v6_source].url}
+        v6_edition = self.edition(v6_source, v6_dataset)
         for feature in load_all_divisions():
             p = feature["properties"]
+            is_v6 = p["id"].startswith("chgis-v6-")
             self.add_record(
                 object_id=p["entityId"], object_type="polity" if p["level"] == "polity"
                 else "division", name=p["name"], aliases=[p.get("romanizedName") or ""],
                 layer="china-divisions", dataset_id=dataset["id"],
-                source_id="chgis-v4-china-divisions", edition_id=edition, record_id=p["id"],
+                source_id=v6_source if is_v6 else "chgis-v4-china-divisions",
+                edition_id=v6_edition if is_v6 else edition, record_id=p["id"],
                 original_id=None if p.get("derivation") else str(p["sourceId"]),
                 start=p["startYear"], end=p["endYear"],
                 bbox=tuple(p["bbox"]), source_url=p["sourceUrl"], properties=p,
