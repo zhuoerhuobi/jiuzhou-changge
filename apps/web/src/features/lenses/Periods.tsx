@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { periodOf, usePeriods, type ObjectTypeRegistry, type Period } from '../lib/catalog';
-import { spanLabel } from '../lib/time';
-import { LensSheet } from './Lenses';
+import { periodOf, usePeriods, type ObjectTypeRegistry, type Period } from '@/lib/catalog';
+import { spanLabel } from '@/lib/time';
+import { Page } from '@/ui/Page';
 
 function Counts({ period, registry }: { period: Period; registry: ObjectTypeRegistry | null }) {
   const coverage = period.coverage;
@@ -31,7 +31,7 @@ export function PeriodsLens({ year, registry, onGo, onClose }: {
   }, [current, opened]);
   useEffect(() => { if (opened) currentRow.current?.scrollIntoView({ block: 'start' }); }, [opened]);
 
-  return <LensSheet title="目录" onClose={onClose}>
+  return <Page title="目录" onClose={onClose}>
     {error && <p className="lens-muted">目录暂不可读。</p>}
     {data && !data.knowledgeReady && <p className="lens-muted">知识库暂不可用。</p>}
     <ol className="periods">
@@ -68,5 +68,5 @@ export function PeriodsLens({ year, registry, onGo, onClose }: {
         </li>;
       })}
     </ol>
-  </LensSheet>;
+  </Page>;
 }

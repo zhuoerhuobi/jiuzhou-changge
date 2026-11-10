@@ -1,0 +1,139 @@
+/* 卷宗：右侧的一整页。所有对象类型共用：题名、概要、关系、证据。 */
+.folio { position: absolute; z-index: 5; right: 0; top: 0; bottom: var(--foot); width: var(--folio-w); display: flex; flex-direction: column; padding: 14px 0 0; background: var(--sheet); border-left: 1px solid var(--rule-strong); box-shadow: var(--shadow-page); animation: page-from-right var(--dur-panel) var(--ease-out); }
+.folio > * { margin-left: 30px; margin-right: 30px; }
+.folio-head, .folio-body > * { animation: ink-in var(--dur-ink) ease-out; }
+.folio-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 30px; margin-right: 18px; }
+.folio-type { display: inline-flex; align-items: center; gap: 8px; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.24em; color: var(--ink-3); }
+/* 返回条：从卷宗内跳转而来时出现，只回到上一份卷宗 */
+.folio-back { display: inline-flex; align-items: center; gap: 7px; min-width: 0; border: 0; background: none; padding: 2px 0; font: 400 var(--text-sm) var(--font-song); color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color var(--dur-fast); }
+.folio-back span { font: 400 17px/1 var(--font-song); color: var(--ink-3); }
+.folio-back:hover { color: var(--ink); }
+
+/* 题名：横排大字；人物名竖排在绣像旁 */
+.folio-head { margin-top: 14px; }
+.folio-title { margin: 0; font: 900 50px/1.12 var(--font-song); letter-spacing: 0.04em; overflow-wrap: anywhere; }
+.folio-meta { display: grid; gap: 5px; margin-top: 12px; }
+.folio-subtitle { margin: 0; font: 400 var(--text-sm)/1.6 var(--font-song); color: var(--ink-2); }
+.folio-span { margin: 0; font: 400 var(--text-sm)/1.6 var(--font-song); color: var(--ink-3); }
+.folio-original { color: var(--ink-2); }
+.folio-head.is-person { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px 20px; align-items: start; }
+.folio-head.is-person .folio-title { grid-column: 1 / -1; }
+.folio-head.is-upright { grid-template-columns: auto auto minmax(0, 1fr); }
+.folio-head.is-upright .folio-title { grid-column: auto; writing-mode: vertical-rl; line-height: 1; letter-spacing: 0.1em; padding-top: 3px; white-space: nowrap; }
+.folio-head.is-upright .folio-meta { align-self: end; margin: 0 0 3px; }
+.folio-head.is-person:not(.is-upright) .folio-meta { grid-column: 1 / -1; margin-top: 0; }
+
+.folio-tabs { margin-top: 20px; }
+.folio-body { flex: 1; min-height: 0; overflow-y: auto; margin: 0; padding: 18px 30px 24px; }
+.folio-lede { margin: 0 0 16px; font: 400 var(--text-md)/2 var(--font-song); color: var(--ink); text-align: justify; }
+.folio-topics { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 16px; }
+.folio-topics b { margin-right: 0; }
+.folio-quiet { margin: 0 0 12px; font: 400 var(--text-sm)/1.7 var(--font-song); color: var(--ink-3); }
+.folio-body > .eyebrow { margin: 4px 0 10px; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin: 0; }
+.facts:empty { display: none; }
+.facts dt { font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.16em; color: var(--ink-3); }
+.facts dd { margin: 3px 0 0; font: 700 var(--text-md)/1.5 var(--font-song); }
+.facts dd small { margin-left: 6px; font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); }
+.facts .is-missing dd { font-weight: 400; color: var(--ink-4); }
+.folio-actions { display: flex; align-items: center; gap: 18px; margin: 0; padding: 12px 30px 14px; border-top: 1px solid var(--rule); }
+.folio-actions:empty { display: none; }
+
+/* 版本条：本库各段记录的覆盖年代，点一段转到那一年 */
+.versions-head { display: flex; justify-content: space-between; gap: 8px; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.08em; color: var(--ink-3); }
+.versions svg { display: block; width: 100%; height: 26px; margin-top: 6px; }
+.versions rect:not(.is-on) { cursor: pointer; }
+.versions-cursor { stroke: var(--zhu); stroke-width: 1.5; }
+
+.source-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.source-list li { display: grid; gap: 2px; font: 400 var(--text-md) var(--font-song); }
+.source-list a { color: var(--ink); text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+.source-list a:hover { text-decoration-color: var(--ink); }
+.source-list small { font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); }
+.passages .source-list { margin-bottom: 4px; }
+
+/* 证据卡：一条陈述及其出处。种类、年代、确定程度在上；摘录用楷体 */
+.claim { padding: 2px 0 16px; margin-bottom: 16px; border-bottom: 1px solid var(--rule); }
+.claim:last-of-type { border-bottom: 0; }
+.claim-head { display: flex; align-items: center; gap: 9px; font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); }
+.claim-kind { padding: 0 5px; border: 1px solid var(--ochre-soft); color: var(--ochre); letter-spacing: 0.14em; }
+.claim-kind.kind-fact { border-color: var(--ink-3); color: var(--ink-2); }
+.claim-kind.kind-interpretation { border-style: dashed; }
+.claim-span { font: 400 var(--text-sm) var(--font-num); }
+.claim-certainty { color: var(--ink-2); }
+.claim-statement { margin: 7px 0 0; font: 400 var(--text-md)/1.8 var(--font-song); color: var(--ink); }
+.claim-empty { margin: 8px 0 0; font-size: var(--text-xs); color: var(--ink-4); }
+.evidence-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 12px; }
+.evidence-list li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; }
+.ev-body { min-width: 0; }
+.ev-body p { margin: 0; }
+.ev-source { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font: 700 var(--text-sm)/1.6 var(--font-song); }
+.ev-source a { color: var(--ink); text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+.ev-source a:hover { text-decoration-color: var(--ink); }
+.ev-source small { font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); }
+.ev-locator { font: 400 var(--text-xs)/1.6 var(--font-hei); color: var(--ink-3); overflow-wrap: anywhere; }
+.ev-note { margin-top: 5px !important; font: 400 var(--text-xs)/1.7 var(--font-hei); color: var(--ink-2); }
+.ev-note b { margin-right: 6px; font-weight: 500; color: var(--ink-3); }
+.claim-others { margin-top: 4px; }
+.claim-others > summary, .claim-row > summary { cursor: pointer; list-style: none; }
+.claim-others > summary::-webkit-details-marker, .claim-row > summary::-webkit-details-marker { display: none; }
+.claim-others > summary { padding: 4px 0 8px; font: 500 var(--text-xs) var(--font-hei); letter-spacing: 0.2em; color: var(--ink-2); }
+.claim-others > summary::before, .claim-row > summary::before { content: "›"; display: inline-block; width: 12px; font-family: var(--font-song); transition: transform var(--dur-fast); }
+.claim-others[open] > summary::before, .claim-row[open] > summary::before { transform: rotate(90deg); }
+.claim-row { border-top: 1px solid var(--rule); }
+.claim-row > summary { display: grid; grid-template-columns: 12px 84px minmax(0, 1fr); gap: 6px; padding: 8px 0; font: 400 var(--text-xs)/1.6 var(--font-hei); color: var(--ink-2); }
+.claim-row > summary .claim-span { color: var(--ink-3); }
+.claim-row > summary span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.claim-row[open] > summary span:last-child { white-space: normal; }
+.claim-row .claim { padding: 0 0 12px 18px; margin: 0; border: 0; }
+.claim-row .claim-statement { display: none; }
+
+/* 关系：按关系名分组；非本年的关系减淡 */
+.relation-group + .relation-group { margin-top: 18px; }
+.relation-list { list-style: none; margin: 6px 0 0; padding: 0; }
+.relation-list button { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 9px; width: 100%; padding: 8px 4px; border: 0; border-bottom: 1px solid var(--rule); background: none; text-align: left; }
+.relation-list button:hover { background: var(--sheet-deep); }
+.relation-list b { font: 700 var(--text-md) var(--font-song); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.relation-list small { max-width: 190px; font: 400 var(--text-xs)/1.5 var(--font-hei); color: var(--ink-3); text-align: right; }
+.relation-list .is-other-year b, .relation-list .is-other-year .seal { color: var(--ink-3); }
+.relation-more { margin: 8px 0 0 2px; }
+
+/* 对阵：两方左右对列，中间一道细线 */
+.sides-block, .career-block { margin-top: 22px; }
+.sides { display: grid; gap: 14px; margin-top: 10px; }
+.sides.is-versus { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; }
+.sides.is-versus .side + .side { border-left: 1px solid var(--rule-strong); padding-left: 14px; }
+.sides.is-versus .side:first-child { padding-right: 14px; }
+.side h3 { margin: 0 0 6px; font: 700 var(--text-sm) var(--font-song); letter-spacing: 0.12em; color: var(--ink-2); }
+.side ul { list-style: none; margin: 0; padding: 0; }
+.side button { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 7px; width: 100%; padding: 5px 2px; border: 0; background: none; text-align: left; }
+.side button:hover { background: var(--sheet-deep); }
+.side b { font: 700 var(--text-md) var(--font-song); }
+.side small { grid-column: 2; font: 400 var(--text-xs)/1.5 var(--font-hei); color: var(--ink-3); }
+
+/* 经历、世系、此地发生：年份在左，一条细线串起；本年的条目用朱点 */
+.career { list-style: none; margin: 10px 0 0 4px; padding: 0; border-left: 1px solid var(--rule-strong); }
+.career li { position: relative; }
+.career li::before { content: ""; position: absolute; left: -4px; top: 15px; width: 7px; height: 7px; border-radius: 50%; background: var(--sheet); border: 1px solid var(--ink-3); }
+.career li.is-current::before { background: var(--zhu); border-color: var(--zhu); }
+.career button { display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 6px; width: 100%; padding: 6px 2px 6px 14px; border: 0; background: none; text-align: left; }
+.career button:hover { background: var(--sheet-deep); }
+.career-year { font: 500 var(--text-lg)/1.55 var(--font-num); color: var(--ink-2); }
+.career li.is-current .career-year { color: var(--zhu); }
+.career-main { display: grid; gap: 1px; min-width: 0; }
+.career-name { display: flex; align-items: center; gap: 7px; }
+.career-name b { font: 700 var(--text-md) var(--font-song); }
+.career-main small { font: 400 var(--text-xs)/1.5 var(--font-hei); color: var(--ink-3); }
+
+@media (max-width: 899px) {
+  .folio { left: 0; right: 0; top: auto; bottom: var(--foot); width: auto; max-height: 54dvh; padding-top: 8px; border-left: 0; border-top: 1.5px solid var(--frame); animation-name: page-from-below; }
+  .folio > * { margin-left: 18px; margin-right: 18px; }
+  .folio-top { margin-right: 8px; }
+  .folio-head { margin-top: 4px; }
+  .folio-title { font-size: 34px !important; }
+  .folio-head.is-upright .folio-title { font-size: 30px !important; }
+  .portrait-md { width: 76px; }
+  .folio-tabs { margin-top: 14px; }
+  .folio-body { margin: 0; padding: 14px 18px 18px; }
+  .folio-actions { padding: 10px 18px; }
+}
