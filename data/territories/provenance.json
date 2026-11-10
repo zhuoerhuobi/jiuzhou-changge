@@ -6,18 +6,7 @@
   "downloadUrl": "https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/5f433377139a6eeaeacbdc894b70f8805b72c8b5/cliopatria.geojson.zip",
   "sourceArchiveSha256": "e10a4e429fca708788ff9e7572a95fce801fae55852d217cffabc1c59cd4eed4",
   "sourceArchiveBytes": 46005176,
-  "sourceEntry": {
-    "nativeName": "Korean Empire",
-    "calibrationPeriods": [
-      76
-    ],
-    "sourceRows": [
-      12170,
-      12188,
-      12241,
-      12277
-    ]
-  },
+  "sourceEntry": "cliopatria_polities_only_v021.geojson",
   "sourceFeatureCount": 13797,
   "sourceLicense": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -45,8 +34,8 @@
     "entityKey": "SHA-256 of type and calibrated identity; original nativeName retained",
     "coverageGaps": "Missing source geometry within polity periods; never interpolated"
   },
-  "calibrationVersion": "2026-11-05",
-  "calibrationSha256": "0da33d6379f92ed0821fb8730404faf91b8a664d020b802b357b919e6f735ece",
+  "calibrationVersion": "2026-11-10",
+  "calibrationSha256": "32bd290b72eb0710d467c37055be2eb3c3c979022277607724e6a182aabd79e9",
   "calibrationSources": {
     "museum-early": {
       "title": "国家博物馆 · 春秋战国时期",
@@ -179,6 +168,18 @@
     "burma-ava-dates": {
       "title": "彬牙王国、实皆王国 · 1364—1365年为阿瓦王国取代",
       "url": "https://zh.wikipedia.org/wiki/阿瓦王國"
+    },
+    "preqin-shiji-006": {
+      "title": "《史记·秦始皇本纪》· 秦王政十九年至二十五年",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7907969"
+    },
+    "preqin-shiji-015": {
+      "title": "《史记·六国年表》· 齐湣王三十八年、秦王政十九年至二十五年",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+    },
+    "song-end-museum": {
+      "title": "国家博物馆 · “宋公栾”青铜戈",
+      "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247398.shtml"
     }
   },
   "corrections": {
@@ -243,6 +244,22 @@
           714,
           721,
           795
+        ]
+      },
+      {
+        "nativeName": "Song",
+        "calibrationPeriods": [
+          82
+        ],
+        "sourceRows": [
+          165,
+          306,
+          346,
+          359,
+          394,
+          398,
+          433,
+          540
         ]
       },
       {
@@ -329,6 +346,21 @@
           179,
           258,
           317
+        ]
+      },
+      {
+        "nativeName": "Zhao",
+        "calibrationPeriods": [
+          83
+        ],
+        "sourceRows": [
+          358,
+          397,
+          432,
+          448,
+          633,
+          655,
+          690
         ]
       },
       {
@@ -1208,6 +1240,25 @@
         "coverageLabel": "徐国原图所涉区域"
       },
       {
+        "sourceRow": 552,
+        "nativeName": "Yan",
+        "startYear": -225,
+        "endYear": -223,
+        "action": "withdraw",
+        "note": "秦王政二十一年（前226）取蓟，燕王退至辽东；前225—前223年不再沿用这条包含河北东部的燕国旧范围。",
+        "coverageLabel": "燕国迁辽东后的区域",
+        "sources": [
+          {
+            "title": "《史记·秦始皇本纪》· 秦王政十九年至二十五年",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=7907969"
+          },
+          {
+            "title": "《史记·六国年表》· 齐湣王三十八年、秦王政十九年至二十五年",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=2607002"
+          }
+        ]
+      },
+      {
         "sourceRow": 553,
         "nativeName": "Xu",
         "startYear": -291,
@@ -1652,11 +1703,11 @@
   },
   "statistics": {
     "outsideFocusedScope": 10012,
-    "calibratedFeatures": 418,
+    "calibratedFeatures": 433,
     "polity": 1649,
     "diplomaticRelationsOmitted": 385,
     "aggregateContainersOmitted": 1348,
-    "withdrawnSourceIntervals": 52,
+    "withdrawnSourceIntervals": 53,
     "zeroYearIntervalsNormalized": 1,
     "outsideRegion": 166,
     "outsideWindow": 173
@@ -1665,8 +1716,8 @@
     "file": "territories.geojson.gz",
     "featureCount": 1649,
     "entityCount": 232,
-    "uncompressedBytes": 13307255,
-    "compressedBytes": 1742959,
-    "sha256": "17849a6575305e10090743956c2f1a2b2e0f3d6354f6ab8d6c3e88ad44172ee8"
+    "uncompressedBytes": 13313724,
+    "compressedBytes": 1744587,
+    "sha256": "e65c6c5201c80f3ecf614dea153b6d3371161f6db133732e42254654225136ae"
   }
 }
