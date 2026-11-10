@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "cl-af-source-yang-boda",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "title": "夏商出土古玉鉴考——读玉笔记之二",
+      "creators": [
+        "杨伯达"
+      ],
+      "sourceType": "research",
+      "url": "https://www.dpm.org.cn/Uploads/File/2020/02/16/u5e490960e0d37.pdf"
+    },
+    {
+      "id": "cl-af-source-huang-jianhua",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "title": "三星堆服饰文化探讨",
+      "creators": [
+        "黄剑华"
+      ],
+      "sourceType": "research",
+      "url": "https://www.sckg.com/uploads/soft/20230728/2-230HQ5253H60.pdf"
+    },
+    {
+      "id": "cl-af-source-hunan-museum",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "title": "素纱襌衣（直裾）",
+      "creators": [
+        "王卉"
+      ],
+      "sourceType": "research",
+      "url": "https://web.archive.org/web/20190608173906/http://61.187.53.122/collection.aspx?id=1311&lang=zh-CN"
+    },
+    {
+      "id": "cl-af-source-yu-liu",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "title": "西汉素纱襌衣",
+      "creators": [
+        "于思萌",
+        "刘大玮"
+      ],
+      "sourceType": "research",
+      "url": "https://cssn.cn/skgz/bwyc/202609/t20260922_6068425.shtml"
+    },
+    {
+      "id": "cl-af-source-zhang-ling",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "title": "隋初皇后礼服“改制”考论",
+      "creators": [
+        "张玲"
+      ],
+      "sourceType": "research",
+      "url": "https://img.dpm.org.cn/Uploads/File/2021/07/23/u60fa916c79794.pdf"
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-af-edition-yang-boda",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "sourceId": "cl-af-source-yang-boda",
+      "label": "《故宫学刊》2013年，故宫博物院电子版",
+      "publication": "《故宫学刊》2013年",
+      "url": "https://www.dpm.org.cn/Uploads/File/2020/02/16/u5e490960e0d37.pdf"
+    },
+    {
+      "id": "cl-af-edition-huang-jianhua",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "sourceId": "cl-af-source-huang-jianhua",
+      "label": "《四川文物》2001年第2期，四川省文物考古研究院电子版",
+      "publication": "《四川文物》2001年第2期",
+      "url": "https://www.sckg.com/uploads/soft/20230728/2-230HQ5253H60.pdf"
+    },
+    {
+      "id": "cl-af-edition-hunan-museum",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "sourceId": "cl-af-source-hunan-museum",
+      "label": "湖南省博物馆藏品页，2019年6月8日存档",
+      "publisher": "湖南省博物馆",
+      "url": "https://web.archive.org/web/20190608173906/http://61.187.53.122/collection.aspx?id=1311&lang=zh-CN"
+    },
+    {
+      "id": "cl-af-edition-yu-liu",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "sourceId": "cl-af-source-yu-liu",
+      "label": "《社科院专刊》总第888期，中国社会科学网版",
+      "publication": "2026年9月22日",
+      "url": "https://cssn.cn/skgz/bwyc/202609/t20260922_6068425.shtml"
+    },
+    {
+      "id": "cl-af-edition-zhang-ling",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "sourceId": "cl-af-source-zhang-ling",
+      "label": "《故宫博物院院刊》2021年第5期（总第229期），故宫博物院电子版",
+      "publication": "《故宫博物院院刊》2021年第5期（总第229期）",
+      "url": "https://img.dpm.org.cn/Uploads/File/2021/07/23/u60fa916c79794.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-af-claim-fuhao-paofu",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "subjectId": "cl-artifact-fuhao-yuren",
+      "statement": "杨伯达《夏商出土古玉鉴考——读玉笔记之二》将妇好墓371号跪坐玉人所着衣服描述为窄袖长袍。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-paofu"
+      ],
+      "evidenceIds": [
+        "cl-af-evidence-fuhao-paofu"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-af-claim-sanxingdui-yishang",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "subjectId": "cl-artifact-sanxingdui-daliren",
+      "statement": "黄剑华《三星堆服饰文化探讨》援引一种衣裳分制的解读，将三星堆青铜大立人像的服装辨为单袖外衣与前后分片的下裳。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-yishang"
+      ],
+      "evidenceIds": [
+        "cl-af-evidence-sanxingdui-yishang"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-af-claim-sanxingdui-changjin",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "subjectId": "cl-artifact-sanxingdui-daliren",
+      "statement": "黄剑华《三星堆服饰文化探讨》转述二号祭祀坑发掘简报对青铜大立人像的另一种解读，称其服装为鸡心领左衽长襟衣，后摆呈燕尾形。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-af-evidence-sanxingdui-changjin"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-af-claim-mawangdui-shenyi",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "subjectId": "cl-artifact-mawangdui-susha",
+      "statement": "于思萌、刘大玮《西汉素纱襌衣》将马王堆一号汉墓出土的49克直裾素纱襌衣归入深衣形制体系，记其为交领右衽。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-shenyi"
+      ],
+      "evidenceIds": [
+        "cl-af-evidence-mawangdui-shenyi",
+        "cl-af-evidence-mawangdui-shenyi-catalog"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-af-claim-xiaowen-mianfu",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "subjectId": "cl-artifact-xiaowen-buddha-relief",
+      "statement": "张玲《隋初皇后礼服“改制”考论》引张旭华等的研究，将龙门石窟宾阳中洞《孝文帝礼佛图》所刻孝文帝的礼服辨为汉式衮冕。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-institution-mianfu"
+      ],
+      "evidenceIds": [
+        "cl-af-evidence-xiaowen-mianfu"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-af-evidence-fuhao-paofu",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "claimId": "cl-af-claim-fuhao-paofu",
+      "editionId": "cl-af-edition-yang-boda",
+      "locator": "第35页·人物·371号跪坐人像、图二十九",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-af-evidence-sanxingdui-yishang",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "claimId": "cl-af-claim-sanxingdui-yishang",
+      "editionId": "cl-af-edition-huang-jianhua",
+      "locator": "第4—5页·第二节·王服外衣、图一，注[17]",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-af-evidence-sanxingdui-changjin",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "claimId": "cl-af-claim-sanxingdui-changjin",
+      "editionId": "cl-af-edition-huang-jianhua",
+      "locator": "第4页·第二节·王服外衣、图一，注[13]",
+      "relation": "supports",
+      "interpretation": "所引为黄剑华转述的发掘简报用语。"
+    },
+    {
+      "id": "cl-af-evidence-mawangdui-shenyi",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "claimId": "cl-af-claim-mawangdui-shenyi",
+      "editionId": "cl-af-edition-yu-liu",
+      "locator": "“两件服饰同为交领右衽”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-af-evidence-mawangdui-shenyi-catalog",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "claimId": "cl-af-claim-mawangdui-shenyi",
+      "editionId": "cl-af-edition-hunan-museum",
+      "locator": "《素纱襌衣（直裾）》·尺寸及藏品说明",
+      "relation": "qualifies",
+      "interpretation": "馆藏著录确认该件为49克的交领右衽直裾襌衣；深衣形制归类见于思萌、刘大玮。"
+    },
+    {
+      "id": "cl-af-evidence-xiaowen-mianfu",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "claimId": "cl-af-claim-xiaowen-mianfu",
+      "editionId": "cl-af-edition-zhang-ling",
+      "locator": "第82页·周汉以降的“深衣制”传统·“除文献以外”段，注[10]",
+      "relation": "supports",
+      "interpretation": "该段前半讨论龙门石窟宾阳中洞浮雕。形制识别来自张玲所引张旭华等的研究。"
+    }
+  ],
+  "relations": [
+    {
+      "id": "cl-af-relation-fuhao-paofu",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-paofu",
+      "toId": "cl-artifact-fuhao-yuren",
+      "claimIds": [
+        "cl-af-claim-fuhao-paofu"
+      ]
+    },
+    {
+      "id": "cl-af-relation-sanxingdui-yishang",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-yishang",
+      "toId": "cl-artifact-sanxingdui-daliren",
+      "claimIds": [
+        "cl-af-claim-sanxingdui-yishang"
+      ]
+    },
+    {
+      "id": "cl-af-relation-mawangdui-shenyi",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-culture-shenyi",
+      "toId": "cl-artifact-mawangdui-susha",
+      "claimIds": [
+        "cl-af-claim-mawangdui-shenyi"
+      ]
+    },
+    {
+      "id": "cl-af-relation-xiaowen-mianfu",
+      "createdAt": "2026-11-10T03:26:25Z",
+      "updatedAt": "2026-11-10T03:26:25Z",
+      "importBatchId": "cl-af-artifact-forms-v1",
+      "relationType": "exemplified_by",
+      "fromId": "cl-institution-mianfu",
+      "toId": "cl-artifact-xiaowen-buddha-relief",
+      "claimIds": [
+        "cl-af-claim-xiaowen-mianfu"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-af-artifact-forms-v1",
+      "importedAt": "2026-11-10T03:26:25Z",
+      "method": "AI辅助核对馆藏存档和服饰研究的正文，按既有文物对象登记形制判断、出处和例证关系。",
+      "inputs": {},
+      "note": "三星堆大立人像的衣裳分制和左衽长襟两说分别存证。其余关联分别取长袍、深衣形制体系和衮冕的明确表述。"
+    }
+  ]
+}
