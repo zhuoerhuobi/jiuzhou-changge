@@ -1,0 +1,61 @@
+/* 地图：书页本身，铺在书口与地脚之间。政权名、印记、缩放与来源写在图上。 */
+.map-stage { position: absolute; inset: var(--head) 0 var(--foot) var(--rail); }
+.map-stage .map-canvas { position: absolute; inset: 0; }
+.map-canvas { background: var(--sea); }
+.map-canvas .maplibregl-canvas:focus { outline: none; }
+/* 纸纹与四角压暗 */
+.map-grain {
+  position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply; opacity: 0.5;
+  background-image:
+    radial-gradient(ellipse at 52% 46%, transparent 55%, rgba(110, 80, 40, 0.16) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .34 0 0 0 0 .2 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.map-status, .map-toast {
+  position: absolute; z-index: 6; left: calc(var(--rail) + var(--page-w) + (100% - var(--rail) - var(--page-w)) / 2); top: 22px; transform: translateX(-50%); padding: 6px 14px;
+  background: var(--sheet-strong); box-shadow: var(--shadow-float); font: 400 var(--text-sm) var(--font-song); color: var(--ink-2); white-space: nowrap;
+}
+.map-status { color: var(--zhu); }
+.map-zoom { position: absolute; z-index: 3; right: 18px; bottom: 40px; display: grid; background: var(--sheet-strong); box-shadow: 0 0 0 1px var(--rule-strong); transition: right var(--dur-panel) var(--ease-out); }
+.has-folio .map-zoom { right: calc(var(--folio-w) + 18px); }
+.map-zoom button { width: 32px; height: 32px; border: 0; background: none; color: var(--ink-2); font: 400 17px/1 var(--font-song); transition: color var(--dur-fast), background var(--dur-fast); }
+.map-zoom button + button { border-top: 1px solid var(--rule); }
+.map-zoom button:hover { color: var(--ink); background: var(--sheet-deep); }
+.attribution { position: absolute; z-index: 3; right: 18px; bottom: calc(var(--foot) + 10px); display: flex; gap: 12px; font: 400 10.5px var(--font-hei); color: var(--ink-3); text-shadow: 0 0 3px var(--paper), 0 0 6px var(--paper); transition: right var(--dur-panel) var(--ease-out); }
+.has-folio .attribution { right: calc(var(--folio-w) + 18px); }
+.attribution a { text-decoration: none; }
+.attribution a:hover { color: var(--ink); }
+.page-gallery .attribution, .page-gallery .map-zoom, .on-cover .map-zoom, .on-cover .attribution { display: none; }
+
+/* 政权名：刻本的字，疏排在疆域的视觉中心 */
+.polity-label {
+  /* 左侧补上与字距相等的留白，抵消末字后的字距，使文字视觉居中于标注点。 */
+  border: 0; padding: 0 0 0 0.3em; background: none; cursor: pointer; white-space: nowrap; line-height: 1;
+  font-family: var(--font-song); font-weight: 900; color: rgba(34, 28, 21, 0.8); letter-spacing: 0.3em;
+  text-shadow: 0 0 2px var(--sheet), 0 0 5px var(--sheet), 0 0 12px rgba(246, 240, 226, 0.75);
+  transition: color var(--dur-fast);
+  animation: ink-in var(--dur-dissolve) ease-out;
+}
+.polity-label:hover, .polity-label.is-selected { color: var(--zhu); }
+.polity-label.is-leaving { opacity: 0; pointer-events: none; transition: opacity var(--dur-dissolve) ease-in; }
+
+/* 印记：本年事件为纸签墨印“事”；文明对象写类型印；聚焦人物时其经历为编号点。只有选中才转朱色 */
+.map-mark { display: inline-flex; align-items: center; gap: 9px; padding: 0; border: 0; background: none; cursor: pointer; }
+.map-mark-seal { position: relative; display: grid; place-items: center; width: 20px; height: 20px; font: 700 12px/1 var(--font-song); color: var(--ink); background: var(--sheet-strong); border: 1px solid var(--frame); box-shadow: 0 1px 4px rgba(60, 40, 12, 0.28); animation: seal-in var(--dur-seal) var(--ease-out); }
+.map-mark-name { font: 700 12.5px/1.2 var(--font-song); letter-spacing: 0.04em; color: var(--ink); white-space: nowrap; text-shadow: 0 0 3px var(--sheet), 0 0 6px var(--sheet); animation: ink-in var(--dur-ink) ease-out 120ms backwards; transition: color var(--dur-fast); }
+.map-mark.is-approx .map-mark-seal::after { content: ""; position: absolute; inset: -6px; border: 1px dashed var(--ink-3); border-radius: 50%; }
+.map-mark.is-trace .map-mark-seal { border-radius: 50%; font: 500 12px/1 var(--font-num); }
+.map-mark.is-culture .map-mark-seal { border-color: var(--ink-2); font-weight: 400; }
+.map-mark:hover .map-mark-name { color: var(--zhu); }
+.map-mark.is-faint { opacity: 0.45; }
+.map-mark.is-faint .map-mark-name { display: none; }
+.map-mark.is-faint:hover .map-mark-name { display: inline; }
+.map-mark.is-selected { opacity: 1; z-index: 1; }
+.map-mark.is-selected .map-mark-seal { color: var(--on-ink); background: var(--zhu); border-color: var(--zhu); }
+.map-mark.is-selected .map-mark-name { color: var(--zhu); }
+
+@media (max-width: 899px) {
+  .map-status, .map-toast { left: 50%; top: 62px; }
+  .map-zoom, .has-folio .map-zoom { display: none; }
+  .attribution, .has-folio .attribution { left: 8px; right: 8px; bottom: calc(var(--foot) + 26px); justify-content: center; gap: 8px; font-size: 10px; }
+  .has-folio .attribution, .has-page .attribution { display: none; }
+}

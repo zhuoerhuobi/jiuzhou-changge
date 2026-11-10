@@ -1,0 +1,41 @@
+/* 时间脊：书页的地脚，一条从史前到 1912 年的长尺。朱线是此刻，线上挂年签。 */
+.spine { position: absolute; z-index: 6; left: var(--rail); right: 0; bottom: 0; height: var(--foot); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 18px; padding: 0 22px 0 20px; background: var(--sheet); border-top: 1.5px solid var(--frame); }
+.play-button { display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 1px solid var(--frame); border-radius: 50%; background: none; color: var(--ink); transition: background var(--dur-fast), color var(--dur-fast); }
+.play-button svg { width: 15px; height: 15px; fill: currentColor; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+.play-button:hover { background: var(--ink); color: var(--on-ink); }
+.play-button.is-playing { background: var(--zhu); border-color: var(--zhu); color: var(--on-ink); }
+.spine-track { position: relative; min-width: 0; }
+.spine-track svg { display: block; width: 100%; height: 58px; cursor: pointer; touch-action: none; overflow: visible; }
+.spine-track svg:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.spine-era { font: 700 12px var(--font-song); fill: var(--ink-3); text-anchor: middle; letter-spacing: 0.14em; }
+.spine-era.is-current { fill: var(--ink); font-weight: 900; }
+.spine-era-cell { fill: transparent; }
+.spine-era-cell.is-alt { fill: var(--ink); fill-opacity: 0.04; }
+.spine-era-cell.is-current { fill: var(--ochre); fill-opacity: 0.15; }
+.spine-era-rule { stroke: var(--ink-3); stroke-width: 1; stroke-opacity: 0.5; }
+.spine-bands rect { fill-opacity: 0.8; }
+.spine-bands rect.is-period { fill-opacity: 0.42; }
+.spine-bands rect.is-focused { stroke: var(--zhu); stroke-width: 1.2; fill-opacity: 0.95; }
+.spine-cursor { stroke: var(--zhu); stroke-width: 1.5; }
+.spine-flag { position: absolute; top: -21px; z-index: 1; transform: translateX(-50%); padding: 2px 8px 1px; font: 600 14px/1.25 var(--font-num); letter-spacing: 0.02em; color: var(--on-ink); background: var(--zhu); white-space: nowrap; pointer-events: none; }
+.spine-hover line { stroke: var(--ink-3); stroke-dasharray: 2 2; }
+.spine-hover text { font: 400 11px var(--font-num); fill: var(--ink-2); text-anchor: middle; }
+.spine-ticks line { stroke: var(--ink-3); stroke-width: 0.8; }
+.spine-ticks text { font: 400 11px var(--font-num); fill: var(--ink-3); text-anchor: middle; }
+.spine.is-near .spine-hover text { display: none; }
+.spine-events rect:not(.spine-event-hit), .spine-events circle { fill: var(--ink); }
+.spine-event-hit { fill: transparent; cursor: pointer; }
+.spine-event:hover rect:not(.spine-event-hit) { fill: var(--ink-3); }
+.spine-event.is-focused rect:not(.spine-event-hit), .spine-event.is-focused circle { fill: var(--zhu); }
+.spine-focus-span { fill: var(--zhu); opacity: 0.75; }
+.spine-lens { display: grid; justify-items: center; gap: 3px; min-width: 42px; border: 0; border-left: 1px solid var(--rule-strong); background: none; padding: 4px 0 4px 18px; font: 700 var(--text-sm)/1.2 var(--font-song); letter-spacing: 0.2em; color: var(--ink-2); transition: color var(--dur-fast); }
+.spine-lens small { font: 400 11px var(--font-hei); letter-spacing: 0; color: var(--ink-3); }
+.spine-lens:hover { color: var(--ink); }
+
+@media (max-width: 899px) {
+  .spine { gap: 10px; padding: 0 10px; }
+  .play-button { width: 30px; height: 30px; }
+  .spine-track svg { height: 52px; }
+  .spine-flag { top: -18px; font-size: 13px; }
+  .spine-lens { min-width: 0; padding-left: 10px; letter-spacing: 0.1em; }
+}

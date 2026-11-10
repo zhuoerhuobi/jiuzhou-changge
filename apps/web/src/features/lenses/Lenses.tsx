@@ -1,25 +1,14 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import type { ObjectTypeRegistry } from '../lib/catalog';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { ObjectTypeRegistry } from '@/lib/catalog';
 import {
   evidenceRelationLabel, relationGroups, useCitations, useClaims, useEditionClaims, useObjectsOfType, useObjectSummary, useProvenance, useRelations,
   useTimeline, useTimelineOf, type ClaimEntry, type Edition, type TimelineEntry,
-} from '../lib/knowledge';
-import { compactYear, ganzhi, spanLabel } from '../lib/time';
-import { CrossIcon, Portrait, Seal, VariantMark } from './marks';
+} from '@/lib/knowledge';
+import { compactYear, ganzhi, spanLabel } from '@/lib/time';
+import { EvidenceMark, Portrait, Seal, VariantMark } from '@/ui/marks';
+import { Page } from '@/ui/Page';
 
-export type YearRange = { start: number; end: number };
-
-/** 非地图透镜的纸片主面板：浮在地图上，地图仍在背后，选中对象照常打开卷宗。 */
-export function LensSheet({ title, note, onClose, children, className }: { title: string; note?: ReactNode; onClose: () => void; children: ReactNode; className?: string }) {
-  return <section className={`lens-sheet paper ${className || ''}`} aria-label={title}>
-    <header className="lens-head">
-      <h2>{title}</h2>
-      {note && <p>{note}</p>}
-      <button type="button" className="icon-button" onClick={onClose} aria-label="回到地图"><CrossIcon /></button>
-    </header>
-    <div className="lens-body">{children}</div>
-  </section>;
-}
+import type { YearRange } from '@/app/useSpineWindow';
 
 /** 主张的出处：书名、卷次定位与摘录，展开时才请求。 */
 export function ClaimSource({ claimId }: { claimId: string }) {
@@ -93,7 +82,7 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
   useEffect(() => { current.current?.scrollIntoView({ block: 'nearest' }); }, [shownYear]);
 
   const note = range ? spanLabel(range.start, range.end) : '';
-  return <LensSheet title="年表" note={note} onClose={onClose}>
+  return <Page title="年表" note={note} onClose={onClose}>
     {!range && <p className="lens-muted">正在确定年代范围…</p>}
     {failed && <p className="lens-muted">年表暂不可读。</p>}
     {range && !failed && !years.length && <p className="lens-muted">{events.loading ? '正在整理…' : '这段时间暂无记录。'}</p>}
@@ -111,7 +100,7 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
         </ul>
       </li>)}
     </ol>
-  </LensSheet>;
+  </Page>;
 }
 
 /** 关系：以一位人物为中心，列出与其他人物带时间、带出处的关系。不画网络图。 */
@@ -140,7 +129,7 @@ export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, o
     return other?.type !== 'person';
   }).length : 0;
 
-  return <LensSheet title="关系" onClose={onClose}>
+  return <Page title="关系" onClose={onClose}>
     {error && <p className="lens-muted">关系暂不可读。</p>}
     <div className="people">
       <nav className="people-index" aria-label="人物">
@@ -163,8 +152,7 @@ export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, o
                 <div className="people-row">
                   <span className="people-span">{row.span}</span>
                   <button type="button" className="people-name" onClick={() => onOpen(row.otherId)}>{row.other?.name || row.otherId}</button>
-                  <button type="button" className="mark-zheng" aria-expanded={open === row.relation.id} aria-label="查看出处" title="查看出处"
-                    onClick={() => setOpen(open === row.relation.id ? '' : row.relation.id)}><span>证</span></button>
+                  <EvidenceMark expanded={open === row.relation.id} onClick={() => setOpen(open === row.relation.id ? '' : row.relation.id)} />
                 </div>
                 {open === row.relation.id && row.relation.claimIds.map(id => <ClaimSource key={id} claimId={id} />)}
               </li>)}
@@ -174,7 +162,7 @@ export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, o
         </>}
       </div>
     </div>
-  </LensSheet>;
+  </Page>;
 }
 
 /** 版本标签里的卷次，如"卷77"；没有卷次时用整段标签。 */
@@ -220,10 +208,9 @@ export function SourcesLens({ registry, onOpen, onClose }: { registry: ObjectTyp
     return [...groups.values()];
   }, [disputed]);
 
-  return <LensSheet title="史料" onClose={onClose}>
-    <div className="lens-tabs" role="tablist">
+  return <Page title="史料" onClose={onClose}>
+    <div className="tabs" role="tablist">
       <button type="button" role="tab" aria-selected={tab === 'works'} onClick={() => setTab('works')}>文献</button>
-      <i aria-hidden="true" />
       <button type="button" role="tab" aria-selected={tab === 'variants'} onClick={() => setTab('variants')}>异说{disputed ? ` ${variants.length}` : ''}</button>
     </div>
     {tab === 'works' && <>
@@ -259,6 +246,6 @@ export function SourcesLens({ registry, onOpen, onClose }: { registry: ObjectTyp
         </div>
       </section>)}
     </>}
-  </LensSheet>;
+  </Page>;
 }
 

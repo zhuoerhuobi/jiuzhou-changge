@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import { useObjectTypes } from './lib/catalog';
-import { EvidenceMark, Eyebrow, Ornament, RedSeal, SampleTag, Seal, VariantMark } from './components/marks';
-import { ganzhi } from './lib/time';
-import { pigments } from './lib/objects';
+import { useObjectTypes } from '@/lib/catalog';
+import { EvidenceMark, Eyebrow, Ornament, RedSeal, SampleTag, Seal, VariantMark } from '@/ui/marks';
+import { ganzhi } from '@/lib/time';
+import { pigments } from '@/lib/objects';
 
-const paper = [['--paper', '纸 · 地图陆地'], ['--sheet', '笺 · 纸片面板'], ['--sheet-deep', '深笺 · 选中底'], ['--sea', '水 · 海面'], ['--river', '河道']];
-const ink = [['--ink', '墨 · 正文'], ['--ink-2', '淡墨'], ['--ink-3', '次要文字'], ['--ink-4', '缺项、占位'], ['--zhu', '朱 · 此刻与焦点'], ['--ochre', '赭金 · 分隔']];
+const paper = [['--paper', '纸 · 地图陆地'], ['--sheet', '页 · 书页'], ['--sheet-strong', '签 · 题签与浮层'], ['--sheet-deep', '深页 · 悬停底'], ['--sea', '水 · 海面'], ['--river', '河道']];
+const ink = [['--ink', '墨 · 正文'], ['--ink-2', '淡墨'], ['--ink-3', '次要文字'], ['--ink-4', '缺项、占位'], ['--frame', '版框 · 墨线'], ['--zhu', '朱 · 此刻与焦点'], ['--ochre', '赭 · 出处与问题']];
 const pigmentNames = ['靛', '赭', '藤黄', '胭脂', '石青', '青莲', '檀', '汁绿', '石绿', '黛'];
 
 /** 组件样例页：与产品同一份代码，用来检查设计规范是否落地。打开方式：?view=design */
@@ -17,7 +17,7 @@ export function DesignSamples() {
       <div><h1>九州长歌 · 组件样例</h1><p>规范见仓库 DESIGN.md。本页只展示组件，不含史实数据。</p></div>
     </header>
 
-    <section className="design-block paper">
+    <section className="design-block">
       <Eyebrow>纸与墨</Eyebrow>
       <div className="swatch-row">{[...paper, ...ink].map(([token, label]) => <figure key={token}><i style={{ background: `var(${token})` }} /><figcaption><b>{label}</b><code>{token}</code></figcaption></figure>)}</div>
       <Ornament />
@@ -25,15 +25,17 @@ export function DesignSamples() {
       <div className="swatch-row">{pigments.map((color, index) => <figure key={color}><i style={{ background: color }} /><figcaption><b>{pigmentNames[index]}</b><code>--pg-{index}</code></figcaption></figure>)}</div>
     </section>
 
-    <section className="design-block paper">
+    <section className="design-block">
       <Eyebrow>字</Eyebrow>
-      <p className="specimen brush">九州长歌 · 秦 楚 齐</p><small>马善政楷书：品牌、地图上的政权名、卷宗大字</small>
-      <p className="specimen song">天下形势，诸国并立</p><small>思源宋体：标题、名称、叙述</small>
+      <div className="specimen-row"><span className="tiqian">春秋战国</span><p className="specimen display">九州长歌 · 秦楚齐</p></div>
+      <small>思源宋体 Heavy：题签、书名、卷宗题名、地图上的政权名</small>
+      <p className="specimen song">天下形势，诸国并立。</p><small>思源宋体：名称与叙述</small>
+      <p className="specimen kai">太祖高皇帝，讳元璋，字国瑞，姓朱氏。</p><small>霞鹜文楷：史料原文与问句</small>
       <p className="specimen hei">搜索政权、区划、地名 · 查看出处</p><small>思源黑体：界面与标签，最小 12px</small>
-      <p className="specimen song num">前 245 · {ganzhi(-245)} · 1100 · {ganzhi(1100)}</p><small>年份：公元前为负数显示为"前"，干支由年份推算</small>
+      <p className="specimen num">前 245 · 1368 · 1912</p><small>EB Garamond：年份与数字；干支 {ganzhi(-245)}、{ganzhi(1368)} 由年份推算</small>
     </section>
 
-    <section className="design-block paper">
+    <section className="design-block">
       <Eyebrow>类型印 · 来自对象类型登记表</Eyebrow>
       <div className="seal-row">{registry ? registry.types.map(type => <span key={type.id}><Seal registry={registry} type={type.id} />{type.label}</span>) : <span>登记表未载入（需要 API）。</span>}</div>
       <Ornament />
@@ -42,20 +44,19 @@ export function DesignSamples() {
         <span>可追问的陈述<EvidenceMark /></span>
         <span>寿昌六年<VariantMark title="《辽史》作寿隆，碑刻与钱币作寿昌" /></span>
         <span>人物与事件<SampleTag /></span>
-        <span><RedSeal chars={['政']} label="政权" /> 卷宗朱印</span>
       </div>
       <Ornament />
       <Eyebrow>操作</Eyebrow>
       <div className="seal-row">
-        <button type="button" className="brush-button">定 位</button>
+        <button type="button" className="button is-primary">顺读</button>
+        <button type="button" className="button">定位</button>
         <button type="button" className="text-button">重新加载</button>
-        <div className="layer-chips"><button type="button" aria-pressed="true">疆域</button><button type="button" aria-pressed="false">地名</button></div>
       </div>
     </section>
 
     <MotionSamples />
 
-    <section className="design-block paper">
+    <section className="design-block">
       <Eyebrow>确定程度用形状表达</Eyebrow>
       <div className="certainty-row">
         <span><svg viewBox="0 0 80 12"><rect x="2" y="3" width="76" height="6" className="c-solid" /></svg>确定</span>
@@ -71,10 +72,10 @@ export function DesignSamples() {
 function MotionSamples() {
   const [run, setRun] = useState(0);
   const [later, setLater] = useState(false);
-  return <section className="design-block paper">
+  return <section className="design-block">
     <Eyebrow aside={<button type="button" className="text-button" onClick={() => setRun(run + 1)}>重放</button>}>动 · 全站统一，不随朝代变</Eyebrow>
     <div className="motion-row" key={run}>
-      <figure><div className="motion-stage"><div className="motion-paper paper">卷宗</div></div><figcaption><b>纸</b>面板进场 · 200ms</figcaption></figure>
+      <figure><div className="motion-stage"><div className="motion-paper">卷宗</div></div><figcaption><b>纸</b>书页进场 · 220ms</figcaption></figure>
       <figure><div className="motion-stage"><p className="motion-ink">天下形势，诸国并立</p></div><figcaption><b>墨</b>内容替换 · 160ms</figcaption></figure>
       <figure><div className="motion-stage"><span className="map-mark is-event"><span className="map-mark-seal">事</span><span className="map-mark-name">靖难之役</span></span></div><figcaption><b>印</b>印记压下 · 240ms</figcaption></figure>
       <figure>

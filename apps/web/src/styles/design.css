@@ -1,0 +1,37 @@
+/* 组件样张（?view=design）：与产品同一份代码，用来检查设计规范是否落地。 */
+.design-page { min-height: 100%; padding: 40px max(16px, 4vw) 72px; display: grid; gap: 28px; max-width: 1080px; margin: 0 auto; }
+.design-head { display: flex; align-items: center; gap: 18px; padding-bottom: 20px; border-bottom: 2px solid var(--frame); }
+.design-head h1 { margin: 0; font: 900 var(--text-3xl)/1.2 var(--font-song); letter-spacing: 0.1em; }
+.design-head p { margin: 4px 0 0; color: var(--ink-3); font-size: var(--text-sm); }
+.design-block { padding: 26px 30px; display: grid; gap: 14px; background: var(--sheet); box-shadow: var(--shadow-page); }
+.swatch-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; }
+.swatch-row figure { margin: 0; display: grid; gap: 6px; }
+.swatch-row i { height: 44px; box-shadow: inset 0 0 0 1px var(--rule); }
+.swatch-row b { display: block; font: 700 var(--text-sm) var(--font-song); }
+.swatch-row code { font-size: 11px; color: var(--ink-3); }
+.specimen { margin: 6px 0 0; }
+.specimen.display { font: 900 44px/1.2 var(--font-song); letter-spacing: 0.1em; }
+.specimen.song { font: 400 20px/1.8 var(--font-song); }
+.specimen.kai { font: 400 20px/1.8 var(--font-kai); }
+.specimen.hei { font: 400 15px/1.6 var(--font-hei); }
+.specimen.num { font: 500 44px/1.1 var(--font-num); }
+.specimen-row { display: flex; align-items: flex-start; gap: 28px; }
+.design-block small { color: var(--ink-3); font-size: var(--text-xs); }
+.seal-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; font: 400 var(--text-md) var(--font-song); }
+.seal-row > span { display: inline-flex; align-items: center; gap: 8px; }
+.certainty-row { display: flex; flex-wrap: wrap; gap: 14px 28px; font-size: var(--text-sm); color: var(--ink-2); }
+.certainty-row span { display: inline-flex; align-items: center; gap: 8px; }
+.certainty-row svg { width: 80px; height: 12px; }
+.c-solid { fill: var(--ink-2); }
+
+.motion-row { display: flex; flex-wrap: wrap; gap: 24px; }
+.motion-row figure { margin: 0; display: grid; gap: 8px; width: 200px; }
+.motion-row figcaption { font-size: var(--text-xs); color: var(--ink-3); }
+.motion-row figcaption b { margin-right: 8px; font: 700 var(--text-md) var(--font-song); color: var(--ink); }
+.motion-stage { position: relative; display: grid; place-items: center; width: 100%; height: 120px; padding: 0; border: 0; overflow: hidden; background: var(--paper); }
+.motion-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.motion-paper { padding: 18px 30px; font: 700 var(--text-md) var(--font-song); letter-spacing: 0.3em; background: var(--sheet); box-shadow: var(--shadow-page); animation: page-from-right var(--dur-panel) var(--ease-out); }
+.motion-ink { margin: 0; font: 700 var(--text-md) var(--font-song); animation: ink-in var(--dur-ink) ease-out; }
+.motion-frame { fill-opacity: 0.18; stroke-opacity: 0.7; stroke-width: 1; transition: opacity var(--dur-dissolve) ease-in-out; }
+.motion-frame:not(.is-on) { opacity: 0; }
+.motion-year { position: absolute; right: 8px; bottom: 6px; font: 500 var(--text-lg) var(--font-num); color: var(--ink-2); }

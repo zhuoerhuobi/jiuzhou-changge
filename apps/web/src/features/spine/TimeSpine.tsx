@@ -1,10 +1,10 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type PointerEvent, type WheelEvent } from 'react';
-import { eraAt, eraScale, layoutBands, type Chronology } from '../lib/catalog';
-import type { TimelineEntry } from '../lib/knowledge';
-import { compactYear, ganzhi, stepYear } from '../lib/time';
-import { pigments, pigmentIndex } from '../lib/objects';
-
-export interface YearRange { start: number; end: number }
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent, type WheelEvent } from 'react';
+import { eraAt, eraScale, layoutBands, type Chronology } from '@/lib/catalog';
+import type { TimelineEntry } from '@/lib/knowledge';
+import type { YearRange } from '@/app/useSpineWindow';
+import { compactYear, stepYear } from '@/lib/time';
+import { pigments, pigmentIndex } from '@/lib/objects';
+import { PauseIcon, PlayIcon } from '@/ui/marks';
 
 interface Props {
   chronology: Chronology | null;
@@ -14,10 +14,10 @@ interface Props {
   changeYears: number[];
   onYear: (year: number, replace?: boolean) => void;
   /** 近景视窗；null 为全史。 */
-  lens: YearRange | null;
-  onLens: (lens: YearRange | null) => void;
+  range: YearRange | null;
+  onRange: (range: YearRange | null) => void;
   /** "近景"按钮进入的视窗：当前朝代收录事件的分布范围。 */
-  suggestedLens: YearRange | null;
+  suggested: YearRange | null;
   /** 近景视窗（或当前朝代）内的事件条目。 */
   events: TimelineEntry[];
   /** 全史状态下，当前朝代收录的事件数，用来提示可以进入近景。 */
@@ -27,11 +27,11 @@ interface Props {
   onEvent: (entry: TimelineEntry) => void;
 }
 
-const HEIGHT = 56;
-const ERA_Y = 10;
-const TRACK_TOP = 14;
-const BAND_TOP = 25;
-const BAND_HEIGHT = 11;
+const HEIGHT = 58;
+const ERA_Y = 12;
+const TRACK_TOP = 18;
+const BAND_TOP = 30;
+const BAND_HEIGHT = 10;
 const ERA_BOTTOM = BAND_TOP + BAND_HEIGHT + 3;
 const MIN_SPAN = 20;
 const MAX_SPAN = 600;
@@ -57,13 +57,10 @@ function lensAround(center: number, span: number, minYear: number, maxYear: numb
   return { start: signed(start), end: signed(Math.min(hi, start + span)) };
 }
 
-export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, lens, onLens, suggestedLens, events, eraEventCount, focusId, focusSpan, onEvent }: Props) {
+export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, range: lens, onRange: onLens, suggested: suggestedLens, events, eraEventCount, focusId, focusSpan, onEvent }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [width, setWidth] = useState(800);
   const [hover, setHover] = useState<number | null>(null);
-  const [editing, setEditing] = useState(false);
-  const [draft, setDraft] = useState(String(year));
-  const [error, setError] = useState('');
   const [playing, setPlaying] = useState(false);
   const dragging = useRef(false);
   const latestYear = useRef(year);
@@ -76,7 +73,6 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     observer.observe(element);
     return () => observer.disconnect();
   }, []);
-  useEffect(() => { if (!editing) setDraft(String(year)); }, [year, editing]);
 
   const scale = useMemo(() => {
     if (lens) return linearScale(lens, 6, width - 12);
@@ -147,18 +143,6 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
     if (event.key === 'Home') { event.preventDefault(); onYear(minYear); }
     if (event.key === 'End') { event.preventDefault(); onYear(maxYear); }
   }
-  function submit(event: FormEvent) {
-    event.preventDefault();
-    const value = Number(draft.trim());
-    if (!/^-?[1-9]\d*$/.test(draft.trim()) || value < minYear || value > maxYear) {
-      setError(`请输入 ${compactYear(minYear)} 至 ${compactYear(maxYear)} 之间的年份，公元前用负数`);
-      return;
-    }
-    setError('');
-    setEditing(false);
-    onYear(value);
-  }
-
   /* 事件轨：同一起年的事件合成一个刻度，不暗示先后 */
   const groups = useMemo(() => {
     const byYear = new Map<number, TimelineEntry[]>();
@@ -188,22 +172,11 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
   const x1 = width - 6;
   const clipX = (value: number) => Math.max(x0, Math.min(x1, value));
 
-  return <section className={`spine paper ${lens ? 'is-near' : ''}`} aria-label="历史时间">
+  return <section className={`spine ${lens ? 'is-near' : ''}`} aria-label="历史时间">
     <button type="button" className={`play-button ${playing ? 'is-playing' : ''}`} onClick={() => setPlaying(!playing)}
       aria-label={playing ? '暂停' : '按疆域变化播放'} title={playing ? '暂停' : '按疆域变化播放'}>
-      {playing ? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12" /></svg> : <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" /></svg>}
+      {playing ? <PauseIcon /> : <PlayIcon />}
     </button>
-    <div className="spine-year">
-      {editing ? <form onSubmit={submit} className="year-form">
-        <input aria-label="输入年份，公元前用负数" value={draft} autoFocus inputMode="numeric"
-          onChange={event => setDraft(event.target.value)} onBlur={() => { setEditing(false); setError(''); }}
-          onKeyDown={event => { if (event.key === 'Escape') { setEditing(false); setError(''); } }} />
-      </form> : <button type="button" className="year-display" onClick={() => setEditing(true)} title="输入年份">
-        {year < 0 && <small>前</small>}<b>{Math.abs(year)}</b><small>年</small>
-      </button>}
-      <span className="spine-ganzhi">{ganzhi(year)}</span>
-      {error && <span className="spine-error" role="alert">{error}</span>}
-    </div>
     <div className="spine-track">
       <svg ref={svgRef} viewBox={`0 0 ${width} ${HEIGHT}`} preserveAspectRatio="none" role="slider" tabIndex={0}
         aria-label={lens ? `时间轴近景，${compactYear(lens.start)} 至 ${compactYear(lens.end)} 年` : '中国王朝时间轴，按王朝和分裂时期分段'}
@@ -268,19 +241,20 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
             })}
           </g>}
           {hover !== null && Math.abs(scale.toX(hover) - cursorX) > 30 && <g className="spine-hover">
-            <line x1={scale.toX(hover)} x2={scale.toX(hover)} y1={18} y2={HEIGHT - 2} />
-            <text x={scale.toX(hover)} y={HEIGHT - 1}>{compactYear(hover)}</text>
+            <line x1={scale.toX(hover)} x2={scale.toX(hover)} y1={TRACK_TOP} y2={HEIGHT - 12} />
+            <text x={scale.toX(hover)} y={HEIGHT - 2}>{compactYear(hover)}</text>
           </g>}
           {(!lens || inLens(year, year)) && <>
-            <line x1={cursorX} x2={cursorX} y1={TRACK_TOP - 2} y2={BAND_TOP + BAND_HEIGHT + 3} className="spine-cursor" />
-            <circle cx={cursorX} cy={BAND_TOP + BAND_HEIGHT / 2} r={5} className="spine-cursor-dot" />
+            <line x1={cursorX} x2={cursorX} y1={0} y2={BAND_TOP + BAND_HEIGHT + 3} className="spine-cursor" />
           </>}
         </>}
       </svg>
+      {/* 游标上的年签：年份只在这里和题签上出现 */}
+      {scale && (!lens || inLens(year, year)) && <span className="spine-flag" style={{ left: `${(cursorX / width) * 100}%` }} aria-hidden="true">{compactYear(year)}</span>}
     </div>
     <button type="button" className="spine-lens" onClick={() => onLens(lens ? null : suggestedLens || eraRange(year))}
       title={lens ? '回到全史' : '放大到当前朝代，显示事件'}>
-      {lens ? '全 史' : <>近 景{eraEventCount > 0 && <small>{eraEventCount} 事</small>}</>}
+      {lens ? '全史' : <>近景{eraEventCount > 0 && <small>{eraEventCount} 事</small>}</>}
     </button>
   </section>;
 }
