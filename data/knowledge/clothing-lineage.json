@@ -1,0 +1,1087 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "cl-ln-culture-yesa",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "type": "culture",
+      "name": "曳撒",
+      "claimIds": [
+        "cl-ln-claim-yesa-form",
+        "cl-ln-claim-yesa-use",
+        "cl-ln-claim-zhisun-yesa"
+      ]
+    },
+    {
+      "id": "cl-ln-culture-beizi",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "type": "culture",
+      "name": "褙子",
+      "claimIds": [
+        "cl-ln-claim-beizi-earliest",
+        "cl-ln-claim-beizi-collar-front",
+        "cl-ln-claim-beizi-sleeves-length",
+        "cl-ln-claim-beizi-layering",
+        "cl-ln-claim-beizi-ties"
+      ],
+      "validTime": {
+        "originalText": "馆藏研究称始见于隋唐，后盛行宋元",
+        "start": {
+          "era": "CE",
+          "year": 581
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据董源格、闫睿《宋代彩绘袖手抱印石女俑》所述始见于隋唐，取隋初581年为宽范围起界，不代表581年创制。停止通行年代未核，不填终界。"
+      }
+    },
+    {
+      "id": "cl-ln-culture-aoqun",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "type": "culture",
+      "name": "袄裙",
+      "claimIds": [
+        "cl-ln-claim-aoqun-ming-two-pieces",
+        "cl-ln-claim-aoqun-shan-ao",
+        "cl-ln-claim-aoqun-ming-regulation",
+        "cl-ln-claim-aoqun-ming-servants"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-ln-source-liji",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "title": "礼记注疏",
+      "creators": [
+        "郑玄",
+        "孔颖达"
+      ],
+      "sourceType": "text",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2266267",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    },
+    {
+      "id": "cl-ln-source-wang-xi",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "title": "明代官员服饰研究",
+      "creators": [
+        "王熹"
+      ],
+      "sourceType": "research",
+      "url": "https://www.dpm.org.cn/Uploads/File/2019/11/25/u5ddbb3f9e989e.pdf",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    },
+    {
+      "id": "cl-ln-source-song-bingling",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "title": "汉至唐服饰文化交流的考古学观察",
+      "creators": [
+        "宋丙玲"
+      ],
+      "sourceType": "research",
+      "url": "https://www.nopss.gov.cn/n1/2026/0715/c461625-40761177.html",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    },
+    {
+      "id": "cl-ln-source-henan-beizi",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "title": "宋代彩绘袖手抱印石女俑",
+      "creators": [
+        "董源格",
+        "闫睿"
+      ],
+      "sourceType": "research",
+      "url": "https://www.chnmus.net/ch/collection/appraise/details.html?id=512158796610969072",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    },
+    {
+      "id": "cl-ln-source-dong-jin",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "title": "图说明代宫廷服饰（九）——后妃吉服与便服",
+      "creators": [
+        "董进"
+      ],
+      "sourceType": "research",
+      "url": "https://img.dpm.org.cn/Uploads/File/2020/04/27/u5ea6aea86025c.pdf",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-ln-edition-liji",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "sourceId": "cl-ln-source-liji",
+      "label": "维基文库《禮記注疏/59.1》固定修订 oldid=2266267，卷五十九·深衣第三十九；纸本底本待核",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2266267",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    },
+    {
+      "id": "cl-ln-edition-wang-xi",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "sourceId": "cl-ln-source-wang-xi",
+      "label": "《故宫学刊·2008》，故宫博物院电子版",
+      "url": "https://www.dpm.org.cn/Uploads/File/2019/11/25/u5ddbb3f9e989e.pdf",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    },
+    {
+      "id": "cl-ln-edition-song-bingling",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "sourceId": "cl-ln-source-song-bingling",
+      "label": "全国哲学社会科学工作办公室网页，2026年7月15日；2026年11月10日读取",
+      "url": "https://www.nopss.gov.cn/n1/2026/0715/c461625-40761177.html",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    },
+    {
+      "id": "cl-ln-edition-henan-beizi",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "sourceId": "cl-ln-source-henan-beizi",
+      "label": "河南博物院《每周一品》馆藏研究网页；2026年11月10日读取",
+      "url": "https://www.chnmus.net/ch/collection/appraise/details.html?id=512158796610969072",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    },
+    {
+      "id": "cl-ln-edition-dong-jin",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "sourceId": "cl-ln-source-dong-jin",
+      "label": "《紫禁城》2012年第10期，第116—121页，故宫博物院电子版",
+      "url": "https://img.dpm.org.cn/Uploads/File/2020/04/27/u5ea6aea86025c.pdf",
+      "rights": {
+        "checkedAt": "2026-11-10T15:54:50Z",
+        "notes": "仅保存自行整理的材料说法、研究解释与书目定位，不复制现代全文、图片或扫描件；未逐项核实的用途权限保持unknown。"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-ln-claim-shenyi-connected",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-shenyi",
+      "statement": "《礼记注疏·深衣》孔颖达疏以其他服饰的上衣下裳不相连，与深衣的衣裳相连相对照。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-yishang"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-shenyi-connected"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-shenyi-collar",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-shenyi",
+      "statement": "《礼记注疏·深衣》郑玄注将深衣的“袷”释为交领。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-shenyi-collar"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-shenyi-belt",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-shenyi",
+      "statement": "《礼记注疏·深衣》记带不可下压髀、上压胁，孔颖达疏称深衣束带的位置低于朝祭服之带。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-shenyi-belt"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-kuzhe-sui-top-trousers",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-kuzhe",
+      "statement": "《隋书·礼仪志七》记乘舆黑介帻所配服装有紫罗褶、南布裤。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-jinze"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-kuzhe-sui-top-trousers"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-kuzhe-sui-belt-boots",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-kuzhe",
+      "statement": "《隋书·礼仪志七》记乘舆黑介帻、紫罗褶、南布裤配玉梁带、紫丝鞋与长靿靴，用于畋猎豫游。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-jinze"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-kuzhe-sui-belt-boots"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-jinze-kuzhe-sui",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-jinze",
+      "statement": "《隋书·礼仪志七》记皇太子侍从田狩时戴平巾黑帻，服紫罗褶、南布裤、玉梁带与长靿靴。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-kuzhe"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-jinze-kuzhe-sui"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-jin-futou-four-feet",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-futou",
+      "statement": "《隋书·礼仪志七》在巾条中记幅巾用全幅皂布向后裹发，俗称幞头，周武帝又将其裁为四脚，后来贵贱通用。",
+      "qualifiers": "只指巾帻对象中的幅巾支系由全幅裹发裁为四脚的变化，不将整个帻类说成幞头的前身。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-jinze"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-jin-futou-four-feet"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-yuanling-ming-sleeves",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-yuanlingpao",
+      "statement": "《明史·舆服志三》记洪武二十六年文武官公服为盘领右衽袍，袖宽三尺。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-yuanling-ming-sleeves"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-yuanling-ming-belt-boots",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-yuanlingpao",
+      "statement": "《明史·舆服志三》记洪武二十六年文武官公服配幞头、按品级分材质的腰带与皂靴。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-culture-futou",
+        "cl-institution-pinse"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-yuanling-ming-belt-boots"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-pinse-tang-belt",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-institution-pinse",
+      "statement": "《旧唐书·舆服志》记上元元年三品以上服紫、金玉带，四五品服深浅绯、金带，六七品服深浅绿、银带，八九品服深浅青、鍮石带。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-pinse-tang-belt"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-tang-women-veils",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-tang-women-hufu",
+      "statement": "《旧唐书·舆服志》记武德、贞观时宫人骑马多用障蔽全身的羃䍦，永徽以后逐渐改用仅拖至颈部的帷帽。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-tang-women-veils"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-kuzhe-northern-structure",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-kuzhe",
+      "statement": "宋丙玲《汉至唐服饰文化交流的考古学观察》将南北朝裤褶说明为上衣下裤式服装，称其经改良后衣身合体、衣袖与裤腿宽博。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-hufu",
+        "cl-culture-ku"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-kuzhe-northern-structure"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-xiaowen-kuzhe-change",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-event-xiaowen-clothing",
+      "statement": "宋丙玲《汉至唐服饰文化交流的考古学观察》认为裤褶在北魏早期曾作朝服，孝文帝改革后退出朝服之列，但仍为文臣武将与民间使用。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-kuzhe"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-xiaowen-kuzhe-change"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-yuanling-northern-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-yuanlingpao",
+      "statement": "宋丙玲《汉至唐服饰文化交流的考古学观察》称北朝后期圆领窄袖袍逐渐风行，并见于山西忻州九原岗北朝墓壁画人物。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-hufu"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-yuanling-northern-form"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-qunru-northern-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-qunru",
+      "statement": "宋丙玲《汉至唐服饰文化交流的考古学观察》称北朝晚期至唐初流行小袖短襦与高腰裙，高腰裙常以异色布幅纵向拼接。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-qunru-northern-form"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-qunru-han-use",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-qunru",
+      "statement": "宋丙玲《汉至唐服饰文化交流的考古学观察》称襦裙自汉代起成为女性常服，北魏迁都洛阳后裙腰趋于高束至胸部。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-qunru-han-use"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-yuanling-song-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-yuanlingpao",
+      "statement": "王熹《明代官员服饰研究》称宋代男子服装以圆领袍衫为主，除祭祀朝会外，百官多穿袍衫，并以颜色区别等级。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-institution-pinse"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-yuanling-song-form"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-yuanling-yuan-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-yuanlingpao",
+      "statement": "王熹《明代官员服饰研究》称元代公服的长袍多从汉俗，形制为大袖、盘领、右衽，衣长至足。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-futou"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-yuanling-yuan-form"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-wushamao-ming-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-culture-wushamao",
+      "statement": "王熹《明代官员服饰研究》将明代乌纱帽说明为前低后高、通体圆形、两旁各插一翅，并将其与展脚幞头区分。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-futou"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-wushamao-ming-form"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-yesa-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-yesa",
+      "statement": "王熹《明代官员服饰研究》将明代曳撒说明为长袖、后襟不断、两旁有摆，前襟分为两截，下部的马面褶从两旁起。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-yesa-form"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-yesa-use",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-yesa",
+      "statement": "王熹《明代官员服饰研究》称明代内廷太监等穿用曳撒，明代后期士大夫参加交际宴会也经常穿用。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-yesa-use"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-zhisun-yesa",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-yesa",
+      "statement": "王熹《明代官员服饰研究》据前人研究，认为曳撒属于军戎系列，应为元代质孙服逐渐变化而成的式样。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-institution-zhisun"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-zhisun-yesa"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-beizi-earliest",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-beizi",
+      "statement": "董源格、闫睿《宋代彩绘袖手抱印石女俑》称褙子始见于隋唐、盛行于宋元时期。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-beizi-earliest"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-beizi-collar-front",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-beizi",
+      "statement": "董源格、闫睿《宋代彩绘袖手抱印石女俑》称褙子的基本形制为直领对襟。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-beizi-collar-front"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-beizi-sleeves-length",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-beizi",
+      "statement": "董源格、闫睿《宋代彩绘袖手抱印石女俑》称褙子为长袖，袖有宽窄，衣长有齐膝、膝上或至脚踝等式样，腋下开衩。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-beizi-sleeves-length"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-beizi-layering",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-beizi",
+      "statement": "董源格、闫睿《宋代彩绘袖手抱印石女俑》称褙子通常罩在衫、襦、裙等衣服之外，不单独穿用。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "cl-culture-qunru"
+      ],
+      "evidenceIds": [
+        "cl-ln-evidence-beizi-layering"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-beizi-ties",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-beizi",
+      "statement": "董源格、闫睿《宋代彩绘袖手抱印石女俑》称褙子腋下与背后所缀带子垂挂作装饰而不系结。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-beizi-ties"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-aoqun-ming-two-pieces",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-aoqun",
+      "statement": "董进《图说明代宫廷服饰（九）——后妃吉服与便服》称明代后妃日常便服以上衣下裙的两截穿衣为主，与官员士民女子相近。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-aoqun-ming-two-pieces"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-aoqun-shan-ao",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-aoqun",
+      "statement": "董进《图说明代宫廷服饰（九）——后妃吉服与便服》称明代一般以衫称无里的单衣，以袄称有里的夹衣。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-aoqun-shan-ao"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-aoqun-ming-regulation",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-aoqun",
+      "statement": "《明史·舆服志三》记洪武五年命妇常服用长袄长裙，袄缘与看带等的装饰按品级规定。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-aoqun-ming-regulation"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cl-ln-claim-aoqun-ming-servants",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "subjectId": "cl-ln-culture-aoqun",
+      "statement": "《明史·舆服志三》记士庶妻冠服条下婢使用绢布狭领长袄、长裙，小婢使用长袖短衣、长裙。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "cl-ln-evidence-aoqun-ming-servants"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-ln-evidence-shenyi-connected",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-shenyi-connected",
+      "editionId": "cl-ln-edition-liji",
+      "locator": "卷五十九·深衣第三十九·“所以此称深衣者”疏",
+      "relation": "supports",
+      "excerpt": "此深衣衣裳相連",
+      "interpretation": "本条只记录结构对照，不据此推定上下分制在先、深衣在后的演变次序。"
+    },
+    {
+      "id": "cl-ln-evidence-shenyi-collar",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-shenyi-collar",
+      "editionId": "cl-ln-edition-liji",
+      "locator": "卷五十九·深衣第三十九·“曲袷如矩以应方”郑注",
+      "relation": "supports",
+      "excerpt": "袷，交領也。"
+    },
+    {
+      "id": "cl-ln-evidence-shenyi-belt",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-shenyi-belt",
+      "editionId": "cl-ln-edition-liji",
+      "locator": "卷五十九·深衣第三十九·“带，下毋厌髀”及“当无骨”疏",
+      "relation": "supports",
+      "excerpt": "此深衣帶，下於朝祭服之帶也。"
+    },
+    {
+      "id": "cl-ln-evidence-kuzhe-sui-top-trousers",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-kuzhe-sui-top-trousers",
+      "editionId": "cl-an-edition-sui",
+      "locator": "卷十二·礼仪志七·“帻，案董巴云”条",
+      "relation": "supports",
+      "excerpt": "紫羅褶，南布袴"
+    },
+    {
+      "id": "cl-ln-evidence-kuzhe-sui-belt-boots",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-kuzhe-sui-belt-boots",
+      "editionId": "cl-an-edition-sui",
+      "locator": "卷十二·礼仪志七·“帻，案董巴云”条",
+      "relation": "supports",
+      "excerpt": "玉梁帶，紫絲鞋，長靿靴"
+    },
+    {
+      "id": "cl-ln-evidence-jinze-kuzhe-sui",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-jinze-kuzhe-sui",
+      "editionId": "cl-an-edition-sui",
+      "locator": "卷十二·礼仪志七·皇太子服·“平巾，黑帻”条",
+      "relation": "supports",
+      "excerpt": "平巾，黑幘，玉冠枝"
+    },
+    {
+      "id": "cl-ln-evidence-jin-futou-four-feet",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-jin-futou-four-feet",
+      "editionId": "cl-an-edition-sui",
+      "locator": "卷十二·礼仪志七·“巾，案方言云”条",
+      "relation": "supports",
+      "excerpt": "自周武帝裁為四腳",
+      "interpretation": "原文用“巾”“幅巾”“襆头”，对应现有巾帻、幞头对象；不据此将整个帻类都说成幞头的来源。"
+    },
+    {
+      "id": "cl-ln-evidence-yuanling-ming-sleeves",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-yuanling-ming-sleeves",
+      "editionId": "cl-im-edition-ming67",
+      "locator": "卷六十七·舆服志三·文武官公服·“洪武二十六年定”条",
+      "relation": "supports",
+      "excerpt": "袖寬三尺",
+      "interpretation": "原文的尺数原样保存，不换算成现代长度。"
+    },
+    {
+      "id": "cl-ln-evidence-yuanling-ming-belt-boots",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-yuanling-ming-belt-boots",
+      "editionId": "cl-im-edition-ming67",
+      "locator": "卷六十七·舆服志三·文武官公服·“腰带”至“靴用皂”段",
+      "relation": "supports",
+      "excerpt": "靴用皁。"
+    },
+    {
+      "id": "cl-ln-evidence-pinse-tang-belt",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-pinse-tang-belt",
+      "editionId": "cl-an-edition-tang",
+      "locator": "卷四十五·舆服志·“上元元年八月又制”条",
+      "relation": "supports",
+      "excerpt": "四品服深緋，五品服淺緋"
+    },
+    {
+      "id": "cl-ln-evidence-tang-women-veils",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-tang-women-veils",
+      "editionId": "cl-an-edition-tang",
+      "locator": "卷四十五·舆服志·“武德、贞观之时，宫人骑马者”段",
+      "relation": "supports",
+      "excerpt": "永徽之後，皆用帷帽"
+    },
+    {
+      "id": "cl-ln-evidence-kuzhe-northern-structure",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-kuzhe-northern-structure",
+      "editionId": "cl-ln-edition-song-bingling",
+      "locator": "服饰形制的交融演变·“魏晋时期”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-xiaowen-kuzhe-change",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-xiaowen-kuzhe-change",
+      "editionId": "cl-ln-edition-song-bingling",
+      "locator": "服饰形制的交融演变·“魏晋时期”段",
+      "relation": "supports",
+      "interpretation": "仅记录研究所述用途变化，不把退出朝服当成裤褶终止使用。"
+    },
+    {
+      "id": "cl-ln-evidence-yuanling-northern-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-yuanling-northern-form",
+      "editionId": "cl-ln-edition-song-bingling",
+      "locator": "服饰形制的交融演变·“魏晋时期”段末",
+      "relation": "supports",
+      "interpretation": "研究说的是北朝后期逐渐流行，不据此把该时期作为发明或首次出现年代。"
+    },
+    {
+      "id": "cl-ln-evidence-qunru-northern-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-qunru-northern-form",
+      "editionId": "cl-ln-edition-song-bingling",
+      "locator": "服饰交融的主体差别·“古代女性虽非服饰变革的主导者”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-qunru-han-use",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-qunru-han-use",
+      "editionId": "cl-ln-edition-song-bingling",
+      "locator": "服饰交融的主体差别·“古代女性虽非服饰变革的主导者”段",
+      "relation": "supports",
+      "interpretation": "研究记述成为常服的时期，不等同襦裙首次出现。"
+    },
+    {
+      "id": "cl-ln-evidence-yuanling-song-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-yuanling-song-form",
+      "editionId": "cl-ln-edition-wang-xi",
+      "locator": "第181页·首段右栏·“其服装仍以圆领袍衫为主”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-yuanling-yuan-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-yuanling-yuan-form",
+      "editionId": "cl-ln-edition-wang-xi",
+      "locator": "第181页·首段右栏·“元代公服多戴幞头”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-wushamao-ming-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-wushamao-ming-form",
+      "editionId": "cl-ln-edition-wang-xi",
+      "locator": "第211页·右栏·“明代乌纱帽式样”段",
+      "relation": "supports",
+      "interpretation": "形制比较不等同幞头演变为乌纱帽的明言，故不据此连演变关系。"
+    },
+    {
+      "id": "cl-ln-evidence-yesa-form",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-yesa-form",
+      "editionId": "cl-ln-edition-wang-xi",
+      "locator": "第200页·左栏·“或作曳撒”段",
+      "relation": "supports",
+      "interpretation": "依据作者对明代曳撒的描述；不将同段所有其他服装的特征并入曳撒。"
+    },
+    {
+      "id": "cl-ln-evidence-yesa-use",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-yesa-use",
+      "editionId": "cl-ln-edition-wang-xi",
+      "locator": "第200页·左栏·“内廷的司礼监写字太监”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-zhisun-yesa",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-zhisun-yesa",
+      "editionId": "cl-ln-edition-wang-xi",
+      "locator": "第200页·左栏·“据前人研究”段，注[2]",
+      "relation": "supports",
+      "interpretation": "作者以“应是”表述判断，故记为近似研究解释；所引周锡保《中国古代服饰史》第381页未另行核读，不冒充直接查阅。"
+    },
+    {
+      "id": "cl-ln-evidence-beizi-earliest",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-beizi-earliest",
+      "editionId": "cl-ln-edition-henan-beizi",
+      "locator": "相关链接·宋代女性装束·“女俑内著窄袖对襟衫”段",
+      "relation": "supports",
+      "interpretation": "只将馆方所述隋唐记为最早见于范围，不将宋元盛行的末年当作停止使用。"
+    },
+    {
+      "id": "cl-ln-evidence-beizi-collar-front",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-beizi-collar-front",
+      "editionId": "cl-ln-edition-henan-beizi",
+      "locator": "相关链接·宋代女性装束·“女俑内著窄袖对襟衫”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-beizi-sleeves-length",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-beizi-sleeves-length",
+      "editionId": "cl-ln-edition-henan-beizi",
+      "locator": "相关链接·宋代女性装束·“女俑内著窄袖对襟衫”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-beizi-layering",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-beizi-layering",
+      "editionId": "cl-ln-edition-henan-beizi",
+      "locator": "相关链接·宋代女性装束·“女俑内著窄袖对襟衫”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-beizi-ties",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-beizi-ties",
+      "editionId": "cl-ln-edition-henan-beizi",
+      "locator": "相关链接·宋代女性装束·“女俑内著窄袖对襟衫”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-aoqun-ming-two-pieces",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-aoqun-ming-two-pieces",
+      "editionId": "cl-ln-edition-dong-jin",
+      "locator": "第120页·便服·“后妃日常的便服”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-aoqun-shan-ao",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-aoqun-shan-ao",
+      "editionId": "cl-ln-edition-dong-jin",
+      "locator": "第120页·便服·“后妃日常的便服”段",
+      "relation": "supports"
+    },
+    {
+      "id": "cl-ln-evidence-aoqun-ming-regulation",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-aoqun-ming-regulation",
+      "editionId": "cl-im-edition-ming67",
+      "locator": "卷六十七·舆服志三·品官命妇冠服·“五年，更定品官命妇冠服”条",
+      "relation": "supports",
+      "excerpt": "長襖長裙",
+      "interpretation": "本条为1372年的制度记载，不以规定年作为袄裙首次出现年代。"
+    },
+    {
+      "id": "cl-ln-evidence-aoqun-ming-servants",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "claimId": "cl-ln-claim-aoqun-ming-servants",
+      "editionId": "cl-im-edition-ming67",
+      "locator": "卷六十七·舆服志三·士庶妻冠服·“凡婢使”段",
+      "relation": "supports",
+      "excerpt": "絹布狹領長襖，長裙",
+      "interpretation": "衣领、袖长按原文所指婢使与小婢使分别记录，不泛化为所有明代袄裙。"
+    }
+  ],
+  "relations": [
+    {
+      "id": "cl-ln-relation-zhisun-yesa",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "relationType": "evolved_into",
+      "fromId": "cl-institution-zhisun",
+      "toId": "cl-ln-culture-yesa",
+      "claimIds": [
+        "cl-ln-claim-zhisun-yesa"
+      ]
+    },
+    {
+      "id": "cl-ln-relation-jin-futou",
+      "createdAt": "2026-11-10T15:54:50Z",
+      "updatedAt": "2026-11-10T15:54:50Z",
+      "importBatchId": "cl-ln-lineage-v1",
+      "relationType": "evolved_into",
+      "fromId": "cl-culture-jinze",
+      "toId": "cl-culture-futou",
+      "claimIds": [
+        "cl-ln-claim-jin-futou-four-feet"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-ln-lineage-v1",
+      "importedAt": "2026-11-10T15:54:50Z",
+      "method": "AI辅助逐段核对维基文库固定修订main-slot原文与公开馆藏研究、学术电子版正文；自行整理形制、用途及研究解释，未据图自行辨认服制，未搬运现代全文。",
+      "inputs": {
+        "https://zh.wikisource.org/w/api.php?action=query&prop=revisions&revids=2266267&rvprop=content&rvslots=main": "f001d6500e029f2f815618e5fd2a3f5b8920d139230c4d3aa2d2e8c83695db29",
+        "https://zh.wikisource.org/w/api.php?action=query&prop=revisions&revids=2010651&rvprop=content&rvslots=main": "2675e6225d9d4ff03d763dcc9118b922e0c9081212a423c572aeef1285f06438",
+        "https://zh.wikisource.org/w/api.php?action=query&prop=revisions&revids=2376572&rvprop=content&rvslots=main": "751a37a306b321b6231a249991a0e03ffbec708714741a61a663e83787cc2e6c",
+        "https://zh.wikisource.org/w/api.php?action=query&prop=revisions&revids=2594682&rvprop=content&rvslots=main": "b91eb033d4fb3714fc54102decee0cbc9d0c8183a67d3e59ba04313d8dc5bf7d",
+        "https://www.dpm.org.cn/Uploads/File/2019/11/25/u5ddbb3f9e989e.pdf": "88b7a967cef30dbc30aa536c5f19ba6a8ef6f288f61267c875a7b2664913dbb0",
+        "https://www.nopss.gov.cn/n1/2026/0715/c461625-40761177.html": "68ade0df3a7f8bcfa876b5f4c0de7a250146de7b1d30402c6bff45aefbff1a97",
+        "https://www.chnmus.net/ch/collection/appraise/details.html?id=512158796610969072": "b94263554c9323e1fb7cb45259433d324462fbfc28d792003866160458bf9869",
+        "https://img.dpm.org.cn/Uploads/File/2020/04/27/u5ea6aea86025c.pdf": "739bb6f88a1002921224569678401ad555980f452c434fe5dbb4a0fd5945f225"
+      },
+      "note": "维基文库输入摘要为固定修订main-slot wikitext UTF-8 SHA-256；PDF和馆方网页为实际读取响应字节的SHA-256。只补已核读的形制、用途与明确源流；首次见于、通行和单次制度规定分别处理。"
+    }
+  ]
+}

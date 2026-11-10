@@ -6753,7 +6753,14 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_32287"
       ],
-      "qualifiers": ""
+      "qualifiers": "",
+      "relatedIds": [
+        "qx-event-hongguang-fall",
+        "qx-event-nanjing-1659",
+        "qx-event-tianjing-1853",
+        "q11-event-nanjing-treaty",
+        "q11-event-tianjing-fall"
+      ]
     },
     {
       "id": "ym-claim-geography-hvd_33476",
@@ -6869,7 +6876,10 @@
       "evidenceIds": [
         "ym-evidence-geography-hvd_34300"
       ],
-      "qualifiers": ""
+      "qualifiers": "",
+      "relatedIds": [
+        "q11-event-wuchang-uprising"
+      ]
     },
     {
       "id": "ym-claim-historical-place-haozhou",

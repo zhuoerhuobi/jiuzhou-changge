@@ -40,6 +40,7 @@ const levelNames: Record<DivisionLevel, string> = { polity: '政权', province: 
 
 export function divisionType(division: DivisionProperties) {
   if (division.level === 'polity') return '政权';
+  if (division.typeName?.includes('非政区')) return division.typeName;
   const name = division.name.trim();
   const explicitSuffix = ['布政使司', '行省', '都护府', '都督府', '直隶州', '直隶厅', '路', '道', '郡', '府', '县', '厅', '军', '省']
     .find(suffix => name.endsWith(suffix));

@@ -922,7 +922,7 @@
       "kind": "administrative_seat",
       "level": "州",
       "startYear": 265,
-      "endYear": 1644,
+      "endYear": 1374,
       "longitude": 106.62294,
       "latitude": 33.94525,
       "sourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_115221",
@@ -2358,20 +2358,6 @@
       "note": null
     },
     {
-      "id": "hvd_115311",
-      "name": "汉中府",
-      "romanizedName": "Hanzhongfu",
-      "kind": "administrative_seat",
-      "level": "府",
-      "startYear": 934,
-      "endYear": 1911,
-      "longitude": 107.03519,
-      "latitude": 33.07649,
-      "sourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_115311",
-      "parentName": null,
-      "note": "起讫年代为约数，按来源所记时期范围展示。"
-    },
-    {
       "id": "hvd_80016",
       "name": "白鹿郡",
       "romanizedName": "Bailu Jun",
@@ -3742,6 +3728,20 @@
       "sourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_88239",
       "parentName": null,
       "note": null
+    },
+    {
+      "id": "hvd_115311",
+      "name": "汉中府",
+      "romanizedName": "Hanzhongfu",
+      "kind": "administrative_seat",
+      "level": "府",
+      "startYear": 1370,
+      "endYear": 1911,
+      "longitude": 107.03519,
+      "latitude": 33.07649,
+      "sourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_115311",
+      "parentName": null,
+      "note": "起讫年代为约数，按来源所记时期范围展示。"
     },
     {
       "id": "hvd_94043",

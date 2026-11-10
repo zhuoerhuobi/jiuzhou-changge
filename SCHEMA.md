@@ -22,6 +22,8 @@
 
 `data/knowledge/ming-expansion.json` 是明代样板的扩充：新增 111 个对象（48 位人物、27 个事件、8 项制度、14 部文献、11 个地点、2 个群体与 1 个学派）、911 条主张与 212 条关系，按内廷与朝局、边防与战事、财政与海洋、学术与西学、文艺、地理与生年六个批次整理，每个新对象都有概述。材料以《明史》为主，新增职官、食货、兵、刑法诸志与宦官、奸臣、文苑、方伎、外国诸传；另取《明史纪事本末》《万历野获编》《明儒学案》《东西洋考》《四库全书总目》《清史稿》，《本草纲目》《几何原本》的序、《徐霞客游记》，以及墓志、传记、曲论、诗选等。维基文库版本固定到 oldid，引句与该修订的显示文字逐字核对，行内模板里的纪年、专名与原注照显示文字计入。人物生卒年另取 CBDB：主张写成“CBDB 记……”，证据定位到人物编号与字段，对象 externalIds 记 `cbdb` 编号；与史书年份不同的，两边都标 disputed。地点坐标取 Wikidata 的 P625，按条目修订号固定版本，坐标主张为 interpretation；发生地有坐标的事件引用同一条坐标主张取得近似点位，元末明初的徐达入大都、捕鱼儿海之战，明中后期的土木之变、宁王之乱、万历援朝、北京失陷等由此有了点位，捕鱼儿海比定为贝尔湖属研究判断。《明史》称“大清兵”的1618—1629年战事，参战方记作后金。`taught` 的正向标签是“师从”，由学生指向老师。批次 `mx-registry-v1` 登记新对象与共用版本，各主题批次记录所读页面的 SHA-256。
 
+`data/knowledge/qing-expansion.json` 是清代的扩充与精修，规范同明代扩充：新增 230 个对象（110 位人物、60 个事件、20 项制度、19 个地点、16 部文献、3 个群体、吴周政权与徽班皮黄），按鼎革与南明、中枢与案狱、边疆与藩部、财政与民变、晚清战事、太平天国与湘淮、洋务与新政、学术与西学、文艺九个批次整理；另有两个精修批次为 `qing.json` 原有的政权、诸帝、事件、地点与人物补庙号、年号、谥号、字、籍贯等属性并撰写概述（不改原对象的名称与时间），两个批次补 CBDB 生卒与山海关、澎湖、金田、马关的坐标。共 2099 条主张、582 条关系、290 段概述。材料以《清史稿》为主，《明史》《小腆纪年》《清稗类钞》《啸亭杂录》《海国图志》《四库全书总目》为辅，条约、界碑、诏书、太平天国文书与清人著作引原文；作品类对象只记书中自述与材料所记，作者归属不一的（如《红楼梦》）并列。维基文库引句按页面显示文字核对：专名号模板的多段、书名号模板与增删字模板都计入正文。同一关系在两个批次中重复的只保留一条，合并所引主张。批次 `qx-registry-v1` 登记新对象与共用版本；`qing.json` 同批修正了阿睦尔撒纳再出师之年的措辞、洪福瑱被获月份的异说与溥仪身份引句。
+
 样板整理对象用 `ym-` 前缀保持稳定身份；其中地点与CHGIS治所的跨来源对应通过单独的 interpretation 主张明确记录，原编号保存在 externalIds 和证据定位中，不改变或自动合并已有地图对象。
 
 对象沿用 `cliopatria-*` 或 `chgis-v4-*` 身份，TGAZ 地名对象使用 `chgis-tgaz-<原始id>`。不同来源不按名称、坐标或 Wikidata 自动合并。`MapRecord.id` 为 `<layer>:<recordId>`，保存稳定对象 ID、数据集版本、原编号、覆盖年代、截面年、范围框与原属性；几何仍在原图层。由府界合并生成的 1820 省级范围没有独立原始编号，originalId 为空，保留派生方法与处理编号。TGAZ 只按原文 `historical_context.part of` 的父 ID 导入两端均已收录且年代可读的 `recorded_under` 关系，原始父名称和日期保留；不按 `parentName` 猜测父对象，也不把治所点当作辖域。
@@ -32,7 +34,7 @@
 
 `data/atlas/places.json` 保存 dataset 和 places。每条地点记录包含 CHGIS 原始 id、name、romanizedName、kind、level、startYear/endYear、longitude/latitude、sourceUrl，以及可选 parentName/note。年份为无零年的带符号整数，筛选条件是 `startYear <= year <= endYear`。
 
-dataset 保存来源、归属、实际记录数量、年份范围、采集年份 queryYears 和覆盖说明 coverage。原始响应单独存入 `data/atlas/raw/`，可以重跑导入。地图不会把同名同坐标的不同历史记录自动合并，也不会补造缺失的年代或坐标。
+dataset 保存来源、归属、实际记录数量、年份范围、采集年份 queryYears 和覆盖说明 coverage。原始响应单独存入 `data/atlas/raw/`，可以重跑导入。地图不会把同名同坐标的不同历史记录自动合并，也不会补造缺失的年代或坐标。`data/atlas/corrected-records.json` 记录有文献依据的年代勘正和来源注记错配：导入时按其中的 startYear/endYear 改写起讫年，只标注错配的记录年代与坐标照旧，原始响应不改；provenance 的 correctedRecords 保存同一清单。
 
 ## 当前疆域记录
 
@@ -50,7 +52,7 @@ dataset 保存来源、归属、实际记录数量、年份范围、采集年份
 
 公开索引位于 `data/china-divisions/index.json`；几何位于 `.local/china-divisions/divisions.geojson.gz`，可由 `CHINA_DIVISIONS_PATH` 覆盖。每条保存 id、name、level、typeName、有效年代、隶属、出处、labelPoint、bbox 和 Polygon/MultiPolygon。
 
-level 包括 polity（局部政权）、province（州/路/省）、prefecture（府/州/郡）、county（县）。具体历史名称以 typeName 为准，不把古代所有一级区划称为省。截面记录有 snapshotYear 且仅当年生效；每个 level 独立优先当年截面，其他层仍可读取连续时期记录。
+level 包括 polity（局部政权）、province（州/路/省）、prefecture（府/州/郡）、county（县）。具体历史名称以 typeName 为准，不把古代所有一级区划称为省。截面记录有 snapshotYear 且仅当年生效；每个 level 独立优先当年截面，其他层仍可读取连续时期记录。源编号为占位值（如 -9999）的记录互不相干，不按源编号归并，以记录 id 作为 entityId；typeName 为“非政区国土”的记录按原类型显示，不归入府州郡级。
 
 ## 对象模型
 
@@ -178,7 +180,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/tours/{id} | 导览及其各步引用的对象、主张、证据、版本与来源 |
 | GET /docs | FastAPI 交互式接口文档 |
 
-对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
+对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；对象有生年或卒年主张时，其时间记录先按生卒年裁剪，生前身后的称号、追赠等记录不使对象匹配生卒年以外的年份；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
 
 点位 Feature 的 `id` 为 `<objectId>:point:<足迹序号>`；geometry 仅有 Point。properties 含 objectId、type、name（当年分期名称，未匹配则用对象名）、precision（exact/approximate/schematic）、nature、startYear/endYear、validTime、claimIds、sourceId。仅按足迹自己的 validTime 筛选，未知时间不返回，不沿用对象寿命或邻年位置；开放边界为 null，单年起讫相同。同对象可有多条足迹，序号随资料版本可变，焦点应保存 objectId。
 

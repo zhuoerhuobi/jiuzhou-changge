@@ -21,7 +21,9 @@
       "type": "person",
       "name": "努尔哈齐",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66013"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-nurhaci-identity",
@@ -37,7 +39,9 @@
       "type": "person",
       "name": "皇太极",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "64551"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-hong-taiji-identity",
@@ -54,7 +58,9 @@
       "type": "person",
       "name": "福临",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "66074"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-fulin-identity",
@@ -72,7 +78,9 @@
       "type": "person",
       "name": "玄烨",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65884"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-xuanye-identity",
@@ -88,7 +96,9 @@
       "type": "person",
       "name": "胤禛",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "63801"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-yinzhen-identity",
@@ -104,7 +114,9 @@
       "type": "person",
       "name": "弘历",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "55870"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-hongli-identity",
@@ -123,7 +135,9 @@
       "type": "person",
       "name": "颙琰",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "63427"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-yongyan-identity",
@@ -139,7 +153,9 @@
       "type": "person",
       "name": "旻宁",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "64991"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-minning-identity",
@@ -155,7 +171,9 @@
       "type": "person",
       "name": "奕詝",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65878"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-yizhu-identity",
@@ -171,7 +189,9 @@
       "type": "person",
       "name": "载淳",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "54296"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-zaichun-identity",
@@ -188,7 +208,9 @@
       "type": "person",
       "name": "载湉",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "54297"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-zaitian-identity",
@@ -205,7 +227,9 @@
       "type": "person",
       "name": "溥仪",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "439438"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-rulers-puyi-identity",
@@ -246,7 +270,30 @@
       "name": "清军入关与定鼎燕京",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.75357,
+          "latitude": 40.00916,
+          "validTime": {
+            "originalText": "顺治元年四月入关及十月定鼎燕京",
+            "start": {
+              "era": "CE",
+              "year": 1644
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按所引材料原年号与上下文对年：崇德元年1636、顺治元年1644、康熙元年1662、嘉庆元年1796、道光元年1821、咸丰元年1851、同治元年1862、光绪元年1875、宣统元年1909；只存年精度，不换算公历月日。"
+          },
+          "claimIds": [
+            "qx-geo2-claim-shanhaiguan-position",
+            "q11-claim-events-entry-shanhaiguan"
+          ],
+          "sourceId": "qx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "q11-claim-events-entry-shanhaiguan",
         "q11-claim-events-dingding-yanjing"
@@ -300,7 +347,30 @@
       "name": "澎湖之战与郑氏归降",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.5775,
+          "latitude": 23.5675,
+          "validTime": {
+            "originalText": "康熙二十二年闰六月澎湖及八月疏报郑克塽降",
+            "start": {
+              "era": "CE",
+              "year": 1683
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按所引材料原年号与上下文对年：崇德元年1636、顺治元年1644、康熙元年1662、嘉庆元年1796、道光元年1821、咸丰元年1851、同治元年1862、光绪元年1875、宣统元年1909；只存年精度，不换算公历月日。"
+          },
+          "claimIds": [
+            "qx-geo2-claim-penghu-position",
+            "q11-claim-events-penghu-battle"
+          ],
+          "sourceId": "qx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "q11-claim-events-penghu-battle",
         "q11-claim-events-zheng-surrender"
@@ -350,7 +420,30 @@
       "name": "江宁议款与定约",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 118.76899,
+          "latitude": 32.05256,
+          "validTime": {
+            "originalText": "道光二十二年七月请定约及八月通商定议",
+            "start": {
+              "era": "CE",
+              "year": 1842
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按所引材料原年号与上下文对年：崇德元年1636、顺治元年1644、康熙元年1662、嘉庆元年1796、道光元年1821、咸丰元年1851、同治元年1862、光绪元年1875、宣统元年1909；只存年精度，不换算公历月日。"
+          },
+          "claimIds": [
+            "ym-claim-geography-hvd_32287",
+            "q11-claim-events-nanjing-treaty"
+          ],
+          "sourceId": "chgis-tgaz",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "q11-claim-events-nanjing-treaty",
         "q11-claim-events-nanjing-ports"
@@ -375,7 +468,34 @@
       "name": "金田起事与洪秀全天王号",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 110.07815,
+          "latitude": 23.5899,
+          "validTime": {
+            "originalText": "道光三十年六月金田起事及咸丰元年称天王",
+            "start": {
+              "era": "CE",
+              "year": 1850
+            },
+            "precision": "range",
+            "certainty": "certain",
+            "conversionBasis": "本纪道光三十年六月记金田起事，对应1850年；列传咸丰元年记称天王，对应1851年。分别保存起事与称号阶段，外包1850—1851并非同日、同一称帝礼或全期连续战斗，不按现代通行日期改写原年次。",
+            "end": {
+              "era": "CE",
+              "year": 1851
+            }
+          },
+          "claimIds": [
+            "qx-geo2-claim-jintian-position",
+            "q11-claim-events-jintian-rising"
+          ],
+          "sourceId": "qx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "q11-claim-events-jintian-rising",
         "q11-claim-events-hong-tianwang"
@@ -404,7 +524,30 @@
       "name": "金陵陷落",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 118.76899,
+          "latitude": 32.05256,
+          "validTime": {
+            "originalText": "同治三年六月戊子克金陵外城及戊戌克复江宁",
+            "start": {
+              "era": "CE",
+              "year": 1864
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按所引材料原年号与上下文对年：崇德元年1636、顺治元年1644、康熙元年1662、嘉庆元年1796、道光元年1821、咸丰元年1851、同治元年1862、光绪元年1875、宣统元年1909；只存年精度，不换算公历月日。"
+          },
+          "claimIds": [
+            "ym-claim-geography-hvd_32287",
+            "q11-claim-events-jinling-outer-city"
+          ],
+          "sourceId": "chgis-tgaz",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "q11-claim-events-jinling-outer-city",
         "q11-claim-events-jiangning-fall"
@@ -429,7 +572,30 @@
       "name": "马关议约",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 130.94133333333335,
+          "latitude": 33.95788888888889,
+          "validTime": {
+            "originalText": "光绪二十一年三月马关和约成及四月命赴烟台换约",
+            "start": {
+              "era": "CE",
+              "year": 1895
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按所引材料原年号与上下文对年：崇德元年1636、顺治元年1644、康熙元年1662、嘉庆元年1796、道光元年1821、咸丰元年1851、同治元年1862、光绪元年1875、宣统元年1909；只存年精度，不换算公历月日。"
+          },
+          "claimIds": [
+            "qx-geo2-claim-shimonoseki-position",
+            "q11-claim-events-maguan-treaty"
+          ],
+          "sourceId": "qx-source-wikidata",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "q11-claim-events-maguan-treaty",
         "q11-claim-events-maguan-exchange-order"
@@ -503,7 +669,30 @@
       "name": "武昌起事",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 114.30666,
+          "latitude": 30.57367,
+          "validTime": {
+            "originalText": "宣统三年八月乙卯武昌新军变及置军政府",
+            "start": {
+              "era": "CE",
+              "year": 1911
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按所引材料原年号与上下文对年：崇德元年1636、顺治元年1644、康熙元年1662、嘉庆元年1796、道光元年1821、咸丰元年1851、同治元年1862、光绪元年1875、宣统元年1909；只存年精度，不换算公历月日。"
+          },
+          "claimIds": [
+            "ym-claim-geography-hvd_34300",
+            "q11-claim-events-wuchang-revolt"
+          ],
+          "sourceId": "chgis-tgaz",
+          "nature": "location"
+        }
+      ],
       "claimIds": [
         "q11-claim-events-wuchang-revolt",
         "q11-claim-events-wuchang-government"
@@ -528,7 +717,29 @@
       "name": "山海关",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.75357,
+          "latitude": 40.00916,
+          "nature": "location",
+          "claimIds": [
+            "qx-geo2-claim-shanhaiguan-position"
+          ],
+          "sourceId": "qx-source-wikidata",
+          "validTime": {
+            "originalText": "顺治元年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1644
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与顺治元年清军入关分别存证，不推定关城范围。"
+          }
+        }
+      ],
       "claimIds": [
         "q11-claim-events-shanhaiguan-place"
       ]
@@ -542,7 +753,29 @@
       "name": "澎湖",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.5775,
+          "latitude": 23.5675,
+          "nature": "location",
+          "claimIds": [
+            "qx-geo2-claim-penghu-position"
+          ],
+          "sourceId": "qx-source-wikidata",
+          "validTime": {
+            "originalText": "康熙二十二年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1683
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与康熙二十二年施琅克澎湖分别存证，不推定战场或岛群范围。"
+          }
+        }
+      ],
       "claimIds": [
         "q11-claim-events-penghu-place"
       ]
@@ -556,7 +789,29 @@
       "name": "金田",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 110.07815,
+          "latitude": 23.5899,
+          "nature": "location",
+          "claimIds": [
+            "qx-geo2-claim-jintian-position"
+          ],
+          "sourceId": "qx-source-wikidata",
+          "validTime": {
+            "originalText": "道光三十年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1850
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与道光三十年金田起事分别存证，不推定清代金田地方范围。"
+          }
+        }
+      ],
       "claimIds": [
         "q11-claim-events-jintian-place"
       ]
@@ -570,7 +825,29 @@
       "name": "马关",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 130.94133333333335,
+          "latitude": 33.95788888888889,
+          "nature": "location",
+          "claimIds": [
+            "qx-geo2-claim-shimonoseki-position"
+          ],
+          "sourceId": "qx-source-wikidata",
+          "validTime": {
+            "originalText": "光绪二十一年（仅此年事件定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 1895
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与光绪二十一年马关议约分别存证，不推定议约建筑位置。"
+          }
+        }
+      ],
       "claimIds": [
         "q11-claim-events-maguan-place"
       ]
@@ -587,7 +864,9 @@
           "name": "郑森"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "29587"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-fr-cheng-identity",
@@ -608,7 +887,9 @@
           "name": "郑锦"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "29588"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-fr-jing-identity",
@@ -624,7 +905,9 @@
       "type": "person",
       "name": "郑克塽",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "83794"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-fr-ke-reign"
@@ -638,7 +921,9 @@
       "type": "person",
       "name": "洪秀全",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65447"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-fr-hong-identity",
@@ -656,7 +941,9 @@
       "type": "person",
       "name": "太平天国幼主",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "85360"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-fr-young-hong-identity",
@@ -672,7 +959,9 @@
       "type": "person",
       "name": "噶尔丹",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65893"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-fr-galdan-identity",
@@ -694,7 +983,9 @@
           "name": "策妄阿拉布坦"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65834"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-fr-tsewang-identity",
@@ -758,7 +1049,9 @@
       "type": "person",
       "name": "达瓦齐",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "564890"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-fr-dawachi-identity",
@@ -796,7 +1089,9 @@
       "type": "person",
       "name": "多尔衮",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65991"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-dorgon-identity",
@@ -813,7 +1108,9 @@
       "type": "person",
       "name": "施琅",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "56824"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-shi-lang-identity",
@@ -830,7 +1127,9 @@
       "type": "person",
       "name": "张廷玉",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "56675"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-zhang-tingyu-identity",
@@ -847,7 +1146,9 @@
       "type": "person",
       "name": "林则徐",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "54819"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-lin-zexu-identity",
@@ -864,7 +1165,9 @@
       "type": "person",
       "name": "魏源",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65955"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-wei-yuan-identity",
@@ -888,7 +1191,9 @@
           ]
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "34344"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-zeng-guofan-identity",
@@ -906,7 +1211,9 @@
       "type": "person",
       "name": "李鸿章",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "58961"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-li-hongzhang-identity",
@@ -922,7 +1229,9 @@
       "type": "person",
       "name": "左宗棠",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "54964"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-zuo-zongtang-identity",
@@ -938,7 +1247,9 @@
       "type": "person",
       "name": "张之洞",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "35048"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-late-zhang-zhidong-identity",
@@ -955,7 +1266,9 @@
       "type": "person",
       "name": "袁世凯",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "63546"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-late-yuan-shikai-training",
@@ -971,7 +1284,9 @@
       "type": "person",
       "name": "康有为",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "88890"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-late-kang-youwei-identity",
@@ -988,7 +1303,9 @@
       "type": "person",
       "name": "梁启超",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "89137"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-late-liang-qichao-nanxue",
@@ -1004,7 +1321,9 @@
       "type": "person",
       "name": "谭嗣同",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "65980"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-late-tan-sitong-identity",
@@ -1021,7 +1340,9 @@
       "type": "person",
       "name": "慈禧",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "58968"
+      },
       "footprints": [],
       "claimIds": [
         "q11-claim-people-late-cixi-identity",
@@ -2463,7 +2784,8 @@
       "statement": "《清史稿·圣祖本纪一》记康熙十二年十二月吴三桂反，杀云南巡抚朱国治，贵州提督、巡抚归附其军。",
       "kind": "source_record",
       "relatedIds": [
-        "cliopatria-82abfded811f74a4"
+        "cliopatria-82abfded811f74a4",
+        "mx-person-wu-sangui"
       ],
       "evidenceIds": [
         "q11-evidence-events-sanfan-rising-1"
@@ -3640,9 +3962,9 @@
         "q11-evidence-fr-young-hong-reign-2",
         "q11-evidence-fr-young-hong-reign-3"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "终界仅至本传九月被执诛的记载范围，不补未明载的行刑公历日。",
+      "qualifiers": "终界仅至本传九月被执诛的记载范围，不补未明载的行刑公历日。；《清史稿·穆宗本纪一》系洪福瑱被获于同治三年十月，与本传所叙九月不同，并列不裁定。",
       "validTime": {
         "originalText": "同治三年秀全死后袭位至九月被执诛",
         "start": {
@@ -3742,9 +4064,9 @@
         "q11-evidence-fr-taiping-terminal-1",
         "q11-evidence-fr-taiping-terminal-2"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "这里平实保存本传结语，不另断所有余部活动在同日或同年全部停止。",
+      "qualifiers": "这里平实保存本传结语，不另断所有余部活动在同日或同年全部停止。；《清史稿·穆宗本纪一》系洪福瑱被获于同治三年十月，与本传所叙九月不同，并列不裁定。",
       "validTime": {
         "originalText": "同治三年九月洪氏遂灭段",
         "start": {
@@ -4141,15 +4463,18 @@
       "updatedAt": "2026-11-07T07:25:04+00:00",
       "importBatchId": "qing-curation-v1",
       "subjectId": "cliopatria-35c3ba1a9b3c6eca",
-      "statement": "《清史稿·地理志二十三》记乾隆二十二年阿睦尔撒纳叛，清廷再出师。",
+      "statement": "《清史稿·地理志二十三》记乾隆二十二年，因阿睦尔撒纳叛、霍集占附之，清廷再出师。",
       "kind": "source_record",
-      "relatedIds": [],
+      "relatedIds": [
+        "qx-person-amursana",
+        "qx-person-khoja-jihan"
+      ],
       "evidenceIds": [
         "q11-evidence-fr-dzungar-later-war-1"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
-      "qualifiers": "另记后续军事活动，不把阿睦尔撒纳未经本批核实的汗位插入达瓦齐继位线。",
+      "qualifiers": "原文以二十二年系再出师；阿睦尔撒纳起兵，《清史稿·高宗本纪》系于乾隆二十年九月。",
       "validTime": {
         "originalText": "乾隆二十二年再出师",
         "start": {
@@ -7399,7 +7724,7 @@
       ],
       "sourceType": "text",
       "url": "https://zh.wikisource.org/wiki/清史稿",
-      "coverage": "民国初年赵尔巽等所修，记清史事，成书仓促，自称“稿”。本库收录太祖至宣统诸帝本纪，郑成功、洪秀全传与藩部传中的准噶尔部分，以及多尔衮、洪承畴、施琅、张廷玉、林则徐、魏源、曾国藩、李鸿章、左宗棠、张之洞、谭嗣同、康有为、后妃等列传和吴三桂传中的记载。所录是该书的说法，书中评价与指控不等于已经证实。",
+      "coverage": "民国初年赵尔巽等所修，记清史事，成书仓促，自称“稿”。本库收录太祖至宣统诸帝本纪；地理、时宪、选举、职官、食货、兵、邦交、艺文诸志；诸王、后妃与数十卷大臣列传（自多尔衮、范文程、鳌拜至张之洞、盛宣怀），儒林、文苑、艺术、土司、藩部、属国诸传，以及郑成功、洪秀全、吴三桂等传和卷末附录中的记载。所录是该书的说法，书中评价与指控不等于已经证实。",
       "objectId": "q11-work-qingshigao",
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
@@ -8160,7 +8485,7 @@
       "editionId": "q11-edition-qingshigao-025",
       "locator": "卷二十五·宣统皇帝本纪·篇首姓名亲属段",
       "relation": "supports",
-      "excerpt": "宣統皇帝名溥儀，宣宗之曾孫，醇賢親王奕譞之孫，監國攝政王載灃之子也。",
+      "excerpt": "宣統皇帝名溥儀，宣宗之曾孫，醇賢親王奕譞之孫，監國攝政王載灃之子也",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2692357"
     },
     {

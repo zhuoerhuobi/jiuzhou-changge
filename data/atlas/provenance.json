@@ -16,6 +16,46 @@
       "referenceFact": "1884年正式建立新疆省，省会迪化（今乌鲁木齐市）。"
     }
   ],
+  "correctedRecords": [
+    {
+      "id": "hvd_115311",
+      "name": "汉中府",
+      "startYear": 1370,
+      "reason": "TGAZ 将汉中府名称上溯至934年，与元代称兴元路、明洪武三年始改为府的记载不符；起年改为1370年，此前由兴元府等记录呈现。",
+      "originalSourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_115311",
+      "referenceTitle": "《明史·地理志三》",
+      "referenceUrl": "https://zh.wikisource.org/wiki/明史/卷42",
+      "referenceFact": "漢中府元興元路，屬陝西行省。洪武三年五月爲府。"
+    },
+    {
+      "id": "hvd_115221",
+      "name": "凤州",
+      "endYear": 1374,
+      "reason": "TGAZ 将凤州延至1644年，与明洪武七年降州为县的记载不符；终年改为1374年。",
+      "originalSourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_115221",
+      "referenceTitle": "《明史·地理志三》",
+      "referenceUrl": "https://zh.wikisource.org/wiki/明史/卷42",
+      "referenceFact": "鳳府西北。元鳳州。洪武七年七月降爲縣。"
+    },
+    {
+      "id": "hvd_33505",
+      "name": "安庆府",
+      "reason": "TGAZ 详情的来源注记是温州静海军节度使的内容，与本记录无关；原始文件保留不改，注记不作为本记录依据。坐标与年代按原记录使用。",
+      "originalSourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_33505"
+    },
+    {
+      "id": "hvd_33512",
+      "name": "和州",
+      "reason": "TGAZ 详情的来源注记是明州望海军节度使的内容，与本记录无关；原始文件保留不改，注记不作为本记录依据。坐标与年代按原记录使用。",
+      "originalSourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_33512"
+    },
+    {
+      "id": "hvd_33532",
+      "name": "滁州",
+      "reason": "TGAZ 详情的来源注记是婺州武胜军节度使的内容，与本记录无关；原始文件保留不改，注记不作为本记录依据。坐标与年代按原记录使用。",
+      "originalSourceUrl": "https://chgis.hudci.org/tgaz/placename/hvd_33532"
+    }
+  ],
   "dateRules": {
     "periodBased": [
       "1",
