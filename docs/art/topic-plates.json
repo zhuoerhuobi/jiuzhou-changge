@@ -20,6 +20,12 @@
       "file": "apps/web/public/media/plates/garrisons.webp",
       "reference": "script.webp",
       "prompt": "Use the reference image as the style master: same Chinese stele ink-rubbing (墨拓) technique, same warm cream paper, same granular black ink dabbing texture, softly bleeding edges, chipped stone marks, airy composition with generous empty space, only black ink and cream paper, no other colors, no modern elements, no readable sentences, no captions. Replace the subject with: overlapping rubbing fragments of a frontier garrison: a section of crenellated fortress wall with a gate tower, a bundle of spears and a round shield, a soldier tilling a field with a hoe beside the wall, and a rectangular military tally plaque. Arranged diagonally from upper left to lower right."
+    },
+    {
+      "topic": "cl-topic-clothing",
+      "file": "apps/web/public/media/plates/clothing.webp",
+      "reference": "script.webp",
+      "prompt": "Use the reference image as the style master: same Chinese stele ink-rubbing (墨拓) technique, same warm cream paper, same granular black ink dabbing texture, softly bleeding edges, chipped stone marks, airy composition with generous empty space, only black ink and cream paper, no other colors, no modern elements, no readable sentences, no captions. Replace the subject with: overlapping rubbing fragments of traditional Chinese dress: an empty long robe with wide sleeves and a cross-collar laid flat, a square rank badge embroidered with a crane among clouds, an official's black gauze hat with two long horizontal wings, and a narrow-sleeved riding coat beside a pair of tall boots. No human figures or faces. Arranged diagonally from upper left to lower right."
     }
   ]
 }

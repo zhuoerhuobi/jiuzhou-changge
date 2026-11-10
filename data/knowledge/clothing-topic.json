@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "claims": [],
+  "relations": [
+    {
+      "id": "cl-t-relation-shenyi-paofu",
+      "createdAt": "2026-11-09T18:00:00Z",
+      "updatedAt": "2026-11-09T18:00:00Z",
+      "importBatchId": "cl-t-curation-v1",
+      "relationType": "evolved_into",
+      "fromId": "cl-culture-shenyi",
+      "toId": "cl-culture-paofu",
+      "claimIds": [
+        "cl-an-claim-paofu-shenyi"
+      ]
+    },
+    {
+      "id": "cl-t-relation-twelve-mianfu",
+      "createdAt": "2026-11-09T18:00:00Z",
+      "updatedAt": "2026-11-09T18:00:00Z",
+      "importBatchId": "cl-t-curation-v1",
+      "relationType": "influenced",
+      "fromId": "cl-culture-twelve-symbols",
+      "toId": "cl-institution-mianfu",
+      "claimIds": [
+        "cl-im-claim-ming-twelve"
+      ]
+    },
+    {
+      "id": "cl-t-relation-hufu-diekua",
+      "createdAt": "2026-11-09T18:00:00Z",
+      "updatedAt": "2026-11-09T18:00:00Z",
+      "importBatchId": "cl-t-curation-v1",
+      "relationType": "evolved_into",
+      "fromId": "cl-culture-hufu",
+      "toId": "cl-culture-diekua",
+      "claimIds": [
+        "cl-im-claim-mengxi-belt"
+      ]
+    },
+    {
+      "id": "cl-t-relation-hufu-tang-women",
+      "createdAt": "2026-11-09T18:00:00Z",
+      "updatedAt": "2026-11-09T18:00:00Z",
+      "importBatchId": "cl-t-curation-v1",
+      "relationType": "influenced",
+      "fromId": "cl-culture-hufu",
+      "toId": "cl-culture-tang-women-hufu",
+      "claimIds": [
+        "cl-an-claim-tang-humao"
+      ]
+    },
+    {
+      "id": "cl-t-relation-huang-cotton",
+      "createdAt": "2026-11-09T18:00:00Z",
+      "updatedAt": "2026-11-09T18:00:00Z",
+      "importBatchId": "cl-t-curation-v1",
+      "relationType": "influenced",
+      "fromId": "cl-person-huang-daopo",
+      "toId": "cl-culture-cotton",
+      "claimIds": [
+        "cl-tx-claim-huang-tools"
+      ]
+    }
+  ],
+  "sources": [],
+  "editions": [],
+  "evidence": [],
+  "topics": [
+    {
+      "id": "cl-topic-clothing",
+      "createdAt": "2026-11-09T18:00:00Z",
+      "updatedAt": "2026-11-09T18:00:00Z",
+      "importBatchId": "cl-t-curation-v1",
+      "title": "服饰",
+      "researchQuestion": "穿什么，为什么从来不只是自己的事？",
+      "summary": "《舆服志》是正史里最琐碎的篇目之一，记的是冠用几梁、袍用何色、哪一品许绣哪种鸟。琐碎背后的用意却很明确：让人一眼看出彼此的位置。衣服的样子也早早和华夷之辨缠在了一起。孔子以“被发左衽”形容夷狄，此后每逢改朝换代，朝廷常要在衣冠上表明立场。规定和实际之间始终隔着一段距离。沈括在《梦溪笔谈》里说，宋人日常穿的窄袖、短衣和长靴，都是北齐以来的胡服，图的是骑马、走草地方便。朝廷反复申明的华夷之别，和日常早已穿惯的胡服，就这样并存了很久。这个专题想弄清楚的，是两者怎样相处。",
+      "scope": "上起礼书所记的上衣下裳与冕服，下至清代朝服与朝珠。形制与服制依礼书、正史舆服志、《梦溪笔谈》《天工开物》等记载，实物年代取馆藏著录；形制之间只连材料明说的演变与影响。节点的纵向位置只用于排布。",
+      "order": 1,
+      "plate": "media/plates/clothing.webp",
+      "nodes": [
+        {
+          "id": "n-yishang",
+          "objectId": "cl-culture-yishang",
+          "lane": 0,
+          "text": "《周易·系辞下》说，黄帝、尧、舜“垂衣裳而天下治”，并说这是取法于乾坤。在这句话里，衣裳不只是蔽体之物，而被当作天下秩序的一部分。这是后人对上古的追述，不是那个时代留下的记录。",
+          "claimIds": [
+            "cl-an-claim-yishang"
+          ],
+          "main": true
+        },
+        {
+          "id": "n-leizu",
+          "objectId": "cl-person-leizu",
+          "lane": 4,
+          "text": "《史记·五帝本纪》只说嫘祖是西陵氏之女、黄帝的正妃，没有提到蚕桑。南北朝时朝廷祭祀先蚕，北齐由公卿祭黄帝轩辕氏，北周皇后亲祭的则是“先蚕西陵氏神”。这两处记载之间怎样接上，书里没有交代。到隋代，季春由皇后率命妇祭先蚕、亲手采桑，已是宫中的定礼。",
+          "claimIds": [
+            "cl-an-claim-leizu-wife",
+            "cl-tx-claim-qi-xiancan",
+            "cl-tx-claim-zhou-xiling",
+            "cl-tx-claim-sui-xiancan"
+          ],
+          "main": false
+        },
+        {
+          "id": "n-ku",
+          "objectId": "cl-culture-ku",
+          "lane": 1,
+          "text": "上衣下裳之外，西北的人很早就穿裤子。吐鲁番洋海墓地出土过两条毛织长裤，研究者测得的年代在公元前十三至前十世纪之间。Beck 等人的论文把这两条裤子和骑马、迁徙联系在一起。",
+          "claimIds": [
+            "cl-rs-claim-yanghai-trousers"
+          ],
+          "main": false,
+          "year": -1200
+        },
+        {
+          "id": "n-silk",
+          "objectId": "cl-culture-silk",
+          "lane": 4,
+          "text": "《天工开物》把衣料按来源分成两类：丝绵出于禽兽昆虫，枲、麻、苘、葛出于草木。书里记的缫丝办法，是把茧投进沸水，拨动水面找出丝头，引过竹针眼和送丝钩，绕上丝车；嘉兴、湖州一带让蚕蛾把卵产在厚桑皮纸上。这是明末的做法。本节所列的丝织实物，最早的是尼雅墓地出土的汉晋织锦，最晚的是清代的婚服。",
+          "claimIds": [
+            "cl-tx-claim-silk-material",
+            "cl-tx-claim-silk-reeling",
+            "cl-tx-claim-silkworm-eggs",
+            "cl-ea-claim-niya-wuxing-jin-form"
+          ],
+          "main": false,
+          "year": -1200
+        },
+        {
+          "id": "n-mianfu",
+          "objectId": "cl-institution-mianfu",
+          "lane": 0,
+          "text": "冕服用于祭祀，是礼服里最隆重的一类。《周礼·春官·司服》把它分得很细：王祀昊天上帝服大裘而冕，享先王服衮冕，祭社稷五祀服希冕，祭群小祀服玄冕，所祭越尊，冕服越高。诸侯的冕服又按爵位往下截，公自衮冕以下，侯伯自鷩冕以下，子男自毳冕以下。同一套礼服，既分场合，也分身份。此后北魏孝文帝始服衮冕，明洪武十六年重定衮冕，冕服一直站在服制的最上端。",
+          "claimIds": [
+            "cl-an-claim-mianfu-greatqiu",
+            "cl-an-claim-mianfu-gun",
+            "cl-an-claim-mianfu-sacrifice",
+            "cl-an-claim-mianfu-ranks",
+            "cl-an-claim-wei-gunmian",
+            "cl-im-claim-ming-twelve"
+          ],
+          "main": true,
+          "year": -1000
+        },
+        {
+          "id": "n-twelve",
+          "objectId": "cl-culture-twelve-symbols",
+          "lane": 3,
+          "text": "《尚书·益稷》列出十二种“作服之象”：日、月、星辰、山、龙、华虫、宗彝、藻、火、粉米、黼、黻，以五采施于五色，或绘或绣。这份名单在后世几乎没有变动。明洪武十六年定衮冕为玄衣黄裳，上衣织日月星辰山龙华虫六章，下裳绣宗彝藻火粉米黼黻六章；清代皇帝的龙袍绣金龙九条，也列十二章。",
+          "claimIds": [
+            "cl-an-claim-symbols-list",
+            "cl-an-claim-symbols-colors",
+            "cl-im-claim-ming-twelve",
+            "cl-im-claim-qing-dragon-robe"
+          ],
+          "main": false,
+          "year": -1000
+        },
+        {
+          "id": "n-guanli",
+          "objectId": "cl-institution-guanli",
+          "lane": 2,
+          "text": "在礼书里，冠是成年的标志，《礼记·冠义》称冠为“礼之始”。《仪礼·士冠礼》记士行冠礼要备缁布冠、皮弁、爵弁三种冠，始冠用缁布，三次加冠一次比一次尊；加冠之后取字，从此以成人相待。头上戴什么，从这时起就和一个人的身份连在一起。",
+          "claimIds": [
+            "cl-an-claim-guan-start",
+            "cl-an-claim-guan-three",
+            "cl-an-claim-guan-caps",
+            "cl-an-claim-guan-zibu"
+          ],
+          "main": false,
+          "year": -800
+        },
+        {
+          "id": "n-zuoren",
+          "objectId": "cl-culture-zuoren",
+          "lane": 1,
+          "text": "孔子评价管仲，说如果没有他，“吾其被发左衽矣”。披散头发、衣襟向左掩，在这句话里是夷狄的样子。这原是一句称许管仲功业的话，却把衣服的样子和华夷之别连在了一起。",
+          "claimIds": [
+            "cl-an-claim-zuoren"
+          ],
+          "main": false,
+          "year": -500
+        },
+        {
+          "id": "n-shenyi",
+          "objectId": "cl-culture-shenyi",
+          "lane": 0,
+          "text": "深衣上下相连，腰间有缝。《礼记·深衣》对它的规定细到尺寸：用十二幅布，对应一年十二个月；短不能露出身体，长不能拖到地上；袖口反折回来要够到手肘。衣缘的颜色还要看家中长辈是否健在，父母、祖父母都在用彩色，只有父母在用青色，孤子用素色。这样一件衣服可以穿去行礼，也可以穿去治军，用途比冕服宽得多。",
+          "claimIds": [
+            "cl-an-claim-shenyi-twelve",
+            "cl-an-claim-shenyi-length",
+            "cl-an-claim-shenyi-sleeve",
+            "cl-an-claim-shenyi-seams",
+            "cl-an-claim-shenyi-edging",
+            "cl-an-claim-shenyi-use"
+          ],
+          "main": true,
+          "year": -500
+        },
+        {
+          "id": "n-hufu-qishe",
+          "objectId": "cl-event-hufu-qishe",
+          "lane": 1,
+          "text": "赵武灵王十九年，赵王和楼缓商议改穿胡服，群臣都不愿意。他对肥义说，要以胡服骑射来教百姓；又打算自己穿着胡服上朝，请公子成也一同改穿。阻力首先来自朝中，赵王要说服的是宗室和大臣。衣冠关乎礼制，为了骑马打仗改换衣服，先得过朝廷这一关。",
+          "claimIds": [
+            "cl-an-claim-hufu-decision",
+            "cl-an-claim-hufu-teaching",
+            "cl-an-claim-hufu-gongzi"
+          ],
+          "main": true
+        },
+        {
+          "id": "n-jin",
+          "objectId": "cl-culture-jin",
+          "lane": 4,
+          "text": "锦是织出花纹的丝织物。民丰尼雅墓地出土的“五星出东方利中国”锦护膊，用五色丝线织成五重平纹经锦。大都会博物馆所藏的两件唐锦，联珠有角兽纹锦和黄地团花纹锦，则都是纬重斜纹。前者以经线显花，后者以纬线显花，放在一起看，能看出几百年间织法的不同。到明末，《天工开物》谈锦，把显花的功夫归到提花机的精巧上。",
+          "claimIds": [
+            "cl-ea-claim-niya-wuxing-jin-form",
+            "cl-ea-claim-pearl-horned-animals-silk-form",
+            "cl-ea-claim-tang-floral-medallion-silk-form",
+            "cl-tx-claim-jin-huaji"
+          ],
+          "main": false,
+          "year": 100
+        },
+        {
+          "id": "n-paofu",
+          "objectId": "cl-culture-paofu",
+          "lane": 0,
+          "text": "东汉的《舆服志》说，天子常服戴通天冠，衣服“用深衣制而有袍”，颜色随五时变换；往下直到小吏，也都有袍和单衣，以皂色缘领袖的中衣为朝服。深衣在这里成了袍的底子，长衣从礼服变成了官员日常的制服。秦始皇陵出土的跪射俑也身穿战袍，外披铠甲。此后袍一直是官服的基本样式，金大定十五年还命文官公服的袍下加襕。",
+          "claimIds": [
+            "cl-an-claim-paofu-shenyi",
+            "cl-an-claim-paofu-officials",
+            "cl-ea-claim-qin-guishi-yong-form",
+            "cl-im-claim-jin-lan"
+          ],
+          "main": true,
+          "year": 50
+        },
+        {
+          "id": "n-jinxian",
+          "objectId": "cl-culture-jinxianguan",
+          "lane": 2,
+          "text": "汉代官员的冠，文武有别。文官戴进贤冠，《舆服志》说它就是古时的缁布冠，冠上的梁数标出等级：公侯三梁，中二千石以下到博士两梁，博士以下到小史、私学弟子一梁。武官戴武冠，侍中、中常侍还在武冠上加金珰、蝉纹和貂尾。冠礼初加的缁布冠，到这时成了官僚等级的标记，晋代人主加元服也用五梁进贤冠。",
+          "claimIds": [
+            "cl-an-claim-jinxianguan-han",
+            "cl-an-claim-jinxianguan-ranks",
+            "cl-an-claim-wuguan-han",
+            "cl-an-claim-wuguan-attendants",
+            "cl-an-claim-jinxianguan-jin"
+          ],
+          "main": false,
+          "year": 50
+        },
+        {
+          "id": "n-kuzhe",
+          "objectId": "cl-culture-kuzhe",
+          "lane": 1,
+          "text": "《旧唐书·舆服志》引南朝梁的制度，戒严时文武百官都穿裤褶，皇帝亲征时还要把裤脚缚紧。隋大业六年以后，随驾远行的官员改穿戎衣，不再只穿裤褶。到宋建隆四年，礼官议定裤褶的形制，配白大口裤和乌皮靴，衣色按品级区分。一套原本为行军备下的衣服，到宋初已经成了仪制里的一项。",
+          "claimIds": [
+            "cl-an-claim-tang-kuzhe",
+            "cl-an-claim-sui-kuzhe",
+            "cl-im-claim-song-kuzhe"
+          ],
+          "main": false,
+          "year": 420
+        },
+        {
+          "id": "n-xiaowen",
+          "objectId": "cl-event-xiaowen-clothing",
+          "lane": 1,
+          "text": "北魏改服不是一道诏令完成的。太和十年正月，孝文帝第一次穿衮冕接受朝贺；同年四月，朝廷制定五等公服，先改的是皇帝和百官的礼服。直到太和十八年十二月，才有“革衣服之制”，把改服推到官员以外。这一步走得并不顺。孝文帝责问留在京城的官员：为什么街上的妇女还穿着夹领小袖，没有遵照先前的诏令。皇帝本人改服已经八年，民间的穿着仍旧照旧。朝廷的衣冠容易定，日常的穿着改起来要慢得多。",
+          "claimIds": [
+            "cl-an-claim-wei-gunmian",
+            "cl-an-claim-wei-five-ranks",
+            "cl-an-claim-wei-regulation",
+            "cl-an-claim-wei-women-sleeves"
+          ],
+          "main": true
+        },
+        {
+          "id": "n-hufu",
+          "objectId": "cl-culture-hufu",
+          "lane": 1,
+          "text": "北宋的沈括说得很直白：“中国衣冠，自北齐以来，乃全用胡服。”他举出窄袖、绯绿短衣、长靿靴和蹀躞带，说窄袖便于骑马射箭，短衣长靴便于在草地上行走。这段话出自一位宋朝大臣，说的是当时中国通行的衣冠。孔子以衣冠分华夷，照沈括的说法，到宋代，华夏衣冠的底子早已是胡服。",
+          "claimIds": [
+            "cl-im-claim-mengxi-hufu",
+            "cl-im-claim-mengxi-riding"
+          ],
+          "main": true,
+          "year": 560
+        },
+        {
+          "id": "n-futou",
+          "objectId": "cl-culture-futou",
+          "lane": 2,
+          "text": "幞头起初是一块包头的巾。《宋史·舆服志》说它又名折上巾，起于北周，隋代用桐木作衬，唐代改用罗。沈括解释“四脚”的来历：巾上有四条带子，两条系在脑后，两条反折系在头顶。宋代君臣都戴平脚幞头，后来用漆刷硬，去掉藤衬，以铁为脚，软巾就成了硬帽。沈括记宋代幞头有直脚、局脚、交脚、朝天、顺风五等，只有直脚贵贱通用。到明代，公服幞头的展角长达一尺二寸。",
+          "claimIds": [
+            "cl-im-claim-song-futou-origin",
+            "cl-im-claim-mengxi-futou-ties",
+            "cl-im-claim-song-futou-feet",
+            "cl-im-claim-mengxi-futou-types",
+            "cl-im-claim-ming-futou"
+          ],
+          "main": false,
+          "year": 570
+        },
+        {
+          "id": "n-pinse",
+          "objectId": "cl-institution-pinse",
+          "lane": 0,
+          "text": "用颜色分等级，是隋唐定下来的办法。隋大业元年，炀帝命牛弘等人制定衣冠，从天子到胥吏服章各有等差；大业六年以后，随驾远行的官员五品以上一律着紫，六品以下用绯绿，胥吏、庶人、屠商、士卒也各有颜色。唐贞观四年定三品以上服紫，六七品服绿，八九品服青，妇人随丈夫的品色。此后历代沿用这个办法，颜色的分配却屡有调整：宋元丰元年去掉青色，金代武官一律服紫，明初公服以绯、青、绿三色分品，洪武二十四年反倒禁止官吏用紫。颜色只有几种，品级却有九等，同色之下分不出高下，这个缺口要到明代用补子来补。",
+          "claimIds": [
+            "cl-an-claim-sui-create",
+            "cl-an-claim-sui-purple",
+            "cl-an-claim-sui-common-colors",
+            "cl-an-claim-tang-purple",
+            "cl-an-claim-tang-green-blue",
+            "cl-an-claim-tang-women-rank",
+            "cl-im-claim-song-pinse-yuanfeng",
+            "cl-im-claim-jin-pinse",
+            "cl-im-claim-ming-pinse",
+            "cl-im-claim-ming-ban-colors"
+          ],
+          "main": true,
+          "year": 605
+        },
+        {
+          "id": "n-baoxiang",
+          "objectId": "cl-culture-baoxianghua",
+          "lane": 3,
+          "text": "宝相花是拼合而成的团花，不对应哪一种具体的花。大都会博物馆所藏的一件唐代黄地团花纹锦，中央是复合的花朵，外围一圈四叶，馆方把它称作宝相花团纹。这种纹样一直用到元代：《元史·舆服志》记士卒的袍上绘宝相花，控鹤袄用青绯二色锦，饰圆答宝相花。",
+          "claimIds": [
+            "cl-ea-claim-tang-floral-medallion-silk-form",
+            "cl-im-claim-yuan-baoxiang"
+          ],
+          "main": false,
+          "year": 780
+        },
+        {
+          "id": "n-tang-women",
+          "objectId": "cl-culture-tang-women-hufu",
+          "lane": 1,
+          "text": "开元前后，女子的衣着变化很快。《旧唐书·舆服志》记，开元初随驾的宫人骑马都戴胡帽，露出面孔，士人庶民之家随即仿效；后来又有女子穿男子的衣服和靴衫。脚上也变了，妇人大多穿线鞋，只有侍女还穿履。变化从宫中骑马的宫人开始，民间跟在后面。",
+          "claimIds": [
+            "cl-an-claim-tang-humao",
+            "cl-an-claim-tang-male-clothes",
+            "cl-an-claim-tang-wire-shoes"
+          ],
+          "main": false,
+          "year": 713
+        },
+        {
+          "id": "n-liao",
+          "objectId": "cl-institution-liao-dual-dress",
+          "lane": 1,
+          "text": "辽朝没有让契丹人和汉人穿同一种衣服。《辽史·仪卫志》记，辽定衣冠之制，北班用国制，南班用汉制，“各从其便”。统和元年册承天皇太后时，三品以上用汉式法服，三品以下用射柳时所穿的衣服。两套衣冠在一个朝廷里并行，有时按官员所属的系统分，有时按品级分。辽人把常服叫作“穿执”，意思是穿靴、执笏。",
+          "claimIds": [
+            "cl-im-claim-liao-dual",
+            "cl-im-claim-liao-ranking",
+            "cl-im-claim-liao-chuanzhi"
+          ],
+          "main": false,
+          "year": 950
+        },
+        {
+          "id": "n-diekua",
+          "objectId": "cl-culture-diekua",
+          "lane": 2,
+          "text": "沈括说，胡服的腰带上原本垂着蹀躞，用来挂弓剑、手巾、算囊和磨刀石。后来蹀躞去掉了，挂它的环还留着，这就是宋代的带銙。马背上的实用装备，就这样留在了官员的腰间，成了分等级的东西：宋代带饰有玉、金、银、犀以至铜铁角石的差别，玉带不许用在公服上。",
+          "claimIds": [
+            "cl-im-claim-mengxi-belt",
+            "cl-im-claim-song-belt"
+          ],
+          "main": false,
+          "year": 1000
+        },
+        {
+          "id": "n-kesi",
+          "objectId": "cl-culture-kesi",
+          "lane": 4,
+          "text": "缂丝是以丝线，或丝线加金属线，织出图案的缂织物。本库收录的缂丝实物里，辽代有一双凤纹靴，宋代残片上织着龙和虎逐鹿。东京国立博物馆的展览说明记，明清时缂丝用于宫廷服饰；本节所列的明清补子里，就有好几方是缂丝织成的。",
+          "claimIds": [
+            "cl-rs-claim-kesi-definition",
+            "cl-ea-claim-liao-kesi-boots-form",
+            "cl-ea-claim-song-tiger-deer-kesi-form",
+            "cl-rs-claim-kesi-court"
+          ],
+          "main": false,
+          "year": 1000
+        },
+        {
+          "id": "n-longwen",
+          "objectId": "cl-culture-longwen",
+          "lane": 3,
+          "text": "本库收录的龙纹织物里，较早的一件是克利夫兰艺术博物馆所藏的十一、十二世纪缂丝残片，龙和虎逐鹿织在一起。明洪武二十四年明令禁止官吏的衣服、帐幔织绣龙凤纹，违者连染造的工匠一起治罪。到清代，皇帝龙袍上绣金龙九条，下幅是八宝立水。",
+          "claimIds": [
+            "cl-ea-claim-song-tiger-deer-kesi-form",
+            "cl-ea-claim-ming-dragon-roundels-textile-form",
+            "cl-im-claim-ming-ban-colors",
+            "cl-im-claim-qing-dragon-robe"
+          ],
+          "main": false,
+          "year": 1100
+        },
+        {
+          "id": "n-zhisun",
+          "objectId": "cl-institution-zhisun",
+          "lane": 1,
+          "text": "《元史·舆服志》解释质孙为“一色服”，内廷大宴时穿用，冬夏不同，没有定制。它不是按品级发给官员的制服，而是赏赐：勋戚、大臣、近侍得赐才能穿，乐工、卫士也有，只是上下精粗不同。天子的质孙冬季十一等、夏季十五等，所列的纳石失就是金锦。同一志里还记有辫线袄，形如窄袖衫，腰间打着细褶。",
+          "claimIds": [
+            "cl-im-claim-yuan-zhisun",
+            "cl-im-claim-yuan-zhisun-gift",
+            "cl-im-claim-yuan-nashishi",
+            "cl-im-claim-yuan-bianxianao"
+          ],
+          "main": false,
+          "year": 1280
+        },
+        {
+          "id": "n-cotton",
+          "objectId": "cl-culture-cotton",
+          "lane": 4,
+          "text": "棉花先多种在闽广，那里把棉布叫作吉贝。松江府以东五十里的乌泥泾土地贫瘠，当地人引种木绵谋生。元初有个叫黄道婆的老妇从崖州来，教当地人做捍、弹、纺、织的工具，也教错纱配色、综线挈花的织法，织出折枝、团凤、棋局、字样等花纹，乡人争相仿制，卖到外郡。官府也看中了这种布：至元二十六年设浙东、江东、江西、湖广、福建木绵提举司，责令百姓每年输木绵十万匹，两年后罢去江南的岁输。到明末，《天工开物》说棉布用来御寒，“贵贱同之”，织造以松江为最。一种原本产在南方的布，三百多年间成了不分贵贱的衣料。",
+          "claimIds": [
+            "cl-tx-claim-jibei",
+            "cl-tx-claim-wunijing",
+            "cl-tx-claim-huang-tools",
+            "cl-tx-claim-huang-patterns",
+            "cl-tx-claim-huang-trade",
+            "cl-tx-claim-cotton-office-found",
+            "cl-tx-claim-cotton-office-quota",
+            "cl-tx-claim-cotton-quota-repealed",
+            "cl-tx-claim-cotton-warmth",
+            "cl-tx-claim-cotton-regions"
+          ],
+          "main": false,
+          "year": 1300
+        },
+        {
+          "id": "n-restore",
+          "objectId": "cl-event-hongwu-restore",
+          "lane": 1,
+          "text": "洪武元年二月，朱元璋下诏“衣冠如唐制”。诏书要恢复的是唐代的衣冠，而不是更古的周汉之制。可是照沈括的说法，北齐以来的中国衣冠已经全用胡服，唐制本身就是胡汉相杂的。明初复古，复的是这样一个样子。此后洪武三年定常朝视事用乌纱帽、团领衫、束带，二十六年定公服用盘领右衽袍，明代官员的形象由此定型。",
+          "claimIds": [
+            "cl-im-claim-ming-restore",
+            "cl-im-claim-mengxi-hufu",
+            "cl-im-claim-ming-wushamao",
+            "cl-im-claim-ming-yuanling"
+          ],
+          "main": true
+        },
+        {
+          "id": "n-wusha",
+          "objectId": "cl-culture-wushamao",
+          "lane": 2,
+          "text": "乌纱帽在隋代已经有了：开皇初，隋文帝常戴乌纱帽，从朝中贵臣到冗散小吏都可以戴着入朝。明洪武三年把乌纱帽、团领衫和束带定为常朝视事的服装，乌纱帽从此成了明代官员的标志。清军入关后，还有官员上奏说仍以纱帽圆领临民，顺治元年七月，多尔衮下令新补的官吏衣冠暂依明式。",
+          "claimIds": [
+            "cl-an-claim-sui-blackgauze",
+            "cl-im-claim-ming-wushamao",
+            "cl-im-claim-qing-ming-style"
+          ],
+          "main": false,
+          "year": 1370
+        },
+        {
+          "id": "n-bufu",
+          "objectId": "cl-institution-bufu",
+          "lane": 0,
+          "text": "唐代以来，官员的品级主要靠袍色区分。贞观四年规定三品以上服紫，六、七品服绿，八、九品服青。明初的公服还是这个办法：一至四品绯袍，五至七品青袍，八、九品绿袍。几种颜色要分九个品级，同一种颜色下必然有好几等人，单看袍色分不出高下。洪武二十四年定下的补子补上了这一层。文官九品各配一种禽鸟，从一品仙鹤到九品鹌鹑，胸前背后一看就知道是几品。武官的规定却粗得多，一二品同为狮子，三四品同为虎豹，大体两品共用一种走兽。清朝沿用补子，又作了调整。《清史稿·舆服志》里武官也做到一品一兽，一品改用麒麟，这在明代是公侯驸马伯才能用的纹样。文官的禽鸟大体照旧，只是鹌鹑从九品移到了八品，九品改用练雀。本库收录的补子实物大多出自清代，读这一节时，可以把明清两套规定对照着看。",
+          "claimIds": [
+            "cl-an-claim-tang-purple",
+            "cl-an-claim-tang-green-blue",
+            "cl-im-claim-ming-pinse",
+            "cl-im-claim-ming-badges",
+            "cl-im-claim-ming-civil-high",
+            "cl-im-claim-ming-civil-low",
+            "cl-im-claim-ming-military-high",
+            "cl-im-claim-qing-military-high",
+            "cl-im-claim-qing-military-middle",
+            "cl-im-claim-qing-civil-low"
+          ],
+          "main": true,
+          "year": 1391
+        },
+        {
+          "id": "n-tiangong",
+          "objectId": "cl-work-tiangong-kaiwu",
+          "lane": 4,
+          "text": "《天工开物》是宋应星在崇祯十年写成的书，“乃服”一卷专讲衣料。提花的花机要设花楼、衢盘和衢脚，由人坐在花楼上提花；织素罗不起花，一个人踏机就能织。“彰施”一卷讲染色，大红用红花饼和乌梅水，紫色以苏木为底，再用青矾。舆服志讲的是谁能穿什么，这本书讲的是衣服怎样做出来。",
+          "claimIds": [
+            "cl-tx-claim-song-author",
+            "cl-tx-claim-flower-loom",
+            "cl-tx-claim-plain-loom",
+            "cl-tx-claim-red-dye",
+            "cl-tx-claim-purple-dye"
+          ],
+          "main": false
+        },
+        {
+          "id": "n-tifa",
+          "objectId": "cl-event-tifa-yifu",
+          "lane": 1,
+          "text": "入关之前，崇德二年，皇太极就告诫诸王贝勒，出师田猎之外仍服朝衣，不要轻易改变国初的冠服。入关之初，清廷对汉人官员的衣冠却没有马上动手，顺治元年七月，多尔衮还下令新补的官吏衣冠暂依明式。转折在次年：顺治二年六月，朝廷谕令南方文武军民剃发，不从者以军法处置，又令各省限十日剃发；七月，禁止中外军民衣冠不遵本朝之制。北魏孝文帝让鲜卑人改穿汉式衣冠，清初反过来要汉人改从满洲之制。两次方向相反，都是由朝廷来决定天下人该穿什么。",
+          "claimIds": [
+            "cl-im-claim-qing-original-dress",
+            "cl-im-claim-qing-ming-style",
+            "cl-im-claim-qing-shaving",
+            "cl-im-claim-qing-changing-dress"
+          ],
+          "main": true
+        },
+        {
+          "id": "n-chaofu",
+          "objectId": "cl-institution-qing-chaofu",
+          "lane": 0,
+          "text": "清代皇帝的朝服以明黄为正色，祀天用蓝，朝日用红，夕月用月白，颜色随所祭的对象而换。官员的蟒袍按品级定蟒的数目：文四品绣四爪八蟒，七品四爪五蟒，八品的朝服就没有蟒了。",
+          "claimIds": [
+            "cl-im-claim-qing-chaofu-colors",
+            "cl-im-claim-qing-mangpao"
+          ],
+          "main": false,
+          "year": 1650
+        },
+        {
+          "id": "n-chaozhu",
+          "objectId": "cl-culture-chaozhu",
+          "lane": 2,
+          "text": "清代的朝珠一挂一百零八颗，另有佛头、记念、背云和大小坠。皇帝在大典礼上用东珠，祀天用青金石，祀地用蜜珀，朝日用珊瑚，夕月用绿松石。官员的等级还要看帽顶：文一品朝冠顶嵌红宝石，二品镂花珊瑚，三品蓝宝石，往下是青金石、水晶、砗磲；受赏的人另戴孔雀花翎，分三眼、双眼、单眼。到清代，一个官员从头到胸前，处处都标着品级。",
+          "claimIds": [
+            "cl-im-claim-qing-chaozhu-number",
+            "cl-im-claim-qing-chaozhu-materials",
+            "cl-im-claim-qing-dingdai-high",
+            "cl-im-claim-qing-dingdai-middle",
+            "cl-im-claim-qing-hualing"
+          ],
+          "main": false,
+          "year": 1700
+        }
+      ],
+      "authoring": {
+        "method": "依本库已收录的主张整理各节文字，排定专题树的列与主干；树上的连线只取同时说到两端的主张。",
+        "aiAssisted": true,
+        "note": ""
+      }
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-t-curation-v1",
+      "importedAt": "2026-11-09T18:00:00Z",
+      "method": "Claude 整理服饰专题：排定专题树的列与主干，写各节整理文字与专题概述；统一两条主张的措辞，使其写明所涉胡服。",
+      "inputs": {},
+      "note": "整理文字只依所引主张，不新增史实；节点纵向年份只用于排布。"
+    }
+  ]
+}
