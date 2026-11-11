@@ -82,8 +82,24 @@
 .tree-ask-text p { margin: 0; font: 400 var(--text-sm)/1.85 var(--font-song); }
 .tree-ask-text .cited { margin-top: 6px; }
 
+/* ---------- 立像带 ---------- */
+.parade { margin: 18px 0 6px; }
+.parade-row { display: grid; grid-template-columns: 1.4em minmax(0, 1fr); align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.parade-row:last-child { border-bottom: 1px solid var(--rule); }
+.parade-row > b { writing-mode: vertical-rl; justify-self: center; font: 700 var(--text-sm) var(--font-song); letter-spacing: .3em; color: var(--ink-2); }
+.parade-row > .parade-figures:first-child { grid-column: 1 / -1; }
+.parade-figures { display: flex; justify-content: space-between; gap: 4px; overflow-x: auto; scrollbar-width: thin; }
+.parade-figures button { flex: 1 0 96px; max-width: 136px; display: grid; justify-items: center; gap: 2px; padding: 0 0 6px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--ink); cursor: pointer; }
+.parade-figures img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; mix-blend-mode: multiply; transition: transform var(--dur-ink) ease-out; transform-origin: 50% 100%; }
+.parade-figures button:hover img { transform: scale(1.04); }
+.parade-figures button.is-selected { border-bottom-color: var(--ochre); }
+.parade-figures span { font: 700 var(--text-sm) var(--font-song); }
+.parade-figures small { font: 400 11px var(--font-hei); color: var(--ink-3); }
+
 /* ---------- 卷宗里的“本节” ---------- */
 .node-section { margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--rule-strong); }
+.node-plate { float: right; width: 42%; max-width: 190px; margin: 4px -4px 4px 10px; mix-blend-mode: multiply; shape-outside: inset(0 0 0 12%); }
+.node-figures, .node-lines, .node-examples, .node-links, .node-steps, .node-section > .cited { clear: both; }
 .node-text { margin: 8px 0 12px; font: 400 var(--text-md)/2 var(--font-song); text-align: justify; }
 .node-section > .cited { margin-bottom: 12px; padding-left: 12px; border-left: 2px solid var(--ochre-soft); }
 .node-figures { display: grid; gap: 14px; margin: 4px 0 12px; }

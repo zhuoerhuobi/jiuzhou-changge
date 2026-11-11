@@ -1,0 +1,83 @@
+{
+  "note": "服饰专题的衣冠立像。白描淡彩，各时代同一画法，姿势按时代各取；依各节已归属的馆藏图像与节文起稿。AI 生成的艺术层，不是文物影像。原图 1024×1536 存 original/，页面用 640×960 的 WebP，纸底按边缘取色校成白，叠在卷宗纸面上（multiply）。圆领袍衫一张为风格锚图，其余以它为参考图（images/edits）生成；提示词为“参考图说明 + 画法 + Subject: 各图 subject”。参考图会把站姿和朝向一起带过来，各图 subject 里要写明朝向（FACING）；交领的图不能镜像翻转，否则右衽变左衽。局部修改用 edit 所记的模型与提示词。",
+  "model": "gpt-image-2",
+  "size": "1024x1536",
+  "quality": "medium",
+  "style": "Illustration for a costume-history plate. Style: Chinese ink line drawing with light flat colour washes (baimiao with pale mineral colours), fine confident brush lines that clearly show garment construction: collar, lapel closure, sleeves, belt, hem, footwear. Warm off-white aged paper background, completely blank, no text, no seal, no border, no ground line except a faint shadow. One single full-length figure, head to feet fully visible with margin, figure occupies about 80% of image height. Lively, natural pose and expression with a sense of the era's character, not a stiff mannequin. Realistic proportions, dignified, not caricatured.",
+  "referenceNote": "Use the reference image only as the style master for line quality, colour wash, paper, figure scale and framing. Do NOT copy the reference figure's pose, stance or facing direction; follow the facing direction stated in the subject exactly.",
+  "figures": [
+    {
+      "node": "n-yishang",
+      "file": "apps/web/public/media/figures/clothing/yishang.webp",
+      "original": "apps/web/public/media/figures/clothing/original/yishang.png",
+      "reference": "yuanlingpao.png",
+      "subject": "a Western Zhou nobleman, about 900 BCE, standing solemnly at a rite, holding a plain jade tablet upright in both hands before his chest, grave composed face, hair bound in a topknot with a plain hairpin, no hat. Two separate plain garments without any pattern or embroidery: an upper jacket (yi) reaching the hips, fairly narrow sleeves; and a separate wrapped lower skirt (chang) from waist to ankles, visibly a different piece and different colour from the jacket. Crossed collar closing to the wearer's right: the outer lapel starts at the wearer's left shoulder (viewer's right side) and runs diagonally down across the chest to the wearer's right waist (viewer's left side), lying on top, so the collar reads as a lowercase letter y to the viewer. A simple plain cloth belt tied at the waist, with a plain undecorated narrow rectangular knee-apron (bixi) of the same ochre family hanging at the front centre, no fringe, no ornament. Simple flat cloth shoes. Jacket dark blue-black, skirt ochre-red. Archaic and austere. FACING: the figure stands squarely frontal, shoulders parallel to the picture plane, feet together, head upright and face looking straight out at the viewer, perfectly symmetrical ceremonial stance."
+    },
+    {
+      "node": "n-shenyi",
+      "file": "apps/web/public/media/figures/clothing/shenyi.webp",
+      "original": "apps/web/public/media/figures/clothing/original/shenyi.png",
+      "reference": "yuanlingpao.png",
+      "subject": "a Warring States gentleman of Chu, about 300 BCE, bowing forward politely with both hands clasped inside his sleeves in greeting, gentle smile, hair in a topknot with a small cap. He wears a one-piece deep robe (shenyi, curved-hem quju type): the long triangular front panel wraps diagonally around the body in a spiral once and is tied at the hip, so that diagonal bands of the wide contrasting border spiral around the lower body; long robe trailing to the ground hiding the feet except shoe tips, sleeves wide in the body and gathered to a narrower cuff, broad patterned border at collar, cuffs and hem. A narrow sash at the waist. Crossed collar closing to the wearer's right: the outer lapel starts at the wearer's left shoulder (viewer's right side) and runs diagonally down to the wearer's right waist (viewer's left side), lying on top, reading as a lowercase y to the viewer. Robe colour: brownish yellow with dark border with small geometric lozenge pattern. FACING: the whole body is turned toward the viewer's RIGHT in three-quarter view and leans forward in a bow toward the right; the head and gaze are also directed to the right, the same way as the body (he is greeting someone standing off to the right). The head is not turned back."
+    },
+    {
+      "node": "n-paofu",
+      "file": "apps/web/public/media/figures/clothing/paofu.webp",
+      "original": "apps/web/public/media/figures/clothing/original/paofu.png",
+      "reference": "yuanlingpao.png",
+      "subject": "an Eastern Han scholar-official, 2nd century CE, standing and speaking with animation as if lecturing, one hand raised in a gentle gesture, the other holding a rolled bamboo-slip scroll down at his side so the whole chest and collar are unobstructed, thin moustache. He wears a jinxian cap (a small black cap with a forward-sloping ridged front piece over a headband) tied under the chin. A straight-hem long robe (paofu) with white inner collar layers visible, very wide voluminous hanging sleeves gathered into a narrower cuff, straight level hem at the ankles (not spiral wrapped), cloth sash at the waist with a ribbon hanging at the side. Crossed collar closing to the wearer's right: the outer lapel starts at the wearer's left shoulder (viewer's right side) and runs diagonally down across the chest to the wearer's right waist (viewer's left side), lying on top, so the collar reads as a lowercase letter y to the viewer. Square-toed shoes visible. Robe colour: deep black-brown with plain red borders at collar, cuffs and hem."
+    },
+    {
+      "node": "n-yuanling",
+      "file": "apps/web/public/media/figures/clothing/yuanlingpao.webp",
+      "original": "apps/web/public/media/figures/clothing/original/yuanlingpao.png",
+      "subject": "a Tang dynasty official, 8th century, walking with an easy confident stride, body in three-quarter view, one thumb hooked in his belt, slight smile, short trimmed beard. He wears a black futou headwrap (soft black cloth cap with a low rounded knot at the top front and two soft cloth tails hanging down behind the neck). A round-collar robe (yuanlingpao): close-fitting plain round neckline fastened at the right shoulder, long narrow sleeves, robe falling to the ankles with a horizontal seam band across the skirt at knee level, side slits not shown. A narrow black leather belt with small square plaques worn at the waist with the tail end hanging. Black leather boots. Robe colour: muted crimson red, single colour without pattern."
+    },
+    {
+      "node": "n-paogua",
+      "file": "apps/web/public/media/figures/clothing/paogua.webp",
+      "original": "apps/web/public/media/figures/clothing/original/paogua.png",
+      "reference": "yuanlingpao.png",
+      "subject": "a Qing dynasty gentleman, about 1800, strolling leisurely and holding a folded fan in one hand, turning his head with an amiable look. Front of his head shaved, a single long braided queue hanging down his back, small round black skullcap with a red knot on top. A long robe (changpao) reaching the ankles with a plain round collarless neckline and long narrow straight sleeves to the wrist, slit at the hem. Over it a riding jacket (magua): hip length, plain round collarless neckline, opening straight down the centre front with five pairs of knot-and-loop buttons, with LONG straight tubular sleeves reaching almost to the wrists, only a little shorter than the robe sleeves beneath, so a narrow band of blue robe cuff shows; the jacket is not a cape and has no short or wide sleeves. White-soled black cloth boots. Robe muted blue; jacket dark navy-black. FACING: he walks toward the viewer's LEFT, body in three-quarter view to the left, and his head and gaze also face LEFT, looking ahead where he is going, chin slightly lifted, relaxed smile. The head is not turned back. The queue is visible hanging behind his shoulder."
+    },
+    {
+      "node": "n-qunru",
+      "file": "apps/web/public/media/figures/clothing/qunru.webp",
+      "original": "apps/web/public/media/figures/clothing/original/qunru.png",
+      "reference": "yuanlingpao.png",
+      "subject": "a young woman of the late Northern Dynasties, about 570 CE, slender, turning lightly as she walks, raising a lotus blossom in one hand and looking at it with a bright smile. Hair dressed in two tall looped buns on top of the head. She wears a short close-fitting jacket (ru) with narrow long sleeves and a crossed collar, tucked INTO the skirt; and a very high-waisted long skirt (qun) whose waistband sits high on the ribcage just under the bust, tied with a narrow ribbon whose two ends hang down in front; the skirt is made of alternating vertical panels in two colours (narrow red and off-white stripes running from waistband to hem), falling straight and long to the ground with only the upturned shoe tips showing. Crossed collar closing to the wearer's right: the outer lapel starts at the wearer's left shoulder (viewer's right side) and runs diagonally down to the wearer's right (viewer's left side), reading as a lowercase y to the viewer. Jacket: pale green-blue."
+    },
+    {
+      "node": "n-tang-women",
+      "file": "apps/web/public/media/figures/clothing/tang-women-hufu.webp",
+      "original": "apps/web/public/media/figures/clothing/original/tang-women-hufu.png",
+      "reference": "yuanlingpao.png",
+      "subject": "a Tang dynasty court lady dressed in men's and foreign-style clothing, early 8th century, full round face, standing jauntily with a polo mallet resting on her shoulder, confident playful smile. Her hair in two small buns high on the head, no hat. She wears a hu-style robe: knee-to-calf length, narrow long sleeves, with the round collar unbuttoned and turned down into two wide triangular lapels (fanling) faced with patterned brocade, a narrow leather belt with small pouches hanging from it; below the robe, striped narrow trousers and soft pointed-toe shoes. Robe: muted green with red-patterned lapels and cuffs; trousers striped red and white.",
+      "edit": {
+        "model": "gpt-image-2.6-sunburst",
+        "prompt": "Edit this image, changing only the stick: replace the croquet-style mallet with a Tang dynasty polo stick, a slender long wooden shaft whose far end curves into a small crescent-shaped hook, no hammer head. Keep the woman, her face, pose, clothing, colours, line style, paper background and framing exactly as they are."
+      }
+    },
+    {
+      "node": "n-beizi",
+      "file": "apps/web/public/media/figures/clothing/beizi.webp",
+      "original": "apps/web/public/media/figures/clothing/original/beizi.png",
+      "reference": "yuanlingpao.png",
+      "subject": "a Song dynasty woman, 12th century, slender, carrying a small lacquer tray with tea bowls, walking lightly and looking down with a quiet smile. Hair in a high bun with a small comb. She wears a beizi: a long straight-cut overcoat reaching below the knee, with a straight parallel collar band running down both front edges, worn open in front without overlapping and without a belt, long narrow sleeves, side slits from the underarm down; under it a horizontal chest wrap (moxiong) and a long narrow pleated skirt to the feet. Slim vertical silhouette. Beizi: pale lotus pink with a narrow floral trim band along the collar edges; chest wrap red; skirt off-white."
+    },
+    {
+      "node": "n-aoqun",
+      "file": "apps/web/public/media/figures/clothing/aoqun.webp",
+      "original": "apps/web/public/media/figures/clothing/original/aoqun.png",
+      "reference": "yuanlingpao.png",
+      "subject": "a Ming dynasty gentlewoman, late 16th century, standing and looking back over her shoulder while holding a spray of plum blossom, gentle composed expression. Hair dressed up under a small rounded black wire-mesh cap (diji) with a few gold hairpins. She wears a jacket (ao) worn outside the skirt, hip length, with a white collar guard strip, and very wide curved sleeves that narrow to a small cuff (pipa sleeves); below, a mamian horse-face skirt: flat smooth panel at the centre front, dense pleats at the sides, with a woven decorative gold band at knee level and at the hem, skirt reaching the ground. Crossed collar closing to the wearer's right: the outer lapel starts at the wearer's left shoulder (viewer's right side) and runs diagonally down across the chest to the wearer's right waist (viewer's left side), lying on top, so the collar reads as a lowercase letter y to the viewer. Jacket: deep blue; skirt: red with gold bands. FACING: she stands nearly frontal to the viewer with the chest and whole collar fully visible and unobstructed; her head is turned toward the viewer's LEFT, looking at the plum spray which she holds out low at the viewer's left side in one hand, the other hand resting at her waist. Ignore any instruction to look back over the shoulder."
+    },
+    {
+      "node": "n-qizhuang",
+      "file": "apps/web/public/media/figures/clothing/qizhuang.webp",
+      "original": "apps/web/public/media/figures/clothing/original/qizhuang.png",
+      "reference": "yuanlingpao.png",
+      "subject": "a Manchu woman of the late Qing dynasty, about 1880, walking gracefully, one hand holding a silk handkerchief, calm poised expression. Hair in a liangbatou: a wide flat two-winged black headdress set across the top of the head, decorated with a large flower and a tassel at one side. She wears a one-piece long straight loose robe (chenyi) from neck to ankles, not waisted, no belt: round neckline with a narrow standing collar, front flap curving to close at the wearer's right side with knot buttons, wide straight sleeves ending at the forearm with broad contrasting embroidered turned-back cuffs, wide decorative border trims along the neckline, front flap, side and hem. High platform flowerpot-sole shoes visible under the hem. Robe: soft lilac-purple with pale floral roundels; trims black and pale blue. FACING: she stands almost frontal, weight on one foot, head upright and face turned slightly toward the viewer's LEFT with eyes looking left; one hand with the handkerchief raised near the chest, the other arm hanging."
+    }
+  ]
+}

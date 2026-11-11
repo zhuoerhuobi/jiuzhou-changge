@@ -510,7 +510,7 @@ export interface TopicSection { title: string; text: string; claimIds: string[] 
 /** 专题树节点：对象节点带整理文字，问题节点是思辨的入口；year 只决定纵向位置。 */
 export interface TopicNode {
   id: string; kind?: 'object' | 'question'; objectId?: string | null; title?: string; text: string;
-  lane: number; main?: boolean; year?: number | null; attach?: string[]; figure?: string | null; claimIds: string[];
+  lane: number; main?: boolean; year?: number | null; attach?: string[]; figure?: string | null; plate?: string | null; claimIds: string[];
 }
 export interface Topic {
   id: string; title: string; researchQuestion: string; summary: string; scope: string; year?: number | null;

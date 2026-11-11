@@ -238,6 +238,27 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
   </div>;
 }
 
+/** 立像带：有立像的节按列成排、按年代先后排开，同一画法里看衣服怎样变。 */
+function Parade({ view, selected, onNode }: { view: TopicView; selected: string; onNode: (node: TopicNode) => void }) {
+  const yearOf = (node: TopicNode) => view.years[node.id] ?? node.year ?? 0;
+  const rows = new Map<number, TopicNode[]>();
+  view.topic.nodes.filter(node => node.plate && node.objectId).sort((a, b) => yearOf(a) - yearOf(b))
+    .forEach(node => rows.set(node.lane, [...(rows.get(node.lane) || []), node]));
+  if (!rows.size) return null;
+  return <div className="parade">
+    {[...rows.entries()].sort((a, b) => a[0] - b[0]).map(([lane, nodes]) => <div key={lane} className="parade-row">
+      {view.topic.lanes?.[lane] && <b>{view.topic.lanes[lane]}</b>}
+      <div className="parade-figures">
+        {nodes.map(node => <button key={node.id} type="button" className={selected === node.objectId ? 'is-selected' : undefined} onClick={() => onNode(node)}>
+          <img src={`/${node.plate}`} alt="" loading="lazy" />
+          <span>{view.objects.find(item => item.id === node.objectId)?.name}</span>
+          <small>{compactYear(yearOf(node))}</small>
+        </button>)}
+      </div>
+    </div>)}
+  </div>;
+}
+
 /** 文明透镜：首页是专题图版；进入专题后，有树的显示专题树，有分节的显示文章。 */
 export function CultureLens({ registry, year, chronology, topicId, view, viewError, focusId, onTopic, onNode, onOpen, onYear, onClose }: {
   registry: ObjectTypeRegistry | null; year: number; chronology: Chronology | null; topicId: string; view: TopicView | null; viewError: boolean;
@@ -268,6 +289,7 @@ export function CultureLens({ registry, year, chronology, topicId, view, viewErr
           {!topic.nodes.length && topic.year != null && topic.year !== year && <button type="button" className="text-button" onClick={() => onYear(topic.year!)}>转到 {compactYear(topic.year)} 年</button>}
         </div>
       </header>
+      {topic.nodes.length > 0 && <Parade view={view} selected={focusId} onNode={onNode} />}
       {topic.nodes.length > 0 && <TopicTree view={view} registry={registry} year={year} eras={chronology?.eras} selected={focusId} onNode={onNode} />}
       {topic.scope && <p className="folio-note topic-scope"><b>口径</b>{topic.scope}</p>}
       {topic.sections.map((section, index) => {
@@ -360,6 +382,7 @@ export function NodeSection({ context, registry, onNode, onOpen, onTopic }: {
   const also = view.alsoIn[node.objectId!] || [];
   return <section className="node-section">
     <Eyebrow aside={<span className="count">{context.index}/{context.total}</span>}>{view.topic.title} · 本节</Eyebrow>
+    {node.plate && <img className="node-plate" src={`/${node.plate}`} alt="" />}
     <p className="node-text">{node.text}<EvidenceMark onClick={() => setCited(!cited)} label="查看所据" expanded={cited} /></p>
     {cited && <CitedClaims claims={claimsOf(view, node.claimIds)} view={view} />}
     {images.length > 0 && <div className={images.length > 4 ? 'node-figures is-grid' : 'node-figures'}>
