@@ -458,6 +458,7 @@ class TopicNode(Contract):
     attach: list[Identifier] = Field(default_factory=list, description="问题节点所追问的节点")
     figure: Identifier | None = Field(
         default=None, description="代表图像所属的对象，树上的小图取它的主图")
+    plate: str | None = Field(default=None, description="立像图片路径；艺术层的再创作，不是例证")
     claim_ids: list[Identifier] = Field(default_factory=list)
 
     @model_validator(mode="after")
