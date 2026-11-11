@@ -48,11 +48,11 @@ def shave(ctx, t):
     cover(fr, A['room'], cam, depth=1.0, scale=max(WW / A['room'].w, WH / A['room'].h) * 1.02)
     x, base = WW / 2 + 60, 985; sc = 1.08
     lay = Canvas(ctx); put(lay, A['body'], cam, x, base, scale=sc, shadow=None)
-    ny = base - A['body'].h * sc - 12                         # 颈根的位置：头要坐在肩上，不能沉到背里
+    ny = base - A['body'].h * sc + 10                         # 领口上沿往下一点：三个头都以脖根对在这里
     loose = ease(t, 2.6, 3.4); bald = ease(t, 5.6, 6.6)
     for spr, op in ((A['h_top'], (1 - loose)), (A['h_loose'], loose * (1 - bald)), (A['h_queue'], bald)):
         if op > 0.003:
-            put(lay, spr, cam, x, ny, scale=sc * 0.92, anchor=(0.5, 0.31) if spr is A['h_queue'] else (0.5, 0.76 if spr is A['h_top'] else 0.40), opacity=op, shadow=None)
+            put(lay, spr, cam, x, ny, scale=sc * 0.92, anchor=(0.5, 0.495) if spr is A['h_queue'] else (0.5, 0.90 if spr is A['h_top'] else 0.50), opacity=op, shadow=None)
     fr.over(lay, shadow=(18, 20, 18, 0.5))
     lift = ease(t, 0.8, 2.0)                                   # 乌纱帽被取下
     if lift < 1:
