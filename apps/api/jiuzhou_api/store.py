@@ -318,7 +318,7 @@ class KnowledgeStore:
         self, *, query: str = "", object_type: str | None = None, year: int | None = None,
         span: tuple[int, int] | None = None,
         bbox: tuple[float, float, float, float] | None = None, source_id: str | None = None,
-        limit: int = 30, offset: int = 0,
+        limit: int = 30, offset: int = 0, sort_by: str = "name",
     ) -> dict[str, Any]:
         conditions = ["1=1"]
         values: list[Any] = []
@@ -355,14 +355,33 @@ class KnowledgeStore:
         total = self.connection.execute(
             f"SELECT COUNT(*) FROM objects o WHERE {where}", values
         ).fetchone()[0]
+        if sort_by == "birth":
+            birth_year = """(
+                SELECT MIN(CASE json_extract(r.payload, '$.value.time.start.era')
+                    WHEN 'BCE' THEN -json_extract(r.payload, '$.value.time.start.year')
+                    WHEN 'CE' THEN json_extract(r.payload, '$.value.time.start.year')
+                END)
+                FROM claims c INDEXED BY claims_subject
+                CROSS JOIN records r ON r.kind='claims' AND r.id=c.id
+                WHERE c.subject_id=o.id AND json_extract(r.payload, '$.property')='birth'
+                  AND json_extract(r.payload, '$.value.time.precision') IN ('year', 'range')
+            )"""
+            selection = f"o.id, {birth_year} AS birth_year"
+            ordering = "birth_year IS NULL, birth_year, o.id"
+        else:
+            selection = "o.id"
+            ordering = "o.name,o.id"
         rows = self.connection.execute(
-            f"SELECT o.id FROM objects o WHERE {where} ORDER BY o.name,o.id LIMIT ? OFFSET ?",
+            f"SELECT {selection} FROM objects o WHERE {where} ORDER BY {ordering} LIMIT ? OFFSET ?",
             [*values, limit, offset],
         )
         items = []
         for row in rows:
             obj = self.get("objects", row[0])
-            items.append({key: obj[key] for key in ("id", "type", "name", "names", "validTime")})
+            item = {key: obj[key] for key in ("id", "type", "name", "names", "validTime")}
+            if sort_by == "birth":
+                item["birthYear"] = row[1]
+            items.append(item)
         return {"items": items, "total": total, "limit": limit, "offset": offset}
 
     def related_page(

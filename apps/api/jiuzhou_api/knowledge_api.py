@@ -88,6 +88,7 @@ class ObjectSummary(Contract):
     name: str
     names: list[ObjectName]
     valid_time: HistoricalTime | None
+    birth_year: int | None = None
 
 
 class TopicPlacement(Contract):
@@ -237,6 +238,7 @@ def objects(
     end: Year | None = None,
     bbox: Annotated[tuple[float, float, float, float] | None, Depends(bounds)] = None,
     source_id: Annotated[str | None, Query(alias="sourceId")] = None,
+    sort_by: Annotated[Literal["name", "birth"], Query(alias="sort")] = "name",
     limit: Limit = 30,
     offset: Offset = 0,
 ) -> dict[str, Any]:
@@ -249,7 +251,8 @@ def objects(
         raise HTTPException(status_code=422, detail="year 与 start/end 不可同用。")
     span = (start, end) if start is not None and end is not None else None
     return store.object_page(query=q.strip(), object_type=object_type, year=year, span=span,
-                             bbox=bbox, source_id=source_id, limit=limit, offset=offset)
+                             bbox=bbox, source_id=source_id, limit=limit, offset=offset,
+                             sort_by=sort_by)
 
 
 @router.get("/objects/resolve", response_model=HistoricalObject)

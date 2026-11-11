@@ -5,7 +5,7 @@ import { InfoIcon, LayersIcon, RedSeal, SearchIcon } from '@/ui/marks';
 export interface LayerToggle { id: string; label: string; on: boolean; toggle: () => void }
 
 const lenses: { id: LensId; label: string }[] = [
-  { id: 'map', label: '地图' }, { id: 'chronicle', label: '年表' }, { id: 'people', label: '关系' }, { id: 'culture', label: '文明' },
+  { id: 'map', label: '地图' }, { id: 'chronicle', label: '年表' }, { id: 'people', label: '人物' }, { id: 'culture', label: '文明' },
 ];
 
 /**
