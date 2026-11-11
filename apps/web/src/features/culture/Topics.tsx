@@ -68,12 +68,14 @@ function Plates({ topics, onTopic }: { topics: TopicListing[]; onTopic: (id: str
 
 /* ---------- 专题树 ---------- */
 
-const ROW = 106;
+const ROW_BASE = 106;
 const LANE = 112;
 const GUTTER = 38;
 const MEDAL = 46;
 const MAIN_MEDAL = 54;
 const TOP = 12;
+/* 有立像的树：封面是竖幅，行距随之放大 */
+const PLATE = { width: 76, height: 114, row: 142, centre: 61 };
 
 interface Placed { node: TopicNode; year: number | null; row: number; cx: number; cy: number; r: number }
 
@@ -82,6 +84,8 @@ function layoutTree(view: TopicView, eras: Chronology['eras'] | undefined) {
   const nodes = view.topic.nodes;
   const yearOf = (node: TopicNode) => view.years[node.id] ?? node.year ?? null;
   const ordered = [...nodes].sort((a, b) => (yearOf(a) ?? -Infinity) - (yearOf(b) ?? -Infinity) || a.lane - b.lane);
+  const plated = nodes.some(node => node.plate);
+  const ROW = plated ? PLATE.row : ROW_BASE, centre = plated ? PLATE.centre : TOP + MAIN_MEDAL / 2;
   const rows: { year: number | null; lanes: Set<number> }[] = [];
   const placed: Placed[] = [];
   for (const node of ordered) {
@@ -95,9 +99,9 @@ function layoutTree(view: TopicView, eras: Chronology['eras'] | undefined) {
       placed.forEach(item => { if (item.row >= row) item.row += 1; });
     }
     span.forEach(lane => rows[row].lanes.add(lane));
-    placed.push({ node, year, row, cx: 0, cy: 0, r: (node.main ? MAIN_MEDAL : MEDAL) / 2 });
+    placed.push({ node, year, row, cx: 0, cy: 0, r: (node.plate ? PLATE.height : node.main ? MAIN_MEDAL : MEDAL) / 2 });
   }
-  placed.forEach(item => { item.cx = GUTTER + item.node.lane * LANE + LANE / 2; item.cy = item.row * ROW + TOP + MAIN_MEDAL / 2; });
+  placed.forEach(item => { item.cx = GUTTER + item.node.lane * LANE + LANE / 2; item.cy = item.row * ROW + centre; });
   const lanes = Math.max(0, ...nodes.map(node => node.lane + (node.kind === 'question' ? 2 : 1)));
   const bands: { name: string; from: number; to: number }[] = [];
   rows.forEach((row, index) => {
@@ -106,12 +110,12 @@ function layoutTree(view: TopicView, eras: Chronology['eras'] | undefined) {
     if (last && last.name === name) last.to = index;
     else bands.push({ name, from: index, to: index });
   });
-  return { placed, rows, bands, width: GUTTER + lanes * LANE + 8, height: rows.length * ROW + 16 };
+  return { placed, rows, bands, width: GUTTER + lanes * LANE + 8, height: rows.length * ROW + 16, row: ROW, centre };
 }
 
 /** 当前年份在树里的纵向位置：在相邻两排之间按年份插值。 */
-function cursorY(rows: { year: number | null }[], year: number) {
-  const centre = (index: number) => index * ROW + TOP + MAIN_MEDAL / 2;
+function cursorY(rows: { year: number | null }[], year: number, ROW: number, offset: number) {
+  const centre = (index: number) => index * ROW + offset;
   const dated = rows.map((row, index) => ({ year: row.year, y: centre(index) })).filter(item => item.year !== null) as { year: number; y: number }[];
   if (!dated.length) return null;
   if (year < dated[0].year) return dated[0].y - ROW / 2;
@@ -123,7 +127,7 @@ function cursorY(rows: { year: number | null }[], year: number) {
   return year === last.year ? last.y : last.y + ROW / 2;
 }
 
-/** 节点的小图：指定了代表图像的取它，否则取对象自己的主图，再没有就取第一件例证的图。 */
+/** 节点的小图（有立像的节以立像为封面，不走这里）：指定了代表图像的取它，否则取对象自己的主图，再没有就取第一件例证的图。 */
 function thumbnails(view: TopicView) {
   const files = new Map<string, string>();
   for (const item of [...view.media].sort((a, b) => Number(b.primary) - Number(a.primary))) {
@@ -157,7 +161,8 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
     const column = layout.placed.filter(item => item.node.lane === lane && item.node.objectId).sort((a, b) => a.row - b.row);
     return column.slice(1).map((item, index) => [column[index], item] as const);
   }).filter(([a, b]) => !linked.has(`${a.node.objectId}>${b.node.objectId}`));
-  const cursor = cursorY(layout.rows, year);
+  const ROW = layout.row;
+  const cursor = cursorY(layout.rows, year, ROW, layout.centre);
   const stroke = (a: Placed, b: Placed) => {
     const y1 = a.cy + a.r + 24, y2 = b.cy - b.r - 6;
     const bend = Math.max(18, (y2 - y1) * 0.55);
@@ -221,11 +226,12 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
           </button>;
         }
         const object = item.node.objectId ? objects.get(item.node.objectId) : undefined;
-        const thumb = thumbs.get(item.node.id);
+        const plate = item.node.plate;
+        const thumb = plate || thumbs.get(item.node.id);
         const seal = registry?.types.find(type => type.id === object?.type)?.seal || '';
         return <button key={item.node.id} type="button"
-          className={`tree-node ${item.node.main ? 'is-main' : ''} ${selected === item.node.objectId ? 'is-selected' : ''} ${later ? 'is-later' : ''}`}
-          style={{ left: item.cx - LANE / 2, top: item.cy - item.r, width: LANE, ['--medal' as string]: `${item.r * 2}px` }} onClick={() => onNode(item.node)}>
+          className={`tree-node ${item.node.main ? 'is-main' : ''} ${plate ? 'is-plate' : ''} ${selected === item.node.objectId ? 'is-selected' : ''} ${later ? 'is-later' : ''}`}
+          style={{ left: item.cx - LANE / 2, top: item.cy - item.r, width: LANE, ['--medal' as string]: `${item.r * 2}px`, ['--cover' as string]: `${plate ? PLATE.width : item.r * 2}px` }} onClick={() => onNode(item.node)}>
           <span className="tree-medal">{thumb ? <img src={`/${thumb}`} alt="" loading="lazy" /> : <b>{seal}</b>}</span>
           <span className="tree-name">{object?.name || item.node.objectId}</span>
         </button>;
@@ -235,27 +241,6 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
         {question.node.claimIds.length > 0 && <CitedClaims claims={claimsOf(view, question.node.claimIds)} view={view} />}
       </div>}
     </div>
-  </div>;
-}
-
-/** 立像带：有立像的节按列成排、按年代先后排开，同一画法里看衣服怎样变。 */
-function Parade({ view, selected, onNode }: { view: TopicView; selected: string; onNode: (node: TopicNode) => void }) {
-  const yearOf = (node: TopicNode) => view.years[node.id] ?? node.year ?? 0;
-  const rows = new Map<number, TopicNode[]>();
-  view.topic.nodes.filter(node => node.plate && node.objectId).sort((a, b) => yearOf(a) - yearOf(b))
-    .forEach(node => rows.set(node.lane, [...(rows.get(node.lane) || []), node]));
-  if (!rows.size) return null;
-  return <div className="parade">
-    {[...rows.entries()].sort((a, b) => a[0] - b[0]).map(([lane, nodes]) => <div key={lane} className="parade-row">
-      {view.topic.lanes?.[lane] && <b>{view.topic.lanes[lane]}</b>}
-      <div className="parade-figures">
-        {nodes.map(node => <button key={node.id} type="button" className={selected === node.objectId ? 'is-selected' : undefined} onClick={() => onNode(node)}>
-          <img src={`/${node.plate}`} alt="" loading="lazy" />
-          <span>{view.objects.find(item => item.id === node.objectId)?.name}</span>
-          <small>{compactYear(yearOf(node))}</small>
-        </button>)}
-      </div>
-    </div>)}
   </div>;
 }
 
@@ -289,7 +274,6 @@ export function CultureLens({ registry, year, chronology, topicId, view, viewErr
           {!topic.nodes.length && topic.year != null && topic.year !== year && <button type="button" className="text-button" onClick={() => onYear(topic.year!)}>转到 {compactYear(topic.year)} 年</button>}
         </div>
       </header>
-      {topic.nodes.length > 0 && <Parade view={view} selected={focusId} onNode={onNode} />}
       {topic.nodes.length > 0 && <TopicTree view={view} registry={registry} year={year} eras={chronology?.eras} selected={focusId} onNode={onNode} />}
       {topic.scope && <p className="folio-note topic-scope"><b>口径</b>{topic.scope}</p>}
       {topic.sections.map((section, index) => {

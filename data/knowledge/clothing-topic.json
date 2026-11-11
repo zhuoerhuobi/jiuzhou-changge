@@ -6309,7 +6309,7 @@
         {
           "id": "n-ku",
           "objectId": "cl-culture-ku",
-          "lane": 1,
+          "lane": 2,
           "year": -1200,
           "figure": "cl-fg-ns-artifact-met-52560",
           "text": "上衣下裳之外，西北的人很早就穿裤子。吐鲁番洋海墓地出土过两条毛织长裤，研究者测得的年代在公元前十三至前十世纪之间。Beck 等人的论文把这两条裤子和骑马、迁徙联系在一起。大都会博物馆藏有一件三至四世纪的骑者陶俑，可以对照着看。",
@@ -6321,7 +6321,7 @@
         {
           "id": "n-kuzhe",
           "objectId": "cl-culture-kuzhe",
-          "lane": 1,
+          "lane": 2,
           "year": 420,
           "figure": "cl-fg-ns-artifact-met-49542",
           "text": "裤褶是上衣下裤的一套。宋丙玲称南北朝的裤褶经过改良，衣身合体，衣袖和裤腿都很宽博；它在北魏早期曾作朝服，孝文帝改革后退出朝服之列，文臣武将和民间仍在穿。《旧唐书·舆服志》引南朝梁的制度，戒严时文武百官都穿裤褶，皇帝亲征时还要把裤脚缚紧。隋大业六年以后，随驾远行的官员改穿戎衣，不再只穿裤褶。到宋建隆四年，礼官议定裤褶的形制，配白大口裤和乌皮靴，衣色按品级区分。一套原本为行军备下的衣服，到宋初已经成了仪制里的一项。",
@@ -6336,7 +6336,7 @@
         {
           "id": "n-hufu",
           "objectId": "cl-culture-hufu",
-          "lane": 1,
+          "lane": 2,
           "year": 550,
           "figure": "cl-fg-ns-artifact-cma-145350",
           "text": "北宋的沈括说得很直白：“中国衣冠，自北齐以来，乃全用胡服。”他举出窄袖、绯绿短衣、长靿靴和蹀躞带，说窄袖便于骑马射箭，短衣长靴便于在草地上行走。《旧唐书·舆服志》也说，常服在北朝杂以戎夷之制，北齐有长帽短靴、合袴袄子。沈括的话出自一位宋朝大臣，说的是当时中国通行的衣冠。孔子以衣冠分华夷，照沈括的说法，到宋代，华夏衣冠的底子早已是胡服。",
@@ -6349,7 +6349,7 @@
         {
           "id": "n-liao",
           "objectId": "cl-institution-liao-dual-dress",
-          "lane": 1,
+          "lane": 2,
           "year": 950,
           "figure": "cl-fg-sl-artifact-commons-27290969",
           "text": "辽朝没有让契丹人和汉人穿同一种衣服。《辽史·仪卫志》记，辽定衣冠之制，北班用国制，南班用汉制，“各从其便”。统和元年册承天皇太后时，三品以上用汉式法服，三品以下用射柳时所穿的衣服。两套衣冠在一个朝廷里并行，有时按官员所属的系统分，有时按品级分。辽人把常服叫作“穿执”，意思是穿靴、执笏。",
@@ -6362,7 +6362,7 @@
         {
           "id": "n-zhisun",
           "objectId": "cl-institution-zhisun",
-          "lane": 1,
+          "lane": 2,
           "year": 1280,
           "figure": "cl-fg-sl-artifact-met-74174",
           "text": "《元史·舆服志》解释质孙为“一色服”，内廷大宴时穿用，冬夏不同，没有定制。它不是按品级发给官员的制服，而是赏赐：勋戚、大臣、近侍得赐才能穿，乐工、卫士也有，只是上下精粗不同。天子的质孙冬季十一等、夏季十五等，所列的纳石失就是金锦。同一志里还记有辫线袄，形如窄袖衫，腰间打着细褶。王熹据前人研究，认为明代的曳撒应是由质孙服逐渐变化而来。",
@@ -6377,7 +6377,7 @@
         {
           "id": "n-yesa",
           "objectId": "cl-ln-culture-yesa",
-          "lane": 1,
+          "lane": 2,
           "year": 1400,
           "figure": "cl-fg-mi-artifact-commons-114754547",
           "text": "明初诏复唐制，蒙元的衣服却没有就此退场。王熹据前人研究，认为曳撒属于军戎一系，应是由元代质孙服逐渐变化而成。它的样子是长袖、后襟不断、两旁有摆，前襟分为两截，下部打马面褶。明代内廷太监等人穿用曳撒，到后期，士大夫赴交际宴会也常穿它。",
@@ -6391,7 +6391,7 @@
         {
           "id": "n-zuoren",
           "objectId": "cl-culture-zuoren",
-          "lane": 2,
+          "lane": 3,
           "year": -500,
           "text": "孔子评价管仲，说如果没有他，“吾其被发左衽矣”。披散头发、衣襟向左掩，在这句话里是夷狄的样子。这原是一句称许管仲功业的话，却把衣服的样子和华夷之别连在了一起。",
           "claimIds": [
@@ -6401,7 +6401,7 @@
         {
           "id": "n-hufu-qishe",
           "objectId": "cl-event-hufu-qishe",
-          "lane": 2,
+          "lane": 3,
           "year": -307,
           "text": "赵武灵王十九年，赵王和楼缓商议改穿胡服，群臣都不愿意。他对肥义说，要以胡服骑射来教百姓；又打算自己穿着胡服上朝，请公子成也一同改穿。阻力首先来自朝中，赵王要说服的是宗室和大臣。衣冠关乎礼制，为了骑马打仗改换衣服，先得过朝廷这一关。",
           "claimIds": [
@@ -6413,7 +6413,7 @@
         {
           "id": "n-xiaowen",
           "objectId": "cl-event-xiaowen-clothing",
-          "lane": 2,
+          "lane": 3,
           "year": 486,
           "figure": "cl-artifact-xiaowen-buddha-relief",
           "text": "北魏改服不是一道诏令完成的。太和十年正月，孝文帝第一次穿衮冕接受朝贺；同年四月，朝廷制定五等公服，先改的是皇帝和百官的礼服。直到太和十八年十二月，才有“革衣服之制”，把改服推到官员以外。这一步走得并不顺。孝文帝责问留在京城的官员：为什么街上的妇女还穿着夹领小袖，没有遵照先前的诏令。皇帝本人改服已经八年，民间的穿着仍旧照旧。朝廷的衣冠容易定，日常的穿着改起来要慢得多。龙门石窟宾阳中洞的礼佛图浮雕上，研究者认出孝文帝穿的正是汉式衮冕。",
@@ -6428,7 +6428,7 @@
         {
           "id": "n-restore",
           "objectId": "cl-event-hongwu-restore",
-          "lane": 2,
+          "lane": 3,
           "year": 1368,
           "figure": "cl-fg-mi-artifact-commons-122470843",
           "text": "洪武元年二月，朱元璋下诏“衣冠如唐制”。诏书要恢复的是唐代的衣冠，而不是更古的周汉之制。可是照沈括的说法，北齐以来的中国衣冠已经全用胡服；《旧唐书》也说，唐代常服的袍衫、头巾“皆起自魏、周，便于戎事”。唐制本身就是胡汉相杂的，明初复古，复的是这样一个样子。",
@@ -6441,7 +6441,7 @@
         {
           "id": "n-tifa",
           "objectId": "cl-event-tifa-yifu",
-          "lane": 2,
+          "lane": 3,
           "year": 1645,
           "figure": "cl-fg-qi-artifact-commons-56702438",
           "text": "入关之前，崇德二年，皇太极就告诫诸王贝勒，出师田猎之外仍服朝衣，不要轻易改变国初的冠服。入关之初，清廷对汉人官员的衣冠却没有马上动手，顺治元年七月，多尔衮还下令新补的官吏衣冠暂依明式。转折在次年：顺治二年六月，朝廷谕令南方文武军民剃发，不从者以军法处置，又令各省限十日剃发；七月，禁止中外军民衣冠不遵本朝之制。北魏孝文帝让鲜卑人改穿汉式衣冠，清初反过来要汉人改从满洲之制。两次方向相反，都是由朝廷来决定天下人该穿什么。",
@@ -6455,7 +6455,7 @@
         {
           "id": "n-qunru",
           "objectId": "cl-culture-qunru",
-          "lane": 3,
+          "lane": 1,
           "year": 420,
           "figure": "cl-fg-tg-artifact-met-39525",
           "plate": "media/figures/clothing/qunru.webp",
@@ -6474,7 +6474,7 @@
         {
           "id": "n-tang-women",
           "objectId": "cl-culture-tang-women-hufu",
-          "lane": 3,
+          "lane": 1,
           "year": 713,
           "figure": "cl-fg-tg-artifact-met-42124",
           "plate": "media/figures/clothing/tang-women-hufu.webp",
@@ -6490,7 +6490,7 @@
         {
           "id": "n-beizi",
           "objectId": "cl-ln-culture-beizi",
-          "lane": 3,
+          "lane": 1,
           "year": 1050,
           "figure": "cl-fg-sl-artifact-met-46606",
           "plate": "media/figures/clothing/beizi.webp",
@@ -6506,7 +6506,7 @@
         {
           "id": "n-aoqun",
           "objectId": "cl-ln-culture-aoqun",
-          "lane": 3,
+          "lane": 1,
           "year": 1400,
           "figure": "cl-fg-mi-artifact-met-36034",
           "plate": "media/figures/clothing/aoqun.webp",
@@ -6521,7 +6521,7 @@
         {
           "id": "n-qizhuang",
           "objectId": "cl-culture-qizhuang",
-          "lane": 3,
+          "lane": 1,
           "year": 1650,
           "figure": "cl-fg-qi-artifact-met-69864",
           "plate": "media/figures/clothing/qizhuang.webp",
@@ -6708,9 +6708,9 @@
       "revisionNote": "重排为六列，主干只讲衣服的样子；并入 D4 各批穿着像，各节文字补上与前一节的承接。",
       "lanes": [
         "衣",
+        "女子",
         "自北方来",
         "衣冠之辨",
-        "女子",
         "首服",
         "服制"
       ]

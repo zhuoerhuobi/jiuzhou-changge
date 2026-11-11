@@ -71,6 +71,8 @@
 .tree-node.is-selected .tree-medal { box-shadow: 0 0 0 2px var(--zhu), 0 0 0 4px var(--sheet), 0 0 0 6px var(--zhu-wash); }
 .tree-name { max-width: calc(100% - 6px); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font: 700 13px/1.3 var(--font-song); letter-spacing: 0.04em; text-align: center; text-shadow: 0 0 3px var(--sheet), 0 0 6px var(--sheet); transition: color var(--dur-fast); }
 .tree-node.is-main .tree-name { font-size: 14px; font-weight: 900; }
+.tree-node.is-plate .tree-medal { width: var(--cover); border-radius: 2px; background: var(--sheet-strong); }
+.tree-node.is-plate .tree-medal img, .tree-node.is-plate:hover .tree-medal img, .tree-node.is-plate.is-selected .tree-medal img { object-position: 50% 50%; filter: none; mix-blend-mode: multiply; }
 .tree-node.is-selected .tree-name { color: var(--zhu); }
 .tree-node.is-later, .tree-ask-node.is-later { opacity: 0.4; }
 .tree-ask-node { position: absolute; display: flex; align-items: flex-start; gap: 8px; padding: 4px 6px; border: 0; background: none; text-align: left; font: 400 var(--text-md)/1.5 var(--font-kai); color: var(--ink-2); transition: color var(--dur-fast); }
@@ -81,20 +83,6 @@
 .tree-ask-text { position: absolute; z-index: 2; width: 268px; padding: 12px 14px; background: var(--sheet-strong); box-shadow: var(--shadow-float); animation: ink-in var(--dur-ink) ease-out; }
 .tree-ask-text p { margin: 0; font: 400 var(--text-sm)/1.85 var(--font-song); }
 .tree-ask-text .cited { margin-top: 6px; }
-
-/* ---------- 立像带 ---------- */
-.parade { margin: 18px 0 6px; }
-.parade-row { display: grid; grid-template-columns: 1.4em minmax(0, 1fr); align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--rule); }
-.parade-row:last-child { border-bottom: 1px solid var(--rule); }
-.parade-row > b { writing-mode: vertical-rl; justify-self: center; font: 700 var(--text-sm) var(--font-song); letter-spacing: .3em; color: var(--ink-2); }
-.parade-row > .parade-figures:first-child { grid-column: 1 / -1; }
-.parade-figures { display: flex; justify-content: space-between; gap: 4px; overflow-x: auto; scrollbar-width: thin; }
-.parade-figures button { flex: 1 0 96px; max-width: 136px; display: grid; justify-items: center; gap: 2px; padding: 0 0 6px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--ink); cursor: pointer; }
-.parade-figures img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; mix-blend-mode: multiply; transition: transform var(--dur-ink) ease-out; transform-origin: 50% 100%; }
-.parade-figures button:hover img { transform: scale(1.04); }
-.parade-figures button.is-selected { border-bottom-color: var(--ochre); }
-.parade-figures span { font: 700 var(--text-sm) var(--font-song); }
-.parade-figures small { font: 400 11px var(--font-hei); color: var(--ink-3); }
 
 /* ---------- 卷宗里的“本节” ---------- */
 .node-section { margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--rule-strong); }
