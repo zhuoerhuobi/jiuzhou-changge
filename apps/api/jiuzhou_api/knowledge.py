@@ -281,6 +281,8 @@ class KnowledgeBundle(Contract):
                     require(node.object_id, objects, context)
                 for ident in node.claim_ids:
                     require(ident, claims, context)
+                if node.figure:
+                    require(node.figure, objects, context)
                 for ident in node.attach:
                     if ident not in nodes or ident == node.id:
                         raise ValueError(f"{context}: attachment must be another node in this tree")

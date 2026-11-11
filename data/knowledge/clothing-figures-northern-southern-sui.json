@@ -27,7 +27,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-49541"
+        "cl-fg-ns-claim-met-49541",
+        "cl-t-claim-fig-kuzhe-met-49541"
       ]
     },
     {
@@ -56,7 +57,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-49542"
+        "cl-fg-ns-claim-met-49542",
+        "cl-t-claim-fig-kuzhe-met-49542"
       ]
     },
     {
@@ -85,7 +87,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-49547"
+        "cl-fg-ns-claim-met-49547",
+        "cl-t-claim-fig-qunru-met-49547"
       ]
     },
     {
@@ -114,7 +117,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-52560"
+        "cl-fg-ns-claim-met-52560",
+        "cl-t-claim-fig-ku-met-52560"
       ]
     },
     {
@@ -143,7 +147,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-54290"
+        "cl-fg-ns-claim-met-54290",
+        "cl-t-claim-fig-kuzhe-met-54290"
       ]
     },
     {
@@ -172,7 +177,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-62848"
+        "cl-fg-ns-claim-met-62848",
+        "cl-t-claim-fig-paofu-met-62848"
       ]
     },
     {
@@ -201,7 +207,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-62849"
+        "cl-fg-ns-claim-met-62849",
+        "cl-t-claim-fig-paofu-met-62849"
       ]
     },
     {
@@ -230,7 +237,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-62850"
+        "cl-fg-ns-claim-met-62850",
+        "cl-t-claim-fig-paofu-met-62850"
       ]
     },
     {
@@ -259,7 +267,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-62944"
+        "cl-fg-ns-claim-met-62944",
+        "cl-t-claim-fig-qunru-met-62944"
       ]
     },
     {
@@ -288,7 +297,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-73803"
+        "cl-fg-ns-claim-met-73803",
+        "cl-t-claim-fig-paofu-met-73803"
       ]
     },
     {
@@ -317,7 +327,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-met-748277"
+        "cl-fg-ns-claim-met-748277",
+        "cl-t-claim-fig-hufu-met-748277"
       ]
     },
     {
@@ -346,7 +357,8 @@
         "conversionBasis": "沿用馆方creation_date_earliest/latest；年代文字单独保留，不使用入藏年或摄影年。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-cma-137280"
+        "cl-fg-ns-claim-cma-137280",
+        "cl-t-claim-fig-paofu-cma-137280"
       ]
     },
     {
@@ -375,7 +387,8 @@
         "conversionBasis": "沿用馆方creation_date_earliest/latest；年代文字单独保留，不使用入藏年或摄影年。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-cma-145350"
+        "cl-fg-ns-claim-cma-145350",
+        "cl-t-claim-fig-hufu-cma-145350"
       ]
     },
     {
@@ -404,7 +417,8 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-101585591"
+        "cl-fg-ns-claim-commons-101585591",
+        "cl-t-claim-fig-hufu-commons-101585591"
       ]
     },
     {
@@ -433,7 +447,8 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-101585395"
+        "cl-fg-ns-claim-commons-101585395",
+        "cl-t-claim-fig-hufu-commons-101585395"
       ]
     },
     {
@@ -462,7 +477,8 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-101585367"
+        "cl-fg-ns-claim-commons-101585367",
+        "cl-t-claim-fig-hufu-commons-101585367"
       ]
     },
     {
@@ -491,7 +507,8 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-101585467"
+        "cl-fg-ns-claim-commons-101585467",
+        "cl-t-claim-fig-hufu-commons-101585467"
       ]
     },
     {
@@ -636,7 +653,8 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-2610710"
+        "cl-fg-ns-claim-commons-2610710",
+        "cl-t-claim-fig-qunru-commons-2610710"
       ]
     },
     {
@@ -665,7 +683,8 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-6500267"
+        "cl-fg-ns-claim-commons-6500267",
+        "cl-t-claim-fig-paofu-commons-6500267"
       ]
     },
     {
@@ -694,7 +713,9 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-7792176"
+        "cl-fg-ns-claim-commons-7792176",
+        "cl-t-claim-fig-paofu-commons-7792176",
+        "cl-t-claim-fig-qunru-commons-7792176"
       ]
     },
     {
@@ -723,7 +744,9 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-9997701"
+        "cl-fg-ns-claim-commons-9997701",
+        "cl-t-claim-fig-paofu-commons-9997701",
+        "cl-t-claim-fig-mianfu-commons-9997701"
       ]
     },
     {
@@ -752,7 +775,8 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-17773043"
+        "cl-fg-ns-claim-commons-17773043",
+        "cl-t-claim-fig-qunru-commons-17773043"
       ]
     },
     {
@@ -781,7 +805,9 @@
         "conversionBasis": "墓俑依文件题名所记墓葬年；其他图像依文件说明的制作时期作宽范围换算。未将摄影日期与馆址GPS作为制作年及出土地。南朝取420—589年、魏晋取220—420年；传摹本按摹本断代。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-20081323"
+        "cl-fg-ns-claim-commons-20081323",
+        "cl-t-claim-fig-paofu-commons-20081323",
+        "cl-t-claim-fig-qunru-commons-20081323"
       ]
     },
     {
@@ -810,7 +836,9 @@
         }
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-17862305"
+        "cl-fg-ns-claim-commons-17862305",
+        "cl-t-claim-fig-hufu-commons-17862305",
+        "cl-t-claim-fig-yuanling-commons-17862305"
       ]
     },
     {
@@ -839,7 +867,9 @@
         }
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-17862486"
+        "cl-fg-ns-claim-commons-17862486",
+        "cl-t-claim-fig-hufu-commons-17862486",
+        "cl-t-claim-fig-yuanling-commons-17862486"
       ]
     },
     {
@@ -864,7 +894,8 @@
         "conversionBasis": "依文件页原作年代或题名中的所用刻本纪年换算，摄影时间、上传年份与所画历史人物的时代不作制作年。"
       },
       "claimIds": [
-        "cl-fg-ns-claim-commons-95372362"
+        "cl-fg-ns-claim-commons-95372362",
+        "cl-t-claim-fig-hufu-commons-95372362"
       ]
     }
   ],

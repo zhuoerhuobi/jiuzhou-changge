@@ -27,7 +27,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-36034"
+        "cl-fg-mi-claim-met-36034",
+        "cl-t-claim-fig-aoqun-met-36034"
       ]
     },
     {
@@ -56,7 +57,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-36081"
+        "cl-fg-mi-claim-met-36081",
+        "cl-t-claim-fig-paofu-met-36081"
       ]
     },
     {
@@ -85,7 +87,9 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-36082"
+        "cl-fg-mi-claim-met-36082",
+        "cl-t-claim-fig-aoqun-met-36082",
+        "cl-t-claim-fig-bufu-met-36082"
       ]
     },
     {
@@ -114,7 +118,9 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-48936"
+        "cl-fg-mi-claim-met-48936",
+        "cl-t-claim-fig-aoqun-met-48936",
+        "cl-t-claim-fig-bufu-met-48936"
       ]
     },
     {
@@ -143,7 +149,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-48937"
+        "cl-fg-mi-claim-met-48937",
+        "cl-t-claim-fig-paofu-met-48937"
       ]
     },
     {
@@ -172,7 +179,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-48938"
+        "cl-fg-mi-claim-met-48938",
+        "cl-t-claim-fig-paofu-met-48938"
       ]
     },
     {
@@ -201,7 +209,10 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-48939"
+        "cl-fg-mi-claim-met-48939",
+        "cl-t-claim-fig-yuanling-met-48939",
+        "cl-t-claim-fig-bufu-met-48939",
+        "cl-t-claim-fig-wusha-met-48939"
       ]
     },
     {
@@ -230,7 +241,9 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-51728"
+        "cl-fg-mi-claim-met-51728",
+        "cl-t-claim-fig-yuanling-met-51728",
+        "cl-t-claim-fig-futou-met-51728"
       ]
     },
     {
@@ -259,7 +272,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-51810"
+        "cl-fg-mi-claim-met-51810",
+        "cl-t-claim-fig-paofu-met-51810"
       ]
     },
     {
@@ -288,7 +302,10 @@
         "conversionBasis": "依据馆方objectDate所记18th or 19th century换算为1701—1900。API数值1700—1999较文字范围宽，另在著录限定中保留，不将人物所绘时代当制作期。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-met-51813"
+        "cl-fg-mi-claim-met-51813",
+        "cl-t-claim-fig-aoqun-met-51813",
+        "cl-t-claim-fig-bufu-met-51813",
+        "cl-t-claim-fig-wusha-met-51813"
       ]
     },
     {
@@ -317,7 +334,10 @@
         "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用人物在位年或生卒年替代制作年代。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-cma-150944"
+        "cl-fg-mi-claim-cma-150944",
+        "cl-t-claim-fig-yuanling-cma-150944",
+        "cl-t-claim-fig-bufu-cma-150944",
+        "cl-t-claim-fig-wusha-cma-150944"
       ]
     },
     {
@@ -346,7 +366,9 @@
         }
       },
       "claimIds": [
-        "cl-fg-mi-claim-commons-37353818"
+        "cl-fg-mi-claim-commons-37353818",
+        "cl-t-claim-fig-aoqun-commons-37353818",
+        "cl-t-claim-fig-yesa-commons-37353818"
       ]
     },
     {
@@ -375,7 +397,10 @@
         }
       },
       "claimIds": [
-        "cl-fg-mi-claim-commons-58312727"
+        "cl-fg-mi-claim-commons-58312727",
+        "cl-t-claim-fig-yuanling-commons-58312727",
+        "cl-t-claim-fig-bufu-commons-58312727",
+        "cl-t-claim-fig-wusha-commons-58312727"
       ]
     },
     {
@@ -404,7 +429,10 @@
         }
       },
       "claimIds": [
-        "cl-fg-mi-claim-commons-58312728"
+        "cl-fg-mi-claim-commons-58312728",
+        "cl-t-claim-fig-yuanling-commons-58312728",
+        "cl-t-claim-fig-bufu-commons-58312728",
+        "cl-t-claim-fig-wusha-commons-58312728"
       ]
     },
     {
@@ -433,7 +461,10 @@
         }
       },
       "claimIds": [
-        "cl-fg-mi-claim-commons-58312738"
+        "cl-fg-mi-claim-commons-58312738",
+        "cl-t-claim-fig-yuanling-commons-58312738",
+        "cl-t-claim-fig-bufu-commons-58312738",
+        "cl-t-claim-fig-wusha-commons-58312738"
       ]
     },
     {
@@ -462,7 +493,9 @@
         }
       },
       "claimIds": [
-        "cl-fg-mi-claim-commons-58312748"
+        "cl-fg-mi-claim-commons-58312748",
+        "cl-t-claim-fig-yuanling-commons-58312748",
+        "cl-t-claim-fig-wusha-commons-58312748"
       ]
     },
     {
@@ -491,7 +524,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-mi-claim-commons-114754547"
+        "cl-fg-mi-claim-commons-114754547",
+        "cl-t-claim-fig-yesa-commons-114754547"
       ]
     },
     {
@@ -520,7 +554,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-mi-claim-commons-122470843"
+        "cl-fg-mi-claim-commons-122470843",
+        "cl-t-claim-fig-yuanling-commons-122470843"
       ]
     },
     {
@@ -541,7 +576,8 @@
         "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。"
       },
       "claimIds": [
-        "cl-fg-mi-claim-commons-6916141"
+        "cl-fg-mi-claim-commons-6916141",
+        "cl-t-claim-fig-yesa-commons-6916141"
       ]
     }
   ],
