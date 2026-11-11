@@ -16,11 +16,33 @@ def mod(name):
 
 
 def entries():
+    """剪辑表铺成时间线。表里的落点按 cut.REF 那组句长写的；实际配音的句长不同，就把时间线在每句话的位置上推开或收拢：
+    镜头长短、句子与音效的落点、镜头里的动作时刻都跟着走，句与句之间的空当不变。"""
     import cut
-    out = []; t0 = 0.0
+    from voice import dur
+    raw = []; t0 = 0.0
     for e in cut.CUT:
         e = dict(e); e.setdefault('into', 'cut'); e.setdefault('say', []); e.setdefault('sfx', []); e.setdefault('warp', None)
-        e['start'] = t0; e['f0'] = int(round(t0 * FPS)); t0 += e['dur']; out.append(e)
+        e['start'] = t0; t0 += e['dur']; raw.append(e)
+    ref = getattr(cut, 'REF', {}); lines = [(e['start'] + off, ref.get(k, 0.0), dur(k) - ref[k]) for e in raw for off, k in e['say'] if k in ref and abs(dur(k) - ref[k]) > 0.02]
+
+    def G(x):                                      # 旧时间线上的时刻 → 新时间线上的时刻
+        return x + sum(d * min(max((x - a) / max(r, 1e-6), 0.0), 1.0) for a, r, d in lines)
+
+    out = []
+    for e in raw:
+        if lines:
+            s0, s1 = e['start'], e['start'] + e['dur']; n0 = G(s0); old = dict(e)
+            pts = sorted({0.0, e['dur']} | {round(i * 0.5, 2) for i in range(int(e['dur'] / 0.5) + 1)} | {w[0] for w in (e['warp'] or []) if 0 <= w[0] <= e['dur']})
+            e['warp'] = [(G(s0 + p) - n0, warped(old, p)) for p in pts]
+            e['say'] = [(G(s0 + off) - n0, k) for off, k in e['say']]
+            e['sfx'] = [(G(s0 + it[0]) - n0,) + tuple(it[1:]) for it in e['sfx']]
+            if 'mus_at' in e:
+                e['mus_at'] = G(s0 + e['mus_at']) - n0
+            e['start'] = n0; e['dur'] = G(s1) - n0
+        out.append(e)
+    for e in out:                                  # 对到整帧，免得镜头之间漏帧
+        e['f0'] = int(round(e['start'] * FPS))
     return out
 
 
