@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react';
 import type { ObjectTypeRegistry } from './catalog';
 import { compactYear, spanLabel } from './time';
 import { isRecord, useJson } from './useJson';
@@ -398,7 +399,7 @@ export function useTimeline(range: { start: number; end: number } | null) {
   return useJson(range ? `/api/v1/timeline?start=${range.start}&end=${range.end}&types=event&limit=100` : null, isTimeline);
 }
 
-export interface ObjectSummary { id: string; type: string; name: string }
+export interface ObjectSummary { id: string; type: string; name: string; birthYear?: number | null }
 function isObjectPage(value: unknown): value is { items: ObjectSummary[]; total: number } {
   return isRecord(value) && Array.isArray(value.items);
 }
@@ -433,9 +434,49 @@ export function useProvenance(id: string | null) {
   return useJson(id ? `/api/v1/claims/${encodeURIComponent(id)}/provenance` : null, isProvenance);
 }
 
-/** 某一类型、在给定年代内有已收录时间记录的对象（按名称排序，最多一百条）。 */
-export function useObjectsOfType(type: string, range: { start: number; end: number } | null) {
-  return useJson(range ? `/api/v1/objects?type=${encodeURIComponent(type)}&start=${range.start}&end=${range.end}&limit=100` : null, isObjectPage);
+/** 当前时期的人物，按生年读取所有页，未知生年排在最后。 */
+export function usePeople(range: { start: number; end: number } | null) {
+  const url = range ? `/api/v1/objects?type=person&start=${range.start}&end=${range.end}&sort=birth&limit=100` : null;
+  const cache = useRef(new Map<string, { items: ObjectSummary[]; total: number }>());
+  const [state, setState] = useState<{ url: string; data: { items: ObjectSummary[]; total: number } } | null>(null);
+  const [failed, setFailed] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!url) return;
+    const hit = cache.current.get(url);
+    if (hit) { setState({ url, data: hit }); setFailed(null); return; }
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), 20_000);
+    let active = true;
+    setFailed(null);
+    void (async () => {
+      try {
+        const items: ObjectSummary[] = [];
+        let total = 0;
+        do {
+          const response = await fetch(`${url}&offset=${items.length}`, { signal: controller.signal });
+          if (!response.ok) throw new Error(`${response.status}`);
+          const page: unknown = await response.json();
+          if (!isObjectPage(page) || typeof page.total !== 'number' || !page.items.every(item =>
+            isObjectSummary(item) && (item.birthYear === null || Number.isInteger(item.birthYear)))) throw new Error('Unexpected response');
+          if (!page.items.length && items.length < page.total) throw new Error('Incomplete response');
+          items.push(...page.items);
+          total = page.total;
+        } while (items.length < total);
+        if (!active) return;
+        const data = { items, total };
+        cache.current.set(url, data);
+        setState({ url, data });
+      } catch {
+        if (active) setFailed(url);
+      } finally {
+        window.clearTimeout(timer);
+      }
+    })();
+    return () => { active = false; controller.abort(); window.clearTimeout(timer); };
+  }, [url]);
+
+  return { data: url && state?.url === url ? state.data : null, error: Boolean(url && failed === url) };
 }
 function isObjectSummary(value: unknown): value is ObjectSummary {
   return isRecord(value) && typeof value.id === 'string' && typeof value.type === 'string' && typeof value.name === 'string';

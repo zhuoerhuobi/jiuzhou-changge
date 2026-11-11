@@ -248,7 +248,7 @@ export function App() {
 
     {state.lens === 'chronicle' && <ChronicleLens range={spine.range || spine.eraRange} year={state.year} registry={registry} focusId={focusId}
       onOpen={openFromLens} onClose={() => setLens('map')} />}
-    {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} range={spine.eraRange} eraName={spine.era?.name || ''} registry={registry}
+    {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} range={spine.eraRange} registry={registry}
       onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
     {state.lens === 'culture' && !cover && <CultureLens registry={registry} year={state.year} chronology={chronology} topicId={state.topic} view={topicView} viewError={topicError}
       focusId={focusId} onTopic={id => update({ topic: id })} onNode={openNode} onOpen={id => openFromLens(id)} onYear={year => setYear(year)} onClose={() => setLens('map')} />}

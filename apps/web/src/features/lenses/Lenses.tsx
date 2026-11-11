@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ObjectTypeRegistry } from '@/lib/catalog';
 import {
-  evidenceRelationLabel, relationGroups, useCitations, useClaims, useEditionClaims, useObjectsOfType, useObjectSummary, useProvenance, useRelations,
+  evidenceRelationLabel, relationGroups, timeBounds, useCitations, useClaims, useDossier, useEditionClaims, useObjectSummary, usePeople, useProvenance, useRelations,
   useTimeline, useTimelineOf, type ClaimEntry, type Edition, type TimelineEntry,
 } from '@/lib/knowledge';
 import { compactYear, ganzhi, spanLabel } from '@/lib/time';
@@ -104,15 +104,26 @@ export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose 
 }
 
 /** 关系：以一位人物为中心，列出与其他人物带时间、带出处的关系。不画网络图。 */
-export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, onClose }: {
-  centerId: string; year: number; range: YearRange | null; eraName: string; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void; onClose: () => void;
+export function PeopleLens({ centerId, year, range, registry, onOpen, onClose }: {
+  centerId: string; year: number; range: YearRange | null; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void; onClose: () => void;
 }) {
-  /* 索引只列当前时期有记录的人物；焦点人物不在其中时另行读取，排在最前 */
-  const { data: listed, error } = useObjectsOfType('person', range);
+  /* 索引按生年排列；焦点人物不在当前时期时仍可查看。 */
+  const { data: listed, error } = usePeople(range);
   const { data: focused } = useObjectSummary(centerId);
+  const missingFocused = focused?.type === 'person' && listed && !listed.items.some(item => item.id === focused.id);
+  const { data: focusedDossier } = useDossier(missingFocused ? centerId : '');
+  const births = focusedDossier?.claims
+    .filter(claim => claim.property === 'birth' && claim.value?.time)
+    .map(claim => timeBounds(claim.value?.time)?.start ?? null)
+    .filter((birth): birth is number => birth !== null) || [];
   const people = listed && {
     ...listed,
-    items: focused?.type === 'person' && !listed.items.some(item => item.id === focused.id) ? [focused, ...listed.items] : listed.items,
+    items: missingFocused && focused ? [...listed.items, { ...focused, birthYear: births.length ? Math.min(...births) : null }]
+      .sort((a, b) => {
+        const aYear = a.birthYear ?? Infinity;
+        const bYear = b.birthYear ?? Infinity;
+        return aYear < bYear ? -1 : aYear > bYear ? 1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
+      }) : listed.items,
   };
   const person = people?.items.find(item => item.id === centerId);
   const { data: related } = useRelations(person ? person.id : '');
@@ -129,11 +140,10 @@ export function PeopleLens({ centerId, year, range, eraName, registry, onOpen, o
     return other?.type !== 'person';
   }).length : 0;
 
-  return <Page title="关系" onClose={onClose}>
-    {error && <p className="lens-muted">关系暂不可读。</p>}
+  return <Page title="人物" onClose={onClose}>
+    {error && <p className="lens-muted">人物暂不可读。</p>}
     <div className="people">
       <nav className="people-index" aria-label="人物">
-        {eraName && <p className="people-era">{eraName}</p>}
         {people && !listed?.items.length && <p className="lens-muted">这个时期暂无人物。</p>}
         {(people?.items || []).map(item => <button key={item.id} type="button" aria-current={item.id === person?.id ? 'true' : undefined} onClick={() => onOpen(item.id)}>{item.name}</button>)}
       </nav>
