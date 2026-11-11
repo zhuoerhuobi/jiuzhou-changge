@@ -17,9 +17,11 @@ ROBE = {
 ORDER = ['upper_f', 'fore_f', 'shoe_f', 'shoe_n', 'skirt', 'head', 'torso', 'upper_n', 'fore_n']
 
 
-def build(sheet, names, k=0.58, spec=None, extra=None, order=None, foot=None):
+def build(sheet, names, k=0.58, spec=None, extra=None, order=None, foot=None, mirror=False):
     """sheet：部件图；names：自左向右各块的名字；spec：对默认骨架的修改；extra：追加的部件。"""
     sprites = dict(zip(names, split_sheet(sheet)))
+    if mirror:                                    # 朝左画的一套：先翻成朝右装配，用的时候整个人再翻回去
+        sprites = {n: s.mirrored() for n, s in sprites.items()}
     assert len(sprites) == len(names), (sheet, len(sprites), names)
     parts = {}
     for name, d in {**ROBE, **(extra or {})}.items():

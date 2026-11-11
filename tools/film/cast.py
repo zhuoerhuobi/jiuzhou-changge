@@ -38,5 +38,10 @@ def puppet(name):
         p.boots = c.get('boots', False)
         if name in ('m-tang', 'm-song', 'm-ming', 'm-qing', 'w-song'):   # 圆领、对襟：左右对称，转身时整件镜像
             p.front = ()
+        import os
+        from engine import ASSETS
+        if os.path.exists(os.path.join(ASSETS, name + '-l.webp')):      # 交领的衣服另有朝左的一套，转身时换用它
+            q = build(name + '-l.webp', c['names'], k=c.get('k', 0.58), spec=c.get('spec'), extra=c.get('extra'), order=c.get('order'), foot=c.get('foot'), mirror=True)
+            q.boots = p.boots; q.front = (); p.left = q
         _cache[name] = p
     return _cache[name]

@@ -316,3 +316,16 @@ SPEC.update({
     's11-barber': dict(prompt=prop(
         'A Qing dynasty itinerant barber\'s carrying pole set down on the ground, seen from the side: a wooden shoulder pole with a small round charcoal stove and a brass basin hanging at one end and a tall narrow wooden stool-cabinet with a short upright post at the other end. Dark wood, brass and red paper. No people.')),
 })
+
+# ---------- 朝左的一套：交领的衣服不能镜像，另画 ----------
+def _left(name):
+    p = SPEC[name]['prompt']
+    for a, b in (('strict SIDE VIEW (profile) facing RIGHT, body pieces seen from the front', 'strict SIDE VIEW (profile) facing LEFT, body pieces seen from the front'),
+                 ('pointing right', 'pointing left'), ('in profile facing right', 'in profile facing left')):
+        p = p.replace(a, b)
+    p = p.replace('as the reference sheet.', 'as the reference sheet, which shows the SAME person and the SAME costume facing right; draw exactly the same pieces in the same order, now for the figure facing LEFT. The collar still closes to the wearer\'s right exactly as in the reference (do not mirror the garment).')
+    return dict(ref=[name], prompt=p)
+
+
+for _n in ('m-zhou', 'm-shenyi', 'm-han', 'w-beichao', 'w-ming', 'w-qi'):
+    SPEC[_n + '-l'] = _left(_n)

@@ -21,8 +21,8 @@ def bust(fr, cam, x, y, head, flip, t, op=1.0):
     """半身像：朝右的是束发右衽；镜像过去的是被发左衽。"""
     lay = Canvas(fr.ctx); sc = 0.98; b = A['bust']; nod = 1.2 * math.sin(0.9 * t + (2 if flip else 0))
     f = -1 if flip else 1
-    put(lay, b, cam, x, y, scale=sc, flip=flip, shadow=None)
     put(lay, head, cam, x + f * 6, y - b.h * sc * 0.80, scale=sc * 0.86, anchor=(0.50, 0.78) if head is A['head_b'] else (0.44, 0.97), rot=f * nod * 0.5, flip=flip, shadow=(3, 5, 4, 0.3))
+    put(lay, b, cam, x, y, scale=sc, flip=flip, shadow=None)
     fr.over(lay, opacity=op, shadow=(14, 18, 16, 0.45))
 
 

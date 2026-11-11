@@ -15,7 +15,7 @@ def load():
     A['room'] = Sprite.load('s11-room.webp'); A['street'] = Sprite.load('s11-street.webp'); A['barber'] = Sprite.load('s11-barber.webp')
     A['body'], A['h_top'], A['h_loose'], A['h_queue'], A['cap'] = split_sheet('s11-seated.webp')
     A['seal'] = Sprite.load('t-seal-shunzhi.png'); A['paper'] = Sprite.load('p-cloth.webp'); A['razor'] = split_sheet('p-hand-b.webp')[3]
-    A['ming'] = puppet('m-ming'); A['qing'] = puppet('m-qing'); A['woman'] = puppet('w-ming'); A['qi'] = puppet('w-qi')
+    A['ming'] = puppet('m-ming'); A['qing'] = puppet('m-qing'); A['woman'] = puppet('w-ming').left; A['qi'] = puppet('w-qi').left
 
 
 def decree(ctx, t):
