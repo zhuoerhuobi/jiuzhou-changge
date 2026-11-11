@@ -3,7 +3,7 @@ import math
 from stage import *
 
 A = {}
-GOLD = lambda r, g, b: (r > 0.55) & (g > 0.40) & (b < 0.42) & (r - b > 0.25)
+GOLD = lambda r, g, b: (r > 0.55) & (g > 0.40) & (b < 0.42) & (r - b > 0.25) & (b < 0.33 * r)   # 最后一条把肤色挡在外面（袍子的金色 b/r 不到 0.3，肤色在 0.4 以上）
 
 
 def load():

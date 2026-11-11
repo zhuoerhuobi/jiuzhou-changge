@@ -33,7 +33,8 @@ def gait(ph, amt=1.0, run=0.0):
         return -A * s, (K * lift if fore else -K * lift * 0.9)
     lag = math.pi * (1 - 0.85 * run)                            # 跑起来时同侧前后腿不再错开半拍
     fu_n, fl_n = leg(ph, True); fu_f, fl_f = leg(ph + lag, True)
-    hu_n, hl_n = leg(ph + math.pi * (0.5 + 0.4 * run) + math.pi, False); hu_f, hl_f = leg(ph + math.pi * (0.5 + 0.4 * run) + math.pi + lag, False)
+    hoff = math.pi * (1.5 - 0.45 * run)                         # 跑起来时前腿一对、后腿一对，一伸一收正相反（不是四条腿同进同退）
+    hu_n, hl_n = leg(ph + hoff, False); hu_f, hl_f = leg(ph + hoff + lag, False)
     pose = {'fu_n': fu_n, 'fl_n': fl_n, 'fu_f': fu_f, 'fl_f': fl_f, 'hu_n': hu_n, 'hl_n': hl_n, 'hu_f': hu_f, 'hl_f': hl_f,
             'head': 2.5 * amt * math.sin(2 * ph) - 5 * run * amt, 'tail': 12 + 6 * amt * math.sin(ph + 1) + 30 * run * amt,
             'body': 3.5 * run * amt * math.sin(ph + 0.6)}

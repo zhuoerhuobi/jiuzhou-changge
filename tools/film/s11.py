@@ -48,7 +48,7 @@ def shave(ctx, t):
     cover(fr, A['room'], cam, depth=1.0, scale=max(WW / A['room'].w, WH / A['room'].h) * 1.02)
     x, base = WW / 2 + 60, 985; sc = 1.08
     lay = Canvas(ctx); put(lay, A['body'], cam, x, base, scale=sc, shadow=None)
-    ny = base - A['body'].h * sc + 26                         # 颈根的位置
+    ny = base - A['body'].h * sc - 12                         # 颈根的位置：头要坐在肩上，不能沉到背里
     loose = ease(t, 2.6, 3.4); bald = ease(t, 5.6, 6.6)
     for spr, op in ((A['h_top'], (1 - loose)), (A['h_loose'], loose * (1 - bald)), (A['h_queue'], bald)):
         if op > 0.003:

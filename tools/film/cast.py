@@ -28,6 +28,7 @@ CAST = {
     'w-ming': dict(names=M7, spec=_spec(0.57), k=0.56),
     'w-qi': dict(names=M7, spec=_spec(0.60), k=0.56),
 }
+NECK = {'w-ming': 0.06, 'w-qi': 0.06}        # 这两位的脖子露得太长，往领子里多收一点
 _cache = {}
 
 
@@ -38,6 +39,6 @@ def puppet(name):
         p.boots = c.get('boots', False)
         if name in ('m-tang', 'm-song', 'm-ming', 'm-qing', 'w-song'):   # 圆领、对襟：左右对称，转身时整件镜像
             p.front = ()                                                 # 其余是交领：转身时衣身不镜像，右衽还是右衽
-        seat(p)
+        seat(p, vis=NECK.get(name, 0.15))
         _cache[name] = p
     return _cache[name]
