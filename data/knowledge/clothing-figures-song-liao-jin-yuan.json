@@ -27,7 +27,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-39657"
+        "cl-fg-sl-claim-met-39657",
+        "cl-t-claim-fig-paofu-met-39657"
       ]
     },
     {
@@ -56,7 +57,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-39935"
+        "cl-fg-sl-claim-met-39935",
+        "cl-t-claim-fig-beizi-met-39935"
       ]
     },
     {
@@ -85,7 +87,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-39938"
+        "cl-fg-sl-claim-met-39938",
+        "cl-t-claim-fig-liao-met-39938"
       ]
     },
     {
@@ -114,7 +117,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-40507"
+        "cl-fg-sl-claim-met-40507",
+        "cl-t-claim-fig-yuanling-met-40507"
       ]
     },
     {
@@ -143,7 +147,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-46606"
+        "cl-fg-sl-claim-met-46606",
+        "cl-t-claim-fig-beizi-met-46606"
       ]
     },
     {
@@ -172,7 +177,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-46607"
+        "cl-fg-sl-claim-met-46607",
+        "cl-t-claim-fig-yuanling-met-46607"
       ]
     },
     {
@@ -201,7 +207,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-46740"
+        "cl-fg-sl-claim-met-46740",
+        "cl-t-claim-fig-paofu-met-46740"
       ]
     },
     {
@@ -230,7 +237,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-50239"
+        "cl-fg-sl-claim-met-50239",
+        "cl-t-claim-fig-beizi-met-50239"
       ]
     },
     {
@@ -259,7 +267,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-72606"
+        "cl-fg-sl-claim-met-72606",
+        "cl-t-claim-fig-paofu-met-72606"
       ]
     },
     {
@@ -288,7 +297,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-74174"
+        "cl-fg-sl-claim-met-74174",
+        "cl-t-claim-fig-zhisun-met-74174"
       ]
     },
     {
@@ -317,7 +327,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-met-74175"
+        "cl-fg-sl-claim-met-74175",
+        "cl-t-claim-fig-zhisun-met-74175"
       ]
     },
     {
@@ -346,7 +357,8 @@
         "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用入藏年或摄影年。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-cma-111789"
+        "cl-fg-sl-claim-cma-111789",
+        "cl-t-claim-fig-zhisun-cma-111789"
       ]
     },
     {
@@ -375,7 +387,8 @@
         "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用入藏年或摄影年。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-cma-136295"
+        "cl-fg-sl-claim-cma-136295",
+        "cl-t-claim-fig-zhisun-cma-136295"
       ]
     },
     {
@@ -483,7 +496,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-27290969"
+        "cl-fg-sl-claim-commons-27290969",
+        "cl-t-claim-fig-liao-commons-27290969"
       ]
     },
     {
@@ -512,7 +526,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-2226314"
+        "cl-fg-sl-claim-commons-2226314",
+        "cl-t-claim-fig-zhisun-commons-2226314"
       ]
     },
     {
@@ -542,7 +557,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-4126236"
+        "cl-fg-sl-claim-commons-4126236",
+        "cl-t-claim-fig-zhisun-commons-4126236"
       ]
     },
     {
@@ -571,7 +587,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-102526939"
+        "cl-fg-sl-claim-commons-102526939",
+        "cl-t-claim-fig-zhisun-commons-102526939"
       ]
     },
     {
@@ -600,7 +617,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-102526928"
+        "cl-fg-sl-claim-commons-102526928",
+        "cl-t-claim-fig-zhisun-commons-102526928"
       ]
     },
     {
@@ -629,7 +647,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-101263178"
+        "cl-fg-sl-claim-commons-101263178",
+        "cl-t-claim-fig-zhisun-commons-101263178"
       ]
     },
     {
@@ -658,7 +677,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-101263175"
+        "cl-fg-sl-claim-commons-101263175",
+        "cl-t-claim-fig-zhisun-commons-101263175"
       ]
     },
     {
@@ -679,7 +699,9 @@
         "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-128219687"
+        "cl-fg-sl-claim-commons-128219687",
+        "cl-t-claim-fig-yuanling-commons-128219687",
+        "cl-t-claim-fig-pinse-commons-128219687"
       ]
     },
     {
@@ -701,7 +723,8 @@
         "conversionBasis": "依据文件页题名、文物年代与说明。仅朝代者作宽范围，未将摄影/发掘日期、画中人物在位年充作制作年。制作期未核者保持未知。"
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-4126696"
+        "cl-fg-sl-claim-commons-4126696",
+        "cl-t-claim-fig-zhisun-commons-4126696"
       ]
     },
     {
@@ -730,7 +753,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-sl-claim-commons-181162523"
+        "cl-fg-sl-claim-commons-181162523",
+        "cl-t-claim-fig-liao-commons-181162523"
       ]
     }
   ],

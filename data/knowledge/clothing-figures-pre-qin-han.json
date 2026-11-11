@@ -27,7 +27,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-met-39523"
+        "cl-fg-qh-claim-met-39523",
+        "cl-t-claim-fig-shenyi-met-39523"
       ]
     },
     {
@@ -56,7 +57,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-met-42178"
+        "cl-fg-qh-claim-met-42178",
+        "cl-t-claim-fig-shenyi-met-42178"
       ]
     },
     {
@@ -85,7 +87,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-met-44410"
+        "cl-fg-qh-claim-met-44410",
+        "cl-t-claim-fig-ku-met-44410"
       ]
     },
     {
@@ -114,7 +117,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-met-49516"
+        "cl-fg-qh-claim-met-49516",
+        "cl-t-claim-fig-shenyi-met-49516"
       ]
     },
     {
@@ -143,7 +147,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-met-49902"
+        "cl-fg-qh-claim-met-49902",
+        "cl-t-claim-fig-shenyi-met-49902"
       ]
     },
     {
@@ -172,7 +177,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-met-52551"
+        "cl-fg-qh-claim-met-52551",
+        "cl-t-claim-fig-paofu-met-52551"
       ]
     },
     {
@@ -201,7 +207,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-met-52552"
+        "cl-fg-qh-claim-met-52552",
+        "cl-t-claim-fig-paofu-met-52552"
       ]
     },
     {
@@ -230,7 +237,8 @@
         "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-met-53959"
+        "cl-fg-qh-claim-met-53959",
+        "cl-t-claim-fig-ku-met-53959"
       ]
     },
     {
@@ -259,7 +267,8 @@
         "conversionBasis": "按馆方年代文字换算；200s BCE为前299—前200年。馆方数值字段范围另列于主张限定，不将其混同文字断代。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-cma-117454"
+        "cl-fg-qh-claim-cma-117454",
+        "cl-t-claim-fig-shenyi-cma-117454"
       ]
     },
     {
@@ -288,7 +297,8 @@
         "conversionBasis": "按馆方年代文字换算；200s BCE为前299—前200年。馆方数值字段范围另列于主张限定，不将其混同文字断代。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-cma-151497"
+        "cl-fg-qh-claim-cma-151497",
+        "cl-t-claim-fig-shenyi-cma-151497"
       ]
     },
     {
@@ -313,7 +323,8 @@
         "conversionBasis": "依文件页文物日期约前168年；不将上传年、发掘年或数字展厅年代当制作年。"
       },
       "claimIds": [
-        "cl-fg-qh-claim-mawangdui-banner"
+        "cl-fg-qh-claim-mawangdui-banner",
+        "cl-t-claim-fig-shenyi-mawangdui-banner"
       ]
     },
     {
@@ -342,7 +353,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-qh-claim-commons-29716076"
+        "cl-fg-qh-claim-commons-29716076",
+        "cl-t-claim-fig-shenyi-commons-29716076"
       ]
     },
     {
@@ -371,7 +383,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-qh-claim-commons-51852582"
+        "cl-fg-qh-claim-commons-51852582",
+        "cl-t-claim-fig-paofu-commons-51852582"
       ]
     },
     {
@@ -425,7 +438,8 @@
         }
       },
       "claimIds": [
-        "cl-fg-qh-claim-commons-188369009"
+        "cl-fg-qh-claim-commons-188369009",
+        "cl-t-claim-fig-shenyi-commons-188369009"
       ]
     }
   ],

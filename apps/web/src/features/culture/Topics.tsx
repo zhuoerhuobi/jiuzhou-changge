@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { eraAt, type Chronology, type ObjectTypeRegistry } from '@/lib/catalog';
 import {
-  citationsOf, timeLabel, useTopics, type Claim, type Composition, type KnowledgeObject, type Media, type TopicListing, type TopicNode, type TopicView,
+  citationsOf, timeBounds, timeLabel, useTopics, type Claim, type Composition, type KnowledgeObject, type Media, type TopicListing, type TopicNode, type TopicView,
 } from '@/lib/knowledge';
 import { compactYear, spanLabel } from '@/lib/time';
 import { safeSourceUrl } from '@/lib/atlas';
@@ -123,7 +123,7 @@ function cursorY(rows: { year: number | null }[], year: number) {
   return year === last.year ? last.y : last.y + ROW / 2;
 }
 
-/** 节点的小图：对象自己的主图，没有时取第一件例证的图。 */
+/** 节点的小图：指定了代表图像的取它，否则取对象自己的主图，再没有就取第一件例证的图。 */
 function thumbnails(view: TopicView) {
   const files = new Map<string, string>();
   for (const item of [...view.media].sort((a, b) => Number(b.primary) - Number(a.primary))) {
@@ -132,7 +132,7 @@ function thumbnails(view: TopicView) {
   const result = new Map<string, string>();
   for (const node of view.topic.nodes) {
     if (!node.objectId) continue;
-    const own = files.get(node.objectId);
+    const own = (node.figure && files.get(node.figure)) || files.get(node.objectId);
     const example = view.relations.find(item => item.relationType === 'exemplified_by' && item.fromId === node.objectId && files.has(item.toId));
     const file = own || (example ? files.get(example.toId) : undefined);
     if (file) result.set(node.id, file);
@@ -151,6 +151,12 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
   const byObject = new Map(layout.placed.filter(item => item.node.objectId).map(item => [item.node.objectId!, item]));
   const byNode = new Map(layout.placed.map(item => [item.node.id, item]));
   const edges = view.relations.filter(item => item.relationType !== 'exemplified_by' && byObject.has(item.fromId) && byObject.has(item.toId));
+  /* 列有名称时画列线：同一列上下相邻的两节相连，只表示先后 */
+  const linked = new Set(edges.flatMap(item => [`${item.fromId}>${item.toId}`, `${item.toId}>${item.fromId}`]));
+  const rails = (view.topic.lanes?.length ? view.topic.lanes : []).flatMap((_, lane) => {
+    const column = layout.placed.filter(item => item.node.lane === lane && item.node.objectId).sort((a, b) => a.row - b.row);
+    return column.slice(1).map((item, index) => [column[index], item] as const);
+  }).filter(([a, b]) => !linked.has(`${a.node.objectId}>${b.node.objectId}`));
   const cursor = cursorY(layout.rows, year);
   const stroke = (a: Placed, b: Placed) => {
     const y1 = a.cy + a.r + 24, y2 = b.cy - b.r - 6;
@@ -162,6 +168,9 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
   /* 从卷宗或地图进入时，把选中的节点滚到视野里 */
   useEffect(() => { box.current?.querySelector('.tree-node.is-selected')?.scrollIntoView({ block: 'center', inline: 'nearest' }); }, [selected, view]);
   return <div className="tree-scroll" ref={box}>
+    {!!view.topic.lanes?.length && <div className="tree-heads" style={{ width: layout.width }}>
+      {view.topic.lanes.map((name, lane) => <span key={name} style={{ left: GUTTER + lane * LANE, width: LANE }}>{name}</span>)}
+    </div>}
     <div className="tree" style={{ width: layout.width, height: layout.height }}>
       <svg className="tree-lines" width={layout.width} height={layout.height} aria-hidden="true">
         <defs>
@@ -179,6 +188,8 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
           if (!target) return null;
           return <line key={`${item.node.id}-${id}`} className="tree-ask" x1={item.cx - LANE / 2 + 18} y1={item.cy} x2={target.cx} y2={target.cy} />;
         }))}
+        {rails.map(([a, b]) => <line key={`${a.node.id}-${b.node.id}`} className={a.node.main && b.node.main ? 'tree-rail is-main' : 'tree-rail'}
+          x1={a.cx} x2={b.cx} y1={a.cy + a.r + 26} y2={b.cy - b.r - 8} />)}
         <g filter="url(#tree-ink)">
           {edges.map(edge => {
             const from = byObject.get(edge.fromId)!, to = byObject.get(edge.toId)!;
@@ -303,14 +314,19 @@ export function nodeContext(view: TopicView | null, objectId: string): NodeConte
   const main = view.topic.nodes.filter(item => item.main && item.objectId).sort((a, b) => yearOf(a) - yearOf(b));
   const all = view.topic.nodes.filter(item => item.objectId).sort((a, b) => yearOf(a) - yearOf(b) || a.lane - b.lane);
   const at = main.findIndex(item => item.id === node.id);
+  /* 不在主干上的节，上一节、下一节取同一列里的 */
+  const column = view.topic.lanes?.length ? all.filter(item => item.lane === node.lane && !item.main) : [];
+  const inColumn = column.findIndex(item => item.id === node.id);
   const nodeOf = new Map(view.topic.nodes.filter(item => item.objectId).map(item => [item.objectId!, item]));
   const objects = new Map(view.objects.map(item => [item.id, item]));
   const lines = view.relations.filter(item => item.relationType !== 'exemplified_by');
   return {
     view, node, index: all.findIndex(item => item.id === node.id) + 1, total: all.length,
-    previous: at > 0 ? main[at - 1] : undefined, next: at >= 0 ? main[at + 1] : undefined,
+    previous: at >= 0 ? main[at - 1] : column[inColumn - 1], next: at >= 0 ? main[at + 1] : column[inColumn + 1],
     exemplars: view.relations.filter(item => item.relationType === 'exemplified_by' && item.fromId === objectId)
-      .flatMap(item => (objects.has(item.toId) ? [objects.get(item.toId)!] : [])),
+      .flatMap(item => (objects.has(item.toId) ? [objects.get(item.toId)!] : []))
+      .map((item, order) => ({ item, order, start: timeBounds(item.validTime)?.start ?? null }))
+      .sort((a, b) => (a.start ?? Infinity) - (b.start ?? Infinity) || a.order - b.order).map(entry => entry.item),
     sources: lines.filter(item => item.toId === objectId && nodeOf.has(item.fromId)).map(item => ({ node: nodeOf.get(item.fromId)!, relation: item.relationType === 'influenced' ? '受其影响' : '源出' })),
     targets: lines.filter(item => item.fromId === objectId && nodeOf.has(item.toId)).map(item => ({ node: nodeOf.get(item.toId)!, relation: item.relationType === 'influenced' ? '影响' : '演变为' })),
   };
@@ -336,8 +352,9 @@ export function NodeSection({ context, registry, onNode, onOpen, onTopic }: {
   const objects = new Map(view.objects.map(item => [item.id, item]));
   const nameOf = (item: TopicNode) => (item.objectId ? objects.get(item.objectId)?.name : item.title) || item.id;
   const shown = [node.objectId!, ...context.exemplars.map(item => item.id)];
+  /* 节点自己的图全列，例证每件只列主图，免得一节几十件时排不完 */
   const images = shown.flatMap(id => view.media.filter(item => item.objectId === id && item.file)
-    .sort((a, b) => Number(b.primary) - Number(a.primary)).map(item => ({ item, owner: id })));
+    .sort((a, b) => Number(b.primary) - Number(a.primary)).slice(0, id === node.objectId ? undefined : 1).map(item => ({ item, owner: id })));
   const unillustrated = context.exemplars.filter(item => !images.some(({ owner }) => owner === item.id));
   const links = shown.flatMap(id => view.media.filter(item => item.objectId === id && !item.file));
   const also = view.alsoIn[node.objectId!] || [];
@@ -345,7 +362,7 @@ export function NodeSection({ context, registry, onNode, onOpen, onTopic }: {
     <Eyebrow aside={<span className="count">{context.index}/{context.total}</span>}>{view.topic.title} · 本节</Eyebrow>
     <p className="node-text">{node.text}<EvidenceMark onClick={() => setCited(!cited)} label="查看所据" expanded={cited} /></p>
     {cited && <CitedClaims claims={claimsOf(view, node.claimIds)} view={view} />}
-    {images.length > 0 && <div className="node-figures">
+    {images.length > 0 && <div className={images.length > 4 ? 'node-figures is-grid' : 'node-figures'}>
       {images.map(({ item, owner }) => <Figure key={item.id} item={item}
         label={owner !== node.objectId ? objects.get(owner)?.name : undefined} onOpen={owner !== node.objectId ? () => onOpen(owner) : undefined} />)}
     </div>}
