@@ -17,7 +17,7 @@ def load():
         return
     s00.load()
     A['back'] = Sprite.load('s01-back.webp'); A['altar'] = Sprite.load('s01-altar.webp'); A['fg'] = Sprite.load('s01-fg.webp')
-    A['flat'] = puppet('m-zhou'); A['man'] = A['flat'].left; A['gui'] = split_sheet('p-hand-a.webp')[0]
+    A['flat'] = puppet('m-zhou'); A['man'] = A['flat']; A['gui'] = split_sheet('p-hand-a.webp')[0]
 
 
 def holding(p, t, pos, bowed=0.0, flip=True, amount=1.0):

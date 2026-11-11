@@ -14,7 +14,7 @@ def load():
     A['back'] = Sprite.load('s10-back.webp'); A['feast'] = Sprite.load('s10-feast.webp'); A['yesa'] = Sprite.load('s10-yesa.webp')
     A['garden'] = Sprite.load('s10-garden.webp'); A['plum'] = Sprite.load('s10-plum.webp'); A['badges'] = split_sheet('p-badges.webp')
     A['seal'] = Sprite.load('t-seal-hongwu.png'); A['paper'] = Sprite.load('p-cloth.webp')
-    A['song'] = puppet('m-song'); A['ming'] = puppet('m-ming'); A['woman'] = puppet('w-ming').left; A['twig'] = split_sheet('p-hand-b.webp')[2]
+    A['song'] = puppet('m-song'); A['ming'] = puppet('m-ming'); A['woman'] = puppet('w-ming'); A['twig'] = split_sheet('p-hand-b.webp')[2]
 
 
 def restore(ctx, t):

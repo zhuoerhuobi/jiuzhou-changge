@@ -77,25 +77,29 @@ def edict(ctx, t):
 
 
 def unmoved(ctx, t):
-    """5-5：街上。换了宽袖的官员站着，提篮的妇女走到他跟前停下，抬起手——窄袖挨着宽袖；镜头推近看这一对袖子。"""
-    fr = Canvas(ctx, opaque=DARK); near = ease(t, 3.2, 4.6)
-    cam = Cam(lerp(WW / 2 - 40, 935, near), lerp(WH / 2 + 40, 640, near), lerp(1.12, 1.72, near))
+    """5-5：皇帝出巡回来，带着换了宽袖的官员走到街上；提篮的妇女迎面停下行礼，抬起的是一只窄袖。镜头推近：他的大袖，她的小袖。"""
+    fr = Canvas(ctx, opaque=DARK); near = ease(t, 4.2, 5.4)
+    cam = Cam(lerp(WW / 2 + 10, 1010, near), lerp(WH / 2 + 40, 610, near), lerp(1.10, 1.62, near))
     cover(fr, A['street'], cam, depth=0.35)
-    xb = 1120 + 105 * t                                        # 远一点的街心，另一个妇女走过去，也是小袖
-    pose, dy = carrying(A['woman'], 2 * math.pi * t / 1.0, 1.0)
-    lady(fr, cam, xb, pose, dy * 0.8, k=0.47, depth=0.8, shade=(0.74, 0.76, 0.80), ground=GROUND - 46)
-    put(fr, A['hanguan'], cam, 1110, GROUND + 36, scale=0.60, shadow=(12, 14, 12, 0.4))          # 官员：新换的褒衣博带
-    go = 1 - ease(t, 2.3, 3.0)                                 # 走到他跟前，停下
-    dist = 150 * sum((1 - ease(u * 0.02, 2.3, 3.0)) * 0.02 for u in range(int(t / 0.02)))
-    x = 370 + dist; show = ease(t, 3.6, 4.6)
+    for i, (x0, sp) in enumerate(((60, 30), (250, 26))):       # 远一点的街心，另有两个妇女走着，也是小袖
+        pose, dy = carrying(A['woman'], 2 * math.pi * (t / 1.1 + 0.4 * i), 1.0)
+        lady(fr, cam, x0 + sp * t, pose, dy * 0.7, k=0.38, depth=0.7, shade=(0.66, 0.70, 0.76), ground=GROUND - 84)
+    come = ease(t, 0.0, 2.4); step = (1 - ease(t, 2.0, 2.4)) * abs(math.sin(5.5 * t))
+    ex = lerp(1560, 1250, come)                                # 皇帝一行自右边走来，站定
+    for i, dx in enumerate((300, 470)):                        # 随行的官员：都换了褒衣博带
+        put(fr, A['hanguan'], cam, ex + dx, GROUND + 14 - 6 * step * (1 if i else 0.6), scale=0.52, depth=0.94, shadow=(10, 12, 10, 0.36), shade=(0.80, 0.80, 0.82))
+    put(fr, A['emperor'], cam, ex, GROUND + 46 - 7 * step, scale=0.64, shadow=(13, 15, 13, 0.42))
+    go = 1 - ease(t, 2.6, 3.3)                                 # 她走到跟前，停下
+    dist = 150 * sum((1 - ease(u * 0.02, 2.6, 3.3)) * 0.02 for u in range(int(t / 0.02)))
+    x = 330 + dist; rite = ease(t, 3.3, 4.3)
     pose, dy = carrying(A['woman'], 2 * math.pi * dist / 150.0 / 1.05, go)
+    pose['torso'] = pose.get('torso', 0) + 9 * rite; pose['head'] = pose.get('head', 0) + 8 * rite        # 欠身行礼
     pos = hip(A['woman'], x, GROUND, dy)
-    reach(A['woman'], pose, 'f', (x + 175, pos[1] - 110 + 6 * math.sin(2.2 * t)), pos, amount=show)     # 抬起小臂：一只窄袖
-    pose['head'] = pose.get('head', 0) + 10 * show
+    reach(A['woman'], pose, 'f', (x + 150, pos[1] - 150 + 5 * math.sin(2.0 * t)), pos, amount=rite)     # 抬到身前的一只窄袖
     lady(fr, cam, x, pose, dy)
-    if near > 0:                                               # 推近时四周压暗，只留两只袖子
-        gx, gy = ctx.grid(); d = ((gx / ctx.W - 0.5) / 0.30) ** 2 + ((gy / ctx.H - 0.52) / 0.42) ** 2
-        fr.rgb *= (1 - 0.45 * near * (1 - np.exp(-d * 1.2)))[..., None]
+    if near > 0:                                               # 推近时四周压暗，只留两个人的袖子
+        gx, gy = ctx.grid(); d = ((gx / ctx.W - 0.5) / 0.36) ** 2 + ((gy / ctx.H - 0.54) / 0.44) ** 2
+        fr.rgb *= (1 - 0.42 * near * (1 - np.exp(-d * 1.2)))[..., None]
     snow(fr, t, 0.6 * (1 - 0.6 * near), seed=6)
     return fr
 

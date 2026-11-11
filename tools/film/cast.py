@@ -1,5 +1,5 @@
 """全部角色的装配：各身衣冠与默认骨架不同的地方写在这里。"""
-from puppets import build
+from puppets import build, seat
 
 M7 = ['head', 'torso', 'upper', 'fore', 'skirt', 'shoe', 'shoe2']
 ARMS = {'upper_n': dict(at=(0.17, 0.20)), 'upper_f': dict(at=(0.83, 0.20))}
@@ -31,30 +31,13 @@ CAST = {
 _cache = {}
 
 
-def _seat(q):
-    import numpy as np
-    h = q.parts['head']; rgb, al = h['spr'].straight(); H, W = al.shape
-    skin = (al > 0.5) & (rgb[..., 2] > 0.70) & (rgb[..., 1] > 0.52) & (rgb[..., 2] - rgb[..., 0] > 0.12)     # 肤色（BGR）
-    rows = [r for r in range(H) if skin[r].sum() > 2]
-    if rows:                                                   # 肤色最靠下的几行就是脖根
-        lo = rows[-1]; xs = np.nonzero(skin[max(lo - max(3, H // 40), 0):lo + 1])[1]
-        h['piv'] = (float(xs.mean()) / W, min(0.99, (lo + 1) / H - 0.04))
-
-
 def puppet(name):
     if name not in _cache:
         c = CAST[name]
         p = build(name + '.webp', c['names'], k=c.get('k', 0.58), spec=c.get('spec'), extra=c.get('extra'), order=c.get('order'), foot=c.get('foot'))
         p.boots = c.get('boots', False)
         if name in ('m-tang', 'm-song', 'm-ming', 'm-qing', 'w-song'):   # 圆领、对襟：左右对称，转身时整件镜像
-            p.front = ()
-        import os
-        from engine import ASSETS
-        if os.path.exists(os.path.join(ASSETS, name + '-l.webp')):      # 交领的衣服另有朝左的一套，转身时换用它
-            q = build(name + '-l.webp', c['names'], k=c.get('k', 0.58), spec=c.get('spec'), extra=c.get('extra'), order=c.get('order'), foot=c.get('foot'), mirror=True)
-            q.boots = p.boots; q.front = (); p.left = q
-        for q in (p, getattr(p, 'left', None)):                         # 头按脖根对位：脖子落进领口里，不往脸的方向探
-            if q is not None:
-                _seat(q)
+            p.front = ()                                                 # 其余是交领：转身时衣身不镜像，右衽还是右衽
+        seat(p)
         _cache[name] = p
     return _cache[name]

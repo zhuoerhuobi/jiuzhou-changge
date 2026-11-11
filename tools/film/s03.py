@@ -1,5 +1,6 @@
 """第 3 场 · 第一道令：衣襟的方向成了界线；北风里胡骑掠过；第一方印落下；赵王胡服上殿，群臣不肯。"""
 import math
+import cv2
 from stage import *
 from puppets import *
 from cast import puppet
@@ -12,6 +13,10 @@ def load():
     if A:
         return
     A['head_a'], A['bust'], A['head_b'] = split_sheet('s03-busts.webp')
+    rgb, al = A['bust'].straight()                             # 半身像自带一小截脖子，和头像的脖子叠出一道缝：抹掉，只留头像的那一截
+    skin = (rgb[..., 2] > 0.62) & (rgb[..., 0] > 0.42 * rgb[..., 2]) & (rgb[..., 2] - rgb[..., 0] > 0.10) & (rgb[..., 1] > 0.55 * rgb[..., 2]) & (rgb[..., 1] < 0.9 * rgb[..., 2])
+    skin &= np.arange(al.shape[0])[:, None] < 0.30 * al.shape[0]
+    A['bust'] = Sprite(rgb, al * ~cv2.dilate(skin.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool))
     A['back'] = Sprite.load('s03-back.webp'); A['rider'] = Sprite.load('s03-rider.webp'); A['chariot'] = Sprite.load('s03-chariot.webp')
     A['court'] = Sprite.load('s03-court.webp'); A['minister'] = Sprite.load('s03-minister.webp'); A['king'] = Sprite.load('s03-king.webp')
     A['seal'] = Sprite.load('t-seal-zhao.png'); A['paper'] = Sprite.load('p-cloth.webp'); A['man'] = puppet('m-shenyi')
@@ -21,7 +26,7 @@ def bust(fr, cam, x, y, head, flip, t, op=1.0):
     """半身像：朝右的是束发右衽；镜像过去的是被发左衽。"""
     lay = Canvas(fr.ctx); sc = 0.98; b = A['bust']; nod = 1.2 * math.sin(0.9 * t + (2 if flip else 0))
     f = -1 if flip else 1
-    put(lay, head, cam, x + f * 6, y - b.h * sc * 0.80, scale=sc * 0.86, anchor=(0.50, 0.78) if head is A['head_b'] else (0.44, 0.97), rot=f * nod * 0.5, flip=flip, shadow=(3, 5, 4, 0.3))
+    put(lay, head, cam, x + f * 6, y - b.h * sc * 0.74, scale=sc * 0.86, anchor=(0.50, 0.78) if head is A['head_b'] else (0.44, 0.97), rot=f * nod * 0.5, flip=flip, shadow=(3, 5, 4, 0.3))
     put(lay, b, cam, x, y, scale=sc, flip=flip, shadow=None)
     fr.over(lay, opacity=op, shadow=(14, 18, 16, 0.45))
 
@@ -87,23 +92,22 @@ def decree(ctx, t, seal='seal'):
 
 
 def court(ctx, t):
-    """3-5：赵王胡服上殿，把一件短衣递向群臣；群臣一个个向后避开。3-6：他站在末尾，按住被风掀起的宽袖。"""
+    """3-5：赵王胡服上殿，把一件短衣递向群臣；群臣一个个向后避开。3-6：他站在末尾，伸手在身前挡着——不穿。"""
     fr = Canvas(ctx, opaque=DARK)
     close = ease(t, 6.6, 7.6)
     cam = Cam(lerp(WW / 2 + 40 - 60 * ease(t, 0, 7), 520, close), lerp(WH / 2, WH / 2 + 60, close), lerp(1.0 + 0.06 * ease(t, 0, 7), 1.4, close))
     cover(fr, A['court'], cam, depth=0.35)
-    kx = lerp(WW + 320, 1380, ease(t, 0.4, 3.0)); step = 1 - ease(t, 2.6, 3.0)
+    kx = lerp(WW + 320, 1460, ease(t, 0.4, 3.0)); step = 1 - ease(t, 2.6, 3.0)
     for i in range(5):                                        # 群臣
-        x = 560 + i * 150; rec = ease(t, 3.2 + 0.28 * (4 - i), 4.3 + 0.28 * (4 - i))
+        x = 640 + i * 150; rec = ease(t, 3.2 + 0.28 * (4 - i), 4.3 + 0.28 * (4 - i))
         put(fr, A['minister'], cam, x - 44 * rec, GROUND, scale=0.60, rot=-5.5 * rec, shadow=(10, 12, 12, 0.36), shade=(0.9, 0.9, 0.9))
     put(fr, A['king'], cam, kx, GROUND + 6 - 9 * abs(math.sin(7 * t)) * step, scale=0.66, rot=1.5 * math.sin(7 * t) * step, shadow=(12, 14, 13, 0.4))
-    p = A['man']; lift = 0.5 + 0.5 * math.sin(2.2 * t); press = ease(t, 8.2, 9.2) * close
+    p = A['man']; refuse = ease(t, 4.4, 5.3)                    # 他站在末尾：伸手在身前挡着，不穿
     q = resized(p, 0.56); pos = hip(q, 330, GROUND); pose = stand(q, t, breathe=0.7)
-    pose['upper_n'] = 4 + 10 * lift * (1 - press); pose['fore_n'] = -8 - 22 * lift * (1 - press)      # 风掀起近侧的宽袖
-    if press > 0:                                              # 另一只手伸过来按住
-        hx, hy = q.point('fore_n', 0.5, 0.55, pos, pose)
-        reach(q, pose, 'f', (hx, hy), pos, amount=press)
-    sleeves(q, pose, 6 * t, 9 * (1 - 0.7 * press))
+    sleeves(q, pose, 6 * t, 7)
+    pose['torso'] = pose.get('torso', 0) - 3.5 * refuse; pose['head'] = pose.get('head', 0) - 5 * refuse   # 身子往后让，头偏开
+    sx, sy = q.point('torso', 0.5, 0.20, pos, pose); wave = math.sin(5.2 * t) * ease(t, 5.3, 5.9)
+    reach(q, pose, 'n', (sx + 128 + 9 * wave, sy + 6 - 5 * abs(wave)), pos, amount=refuse)
     actor(fr, q, cam, 330, GROUND, pose)
     wind(fr, t, strength=0.35 + 0.4 * close, seed=5, alpha=0.16)
     return fr

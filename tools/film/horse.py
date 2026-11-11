@@ -1,6 +1,7 @@
 """马的骨架与步态；骑在马上的人。"""
 import math
 from engine import Puppet, split_sheet
+from puppets import seat
 
 _h = {}
 
@@ -56,13 +57,13 @@ def rider(sheet, names, k=0.62, spec=None):
     for n, d in (spec or {}).items():
         if n in parts:
             parts[n].update(d)
-    p = Puppet(parts, order, k); p.sprites = spr
+    p = Puppet(parts, order, k); p.sprites = spr; seat(p)
     return p
 
 
 def reins(r, pose, pos, target, ph=0.0, far=None):
     """握缰：两手都够到马颈根部的同一处。"""
-    from puppets import reach
+    from puppets import reach, seat
     pose['torso'] = pose.get('torso', 0) + 1.5 * math.sin(2 * ph + 0.5); pose['head'] = pose.get('head', 0) - 1.2 * math.sin(2 * ph)
     reach(r, pose, 'n', target, pos)
     reach(r, pose, 'f', far or target, pos)

@@ -17,11 +17,9 @@ ROBE = {
 ORDER = ['upper_f', 'fore_f', 'shoe_f', 'shoe_n', 'skirt', 'head', 'torso', 'upper_n', 'fore_n']
 
 
-def build(sheet, names, k=0.58, spec=None, extra=None, order=None, foot=None, mirror=False):
+def build(sheet, names, k=0.58, spec=None, extra=None, order=None, foot=None):
     """sheet：部件图；names：自左向右各块的名字；spec：对默认骨架的修改；extra：追加的部件。"""
     sprites = dict(zip(names, split_sheet(sheet)))
-    if mirror:                                    # 朝左画的一套：先翻成朝右装配，用的时候整个人再翻回去
-        sprites = {n: s.mirrored() for n, s in sprites.items()}
     assert len(sprites) == len(names), (sheet, len(sprites), names)
     parts = {}
     for name, d in {**ROBE, **(extra or {})}.items():
@@ -38,6 +36,44 @@ def build(sheet, names, k=0.58, spec=None, extra=None, order=None, foot=None, mi
     p = Puppet(parts, [n for n in (order or ORDER) if n in parts], k)
     p.drop = drop; p.sprites = sprites
     return p
+
+
+def seat(p, vis=0.15, log=None):
+    """头颈对位。头是侧面画的，脖子在后脑勺底下；衣身是正面画的，领口在正中。
+    头的枢轴放在脖子正中、下巴底下一点；挂点放在领口上沿正中；先画头再画衣身，脖子的下半截就塞在领子后面。
+    塞进去的那一截收窄，免得从领子两边戳出来。"""
+    import numpy as np
+    from engine import Sprite
+    h = p.parts['head']; rgb, al = h['spr'].straight(); H, W = al.shape
+    R_, G_, B_ = rgb[..., 2], rgb[..., 1], rgb[..., 0]
+    skin = (al > 0.5) & (R_ > 0.70) & (G_ > 0.52) & (R_ - B_ > 0.12) & (B_ > 0.45 * R_)
+    rows = np.nonzero(skin.sum(1) > 2)[0]
+    if len(rows) < 8:
+        return
+    front = np.array([np.nonzero(skin[r])[0].max() for r in rows]); back = np.array([np.nonzero(skin[r])[0].min() for r in rows])
+    width = front - back + 1; wmax = float(width.max()); face = width >= 0.55 * wmax
+    edge = np.percentile(front[face], 80)                       # 脸的前沿
+    rn = int(rows[front >= edge - 0.22 * wmax].max()) + 1       # 下巴底：再往下，前沿就退到脖子上去了
+    hf = rn - int(rows.min()); neck = rows >= rn
+    if neck.sum() < 3:
+        return
+    x0 = float(np.median(((front + back) / 2)[neck])); wn = float(np.median(width[neck])); yp = rn + vis * hf
+    t = p.parts['torso']; ta = t['spr'].straight()[1] > 0.5; Ht, Wt = ta.shape
+    mid = ta[:, int(0.30 * Wt):int(0.70 * Wt)]; yt = int(np.nonzero(mid.any(1))[0][0])           # 领口上沿：衣身正中最高的地方
+    xs = np.nonzero(mid[yt:yt + max(3, int(0.02 * Ht))])[1]; xc = float(xs.mean()) + int(0.30 * Wt)
+    sc = h.get('scale', 1.0); cw = wn                            # 领口有多宽：上沿往下一点，正中连着的那一段
+    row = ta[min(yt + max(4, int(0.03 * Ht)), Ht - 1)]; l = r = int(round(xc))
+    while l > 0 and row[l - 1]:
+        l -= 1
+    while r < Wt - 1 and row[r + 1]:
+        r += 1
+    cw = (r - l + 1) / sc
+    yy = np.arange(H, dtype=np.float32)[:, None]; xx = np.arange(W, dtype=np.float32)[None, :]
+    lim = np.where(yy >= yp - 2, min(wn, 0.82 * cw) / 2, 1e9)                                       # 塞进领口的一截：不比领口宽
+    keep = (np.abs(xx - x0) <= lim) | (yy < rn) | ~((R_ > 0.50) & (B_ > 0.45 * R_) & (R_ - B_ > 0.06))
+    h['spr'] = Sprite(rgb, al * keep); h['piv'] = (x0 / W, yp / H); h['at'] = (xc / Wt, (yt + 1.0) / Ht)
+    if log is not None:
+        log.append(dict(x0=round(x0 / W, 2), rn=rn, H=H, neck=int(neck.sum()), wn=round(wn), collar=round(cw), at=tuple(round(v, 3) for v in h['at'])))
 
 
 def sleeves(p, pose, phase, amp):

@@ -102,9 +102,6 @@ class Sprite:
     def solid(w, h, bgr):
         return Sprite(np.ones((h, w, 3), np.float32) * np.array(bgr, np.float32), np.ones((h, w), np.float32))
 
-    def mirrored(self):
-        rgb, a = self.straight(); return Sprite(rgb[:, ::-1].copy(), a[:, ::-1].copy())
-
     def crop(self, x, y, w, h):
         p, q = self.mips[0]; q2 = q[y:y + h, x:x + w]
         rgb = np.where(q2[..., None] > 1e-4, p[y:y + h, x:x + w] / np.maximum(q2[..., None], 1e-4), 0)
@@ -264,9 +261,8 @@ class Puppet:
 
     def draw(self, canvas, cam_m, pos, pose, flip=False, opacity=1.0, shadow=(3, 4, 3, 0.28), only=None, hide=()):
         ms = self.matrices(pos, pose, flip)
-        swap = {'upper_n': 'upper_f', 'fore_n': 'fore_f', 'upper_f': 'upper_n', 'fore_f': 'fore_n'} if flip else {}
-        for slot in self.order:
-            name = swap.get(slot, slot)                      # 转身后，原先在里侧的手臂到了外侧
+        for slot in self.order:                              # 转身就是整个镜像：近侧的手臂仍在近侧、仍画在前面
+            name = slot
             if (only and name not in only) or name in hide:
                 continue
             p = self.parts[name]; op = opacity * pose.get('op:' + name, 1.0)
