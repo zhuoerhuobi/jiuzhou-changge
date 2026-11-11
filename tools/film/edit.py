@@ -1,5 +1,5 @@
 """剪辑：把 cut.py 的剪辑表铺成全片时间线。画面、旁白、字幕、声音都从这一张表出。
-每一条：shot='s03:3-1'（场:镜）、dur 新时长、warp 把新时间映回镜头原来的时间（[(新, 旧), ...]，缺省不变）、
+每一条：shot='s03:3-1'（场:镜）、dur 新时长、zoom 缓推、warp 把新时间映回镜头原来的时间（[(新, 旧), ...]，缺省不变）、
 into 进入方式（'cut' 硬切、('x', 秒) 叠化、('dip', 秒) 暗转）、say 旁白 [(镜内秒, 句号)]、sfx 音效 [(镜内秒, 名字, 音量)]。"""
 import importlib, os, re
 import numpy as np
@@ -46,6 +46,12 @@ def shot_frame(ctx, e, t):
     c = fn(ctx, warped(e, t)); lo = e.get('light', opts.get('light', {}))
     if lo is not False:
         light(ctx, c, **lo)
+    if e.get('zoom'):                              # 缓推：在成像上再推近一点（cx, cy 按 1920×1080 写，倍数从 z0 到 z1）
+        import cv2, numpy as np
+        cx, cy, z0, z1 = e['zoom']; z = z0 + (z1 - z0) * ease(t / e['dur']); k = ctx.W / 1920.0
+        M = np.float32([[z, 0, ctx.W / 2 - z * cx * k], [0, z, ctx.H / 2 - z * cy * k]])
+        M[0, 2] = min(0.0, max(M[0, 2], ctx.W - z * ctx.W)); M[1, 2] = min(0.0, max(M[1, 2], ctx.H - z * ctx.H))
+        c.rgb = cv2.warpAffine(c.rgb, M, (ctx.W, ctx.H), flags=cv2.INTER_LINEAR)
     return c, opts
 
 

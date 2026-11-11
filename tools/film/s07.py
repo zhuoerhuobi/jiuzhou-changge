@@ -49,12 +49,12 @@ def field(fr, cam, t, depth=0.22, tint=None):
     cover(fr, A['back'], cam, depth=depth, shade=tint)
 
 
-VEIL = (6.8, 9.9, 12.8)
+VEIL = (10.9, 17.6, 22.4)
 
 
 def veils(ctx, t):
     """7-1：羃䍦、帷帽、胡帽，一层层变短。7-2：摘下帽子，换上翻领的窄袖袍。"""
-    fr = Canvas(ctx, opaque=DARK); x = 640 + 70 * t; ph = 2 * math.pi * t / 1.25
+    fr = Canvas(ctx, opaque=DARK); x = 640 + 840.0 / (VEIL[2] + 5.0) * t; ph = 2 * math.pi * t / 1.25   # 走得再久，也不走出这张底幅
     T1, T2, NEAR = VEIL                                            # 两次换帽、推近的时刻（跟着旁白走）
     T3 = NEAR + 1.2; SW = NEAR + 2.0
     near = ease(t, NEAR, NEAR + 0.8)

@@ -5,11 +5,11 @@ import hashlib, json, os, subprocess, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from script import LINES
 
-HERE = os.path.dirname(os.path.abspath(__file__)); DIR = os.path.join(HERE, 'voice'); VOICE = 'onyx'; MODEL = 'gpt-4o-mini-tts'
+HERE = os.path.dirname(os.path.abspath(__file__)); DIR = os.path.join(HERE, 'voice'); VOICE = 'onyx'; TEMPO = 1.08; MODEL = 'gpt-4o-mini-tts'
 
 
 def _key(text, tone):
-    return hashlib.sha1((VOICE + MODEL + text + tone).encode()).hexdigest()[:12]
+    return hashlib.sha1((VOICE + MODEL + str(TEMPO) + text + tone).encode()).hexdigest()[:12]
 
 
 def make(item, force=False):
@@ -20,7 +20,7 @@ def make(item, force=False):
     req = urllib.request.Request('https://api.openai.com/v1/audio/speech', body, {'Authorization': 'Bearer ' + os.environ.get('OPENAI_API_KEY', 'sk-proxy'), 'Content-Type': 'application/json'})
     raw = urllib.request.urlopen(req, timeout=120).read(); tmp = dst + '.wav'; open(tmp, 'wb').write(raw)
     trim = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse'
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', tmp, '-af', trim, '-ar', '48000', '-ac', '1', dst], check=True); os.remove(tmp); open(tag, 'w').write(_key(text, tone))
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', tmp, '-af', trim + ',atempo=' + str(TEMPO), '-ar', '48000', '-ac', '1', dst], check=True); os.remove(tmp); open(tag, 'w').write(_key(text, tone))
     return k, True
 
 
