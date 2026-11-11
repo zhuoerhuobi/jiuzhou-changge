@@ -37,8 +37,6 @@ def entries():
             e['warp'] = [(G(s0 + p) - n0, warped(old, p)) for p in pts]
             e['say'] = [(G(s0 + off) - n0, k) for off, k in e['say']]
             e['sfx'] = [(G(s0 + it[0]) - n0,) + tuple(it[1:]) for it in e['sfx']]
-            if 'mus_at' in e:
-                e['mus_at'] = G(s0 + e['mus_at']) - n0
             e['start'] = n0; e['dur'] = G(s1) - n0
         out.append(e)
     for e in out:                                  # 对到整帧，免得镜头之间漏帧
