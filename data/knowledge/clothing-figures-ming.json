@@ -1,0 +1,1769 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "cl-fg-mi-artifact-met-36034",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "女子容像",
+      "externalIds": {
+        "met": "36034",
+        "accessionNumber": "18.124.12"
+      },
+      "validTime": {
+        "originalText": "late 16th–early 17th century",
+        "start": {
+          "era": "CE",
+          "year": 1567
+        },
+        "end": {
+          "era": "CE",
+          "year": 1633
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-36034"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-36081",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "一斋八十五岁容像",
+      "externalIds": {
+        "met": "36081",
+        "accessionNumber": "59.49.1"
+      },
+      "validTime": {
+        "originalText": "dated 1561 or 1621",
+        "start": {
+          "era": "CE",
+          "year": 1561
+        },
+        "end": {
+          "era": "CE",
+          "year": 1621
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-36081"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-36082",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "一斋妻容像",
+      "externalIds": {
+        "met": "36082",
+        "accessionNumber": "59.49.2"
+      },
+      "validTime": {
+        "originalText": "datable to 1561 or 1620",
+        "start": {
+          "era": "CE",
+          "year": 1561
+        },
+        "end": {
+          "era": "CE",
+          "year": 1621
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-36082"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-48936",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "女子容像",
+      "externalIds": {
+        "met": "48936",
+        "accessionNumber": "51.39.1"
+      },
+      "validTime": {
+        "originalText": "late 16th–early 17th century",
+        "start": {
+          "era": "CE",
+          "year": 1567
+        },
+        "end": {
+          "era": "CE",
+          "year": 1633
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-48936"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-48937",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "男子容像",
+      "externalIds": {
+        "met": "48937",
+        "accessionNumber": "51.39.2"
+      },
+      "validTime": {
+        "originalText": "late 16th–early 17th century",
+        "start": {
+          "era": "CE",
+          "year": 1567
+        },
+        "end": {
+          "era": "CE",
+          "year": 1633
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-48937"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-48938",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "男子容像",
+      "externalIds": {
+        "met": "48938",
+        "accessionNumber": "51.39.3"
+      },
+      "validTime": {
+        "originalText": "late 16th–early 17th century",
+        "start": {
+          "era": "CE",
+          "year": 1567
+        },
+        "end": {
+          "era": "CE",
+          "year": 1633
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-48938"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-48939",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "男子容像",
+      "externalIds": {
+        "met": "48939",
+        "accessionNumber": "51.39.4"
+      },
+      "validTime": {
+        "originalText": "16th or 17th century",
+        "start": {
+          "era": "CE",
+          "year": 1500
+        },
+        "end": {
+          "era": "CE",
+          "year": 1699
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-48939"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-51728",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "毛氏两位先祖像卷",
+      "externalIds": {
+        "met": "51728",
+        "accessionNumber": "47.18.122"
+      },
+      "validTime": {
+        "originalText": "Ming (1368–1644) or Qing dynasty (1644–1911)",
+        "start": {
+          "era": "CE",
+          "year": 1368
+        },
+        "end": {
+          "era": "CE",
+          "year": 1911
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-51728"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-51810",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "历代名贤半身像卷",
+      "externalIds": {
+        "met": "51810",
+        "accessionNumber": "55.37"
+      },
+      "validTime": {
+        "originalText": "16th or 17th century",
+        "start": {
+          "era": "CE",
+          "year": 1500
+        },
+        "end": {
+          "era": "CE",
+          "year": 1699
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-51810"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-met-51813",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "七代家族像卷",
+      "externalIds": {
+        "met": "51813",
+        "accessionNumber": "55.215"
+      },
+      "validTime": {
+        "originalText": "18th or 19th century",
+        "start": {
+          "era": "CE",
+          "year": 1701
+        },
+        "end": {
+          "era": "CE",
+          "year": 1900
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据馆方objectDate所记18th or 19th century换算为1701—1900。API数值1700—1999较文字范围宽，另在著录限定中保留，不将人物所绘时代当制作期。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-met-51813"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-cma-150944",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "官员容像",
+      "externalIds": {
+        "cma": "150944",
+        "accessionNumber": "1982.35"
+      },
+      "validTime": {
+        "originalText": "1600s–1700s",
+        "start": {
+          "era": "CE",
+          "year": 1600
+        },
+        "end": {
+          "era": "CE",
+          "year": 1799
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用人物在位年或生卒年替代制作年代。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-cma-150944"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-commons-37353818",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "明宪宗元宵行乐图",
+      "externalIds": {
+        "commonsPageId": "37353818",
+        "commonsFile": "File:Ming Emperor Xianzong Enjoying the Lantern Festival (Ming Dynasty).jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明记明代宫廷画家所绘宪宗在紫禁城与家人共度元宵节的场面，日期字段记1485年冬。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1485
+        },
+        "end": {
+          "era": "CE",
+          "year": 1485
+        }
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-commons-37353818"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-commons-58312727",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "徐显卿宦迹图孺慕闻声",
+      "externalIds": {
+        "commonsPageId": "58312727",
+        "commonsFile": "File:Xu Xianqing Huanji Tu 01.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明将其记为《徐显卿宦迹图》孺慕闻声、时年十二，日期字段记1590年代。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1590
+        },
+        "end": {
+          "era": "CE",
+          "year": 1599
+        }
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-commons-58312727"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-commons-58312728",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "徐显卿宦迹图琼林登第",
+      "externalIds": {
+        "commonsPageId": "58312728",
+        "commonsFile": "File:Xu Xianqing Huanji Tu 05.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明将其记为《徐显卿宦迹图》琼林登第，日期字段记1590年代。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1590
+        },
+        "end": {
+          "era": "CE",
+          "year": 1599
+        }
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-commons-58312728"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-commons-58312738",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "徐显卿宦迹图棘院秉衡",
+      "externalIds": {
+        "commonsPageId": "58312738",
+        "commonsFile": "File:Xu Xianqing Huanji Tu 11.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明将其记为《徐显卿宦迹图》棘院秉衡，日期字段记1590年代。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1590
+        },
+        "end": {
+          "era": "CE",
+          "year": 1599
+        }
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-commons-58312738"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-commons-58312748",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "徐显卿宦迹图岁祷道行",
+      "externalIds": {
+        "commonsPageId": "58312748",
+        "commonsFile": "File:Xu Xianqing Huanji Tu 21.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明将其记为《徐显卿宦迹图》岁祷道行，日期字段记1590年代。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1590
+        },
+        "end": {
+          "era": "CE",
+          "year": 1599
+        }
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-commons-58312748"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-commons-114754547",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "明宣宗行乐图卷",
+      "externalIds": {
+        "commonsPageId": "114754547",
+        "commonsFile": "File:明宣宗行樂圖.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明记此卷描绘明宣宗在御园观赏体育竞技，日期字段记明代；有关衣着的判断仅为该文件页说法。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1368
+        },
+        "end": {
+          "era": "CE",
+          "year": 1644
+        }
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-commons-114754547"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-commons-122470843",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "明太祖坐像",
+      "externalIds": {
+        "commonsPageId": "122470843",
+        "commonsFile": "File:Portrait assis de l'empereur Ming Taizu.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名将其记为明太祖坐像，日期字段记明代。",
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。",
+        "start": {
+          "era": "CE",
+          "year": 1368
+        },
+        "end": {
+          "era": "CE",
+          "year": 1644
+        }
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-commons-122470843"
+      ]
+    },
+    {
+      "id": "cl-fg-mi-artifact-commons-6916141",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "type": "artifact",
+      "name": "出警图卷",
+      "externalIds": {
+        "commonsPageId": "6916141",
+        "commonsFile": "File:Departure Herald-Ming Dynasty.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明将其记为《出警图》，描绘皇帝赴明代帝陵的仪仗，日期字段记嘉靖在位期1522—1566；另一细部文件记宣德1425—1435，制作年代说法不一致。",
+        "precision": "unknown",
+        "certainty": "unknown",
+        "conversionBasis": "依据文件页对画作制作期的描述或日期字段换算；图中人物年龄、历史场景年代不直接充作制作年。仅明代者保留宽范围，年代说法冲突者保持未知。"
+      },
+      "claimIds": [
+        "cl-fg-mi-claim-commons-6916141"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-fg-mi-claim-met-36034",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-36034",
+      "statement": "大都会艺术博物馆以馆藏号18.124.12著录《Portrait of a Lady》，年代记为“late 16th–early 17th century”，材质记为“Framed painting; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-36034"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-36081",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-36081",
+      "statement": "大都会艺术博物馆以馆藏号59.49.1著录《Portrait of the artist’s great-granduncle Yizhai at the age of eighty-five》，年代记为“dated 1561 or 1621”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-36081"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-36082",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-36082",
+      "statement": "大都会艺术博物馆以馆藏号59.49.2著录《Portrait of the wife of Yizhai》，年代记为“datable to 1561 or 1620”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-36082"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-48936",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-48936",
+      "statement": "大都会艺术博物馆以馆藏号51.39.1著录《Portrait of a Lady》，年代记为“late 16th–early 17th century”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-48936"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-48937",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-48937",
+      "statement": "大都会艺术博物馆以馆藏号51.39.2著录《Portrait of a Gentleman》，年代记为“late 16th–early 17th century”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-48937"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-48938",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-48938",
+      "statement": "大都会艺术博物馆以馆藏号51.39.3著录《Portrait of a Gentleman》，年代记为“late 16th–early 17th century”，材质记为“Framed painting; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-48938"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-48939",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-48939",
+      "statement": "大都会艺术博物馆以馆藏号51.39.4著录《Portrait of a Gentleman》，年代记为“16th or 17th century”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-48939"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-51728",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-51728",
+      "statement": "大都会艺术博物馆以馆藏号47.18.122著录《Two Ancestors of the Mao Family》，年代记为“Ming (1368–1644) or Qing dynasty (1644–1911)”，材质记为“Handscroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-51728"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-51810",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-51810",
+      "statement": "大都会艺术博物馆以馆藏号55.37著录《Twenty-five bust portraits of famous scholars》，年代记为“16th or 17th century”，材质记为“Handscroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-51810"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-mi-claim-met-51813",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-met-51813",
+      "statement": "大都会艺术博物馆以馆藏号55.215著录《Portrait scroll of seven generations of the same family》，年代记为“18th or 19th century”，材质记为“Handscroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-met-51813"
+      ],
+      "qualifiers": "馆方objectDate为18th or 19th century，objectBeginDate/objectEndDate为1700/1999；本包validTime按年代文字换算，两种原始说法分别保存。"
+    },
+    {
+      "id": "cl-fg-mi-claim-cma-150944",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-cma-150944",
+      "statement": "克利夫兰艺术博物馆以馆藏号1982.35著录《Portrait of an Official》，年代记为“1600s–1700s”，材质记为“hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-cma-150944"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1600/1799，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-mi-claim-commons-37353818",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-commons-37353818",
+      "statement": "维基共享资源《Ming Emperor Xianzong Enjoying the Lantern Festival (Ming Dynasty).jpg》文件说明记明代宫廷画家所绘宪宗在紫禁城与家人共度元宵节的场面，日期字段记1485年冬。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-commons-37353818"
+      ],
+      "qualifiers": "原日期字段：Winter, 1485 AD。文件页说法不冒充馆方人工著录；未核原馆藏号，不补造。"
+    },
+    {
+      "id": "cl-fg-mi-claim-commons-58312727",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-commons-58312727",
+      "statement": "维基共享资源《Xu Xianqing Huanji Tu 01.jpg》文件说明将其记为《徐显卿宦迹图》孺慕闻声、时年十二，日期字段记1590年代。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-commons-58312727"
+      ],
+      "qualifiers": "原日期字段：1590s date QS:P,+1590-00-00T00:00:00Z/8。文件页说法不冒充馆方人工著录；未核原馆藏号，不补造。"
+    },
+    {
+      "id": "cl-fg-mi-claim-commons-58312728",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-commons-58312728",
+      "statement": "维基共享资源《Xu Xianqing Huanji Tu 05.jpg》文件说明将其记为《徐显卿宦迹图》琼林登第，日期字段记1590年代。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-commons-58312728"
+      ],
+      "qualifiers": "原日期字段：1590s date QS:P,+1590-00-00T00:00:00Z/8。文件页说法不冒充馆方人工著录；未核原馆藏号，不补造。"
+    },
+    {
+      "id": "cl-fg-mi-claim-commons-58312738",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-commons-58312738",
+      "statement": "维基共享资源《Xu Xianqing Huanji Tu 11.jpg》文件说明将其记为《徐显卿宦迹图》棘院秉衡，日期字段记1590年代。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-commons-58312738"
+      ],
+      "qualifiers": "原日期字段：1590s date QS:P,+1590-00-00T00:00:00Z/8。文件页说法不冒充馆方人工著录；未核原馆藏号，不补造。"
+    },
+    {
+      "id": "cl-fg-mi-claim-commons-58312748",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-commons-58312748",
+      "statement": "维基共享资源《Xu Xianqing Huanji Tu 21.jpg》文件说明将其记为《徐显卿宦迹图》岁祷道行，日期字段记1590年代。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-commons-58312748"
+      ],
+      "qualifiers": "原日期字段：1590s date QS:P,+1590-00-00T00:00:00Z/8。文件页说法不冒充馆方人工著录；未核原馆藏号，不补造。"
+    },
+    {
+      "id": "cl-fg-mi-claim-commons-114754547",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-commons-114754547",
+      "statement": "维基共享资源《明宣宗行樂圖.jpg》文件说明记此卷描绘明宣宗在御园观赏体育竞技，日期字段记明代；有关衣着的判断仅为该文件页说法。文件页另将皇帝袍服辨为辫线袄式，将宦官服饰辨为曳撒。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-commons-114754547"
+      ],
+      "qualifiers": "原日期字段：Ming dynasty。文件页说法不冒充馆方人工著录；未核原馆藏号，不补造。"
+    },
+    {
+      "id": "cl-fg-mi-claim-commons-122470843",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-commons-122470843",
+      "statement": "维基共享资源《Portrait assis de l'empereur Ming Taizu.jpg》文件题名将其记为明太祖坐像，日期字段记明代。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-commons-122470843"
+      ],
+      "qualifiers": "原日期字段：Ming dynasty   (1368-1644)。文件页说法不冒充馆方人工著录；未核原馆藏号，不补造。"
+    },
+    {
+      "id": "cl-fg-mi-claim-commons-6916141",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "subjectId": "cl-fg-mi-artifact-commons-6916141",
+      "statement": "维基共享资源《Departure Herald-Ming Dynasty.jpg》文件说明将其记为《出警图》，描绘皇帝赴明代帝陵的仪仗，日期字段记嘉靖在位期1522—1566；另一细部文件记宣德1425—1435，制作年代说法不一致。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-mi-evidence-commons-6916141",
+        "cl-fg-mi-evidence-commons-7400602"
+      ],
+      "qualifiers": "原日期字段：Ming Dynasty , Jiajing Emperor's reign (1522–1566 AD)。文件页说法不冒充馆方人工著录；未核原馆藏号，不补造。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-fg-mi-evidence-met-36034",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-36034",
+      "editionId": "cl-fg-mi-edition-met-36034",
+      "locator": "馆藏号18.124.12·对象36034·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/36034"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-36081",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-36081",
+      "editionId": "cl-fg-mi-edition-met-36081",
+      "locator": "馆藏号59.49.1·对象36081·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/36081"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-36082",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-36082",
+      "editionId": "cl-fg-mi-edition-met-36082",
+      "locator": "馆藏号59.49.2·对象36082·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/36082"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-48936",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-48936",
+      "editionId": "cl-fg-mi-edition-met-48936",
+      "locator": "馆藏号51.39.1·对象48936·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48936"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-48937",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-48937",
+      "editionId": "cl-fg-mi-edition-met-48937",
+      "locator": "馆藏号51.39.2·对象48937·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48937"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-48938",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-48938",
+      "editionId": "cl-fg-mi-edition-met-48938",
+      "locator": "馆藏号51.39.3·对象48938·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48938"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-48939",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-48939",
+      "editionId": "cl-fg-mi-edition-met-48939",
+      "locator": "馆藏号51.39.4·对象48939·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48939"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-51728",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-51728",
+      "editionId": "cl-fg-mi-edition-met-51728",
+      "locator": "馆藏号47.18.122·对象51728·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51728"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-51810",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-51810",
+      "editionId": "cl-fg-mi-edition-met-51810",
+      "locator": "馆藏号55.37·对象51810·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51810"
+    },
+    {
+      "id": "cl-fg-mi-evidence-met-51813",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-met-51813",
+      "editionId": "cl-fg-mi-edition-met-51813",
+      "locator": "馆藏号55.215·对象51813·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51813"
+    },
+    {
+      "id": "cl-fg-mi-evidence-cma-150944",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-cma-150944",
+      "editionId": "cl-fg-mi-edition-cma-150944",
+      "locator": "馆藏号1982.35·对象150944·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1982.35"
+    },
+    {
+      "id": "cl-fg-mi-evidence-commons-37353818",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-commons-37353818",
+      "editionId": "cl-fg-mi-edition-commons-37353818",
+      "locator": "File:Ming Emperor Xianzong Enjoying the Lantern Festival (Ming Dynasty).jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1296695671"
+    },
+    {
+      "id": "cl-fg-mi-evidence-commons-58312727",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-commons-58312727",
+      "editionId": "cl-fg-mi-edition-commons-58312727",
+      "locator": "File:Xu Xianqing Huanji Tu 01.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1179930364"
+    },
+    {
+      "id": "cl-fg-mi-evidence-commons-58312728",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-commons-58312728",
+      "editionId": "cl-fg-mi-edition-commons-58312728",
+      "locator": "File:Xu Xianqing Huanji Tu 05.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1062255341"
+    },
+    {
+      "id": "cl-fg-mi-evidence-commons-58312738",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-commons-58312738",
+      "editionId": "cl-fg-mi-edition-commons-58312738",
+      "locator": "File:Xu Xianqing Huanji Tu 11.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1196773030"
+    },
+    {
+      "id": "cl-fg-mi-evidence-commons-58312748",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-commons-58312748",
+      "editionId": "cl-fg-mi-edition-commons-58312748",
+      "locator": "File:Xu Xianqing Huanji Tu 21.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=936568485"
+    },
+    {
+      "id": "cl-fg-mi-evidence-commons-114754547",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-commons-114754547",
+      "editionId": "cl-fg-mi-edition-commons-114754547",
+      "locator": "File:明宣宗行樂圖.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1051909296"
+    },
+    {
+      "id": "cl-fg-mi-evidence-commons-122470843",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-commons-122470843",
+      "editionId": "cl-fg-mi-edition-commons-122470843",
+      "locator": "File:Portrait assis de l'empereur Ming Taizu.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1290274249"
+    },
+    {
+      "id": "cl-fg-mi-evidence-commons-6916141",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "claimId": "cl-fg-mi-claim-commons-6916141",
+      "editionId": "cl-fg-mi-edition-commons-6916141",
+      "locator": "File:Departure Herald-Ming Dynasty.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1286066938"
+    },
+    {
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "id": "cl-fg-mi-evidence-commons-7400602",
+      "claimId": "cl-fg-mi-claim-commons-6916141",
+      "editionId": "cl-fg-mi-edition-commons-7400602",
+      "locator": "File:Departure Herald-Detail.jpg·Description·宣德在位期记载",
+      "relation": "qualifies",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1201274797"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-fg-mi-source-met",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "title": "大都会艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "大都会艺术博物馆"
+      ],
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/"
+    },
+    {
+      "id": "cl-fg-mi-source-cma",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "title": "克利夫兰艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "克利夫兰艺术博物馆"
+      ],
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/"
+    },
+    {
+      "id": "cl-fg-mi-source-commons",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "title": "Wikimedia Commons明代服饰相关图像说明与许可",
+      "sourceType": "other",
+      "url": "https://commons.wikimedia.org/"
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-fg-mi-edition-met-36034",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号18.124.12",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/36034"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-36081",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号59.49.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/36081"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-36082",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号59.49.2",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/36082"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-48936",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号51.39.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48936"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-48937",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号51.39.2",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48937"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-48938",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号51.39.3",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48938"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-48939",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号51.39.4",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48939"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-51728",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号47.18.122",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51728"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-51810",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号55.37",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51810"
+    },
+    {
+      "id": "cl-fg-mi-edition-met-51813",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号55.215",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51813"
+    },
+    {
+      "id": "cl-fg-mi-edition-cma-150944",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1982.35",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1982.35"
+    },
+    {
+      "id": "cl-fg-mi-edition-commons-37353818",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:Ming Emperor Xianzong Enjoying the Lantern Festival (Ming Dynasty).jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1296695671"
+    },
+    {
+      "id": "cl-fg-mi-edition-commons-58312727",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:Xu Xianqing Huanji Tu 01.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1179930364"
+    },
+    {
+      "id": "cl-fg-mi-edition-commons-58312728",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:Xu Xianqing Huanji Tu 05.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1062255341"
+    },
+    {
+      "id": "cl-fg-mi-edition-commons-58312738",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:Xu Xianqing Huanji Tu 11.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1196773030"
+    },
+    {
+      "id": "cl-fg-mi-edition-commons-58312748",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:Xu Xianqing Huanji Tu 21.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=936568485"
+    },
+    {
+      "id": "cl-fg-mi-edition-commons-114754547",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:明宣宗行樂圖.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1051909296"
+    },
+    {
+      "id": "cl-fg-mi-edition-commons-122470843",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:Portrait assis de l'empereur Ming Taizu.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1290274249"
+    },
+    {
+      "id": "cl-fg-mi-edition-commons-6916141",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:Departure Herald-Ming Dynasty.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1286066938"
+    },
+    {
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "id": "cl-fg-mi-edition-commons-7400602",
+      "sourceId": "cl-fg-mi-source-commons",
+      "label": "File:Departure Herald-Detail.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1201274797"
+    }
+  ],
+  "media": [
+    {
+      "id": "cl-fg-mi-media-met-36034-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-36034",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-36034-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-43485-001.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/36034",
+      "caption": "女子容像。late 16th–early 17th century。大都会艺术博物馆藏，馆藏号18.124.12。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-36081-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-36081",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-36081-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-15980-001.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/36081",
+      "caption": "一斋八十五岁容像。dated 1561 or 1621。大都会艺术博物馆藏，馆藏号59.49.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-36081-3",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-36081",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-36081-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP157314.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/36081",
+      "caption": "一斋八十五岁容像。dated 1561 or 1621。大都会艺术博物馆藏，馆藏号59.49.1。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-36082-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-36082",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-36082-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-15981-001.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/36082",
+      "caption": "一斋妻容像。datable to 1561 or 1620。大都会艺术博物馆藏，馆藏号59.49.2。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-36082-3",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-36082",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-36082-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP144420.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/36082",
+      "caption": "一斋妻容像。datable to 1561 or 1620。大都会艺术博物馆藏，馆藏号59.49.2。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-48936-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-48936",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-48936-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/51_39_1_149649.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/48936",
+      "caption": "女子容像。late 16th–early 17th century。大都会艺术博物馆藏，馆藏号51.39.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-48937-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-48937",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-48937-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/51_39_2_149650.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/48937",
+      "caption": "男子容像。late 16th–early 17th century。大都会艺术博物馆藏，馆藏号51.39.2。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-48938-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-48938",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-48938-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/51_39_3_149651.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/48938",
+      "caption": "男子容像。late 16th–early 17th century。大都会艺术博物馆藏，馆藏号51.39.3。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-48939-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-48939",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-48939-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-35725-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/48939",
+      "caption": "男子容像。16th or 17th century。大都会艺术博物馆藏，馆藏号51.39.4。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-51728-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-51728",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-51728-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP203092-93_CRD.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51728",
+      "caption": "毛氏两位先祖像卷。Ming (1368–1644) or Qing dynasty (1644–1911)。大都会艺术博物馆藏，馆藏号47.18.122。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-51810-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-51810",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-51810-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP204105_CRD.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51810",
+      "caption": "历代名贤半身像卷。16th or 17th century。大都会艺术博物馆藏，馆藏号55.37。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-51810-2",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-51810",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-51810-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP204099.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51810",
+      "caption": "历代名贤半身像卷。16th or 17th century。大都会艺术博物馆藏，馆藏号55.37。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-51810-3",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-51810",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-51810-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP204100.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51810",
+      "caption": "历代名贤半身像卷。16th or 17th century。大都会艺术博物馆藏，馆藏号55.37。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-51813-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-51813",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-51813-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP204032_CRD.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51813",
+      "caption": "七代家族像卷。18th or 19th century。大都会艺术博物馆藏，馆藏号55.215。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-51813-2",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-51813",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-51813-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP203985.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51813",
+      "caption": "七代家族像卷。18th or 19th century。大都会艺术博物馆藏，馆藏号55.215。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-met-51813-3",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-met-51813",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-met-51813-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP204030.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51813",
+      "caption": "七代家族像卷。18th or 19th century。大都会艺术博物馆藏，馆藏号55.215。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-mi-source-met"
+    },
+    {
+      "id": "cl-fg-mi-media-cma-150944-1",
+      "createdAt": "2026-11-10T21:07:31.702348+00:00",
+      "updatedAt": "2026-11-10T21:07:31.702348+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-cma-150944",
+      "kind": "photo",
+      "file": "media/clothing/fg-mi-cma-150944-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1982.35/1982.35_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1982.35",
+      "caption": "官员容像。1600s–1700s。克利夫兰艺术博物馆藏，馆藏号1982.35。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-cma"
+    },
+    {
+      "id": "cl-fg-mi-media-commons-37353818-1",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-commons-37353818",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-37353818-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Ming_Emperor_Xianzong_Enjoying_the_Lantern_Festival_%28Ming_Dynasty%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1296695671",
+      "caption": "明宪宗元宵行乐图。制作年代与图像版本依来源说明。",
+      "creator": "Imperial Ming Court",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-commons"
+    },
+    {
+      "id": "cl-fg-mi-media-commons-58312727-1",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-commons-58312727",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-58312727-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Xu_Xianqing_Huanji_Tu_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1179930364",
+      "caption": "徐显卿宦迹图孺慕闻声。制作年代与图像版本依来源说明。",
+      "creator": "余壬、吳鉞描繪，徐顯卿題詠",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-commons"
+    },
+    {
+      "id": "cl-fg-mi-media-commons-58312728-1",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-commons-58312728",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-58312728-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Xu_Xianqing_Huanji_Tu_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1062255341",
+      "caption": "徐显卿宦迹图琼林登第。制作年代与图像版本依来源说明。",
+      "creator": "余壬、吳鉞描繪，徐顯卿題詠",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-commons"
+    },
+    {
+      "id": "cl-fg-mi-media-commons-58312738-1",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-commons-58312738",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-58312738-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Xu_Xianqing_Huanji_Tu_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1196773030",
+      "caption": "徐显卿宦迹图棘院秉衡。制作年代与图像版本依来源说明。",
+      "creator": "余壬、吳鉞描繪，徐顯卿題詠",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-commons"
+    },
+    {
+      "id": "cl-fg-mi-media-commons-58312748-1",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-commons-58312748",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-58312748-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Xu_Xianqing_Huanji_Tu_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=936568485",
+      "caption": "徐显卿宦迹图岁祷道行。制作年代与图像版本依来源说明。",
+      "creator": "余壬、吳鉞描繪，徐顯卿題詠",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-commons"
+    },
+    {
+      "id": "cl-fg-mi-media-commons-114754547-1",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-commons-114754547",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-114754547-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%E6%98%8E%E5%AE%A3%E5%AE%97%E8%A1%8C%E6%A8%82%E5%9C%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1051909296",
+      "caption": "明宣宗行乐图卷。制作年代与图像版本依来源说明。",
+      "creator": "Unknown Ming artist",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-commons"
+    },
+    {
+      "id": "cl-fg-mi-media-commons-122470843-1",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-commons-122470843",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-122470843-1.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Portrait_assis_de_l%27empereur_Ming_Taizu.jpg/1920px-Portrait_assis_de_l%27empereur_Ming_Taizu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1290274249",
+      "caption": "明太祖坐像。制作年代与图像版本依来源说明。",
+      "creator": "Unknown author Unknown author",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-commons"
+    },
+    {
+      "id": "cl-fg-mi-media-commons-6916141-1",
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "objectId": "cl-fg-mi-artifact-commons-6916141",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-6916141-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Departure_Herald-Ming_Dynasty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1286066938",
+      "caption": "出警图卷。制作年代与图像版本依来源说明。",
+      "creator": "anonymous",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-mi-source-commons"
+    },
+    {
+      "createdAt": "2026-11-10T21:09:02.014152+00:00",
+      "updatedAt": "2026-11-10T21:09:02.014152+00:00",
+      "importBatchId": "cl-fg-mi-batch-v1",
+      "id": "cl-fg-mi-media-commons-6916141-2",
+      "objectId": "cl-fg-mi-artifact-commons-6916141",
+      "kind": "scan",
+      "file": "media/clothing/fg-mi-commons-6916141-2.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Departure_Herald-Detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1201274797",
+      "caption": "出警图细部。此文件页记宣德年间，全卷文件页另记嘉靖。",
+      "creator": "佚名",
+      "license": "Public domain",
+      "primary": false,
+      "sourceId": "cl-fg-mi-source-commons"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-fg-mi-batch-v1",
+      "importedAt": "2026-11-10T21:07:31.702348+00:00",
+      "method": "逐项读取馆方官方API，核对馆藏号、题名、年代、材质、公有领域标记及取图地址；保留响应SHA-256。AI辅助翻译题名与材质，不作服饰归类或看图推断，不建立例见关系。",
+      "inputs": {
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/36034": "8af1e11180af43118a2db5012930d63563bd73ffcfad07a4b6006e91c64c4d68",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/36081": "283e5dd7e548fb4dd8560b7b557d50298978c3f304ba69c1c6019cba040d3649",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/36082": "4c0588756c466fb07446e22401affddf2a70506e0b53d4f231528e9127402ea2",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/48936": "da9b6029900eea5f66399ad90076c9d4f53499cf74f2383d453a5cce861dc254",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/48937": "2e58038c11c42f91d6f9d18c38712229ede6bd44a3aef09931a104c24b249649",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/48938": "18de5d69254362a7111c191dba62d545c06a1790e7ebc07bfce28784966e4e42",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/48939": "e12ff497b61f6733de9958b5c8fa8dfc3df9f03f041459550aa4a97c1ab89dc9",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/51728": "35bf70899364fc68d35565ad3e743aee2db59a06f4d00298e621f6d12abbf5e4",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/51810": "8904284cb20e33215f788b7859d7369ce64470300d583b1e637055b1fb939563",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/51813": "5e8ff06ec7530932bbec515289b57dfc1caa414596a17f8839fa5e67e3c4d3c0",
+        "https://openaccess-api.clevelandart.org/api/artworks/1982.35": "591b74aa3eec9d74983ef9829a1970a096c66497bae134f27319c0885849ddf3",
+        "Commons metadata commons.json": "c5ce7b7bd1b72adc0cb3ca7b9d2a233c06ee8da5322293a39b9e964a87561844",
+        "Commons metadata commons-extra.json": "262b69d2d2bf47410d913cdfd5abecadf75b972acfd9a9877343028b8aca3230",
+        "Commons metadata commons-departure.json": "df08d02c6aa17eeef076d49879ef4d1b181ed2ca8189fc97a299d2896ec6bfce",
+        "retrieval search-en-2.json": "2e5829d1d89fdc08963f2aa6c72ea15807a2a578cbd942856f88a6a4866e228c",
+        "retrieval jobs.json": "b104a515271feb49ab87e53eb4e98e5fedec024b8ddd02f3d4d6c4d83c3c874e",
+        "retrieval search-3.json": "d3c22bb561e22328a0e816302b8abe020c3134f1c8b093cac83fe93d5970c2ca",
+        "retrieval search-2.json": "4d2234b8f60d1cec6713eac4bb06770a6bacfe923b3b7f2d9dfbde42c5add3f3",
+        "retrieval search-1.json": "154cf9f5c928f584050dd36140b840f82afff4dd6a7f3eedb9ce0f6299db4697",
+        "retrieval commons-extra.json": "262b69d2d2bf47410d913cdfd5abecadf75b972acfd9a9877343028b8aca3230",
+        "retrieval search-en-0.json": "f0295dd2e0734fc1c14ab0cfeb5fff1a649209d85ca3425040c811a67f858e39",
+        "retrieval search-return.json": "4ff7d26955893f0f0f51124527929e30da1f88860b88676dcb7451c5340e5bac",
+        "retrieval search-en-1.json": "d9e2c71a39742725c7798463883488d6db1f1847241f8348b95d4655ba6702c3",
+        "retrieval aic-12198.error": "4fa72b55eb400bdd8a59bffa0526b84054ce8928d4f92b01692d0d4d8bf24dc2",
+        "retrieval aic-12198.headers": "f0f15310c85d3933d5364e866d0f57495a1a82cea2b384b42ea7e5c8d777d4f4",
+        "retrieval search-4.json": "92c7ef27221197edf39fea60e8be4f402afb0900ac9738f828fc85946b413c38",
+        "retrieval commons-departure.json": "df08d02c6aa17eeef076d49879ef4d1b181ed2ca8189fc97a299d2896ec6bfce",
+        "retrieval commons.json": "c5ce7b7bd1b72adc0cb3ca7b9d2a233c06ee8da5322293a39b9e964a87561844",
+        "retrieval search-0.json": "54fcb3367e5e4d2d83dcc7fdcec61216d89ecee1664ec0574193c92d5491d47b",
+        "processed WebP media/clothing/fg-mi-met-36034-1.webp": "2ce44e2510d50f7cdc69c19ea3877abfbc9ec825dde26a2e7a51e3232249a3c1",
+        "processed WebP media/clothing/fg-mi-met-36081-1.webp": "6ac89f4a81c5e19ac221e271cdea3699b990c5403bf5e2162693c600476a733f",
+        "processed WebP media/clothing/fg-mi-met-36081-3.webp": "0c77f4f5ff76f701df54fb122bf24f971ef8bc763fb76d18db988b03b026d57d",
+        "processed WebP media/clothing/fg-mi-met-36082-1.webp": "5b8a0d54eea83481dc94a649a970bd4bc37737a290b49846eaa4ef0e5b277e36",
+        "processed WebP media/clothing/fg-mi-met-36082-3.webp": "18654d1f5517df45c03a5e17a2a831bde18d03398f1d860688b631b81f8e497d",
+        "processed WebP media/clothing/fg-mi-met-48936-1.webp": "c14ae43441b43c91249ec76f1620969da29dfbb6895e80fc704a2641108623c4",
+        "processed WebP media/clothing/fg-mi-met-48937-1.webp": "c3ab576f6cbfb37fe27b32c3359166961d55b1855ab3e997ab30f5fb91697d89",
+        "processed WebP media/clothing/fg-mi-met-48938-1.webp": "3508df9e5d578dedb8df405fb5b0aa993060640187582a91a94b3e7c1b911b3f",
+        "processed WebP media/clothing/fg-mi-met-48939-1.webp": "510a9ebd2f25226fb60a4f589844f1480361ea61054e0ebdf8be2d615851944a",
+        "processed WebP media/clothing/fg-mi-met-51728-1.webp": "0e9c4d99319d0656ae6e22b6b0f2c2ebcbb685696fc6484cc998ad6acdd432fd",
+        "processed WebP media/clothing/fg-mi-met-51810-1.webp": "6b447e67433a7ca38090d1d1287137d1d20f71053d21f5c59fae277b9cf44469",
+        "processed WebP media/clothing/fg-mi-met-51810-2.webp": "0a9398d7b823ef31d418f88a01ec4340a90d947e933f099cdeaef937008793d1",
+        "processed WebP media/clothing/fg-mi-met-51810-3.webp": "582056574219f6d49e3d489cc7e703de48e6d261f3e26a340f2e92b0c2ab27c5",
+        "processed WebP media/clothing/fg-mi-met-51813-1.webp": "d617ea86f65fba0816c8ebd2f90a3282369225305b65fcd736dff975b0099561",
+        "processed WebP media/clothing/fg-mi-met-51813-2.webp": "83627ba7c74c3cbc4600ce1fb6352fccefd8f91964f707802ac6b193211d4e42",
+        "processed WebP media/clothing/fg-mi-met-51813-3.webp": "e4f4f20732a07de72958e56203afbd2366aeb1cbb169fea14137a6bc781edf0b",
+        "processed WebP media/clothing/fg-mi-cma-150944-1.webp": "db13dc323b16ab0cb13152c254a33f7803b5a6d65a37659883ce2f5672cd8902",
+        "processed WebP media/clothing/fg-mi-commons-37353818-1.webp": "43b23a3a3bd88abccfb45c445ba885a34a6e10e4465509f8c5b1f137ac1efd1f",
+        "processed WebP media/clothing/fg-mi-commons-58312727-1.webp": "dff8ab8988e5b72b7341f6c3b80c89dc4730a9eb3ff0416381a09d11324eee2a",
+        "processed WebP media/clothing/fg-mi-commons-58312728-1.webp": "da75d37ba194fd117bb70ba111c876b3a6f6991eb428a3be0b8e8c187b83e53d",
+        "processed WebP media/clothing/fg-mi-commons-58312738-1.webp": "fa69d69dab95b7da921a194731dc710293f982fe31c328ede021921e07a3cc2c",
+        "processed WebP media/clothing/fg-mi-commons-58312748-1.webp": "0770c5293d71aa0ca3bc1e5d3b9cf7cccca437adca7e414683ccf9f950bcb6b4",
+        "processed WebP media/clothing/fg-mi-commons-114754547-1.webp": "3ce5d78c88b134559a8f8d2dbf15e17ecec12eddaf481fd7bdb5133e06c17611",
+        "processed WebP media/clothing/fg-mi-commons-122470843-1.webp": "fdbdd5cce6a668966a4b1a34dd121611071be39810cfc740edf524e9dcfdf4a5",
+        "processed WebP media/clothing/fg-mi-commons-6916141-1.webp": "1cc8dae1aa3c62fdd3da7631aaf0da5a29a43987297f31116f0a4ef421b71570",
+        "processed WebP media/clothing/fg-mi-commons-6916141-2.webp": "c33f3aa2b7cebead1dda388d3abf3abd558170342f4494b25394de42d09b0fde"
+      },
+      "note": "第五批清单12件：Met10件/CMA1件已核；AIC12198官方API403，失败证据另记，不找替代。按清单所列归批，画像所绘人物时代与制作时代分开，跨明清或清代制作照馆方记。未取得确切出土地著录和点位，不加足迹。馆方API未提供可引用的衣着正文，不采未经人工复核的图片替代文字。"
+    }
+  ]
+}
