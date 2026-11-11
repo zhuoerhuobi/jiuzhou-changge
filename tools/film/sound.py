@@ -219,12 +219,13 @@ def build(voice=True):
         for a, b, k, _ in edit.said(es):
             s = load(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'voice', k + '.flac')); i = int(a * SR); s = s[:n - i]
             vo[i:i + len(s)] += s / max(np.sqrt((s ** 2).mean()), 1e-6) * 0.085
-        duck = np.zeros(n)                                         # 旁白响着的时候，底乐让一让
-        for a, b, _, _ in edit.said(es):
-            duck[int(max(a - 0.25, 0) * SR):int((b + 0.35) * SR)] = 1
-        k = int(0.3 * SR); duck = np.convolve(duck, np.ones(k) / k, 'same'); mu *= (1 - 0.55 * duck); fx *= (1 - 0.25 * duck)
-    mix = reverb(fx + mu, wet=0.28) + np.stack([vo, vo])
-    mix = mix[:, :int(T * SR)]; return np.tanh(mix * 1.6) / 1.6 * 1.5
+    bed = reverb(fx + mu, wet=0.28); duck = np.zeros(n)                # 旁白响着的时候，底下的声音让一让
+    for a, b, _, _ in edit.said(es):
+        duck[int(max(a - 0.25, 0) * SR):int((b + 0.35) * SR)] = 1
+    k = int(0.3 * SR); duck = np.convolve(duck, np.ones(k) / k, 'same') if voice else duck * 0
+    quiet = bed[:, duck < 0.01]; bed *= 0.050 / max(np.sqrt((quiet ** 2).mean()), 1e-6)      # 空处的底声定在旁白之下
+    bed *= (1 - 0.5 * duck)
+    mix = (bed + np.stack([vo, vo]))[:, :int(T * SR)]; return np.tanh(mix * 1.6) / 1.6 * 1.5
 
 
 def save(path, mix):
