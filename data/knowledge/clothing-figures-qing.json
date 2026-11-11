@@ -1,0 +1,4484 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "cl-fg-qi-artifact-met-39876",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "男子木雕像",
+      "externalIds": {
+        "met": "39876",
+        "accessionNumber": "2015.500.6.29"
+      },
+      "validTime": {
+        "originalText": "18th–19th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-39876"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-42109",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "团花女子常服外衣",
+      "externalIds": {
+        "met": "42109",
+        "accessionNumber": "63.141"
+      },
+      "validTime": {
+        "originalText": "18th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1799
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-42109"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-42274",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "持烟管男子坐像",
+      "externalIds": {
+        "met": "42274",
+        "accessionNumber": "62.222.9"
+      },
+      "validTime": {
+        "originalText": "19th century",
+        "start": {
+          "era": "CE",
+          "year": 1800
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-42274"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-42558",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "家族成员容像册",
+      "externalIds": {
+        "met": "42558",
+        "accessionNumber": "52.209.3a–s"
+      },
+      "validTime": {
+        "originalText": "mid-19th century",
+        "start": {
+          "era": "CE",
+          "year": 1834
+        },
+        "end": {
+          "era": "CE",
+          "year": 1866
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-42558"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-48940",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "满族官员容像",
+      "externalIds": {
+        "met": "48940",
+        "accessionNumber": "51.39.5"
+      },
+      "validTime": {
+        "originalText": "17th or 18th century",
+        "start": {
+          "era": "CE",
+          "year": 1600
+        },
+        "end": {
+          "era": "CE",
+          "year": 1799
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-48940"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-49156",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "康熙南巡图第三卷济南至泰山",
+      "externalIds": {
+        "met": "49156",
+        "accessionNumber": "1979.5a–d"
+      },
+      "validTime": {
+        "originalText": "datable to 1698",
+        "start": {
+          "era": "CE",
+          "year": 1698
+        },
+        "end": {
+          "era": "CE",
+          "year": 1698
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-49156"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-49249",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "侍卫占音保像",
+      "externalIds": {
+        "met": "49249",
+        "accessionNumber": "1986.206"
+      },
+      "validTime": {
+        "originalText": "dated 1760",
+        "start": {
+          "era": "CE",
+          "year": 1760
+        },
+        "end": {
+          "era": "CE",
+          "year": 1760
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-49249"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-49453",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "赵之谦像",
+      "externalIds": {
+        "met": "49453",
+        "accessionNumber": "1986.267.30"
+      },
+      "validTime": {
+        "originalText": "dated 1871",
+        "start": {
+          "era": "CE",
+          "year": 1871
+        },
+        "end": {
+          "era": "CE",
+          "year": 1871
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-49453"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-50489",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "女子外褂",
+      "externalIds": {
+        "met": "50489",
+        "accessionNumber": "30.75.1064"
+      },
+      "validTime": {
+        "originalText": "18th–early 19th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1833
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-50489"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-50684",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "满族女子头饰",
+      "externalIds": {
+        "met": "50684",
+        "accessionNumber": "54.27.5"
+      },
+      "validTime": {
+        "originalText": "late 18th century",
+        "start": {
+          "era": "CE",
+          "year": 1771
+        },
+        "end": {
+          "era": "CE",
+          "year": 1799
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-50684"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-50686",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "宫廷头饰",
+      "externalIds": {
+        "met": "50686",
+        "accessionNumber": "15.95.180"
+      },
+      "validTime": {
+        "originalText": "18th–19th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-50686"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-51780",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "女子容像",
+      "externalIds": {
+        "met": "51780",
+        "accessionNumber": "52.177.5"
+      },
+      "validTime": {
+        "originalText": "19th century",
+        "start": {
+          "era": "CE",
+          "year": 1800
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-51780"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-51783",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "男子容像",
+      "externalIds": {
+        "met": "51783",
+        "accessionNumber": "52.177.8"
+      },
+      "validTime": {
+        "originalText": "19th century",
+        "start": {
+          "era": "CE",
+          "year": 1847
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-51783"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-53526",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "康熙帝容像",
+      "externalIds": {
+        "met": "53526",
+        "accessionNumber": "42.141.2"
+      },
+      "validTime": {
+        "originalText": "18th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1799
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-53526"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-53530",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "乾隆长女容像",
+      "externalIds": {
+        "met": "53530",
+        "accessionNumber": "42.141.7"
+      },
+      "validTime": {
+        "originalText": "Qing dynasty (1644–1911)",
+        "start": {
+          "era": "CE",
+          "year": 1644
+        },
+        "end": {
+          "era": "CE",
+          "year": 1911
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-53530"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-53535",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "男子容像（Hoshan）",
+      "externalIds": {
+        "met": "53535",
+        "accessionNumber": "42.141.12"
+      },
+      "validTime": {
+        "originalText": "19th century",
+        "start": {
+          "era": "CE",
+          "year": 1800
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-53535"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-53536",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "女子容像（Hoshan之妻）",
+      "externalIds": {
+        "met": "53536",
+        "accessionNumber": "42.141.13"
+      },
+      "validTime": {
+        "originalText": "19th century",
+        "start": {
+          "era": "CE",
+          "year": 1800
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-53536"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-60887",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "帽顶",
+      "externalIds": {
+        "met": "60887",
+        "accessionNumber": "1973.132.1"
+      },
+      "validTime": {
+        "originalText": "Qing dynasty (1644–1911)",
+        "start": {
+          "era": "CE",
+          "year": 1644
+        },
+        "end": {
+          "era": "CE",
+          "year": 1911
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-60887"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-65013",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "顺治帝观马技图卷",
+      "externalIds": {
+        "met": "65013",
+        "accessionNumber": "2002.328"
+      },
+      "validTime": {
+        "originalText": "dated 1662",
+        "start": {
+          "era": "CE",
+          "year": 1662
+        },
+        "end": {
+          "era": "CE",
+          "year": 1662
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-65013"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-65227",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "朝袍",
+      "externalIds": {
+        "met": "65227",
+        "accessionNumber": "30.75.107"
+      },
+      "validTime": {
+        "originalText": "18th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1799
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-65227"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-65716",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "带孔雀翎男子夏朝冠",
+      "externalIds": {
+        "met": "65716",
+        "accessionNumber": "62.30.3a, b"
+      },
+      "validTime": {
+        "originalText": "Qing dynasty (1644–1911)",
+        "start": {
+          "era": "CE",
+          "year": 1644
+        },
+        "end": {
+          "era": "CE",
+          "year": 1911
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-65716"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-669450",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "夫妇容像",
+      "externalIds": {
+        "met": "669450",
+        "accessionNumber": "2015.75"
+      },
+      "validTime": {
+        "originalText": "late 18th–early 19th century",
+        "start": {
+          "era": "CE",
+          "year": 1767
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-669450"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-68511",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "皇帝十二章袍",
+      "externalIds": {
+        "met": "68511",
+        "accessionNumber": "30.75.7"
+      },
+      "validTime": {
+        "originalText": "Qing dynasty (1644–1911), Kangxi period (1662–1722)",
+        "start": {
+          "era": "CE",
+          "year": 1662
+        },
+        "end": {
+          "era": "CE",
+          "year": 1722
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-68511"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-68512",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "朝袍",
+      "externalIds": {
+        "met": "68512",
+        "accessionNumber": "30.75.8"
+      },
+      "validTime": {
+        "originalText": "18th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1799
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-68512"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-68531",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "裙",
+      "externalIds": {
+        "met": "68531",
+        "accessionNumber": "30.75.35"
+      },
+      "validTime": {
+        "originalText": "18th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1799
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-68531"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-68563",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "裙",
+      "externalIds": {
+        "met": "68563",
+        "accessionNumber": "30.75.82"
+      },
+      "validTime": {
+        "originalText": "18th–19th century",
+        "start": {
+          "era": "CE",
+          "year": 1700
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-68563"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-68568",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "裙",
+      "externalIds": {
+        "met": "68568",
+        "accessionNumber": "30.75.88"
+      },
+      "validTime": {
+        "originalText": "19th century",
+        "start": {
+          "era": "CE",
+          "year": 1800
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-68568"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-68584",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "女子短衣",
+      "externalIds": {
+        "met": "68584",
+        "accessionNumber": "30.75.109"
+      },
+      "validTime": {
+        "originalText": "19th century",
+        "start": {
+          "era": "CE",
+          "year": 1800
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-68584"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-69062",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "男子朝服袍",
+      "externalIds": {
+        "met": "69062",
+        "accessionNumber": "35.84.3"
+      },
+      "validTime": {
+        "originalText": "second half of the 19th century",
+        "start": {
+          "era": "CE",
+          "year": 1850
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-69062"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-69674",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "礼服袍",
+      "externalIds": {
+        "met": "69674",
+        "accessionNumber": "44.79.2"
+      },
+      "validTime": {
+        "originalText": "19th century",
+        "start": {
+          "era": "CE",
+          "year": 1800
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-69674"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-69724",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "女子头饰",
+      "externalIds": {
+        "met": "69724",
+        "accessionNumber": "45.108.1"
+      },
+      "validTime": {
+        "originalText": "Qing dynasty (1644–1911), Guangxu period (1875–1908)",
+        "start": {
+          "era": "CE",
+          "year": 1875
+        },
+        "end": {
+          "era": "CE",
+          "year": 1908
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-69724"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-69725",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "满族女鞋",
+      "externalIds": {
+        "met": "69725",
+        "accessionNumber": "45.108.2"
+      },
+      "validTime": {
+        "originalText": "late 19th–early 20th century",
+        "start": {
+          "era": "CE",
+          "year": 1867
+        },
+        "end": {
+          "era": "CE",
+          "year": 1933
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-69725"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-69864",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "满族女子常袍",
+      "externalIds": {
+        "met": "69864",
+        "accessionNumber": "47.136.1"
+      },
+      "validTime": {
+        "originalText": "late 19th–early 20th century",
+        "start": {
+          "era": "CE",
+          "year": 1867
+        },
+        "end": {
+          "era": "CE",
+          "year": 1933
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-69864"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-69914",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "官帽",
+      "externalIds": {
+        "met": "69914",
+        "accessionNumber": "49.32.140a–e"
+      },
+      "validTime": {
+        "originalText": "20th century",
+        "start": {
+          "era": "CE",
+          "year": 1900
+        },
+        "end": {
+          "era": "CE",
+          "year": 1911
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-69914"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-70774",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "女子常袍",
+      "externalIds": {
+        "met": "70774",
+        "accessionNumber": "1984.485.1"
+      },
+      "validTime": {
+        "originalText": "Qing dynasty (1644–1911)",
+        "start": {
+          "era": "CE",
+          "year": 1644
+        },
+        "end": {
+          "era": "CE",
+          "year": 1911
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-70774"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-854220",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "着朝服与皮褂男子容像",
+      "externalIds": {
+        "met": "854220",
+        "accessionNumber": "2021.324"
+      },
+      "validTime": {
+        "originalText": "late 18th–early 19th century",
+        "start": {
+          "era": "CE",
+          "year": 1768
+        },
+        "end": {
+          "era": "CE",
+          "year": 1833
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-854220"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-met-894760",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "黄建元容像",
+      "externalIds": {
+        "met": "894760",
+        "accessionNumber": "2023.300"
+      },
+      "validTime": {
+        "originalText": "undated, late nineteenth century",
+        "start": {
+          "era": "CE",
+          "year": 1867
+        },
+        "end": {
+          "era": "CE",
+          "year": 1899
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方API objectBeginDate/objectEndDate的规范化范围；其范围可能宽于objectDate文字断代，两者分别保留。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-met-894760"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-cma-95615",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "官员外褂",
+      "externalIds": {
+        "cma": "95615",
+        "accessionNumber": "1916.1331"
+      },
+      "validTime": {
+        "originalText": "late 1700s",
+        "start": {
+          "era": "CE",
+          "year": 1770
+        },
+        "end": {
+          "era": "CE",
+          "year": 1790
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用人物年代替代制作期。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-cma-95615"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-cma-95619",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "官员袍",
+      "externalIds": {
+        "cma": "95619",
+        "accessionNumber": "1916.1335"
+      },
+      "validTime": {
+        "originalText": "late 1700s-early 1800s",
+        "start": {
+          "era": "CE",
+          "year": 1770
+        },
+        "end": {
+          "era": "CE",
+          "year": 1830
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用人物年代替代制作期。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-cma-95619"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-cma-95645",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "汉族女子外衣",
+      "externalIds": {
+        "cma": "95645",
+        "accessionNumber": "1916.1356"
+      },
+      "validTime": {
+        "originalText": "late 1800s",
+        "start": {
+          "era": "CE",
+          "year": 1870
+        },
+        "end": {
+          "era": "CE",
+          "year": 1889
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用人物年代替代制作期。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-cma-95645"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-cma-133691",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "汉族女子短衣",
+      "externalIds": {
+        "cma": "133691",
+        "accessionNumber": "1956.306"
+      },
+      "validTime": {
+        "originalText": "1880s",
+        "start": {
+          "era": "CE",
+          "year": 1880
+        },
+        "end": {
+          "era": "CE",
+          "year": 1889
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用人物年代替代制作期。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-cma-133691"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-cma-311962",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "祖先合像",
+      "externalIds": {
+        "cma": "311962",
+        "accessionNumber": "2019.82"
+      },
+      "validTime": {
+        "originalText": "1796–1820",
+        "start": {
+          "era": "CE",
+          "year": 1796
+        },
+        "end": {
+          "era": "CE",
+          "year": 1820
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "沿用馆方creation_date_earliest/latest；原始年代文字单独保留，不用人物年代替代制作期。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-cma-311962"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-mia-610",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "满族女子常服袍",
+      "externalIds": {
+        "mia": "610",
+        "accessionNumber": "41.74.7"
+      },
+      "validTime": {
+        "originalText": "1875–1908",
+        "start": {
+          "era": "CE",
+          "year": 1875
+        },
+        "end": {
+          "era": "CE",
+          "year": 1908
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "依馆方dated字段，未把入藏年份当作制作年。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-mia-610"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-commons-3851577",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "姑苏繁华图卷",
+      "externalIds": {
+        "commonsPageId": "3851577",
+        "commonsFile": "File:Prosperous Suzhou.jpg"
+      },
+      "validTime": {
+        "originalText": "文件说明记徐扬《姑苏繁华图》，描绘苏州市井，日期字段1759。",
+        "start": {
+          "era": "CE",
+          "year": 1759
+        },
+        "end": {
+          "era": "CE",
+          "year": 1759
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "据文件所述原画或原照片制作期，展览再摄日期2016年不作原晚清影像制作年；仅朝代者保留文件页宽范围。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-commons-3851577"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-commons-46598273",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "康熙南巡图第七卷无锡至苏州",
+      "externalIds": {
+        "commonsPageId": "46598273",
+        "commonsFile": "File:Kangxi Emperor's Southern Inspection Tour, Scroll 7, Wuxi to Suzhou.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名记《康熙南巡图》第七卷无锡至苏州，日期字段仅记清代1644—1912，保留其宽范围。",
+        "start": {
+          "era": "CE",
+          "year": 1644
+        },
+        "end": {
+          "era": "CE",
+          "year": 1912
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "据文件所述原画或原照片制作期，展览再摄日期2016年不作原晚清影像制作年；仅朝代者保留文件页宽范围。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-commons-46598273"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-commons-56702438",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "晚清官员与儿子照片",
+      "externalIds": {
+        "commonsPageId": "56702438",
+        "commonsFile": "File:Mandarin and son. John Thomson. China, 1869. The Wellcome Collection, London.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名与说明记约翰·汤姆逊1869年拍摄中国官员与儿子，此文件为Wellcome Collection伦敦展览所陈照片的再摄，摄影字段另为2016年。",
+        "start": {
+          "era": "CE",
+          "year": 1869
+        },
+        "end": {
+          "era": "CE",
+          "year": 1869
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "据文件所述原画或原照片制作期，展览再摄日期2016年不作原晚清影像制作年；仅朝代者保留文件页宽范围。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-commons-56702438"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-commons-56702444",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "晚清满族女子梳发照片",
+      "externalIds": {
+        "commonsPageId": "56702444",
+        "commonsFile": "File:Manchu lady having her hair styled. John Thomson. China, 1869. The Wellcome Collection, London.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名与说明记约翰·汤姆逊1869年拍摄满族女子梳发，此文件为Wellcome Collection伦敦展览所陈照片的再摄，摄影字段另为2016年。",
+        "start": {
+          "era": "CE",
+          "year": 1869
+        },
+        "end": {
+          "era": "CE",
+          "year": 1869
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "据文件所述原画或原照片制作期，展览再摄日期2016年不作原晚清影像制作年；仅朝代者保留文件页宽范围。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-commons-56702444"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-commons-56702701",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "type": "artifact",
+      "name": "晚清满族女子购买发饰照片",
+      "externalIds": {
+        "commonsPageId": "56702701",
+        "commonsFile": "File:Manchu women being sold hair ornaments. John Thomson. China, 1869. The Wellcome Collection, London.jpg"
+      },
+      "validTime": {
+        "originalText": "文件题名与说明记约翰·汤姆逊1869年拍摄满族女子购买发饰，此文件为Wellcome Collection伦敦展览所陈照片的再摄，摄影字段另为2016年。",
+        "start": {
+          "era": "CE",
+          "year": 1869
+        },
+        "end": {
+          "era": "CE",
+          "year": 1869
+        },
+        "precision": "range",
+        "certainty": "approximate",
+        "conversionBasis": "据文件所述原画或原照片制作期，展览再摄日期2016年不作原晚清影像制作年；仅朝代者保留文件页宽范围。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-commons-56702701"
+      ]
+    },
+    {
+      "id": "cl-fg-qi-artifact-commons-157256615",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "type": "artifact",
+      "name": "清康熙通志堂刻新定三礼图诸侯朝服图",
+      "externalIds": {
+        "commonsPageId": "157256615",
+        "commonsFile": "File:诸侯朝服.新定三礼图.20卷.宋聂崇义集注.清康熙12年通志堂刊.1673年.png"
+      },
+      "validTime": {
+        "originalText": "文件题名记此为宋聂崇义集注《新定三礼图》清康熙十二年通志堂刊本（1673）的诸侯朝服图，说明记为诸侯所着朝服；图源为书格所收版本。图像制作载体按清刻本著录，不以所绘服制的时代充作该刻本制作年。",
+        "start": {
+          "era": "CE",
+          "year": 1673
+        },
+        "precision": "year",
+        "certainty": "approximate",
+        "conversionBasis": "依文件页原作年代或题名中的所用刻本纪年换算，摄影时间、上传年份与所画历史人物的时代不作制作年。"
+      },
+      "claimIds": [
+        "cl-fg-qi-claim-commons-157256615"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-fg-qi-claim-met-39876",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-39876",
+      "statement": "大都会艺术博物馆以馆藏号2015.500.6.29著录《Figure of a gentleman》，年代记为“18th–19th century”，材质记为“Boxwood, horsehair, and silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-39876"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-42109",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-42109",
+      "statement": "大都会艺术博物馆以馆藏号63.141著录《Woman's Informal Coat with Large Rosettes》，年代记为“18th century”，材质记为“Silk and metallic thread embroidery on plainweave silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-42109"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-42274",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-42274",
+      "statement": "大都会艺术博物馆以馆藏号62.222.9著录《Figure of seated man holding a pipe》，年代记为“19th century”，材质记为“Porcelain painted in polychrome enamels on the biscuit (Jingdezhen ware)”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-42274"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-42558",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-42558",
+      "statement": "大都会艺术博物馆以馆藏号52.209.3a–s著录《Portraits of members of a family》，年代记为“mid-19th century”，材质记为“Album of nineteen leaves; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-42558"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-48940",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-48940",
+      "statement": "大都会艺术博物馆以馆藏号51.39.5著录《Portrait of a Manchu Official》，年代记为“17th or 18th century”，材质记为“Framed painting; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-48940"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-49156",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-49156",
+      "statement": "大都会艺术博物馆以馆藏号1979.5a–d著录《The Kangxi Emperor's Southern Inspection Tour, Scroll Three: Ji'nan to Mount Tai》，年代记为“datable to 1698”，材质记为“Handscroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-49156"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-49249",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-49249",
+      "statement": "大都会艺术博物馆以馆藏号1986.206著录《Portrait of the imperial guard Zhanyinbao》，年代记为“dated 1760”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-49249"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-49453",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-49453",
+      "statement": "大都会艺术博物馆以馆藏号1986.267.30著录《Portrait of Zhao Zhiqian》，年代记为“dated 1871”，材质记为“Hanging scroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-49453"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-50489",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-50489",
+      "statement": "大都会艺术博物馆以馆藏号30.75.1064著录《Woman's Outer Coat》，年代记为“18th–early 19th century”，材质记为“Silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-50489"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-50684",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-50684",
+      "statement": "大都会艺术博物馆以馆藏号54.27.5著录《Manchu Woman's Headdress》，年代记为“late 18th century”，材质记为“Semi-precious stones, imitation pearls, feathers”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-50684"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-50686",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-50686",
+      "statement": "大都会艺术博物馆以馆藏号15.95.180著录《Court Headdress》，年代记为“18th–19th century”，材质记为“Gold, gilt metal, natural and artificial stones”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-50686"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-51780",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-51780",
+      "statement": "大都会艺术博物馆以馆藏号52.177.5著录《Portrait of a Lady》，年代记为“19th century”，材质记为“Hanging scroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-51780"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-51783",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-51783",
+      "statement": "大都会艺术博物馆以馆藏号52.177.8著录《Portrait of a Man》，年代记为“19th century”，材质记为“Hanging scroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-51783"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-53526",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-53526",
+      "statement": "大都会艺术博物馆以馆藏号42.141.2著录《Portrait of Kangxi Emperor (1662–1722)》，年代记为“18th century”，材质记为“Hanging scroll; ink, color, and gold on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-53526"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-53530",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-53530",
+      "statement": "大都会艺术博物馆以馆藏号42.141.7著录《Portrait of Qianlong Emperor's Eldest Daughter Feng Cheng》，年代记为“Qing dynasty (1644–1911)”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-53530"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-53535",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-53535",
+      "statement": "大都会艺术博物馆以馆藏号42.141.12著录《Portrait of Hoshan》，年代记为“19th century”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-53535"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-53536",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-53536",
+      "statement": "大都会艺术博物馆以馆藏号42.141.13著录《Portrait of Wife of Hoshan》，年代记为“19th century”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-53536"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-60887",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-60887",
+      "statement": "大都会艺术博物馆以馆藏号1973.132.1著录《Hat Finial》，年代记为“Qing dynasty (1644–1911)”，材质记为“Glass top on gilded-metal base”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-60887"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-65013",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-65013",
+      "statement": "大都会艺术博物馆以馆藏号2002.328著录《Horsemanship Competition for the Shunzhi Emperor》，年代记为“dated 1662”，材质记为“Handscroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-65013"
+      ],
+      "qualifiers": "馆方period字段为Ming dynasty (1368–1644)，与题名顺治帝及制作日期1662不一致；保留原字段矛盾待核，不据此断言皇帝本人于1662年在场。"
+    },
+    {
+      "id": "cl-fg-qi-claim-met-65227",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-65227",
+      "statement": "大都会艺术博物馆以馆藏号30.75.107著录《Court Robe》，年代记为“18th century”，材质记为“Silk and metallic thread”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-65227"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-65716",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-65716",
+      "statement": "大都会艺术博物馆以馆藏号62.30.3a, b著录《Man's Summer Court Hat with Peacock Feather》，年代记为“Qing dynasty (1644–1911)”，材质记为“Basketry, silk, glass”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-65716"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-669450",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-669450",
+      "statement": "大都会艺术博物馆以馆藏号2015.75著录《Portrait of husband and wife》，年代记为“late 18th–early 19th century”，材质记为“Hanging scroll; ink and color on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-669450"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-68511",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-68511",
+      "statement": "大都会艺术博物馆以馆藏号30.75.7著录《Emperor's Twelve-Symbol Robe》，年代记为“Qing dynasty (1644–1911), Kangxi period (1662–1722)”，材质记为“Silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-68511"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-68512",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-68512",
+      "statement": "大都会艺术博物馆以馆藏号30.75.8著录《Court Robe》，年代记为“18th century”，材质记为“Silk, metallic thread”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-68512"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-68531",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-68531",
+      "statement": "大都会艺术博物馆以馆藏号30.75.35著录《Skirt》，年代记为“18th century”，材质记为“Silk, metallic thread”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-68531"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-68563",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-68563",
+      "statement": "大都会艺术博物馆以馆藏号30.75.82著录《Skirt》，年代记为“18th–19th century”，材质记为“Silk, metallic thread”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-68563"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-68568",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-68568",
+      "statement": "大都会艺术博物馆以馆藏号30.75.88著录《Skirt》，年代记为“19th century”，材质记为“Silk, metallic thread”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-68568"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-68584",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-68584",
+      "statement": "大都会艺术博物馆以馆藏号30.75.109著录《Woman's Jacket》，年代记为“19th century”，材质记为“Silk, metallic thread”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-68584"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-69062",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-69062",
+      "statement": "大都会艺术博物馆以馆藏号35.84.3著录《Man's Audience Robe (Chaofu)》，年代记为“second half of the 19th century”，材质记为“Silk satin embroidered with silk and metallic thread”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-69062"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-69674",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-69674",
+      "statement": "大都会艺术博物馆以馆藏号44.79.2著录《Robe of State》，年代记为“19th century”，材质记为“Silk, metallic thread on silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-69674"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-69724",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-69724",
+      "statement": "大都会艺术博物馆以馆藏号45.108.1著录《Woman's Headdress》，年代记为“Qing dynasty (1644–1911), Guangxu period (1875–1908)”，材质记为“Silk satin over a metal frame”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-69724"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-69725",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-69725",
+      "statement": "大都会艺术博物馆以馆藏号45.108.2著录《Manchu Woman's Shoe》，年代记为“late 19th–early 20th century”，材质记为“Silk, wood (?)”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-69725"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-69864",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-69864",
+      "statement": "大都会艺术博物馆以馆藏号47.136.1著录《Manchu Woman's Informal Robe》，年代记为“late 19th–early 20th century”，材质记为“Silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-69864"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-69914",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-69914",
+      "statement": "大都会艺术博物馆以馆藏号49.32.140a–e著录《Mandarin Hat》，年代记为“20th century”，材质记为“Satin, velvet, glass, jade”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-69914"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-70774",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-70774",
+      "statement": "大都会艺术博物馆以馆藏号1984.485.1著录《Woman's Informal Robe》，年代记为“Qing dynasty (1644–1911)”，材质记为“Silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-70774"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-854220",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-854220",
+      "statement": "大都会艺术博物馆以馆藏号2021.324著录《Portrait of a man in court robes with fur surcoat》，年代记为“late 18th–early 19th century”，材质记为“Hanging scroll; ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-854220"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-met-894760",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-met-894760",
+      "statement": "大都会艺术博物馆以馆藏号2023.300著录《Portrait of Huang Jianyuan (1844–1911)》，年代记为“undated, late nineteenth century”，材质记为“Hanging scroll (framed); ink and color on paper”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-met-894760"
+      ],
+      "qualifiers": ""
+    },
+    {
+      "id": "cl-fg-qi-claim-cma-95615",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-cma-95615",
+      "statement": "克利夫兰艺术博物馆以馆藏号1916.1331著录《Mandarin Coat》，年代记为“late 1700s”，材质记为“embroidery, silk”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-cma-95615"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1770/1790，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-qi-claim-cma-95619",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-cma-95619",
+      "statement": "克利夫兰艺术博物馆以馆藏号1916.1335著录《Mandarin Robe》，年代记为“late 1700s-early 1800s”，材质记为“Silk; gauze weave, embroidery”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-cma-95619"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1770/1830，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-qi-claim-cma-95645",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-cma-95645",
+      "statement": "克利夫兰艺术博物馆以馆藏号1916.1356著录《Han Woman's Coat》，年代记为“late 1800s”，材质记为“Silk and gold thread: embroidery”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-cma-95645"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1870/1889，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-qi-claim-cma-133691",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-cma-133691",
+      "statement": "克利夫兰艺术博物馆以馆藏号1956.306著录《Han Woman's Jacket》，年代记为“1880s”，材质记为“Silk: embroidery”，现藏于该馆。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-cma-133691"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1880/1889，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-qi-claim-cma-311962",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-cma-311962",
+      "statement": "克利夫兰艺术博物馆以馆藏号2019.82著录《Ancestor Group Portrait》，年代记为“1796–1820”，材质记为“Hanging scroll; ink and color on paper”，现藏于该馆。馆方说明合像共三十人，男居右、女居左，衣袍方补显示官阶，并记此类画像在新年家祭时悬挂。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-cma-311962"
+      ],
+      "qualifiers": "馆方 creation_date_earliest/latest 为 1796/1820，与年代文字范围不同；本条保留两者。"
+    },
+    {
+      "id": "cl-fg-qi-claim-mia-610",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-mia-610",
+      "statement": "明尼阿波利斯艺术博物馆以馆藏号41.74.7著录《Manchu Woman's Unofficial Informal Court Robe》，年代1875—1908年，材质记为Embroidered satin，现藏该馆。馆方说明蓝色缎地上绣金色寿字团纹与多色水仙花纹，并称此袍相传为慈禧所有。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-mia-610"
+      ],
+      "qualifiers": "相传归属依馆方reportedly说法记录，不当作独立证实的旧藏事实。"
+    },
+    {
+      "id": "cl-fg-qi-claim-commons-3851577",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-commons-3851577",
+      "statement": "维基共享资源《Prosperous Suzhou.jpg》文件说明记徐扬《姑苏繁华图》，描绘苏州市井，日期字段1759。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-commons-3851577"
+      ],
+      "qualifiers": "图像为文件页说法，不冒充馆方人工著录。"
+    },
+    {
+      "id": "cl-fg-qi-claim-commons-46598273",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-commons-46598273",
+      "statement": "维基共享资源《Kangxi Emperor's Southern Inspection Tour, Scroll 7, Wuxi to Suzhou.jpg》文件题名记《康熙南巡图》第七卷无锡至苏州，日期字段仅记清代1644—1912，保留其宽范围。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-commons-46598273"
+      ],
+      "qualifiers": "图像为文件页说法，不冒充馆方人工著录。"
+    },
+    {
+      "id": "cl-fg-qi-claim-commons-56702438",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-commons-56702438",
+      "statement": "维基共享资源《Mandarin and son. John Thomson. China, 1869. The Wellcome Collection, London.jpg》文件题名与说明记约翰·汤姆逊1869年拍摄中国官员与儿子，此文件为Wellcome Collection伦敦展览所陈照片的再摄，摄影字段另为2016年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-commons-56702438"
+      ],
+      "qualifiers": "图像为文件页说法，不冒充馆方人工著录。文件页标原黑白图©Wellcome Trust，再摄文件开放许可为CC BY-SA4.0，原图与再摄版本分开。"
+    },
+    {
+      "id": "cl-fg-qi-claim-commons-56702444",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-commons-56702444",
+      "statement": "维基共享资源《Manchu lady having her hair styled. John Thomson. China, 1869. The Wellcome Collection, London.jpg》文件题名与说明记约翰·汤姆逊1869年拍摄满族女子梳发，此文件为Wellcome Collection伦敦展览所陈照片的再摄，摄影字段另为2016年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-commons-56702444"
+      ],
+      "qualifiers": "图像为文件页说法，不冒充馆方人工著录。文件页标原黑白图©Wellcome Trust，再摄文件开放许可为CC BY-SA4.0，原图与再摄版本分开。"
+    },
+    {
+      "id": "cl-fg-qi-claim-commons-56702701",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "subjectId": "cl-fg-qi-artifact-commons-56702701",
+      "statement": "维基共享资源《Manchu women being sold hair ornaments. John Thomson. China, 1869. The Wellcome Collection, London.jpg》文件题名与说明记约翰·汤姆逊1869年拍摄满族女子购买发饰，此文件为Wellcome Collection伦敦展览所陈照片的再摄，摄影字段另为2016年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-commons-56702701"
+      ],
+      "qualifiers": "图像为文件页说法，不冒充馆方人工著录。文件页标原黑白图©Wellcome Trust，再摄文件开放许可为CC BY-SA4.0，原图与再摄版本分开。"
+    },
+    {
+      "id": "cl-fg-qi-claim-commons-157256615",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "subjectId": "cl-fg-qi-artifact-commons-157256615",
+      "statement": "维基共享资源《诸侯朝服.新定三礼图.20卷.宋聂崇义集注.清康熙12年通志堂刊.1673年.png》文件题名记此为宋聂崇义集注《新定三礼图》清康熙十二年通志堂刊本（1673）的诸侯朝服图，说明记为诸侯所着朝服；图源为书格所收版本。图像制作载体按清刻本著录，不以所绘服制的时代充作该刻本制作年。",
+      "kind": "source_record",
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "evidenceIds": [
+        "cl-fg-qi-evidence-commons-157256615"
+      ],
+      "qualifiers": "仅著录文件页说法，不冒充馆方独立考证；未核馆藏号，不补造。原Date字段：Song dynasty (Qing dynasty reprint)。未核图谱页码，图内题签与文件题名定位。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-fg-qi-evidence-met-39876",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-39876",
+      "editionId": "cl-fg-qi-edition-met-39876",
+      "locator": "馆藏号2015.500.6.29·对象39876·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39876"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-42109",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-42109",
+      "editionId": "cl-fg-qi-edition-met-42109",
+      "locator": "馆藏号63.141·对象42109·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42109"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-42274",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-42274",
+      "editionId": "cl-fg-qi-edition-met-42274",
+      "locator": "馆藏号62.222.9·对象42274·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42274"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-42558",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-42558",
+      "editionId": "cl-fg-qi-edition-met-42558",
+      "locator": "馆藏号52.209.3a–s·对象42558·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42558"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-48940",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-48940",
+      "editionId": "cl-fg-qi-edition-met-48940",
+      "locator": "馆藏号51.39.5·对象48940·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48940"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-49156",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-49156",
+      "editionId": "cl-fg-qi-edition-met-49156",
+      "locator": "馆藏号1979.5a–d·对象49156·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49156"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-49249",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-49249",
+      "editionId": "cl-fg-qi-edition-met-49249",
+      "locator": "馆藏号1986.206·对象49249·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49249"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-49453",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-49453",
+      "editionId": "cl-fg-qi-edition-met-49453",
+      "locator": "馆藏号1986.267.30·对象49453·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49453"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-50489",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-50489",
+      "editionId": "cl-fg-qi-edition-met-50489",
+      "locator": "馆藏号30.75.1064·对象50489·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/50489"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-50684",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-50684",
+      "editionId": "cl-fg-qi-edition-met-50684",
+      "locator": "馆藏号54.27.5·对象50684·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/50684"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-50686",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-50686",
+      "editionId": "cl-fg-qi-edition-met-50686",
+      "locator": "馆藏号15.95.180·对象50686·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/50686"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-51780",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-51780",
+      "editionId": "cl-fg-qi-edition-met-51780",
+      "locator": "馆藏号52.177.5·对象51780·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51780"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-51783",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-51783",
+      "editionId": "cl-fg-qi-edition-met-51783",
+      "locator": "馆藏号52.177.8·对象51783·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51783"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-53526",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-53526",
+      "editionId": "cl-fg-qi-edition-met-53526",
+      "locator": "馆藏号42.141.2·对象53526·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53526"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-53530",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-53530",
+      "editionId": "cl-fg-qi-edition-met-53530",
+      "locator": "馆藏号42.141.7·对象53530·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53530"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-53535",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-53535",
+      "editionId": "cl-fg-qi-edition-met-53535",
+      "locator": "馆藏号42.141.12·对象53535·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53535"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-53536",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-53536",
+      "editionId": "cl-fg-qi-edition-met-53536",
+      "locator": "馆藏号42.141.13·对象53536·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53536"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-60887",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-60887",
+      "editionId": "cl-fg-qi-edition-met-60887",
+      "locator": "馆藏号1973.132.1·对象60887·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/60887"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-65013",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-65013",
+      "editionId": "cl-fg-qi-edition-met-65013",
+      "locator": "馆藏号2002.328·对象65013·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/65013"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-65227",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-65227",
+      "editionId": "cl-fg-qi-edition-met-65227",
+      "locator": "馆藏号30.75.107·对象65227·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/65227"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-65716",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-65716",
+      "editionId": "cl-fg-qi-edition-met-65716",
+      "locator": "馆藏号62.30.3a, b·对象65716·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/65716"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-669450",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-669450",
+      "editionId": "cl-fg-qi-edition-met-669450",
+      "locator": "馆藏号2015.75·对象669450·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/669450"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-68511",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-68511",
+      "editionId": "cl-fg-qi-edition-met-68511",
+      "locator": "馆藏号30.75.7·对象68511·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68511"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-68512",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-68512",
+      "editionId": "cl-fg-qi-edition-met-68512",
+      "locator": "馆藏号30.75.8·对象68512·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68512"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-68531",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-68531",
+      "editionId": "cl-fg-qi-edition-met-68531",
+      "locator": "馆藏号30.75.35·对象68531·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68531"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-68563",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-68563",
+      "editionId": "cl-fg-qi-edition-met-68563",
+      "locator": "馆藏号30.75.82·对象68563·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68563"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-68568",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-68568",
+      "editionId": "cl-fg-qi-edition-met-68568",
+      "locator": "馆藏号30.75.88·对象68568·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68568"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-68584",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-68584",
+      "editionId": "cl-fg-qi-edition-met-68584",
+      "locator": "馆藏号30.75.109·对象68584·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68584"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-69062",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-69062",
+      "editionId": "cl-fg-qi-edition-met-69062",
+      "locator": "馆藏号35.84.3·对象69062·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69062"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-69674",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-69674",
+      "editionId": "cl-fg-qi-edition-met-69674",
+      "locator": "馆藏号44.79.2·对象69674·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69674"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-69724",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-69724",
+      "editionId": "cl-fg-qi-edition-met-69724",
+      "locator": "馆藏号45.108.1·对象69724·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69724"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-69725",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-69725",
+      "editionId": "cl-fg-qi-edition-met-69725",
+      "locator": "馆藏号45.108.2·对象69725·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69725"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-69864",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-69864",
+      "editionId": "cl-fg-qi-edition-met-69864",
+      "locator": "馆藏号47.136.1·对象69864·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69864"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-69914",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-69914",
+      "editionId": "cl-fg-qi-edition-met-69914",
+      "locator": "馆藏号49.32.140a–e·对象69914·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69914"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-70774",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-70774",
+      "editionId": "cl-fg-qi-edition-met-70774",
+      "locator": "馆藏号1984.485.1·对象70774·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/70774"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-854220",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-854220",
+      "editionId": "cl-fg-qi-edition-met-854220",
+      "locator": "馆藏号2021.324·对象854220·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/854220"
+    },
+    {
+      "id": "cl-fg-qi-evidence-met-894760",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-met-894760",
+      "editionId": "cl-fg-qi-edition-met-894760",
+      "locator": "馆藏号2023.300·对象894760·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/894760"
+    },
+    {
+      "id": "cl-fg-qi-evidence-cma-95615",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-cma-95615",
+      "editionId": "cl-fg-qi-edition-cma-95615",
+      "locator": "馆藏号1916.1331·对象95615·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1916.1331"
+    },
+    {
+      "id": "cl-fg-qi-evidence-cma-95619",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-cma-95619",
+      "editionId": "cl-fg-qi-edition-cma-95619",
+      "locator": "馆藏号1916.1335·对象95619·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1916.1335"
+    },
+    {
+      "id": "cl-fg-qi-evidence-cma-95645",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-cma-95645",
+      "editionId": "cl-fg-qi-edition-cma-95645",
+      "locator": "馆藏号1916.1356·对象95645·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1916.1356"
+    },
+    {
+      "id": "cl-fg-qi-evidence-cma-133691",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-cma-133691",
+      "editionId": "cl-fg-qi-edition-cma-133691",
+      "locator": "馆藏号1956.306·对象133691·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1956.306"
+    },
+    {
+      "id": "cl-fg-qi-evidence-cma-311962",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-cma-311962",
+      "editionId": "cl-fg-qi-edition-cma-311962",
+      "locator": "馆藏号2019.82·对象311962·题名、年代、材质与藏处字段",
+      "relation": "supports",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/2019.82"
+    },
+    {
+      "id": "cl-fg-qi-evidence-mia-610",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-mia-610",
+      "editionId": "cl-fg-qi-edition-mia-610",
+      "locator": "馆藏号41.74.7·id610·title/dated/medium/text/rights_type",
+      "relation": "supports",
+      "url": "https://search.artsmia.org/id/610"
+    },
+    {
+      "id": "cl-fg-qi-evidence-commons-3851577",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-commons-3851577",
+      "editionId": "cl-fg-qi-edition-commons-3851577",
+      "locator": "File:Prosperous Suzhou.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1111094095"
+    },
+    {
+      "id": "cl-fg-qi-evidence-commons-46598273",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-commons-46598273",
+      "editionId": "cl-fg-qi-edition-commons-46598273",
+      "locator": "File:Kangxi Emperor's Southern Inspection Tour, Scroll 7, Wuxi to Suzhou.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1258402984"
+    },
+    {
+      "id": "cl-fg-qi-evidence-commons-56702438",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-commons-56702438",
+      "editionId": "cl-fg-qi-edition-commons-56702438",
+      "locator": "File:Mandarin and son. John Thomson. China, 1869. The Wellcome Collection, London.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1209447258"
+    },
+    {
+      "id": "cl-fg-qi-evidence-commons-56702444",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-commons-56702444",
+      "editionId": "cl-fg-qi-edition-commons-56702444",
+      "locator": "File:Manchu lady having her hair styled. John Thomson. China, 1869. The Wellcome Collection, London.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1108251002"
+    },
+    {
+      "id": "cl-fg-qi-evidence-commons-56702701",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "claimId": "cl-fg-qi-claim-commons-56702701",
+      "editionId": "cl-fg-qi-edition-commons-56702701",
+      "locator": "File:Manchu women being sold hair ornaments. John Thomson. China, 1869. The Wellcome Collection, London.jpg·Description、Date、Source、Author、License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1111187821"
+    },
+    {
+      "id": "cl-fg-qi-evidence-commons-157256615",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "claimId": "cl-fg-qi-claim-commons-157256615",
+      "editionId": "cl-fg-qi-edition-commons-157256615",
+      "locator": "File:诸侯朝服.新定三礼图.20卷.宋聂崇义集注.清康熙12年通志堂刊.1673年.png·题名、Description、Date、Source、Author与License",
+      "relation": "supports",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=976916001"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-fg-qi-source-met",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "title": "大都会艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "大都会艺术博物馆"
+      ],
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/"
+    },
+    {
+      "id": "cl-fg-qi-source-cma",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "title": "克利夫兰艺术博物馆开放馆藏著录",
+      "sourceType": "dataset",
+      "creators": [
+        "克利夫兰艺术博物馆"
+      ],
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/"
+    },
+    {
+      "id": "cl-fg-qi-source-mia",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "title": "明尼阿波利斯艺术博物馆开放馆藏著录",
+      "creators": [
+        "Minneapolis Institute of Art"
+      ],
+      "sourceType": "dataset",
+      "url": "https://search.artsmia.org/id/610"
+    },
+    {
+      "id": "cl-fg-qi-source-commons",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "title": "Wikimedia Commons清代图像说明及开放许可",
+      "sourceType": "other",
+      "url": "https://commons.wikimedia.org/"
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-fg-qi-edition-met-39876",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2015.500.6.29",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39876"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-42109",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号63.141",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42109"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-42274",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号62.222.9",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42274"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-42558",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号52.209.3a–s",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/42558"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-48940",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号51.39.5",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48940"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-49156",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1979.5a–d",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49156"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-49249",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1986.206",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49249"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-49453",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1986.267.30",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/49453"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-50489",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号30.75.1064",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/50489"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-50684",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号54.27.5",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/50684"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-50686",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号15.95.180",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/50686"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-51780",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号52.177.5",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51780"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-51783",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号52.177.8",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51783"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-53526",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号42.141.2",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53526"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-53530",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号42.141.7",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53530"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-53535",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号42.141.12",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53535"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-53536",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号42.141.13",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/53536"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-60887",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1973.132.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/60887"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-65013",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2002.328",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/65013"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-65227",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号30.75.107",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/65227"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-65716",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号62.30.3a, b",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/65716"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-669450",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2015.75",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/669450"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-68511",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号30.75.7",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68511"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-68512",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号30.75.8",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68512"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-68531",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号30.75.35",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68531"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-68563",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号30.75.82",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68563"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-68568",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号30.75.88",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68568"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-68584",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号30.75.109",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/68584"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-69062",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号35.84.3",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69062"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-69674",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号44.79.2",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69674"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-69724",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号45.108.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69724"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-69725",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号45.108.2",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69725"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-69864",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号47.136.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69864"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-69914",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号49.32.140a–e",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/69914"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-70774",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号1984.485.1",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/70774"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-854220",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2021.324",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/854220"
+    },
+    {
+      "id": "cl-fg-qi-edition-met-894760",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-met",
+      "label": "大都会艺术博物馆官方API快照，馆藏号2023.300",
+      "publisher": "大都会艺术博物馆",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/894760"
+    },
+    {
+      "id": "cl-fg-qi-edition-cma-95615",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1916.1331",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1916.1331"
+    },
+    {
+      "id": "cl-fg-qi-edition-cma-95619",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1916.1335",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1916.1335"
+    },
+    {
+      "id": "cl-fg-qi-edition-cma-95645",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1916.1356",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1916.1356"
+    },
+    {
+      "id": "cl-fg-qi-edition-cma-133691",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号1956.306",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/1956.306"
+    },
+    {
+      "id": "cl-fg-qi-edition-cma-311962",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-cma",
+      "label": "克利夫兰艺术博物馆官方API快照，馆藏号2019.82",
+      "publisher": "克利夫兰艺术博物馆",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/2019.82"
+    },
+    {
+      "id": "cl-fg-qi-edition-mia-610",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-mia",
+      "label": "MIA610官方馆藏API快照，馆藏号41.74.7",
+      "publisher": "Minneapolis Institute of Art",
+      "url": "https://search.artsmia.org/id/610"
+    },
+    {
+      "id": "cl-fg-qi-edition-commons-3851577",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-commons",
+      "label": "File:Prosperous Suzhou.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1111094095"
+    },
+    {
+      "id": "cl-fg-qi-edition-commons-46598273",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-commons",
+      "label": "File:Kangxi Emperor's Southern Inspection Tour, Scroll 7, Wuxi to Suzhou.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1258402984"
+    },
+    {
+      "id": "cl-fg-qi-edition-commons-56702438",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-commons",
+      "label": "File:Mandarin and son. John Thomson. China, 1869. The Wellcome Collection, London.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1209447258"
+    },
+    {
+      "id": "cl-fg-qi-edition-commons-56702444",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-commons",
+      "label": "File:Manchu lady having her hair styled. John Thomson. China, 1869. The Wellcome Collection, London.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1108251002"
+    },
+    {
+      "id": "cl-fg-qi-edition-commons-56702701",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "sourceId": "cl-fg-qi-source-commons",
+      "label": "File:Manchu women being sold hair ornaments. John Thomson. China, 1869. The Wellcome Collection, London.jpg固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1111187821"
+    },
+    {
+      "id": "cl-fg-qi-edition-commons-157256615",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "sourceId": "cl-fg-qi-source-commons",
+      "label": "File:诸侯朝服.新定三礼图.20卷.宋聂崇义集注.清康熙12年通志堂刊.1673年.png固定修订",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=976916001"
+    }
+  ],
+  "media": [
+    {
+      "id": "cl-fg-qi-media-met-39876-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-39876",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-39876-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP702334.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/39876",
+      "caption": "男子木雕像。18th–19th century。大都会艺术博物馆藏，馆藏号2015.500.6.29。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-39876-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-39876",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-39876-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP702335.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/39876",
+      "caption": "男子木雕像。18th–19th century。大都会艺术博物馆藏，馆藏号2015.500.6.29。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-42109-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-42109",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-42109-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/63_141_F.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42109",
+      "caption": "团花女子常服外衣。18th century。大都会艺术博物馆藏，馆藏号63.141。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-42109-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-42109",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-42109-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/63_141_B.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42109",
+      "caption": "团花女子常服外衣。18th century。大都会艺术博物馆藏，馆藏号63.141。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-42109-3",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-42109",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-42109-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/63_141_d1.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42109",
+      "caption": "团花女子常服外衣。18th century。大都会艺术博物馆藏，馆藏号63.141。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-42274-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-42274",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-42274-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/62_222_9.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42274",
+      "caption": "持烟管男子坐像。19th century。大都会艺术博物馆藏，馆藏号62.222.9。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-42558-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-42558",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-42558-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP160953.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42558",
+      "caption": "家族成员容像册。mid-19th century。大都会艺术博物馆藏，馆藏号52.209.3a–s。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-42558-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-42558",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-42558-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP160954.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42558",
+      "caption": "家族成员容像册。mid-19th century。大都会艺术博物馆藏，馆藏号52.209.3a–s。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-42558-3",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-42558",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-42558-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP160955.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/42558",
+      "caption": "家族成员容像册。mid-19th century。大都会艺术博物馆藏，馆藏号52.209.3a–s。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-48940-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-48940",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-48940-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/51_39_5_149653.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/48940",
+      "caption": "满族官员容像。17th or 18th century。大都会艺术博物馆藏，馆藏号51.39.5。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-49156-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-49156",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-49156-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP105303_CRD.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49156",
+      "caption": "康熙南巡图第三卷济南至泰山。datable to 1698。大都会艺术博物馆藏，馆藏号1979.5a–d。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-49156-3",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-49156",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-49156-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-18552-003.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49156",
+      "caption": "康熙南巡图第三卷济南至泰山。datable to 1698。大都会艺术博物馆藏，馆藏号1979.5a–d。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-49249-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-49249",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-49249-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DT8324.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49249",
+      "caption": "侍卫占音保像。dated 1760。大都会艺术博物馆藏，馆藏号1986.206。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-49453-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-49453",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-49453-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-25530-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/49453",
+      "caption": "赵之谦像。dated 1871。大都会艺术博物馆藏，馆藏号1986.267.30。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-50489-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-50489",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-50489-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/133151.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/50489",
+      "caption": "女子外褂。18th–early 19th century。大都会艺术博物馆藏，馆藏号30.75.1064。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-50684-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-50684",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-50684-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/54_27_5_O1.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/50684",
+      "caption": "满族女子头饰。late 18th century。大都会艺术博物馆藏，馆藏号54.27.5。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-50686-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-50686",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-50686-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/15_95_180_31276.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/50686",
+      "caption": "宫廷头饰。18th–19th century。大都会艺术博物馆藏，馆藏号15.95.180。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-50686-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-50686",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-50686-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/15_95_180_99497.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/50686",
+      "caption": "宫廷头饰。18th–19th century。大都会艺术博物馆藏，馆藏号15.95.180。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-50686-3",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-50686",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-50686-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/15_95_180_99498.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/50686",
+      "caption": "宫廷头饰。18th–19th century。大都会艺术博物馆藏，馆藏号15.95.180。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-51780-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-51780",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-51780-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-32938-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51780",
+      "caption": "女子容像。19th century。大都会艺术博物馆藏，馆藏号52.177.5。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-51783-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-51783",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-51783-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-32941-003.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/51783",
+      "caption": "男子容像。19th century。大都会艺术博物馆藏，馆藏号52.177.8。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-53526-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-53526",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-53526-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-44720-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/53526",
+      "caption": "康熙帝容像。18th century。大都会艺术博物馆藏，馆藏号42.141.2。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-53530-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-53530",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-53530-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-44724-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/53530",
+      "caption": "乾隆长女容像。Qing dynasty (1644–1911)。大都会艺术博物馆藏，馆藏号42.141.7。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-53535-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-53535",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-53535-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-32877-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/53535",
+      "caption": "男子容像（Hoshan）。19th century。大都会艺术博物馆藏，馆藏号42.141.12。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-53536-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-53536",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-53536-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-32878-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/53536",
+      "caption": "女子容像（Hoshan之妻）。19th century。大都会艺术博物馆藏，馆藏号42.141.13。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-60887-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-60887",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-60887-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1973_132_1_S3.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/60887",
+      "caption": "帽顶。Qing dynasty (1644–1911)。大都会艺术博物馆藏，馆藏号1973.132.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-60887-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-60887",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-60887-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1973_132_1_Tp.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/60887",
+      "caption": "帽顶。Qing dynasty (1644–1911)。大都会艺术博物馆藏，馆藏号1973.132.1。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-60887-3",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-60887",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-60887-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/1973_132_1_Bm.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/60887",
+      "caption": "帽顶。Qing dynasty (1644–1911)。大都会艺术博物馆藏，馆藏号1973.132.1。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-65013-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-65013",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-65013-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP104395_crd.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/65013",
+      "caption": "顺治帝观马技图卷。dated 1662。大都会艺术博物馆藏，馆藏号2002.328。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-65227-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-65227",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-65227-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/78670.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/65227",
+      "caption": "朝袍。18th century。大都会艺术博物馆藏，馆藏号30.75.107。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-65716-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-65716",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-65716-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/62_30_3_O1.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/65716",
+      "caption": "带孔雀翎男子夏朝冠。Qing dynasty (1644–1911)。大都会艺术博物馆藏，馆藏号62.30.3a, b。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-65716-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-65716",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-65716-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/62_30_3_O2.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/65716",
+      "caption": "带孔雀翎男子夏朝冠。Qing dynasty (1644–1911)。大都会艺术博物馆藏，馆藏号62.30.3a, b。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-669450-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-669450",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-669450-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP700759.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/669450",
+      "caption": "夫妇容像。late 18th–early 19th century。大都会艺术博物馆藏，馆藏号2015.75。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68511-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68511",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68511-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/85322.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68511",
+      "caption": "皇帝十二章袍。Qing dynasty (1644–1911), Kangxi period (1662–1722)。大都会艺术博物馆藏，馆藏号30.75.7。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68511-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68511",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68511-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/SC52752.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68511",
+      "caption": "皇帝十二章袍。Qing dynasty (1644–1911), Kangxi period (1662–1722)。大都会艺术博物馆藏，馆藏号30.75.7。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68511-3",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68511",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68511-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/SC53147.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68511",
+      "caption": "皇帝十二章袍。Qing dynasty (1644–1911), Kangxi period (1662–1722)。大都会艺术博物馆藏，馆藏号30.75.7。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68512-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68512",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68512-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/78675.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68512",
+      "caption": "朝袍。18th century。大都会艺术博物馆藏，馆藏号30.75.8。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68531-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68531",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68531-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/30_75_35_F.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68531",
+      "caption": "裙。18th century。大都会艺术博物馆藏，馆藏号30.75.35。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68563-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68563",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68563-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/30_75_82_F.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68563",
+      "caption": "裙。18th–19th century。大都会艺术博物馆藏，馆藏号30.75.82。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68563-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68563",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68563-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/30_75_82_O1.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68563",
+      "caption": "裙。18th–19th century。大都会艺术博物馆藏，馆藏号30.75.82。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68568-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68568",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68568-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/30_75_88_closed.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68568",
+      "caption": "裙。19th century。大都会艺术博物馆藏，馆藏号30.75.88。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68568-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68568",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68568-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/30_75_88_open.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68568",
+      "caption": "裙。19th century。大都会艺术博物馆藏，馆藏号30.75.88。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-68584-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-68584",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-68584-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/78775.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/68584",
+      "caption": "女子短衣。19th century。大都会艺术博物馆藏，馆藏号30.75.109。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-69062-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-69062",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-69062-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/35_84_3_F.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/69062",
+      "caption": "男子朝服袍。second half of the 19th century。大都会艺术博物馆藏，馆藏号35.84.3。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-69062-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-69062",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-69062-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/35_84_3_B.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/69062",
+      "caption": "男子朝服袍。second half of the 19th century。大都会艺术博物馆藏，馆藏号35.84.3。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-69062-3",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-69062",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-69062-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/35_84_3_d1.JPG",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/69062",
+      "caption": "男子朝服袍。second half of the 19th century。大都会艺术博物馆藏，馆藏号35.84.3。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-69674-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-69674",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-69674-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/132839.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/69674",
+      "caption": "礼服袍。19th century。大都会艺术博物馆藏，馆藏号44.79.2。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-69724-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-69724",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-69724-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP14498.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/69724",
+      "caption": "女子头饰。Qing dynasty (1644–1911), Guangxu period (1875–1908)。大都会艺术博物馆藏，馆藏号45.108.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-69725-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-69725",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-69725-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP14494.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/69725",
+      "caption": "满族女鞋。late 19th–early 20th century。大都会艺术博物馆藏，馆藏号45.108.2。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-69864-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-69864",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-69864-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/139901.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/69864",
+      "caption": "满族女子常袍。late 19th–early 20th century。大都会艺术博物馆藏，馆藏号47.136.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-69914-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-69914",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-69914-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/SC196412.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/69914",
+      "caption": "官帽。20th century。大都会艺术博物馆藏，馆藏号49.32.140a–e。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-70774-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-70774",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-70774-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/258810.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/70774",
+      "caption": "女子常袍。Qing dynasty (1644–1911)。大都会艺术博物馆藏，馆藏号1984.485.1。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-854220-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-854220",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-854220-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-35727-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/854220",
+      "caption": "着朝服与皮褂男子容像。late 18th–early 19th century。大都会艺术博物馆藏，馆藏号2021.324。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-894760-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-894760",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-894760-1.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-29955-001.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/894760",
+      "caption": "黄建元容像。undated, late nineteenth century。大都会艺术博物馆藏，馆藏号2023.300。主图。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-894760-2",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-894760",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-894760-2.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-29955-002.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/894760",
+      "caption": "黄建元容像。undated, late nineteenth century。大都会艺术博物馆藏，馆藏号2023.300。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-met-894760-3",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-met-894760",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-met-894760-3.webp",
+      "sourceUrl": "https://images.metmuseum.org/CRDImages/as/original/DP-29955-003.jpg",
+      "pageUrl": "https://www.metmuseum.org/art/collection/search/894760",
+      "caption": "黄建元容像。undated, late nineteenth century。大都会艺术博物馆藏，馆藏号2023.300。馆方其他角度或细部。",
+      "creator": "大都会艺术博物馆",
+      "license": "Public Domain",
+      "primary": false,
+      "sourceId": "cl-fg-qi-source-met"
+    },
+    {
+      "id": "cl-fg-qi-media-cma-95615-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-cma-95615",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-cma-95615-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1916.1331/1916.1331_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1916.1331",
+      "caption": "官员外褂。late 1700s。克利夫兰艺术博物馆藏，馆藏号1916.1331。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-cma"
+    },
+    {
+      "id": "cl-fg-qi-media-cma-95619-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-cma-95619",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-cma-95619-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1916.1335/1916.1335_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1916.1335",
+      "caption": "官员袍。late 1700s-early 1800s。克利夫兰艺术博物馆藏，馆藏号1916.1335。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-cma"
+    },
+    {
+      "id": "cl-fg-qi-media-cma-95645-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-cma-95645",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-cma-95645-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1916.1356/1916.1356_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1916.1356",
+      "caption": "汉族女子外衣。late 1800s。克利夫兰艺术博物馆藏，馆藏号1916.1356。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-cma"
+    },
+    {
+      "id": "cl-fg-qi-media-cma-133691-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-cma-133691",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-cma-133691-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/1956.306/1956.306_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/1956.306",
+      "caption": "汉族女子短衣。1880s。克利夫兰艺术博物馆藏，馆藏号1956.306。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-cma"
+    },
+    {
+      "id": "cl-fg-qi-media-cma-311962-1",
+      "createdAt": "2026-11-10T22:09:00.855107+00:00",
+      "updatedAt": "2026-11-10T22:09:00.855107+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-cma-311962",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-cma-311962-1.webp",
+      "sourceUrl": "https://openaccess-cdn.clevelandart.org/2019.82/2019.82_print.jpg",
+      "pageUrl": "https://clevelandart.org/art/2019.82",
+      "caption": "祖先合像。1796–1820。克利夫兰艺术博物馆藏，馆藏号2019.82。主图。",
+      "creator": "克利夫兰艺术博物馆",
+      "license": "CC0",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-cma"
+    },
+    {
+      "id": "cl-fg-qi-media-mia-610-1",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-mia-610",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-mia-610-1.webp",
+      "sourceUrl": "https://img.artsmia.org/web_objects_cache/000000/600/10/610/100721_mia341_140340_full.jpg",
+      "pageUrl": "https://collections.artsmia.org/art/610",
+      "caption": "满族女子常服袍。1875—1908年。明尼阿波利斯艺术博物馆藏，馆藏号41.74.7。",
+      "creator": "Minneapolis Institute of Art",
+      "license": "Public Domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-mia"
+    },
+    {
+      "id": "cl-fg-qi-media-commons-3851577-1",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-commons-3851577",
+      "kind": "scan",
+      "file": "media/clothing/fg-qi-commons-3851577-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Prosperous_Suzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1111094095",
+      "caption": "姑苏繁华图卷。原作与再摄版本依来源说明，逐图许可照录。",
+      "creator": "Xu Yang",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-commons"
+    },
+    {
+      "id": "cl-fg-qi-media-commons-46598273-1",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-commons-46598273",
+      "kind": "scan",
+      "file": "media/clothing/fg-qi-commons-46598273-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Kangxi_Emperor%27s_Southern_Inspection_Tour%2C_Scroll_7%2C_Wuxi_to_Suzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1258402984",
+      "caption": "康熙南巡图第七卷无锡至苏州。原作与再摄版本依来源说明，逐图许可照录。",
+      "creator": "Wang Hui (Chinese artist, 1632-1717)",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-commons"
+    },
+    {
+      "id": "cl-fg-qi-media-commons-56702438-1",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-commons-56702438",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-commons-56702438-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mandarin_and_son._John_Thomson._China%2C_1869._The_Wellcome_Collection%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1209447258",
+      "caption": "晚清官员与儿子照片。原作与再摄版本依来源说明，逐图许可照录。",
+      "creator": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "license": "CC BY-SA 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-commons"
+    },
+    {
+      "id": "cl-fg-qi-media-commons-56702444-1",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-commons-56702444",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-commons-56702444-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Manchu_lady_having_her_hair_styled._John_Thomson._China%2C_1869._The_Wellcome_Collection%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1108251002",
+      "caption": "晚清满族女子梳发照片。原作与再摄版本依来源说明，逐图许可照录。",
+      "creator": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "license": "CC BY-SA 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-commons"
+    },
+    {
+      "id": "cl-fg-qi-media-commons-56702701-1",
+      "createdAt": "2026-11-10T22:10:18.402033+00:00",
+      "updatedAt": "2026-11-10T22:10:18.402033+00:00",
+      "importBatchId": "cl-fg-qi-batch-v1",
+      "objectId": "cl-fg-qi-artifact-commons-56702701",
+      "kind": "photo",
+      "file": "media/clothing/fg-qi-commons-56702701-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Manchu_women_being_sold_hair_ornaments._John_Thomson._China%2C_1869._The_Wellcome_Collection%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=1111187821",
+      "caption": "晚清满族女子购买发饰照片。原作与再摄版本依来源说明，逐图许可照录。",
+      "creator": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "license": "CC BY-SA 4.0",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-commons"
+    },
+    {
+      "id": "cl-fg-qi-media-commons-157256615-1",
+      "createdAt": "2026-11-10T23:14:15.106584+00:00",
+      "updatedAt": "2026-11-10T23:14:15.106584+00:00",
+      "importBatchId": "cl-fg-qi-commons-supplement-v2",
+      "objectId": "cl-fg-qi-artifact-commons-157256615",
+      "kind": "scan",
+      "file": "media/clothing/fg-qi-commons-157256615-1.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E8%AF%B8%E4%BE%AF%E6%9C%9D%E6%9C%8D.%E6%96%B0%E5%AE%9A%E4%B8%89%E7%A4%BC%E5%9B%BE.20%E5%8D%B7.%E5%AE%8B%E8%81%82%E5%B4%87%E4%B9%89%E9%9B%86%E6%B3%A8.%E6%B8%85%E5%BA%B7%E7%86%9912%E5%B9%B4%E9%80%9A%E5%BF%97%E5%A0%82%E5%88%8A.1673%E5%B9%B4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "pageUrl": "https://commons.wikimedia.org/w/index.php?oldid=976916001",
+      "caption": "清康熙通志堂刻新定三礼图诸侯朝服图。制作年代与图像版本依文件页说明。",
+      "creator": "Nie Chongyi 聂崇义",
+      "license": "Public domain",
+      "primary": true,
+      "sourceId": "cl-fg-qi-source-commons"
+    }
+  ],
+  "batches": [
+    {
+      "id": "cl-fg-qi-batch-v1",
+      "importedAt": "2026-11-10T22:09:00.855107+00:00",
+      "method": "逐项读取馆方官方API，核对馆藏号、题名、年代、材质、公有领域标记及取图地址；保留响应SHA-256。AI辅助翻译题名与材质，不作服饰归类或看图推断，不建立例见关系。",
+      "inputs": {
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/39876": "71061b15f3b06f968f32e237607dc41fd5505c675dfdc18f937251c1d716794b",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/42109": "2dcb849b5e181cc62ffaade9024f7fa594c27771f439d841050765119a3b03ed",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/42274": "f5ec9917e054585cb906cf2d633b55e006cc5ccd4b2ef173d81251e5f8c39ca3",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/42558": "54f3a61412b4514f339a38333ee13581abb423a0eb9bab38854807b254a79415",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/48940": "3a11cc89cb4232dfa1dfa2047fc6c84cc22ccd212327bee798ec10fa3d93a24e",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/49156": "8aa0bc3c01cd5b93e2c8a1a8b7c64964956483eeb728cd1491fed672e3bfc711",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/49249": "83564adc6d2eaad4bdcbe474acbe0132987c6ef69005d718b57ade848bc9dde2",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/49453": "c8fec610bec62e63c374d61f5670949541f2bab0199adc447b61dd898caa2810",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/50489": "7a2fbaffcb14a638c19e95f691fc56540e9760b1ed4edb4b34d3e8f264238699",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/50684": "5ea33245838eb9f1535081da4edf4481a66e543a155ffb4ee28eb8cd8c600061",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/50686": "fc8cf638cc71a98bbd1466ed1c7d396dc75e4498347951345bdb34db291cfc2e",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/51780": "88a0260f82d17793601a38e63cbe5549f31e4aaf91e14bf35be2beecef340af8",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/51783": "ed0776536afa3ab8d07a0b85ceda7e046b5c9ebf62cc870d804c52a7d4ca4a09",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/53526": "b2a421d2d72733b0cba089f82487406a09703aabb4435237e093ff0f4cceb00f",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/53530": "0d3d0c77cb4a813a3065fdfdb50ff14ad648897d66c96342fc1d89739f58cbf2",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/53535": "1f7e7285b4e3a491333e18feabe2458c8be08b122605225dc7b853daa64e616b",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/53536": "d1ee05f95eff50173f71b89cf4364982e99e5c4561784a55378dbee57f3c2539",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/60887": "8a7d4fd059b8ada10098ccab581c4e99cbe4c9e2f0d1b190969d21e677ed9adc",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/65013": "a84ebc60c8d645ba92c98193d1e2cb9db56419f9264bc543c12216d002052411",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/65227": "e84f01292d7474d24b29a78414f08a4c7a0c6e764e8b445db8a871df725e0fbe",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/65716": "5f8a61971f2e378a5cba303e3f0fccf10cb4f956d9ba2e26e4ed2086248d4c34",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/669450": "754419001694f227e3b8d6f38dbc83b57fa0015b6c10bda9149ddaa161745f62",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/68511": "65536a44b4a3909228e25ff1e0c55dba4cfff562cb18410e968bf43b2f478804",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/68512": "e5d4386610536d9d7bcfaa2dfa5e93855592370998d74bc697ec8a10435462b9",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/68531": "828d3e5755fd85bc9695e3b96fd2eac8b6704f900234da37bacac97933b72b07",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/68563": "8ae4ec7861184b9f29f3085a03070c8ebf7edee734de3cb7f2d6fa56f3e22ae6",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/68568": "252f6d6517b29f7dfe70c25bc4ed16e641a250e4037fcac8d2ffe350d28e41a4",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/68584": "fe98b3d9f99b135c0c35ad27db79410c373a545a1a44402ead84bd35d75f6855",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/69062": "6fabd170a6278f9528eb1fe83f0f5f1e2e55d705b87915b392fbf5cd0e58e7cb",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/69674": "07772adce66134b3345ba1cdedeba97bce5184b22c527245e02671043bd83521",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/69724": "c014eae3c609a1b0f32f7483e751e7323798aa09f6dea6127ac6eb3504465579",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/69725": "9656d91ce5eb33cfa6801fd128e70e5f11fd0e9ce334b0c032d6371276bdebd5",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/69864": "944310c6bd326ded9a93149f0646add56ae8c086b58249d82b86471838083270",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/69914": "db3f441e480ee9dd070a2247682a49ce5dc846722bc4f56ff3e8db2cf268218c",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/70774": "676199020f2ea23dc215e8ca751f67dbd5cb6edba5319a9e0131cec9888dfb08",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/854220": "41067e6b89c903d3c7c8dc313388b05f539ca0375db33928a684bef89d95d886",
+        "https://collectionapi.metmuseum.org/public/collection/v1/objects/894760": "070390365cebfaf6be2daaebb0b93ea2bb25ae4574c495c376b962effff1e47b",
+        "https://openaccess-api.clevelandart.org/api/artworks/1916.1331": "4cb9109d7b0916d4f1473bd33b62b5d8827de84f7cbb4db14f4c2e9e13afe9d7",
+        "https://openaccess-api.clevelandart.org/api/artworks/1916.1335": "a3fe5ae43b4b2cefa51e9714a6f1caf9fedf85f9e4df5a8db0d3809fd596e0d3",
+        "https://openaccess-api.clevelandart.org/api/artworks/1916.1356": "8fe95208ddcfc6dceda80f170d6300503f99a5fe2873564c2abe3b42576e9b6a",
+        "https://openaccess-api.clevelandart.org/api/artworks/1956.306": "2cdc8e299a8d755ae99edd8b5de13fa5d698bbdbb8466c437b7ebd7152483982",
+        "https://openaccess-api.clevelandart.org/api/artworks/2019.82": "49d7179d4c5fd9ce0f985439400745e720937b29d50dd8d097b21b0586b75de4",
+        "https://search.artsmia.org/id/610": "156a34dd094d55528b0d660afd158aba838c8d4e44f0cd6da7800a40a5863056",
+        "Commons metadata commons.json": "a356f1240b342cf8576622357cc294076e8b1b7aa3c61e6e83a448ca55d1ff5f",
+        "Commons metadata commons-extra.json": "c37ddbcd41e171b2e588edd21af86a5fac37a86f499e8d36c14d82abe679fdb6",
+        "retrieval aic-6775.headers": "2c923f983c2d4786cc83a665b7275ad3a2953f25e09bb097d62948916bf98786",
+        "retrieval aic-150753.error": "acc10e748dd156e1d7ff2eeec81891f5b86f0daf9e161ab512050caed8cc743d",
+        "retrieval jobs.json": "c72156fea196225c675237b13ab33dbf7339a264f52d2714d9595b9dcf120669",
+        "retrieval mia-610.json": "156a34dd094d55528b0d660afd158aba838c8d4e44f0cd6da7800a40a5863056",
+        "retrieval aic-150753.headers": "c9990122faef319151c69d09ca0655e239aafd2f19f592275c3432cab09ae91b",
+        "retrieval aic-151599.error": "2cb92a16a8ce88ca19b65bb66dfc23a1a4b58f9399249d86c7de40b9fa0d5ac3",
+        "retrieval mia-610.html": "a1c2167b56695341f3f5896e9a892616a2edb4690ebbf85cfa034558d3cf0974",
+        "retrieval aic-47257.headers": "4bb2b918de40850a8eb3e4fa41244e2bd0ba23cd49071c1c95c5ed61e33538c9",
+        "retrieval aic-6775.error": "213d9ad3e07c58830c5fdf37d61f71618d49e490379e7dbff1201a20e68e7d3c",
+        "retrieval mia-bundle.js": "81fd457cbfaf3dad38a156131ee4734e5e8ad01e20b9943e4002fd3fa8fae5c1",
+        "retrieval aic-10495.error": "53822490fba54a8237a782ad688117b351bf437ec99bf201d0d0449d1a763eaf",
+        "retrieval aic-10495.headers": "d01aff1a807cee050aed9b1c4a26e1a9bc151cf01e35ae38d466def83096cc5c",
+        "retrieval aic-151599.headers": "fe360696677ebea1c137158c701ad94c6e4c706b8566f24d62dd4af0c97d9568",
+        "retrieval search-2.json": "4515900d0d7981a7f3e261ffdacdf8e44224e08a3c8fa121af5dd85a8c4324c2",
+        "retrieval search-1.json": "d86a917be0dff26ce4d2f12e259bb2a9c06784d5d43d68fdaca5414a768df0b9",
+        "retrieval commons-extra.json": "c37ddbcd41e171b2e588edd21af86a5fac37a86f499e8d36c14d82abe679fdb6",
+        "retrieval aic-47257.error": "5825783fcf66edca1fed11a405b5981c3cb35faf9192cf2bad5d8422f0d6bda4",
+        "retrieval commons.json": "a356f1240b342cf8576622357cc294076e8b1b7aa3c61e6e83a448ca55d1ff5f",
+        "retrieval aic-55631.error": "0266ff710825d632cb42a13d5dbb29e4f975979db9e5ed276825d1debbdd6386",
+        "retrieval aic-55631.headers": "2c182ce989226f7e66cf3eaff3babe8e752e13f2549c8d1293b6ccd188618fae",
+        "retrieval search-0.json": "a46698ec586925aa4d71d224562a9d26d9d023f33b9a7a11e4100dcd9c766bc5",
+        "processed WebP media/clothing/fg-qi-met-39876-1.webp": "9770fe6c4cbc6a06394ba964de7edc9b29bc5a7046c2e28e5af94ad4dc7667e9",
+        "processed WebP media/clothing/fg-qi-met-39876-2.webp": "a207fdc538302c2275dd9b9d9f1708aab2bcb69399afab19ceb6f923d5fac493",
+        "processed WebP media/clothing/fg-qi-met-42109-1.webp": "1d2ab78d88077cf4543792b51f99e897e006f92d4fc675d930fddf1c1eacff4f",
+        "processed WebP media/clothing/fg-qi-met-42109-2.webp": "997acef29e7060b2fbc56110707455da7651b73f9791019c0fa4428b544fc8b5",
+        "processed WebP media/clothing/fg-qi-met-42109-3.webp": "43e9bc42daa25bb247fd653d2a40bd6a19c14679b04ac1582163c7f2428abd4a",
+        "processed WebP media/clothing/fg-qi-met-42274-1.webp": "b8e8488edf9c864a6c8dbc34bfe6898ee54e8a5cc21d277867238cfcd121389e",
+        "processed WebP media/clothing/fg-qi-met-42558-1.webp": "1a4e453153843a2a4250bf7b31b3daef3f74135ffe154e914b159473dec01a42",
+        "processed WebP media/clothing/fg-qi-met-42558-2.webp": "761ee4de5410a6f3fc623962e60b6726484ebadcde737271401d2b6f82a9cbd4",
+        "processed WebP media/clothing/fg-qi-met-42558-3.webp": "62f25f28d6a6a61dbc3b5092699a8aa3a823b65831b9f06879f7808e4a6cf4cf",
+        "processed WebP media/clothing/fg-qi-met-48940-1.webp": "87b650a147894a46a7dcc9d31d237ab86d91710149a19ba61f610906a3ca0c68",
+        "processed WebP media/clothing/fg-qi-met-49156-1.webp": "1bb9f64208757a75c43c53325b198eb77f18635e9d244eac88fbf005bfaf29cb",
+        "processed WebP media/clothing/fg-qi-met-49156-3.webp": "274e7e5e44ef4fa0c8e00aab4318d812b2ba4c017fb8625ad3750afcf5de0418",
+        "processed WebP media/clothing/fg-qi-met-49249-1.webp": "af5bc68e41008a8cc1d33adf2002f356871ecadbf37cf12747c5a9a58b719f68",
+        "processed WebP media/clothing/fg-qi-met-49453-1.webp": "0abe08962c89a21c959ad8788c0f5f3aa1dfa6666a8c8377b2cf6a8896998b6c",
+        "processed WebP media/clothing/fg-qi-met-50489-1.webp": "ed5809479ddf348f886b29f58ecf6c3f561e4def05e3312999ad09652a5dfe24",
+        "processed WebP media/clothing/fg-qi-met-50684-1.webp": "9077b1963e16f3a83cb33ac0e9a957533d2dd64721e9a1dd5d5f32e475854eec",
+        "processed WebP media/clothing/fg-qi-met-50686-1.webp": "27d8aee9542a70c253149ca06217f2efd3b248b8e282c84763fbb5707d439d45",
+        "processed WebP media/clothing/fg-qi-met-50686-2.webp": "def525d85cf7eb2ded72633f348a41f43228b68bf46115258daa17f3831b89be",
+        "processed WebP media/clothing/fg-qi-met-50686-3.webp": "c528d52c5f118a7bbb9d503da6054e91ded92a2129814eb2474473aebe9e9f4e",
+        "processed WebP media/clothing/fg-qi-met-51780-1.webp": "39ae527030c04753670652ec0acfc4d64bfd1c3c34abf107f2ded0ebfeb242ef",
+        "processed WebP media/clothing/fg-qi-met-51783-1.webp": "d505f2f3dc0607331e81470194225442c87270bd1032a8e60e39acf4ed51b117",
+        "processed WebP media/clothing/fg-qi-met-53526-1.webp": "d4771d338485b2dbfd5fb7933beaa75e692fcfc0ac2cf03425a84b2bbdd897b6",
+        "processed WebP media/clothing/fg-qi-met-53530-1.webp": "9df268f16e219f0239ef3b8bc5f92bfe88f766da20d6577c3dbb3ebe680e7768",
+        "processed WebP media/clothing/fg-qi-met-53535-1.webp": "8a05636129fc4e7c0abe54bb6f308c0af73d6db9c0cc4b1f6a73d749872c3de0",
+        "processed WebP media/clothing/fg-qi-met-53536-1.webp": "591f920a85ba674966e2eda290dfbdd2ab8cb2caff62350714c7eab5af94c5ed",
+        "processed WebP media/clothing/fg-qi-met-60887-1.webp": "6d598f2844dc6158c5797d1730d5f99efdcbb147b62db36580ec645fadc7e72e",
+        "processed WebP media/clothing/fg-qi-met-60887-2.webp": "01624f990ccc3afec17548e8dbf51c58c57ee5311384c6e20b8471a20be3ec31",
+        "processed WebP media/clothing/fg-qi-met-60887-3.webp": "4ee368e6276118c387f78676dfd26e4044477c8279812922619c12e8ab698483",
+        "processed WebP media/clothing/fg-qi-met-65013-1.webp": "eacd1d3ac0583190e1a094af686774ed51ba1a22bbb7e01676c89ca74cd98bea",
+        "processed WebP media/clothing/fg-qi-met-65227-1.webp": "922cc06a2019f95f67faba6cb6c7e856d80452fa621e5da58961398849229b95",
+        "processed WebP media/clothing/fg-qi-met-65716-1.webp": "e3302c3eb550c46f31c60a2c744067770c890e16f8f70c0cf2d624e8786ac109",
+        "processed WebP media/clothing/fg-qi-met-65716-2.webp": "47fe14cdf8b59b6ca5b6760f505cd14cd08270a7d5ea52862e4e73e55dd09842",
+        "processed WebP media/clothing/fg-qi-met-669450-1.webp": "9d6ad4f5e3eb90463339543686148ba639a235fe7c7c2606d33d12b9000c00a9",
+        "processed WebP media/clothing/fg-qi-met-68511-1.webp": "01655c205ea42ddfaae439c6f9f24fa3d25ab7b7a69220b12410af82b6694ccb",
+        "processed WebP media/clothing/fg-qi-met-68511-2.webp": "806b35ba999acf03115b8bf644921ba90ec1530eecede504d9fcf1a7dd75ddaf",
+        "processed WebP media/clothing/fg-qi-met-68511-3.webp": "17cc101dd52dd8cfbe42e15e6e638bdc51f39e641d8edb72fa322c66efb28223",
+        "processed WebP media/clothing/fg-qi-met-68512-1.webp": "e450e85634ff30dff6fc821e8c84c47eaf0a02dbdf21abcf17299c29bc7f770c",
+        "processed WebP media/clothing/fg-qi-met-68531-1.webp": "884e6d92889076a09015c0c0b5a5fdaf55317d59c2d9968c02584247ea24b9ba",
+        "processed WebP media/clothing/fg-qi-met-68563-1.webp": "2952ba53390ee5eef20391977c0b7e2702d6ee355e444bc63dbf1f0e0fdc0a34",
+        "processed WebP media/clothing/fg-qi-met-68563-2.webp": "1f395e58ca1712055eec9e5c901b3a386df9625f76a29653f11e970671890136",
+        "processed WebP media/clothing/fg-qi-met-68568-1.webp": "0c8689581eb1ff210f97c4dab7d87dd86ce2b13e29b9325b5d27272526adcf74",
+        "processed WebP media/clothing/fg-qi-met-68568-2.webp": "4011902792f771bc64075f795264c8a35ff154a33f04e303926cfb536ceafb8a",
+        "processed WebP media/clothing/fg-qi-met-68584-1.webp": "e42504063a9406546b11a25c1b79b516a17f6a69356f519a7043fd599695677c",
+        "processed WebP media/clothing/fg-qi-met-69062-1.webp": "dc9da5a25c341079b1940e799b94df1fbb3fa8491990516c34a50fddc19bcfe4",
+        "processed WebP media/clothing/fg-qi-met-69062-2.webp": "2edec585245e952a39bc597734497ab1ca38d3328ddb76abe45989ecd1956e21",
+        "processed WebP media/clothing/fg-qi-met-69062-3.webp": "ace6328e4d45f68efbf8584d755e0b412773af0e86280763bda1e0028828cc0b",
+        "processed WebP media/clothing/fg-qi-met-69674-1.webp": "77b625f6748bf82223a5c4c2152dbc38833e6ee869249e39b7ee41777f6a27a3",
+        "processed WebP media/clothing/fg-qi-met-69724-1.webp": "603072becbeafe71ad1121360ff47d3d60bca7f72a04a325f5150e4b7094a72b",
+        "processed WebP media/clothing/fg-qi-met-69725-1.webp": "3bcad7bdc1fe6bb76e3b5aaebe2a864ed07a528d07b70f49d86181c82d7076e9",
+        "processed WebP media/clothing/fg-qi-met-69864-1.webp": "8a6969a57676c4c55dc388f9a88f03ff7ad2c3a52baea905179eec9bc3ef3bbd",
+        "processed WebP media/clothing/fg-qi-met-69914-1.webp": "4453815ff73253186b88b38b4025ade7fc30997da6152ab045a1f056879bcc99",
+        "processed WebP media/clothing/fg-qi-met-70774-1.webp": "caf9b9e388b9cb9ec957f74bd5d87e8014c9b2e4d025265f8f523277afb91744",
+        "processed WebP media/clothing/fg-qi-met-854220-1.webp": "fc47d67f1f8cc78de5b5ee9d285c49d8cc36c1bab22d36eab1d81046d25f6211",
+        "processed WebP media/clothing/fg-qi-met-894760-1.webp": "5df6ce5f1613e2716dbf372d4169136600832fa242c72905ffce2eb10479c5f5",
+        "processed WebP media/clothing/fg-qi-met-894760-2.webp": "720af2e465bfd17c3e7bb385aac0bb11ee34ee0a85057696259eb6051cf5bc93",
+        "processed WebP media/clothing/fg-qi-met-894760-3.webp": "0ddf8ee63eb0669449696b49f53503ee1d2f54aecf1f552c01b8b51feffea5ac",
+        "processed WebP media/clothing/fg-qi-cma-95615-1.webp": "f21faa4a623ab1f55fc46766880b9769215c3d9c7a158ea0219612c1402d7809",
+        "processed WebP media/clothing/fg-qi-cma-95619-1.webp": "d138c853482dee043b139078db387fad46b57da97423cb01c2031afd3ad63f4e",
+        "processed WebP media/clothing/fg-qi-cma-95645-1.webp": "4f6549222ed7dc9567c8a533655fc0198da6a55ccade98fd54350c61190f88af",
+        "processed WebP media/clothing/fg-qi-cma-133691-1.webp": "443cbb965827b814d160dba7f8d8064c11b0dc6c02750b5123d549991604812f",
+        "processed WebP media/clothing/fg-qi-cma-311962-1.webp": "94e1a1dad6c6d71df6fb0920093a007934dc45a5695bb33504fc9489fb47ebd4",
+        "processed WebP media/clothing/fg-qi-mia-610-1.webp": "c35424f311be2b98fd09e362f2154eb85d4fc129a7cbda2bedae403255dafdbc",
+        "processed WebP media/clothing/fg-qi-commons-3851577-1.webp": "4cfdeda5a335eb4b25b93ec75a9e78d63bded75cbaa3fa0fe0fb18b9416fe348",
+        "processed WebP media/clothing/fg-qi-commons-46598273-1.webp": "f9f9ec5afa7a40c103ee1bb08fd4a61b7b5143fdba5ed3643321ea27501b4f59",
+        "processed WebP media/clothing/fg-qi-commons-56702438-1.webp": "0eb5fb30abecdbbc1e90a387597cbcd7ac296d18d97290a27b7bbf32275ecea4",
+        "processed WebP media/clothing/fg-qi-commons-56702444-1.webp": "e9c2f153a3049b186079b49b674ef8d56863a15a852102e9df6f75fb56df65b3",
+        "processed WebP media/clothing/fg-qi-commons-56702701-1.webp": "7a61f580083d9411a1e146260ad4bb79fb110ca117a9f8b3e0a06417dc78f903"
+      },
+      "note": "第六批清49件逐项核对：Met37件/CMA5件记录与许可已核，AIC6件官方API403逐件记原因；MIA610另按官方图像服务核验。未取得确切出土地著录和点位，不加足迹。馆方API未提供可引用的衣着正文，不采未经人工复核的图片替代文字。"
+    },
+    {
+      "id": "cl-fg-qi-commons-supplement-v2",
+      "importedAt": "2026-11-10T23:14:15.106584+00:00",
+      "method": "补核清单末尾候选，逐文件读取固定版本、许可和元数据；AI辅助著录材料说法，无服饰关系。",
+      "inputs": {
+        "Commons metadata-4.json": "8c51c4ba80eaf518b15fea2ece49954569b1e87860f64144db5c947c6e029544",
+        "WebP media/clothing/fg-qi-commons-157256615-1.webp": "4463068676003eec96ad32912ab458317cad0f8488a2e207fb94aca616c9f611",
+        "Candidate query search-final-0.json": "24a56c10b238ae997a4ff023dfe2f8c103dc91e6ff3cc9b6f9931f591d231ab5",
+        "Candidate query search-final-1.json": "da4bff04619e159be8607eaa34b3ea311951a5fae212b07f074ef88f5e0ec83e",
+        "Candidate query search-final-2.json": "b2b1ba4fdf08e14cc8b00e069492d2e8709c057291cd35a40857c3fb0cd397dd",
+        "Candidate query search-final-3.json": "d52b5c8551fbc876a03b9c5d66e4053b237cacd264c4811135d5591afc2d7158",
+        "Candidate query search-final-4.json": "a08d5448d04578301f518a87fbfad30092f549b86029dff4bb8ed8a255f1d6fa",
+        "Candidate query search-final-5.json": "265b39f7ea13ef0f2db9805ef52e4ab3281d4d797e09493fb68f7da21376d925",
+        "Candidate query search-final-6.json": "5fd0759d3da5463a835172039a086a171cd77cde932b0defa4fdbe173632de8d",
+        "Candidate query search-final-7.json": "ded2616f74b1c568f08dc53684a99136ce1907adc6f324899a50357f1f315b07"
+      },
+      "note": "按原时期PR补核候选，未核馆号与详细材质保持未知；目视检查只确认图片对应题名及完整度，不据图判断衣着。"
+    }
+  ]
+}
