@@ -6212,6 +6212,12 @@
       "scope": "上起礼书所记的上衣下裳与冕服，下至清代的袍褂、旗装与朝服。六列分别是男子的衣、自北方传入的衣着、朝廷在衣冠上的表态、女子的衣着、首服和服制；同一列自上而下只表示先后，不表示前者演变为后者，演变与影响另用连线，只连材料明说的。各节的图像取自开放馆藏与维基共享资源，归到哪一节是本库看图所作的判定。织造与纹样不在这棵树上。",
       "order": 1,
       "plate": "media/plates/clothing.webp",
+      "film": {
+        "title": "衣冠",
+        "src": "media/film/yiguan.mp4",
+        "subtitles": "media/film/yiguan.zh.vtt",
+        "poster": "media/film/yiguan.jpg"
+      },
       "nodes": [
         {
           "id": "n-yishang",

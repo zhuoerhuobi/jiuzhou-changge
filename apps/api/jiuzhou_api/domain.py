@@ -477,6 +477,15 @@ class TopicNode(Contract):
         return self
 
 
+class TopicFilm(Contract):
+    """A short film made for a topic: art layer, played from the topic header."""
+
+    title: str = Field(min_length=1)
+    src: str = Field(min_length=1, description="视频文件路径")
+    subtitles: str | None = Field(default=None, description="WebVTT 字幕路径")
+    poster: str | None = Field(default=None, description="未播放时的静帧路径")
+
+
 class Topic(Record):
     """A topic under the civilisation lens. Its tree edges are the evolved_into / influenced
     relations between its nodes' objects, so the tree is a curated view over the shared graph;
@@ -489,6 +498,7 @@ class Topic(Record):
     year: int | None = Field(default=None, description="打开专题时的页面纪年，无公元0年")
     order: int | None = Field(default=None, ge=0, description="文明首页排列顺序")
     plate: str | None = Field(default=None, description="图版图片路径")
+    film: TopicFilm | None = Field(default=None, description="专题短片，点图版播放")
     object_ids: list[Identifier] = Field(default_factory=list)
     sections: list[TopicSection] = Field(default_factory=list)
     nodes: list[TopicNode] = Field(default_factory=list)

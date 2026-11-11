@@ -20,6 +20,16 @@
 /* ---------- 专题页眉与文章 ---------- */
 .topic header { padding-top: 20px; }
 .topic-plate { display: block; width: 100%; max-height: 132px; object-fit: cover; margin-bottom: 14px; mix-blend-mode: multiply; border-bottom: 1px solid var(--rule-strong); }
+/* 题图可点：右下角一方“影”印，点开是短片 */
+.topic-film { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.topic-film .red-seal { position: absolute; right: 12px; bottom: 26px; transition: transform var(--dur-fast); }
+.topic-film:hover .red-seal { transform: scale(1.12); }
+.film-backdrop { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 24px; background: rgba(18, 14, 10, 0.9); animation: ink-in var(--dur-ink) ease-out; }
+.film { position: relative; width: min(1280px, 100%); }
+.film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0d0b09; box-shadow: var(--shadow-float); }
+.film video::cue { font: 400 0.9em/1.5 var(--font-song); color: #f1e7d0; background: rgba(18, 14, 10, 0.55); }
+.film-close { position: absolute; right: -4px; top: -38px; color: #cfc4ad; }
+.film-close:hover { color: #fff; }
 .topic-question { margin: 0; font: 400 var(--text-xl)/1.6 var(--font-kai); color: var(--ink); }
 .topic-summary { margin: 8px 0 0; max-width: 46em; font: 400 var(--text-sm)/1.9 var(--font-song); color: var(--ink-2); }
 .topic-actions { display: flex; align-items: center; gap: 16px; margin-top: 14px; }

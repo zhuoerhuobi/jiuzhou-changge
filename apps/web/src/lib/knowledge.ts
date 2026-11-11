@@ -512,9 +512,10 @@ export interface TopicNode {
   id: string; kind?: 'object' | 'question'; objectId?: string | null; title?: string; text: string;
   lane: number; main?: boolean; year?: number | null; attach?: string[]; figure?: string | null; plate?: string | null; claimIds: string[];
 }
+export interface TopicFilm { title: string; src: string; subtitles?: string | null; poster?: string | null }
 export interface Topic {
   id: string; title: string; researchQuestion: string; summary: string; scope: string; year?: number | null;
-  order?: number | null; plate?: string | null; objectIds: string[]; sections: TopicSection[]; nodes: TopicNode[]; lanes?: string[]; authoring: Authoring;
+  order?: number | null; plate?: string | null; film?: TopicFilm | null; objectIds: string[]; sections: TopicSection[]; nodes: TopicNode[]; lanes?: string[]; authoring: Authoring;
 }
 export interface TopicListing extends Topic { nodeCount: number; startYear: number | null; endYear: number | null }
 /** 对象图片：有 file 的存在站内，没有的是外部图文链接。 */

@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { eraAt, type Chronology, type ObjectTypeRegistry } from '@/lib/catalog';
 import {
-  citationsOf, timeBounds, timeLabel, useTopics, type Claim, type Composition, type KnowledgeObject, type Media, type TopicListing, type TopicNode, type TopicView,
+  citationsOf, timeBounds, timeLabel, useTopics, type Claim, type Composition, type KnowledgeObject, type Media, type TopicListing, type TopicNode, type TopicView, type TopicFilm,
 } from '@/lib/knowledge';
 import { compactYear, spanLabel } from '@/lib/time';
 import { safeSourceUrl } from '@/lib/atlas';
 import { Page } from '@/ui/Page';
-import { EvidenceMark, Eyebrow, Seal, VariantMark } from '@/ui/marks';
+import { CrossIcon, EvidenceMark, Eyebrow, Seal, VariantMark } from '@/ui/marks';
 
 
 /** 一组主张及其出处，数据取自专题或导览的组合结果。 */
@@ -244,6 +244,23 @@ function TopicTree({ view, registry, year, eras, selected, onNode }: {
   </div>;
 }
 
+/** 专题短片：点题图弹出的播放窗。字幕是独立的轨道，可在播放器里关掉。 */
+function Film({ film, onClose }: { film: TopicFilm; onClose: () => void }) {
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+  return <div className="film-backdrop" onClick={onClose}>
+    <section className="film" role="dialog" aria-modal="true" aria-label={film.title} onClick={event => event.stopPropagation()}>
+      <button type="button" className="icon-button film-close" onClick={onClose} aria-label="关闭"><CrossIcon /></button>
+      <video src={`/${film.src}`} poster={film.poster ? `/${film.poster}` : undefined} controls autoPlay playsInline>
+        {film.subtitles && <track kind="subtitles" src={`/${film.subtitles}`} srcLang="zh" label="字幕" default />}
+      </video>
+    </section>
+  </div>;
+}
+
 /** 文明透镜：首页是专题图版；进入专题后，有树的显示专题树，有分节的显示文章。 */
 export function CultureLens({ registry, year, chronology, topicId, view, viewError, focusId, onTopic, onNode, onOpen, onYear, onClose }: {
   registry: ObjectTypeRegistry | null; year: number; chronology: Chronology | null; topicId: string; view: TopicView | null; viewError: boolean;
@@ -251,6 +268,7 @@ export function CultureLens({ registry, year, chronology, topicId, view, viewErr
 }) {
   const { data: listed, error } = useTopics(true);
   const [open, setOpen] = useState<number | null>(null);
+  const [playing, setPlaying] = useState(false);
   const topic = view?.topic.id === topicId ? view.topic : null;
   if (!topicId) {
     return <Page title="文明" onClose={onClose} className="is-gallery">
@@ -264,9 +282,15 @@ export function CultureLens({ registry, year, chronology, topicId, view, viewErr
   return <Page title={topic?.title || ''} onClose={onClose} className={topic?.nodes.length ? 'is-tree' : 'is-article'} back={{ label: '文明', onClick: () => onTopic('') }}>
     {viewError && <p className="lens-muted">这个专题暂不可读。</p>}
     {!topic && !viewError && <p className="lens-muted">正在展开专题…</p>}
+    {playing && topic?.film && <Film film={topic.film} onClose={() => setPlaying(false)} />}
     {topic && view && <article className="topic">
       <header className={topic.plate ? 'has-plate' : undefined}>
-        {topic.plate && <img className="topic-plate" src={`/${topic.plate}`} alt="" />}
+        {topic.plate && (topic.film
+          ? <button type="button" className="topic-film" onClick={() => setPlaying(true)} aria-label={`播放短片《${topic.film.title}》`}>
+            <img className="topic-plate" src={`/${topic.plate}`} alt="" />
+            <span className="red-seal red-seal-1" aria-hidden="true">影</span>
+          </button>
+          : <img className="topic-plate" src={`/${topic.plate}`} alt="" />)}
         <p className="topic-question">{topic.researchQuestion}</p>
         {topic.summary && <p className="topic-summary">{topic.summary}</p>}
         <div className="topic-actions">
