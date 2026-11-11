@@ -469,11 +469,11 @@ export interface TopicSection { title: string; text: string; claimIds: string[] 
 /** 专题树节点：对象节点带整理文字，问题节点是思辨的入口；year 只决定纵向位置。 */
 export interface TopicNode {
   id: string; kind?: 'object' | 'question'; objectId?: string | null; title?: string; text: string;
-  lane: number; main?: boolean; year?: number | null; attach?: string[]; claimIds: string[];
+  lane: number; main?: boolean; year?: number | null; attach?: string[]; figure?: string | null; claimIds: string[];
 }
 export interface Topic {
   id: string; title: string; researchQuestion: string; summary: string; scope: string; year?: number | null;
-  order?: number | null; plate?: string | null; objectIds: string[]; sections: TopicSection[]; nodes: TopicNode[]; authoring: Authoring;
+  order?: number | null; plate?: string | null; objectIds: string[]; sections: TopicSection[]; nodes: TopicNode[]; lanes?: string[]; authoring: Authoring;
 }
 export interface TopicListing extends Topic { nodeCount: number; startYear: number | null; endYear: number | null }
 /** 对象图片：有 file 的存在站内，没有的是外部图文链接。 */

@@ -456,6 +456,8 @@ class TopicNode(Contract):
         default=None, description="纵向位置的页面纪年；对象节点缺省取对象起年，无公元0年"
     )
     attach: list[Identifier] = Field(default_factory=list, description="问题节点所追问的节点")
+    figure: Identifier | None = Field(
+        default=None, description="代表图像所属的对象，树上的小图取它的主图")
     claim_ids: list[Identifier] = Field(default_factory=list)
 
     @model_validator(mode="after")
@@ -489,6 +491,8 @@ class Topic(Record):
     object_ids: list[Identifier] = Field(default_factory=list)
     sections: list[TopicSection] = Field(default_factory=list)
     nodes: list[TopicNode] = Field(default_factory=list)
+    lanes: list[str] = Field(
+        default_factory=list, description="各列的名称，按列号排列；有名称的树画出列线")
     authoring: Authoring
 
     @model_validator(mode="after")
@@ -496,4 +500,6 @@ class Topic(Record):
         check_page_year(self.year)
         if not self.sections and not self.nodes:
             raise ValueError("A topic needs sections or tree nodes")
+        if self.lanes and any(node.lane >= len(self.lanes) for node in self.nodes):
+            raise ValueError("Every node lane needs a lane name once lanes are named")
         return self

@@ -705,7 +705,8 @@ class KnowledgeStore:
         ])
         evidence = self.many("evidence", [eid for claim in claims for eid in claim["evidenceIds"]])
         editions = self.many("editions", [entry["editionId"] for entry in evidence])
-        pictured = {*node_ids, *exemplar_ids}
+        figure_ids = [n["figure"] for n in nodes if n.get("figure")]
+        pictured = {*node_ids, *exemplar_ids, *figure_ids}
         others: dict[str, list[dict[str, str]]] = {}
         for other in self.listing("topics"):
             if other["id"] == ident:
@@ -717,8 +718,9 @@ class KnowledgeStore:
         return {
             "topic": {**topic, "nodes": nodes},
             "years": {node["id"]: self.node_year(node) for node in nodes},
-            "objects": self.many("objects", [*topic["objectIds"], *node_ids, *exemplar_ids,
-                                             *[claim["subjectId"] for claim in claims]]),
+            "objects": self.many("objects", [
+                *topic["objectIds"], *node_ids, *exemplar_ids, *figure_ids,
+                *[claim["subjectId"] for claim in claims]]),
             "relations": relations, "claims": claims, "evidence": evidence, "editions": editions,
             "sources": self.many("sources", [entry["sourceId"] for entry in editions]),
             "media": [item for item in self.listing("media") if item["objectId"] in pictured],
