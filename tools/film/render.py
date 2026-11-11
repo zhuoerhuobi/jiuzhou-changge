@@ -70,7 +70,7 @@ def _film(job):
     if _es is None:
         _es = edit.entries()
     f, path = job
-    cv2.imwrite(path, edit.frame(_ctx, _es, f), [cv2.IMWRITE_JPEG_QUALITY, 96])
+    tmp = path + '.part.jpg'; cv2.imwrite(tmp, edit.frame(_ctx, _es, f), [cv2.IMWRITE_JPEG_QUALITY, 95]); os.replace(tmp, path)   # 写完整了才算数
     return f
 
 
@@ -116,14 +116,35 @@ if __name__ == '__main__':
                 row = tiles[r:r + a.cols]; row += [np.zeros_like(tiles[0])] * (a.cols - len(row)); rows.append(np.concatenate(row, 1))
             cv2.imwrite(a.out, np.concatenate(rows, 0), [cv2.IMWRITE_JPEG_QUALITY, 82]); sys.exit(0)
         f0, f1 = (int(a.span[0] * FPS), min(N, int(a.span[1] * FPS))) if a.span else (0, N)
-        fdir = a.film + '-frames'; shutil.rmtree(fdir, ignore_errors=True); os.makedirs(fdir)
-        jobs = [(f, os.path.join(fdir, '%06d.jpg' % (f - f0))) for f in range(f0, f1)]
-        with Pool(a.jobs, initializer=_init, initargs=(a.scale,)) as pool:
-            for k, _ in enumerate(pool.imap_unordered(_film, jobs, chunksize=24)):
-                if k % 600 == 0:
-                    print(k, '/', len(jobs), flush=True)
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(fdir, '%06d.jpg'), '-c:v', 'libx264', '-crf', '14', '-preset', 'medium', '-pix_fmt', 'yuv420p', a.film], check=True)
-        shutil.rmtree(fdir); print('film', len(jobs), 'frames ->', a.film); sys.exit(0)
+        # 逐镜缓存：每一镜的帧按“这一镜的写法 + 它所在那场的代码 + 公共代码 + 素材”的指纹存着，没动过的镜头不重渲。
+        import hashlib
+        here = os.path.dirname(os.path.abspath(__file__)); src = lambda n: open(os.path.join(here, n), 'rb').read()
+        common = hashlib.sha1(b''.join(src(n) for n in ('engine.py', 'stage.py', 'puppets.py', 'cast.py', 'horse.py', 'edit.py'))).hexdigest()
+        assets = hashlib.sha1(repr(sorted((n, os.path.getmtime(os.path.join(here, 'assets', n))) for n in os.listdir(os.path.join(here, 'assets')))).encode()).hexdigest()
+        bit = lambda e: repr((e['shot'], round(e['dur'], 3), [(round(x, 3), round(y, 3)) for x, y in (e['warp'] or [])], e.get('zoom'), e['into'], e.get('light'), e.get('out')))
+        jobs = []; plan = []; root = os.path.join(here, '.cache', '%g' % a.scale)
+        for i, e in enumerate(es):
+            g0 = e['f0']; g1 = es[i + 1]['f0'] if i + 1 < len(es) else N
+            key = hashlib.sha1('|'.join([common, assets, hashlib.sha1(src(e['shot'].split(':')[0] + '.py')).hexdigest(), bit(e), bit(es[i - 1]) if i else '', repr(es[i + 1]['into']) if i + 1 < len(es) else '']).encode()).hexdigest()[:16]
+            d = os.path.join(root, key); os.makedirs(d, exist_ok=True)
+            for g in range(max(g0, f0), min(g1, f1)):
+                p = os.path.join(d, '%05d.jpg' % (g - g0)); plan.append(p)
+                if not os.path.exists(p):
+                    jobs.append((g, p))
+        print('要渲染', len(jobs), '帧；缓存命中', len(plan) - len(jobs), '帧', flush=True)
+        if jobs:
+            with Pool(a.jobs, initializer=_init, initargs=(a.scale,)) as pool:
+                for k, _ in enumerate(pool.imap_unordered(_film, jobs, chunksize=24)):
+                    if k % 600 == 0:
+                        print(k, '/', len(jobs), flush=True)
+        lst = a.film + '.txt'; open(lst, 'w').write(''.join(f"file '{p}'\nduration {1 / FPS:.6f}\n" for p in plan))
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-r', str(FPS), '-c:v', 'libx264', '-crf', '16', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', a.film], check=True)
+        os.remove(lst); keep = {os.path.dirname(p) for p in plan}
+        if not a.span:                             # 用不上的旧缓存清掉
+            for d in os.listdir(root):
+                if os.path.join(root, d) not in keep:
+                    shutil.rmtree(os.path.join(root, d), ignore_errors=True)
+        print('film', len(plan), 'frames ->', a.film); sys.exit(0)
     os.makedirs(a.out, exist_ok=True)
     for scene in (a.scenes or ALL):
         _init(a.scale); total = sum(s['n'] for s in shots_of(scene))
