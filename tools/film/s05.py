@@ -41,10 +41,10 @@ def carrying(p, ph, amt, look=0.0, brush=0.0):
     return pose, dy
 
 
-def lady(fr, cam, x, pose, dy, k=None, depth=1.0, shade=None, opacity=1.0):
-    p = A['woman']; lay = actor(fr, p, cam, x, GROUND, pose, dy=dy, k=k, depth=depth, opacity=0)
+def lady(fr, cam, x, pose, dy, k=None, depth=1.0, shade=None, opacity=1.0, who=None, flip=False, ground=None):
+    p = who or A['woman']; g = GROUND if ground is None else ground; lay = actor(fr, p, cam, x, g, pose, dy=dy, k=k, depth=depth, opacity=0, flip=flip)
     q = p if k is None else resized(p, k)
-    hx, hy = q.point('fore_n', 0.5, 0.95, hip(p, x, GROUND, dy, k=k), pose)
+    hx, hy = q.point('fore_n', 0.5, 0.95, hip(p, x, g, dy, k=k), pose, flip)
     put(lay, A['basket'], cam, hx + 6, hy - 6, scale=0.42 * q.k / 0.56, anchor=(0.5, 0.08), depth=depth, rot=4 * math.sin(pose.get('upper_f', 0) / 8.0), shadow=(3, 4, 3, 0.3))
     if shade is not None:
         lay.rgb *= np.array(shade, np.float32)
@@ -77,19 +77,26 @@ def edict(ctx, t):
 
 
 def unmoved(ctx, t):
-    """5-5：印落在她脚边，她低头看了一眼，掸掸袖子，照旧往前走，还是小袖。"""
-    fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2 + 60 * ease(t, 0, 8), WH / 2 + 40, 1.12)
+    """5-5：街上。换了宽袖的官员站着，提篮的妇女走到他跟前停下，抬起手——窄袖挨着宽袖；镜头推近看这一对袖子。"""
+    fr = Canvas(ctx, opaque=DARK); near = ease(t, 3.2, 4.6)
+    cam = Cam(lerp(WW / 2 - 40, 935, near), lerp(WH / 2 + 40, 640, near), lerp(1.12, 1.72, near))
     cover(fr, A['street'], cam, depth=0.35)
-    go = 1 - ease(t, 1.5, 2.1) + ease(t, 4.2, 4.9)              # 走——停——再走
-    dist = 150 * sum((1 - ease(u * 0.02, 1.5, 2.1) + ease(u * 0.02, 4.2, 4.9)) * 0.02 for u in range(int(t / 0.02)))   # 路程跟着步子走：停下时不滑
-    x = 520 + dist
-    look = ease(t, 2.0, 2.6) * (1 - ease(t, 3.4, 4.0)); brush = ease(t, 2.9, 3.5) * (1 - ease(t, 3.9, 4.4))
-    for t0, sx in ((1.55, 930), (6.1, 720)):                   # 落在地上的印，比人小
-        off, dt = stamp(fr, A['seal'], t, t0, sx, GROUND + 22, size=170, cam=cam, flat=0.34)
-        shake(fr, (off[0] * 0.5, off[1] * 0.5))
-    pose, dy = carrying(A['woman'], 2 * math.pi * dist / 150.0 / 1.05, go, look=look, brush=brush)
+    xb = 1120 + 105 * t                                        # 远一点的街心，另一个妇女走过去，也是小袖
+    pose, dy = carrying(A['woman'], 2 * math.pi * t / 1.0, 1.0)
+    lady(fr, cam, xb, pose, dy * 0.8, k=0.47, depth=0.8, shade=(0.74, 0.76, 0.80), ground=GROUND - 46)
+    put(fr, A['hanguan'], cam, 1110, GROUND + 36, scale=0.60, shadow=(12, 14, 12, 0.4))          # 官员：新换的褒衣博带
+    go = 1 - ease(t, 2.3, 3.0)                                 # 走到他跟前，停下
+    dist = 150 * sum((1 - ease(u * 0.02, 2.3, 3.0)) * 0.02 for u in range(int(t / 0.02)))
+    x = 370 + dist; show = ease(t, 3.6, 4.6)
+    pose, dy = carrying(A['woman'], 2 * math.pi * dist / 150.0 / 1.05, go)
+    pos = hip(A['woman'], x, GROUND, dy)
+    reach(A['woman'], pose, 'f', (x + 175, pos[1] - 110 + 6 * math.sin(2.2 * t)), pos, amount=show)     # 抬起小臂：一只窄袖
+    pose['head'] = pose.get('head', 0) + 10 * show
     lady(fr, cam, x, pose, dy)
-    snow(fr, t, 0.6, seed=6)
+    if near > 0:                                               # 推近时四周压暗，只留两只袖子
+        gx, gy = ctx.grid(); d = ((gx / ctx.W - 0.5) / 0.30) ** 2 + ((gy / ctx.H - 0.52) / 0.42) ** 2
+        fr.rgb *= (1 - 0.45 * near * (1 - np.exp(-d * 1.2)))[..., None]
+    snow(fr, t, 0.6 * (1 - 0.6 * near), seed=6)
     return fr
 
 

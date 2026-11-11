@@ -99,7 +99,7 @@ def polo(ctx, t):
     bt = max(0.0, t - HIT); bx = 520 + 90 * HIT + 190 + 980 * bt; by = GROUND - 150 - 430 * bt + 340 * bt * bt
     follow = ease(t, HIT, HIT + 0.6) * (1 - ease(t, 4.0, 5.4))
     late = ease(t, 7.0, 8.4)
-    cam = Cam(lerp(x + 330, min(bx, x + 1150) - 100, follow) + 260 * late, WH / 2 + 30 - 30 * late, 1.06 - 0.06 * late)
+    cam = Cam(lerp(x + 330, min(bx, x + 1150) - 100, 0.42 * follow) + 260 * late, WH / 2 + 30 - 30 * late, 1.06 - 0.06 * late)
     dark = ease(t, 8.0, 11.5)
     field(fr, cam, t, depth=0.08, tint=(1 - 0.35 * dark, 1 - 0.48 * dark, 1 - 0.55 * dark))
     if t > 7.6:                                                 # 天边一线铁骑
@@ -115,8 +115,6 @@ def polo(ctx, t):
             mounted(fr, cam, xr, ph + 1.3 * (i + 1), 1.0, A['rb2'][key], depth=0.9, k=kk, shade=(0.84, 0.84, 0.84), ground=g)
     rp = {'upper_n': swing, 'fore_n': -18, 'torso': 6 + 8 * ease(t, HIT - 0.3, HIT)}
     mounted(fr, cam, x + 520 * max(0.0, t - 4.6), ph, 1.0, A['rb'], rp, extra=with_mallet, free=('n',))
-    xr = -420 + 90 * t + 360 * max(0.0, t - 1.4)
-    mounted(fr, cam, xr, ph + 2.6, 1.0, A['rb2']['red'], depth=1.08, k=1.12, shade=(0.9, 0.9, 0.9), ground=GROUND + 60)
     if HIT <= t < 6.0:
         put(fr, A['ball'], cam, bx, min(by, GROUND - 16), scale=0.7, anchor=(0.5, 0.5), rot=600 * t, shadow=(6, 10, 6, 0.4))
     put(fr, A['willow'], cam, 2300 - 620 * t, -360, scale=1.3, anchor=(0.5, 0.0), depth=1.6, shadow=None, blur=3.5)
