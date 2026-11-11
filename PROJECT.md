@@ -52,4 +52,4 @@
 | M4 文明专题 v0.6 | 文明下的专题树：节点即对象，可分叉合流，与地图、时间脊、卷宗相连 | 进行中：文字、服饰两个专题已上线，地图有文明印记，卷宗可回到专题 |
 | M5 质量与发布 v1.0 | 授权复核、修订撤回、备份恢复、发布回滚与运维 | 未开始 |
 
-M1 的方案与验收标准见 `docs/plans/m1-yuan-ming.md`，M2 见 `docs/plans/m2-early-ming.md`，M3 见 `docs/plans/m3-overview.md`。扩大规模时，宁可少收条目，也不降低对出处的要求。
+M1 的方案与验收标准见 `docs/plans/m1-yuan-ming.md`，M2 见 `docs/plans/m2-early-ming.md`，M3 见 `docs/plans/m3-overview.md`；M5 的架构与部署方案见 `docs/plans/m5-architecture.md`，尚未实施。扩大规模时，宁可少收条目，也不降低对出处的要求。
