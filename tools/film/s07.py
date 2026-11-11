@@ -76,7 +76,7 @@ def veils(ctx, t):
     def vis(i):
         t_in = (-1, T1 + 0.25, T2 + 0.25)[i]; t_out = (T1, T2, T3)[i] + 0.5
         return t_in <= t < t_out
-    hide = [h for i, h in enumerate(hats) if not vis(i)]
+    hide = [h for i, h in enumerate(hats) if not vis(i)] + ['hat_hu']      # 帷帽之后直接露髻：不再换胡帽，和旁白一致
     rp['op:hat_mili'] = rp.get('op:hat_mili', 1.0) * 0.93
     swap = ease(t, SW, SW + 0.9)                                  # 换装：一转身，已是男装
     if swap <= 0:
