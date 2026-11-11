@@ -81,7 +81,7 @@ def unmoved(ctx, t):
     fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2 + 60 * ease(t, 0, 8), WH / 2 + 40, 1.12)
     cover(fr, A['street'], cam, depth=0.35)
     go = 1 - ease(t, 1.5, 2.1) + ease(t, 4.2, 4.9)              # 走——停——再走
-    dist = 150 * (min(t, 1.8) - 0.3 * ease(t, 1.5, 2.1) * 0.6) + 150 * max(0.0, t - 4.55)
+    dist = 150 * sum((1 - ease(u * 0.02, 1.5, 2.1) + ease(u * 0.02, 4.2, 4.9)) * 0.02 for u in range(int(t / 0.02)))   # 路程跟着步子走：停下时不滑
     x = 520 + dist
     look = ease(t, 2.0, 2.6) * (1 - ease(t, 3.4, 4.0)); brush = ease(t, 2.9, 3.5) * (1 - ease(t, 3.9, 4.4))
     for t0, sx in ((1.55, 930), (6.1, 720)):                   # 落在地上的印，比人小

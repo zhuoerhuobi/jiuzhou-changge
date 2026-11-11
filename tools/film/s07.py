@@ -49,17 +49,22 @@ def field(fr, cam, t, depth=0.22, tint=None):
     cover(fr, A['back'], cam, depth=depth, shade=tint)
 
 
+VEIL = (6.8, 9.9, 12.8)
+
+
 def veils(ctx, t):
     """7-1：羃䍦、帷帽、胡帽，一层层变短。7-2：摘下帽子，换上翻领的窄袖袍。"""
     fr = Canvas(ctx, opaque=DARK); x = 640 + 70 * t; ph = 2 * math.pi * t / 1.25
-    near = ease(t, 8.0, 8.8)
+    T1, T2, NEAR = VEIL                                            # 两次换帽、推近的时刻（跟着旁白走）
+    T3 = NEAR + 1.2; SW = NEAR + 2.0
+    near = ease(t, NEAR, NEAR + 0.8)
     cam = Cam(x + lerp(230, 40, near), lerp(WH / 2 + 40, 560, near), lerp(1.12, 1.9, near))
-    season = ease(t, 0, 8)
+    season = ease(t, 0, NEAR)
     field(fr, cam, t, tint=(lerp(1.05, 0.94, season), lerp(0.96, 1.02, season), lerp(0.90, 1.04, season)))
-    stage_ = 0 if t < 2.7 else 1 if t < 5.3 else 2 if t < 9.2 else 3
+    stage_ = 0 if t < T1 else 1 if t < T2 else 2 if t < T3 else 3
     hats = ['hat_mili', 'hat_wei', 'hat_hu']
     rp = {}
-    for i, t0 in enumerate((2.7, 5.3, 9.2)):                    # 旧的一顶飞走，新的一顶落下
+    for i, t0 in enumerate((T1, T2, T3)):                    # 旧的一顶飞走，新的一顶落下
         if i < 3:
             u = (t - t0) / 0.5
             if 0 <= u < 1:
@@ -69,20 +74,20 @@ def veils(ctx, t):
             if 0 <= v < 1:
                 rp['off:' + hats[i + 1]] = (0, -240 * (1 - back(v))); rp['op:' + hats[i + 1]] = min(1.0, 2 * v)
     def vis(i):
-        t_in = (-1, 2.95, 5.55)[i]; t_out = (2.7, 5.3, 9.2)[i] + 0.5
+        t_in = (-1, T1 + 0.25, T2 + 0.25)[i]; t_out = (T1, T2, T3)[i] + 0.5
         return t_in <= t < t_out
     hide = [h for i, h in enumerate(hats) if not vis(i)]
     rp['op:hat_mili'] = rp.get('op:hat_mili', 1.0) * 0.93
-    swap = ease(t, 10.0, 10.9)                                  # 换装：一转身，已是男装
+    swap = ease(t, SW, SW + 0.9)                                  # 换装：一转身，已是男装
     if swap <= 0:
         mounted(fr, cam, x, ph, 0.0, A['ra'], rp, hide=hide)
     else:
         sxf = abs(math.cos(math.pi * swap)); who = A['ra'] if swap < 0.5 else A['rb']
-        rp2 = {'head': -8 * ease(t, 11.0, 11.6)}
+        rp2 = {'head': -8 * ease(t, SW + 1.0, SW + 1.6)}
         mounted(fr, cam, x, ph, 0.0, who, rp2, hide=hats)
         if 0.02 < swap < 0.98:
-            flash(fr, t, 10.0 + 0.45 * 0.9, dur=0.25, strength=0.35)
-    put(fr, A['willow'], cam, x + 900 - 150 * t, -330, scale=1.25, anchor=(0.5, 0.0), depth=1.7, shadow=None, blur=3.0, opacity=1 - near)
+            flash(fr, t, SW + 0.45 * 0.9, dur=0.25, strength=0.35)
+    put(fr, A['willow'], cam, x + 900 - 150 * t * 8.0 / NEAR, -330, scale=1.25, anchor=(0.5, 0.0), depth=1.7, shadow=None, blur=3.0, opacity=1 - near)
     motes(fr, t, 0.6)
     return fr
 
@@ -110,6 +115,8 @@ def polo(ctx, t):
             mounted(fr, cam, xr, ph + 1.3 * (i + 1), 1.0, A['rb2'][key], depth=0.9, k=kk, shade=(0.84, 0.84, 0.84), ground=g)
     rp = {'upper_n': swing, 'fore_n': -18, 'torso': 6 + 8 * ease(t, HIT - 0.3, HIT)}
     mounted(fr, cam, x + 520 * max(0.0, t - 4.6), ph, 1.0, A['rb'], rp, extra=with_mallet, free=('n',))
+    xr = -420 + 90 * t + 360 * max(0.0, t - 1.4)
+    mounted(fr, cam, xr, ph + 2.6, 1.0, A['rb2']['red'], depth=1.08, k=1.12, shade=(0.9, 0.9, 0.9), ground=GROUND + 60)
     if HIT <= t < 6.0:
         put(fr, A['ball'], cam, bx, min(by, GROUND - 16), scale=0.7, anchor=(0.5, 0.5), rot=600 * t, shadow=(6, 10, 6, 0.4))
     put(fr, A['willow'], cam, 2300 - 620 * t, -360, scale=1.3, anchor=(0.5, 0.0), depth=1.6, shadow=None, blur=3.5)
@@ -133,7 +140,7 @@ def polo(ctx, t):
     return fr
 
 
-SHOTS = [('7-1', 8.0, veils, {'fade_in': 0.5}),
-         ('7-2', 4.0, lambda ctx, t: veils(ctx, 8.0 + t), {}),
+SHOTS = [('7-1', VEIL[2], veils, {'fade_in': 0.5}),
+         ('7-2', 4.4, lambda ctx, t: veils(ctx, VEIL[2] + t), {}),
          ('7-3', 7.0, polo, {}),
          ('7-4', 7.0, lambda ctx, t: polo(ctx, 7.0 + t), {'light': {'floor': 0.42}})]

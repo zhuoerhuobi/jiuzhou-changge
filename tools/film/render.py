@@ -61,9 +61,22 @@ def _work(job):
     return f
 
 
+_es = None
+
+
+def _film(job):
+    global _es
+    import edit
+    if _es is None:
+        _es = edit.entries()
+    f, path = job
+    cv2.imwrite(path, edit.frame(_ctx, _es, f), [cv2.IMWRITE_JPEG_QUALITY, 96])
+    return f
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--scale', type=float, default=0.5); ap.add_argument('--scenes', nargs='*', default=[])
-    ap.add_argument('--out', required=True); ap.add_argument('--still', nargs='*', default=[]); ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--cols', type=int, default=3); ap.add_argument('--strip'); ap.add_argument('--every', type=float, default=1.0)
+    ap.add_argument('--out'); ap.add_argument('--still', nargs='*', default=[]); ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--cols', type=int, default=3); ap.add_argument('--strip'); ap.add_argument('--film'); ap.add_argument('--at', nargs='*', default=[]); ap.add_argument('--review', action='store_true'); ap.add_argument('--span', nargs=2, type=float); ap.add_argument('--every', type=float, default=1.0)
     a = ap.parse_args()
     if a.strip:                                    # 整场每隔一段时间抽一帧，拼成一页自查
         _init(a.scale); scene = a.strip; total = sum(s['n'] for s in shots_of(scene)); step = int(round(a.every * FPS)); tiles = []
@@ -86,6 +99,31 @@ if __name__ == '__main__':
         for r in range(0, len(tiles), a.cols):
             row = tiles[r:r + a.cols]; row += [np.zeros_like(tiles[0])] * (a.cols - len(row)); rows.append(np.concatenate(row, 1))
         cv2.imwrite(a.out, np.concatenate(rows, 0), [cv2.IMWRITE_JPEG_QUALITY, 86]); sys.exit(0)
+    if a.film or a.at or a.review:                 # 按剪辑表（cut.py）出片、出静帧、出逐句对照页
+        import edit
+        es = edit.entries(); N = int(round(edit.total() * FPS))
+        if a.at or a.review:
+            _init(a.scale); tiles = []
+            pts = [(float(x), '') for x in a.at] if a.at else [(tt, k) for s0, s1, k, _ in edit.said(es) for tt in (s0 + 0.3, s1 - 0.1)]
+            if a.review and a.span:
+                pts = [p for p in pts if a.span[0] <= p[0] <= a.span[1]]
+            for tt, k in pts:
+                img = cv2.resize(edit.frame(_ctx, es, int(tt * FPS)), (480, 270), interpolation=cv2.INTER_AREA)
+                e = max((x for x in es if x['start'] <= tt), key=lambda x: x['start'])
+                cv2.putText(img, '%.1f %s %s' % (tt, e['shot'], k), (6, 16), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (0, 255, 255), 1, cv2.LINE_AA); tiles.append(img)
+            rows = []
+            for r in range(0, len(tiles), a.cols):
+                row = tiles[r:r + a.cols]; row += [np.zeros_like(tiles[0])] * (a.cols - len(row)); rows.append(np.concatenate(row, 1))
+            cv2.imwrite(a.out, np.concatenate(rows, 0), [cv2.IMWRITE_JPEG_QUALITY, 82]); sys.exit(0)
+        f0, f1 = (int(a.span[0] * FPS), min(N, int(a.span[1] * FPS))) if a.span else (0, N)
+        fdir = a.film + '-frames'; shutil.rmtree(fdir, ignore_errors=True); os.makedirs(fdir)
+        jobs = [(f, os.path.join(fdir, '%06d.jpg' % (f - f0))) for f in range(f0, f1)]
+        with Pool(a.jobs, initializer=_init, initargs=(a.scale,)) as pool:
+            for k, _ in enumerate(pool.imap_unordered(_film, jobs, chunksize=24)):
+                if k % 600 == 0:
+                    print(k, '/', len(jobs), flush=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(fdir, '%06d.jpg'), '-c:v', 'libx264', '-crf', '14', '-preset', 'medium', '-pix_fmt', 'yuv420p', a.film], check=True)
+        shutil.rmtree(fdir); print('film', len(jobs), 'frames ->', a.film); sys.exit(0)
     os.makedirs(a.out, exist_ok=True)
     for scene in (a.scenes or ALL):
         _init(a.scale); total = sum(s['n'] for s in shots_of(scene))
