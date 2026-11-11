@@ -1474,12 +1474,14 @@
     {
       "id": "cl-artifact-liao-short-boots",
       "createdAt": "2026-11-09T15:58:58Z",
-      "updatedAt": "2026-11-09T15:58:58Z",
+      "updatedAt": "2026-11-10T20:04:49.947188+00:00",
       "importBatchId": "cl-ea-artifacts-v1",
       "type": "artifact",
       "name": "辽代丝织短靴",
       "externalIds": {
-        "cma": "1992.349"
+        "cma": "1992.349",
+        "clevelandart": "156749",
+        "accessionNumber": "1992.349"
       },
       "validTime": {
         "originalText": "1000–1125",
