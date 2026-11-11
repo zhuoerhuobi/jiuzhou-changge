@@ -73,7 +73,8 @@ def ranks(ctx, t):
         plain = actor(fr, p, cam, x, GROUND + 10, pose, k=k, opacity=0, flip=True)
         u = ease(t, 1.0 + 0.55 * i, 2.0 + 0.55 * i)
         if u > 0:
-            dyed = actor(fr, A['dyed'][order[i]], cam, x, GROUND + 10, pose, k=k, opacity=0, flip=True)
+            dp = dict(pose); dp['spr:skirt'] = sway(A['dyed'][order[i]].parts['skirt']['spr'], 2 * math.pi * 0.3 * (t + 1.3 * i), 2.0 * 0.7)   # 下摆也要用染过的那张
+            dyed = actor(fr, A['dyed'][order[i]], cam, x, GROUND + 10, dp, k=k, opacity=0, flip=True)
             plain = mix(plain, dyed, ss(u * 1.35 - yn, 0, 0.16))
         fr.over(plain, shadow=(12, 14, 13, 0.4))
     return fr
