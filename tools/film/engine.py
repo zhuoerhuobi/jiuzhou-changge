@@ -254,7 +254,7 @@ class Puppet:
             world(name)
         if flip:
             for name in self.parts:
-                if name in self.FRONT:
+                if name in getattr(self, 'front', self.FRONT):
                     spr = pose.get('spr:' + name, self.parts[name]['spr'])
                     out[name] = out[name] @ T(spr.w, 0) @ S(-1, 1)
         return out
@@ -348,7 +348,7 @@ def variant(p, fn, names=('torso', 'skirt', 'upper_n', 'upper_f', 'fore_n', 'for
         else:
             parts[n] = d
     q = Puppet(parts, p.order, p.k)
-    for attr in ('drop', 'sprites', 'boots'):
+    for attr in ('drop', 'sprites', 'boots', 'front'):
         if hasattr(p, attr):
             setattr(q, attr, getattr(p, attr))
     return q

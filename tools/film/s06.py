@@ -6,7 +6,7 @@ from cast import puppet
 
 A = {}
 GROUND = 940.0
-PLAIN = lambda r, g, b: (np.maximum(np.maximum(r, g), b) - np.minimum(np.minimum(r, g), b) < 0.20) & (r > 0.42) & (r < 0.86)
+PLAIN = lambda r, g, b: (np.maximum(np.maximum(r, g), b) - np.minimum(np.minimum(r, g), b) < 0.20) & (r > 0.42) & (r < 0.94)
 DYES = {'zi': (0.46, 0.22, 0.42), 'fei': (0.19, 0.19, 0.66), 'lv': (0.28, 0.46, 0.26), 'qing': (0.50, 0.40, 0.22)}   # 紫、绯、绿、青
 
 

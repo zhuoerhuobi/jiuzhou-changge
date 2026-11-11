@@ -9,7 +9,7 @@ A = {}
 import os
 FAR_BEND = float(os.environ.get('FAR_BEND', '1'))
 GROUND = 905.0
-MAN_X = 1090.0
+MAN_X = 900.0
 
 
 def load():
@@ -27,7 +27,7 @@ def holding(p, t, pos, bowed=0.0, flip=False, amount=1.0):
         pose['torso'] = pose.get('torso', 0) + 40 * bowed; pose['head'] = pose.get('head', 0) + 10 * bowed
     cx, cy = p.point('torso', 0.5, 0.50, pos, pose, flip)        # 胸腹之间
     f = -1 if flip else 1; tor = math.radians(pose.get('torso', 0)) * f
-    tg = (cx + 150 * p.k / 0.58 * math.cos(tor) * f, cy + 150 * p.k / 0.58 * math.sin(tor) * f)
+    tg = (cx + 215 * p.k / 0.58 * math.cos(tor) * f, cy + 215 * p.k / 0.58 * math.sin(tor) * f)
     for side in ('f', 'n'):
         reach(p, pose, side, tg, pos, flip, amount=amount, bend=FAR_BEND if side == 'f' else 1.0)
     return pose, tg
@@ -40,11 +40,11 @@ def gui(fr, p, cam, tg, pose, depth=1.0, opacity=1.0, flip=False):
 def altar_set(fr, cam, t, smoke=0.0):
     cover(fr, A['back'], cam, depth=0.3)
     mist(fr, t, amount=0.28, y=0.56, h=0.16)
-    put(fr, A['altar'], cam, 420, 930, scale=0.74, depth=0.85, shadow=(12, 14, 14, 0.4))
+    put(fr, A['altar'], cam, 1500, 930, scale=0.74, depth=0.85, shadow=(12, 14, 14, 0.4), flip=True)
     if smoke > 0:                                # 鼎上的烟，直直地升
         ctx = fr.ctx; ov = np.zeros((ctx.H, ctx.W), np.float32); m = cam.m(ctx, 0.85)
         for j in range(60):
-            s = j / 59.0; x = 330 + 10 * math.sin(5 * s + 0.6 * t) * s; y = 560 - 430 * s * smoke
+            s = j / 59.0; x = 1590 + 10 * math.sin(5 * s + 0.6 * t) * s; y = 560 - 430 * s * smoke
             v = m @ np.array([x, y, 1.0]); cv2.circle(ov, (int(v[0]), int(v[1])), max(1, int((5 + 16 * s) * ctx.s)), float(0.5 * (1 - s)), -1, cv2.LINE_AA)
         ov = cv2.GaussianBlur(ov, (0, 0), 9 * ctx.s) * 0.5 * smoke
         fr.rgb *= (1 - ov)[..., None]; fr.rgb += ov[..., None] * np.array((0.80, 0.84, 0.86), np.float32)
@@ -54,12 +54,12 @@ def crowd(fr, cam, t, bowed, show=1.0):
     """身后三个同样装束的人，离他远一些、小一些，各站各的位置。"""
     p0 = A['man']
     for i in range(3):
-        x = 1420 + i * 170; k = 0.50 - 0.02 * i; g = GROUND - 14 - 10 * i
+        x = 560 - i * 170; k = 0.50 - 0.02 * i; g = GROUND - 14 - 10 * i
         q = resized(p0, k); pos = hip(q, x, g)
         b = float(ss(bowed - 0.12 * (i + 1), 0, 1)) if bowed > 0 else 0.0
-        pose, tg = holding(q, t + i * 0.7, pos, b, flip=True)
-        lay = actor(fr, q, cam, x, g, pose, depth=0.96, opacity=0, part_shadow=(2, 3, 2, 0.25), flip=True)
-        gui(lay, q, cam, tg, pose, depth=0.96, flip=True)
+        pose, tg = holding(q, t + i * 0.7, pos, b, flip=False)
+        lay = actor(fr, q, cam, x, g, pose, depth=0.96, opacity=0, part_shadow=(2, 3, 2, 0.25), flip=False)
+        gui(lay, q, cam, tg, pose, depth=0.96, flip=False)
         lay.rgb *= 0.72; fr.over(lay, opacity=show, shadow=(8, 10, 9, 0.3))
 
 
@@ -112,7 +112,7 @@ def rise(ctx, t):
         lay = Canvas(ctx, opaque=DARK); s00.table(lay, Cam(WW / 2, WH / 2 + 20, 1.45), tools=0.0); light(ctx, lay, floor=0.3)
         fr.rgb = fr.rgb * (1 - w) + lay.rgb * w
     p = A['man']; pose = dressing(p, t)
-    actor(fr, p, cam, MAN_X, GROUND, pose, flip=True)
+    actor(fr, p, cam, MAN_X, GROUND, pose, flip=False)
     return fr
 
 
@@ -120,14 +120,14 @@ def rite(ctx, t, zoom_to=1.0):
     """1-3、1-4：他执圭肃立，众人随他下拜。t 从 1-3 起算。"""
     fr = Canvas(ctx, opaque=DARK)
     z = keys(t, [(0, 1.0), (6.0, 1.05), (7.6, 1.3), (13, 1.36)])
-    cam = Cam(keys(t, [(0, WW / 2), (6.0, WW / 2 - 10), (7.6, MAN_X - 30)]), keys(t, [(0, WH / 2), (6.0, WH / 2), (7.6, WH / 2 + 60)]), z)
+    cam = Cam(keys(t, [(0, WW / 2), (6.0, WW / 2 + 10), (7.6, MAN_X + 60)]), keys(t, [(0, WH / 2), (6.0, WH / 2), (7.6, WH / 2 + 60)]), z)
     altar_set(fr, cam, t, smoke=ease(t, 1.0, 5.0))
     b = keys(t, [(0, 0.0), (8.0, 0.0), (9.8, 1.0), (10.8, 1.0), (12.4, 0.0)])
     crowd(fr, cam, t, b, show=ease(t, 0.6, 2.2))
     p = A['man']; pos = hip(p, MAN_X, GROUND)
-    pose, tg = holding(p, t, pos, b, flip=True, amount=ease(t, 0.2, 1.6))
-    actor(fr, p, cam, MAN_X, GROUND, pose, flip=True)
-    gui(fr, p, cam, tg, pose, opacity=ease(t, 1.2, 1.8), flip=True)
+    pose, tg = holding(p, t, pos, b, flip=False, amount=ease(t, 0.2, 1.6))
+    actor(fr, p, cam, MAN_X, GROUND, pose, flip=False)
+    gui(fr, p, cam, tg, pose, opacity=ease(t, 1.2, 1.8), flip=False)
     put(fr, A['fg'], cam, WW / 2, WH + 90 + 420 * (z - 1), scale=1.5, depth=1.7, shadow=(14, 16, 18, 0.4), blur=3.0, opacity=ease(t, 0, 1.2))
     return fr
 

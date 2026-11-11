@@ -49,7 +49,7 @@ def rider(sheet, names, k=0.62, spec=None):
         'upper_n': dict(spr=spr['upper'], piv=(0.5, 0.10), parent='torso', at=(0.20, 0.22)), 'fore_n': dict(spr=spr['fore'], piv=(0.5, 0.06), parent='upper_n', at=(0.5, 0.90)),
         'upper_f': dict(spr=spr['upper'], piv=(0.5, 0.10), parent='torso', at=(0.80, 0.22), shade=far), 'fore_f': dict(spr=spr['fore'], piv=(0.5, 0.06), parent='upper_f', at=(0.5, 0.90), shade=far),
     }
-    order = ['upper_f', 'fore_f', 'seat', 'torso', 'head', 'upper_n', 'fore_n']
+    order = ['upper_f', 'fore_f', 'seat', 'head', 'torso', 'upper_n', 'fore_n']
     for n in names:
         if n.startswith('hat'):
             parts[n] = dict(spr=spr[n], parent='head', **(spec or {}).get(n, dict(piv=(0.5, 0.8), at=(0.45, 0.2)))); order.append(n)
@@ -60,10 +60,10 @@ def rider(sheet, names, k=0.62, spec=None):
     return p
 
 
-def reins(r, pose, pos, target, ph=0.0):
+def reins(r, pose, pos, target, ph=0.0, far=None):
     """握缰：两手都够到马颈根部的同一处。"""
     from puppets import reach
     pose['torso'] = pose.get('torso', 0) + 1.5 * math.sin(2 * ph + 0.5); pose['head'] = pose.get('head', 0) - 1.2 * math.sin(2 * ph)
-    for side in ('f', 'n'):
-        reach(r, pose, side, target, pos)
+    reach(r, pose, 'n', target, pos)
+    reach(r, pose, 'f', far or target, pos)
     return pose

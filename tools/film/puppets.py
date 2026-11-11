@@ -14,7 +14,7 @@ ROBE = {
     'shoe_n': dict(spr='shoe', piv=(0.45, 0.60), parent=None, at=(14, 0)),
     'shoe_f': dict(spr='shoe', piv=(0.45, 0.60), parent=None, at=(-10, 0), shade=(0.78, 0.78, 0.78)),
 }
-ORDER = ['upper_f', 'fore_f', 'shoe_f', 'shoe_n', 'skirt', 'torso', 'head', 'upper_n', 'fore_n']
+ORDER = ['upper_f', 'fore_f', 'shoe_f', 'shoe_n', 'skirt', 'head', 'torso', 'upper_n', 'fore_n']
 
 
 def build(sheet, names, k=0.58, spec=None, extra=None, order=None, foot=None):

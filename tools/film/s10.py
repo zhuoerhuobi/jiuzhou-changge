@@ -53,25 +53,25 @@ def banquet(ctx, t):
 
 def plum(ctx, t):
     """10-4：庭院，梅树。她上身是袄，下身是马面裙，转身折梅时，裙侧的褶子展开又合上。"""
-    fr = Canvas(ctx, opaque=DARK); p = A['woman']; x = 1010
+    fr = Canvas(ctx, opaque=DARK); p = A['woman']; x = 800
     cam = Cam(WW / 2 - 40 + 50 * ease(t, 0, 7), WH / 2 + 30, 1.12 + 0.08 * ease(t, 0, 7))
     cover(fr, A['garden'], cam, depth=0.35)
     reach_ = ease(t, 1.0, 2.6) * (1 - ease(t, 3.4, 4.6)); got = ease(t, 3.0, 3.3); turn = math.sin(math.pi * ease(t, 3.4, 5.2))
     pose = stand(p, t, breathe=0.8)
-    pos = hip(p, x, GROUND); BR = (x - 250, pos[1] - 400)                                                # 她够得着的那一枝
+    pos = hip(p, x, GROUND); BR = (x + 250, pos[1] - 400)                                                # 她够得着的那一枝
     if reach_ > 0:
-        reach(p, pose, 'n', BR, pos, True, amount=reach_)
+        reach(p, pose, 'n', BR, pos, amount=reach_)
     pose['torso'] = pose.get('torso', 0) + 3 * turn; pose['head'] = pose.get('head', 0) - 12 * reach_ + 8 * ease(t, 5.0, 6.2)
     pose['spr:skirt'] = sway(p.parts['skirt']['spr'], 6 * t, 3 + 22 * turn, top=0.05, waves=1.4)
     hold = ease(t, 4.2, 5.2)
     if hold > 0:
-        cx, cy = p.point('torso', 0.5, 0.45, pos, pose, True); reach(p, pose, 'n', (cx - 150, cy), pos, True, amount=hold)
-    lay = actor(fr, p, cam, x, GROUND, pose, opacity=0, flip=True)
+        cx, cy = p.point('torso', 0.5, 0.45, pos, pose); reach(p, pose, 'n', (cx + 170, cy), pos, amount=hold)
+    lay = actor(fr, p, cam, x, GROUND, pose, opacity=0)
     if got > 0:                                                # 折下的一枝，先在远侧的手里，再换到近侧的手里看
-        nx, ny = p.point('fore_n', 0.5, 0.93, pos, pose, True)
-        put(lay, A['twig'], cam, nx, ny - 4, scale=0.36, anchor=(0.12, 0.9), rot=8, flip=True, shadow=(3, 4, 3, 0.3))
+        nx, ny = p.point('fore_n', 0.5, 0.93, pos, pose)
+        put(lay, A['twig'], cam, nx, ny - 4, scale=0.36, anchor=(0.12, 0.9), rot=-8, shadow=(3, 4, 3, 0.3))
     fr.over(lay, shadow=(14, 16, 14, 0.42))
-    put(fr, A['plum'], cam, 1130, 1150, scale=1.0, depth=1.0, rot=0.4 * math.sin(0.8 * t), shadow=(16, 18, 18, 0.4))
+    put(fr, A['plum'], cam, 1010, 1150, scale=1.0, depth=1.0, flip=True, rot=0.4 * math.sin(0.8 * t), shadow=(16, 18, 18, 0.4))
     flakes(fr, t, amount=0.12, seed=21, color=(0.82, 0.80, 0.95), n=160, vx=40, vy=70, size=(2.5, 5.0), alpha=0.9)
     return fr
 

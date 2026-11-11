@@ -32,10 +32,10 @@ def mounted(fr, cam, x, ph, run, r, rpose=None, hide=(), depth=1.0, k=1.0, shade
     rr = r if k == 1.0 else Puppet(r.parts, r.order, r.k * k)
     rp = dict(rpose or {}); rp['torso'] = rp.get('torso', 0) + pose.get('body', 0)
     keep = {n: rp[n] for n in rp if n.split('_')[0] in ('upper', 'fore') and n[-1] in free}
-    reins(rr, rp, (sx, sy), rein, ph); rp.update(keep)
+    reins(rr, rp, (sx, sy), rein, ph, far=h.point('body', 0.93, 0.06, pos, pose)); rp.update(keep)   # 远侧的手握得靠前、靠上，从马颈上方露出来
     m = cam.m(fr.ctx, depth); lay = Canvas(fr.ctx)
-    rr.draw(lay, m, (sx, sy), rp, only=('upper_f', 'fore_f'))
     h.draw(lay, m, pos, pose)
+    rr.draw(lay, m, (sx, sy), rp, only=('upper_f', 'fore_f'))       # 远侧的手越过马颈握缰，画在马身之上、人身之下
     rr.draw(lay, m, (sx, sy), rp, hide=tuple(hide) + ('upper_f', 'fore_f'))
     if extra:
         extra(lay, rr, (sx, sy), rp)

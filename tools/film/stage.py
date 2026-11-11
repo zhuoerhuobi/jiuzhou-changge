@@ -22,6 +22,8 @@ def put(fr, spr, cam, x, y, scale=1.0, anchor=(0.5, 1.0), depth=1.0, rot=0.0, op
 
 def resized(p, k):
     q = Puppet(p.parts, p.order, k); q.drop, q.sprites, q.boots = p.drop, p.sprites, getattr(p, 'boots', False)
+    if hasattr(p, 'front'):
+        q.front = p.front
     return q
 
 
