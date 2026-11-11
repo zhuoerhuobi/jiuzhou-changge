@@ -126,3 +126,152 @@ SPEC = {
         'the lower part of the straight robe from waist to ankles in lilac, with the black-and-pale-blue trim band running down one side slit and along the hem',
         'one embroidered shoe on a tall narrow platform sole (flowerpot sole) pointing right', 'a second identical shoe'])),
 }
+
+
+def row(what, pieces, view=''):
+    rows = ' '.join(f'{i + 1}) {p};' for i, p in enumerate(pieces))
+    return (f"Props sheet for cut-out animation on a fully transparent background. {STYLE} {what} Draw SEPARATE pieces, clearly spaced apart with wide gaps so that no two pieces touch, "
+            f"arranged in a single row from left to right in exactly this order: {rows} {view} No labels, nothing else.")
+
+
+SPEC.update({
+    # ---------- 案上 ----------
+    's00-table': dict(transparent=False, prompt=plate(
+        'The top of a black lacquer table seen from DIRECTLY ABOVE, filling the whole image: deep black-brown lacquer paper with a faint warm sheen, fine handmade grain and a few hairline cracks, '
+        'and a single thin cinnabar-red inlaid line forming a rectangle well inside the edges. Completely empty, no objects.')),
+    'p-tools': dict(prompt=row('Tailoring tools of ancient China, all seen from DIRECTLY ABOVE lying flat.', [
+        'a long narrow bronze ruler with evenly spaced tick marks, lying horizontally',
+        'a pair of ancient iron spring shears (one piece of metal bent into a loop at the back with two blades crossing, like sheep shears), blades pointing right',
+        'a square stone seal block seen from above with a small carved knob, its edge stained cinnabar red',
+        'a thin bone needle threaded with a length of red thread lying in a loose curve'])),
+    'p-cloth': dict(prompt=prop('A long rectangular length of plain undyed cream silk cloth laid flat, seen from DIRECTLY ABOVE, lying horizontally and filling most of the image, with slightly uneven cut edges and two or three soft creases.')),
+    'p-hand-a': dict(prompt=row('Small hand props seen from the side.', [
+        'a pale green jade gui tablet: a flat elongated blade with a pointed top, upright',
+        'a rolled bundle of bamboo writing slips tied with cords',
+        'a small round wicker basket with an arched handle',
+        'a long thin polo mallet lying horizontally, its far end curved into a small crescent hook',
+        'a small cinnabar-red ball'])),
+    'p-hand-b': dict(prompt=row('Small hand props seen from the side.', [
+        'a Chinese writing brush with a bamboo shaft and a black ink-loaded tip, lying diagonally',
+        'a dark glazed tea bowl on a small stand',
+        'a spray of plum blossom, a thin dark branch with a few pale pink flowers',
+        'a traditional Chinese barber\'s razor with a short wide blade folded out from a wooden handle',
+        'a pair of plain modern steel scissors, closed, pointing right',
+        'a small bronze wine cup'])),
+    # ---------- 第 2 场 ----------
+    's02-back': dict(transparent=False, prompt=plate(
+        'An evening interior-courtyard mood for the Warring States period built from a few layers of cut paper: a deep lacquer-black upper area, a band of dark cinnabar red wall with a faint painted cloud-scroll pattern, '
+        'and a plain dark ochre floor in the lower third. No people, no furniture.')),
+    's02-hall': dict(prompt=prop(
+        'The front of a Warring States timber hall seen straight on: a low stone platform with three steps in the centre, four thick cinnabar-red wooden pillars, a wide dark roof of grey-black tiles with gently upturned eaves, '
+        'black lacquer beams, the doorway behind the pillars a plain dark opening. One compact building, wide and low.')),
+    's02-elders': dict(ref=['m-zhou'], prompt=row('Four standing family elders of ancient China in long robes, as quiet muted figures in grey-brown and dull ochre paper, full figures about 800 pixels tall, heads in profile facing right.', [
+        'an old man with white hair in a topknot, leaning on a staff', 'an old woman with white hair in a low bun, hands folded',
+        'a middle-aged man with black hair in a topknot, hands folded in his sleeves', 'a middle-aged woman with black hair in a bun, hands folded in her sleeves'])),
+    # ---------- 第 3 场 ----------
+    's03-busts': dict(ref=['m-zhou'], prompt=row('Pieces for two half-length figures.', [
+        'a man\'s head in profile facing right with black hair bound in a neat topknot with a hairpin, and the neck',
+        f'a chest-and-shoulders bust seen from the front wearing a plain dark red robe, {Y}, with a white inner collar, cut off flat at the chest, without head',
+        'a man\'s head in profile facing right with long loose unbound black hair hanging down over the back and shoulders, and the neck'])),
+    's03-back': dict(transparent=False, prompt=plate(
+        'A northern steppe frontier built from a few layers of torn paper: a dusty ochre-yellow sky, two long low ridgelines of bare hills in umber and grey-brown crossing the whole width at mid-height, '
+        'and a flat dry plain in dull ochre in the lower third. No people, no trees, no buildings.')),
+    's03-rider': dict(prompt=prop(
+        'A nomad horse-archer at full gallop towards the right, twisting back in the saddle to draw his bow towards the left (a parting shot): he wears a pointed felt cap, a short belted tunic with narrow sleeves, trousers and soft boots; '
+        'the horse is stretched out in a flying gallop with all legs extended, mane and tail streaming. Dark umber and ochre paper, one compact silhouette-like group seen from the side.')),
+    's03-chariot': dict(prompt=prop(
+        'A Warring States war chariot seen from the side: a shallow rectangular lacquered chariot box on one large spoked wheel, with a pole extending to the right edge (no horses shown); standing in it a faceless warrior in a long robe with very wide hanging sleeves, '
+        'head in profile facing right, drawing a bow aimed towards the upper right, his wide sleeve hanging heavily from the bow arm. Black, cinnabar red and ochre paper.')),
+    's03-court': dict(transparent=False, prompt=plate(
+        'The inside of a Warring States palace hall built from a few layers of cut paper: a row of tall dark cinnabar-red columns receding on both sides, a black lacquer back wall with one large faint gold cloud-scroll motif, '
+        'heavy dark hangings at the top, and a plain dark polished floor in the lower third. No people, no throne.')),
+    's03-minister': dict(ref=['m-zhou'], prompt=prop(
+        'One faceless court minister of the Warring States standing upright as a single complete figure about 900 pixels tall, head in profile facing right with a tall dark cap tied under the chin, body seen from the front in a long dark cinnabar-red deep robe with black borders '
+        'and very wide sleeves, both hands folded together inside the sleeves in front of the chest, hem to the ground.')),
+    's03-king': dict(ref=['m-zhou'], prompt=prop(
+        'One faceless king dressed as a northern nomad horseman, a single complete standing figure about 900 pixels tall, head in profile facing LEFT wearing a pointed cap, in a short knee-length belted tunic with narrow sleeves in ochre and brown, trousers, and tall leather boots, '
+        'both arms stretched forward to the left holding out a neatly folded short tunic.')),
+    # ---------- 第 4 场 ----------
+    's04-back': dict(transparent=False, prompt=plate(
+        'A Han dynasty dusk built from a few layers of cut paper: a deep sky shading from dark indigo at the top to dull vermilion near the horizon, a long low rammed-earth city wall in umber crossing the width at mid-height, and a pale beaten-earth road and ground in the lower third. No people.')),
+    's04-que': dict(prompt=prop(
+        'A pair of Han dynasty que gate towers standing apart with open space between them: each a tall rammed-earth and timber pylon with two stacked tiled roofs with upturned eaves, in umber, black and cinnabar red paper. Two separate towers of equal height, seen straight on.')),
+    's04-hats': dict(prompt=row('Three Han dynasty jinxian official caps seen from the side facing right, black, each with a forward-sloping front piece; they differ only in the number of raised ridges (liang) on the sloping front, shown as clear pale gold lines.', [
+        'a cap with ONE ridge line', 'a cap with TWO ridge lines', 'a cap with THREE ridge lines'])),
+})
+
+
+def figure(desc):
+    return prop(f"One faceless figure as a single complete standing cut-out about 900 pixels tall, head in profile facing right, body seen from the front, in the same paper-cut technique and proportions as the reference sheet. {desc}")
+
+
+SPEC.update({
+    # ---------- 第 5 场 · 北风 ----------
+    's05-back': dict(transparent=False, prompt=plate(
+        'A winter night on the northern frontier built from a few layers of torn paper: a deep cold blue-grey sky, two snow-covered ridgelines in pale blue-white and slate crossing the width, a line of rammed-earth frontier wall with small watchtowers running along the nearer ridge, '
+        'and a wide snowfield in the lower third. No people.')),
+    's05-rider': dict(prop=True, prompt=prop(
+        'A northern horseman of the Northern Dynasties riding at a brisk trot towards the right, seen from the side: he wears a hooded felt cap with flaps, a hip-length jacket with wide sleeves, and very wide loose trousers tied with a cord below each knee, and boots; '
+        'the horse is sturdy with a blanket saddle. Slate blue, grey-brown and dull red paper, one compact group.')),
+    's05-street': dict(transparent=False, prompt=plate(
+        'A street in the Northern Wei capital in winter, built from layers of cut paper: a row of low timber shop fronts with grey tiled roofs dusted with snow and red-brown posts along the middle of the image, a pagoda and palace roofs as pale silhouettes far behind, '
+        'a cold grey-blue sky, and a wide bare trodden street in the lower third. No people.')),
+    's05-palace': dict(transparent=False, prompt=plate(
+        'A palace audience hall of the Northern Wei seen from low down, built from layers of cut paper: a very tall stone platform with a broad central flight of steps rising from the bottom centre to an empty dais at the upper centre, '
+        'huge dark red columns and a heavy dark tiled roof above, cold blue-grey shadows, snow on the balustrades. No people, no throne.')),
+    's05-emperor': dict(prompt=prop(
+        'An emperor standing frontally as a dark, nearly silhouette figure in black and deep indigo paper with thin gold details, about 800 pixels tall: he wears the mian crown, a flat rectangular board on top of the head with strings of beads hanging from its front and back edges, '
+        'and a broad ceremonial robe with very wide sleeves, hands joined in front. Faceless.')),
+    's05-xianbei': dict(ref=['m-zhou'], prompt=figure(
+        'A Xianbei court official of the Northern Wei before the reform: a hooded cap with long flaps hanging to the shoulders, a close-fitting knee-length tunic with narrow sleeves and a small crossed collar, a leather belt, narrow trousers and boots. Slate blue and grey-brown.')),
+    's05-hanguan': dict(ref=['m-zhou'], prompt=figure(
+        f'The same official after the reform, dressed in Han style: a tall black lacquered gauze cap, a long robe with very wide hanging sleeves, {Y}, a wide sash, hem to the ground. Dull crimson and black.')),
+    # ---------- 第 6 场 · 圆领 ----------
+    's06-back': dict(transparent=False, prompt=plate(
+        'A warm golden morning over a great Tang capital, built from layers of cut paper: a glowing ochre-gold sky, far pale silhouettes of pagodas and palace roofs, a long low city wall in warm umber crossing the width, and a broad pale road in the lower third. No people.')),
+    's06-gate': dict(prompt=prop(
+        'A Tang dynasty city gate seen straight on: a massive rammed-earth gate base in warm ochre with three tall rectangular gateways, the middle one largest and open and dark, topped by a wide timber gate tower with vermilion columns, green window lattices and a grey tiled hip roof. One wide compact building.')),
+    's06-court': dict(transparent=False, prompt=plate(
+        'The inside of a Tang palace hall built from layers of cut paper: a row of tall vermilion columns on both sides, a warm cream back wall with a broad band of green and gold floral scroll pattern, a coffered ceiling edge at the top, and a polished warm floor in the lower third. Bright and warm. No people, no throne.')),
+    # ---------- 第 7 场 · 她的开元 ----------
+    'h-horse': dict(prompt=row('Parts of one horse for cut-out animation, a sturdy Tang dynasty horse in warm chestnut brown seen from the side facing RIGHT, all pieces at the same scale as parts of one horse about 800 pixels long.', [
+        'the head and arched neck with a short cropped mane and a simple bridle',
+        'the body (barrel, chest and hindquarters) WITHOUT head, neck, legs or tail, wearing a saddle with a patterned saddle blanket',
+        'the upper part of one foreleg, shoulder to knee, hanging straight down',
+        'the lower part of one foreleg, knee to hoof, hanging straight down',
+        'the upper part of one hind leg, hip to hock, hanging down',
+        'the lower part of one hind leg, hock to hoof, hanging straight down',
+        'the tail, bound short in the Tang fashion, hanging down'])),
+    'w-tang-a': dict(ref=['m-zhou'], prompt=row(
+        'Parts of one Tang dynasty court lady RIDING a horse, for cut-out animation, in the same paper-cut technique, skin tone and proportions as the reference sheet (a little slighter than the man), faceless.', [
+        'her head in profile facing right with black hair in a high rounded bun, and the neck',
+        'her upright torso seen from the front in a narrow-sleeved green blouse with a high-waisted red skirt band tied under the bust, without arms and without head',
+        'one upper arm in a narrow green sleeve, hanging straight down', 'one forearm in a narrow green sleeve with the hand',
+        'her seated lower body seen from the side as it sits astride a saddle: the red skirt spread over the saddle and hanging down one side, with one small shoe tip showing at the bottom',
+        'a wide-brimmed riding hat with a long dark blue-grey gauze veil hanging from the brim all the way round down to hip level, a tall bell shape',
+        'a wide-brimmed riding hat with a short pale gauze veil hanging from the brim only to the neck',
+        'a pointed felt hat with an upturned brim, in ochre with a red band'])),
+    'w-tang-b': dict(ref=['m-zhou'], prompt=row(
+        'Parts of one Tang dynasty woman dressed in MEN\'S riding clothes and RIDING a horse, for cut-out animation, in the same paper-cut technique, skin tone and proportions as the reference sheet (a little slighter than the man), faceless.', [
+        'her bare head in profile facing right with black hair tied up in a simple topknot bun, and the neck',
+        'her upright torso seen from the front in a green narrow-sleeved robe whose round collar is unbuttoned and turned down into two wide triangular lapels faced with red patterned brocade, a narrow leather belt, without arms and without head',
+        'one upper arm in a narrow green sleeve, hanging straight down', 'one forearm in a narrow green sleeve with a red patterned cuff, with the hand',
+        'her seated lower body seen from the side as it sits astride a saddle: the green robe skirt parted over the saddle, one leg in red-and-cream striped trousers bent at the knee and hanging down, ending in a soft black boot'])),
+    's07-back': dict(transparent=False, prompt=plate(
+        'A bright spring day outside a Tang palace, built from layers of cut paper: a warm pale gold sky, a far line of low green hills, a long vermilion palace wall with a grey tiled coping crossing the width at mid-height, and a wide open field of pale green and ochre in the lower third. No people, no trees.')),
+    's07-willow': dict(prompt=prop(
+        'Foreground: long hanging willow branches with small fresh green leaves drooping down from the top edge of the image, thick at the upper left and upper right corners and thin in the middle, the lower two thirds of the image empty.')),
+    's07-cavalry': dict(prompt=prop(
+        'A very long, low, dense line of armoured cavalry seen from far away as a nearly black silhouette in dark slate paper: dozens of riders with lances and a few pennons, moving towards the left, forming one thin horizontal band across the whole width of the image. Nothing above or below it.')),
+    's07-hand': dict(prompt=prop(
+        'A single forearm in a dark blue-black sleeve reaching in diagonally from the upper right corner, the hand holding a Chinese writing brush upright with its black tip pointing down towards the lower left. Skin tone as plain paper, no rings.')),
+    # ---------- 第 8 场 · 沈括的一句话 ----------
+    's08-study': dict(transparent=False, prompt=plate(
+        'A quiet Song dynasty scholar\'s study built from layers of cut paper, pale celadon, moon-white and ink grey: a plain wall with a large open lattice window on the right showing a pale sky, a tall bookshelf with stacked books on the left, a scroll painting of misty hills, and a plain floor. No people, no desk.')),
+    's08-shenkuo': dict(ref=['m-zhou'], prompt=prop(
+        'One faceless Song dynasty scholar-official seated on a stool at a low writing desk, seen from the side facing right, about 800 pixels wide including the desk: he wears a soft black futou cap and a plain grey-blue round-collar robe, and holds a writing brush over a sheet of paper on the desk; an ink stone and a small lamp stand on the desk.')),
+    's08-street': dict(transparent=False, prompt=plate(
+        'A Song dynasty city street built from layers of cut paper in pale celadon, moon-white, grey and soft ochre: a row of two-storey timber shop fronts with grey tiled roofs and plain blank cloth banners along the middle of the image, a humped bridge far to the right, a pale sky, and a wide paved street in the lower third. No people, no writing.')),
+    's08-stall': dict(prompt=prop(
+        'A Song dynasty tea stall seen from the side: a long low wooden counter with a row of dark tea bowls, a kettle on a small charcoal stove, a whisk and a caddy on it, under a simple plain cloth awning on two bamboo poles. Pale wood, celadon and ink grey paper. No people, no writing.')),
+})

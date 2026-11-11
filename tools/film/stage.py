@@ -126,3 +126,21 @@ def flash(fr, t, t0, dur=0.22, strength=0.55):
 
 def dim(fr, amount):
     fr.rgb *= (1 - amount)
+
+
+def shake(fr, off):
+    """落印的一震：整幅画面错开一点。"""
+    dx, dy = off
+    if abs(dx) + abs(dy) > 0.05:
+        M = np.float32([[1, 0, dx * fr.ctx.s], [0, 1, dy * fr.ctx.s]])
+        fr.rgb = cv2.warpAffine(fr.rgb, M, (fr.ctx.W, fr.ctx.H), borderMode=cv2.BORDER_REPLICATE)
+
+
+def flip_card(fr, a, b, cam, x, y, u, scale=1.0, depth=1.0, shadow=(10, 12, 12, 0.36), shade=None):
+    """翻牌：a 压扁成一条线，再展开成 b。u 为 0—1。"""
+    if u <= 0:
+        put(fr, a, cam, x, y, scale=scale, depth=depth, shadow=shadow, shade=shade)
+    elif u < 0.5:
+        put(fr, a, cam, x, y, scale=scale, sx=max(0.04, math.cos(math.pi * u)), depth=depth, shadow=shadow, shade=shade)
+    else:
+        put(fr, b, cam, x, y, scale=scale, sx=max(0.04, -math.cos(math.pi * min(u, 1.0))), depth=depth, shadow=shadow, shade=shade)

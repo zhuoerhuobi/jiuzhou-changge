@@ -38,6 +38,15 @@ def build(sheet, names, k=0.58, spec=None, extra=None, order=None, foot=None):
     return p
 
 
+def sleeves(p, pose, phase, amp):
+    """宽袖的垂荡。"""
+    if amp > 0:
+        for i, n in enumerate(('fore_n', 'fore_f')):
+            if n in p.parts:
+                pose['spr:' + n] = sway(p.parts[n]['spr'], phase + 1.3 * i, amp, top=0.2, waves=1.6)
+    return pose
+
+
 def stand(p, t=0.0, breathe=1.0):
     """站立：轻微的呼吸与衣摆余动。"""
     b = math.sin(2 * math.pi * 0.22 * t)

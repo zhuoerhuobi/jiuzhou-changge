@@ -1,0 +1,120 @@
+"""第 5 场 · 北风：雪里骑手南下；她提篮走过洛阳的街；第二方印，殿上改了衣冠，街上的小袖照旧。"""
+import math
+from stage import *
+from puppets import *
+from cast import puppet
+
+A = {}
+GROUND = 945.0
+
+
+def load():
+    if A:
+        return
+    for k in ('back', 'rider', 'street', 'palace', 'emperor', 'xianbei', 'hanguan'):
+        A[k] = Sprite.load(f's05-{k}.webp')
+    A['seal'] = Sprite.load('t-seal-taihe.png'); A['woman'] = puppet('w-beichao'); A['basket'] = split_sheet('p-hand-a.webp')[2]
+    A['court'] = Sprite.load('s03-court.webp')
+
+
+def snow(fr, t, amount=1.0, seed=5):
+    flakes(fr, t, amount=amount, seed=seed, n=190, vx=150, vy=170, size=(1.6, 5.5), alpha=0.85)
+
+
+def south(ctx, t):
+    """5-1：大雪，骑手成群南下。"""
+    fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2 - 110 + 220 * ease(t, 0, 6), WH / 2, 1.06)
+    cover(fr, A['back'], cam, depth=0.3)
+    for i, (x0, y, sc, d, sh) in enumerate(((-300, 600, 0.26, 0.6, 0.6), (-760, 615, 0.24, 0.6, 0.55), (-1250, 596, 0.25, 0.6, 0.58), (-200, 880, 0.60, 1.0, 1.0), (-1050, 905, 0.64, 1.05, 1.0))):
+        ph = 2 * math.pi * 1.9 * t + i * 1.7; v = 300 if sc > 0.4 else 210
+        put(fr, A['rider'], cam, x0 + v * t, y - 9 * abs(math.sin(ph)) * sc / 0.6, scale=sc, depth=d, rot=1.6 * math.sin(ph), shadow=(10, 14, 12, 0.34), shade=(sh, sh, sh), blur=0 if sc > 0.4 else 1.0)
+    snow(fr, t, 1.0); wind(fr, t, strength=0.9, seed=12, color=(0.92, 0.94, 0.95), alpha=0.2)
+    return fr
+
+
+def carrying(p, ph, amt, look=0.0, brush=0.0):
+    """提篮走：近手垂着提篮，另一只手随步子摆。"""
+    pose, dy = walk(p, ph, amt, stride=40, swing=14, hem=9)
+    pose['upper_n'] = 4; pose['fore_n'] = -10
+    pose['head'] = pose.get('head', 0) + 16 * look; pose['torso'] = pose.get('torso', 0) + 4 * look
+    pose['upper_f'] = lerp(pose['upper_f'], 46, brush); pose['fore_f'] = lerp(pose['fore_f'], 52 + 14 * math.sin(26 * brush), brush)   # 掸一掸袖子
+    return pose, dy
+
+
+def lady(fr, cam, x, pose, dy, k=None, depth=1.0, shade=None, opacity=1.0):
+    p = A['woman']; lay = actor(fr, p, cam, x, GROUND, pose, dy=dy, k=k, depth=depth, opacity=0)
+    q = p if k is None else resized(p, k)
+    hx, hy = q.point('fore_n', 0.5, 0.95, hip(p, x, GROUND, dy, k=k), pose)
+    put(lay, A['basket'], cam, hx + 6, hy - 6, scale=0.42 * q.k / 0.56, anchor=(0.5, 0.08), depth=depth, rot=4 * math.sin(pose.get('upper_f', 0) / 8.0), shadow=(3, 4, 3, 0.3))
+    if shade is not None:
+        lay.rgb *= np.array(shade, np.float32)
+    fr.over(lay, opacity=opacity, shadow=(14, 16, 14, 0.4))
+
+
+def street(ctx, t):
+    """5-2：洛阳的街市，她提着篮子走过。"""
+    fr = Canvas(ctx, opaque=DARK); x = 560 + 96 * t
+    cam = Cam(x + 190, WH / 2 + 30, 1.16)
+    cover(fr, A['street'], cam, depth=0.35)
+    pose, dy = carrying(A['woman'], 2 * math.pi * t / 1.05, 1.0)
+    lady(fr, cam, x, pose, dy)
+    snow(fr, t, 0.6, seed=6)
+    return fr
+
+
+def edict(ctx, t):
+    """5-3：殿上，孝文帝戴冕旒的剪影；第二方印。5-4：殿下的鲜卑官员一件件翻成宽袖。"""
+    fr = Canvas(ctx, opaque=DARK)
+    down = ease(t, 3.6, 4.6)                                   # 镜头自殿上摇到殿下
+    cam = Cam(WW / 2, lerp(WH / 2 - 60, WH / 2 + 150, down), lerp(1.05 + 0.05 * ease(t, 0, 4), 1.22, down))
+    cover(fr, A['palace'], cam, depth=0.4)
+    put(fr, A['emperor'], cam, WW / 2, 470, scale=0.34, depth=0.5, shadow=(8, 10, 10, 0.4))
+    for i in range(5):
+        x = 500 + i * 230; u = ease(t, 4.9 + 0.38 * i, 5.5 + 0.38 * i)
+        flip_card(fr, A['xianbei'], A['hanguan'], cam, x, 1010, u, scale=0.5, depth=1.0)
+        flash_at = 4.9 + 0.38 * i + 0.3
+    snow(fr, t, 0.5, seed=7)
+    off, dt = stamp(fr, A['seal'], t, 1.7, WW / 2 + 430, WH / 2 - 60, size=300)
+    shake(fr, off)
+    if t > 3.2:
+        dim(fr, 0.0)
+    return fr
+
+
+def unmoved(ctx, t):
+    """5-5：印落在她脚边，她低头看了一眼，掸掸袖子，照旧往前走，还是小袖。"""
+    fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2 + 60 * ease(t, 0, 8), WH / 2 + 40, 1.12)
+    cover(fr, A['street'], cam, depth=0.35)
+    go = 1 - ease(t, 1.5, 2.1) + ease(t, 4.2, 4.9)              # 走——停——再走
+    dist = 150 * (min(t, 1.8) - 0.3 * ease(t, 1.5, 2.1) * 0.6) + 150 * max(0.0, t - 4.55)
+    x = 520 + dist
+    look = ease(t, 2.0, 2.6) * (1 - ease(t, 3.4, 4.0)); brush = ease(t, 2.9, 3.5) * (1 - ease(t, 3.9, 4.4))
+    for t0, sx in ((1.55, 800), (5.6, 1010)):                   # 落在地上的印，比人小
+        off, dt = stamp(fr, A['seal'], t, t0, sx, GROUND - 6, size=130, cam=cam, rot=-9)
+        shake(fr, (off[0] * 0.5, off[1] * 0.5))
+    pose, dy = carrying(A['woman'], 2 * math.pi * dist / 150.0 / 1.05, go, look=look, brush=brush)
+    lady(fr, cam, x, pose, dy)
+    snow(fr, t, 0.6, seed=6)
+    return fr
+
+
+def watching(ctx, t):
+    """5-6：皇帝的剪影在高处，望着街市上来往的小袖。"""
+    fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2 + 30 * ease(t, 0, 5), WH / 2, 1.03 + 0.04 * ease(t, 0, 5))
+    cover(fr, A['street'], cam, depth=0.3, scale=1.0, dx=260, dy=250, blur=1.6, shade=(0.8, 0.8, 0.8))
+    for i in range(5):                                         # 远处街上的行人，都是小袖
+        xx = (300 + i * 300 + (50 + 12 * i) * t) % 1500 + 480; ph = 2 * math.pi * (t / 0.9 + i * 0.37)
+        pose, dy = carrying(A['woman'], ph, 1.0)
+        lady(fr, Cam(cam.cx, cam.cy, cam.zoom), xx, pose, dy * 0.3, k=0.17, depth=0.45, shade=(0.72 + 0.05 * i, 0.74, 0.78))
+    lay = Canvas(ctx); put(lay, A['emperor'], cam, 420, 1420, scale=1.5, depth=1.5, shadow=None)
+    lay.rgb *= 0.55; fr.over(lay, shadow=(20, 24, 22, 0.5))
+    snow(fr, t, 0.9, seed=8)
+    return fr
+
+
+SHOTS = [('5-1', 6.0, south, {'fade_in': 0.5}),
+         ('5-2', 5.0, street, {'x': 0.6}),
+         ('5-3', 4.0, edict, {'x': 0.5}),
+         ('5-4', 4.0, lambda ctx, t: edict(ctx, 4.0 + t), {}),
+         ('5-5', 8.0, unmoved, {'x': 0.5}),
+         ('5-6', 5.0, watching, {'x': 0.8, 'fade_out': 0.5})]

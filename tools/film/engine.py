@@ -225,6 +225,8 @@ class Puppet:
     """关节人偶。parts: {名: dict(spr, piv=(fx, fy), parent, at=(fx, fy), scale, shade)}，
     order 是自后向前的绘制顺序。根节点的坐标单位是部件图的像素。"""
 
+    FRONT = ('torso', 'skirt', 'apron', 'badge')   # 正面画的衣片：人转身时不镜像，免得右衽翻成左衽
+
     def __init__(self, parts, order, k=0.4):
         self.parts, self.order, self.k = parts, order, k
 
@@ -250,6 +252,11 @@ class Puppet:
 
         for name in self.parts:
             world(name)
+        if flip:
+            for name in self.parts:
+                if name in self.FRONT:
+                    spr = pose.get('spr:' + name, self.parts[name]['spr'])
+                    out[name] = out[name] @ T(spr.w, 0) @ S(-1, 1)
         return out
 
     def draw(self, canvas, cam_m, pos, pose, flip=False, opacity=1.0, shadow=(3, 4, 3, 0.28), only=None, hide=()):
@@ -267,6 +274,21 @@ class Puppet:
         m = self.matrices(pos, pose, flip)[name]; spr = pose.get('spr:' + name, self.parts[name]['spr'])
         v = m @ np.array([fx * spr.w, fy * spr.h, 1.0])
         return float(v[0]), float(v[1])
+
+
+def mix(a, b, w):
+    """两个离屏层按权重（数或逐像素）混合，换装的过渡用。"""
+    out = Canvas(a.ctx); w3 = w if np.isscalar(w) else w[..., None]
+    out.rgb = a.rgb * (1 - w3) + b.rgb * w3; out.a = a.a * (1 - w) + b.a * w
+    return out
+
+
+def recolor(spr, target, pick=lambda r, g, b: (r > 0.45) & (r - g > 0.34) & (r - b > 0.30)):
+    """把剪纸里某一种颜色（默认朱红）换成另一种，保留纸的纹理明暗。target 为 BGR。"""
+    rgb, a = spr.straight(); b, g, r = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    m = cv2.GaussianBlur(pick(r, g, b).astype(np.float32), (0, 0), 1.0)[..., None]
+    lum = (rgb.max(2, keepdims=True)); lum = lum / max(1e-4, float(np.median(lum[m[..., 0] > 0.5])) if (m > 0.5).any() else 1.0)
+    return Sprite(np.clip(rgb * (1 - m) + np.array(target, np.float32) * lum * m, 0, 1), a)
 
 
 def sway(spr, phase, amp, top=0.12, waves=2.2, power=1.4):
