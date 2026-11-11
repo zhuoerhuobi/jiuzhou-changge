@@ -16,17 +16,16 @@ def load():
     A['shenyi'] = puppet('m-shenyi'); A['han'] = puppet('m-han'); A['slips'] = split_sheet('p-hand-a.webp')[1]
 
 
-def gate(fr, cam, t, rise=1.0):
+def gate(fr, cam, t):
     cover(fr, A['back'], cam, depth=0.3)
-    e = back(rise, c=1.0) if rise < 1 else 1.0
-    for spr, x in zip(A['que'], (560, 1360)):
-        put(fr, spr, cam, x, 900 + 900 * (1 - e), scale=0.82, depth=0.8, shadow=(14, 16, 18, 0.42))
+    for spr, x in zip(A['que'], (470, 1450)):
+        put(fr, spr, cam, x, 905, scale=1.02, depth=0.8, shadow=(14, 16, 18, 0.42))
 
 
 def change(ctx, t):
     """4-1：深衣换成袍。没有印，是慢慢变的：自上而下换过去，袖子鼓起来。"""
     fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2, WH / 2 + 20, 1.1 + 0.08 * ease(t, 0, 5))
-    gate(fr, cam, t, rise=ease(t, 0.0, 1.4))
+    gate(fr, cam, t)
     a, b = A['shenyi'], A['han']; x = 960
     la = actor(fr, a, cam, x, GROUND, sleeves(a, stand(a, t), 3 * t, 5), opacity=0)
     puff = math.sin(math.pi * ease(t, 2.2, 3.8))             # 袖子鼓到最宽，再落定
@@ -50,16 +49,20 @@ def ranks(ctx, t):
 
 
 def office(ctx, t):
-    """4-3：他抱着简册走进官署，宽袖几乎拖到地。"""
+    """4-3：他抱着简册，从两阙之间走向官署，越走越远。"""
     fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2, WH / 2 + 20, 1.06)
     gate(fr, cam, t)
-    p = A['han']; ph = 2 * math.pi * t / 1.1; x = 520 + 150 * t
-    pose, dy = walk(p, ph, 1.0, stride=40, swing=6, hem=8)
-    pose['upper_n'] = -26; pose['fore_n'] = -84; pose['upper_f'] = -20; pose['fore_f'] = -80     # 两臂抱着简册
-    sleeves(p, pose, ph, 12)
-    actor(fr, p, cam, x, GROUND, pose, dy=dy)
-    hx, hy = p.point('fore_n', 0.5, 0.9, hip(p, x, GROUND, dy), pose)
-    put(fr, A['slips'], cam, hx + 8, hy + 6, scale=0.36, anchor=(0.5, 0.6), rot=-64, shadow=(3, 4, 3, 0.3))
+    far = ease(t, 0.0, 4.0); k = lerp(0.52, 0.30, far); g = lerp(GROUND + 10, 800, far); x = lerp(700, 960, far)
+    p = resized(A['han'], k); ph = 2 * math.pi * t / 1.0
+    pose, dy = walk(p, ph, 1.0, stride=38, swing=4, hem=8)
+    pos = hip(p, x, g, dy); cx, cy = p.point('torso', 0.5, 0.5, pos, pose)
+    tg = (cx + 120 * k / 0.58, cy + 6)
+    for side in ('f', 'n'):
+        reach(p, pose, side, tg, pos)
+    sleeves(p, pose, ph, 10)
+    lay = actor(fr, p, cam, x, g, pose, dy=dy, opacity=0)
+    put(lay, A['slips'], cam, tg[0], tg[1] + 4, scale=0.34 * k / 0.58, anchor=(0.5, 0.5), rot=-70, shadow=(3, 4, 3, 0.3))
+    fr.over(lay, opacity=1 - ease(t, 3.2, 4.0), shadow=(14, 16, 14, 0.42))
     return fr
 
 

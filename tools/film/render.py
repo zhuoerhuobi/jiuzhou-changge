@@ -63,8 +63,17 @@ def _work(job):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--scale', type=float, default=0.5); ap.add_argument('--scenes', nargs='*', default=[])
-    ap.add_argument('--out', required=True); ap.add_argument('--still', nargs='*', default=[]); ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--cols', type=int, default=3)
+    ap.add_argument('--out', required=True); ap.add_argument('--still', nargs='*', default=[]); ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--cols', type=int, default=3); ap.add_argument('--strip'); ap.add_argument('--every', type=float, default=1.0)
     a = ap.parse_args()
+    if a.strip:                                    # 整场每隔一段时间抽一帧，拼成一页自查
+        _init(a.scale); scene = a.strip; total = sum(s['n'] for s in shots_of(scene)); step = int(round(a.every * FPS)); tiles = []
+        for f in range(step // 2, total, step):
+            img = cv2.resize(frame(_ctx, scene, f), (400, 225), interpolation=cv2.INTER_AREA)
+            cv2.putText(img, '%.1f' % (f / FPS), (8, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (0, 255, 255), 1, cv2.LINE_AA); tiles.append(img)
+        cols = 6; rows = []
+        for r in range(0, len(tiles), cols):
+            row = tiles[r:r + cols]; row += [np.zeros_like(tiles[0])] * (cols - len(row)); rows.append(np.concatenate(row, 1))
+        cv2.imwrite(a.out, np.concatenate(rows, 0), [cv2.IMWRITE_JPEG_QUALITY, 82]); sys.exit(0)
     if a.still:
         _init(a.scale); tiles = []
         for spec in a.still:

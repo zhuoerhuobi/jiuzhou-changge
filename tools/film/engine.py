@@ -261,13 +261,15 @@ class Puppet:
 
     def draw(self, canvas, cam_m, pos, pose, flip=False, opacity=1.0, shadow=(3, 4, 3, 0.28), only=None, hide=()):
         ms = self.matrices(pos, pose, flip)
-        for name in self.order:
+        swap = {'upper_n': 'upper_f', 'fore_n': 'fore_f', 'upper_f': 'upper_n', 'fore_f': 'fore_n'} if flip else {}
+        for slot in self.order:
+            name = swap.get(slot, slot)                      # 转身后，原先在里侧的手臂到了外侧
             if (only and name not in only) or name in hide:
                 continue
             p = self.parts[name]; op = opacity * pose.get('op:' + name, 1.0)
             if op <= 0.003:
                 continue
-            canvas.blit(pose.get('spr:' + name, p['spr']), cam_m @ ms[name], opacity=op, shade=pose.get('shade:' + name, p.get('shade')), shadow=shadow)
+            canvas.blit(pose.get('spr:' + name, p['spr']), cam_m @ ms[name], opacity=op, shade=pose.get('shade:' + name, self.parts[slot].get('shade') if slot in self.parts else p.get('shade')), shadow=shadow)
 
     def point(self, name, fx, fy, pos, pose, flip=False):
         """部件上一点的世界坐标（挂道具、对镜头用）。"""

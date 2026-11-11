@@ -25,16 +25,18 @@ def horse(k=0.62):
 
 
 def gait(ph, amt=1.0, run=0.0):
-    """走（四拍）到跑（前后腿各成一对）。返回姿势与身体起伏（部件图像素）。"""
-    def leg(a, lift_gain):
-        s = math.sin(a); return (18 + 16 * run) * amt * s, (26 + 30 * run) * amt * max(0.0, math.cos(a)) * lift_gain
-    off = math.pi * (1 - 0.82 * run)                            # 跑起来时两条前腿几乎同步
-    fn, fnl = leg(ph, 1.0); ff, ffl = leg(ph + off, 1.0)
-    hn, hnl = leg(ph + math.pi * (0.5 + 0.5 * run), 1.0); hf, hfl = leg(ph + math.pi * (0.5 + 0.5 * run) + off, 1.0)
-    pose = {'fu_n': -fn, 'fl_n': fnl, 'fu_f': -ff, 'fl_f': ffl, 'hu_n': -hn, 'hl_n': -hnl * 0.8, 'hu_f': -hf, 'hl_f': -hfl * 0.8,
-            'head': 3 * amt * math.sin(2 * ph) - 6 * run * amt, 'tail': 14 + 8 * amt * math.sin(ph + 1) + 34 * run * amt,
-            'body': 4.5 * run * amt * math.sin(ph + 0.6)}
-    return pose, -(6 + 12 * run) * amt * abs(math.sin(ph + 0.4))
+    """走（四拍，对角的腿先后落地）到跑（前后腿各成一对）。返回姿势与身体起伏（部件图像素）。"""
+    A = (11 + 17 * run) * amt; K = (16 + 26 * run) * amt
+    def leg(a, fore):
+        s = math.sin(a); lift = max(0.0, math.cos(a))            # 腿向前摆的半程里抬起、屈膝
+        return -A * s, (K * lift if fore else -K * lift * 0.9)
+    lag = math.pi * (1 - 0.85 * run)                            # 跑起来时同侧前后腿不再错开半拍
+    fu_n, fl_n = leg(ph, True); fu_f, fl_f = leg(ph + lag, True)
+    hu_n, hl_n = leg(ph + math.pi * (0.5 + 0.4 * run) + math.pi, False); hu_f, hl_f = leg(ph + math.pi * (0.5 + 0.4 * run) + math.pi + lag, False)
+    pose = {'fu_n': fu_n, 'fl_n': fl_n, 'fu_f': fu_f, 'fl_f': fl_f, 'hu_n': hu_n, 'hl_n': hl_n, 'hu_f': hu_f, 'hl_f': hl_f,
+            'head': 2.5 * amt * math.sin(2 * ph) - 5 * run * amt, 'tail': 12 + 6 * amt * math.sin(ph + 1) + 30 * run * amt,
+            'body': 3.5 * run * amt * math.sin(ph + 0.6)}
+    return pose, -(5 + 10 * run) * amt * abs(math.sin(ph + 0.4))
 
 
 def rider(sheet, names, k=0.62, spec=None):
@@ -58,8 +60,10 @@ def rider(sheet, names, k=0.62, spec=None):
     return p
 
 
-def reins(pose, ph, amt=1.0):
-    """握缰：两臂略前伸，随马步起伏。"""
-    b = 4 * amt * math.sin(2 * ph)
-    pose.update({'upper_n': -34 + b, 'fore_n': -36 - b, 'upper_f': -30 + b, 'fore_f': -34 - b, 'torso': 2 * amt * math.sin(2 * ph + 0.5), 'head': -1.5 * amt * math.sin(2 * ph)})
+def reins(r, pose, pos, target, ph=0.0):
+    """握缰：两手都够到马颈根部的同一处。"""
+    from puppets import reach
+    pose['torso'] = pose.get('torso', 0) + 1.5 * math.sin(2 * ph + 0.5); pose['head'] = pose.get('head', 0) - 1.2 * math.sin(2 * ph)
+    for side in ('f', 'n'):
+        reach(r, pose, side, target, pos)
     return pose

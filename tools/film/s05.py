@@ -25,9 +25,9 @@ def south(ctx, t):
     """5-1：大雪，骑手成群南下。"""
     fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2 - 110 + 220 * ease(t, 0, 6), WH / 2, 1.06)
     cover(fr, A['back'], cam, depth=0.3)
-    for i, (x0, y, sc, d, sh) in enumerate(((-300, 600, 0.26, 0.6, 0.6), (-760, 615, 0.24, 0.6, 0.55), (-1250, 596, 0.25, 0.6, 0.58), (-200, 880, 0.60, 1.0, 1.0), (-1050, 905, 0.64, 1.05, 1.0))):
-        ph = 2 * math.pi * 1.9 * t + i * 1.7; v = 300 if sc > 0.4 else 210
-        put(fr, A['rider'], cam, x0 + v * t, y - 9 * abs(math.sin(ph)) * sc / 0.6, scale=sc, depth=d, rot=1.6 * math.sin(ph), shadow=(10, 14, 12, 0.34), shade=(sh, sh, sh), blur=0 if sc > 0.4 else 1.0)
+    for i in range(6):                                        # 远处雪原上的一队
+        ph = 2 * math.pi * 1.9 * t + i * 1.7
+        put(fr, A['rider'], cam, -250 - 300 * i + 330 * t, 640 + 10 * (i % 2) - 5 * abs(math.sin(ph)), scale=0.27, depth=0.6, rot=1.4 * math.sin(ph), shadow=(6, 8, 8, 0.3), shade=(0.62, 0.62, 0.62), blur=0.8)
     snow(fr, t, 1.0); wind(fr, t, strength=0.9, seed=12, color=(0.92, 0.94, 0.95), alpha=0.2)
     return fr
 
@@ -63,18 +63,15 @@ def street(ctx, t):
 
 
 def edict(ctx, t):
-    """5-3：殿上，孝文帝戴冕旒的剪影；第二方印。5-4：殿下的鲜卑官员一件件翻成宽袖。"""
+    """5-3：殿上，孝文帝戴冕旒；第二方印。5-4：殿下的鲜卑官员一件件翻成宽袖。"""
     fr = Canvas(ctx, opaque=DARK)
-    down = ease(t, 3.6, 4.6)                                   # 镜头自殿上摇到殿下
-    cam = Cam(WW / 2, lerp(WH / 2 - 60, WH / 2 + 150, down), lerp(1.05 + 0.05 * ease(t, 0, 4), 1.22, down))
-    cover(fr, A['palace'], cam, depth=0.4)
-    put(fr, A['emperor'], cam, WW / 2, 560, scale=0.34, depth=0.5, shadow=(8, 10, 10, 0.4))
-    for i in range(5):
-        x = 500 + i * 230; u = ease(t, 4.9 + 0.38 * i, 5.5 + 0.38 * i)
-        flip_card(fr, A['xianbei'], A['hanguan'], cam, x, 1010, u, scale=0.5, depth=1.0)
-        flash_at = 4.9 + 0.38 * i + 0.3
-    snow(fr, t, 0.5, seed=7)
-    off, dt = stamp(fr, A['seal'], t, 1.7, WW / 2 + 430, WH / 2 - 60, size=300, opacity=1 - ease(t, 3.3, 4.2))
+    cam = Cam(WW / 2, WH / 2 + 30, 1.04 + 0.08 * ease(t, 0, 8))
+    cover(fr, A['court'], cam, depth=0.35, shade=(1.0, 0.82, 0.70))
+    put(fr, A['emperor'], cam, WW / 2, 905, scale=0.62, depth=0.9, shadow=(12, 14, 12, 0.4))
+    for i in range(4):                                         # 皇帝两侧，各站两人
+        x = (330, 600, 1320, 1590)[i]; u = ease(t, 4.6 + 0.45 * i, 5.3 + 0.45 * i)
+        flip_card(fr, A['xianbei'], A['hanguan'], cam, x, 985, u, scale=0.6)
+    off, dt = stamp(fr, A['seal'], t, 1.7, WW / 2 + 520, 300, size=250, opacity=1 - ease(t, 3.4, 4.2))
     shake(fr, off)
     return fr
 
@@ -88,7 +85,7 @@ def unmoved(ctx, t):
     x = 520 + dist
     look = ease(t, 2.0, 2.6) * (1 - ease(t, 3.4, 4.0)); brush = ease(t, 2.9, 3.5) * (1 - ease(t, 3.9, 4.4))
     for t0, sx in ((1.55, 930), (6.1, 720)):                   # 落在地上的印，比人小
-        off, dt = stamp(fr, A['seal'], t, t0, sx, GROUND - 6, size=130, cam=cam, rot=-9)
+        off, dt = stamp(fr, A['seal'], t, t0, sx, GROUND + 22, size=170, cam=cam, flat=0.34)
         shake(fr, (off[0] * 0.5, off[1] * 0.5))
     pose, dy = carrying(A['woman'], 2 * math.pi * dist / 150.0 / 1.05, go, look=look, brush=brush)
     lady(fr, cam, x, pose, dy)

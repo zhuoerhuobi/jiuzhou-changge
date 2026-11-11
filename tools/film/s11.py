@@ -100,12 +100,12 @@ def street(ctx, t):
     cover(fr, A['street'], cam, depth=0.35)
     put(fr, A['barber'], cam, 250, 965, scale=0.5, depth=0.95, shadow=(12, 14, 12, 0.4), shade=(0.8, 0.8, 0.8))
     man, woman, qi = A['qing'], A['woman'], A['qi']
-    actor(fr, man, cam, 830, GROUND, stand(man, t, breathe=0.5))
+    actor(fr, man, cam, 760, GROUND - 30, stand(man, t, breathe=0.5), k=0.54)
     pw = stand(woman, t + 1.0, breathe=0.7); pw['head'] = pw.get('head', 0) + 7 * ease(t, 2.4, 3.6)
-    actor(fr, woman, cam, 1090, GROUND, pw, flip=True)
+    actor(fr, woman, cam, 1000, GROUND - 30, pw, flip=True, k=0.52)
     dist = 150 * t; x = 1900 - dist
     pose, dy = walk(qi, 2 * math.pi * dist / 150.0 / 0.72, 1.0, stride=30, swing=10, hem=6, lean=-1.5)
-    actor(fr, qi, cam, x, GROUND + 26, pose, dy=dy, flip=True, depth=1.06)
+    actor(fr, qi, cam, x, GROUND + 90, pose, dy=dy, flip=True, depth=1.1, k=0.64)                 # 她走在近处的一条道上，从两人身前经过
     return fr
 
 

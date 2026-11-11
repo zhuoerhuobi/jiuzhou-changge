@@ -44,8 +44,10 @@ def street(ctx, t):
     if p.boots:                                                 # 长靴随步子前后摆
         s = math.sin(2 * math.pi * dist / 108.0)
         pose['shoe_n'] = pose.get('shoe_n', 0) * 0.3 - 14 * slow * s; pose['shoe_f'] = pose.get('shoe_f', 0) * 0.3 + 14 * slow * s
-    lk = ease(t, 6.2, 7.0)
-    pose['upper_n'] = lerp(pose['upper_n'], -16, lk); pose['fore_n'] = lerp(pose['fore_n'], -66, lk); pose['head'] = pose.get('head', 0) + 14 * lk
+    lk = ease(t, 6.2, 7.0); pos = hip(p, x, GROUND, dy)
+    if lk > 0:                                                  # 抬起袖子看一眼
+        cx, cy = p.point('torso', 0.5, 0.5, pos, pose); reach(p, pose, 'n', (cx + 150, cy - 10), pos, amount=lk)
+    pose['head'] = pose.get('head', 0) + 14 * lk
     actor(fr, p, cam, x, GROUND, pose, dy=dy)
     return fr
 
@@ -53,15 +55,18 @@ def street(ctx, t):
 def tea(ctx, t):
     """8-3：茶肆里，她罩着直领对襟的褙子，点好一盏茶，递出画外。"""
     fr = Canvas(ctx, opaque=DARK); p = A['woman']
-    cam = Cam(1080 + 40 * ease(t, 0, 7), WH / 2 + 50, 1.22 + 0.1 * ease(t, 0, 7))
-    cover(fr, A['street'], cam, depth=0.35, dx=-260, blur=1.2)
+    cam = Cam(1110 + 40 * ease(t, 0, 7), WH / 2 + 50, 1.16 + 0.08 * ease(t, 0, 7))
+    cover(fr, A['street'], cam, depth=0.35, blur=1.2)
     put(fr, A['stall'], cam, 760, 985, scale=0.95, depth=0.95, shadow=(14, 16, 16, 0.42))
-    x = 1290; give = ease(t, 2.6, 4.2)
+    x = 1400; give = ease(t, 2.6, 4.2)
     pose = stand(p, t, breathe=0.8)
-    pose['upper_n'] = lerp(-26, -48, give); pose['fore_n'] = lerp(-88, -40, give); pose['upper_f'] = lerp(-20, -42, give); pose['fore_f'] = lerp(-86, -42, give)
     pose['torso'] = pose.get('torso', 0) + 5 * give; pose['head'] = pose.get('head', 0) + 6 * give
+    pos = hip(p, x, GROUND); cx, cy = p.point('torso', 0.5, 0.45, pos, pose)
+    tg = (cx + lerp(120, 205, give), cy + lerp(30, -6, give))           # 两手捧着茶盏，先在身前，再递出去
+    for side in ('f', 'n'):
+        reach(p, pose, side, tg, pos)
     actor(fr, p, cam, x, GROUND, pose)
-    hx, hy = p.point('fore_n', 0.5, 0.96, hip(p, x, GROUND), pose)
+    hx, hy = tg[0] - 14, tg[1] - 4
     put(fr, A['bowl'], cam, hx + 14, hy + 8, scale=0.34, anchor=(0.5, 0.75), shadow=(3, 4, 3, 0.3))
     ov = np.zeros((ctx.H, ctx.W), np.float32); m = cam.m(ctx, 1.0)                 # 茶上的热气
     for j in range(40):

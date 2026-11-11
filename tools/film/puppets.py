@@ -54,7 +54,7 @@ def stand(p, t=0.0, breathe=1.0):
             'spr:skirt': sway(p.parts['skirt']['spr'], 2 * math.pi * 0.3 * t, 2.0 * breathe)}
 
 
-def walk(p, ph, amt=1.0, stride=46, swing=22, lean=-3.0, hem=10):
+def walk(p, ph, amt=1.0, stride=46, swing=9, lean=-3.0, hem=10):
     """走：ph 为相位，amt 为幅度（0 即站定）。返回姿势与身体的起伏量（世界像素，向上为负）。"""
     s, c = math.sin(ph), math.cos(ph)
     lift_n, lift_f = max(0.0, -s), max(0.0, s)
@@ -87,3 +87,34 @@ def salute(pose, amt):
         pose['upper_' + side] = pose.get('upper_' + side, 0) * (1 - amt) + (-34 + d) * amt
         pose['fore_' + side] = pose.get('fore_' + side, 0) * (1 - amt) + (-88) * amt
     return pose
+
+
+def reach(p, pose, side, target, pos, flip=False, bend=1.0, amount=1.0, hand=(0.5, 0.93)):
+    """让一只手够到世界坐标 target（两段臂的反解）。side 为 'n' 或 'f'；bend 取 ±1 决定肘朝哪边；
+    amount 在原姿势与够到之间过渡。返回手实际到达的位置。"""
+    import numpy as np
+    up, fo = 'upper_' + side, 'fore_' + side
+    base = dict(pose); base[up] = 0.0; base[fo] = 0.0
+    ms = p.matrices(pos, base, flip)
+    us, fs = base.get('spr:' + up, p.parts[up]['spr']), base.get('spr:' + fo, p.parts[fo]['spr'])
+    S = ms[up] @ np.array([p.parts[up]['piv'][0] * us.w, p.parts[up]['piv'][1] * us.h, 1.0])
+    E = ms[fo] @ np.array([p.parts[fo]['piv'][0] * fs.w, p.parts[fo]['piv'][1] * fs.h, 1.0])
+    Hd = ms[fo] @ np.array([hand[0] * fs.w, hand[1] * fs.h, 1.0])
+    l1, l2 = math.hypot(E[0] - S[0], E[1] - S[1]), math.hypot(Hd[0] - E[0], Hd[1] - E[1])
+    a0 = math.atan2(E[0] - S[0], E[1] - S[1]); b0 = math.atan2(Hd[0] - E[0], Hd[1] - E[1])       # 两段臂静止时的朝向（自竖直向下量起）
+    dx, dy = target[0] - S[0], target[1] - S[1]; d = max(1e-3, min(math.hypot(dx, dy), (l1 + l2) * 0.999)); d = max(d, abs(l1 - l2) * 1.001)
+    t = math.atan2(dx, dy)
+    ca = max(-1.0, min(1.0, (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d))); A = math.acos(ca)
+    lo, hi = sorted((t + A, t - A), key=lambda a: -math.cos(a))    # 两个解里，肘更低的排在前
+    a1 = lo if bend > 0 else hi                                   # 上臂的朝向；bend=1 取肘自然下垂的那一解
+    ex, ey = S[0] + l1 * math.sin(a1), S[1] + l1 * math.cos(a1)
+    a2 = math.atan2(S[0] + d * math.sin(t) - ex, S[1] + d * math.cos(t) - ey)   # 前臂的朝向
+    sgn = -1.0                                                    # 屏幕上朝右为正的夹角，换成部件的转角（y 向下，转角为正是顺时针）
+    r1 = math.degrees(sgn * (a1 - a0)); r2 = math.degrees(sgn * (a2 - b0)) - r1
+    wrap = lambda v: (v + 180) % 360 - 180
+    r1, r2 = wrap(r1), wrap(r2)
+    if flip:
+        r1, r2 = -r1, -r2
+    pose[up] = pose.get(up, 0.0) * (1 - amount) + r1 * amount
+    pose[fo] = pose.get(fo, 0.0) * (1 - amount) + r2 * amount
+    return (S[0] + d * math.sin(t), S[1] + d * math.cos(t))

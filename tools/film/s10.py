@@ -42,11 +42,11 @@ def banquet(ctx, t):
     """10-3：宴席。宾客里有人穿着下摆打褶的曳撒举杯，镜头在那圈褶子上停了一下。"""
     fr = Canvas(ctx, opaque=DARK)
     near = ease(t, 2.8, 4.2) * (1 - ease(t, 5.4, 6.0) * 0.0)
-    cam = Cam(lerp(760, 1460, ease(t, 0.4, 3.4)), lerp(WH / 2 + 40, 800, near), lerp(1.1, 1.75, near))
+    cam = Cam(lerp(820, 1440, ease(t, 0.4, 3.4)), lerp(WH / 2 + 40, 820, near), lerp(1.04, 1.6, near))
     cover(fr, A['back'], cam, depth=0.3, shade=(0.55, 0.5, 0.6), blur=1.5)
-    put(fr, A['feast'], cam, 760, 1010, scale=0.86, shadow=(14, 16, 14, 0.42))
+    put(fr, A['feast'], cam, 720, 1010, scale=0.70, shadow=(14, 16, 14, 0.42))
     toast = math.sin(math.pi * ease(t, 0.8, 2.6))
-    put(fr, A['yesa'], cam, 1470, 1000 - 4 * toast, scale=0.68, rot=-2.5 * toast, shadow=(14, 16, 14, 0.42))
+    put(fr, A['yesa'], cam, 1440, 1020 - 4 * toast, scale=0.98, rot=-2.5 * toast, shadow=(14, 16, 14, 0.42))
     motes(fr, t, 0.6)
     return fr
 
@@ -56,18 +56,22 @@ def plum(ctx, t):
     fr = Canvas(ctx, opaque=DARK); p = A['woman']; x = 1010
     cam = Cam(WW / 2 - 40 + 50 * ease(t, 0, 7), WH / 2 + 30, 1.12 + 0.08 * ease(t, 0, 7))
     cover(fr, A['garden'], cam, depth=0.35)
-    reach = ease(t, 1.0, 2.6) * (1 - ease(t, 3.4, 4.6)); got = ease(t, 3.0, 3.3); turn = math.sin(math.pi * ease(t, 3.4, 5.2))
+    reach_ = ease(t, 1.0, 2.6) * (1 - ease(t, 3.4, 4.6)); got = ease(t, 3.0, 3.3); turn = math.sin(math.pi * ease(t, 3.4, 5.2))
     pose = stand(p, t, breathe=0.8)
-    pose['upper_f'] = lerp(pose['upper_f'], 152, reach); pose['fore_f'] = lerp(pose['fore_f'], 18, reach)       # 远侧的手伸向枝头
-    pose['torso'] = pose.get('torso', 0) - 5 * reach + 3 * turn; pose['head'] = pose.get('head', 0) - 12 * reach + 8 * ease(t, 5.0, 6.2)
+    pos = hip(p, x, GROUND); BR = (x - 250, pos[1] - 400)                                                # 她够得着的那一枝
+    if reach_ > 0:
+        reach(p, pose, 'n', BR, pos, True, amount=reach_)
+    pose['torso'] = pose.get('torso', 0) + 3 * turn; pose['head'] = pose.get('head', 0) - 12 * reach_ + 8 * ease(t, 5.0, 6.2)
     pose['spr:skirt'] = sway(p.parts['skirt']['spr'], 6 * t, 3 + 22 * turn, top=0.05, waves=1.4)
-    hold = ease(t, 4.4, 5.4); pose['upper_n'] = lerp(pose['upper_n'], -22, hold); pose['fore_n'] = lerp(pose['fore_n'], -84, hold)
+    hold = ease(t, 4.2, 5.2)
+    if hold > 0:
+        cx, cy = p.point('torso', 0.5, 0.45, pos, pose, True); reach(p, pose, 'n', (cx - 150, cy), pos, True, amount=hold)
     lay = actor(fr, p, cam, x, GROUND, pose, opacity=0, flip=True)
     if got > 0:                                                # 折下的一枝，先在远侧的手里，再换到近侧的手里看
-        fx, fy = p.point('fore_f', 0.5, 0.95, hip(p, x, GROUND), pose, True); nx, ny = p.point('fore_n', 0.5, 0.95, hip(p, x, GROUND), pose, True)
-        put(lay, A['twig'], cam, lerp(fx, nx, hold), lerp(fy, ny, hold) - 6, scale=0.36, anchor=(0.12, 0.9), rot=lerp(-30, 12, hold), flip=True, shadow=(3, 4, 3, 0.3))
+        nx, ny = p.point('fore_n', 0.5, 0.93, pos, pose, True)
+        put(lay, A['twig'], cam, nx, ny - 4, scale=0.36, anchor=(0.12, 0.9), rot=8, flip=True, shadow=(3, 4, 3, 0.3))
     fr.over(lay, shadow=(14, 16, 14, 0.42))
-    put(fr, A['plum'], cam, 470, 1030, scale=1.04, depth=1.12, rot=0.6 * math.sin(0.8 * t), shadow=(16, 18, 18, 0.4))
+    put(fr, A['plum'], cam, 1130, 1150, scale=1.0, depth=1.0, rot=0.4 * math.sin(0.8 * t), shadow=(16, 18, 18, 0.4))
     flakes(fr, t, amount=0.12, seed=21, color=(0.82, 0.80, 0.95), n=160, vx=40, vy=70, size=(2.5, 5.0), alpha=0.9)
     return fr
 

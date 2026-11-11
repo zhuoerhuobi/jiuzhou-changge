@@ -29,14 +29,14 @@ def cut(ctx, t):
     cover(fr, A['street'], cam, depth=0.35, blur=2.0)
     raise_ = ease(t, 0.6, 2.2); snip = 3.9; fall = max(0.0, t - snip)
     pose = stand(p, t, breathe=0.4)
-    pose['upper_n'] = lerp(pose['upper_n'], 140, raise_) + (5 * math.sin(40 * (t - snip)) * math.exp(-8 * fall) if fall > 0 else 0)   # 手抬到脑后
-    pose['fore_n'] = lerp(pose['fore_n'], -200, raise_)
+    pos = hip(p, x, GROUND); nape = p.point('head', 0.12, 0.70, pos, pose)                   # 辫根
+    reach(p, pose, 'n', (nape[0] - 26, nape[1] + 14), pos, amount=raise_, bend=-1.0)       # 手从身后抬到辫根，肘朝上
     pose['head'] = pose.get('head', 0) + 6 * raise_ - 10 * ease(t, snip + 0.3, snip + 1.4)
     if fall > 0:                                               # 辫子落下
         pose['off:queue'] = (-10 * fall, 760 * fall * fall); pose['queue'] = -40 * fall; pose['op:queue'] = 1 - ease(fall, 0.7, 1.1)
     lay = actor(fr, p, cam, x, GROUND, pose, opacity=0, hide=('cap',))
-    hx, hy = p.point('fore_n', 0.5, 0.96, hip(p, x, GROUND), pose)
-    put(lay, A['scissors'], cam, hx - 4, hy + 2, scale=0.30, anchor=(0.2, 0.5), rot=8 + 10 * math.sin(30 * t) * (1 if abs(t - snip) < 0.25 else 0), opacity=raise_, shadow=(3, 4, 3, 0.3))
+    hx, hy = p.point('fore_n', 0.5, 0.93, pos, pose)
+    put(lay, A['scissors'], cam, hx, hy, scale=0.30, anchor=(0.2, 0.5), rot=8 + 10 * math.sin(30 * t) * (1 if abs(t - snip) < 0.25 else 0), opacity=raise_, shadow=(3, 4, 3, 0.3))
     fr.over(lay, shadow=(14, 16, 14, 0.42))
     grey(fr, 0.82 * ease(t, 0.0, 1.2))
     return fr

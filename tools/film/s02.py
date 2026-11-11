@@ -70,15 +70,19 @@ def hall(fr, cam, t):
     put(fr, A['hall'], cam, 760, 905, scale=1.04, depth=0.8, shadow=(14, 16, 18, 0.42))
 
 
-def wearing(p, t, cuff=0.0, look=0.0, key=None, ph=None):
+def wearing(p, t, pos, cuff=0.0, look=0.0, key=None):
     pose = stand(p, t, breathe=0.7)
     if key:
         pose['spr:skirt'] = sway(A['edge'][key]['skirt'], 2 * math.pi * 0.3 * t, 2.0)
         for n in ('torso', 'fore_n', 'fore_f'):
             pose['spr:' + n] = A['edge'][key][n]
-    pose['upper_n'] = lerp(pose['upper_n'], -38, cuff); pose['fore_n'] = lerp(pose['fore_n'], -118, cuff)   # 抬臂，袖口反折到肘
-    pose['head'] = pose.get('head', 0) + 14 * look; pose['torso'] = pose.get('torso', 0) + 3 * look
-    pose['upper_n'] = lerp(pose['upper_n'], -12, look); pose['fore_n'] = lerp(pose['fore_n'], -58, look)   # 抬起袖口来看
+    if cuff > 0:                                               # 抬臂：手收到肩前，袖口反折过来正到肘
+        sx, sy = p.point('torso', 0.30, 0.20, pos, pose)
+        reach(p, pose, 'n', (sx + 70, sy + 10), pos, amount=cuff)
+    if look > 0:                                               # 抬起袖口来看
+        cx, cy = p.point('torso', 0.5, 0.55, pos, pose)
+        reach(p, pose, 'n', (cx + 150, cy - 10), pos, amount=look)
+        pose['head'] = pose.get('head', 0) + 14 * look; pose['torso'] = pose.get('torso', 0) + 3 * look
     return pose
 
 
@@ -88,7 +92,7 @@ def dress(ctx, t):
     cam = Cam(lerp(MAN_X - 260, MAN_X - 120, ease(t, 0, 6)), WH / 2 + 30, 1.22)
     hall(fr, cam, t)
     spin = ease(t, 0.5, 2.3); sx = abs(math.cos(math.pi * spin * 2))        # 转两个半身，衣襟绕过去
-    pose = wearing(p, t, cuff=ease(t, 3.3, 4.4) * (1 - ease(t, 5.3, 6.0)))
+    pose = wearing(p, t, hip(p, MAN_X, GROUND), cuff=ease(t, 3.3, 4.4) * (1 - ease(t, 5.3, 6.0)))
     pose['spr:skirt'] = sway(p.parts['skirt']['spr'], 9 * spin, 16 * math.sin(math.pi * spin))
     lay = actor(fr, p, cam, MAN_X, GROUND, pose, opacity=0)
     if sx < 0.999:                                            # 转身：整个人沿竖轴压扁再展开
@@ -113,17 +117,17 @@ def family(ctx, t):
             lay.rgb *= 0.78 * (1 - 0.4 * gone)
             fr.over(lay, opacity=(1 - gone) * ease(t, 0.0, 0.8), shadow=(10, 12, 12, 0.34 * (1 - gone)))
     look = ease(t, 8.8, 10.2)
-    base = actor(fr, p, cam, MAN_X, GROUND, wearing(p, t, look=look), opacity=0)
+    base = actor(fr, p, cam, MAN_X, GROUND, wearing(p, t, hip(p, MAN_X, GROUND), look=look), opacity=0)
     w1, w2 = ease(t, 4.2, 5.6), ease(t, 8.0, 9.4)
     if w1 > 0:
-        base = mix(base, actor(fr, p, cam, MAN_X, GROUND, wearing(p, t, look=look, key='qing'), opacity=0), w1)
+        base = mix(base, actor(fr, p, cam, MAN_X, GROUND, wearing(p, t, hip(p, MAN_X, GROUND), look=look, key='qing'), opacity=0), w1)
     if w2 > 0:
-        base = mix(base, actor(fr, p, cam, MAN_X, GROUND, wearing(p, t, look=look, key='su'), opacity=0), w2)
+        base = mix(base, actor(fr, p, cam, MAN_X, GROUND, wearing(p, t, hip(p, MAN_X, GROUND), look=look, key='su'), opacity=0), w2)
     fr.over(base, shadow=(14, 16, 14, 0.42))
     return fr
 
 
-SHOTS = [('2-1', 5.0, ring, {'light': False, 'fade_in': 0.5}),
-         ('2-2', 4.0, stitch, {'light': False, 'x': 0.5}),
-         ('2-3', 6.0, dress, {'x': 0.8}),
+SHOTS = [('2-1', 5.0, ring, {'light': False, 'fade_in': 0.5, 'fade_out': 0.3}),
+         ('2-2', 4.0, stitch, {'light': False, 'fade_in': 0.35}),
+         ('2-3', 6.0, dress, {'fade_in': 0.5}),
          ('2-4', 11.0, family, {'x': 0.6, 'fade_out': 0.6})]

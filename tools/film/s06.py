@@ -38,25 +38,24 @@ def turning(ctx, t):
     # 头留到 6-2：一块黑巾从头上掠过，掠过之后已是幞头
     nk = cam.m(ctx, 1.0) @ np.array([x, hy + 120, 1.0]); sweep = ease(t, 8.9, 10.2)
     cx_ = lerp(hx - 330, hx + 330, sweep); cv = cam.m(ctx, 1.0) @ np.array([cx_, hy, 1.0])
-    wh = ss((float(cv[0]) - gx) / (60 * ctx.s * cam.zoom), -1, 1)
+    wh = np.full_like(gx, ease(t, 9.2, 9.9))                  # 头巾在特写里换：一息之间
     w = np.where(gy < nk[1], wh, w)
     fr.over(mix(la, lb, w), shadow=(14, 16, 14, 0.42))
-    if 0 < sweep < 1:
-        put(fr, A['cloth'], cam, cx_, hy - 10 + 10 * math.sin(9 * t), scale=0.5, anchor=(0.5, 0.5), rot=-12 + 8 * math.sin(7 * t), shadow=(10, 14, 10, 0.45))
     flakes(fr, t, amount=(1 - warm) * 0.9, seed=5, n=170, vx=260, vy=150, size=(1.6, 5.0), alpha=0.8)
     wind(fr, t, strength=0.95 * (1 - 0.5 * close), seed=14, alpha=0.2)
     return fr
 
 
 def changan(ctx, t):
-    """6-3：长安的城门竖起来，色调转暖，他走进城门。"""
-    fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2 + 40, lerp(WH / 2 + 110, WH / 2 - 10, ease(t, 0, 4.5)), 1.1 - 0.06 * ease(t, 0, 5))
-    cover(fr, A['back'], cam, depth=0.25)
-    e = back(ease(t, 0.2, 1.8), c=1.0)
-    put(fr, A['gate'], cam, 1180, 935 + 900 * (1 - e), scale=1.0, depth=0.85, shadow=(16, 18, 20, 0.42))
-    p = A['tang']; ph = 2 * math.pi * t / 1.0; x = 330 + 112 * t
-    pose, dy = walk(p, ph, 1.0, stride=44, swing=20, hem=8)
-    actor(fr, p, cam, x, GROUND + 14, pose, dy=dy, k=0.5)
+    """6-3：长安的城门。他走向城门，走进门洞里去。"""
+    fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2, lerp(WH / 2 + 60, WH / 2 - 10, ease(t, 0, 4.5)), 1.06 - 0.04 * ease(t, 0, 6))
+    cover(fr, A['back'], cam, depth=0.25, dy=-170)
+    put(fr, A['gate'], cam, WW / 2, 990, scale=1.7, depth=0.92, shadow=(16, 18, 20, 0.42))
+    far = ease(t, 0.3, 5.4); k = lerp(0.34, 0.25, far); g = lerp(1010, 978, far); x = lerp(380, WW / 2 - 10, far)
+    p = resized(A['tang'], k); pose, dy = walk(p, 2 * math.pi * t / 0.9, 1.0, stride=44, hem=8)
+    lay = actor(fr, p, cam, x, g, pose, dy=dy, opacity=0)
+    lay.rgb *= 1 - 0.75 * ease(t, 4.6, 5.6)                    # 进了门洞，人没入暗处
+    fr.over(lay, opacity=1 - ease(t, 5.2, 5.9), shadow=(8, 9, 8, 0.4))
     motes(fr, t, 0.5)
     return fr
 

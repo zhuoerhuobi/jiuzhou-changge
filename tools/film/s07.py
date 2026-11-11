@@ -13,7 +13,7 @@ def load():
         return
     A['back'] = Sprite.load('s07-back.webp'); A['willow'] = Sprite.load('s07-willow.webp'); A['cavalry'] = Sprite.load('s07-cavalry.webp'); A['hand'] = Sprite.load('s07-hand.webp')
     props = split_sheet('p-hand-a.webp'); A['mallet'], A['ball'] = props[3], props[4]
-    A['horse'] = horse(HK)
+    A['horse'] = horse(HK); A['paper'] = Sprite.load('p-cloth.webp')
     A['ra'] = rider('w-tang-a.webp', ['head', 'torso', 'upper', 'fore', 'seat', 'hat_mili', 'hat_wei', 'hat_hu'], k=HK * 0.84,
                     spec={'hat_mili': dict(piv=(0.5, 0.13), at=(0.50, 0.22)), 'hat_wei': dict(piv=(0.5, 0.30), at=(0.50, 0.20)), 'hat_hu': dict(piv=(0.5, 0.85), at=(0.48, 0.22))})
     A['rb'] = rider('w-tang-b.webp', ['head', 'torso', 'upper', 'fore', 'seat'], k=HK * 0.56)
@@ -22,17 +22,21 @@ def load():
     A['rb2'] = {k: variant(A['rb'], lambda s, c=c: recolor(s, c, pick=GREEN), names=('torso', 'seat', 'upper_n', 'upper_f', 'fore_n', 'fore_f')) for k, c in others.items()}
 
 
-def mounted(fr, cam, x, ph, run, r, rpose=None, hide=(), depth=1.0, k=1.0, shade=None, extra=None, hk=None):
-    """一人一马画进同一个离屏层，再落到台上。extra(lay, 骑者髋部位置) 用来加手里的东西。"""
+def mounted(fr, cam, x, ph, run, r, rpose=None, hide=(), depth=1.0, k=1.0, shade=None, extra=None, ground=None, free=()):
+    """一人一马画进同一个离屏层。骑者远侧的手臂先画，再画马，再画人，所以那只手在马的后面。
+    free 里的手臂不握缰（挥杆用）。extra(lay, 骑者, 髋部位置, 姿势) 用来加手里的东西。"""
     h = A['horse'] if k == 1.0 else Puppet(A['horse'].parts, A['horse'].order, HK * k)
-    stand_h = A['horse'].stand
-    pose, dy = gait(ph, 1.0, run); pos = (x, GROUND - stand_h * h.k + dy * h.k)
-    lay = Canvas(fr.ctx); h.draw(lay, cam.m(fr.ctx, depth), pos, pose)
-    sx, sy = h.point('body', 0.50, 0.10, pos, pose)
+    g = GROUND if ground is None else ground
+    pose, dy = gait(ph, 1.0, run); pos = (x, g - A['horse'].stand * h.k + dy * h.k)
+    sx, sy = h.point('body', 0.50, 0.10, pos, pose); rein = h.point('body', 0.86, 0.14, pos, pose)
     rr = r if k == 1.0 else Puppet(r.parts, r.order, r.k * k)
-    rp = reins({}, ph) if rpose is None else rpose
-    rp['torso'] = rp.get('torso', 0) + pose.get('body', 0)
-    rr.draw(lay, cam.m(fr.ctx, depth), (sx, sy), rp, hide=hide)
+    rp = dict(rpose or {}); rp['torso'] = rp.get('torso', 0) + pose.get('body', 0)
+    keep = {n: rp[n] for n in rp if n.split('_')[0] in ('upper', 'fore') and n[-1] in free}
+    reins(rr, rp, (sx, sy), rein, ph); rp.update(keep)
+    m = cam.m(fr.ctx, depth); lay = Canvas(fr.ctx)
+    rr.draw(lay, m, (sx, sy), rp, only=('upper_f', 'fore_f'))
+    h.draw(lay, m, pos, pose)
+    rr.draw(lay, m, (sx, sy), rp, hide=tuple(hide) + ('upper_f', 'fore_f'))
     if extra:
         extra(lay, rr, (sx, sy), rp)
     if shade is not None:
@@ -54,7 +58,7 @@ def veils(ctx, t):
     field(fr, cam, t, tint=(lerp(1.05, 0.94, season), lerp(0.96, 1.02, season), lerp(0.90, 1.04, season)))
     stage_ = 0 if t < 2.7 else 1 if t < 5.3 else 2 if t < 9.2 else 3
     hats = ['hat_mili', 'hat_wei', 'hat_hu']
-    rp = reins({}, ph)
+    rp = {}
     for i, t0 in enumerate((2.7, 5.3, 9.2)):                    # 旧的一顶飞走，新的一顶落下
         if i < 3:
             u = (t - t0) / 0.5
@@ -74,9 +78,7 @@ def veils(ctx, t):
         mounted(fr, cam, x, ph, 0.0, A['ra'], rp, hide=hide)
     else:
         sxf = abs(math.cos(math.pi * swap)); who = A['ra'] if swap < 0.5 else A['rb']
-        rp2 = reins({}, ph); rp2['scale:torso'] = 1.0; rp2['head'] = rp2.get('head', 0) - 8 * ease(t, 11.0, 11.6)
-        for n in ('torso', 'upper_n', 'upper_f', 'head'):
-            rp2['scale:' + n] = 1.0
+        rp2 = {'head': -8 * ease(t, 11.0, 11.6)}
         mounted(fr, cam, x, ph, 0.0, who, rp2, hide=hats)
         if 0.02 < swap < 0.98:
             flash(fr, t, 10.0 + 0.45 * 0.9, dur=0.25, strength=0.35)
@@ -102,17 +104,21 @@ def polo(ctx, t):
     def with_mallet(lay, rr, pos, rp):
         hx, hy = rr.point('fore_n', 0.5, 0.95, pos, rp); ang = rp.get('torso', 0) + rp.get('upper_n', 0) + rp.get('fore_n', 0)
         put(lay, A['mallet'], cam, hx, hy, scale=0.5, anchor=(0.04, 0.5), rot=ang + 90, shadow=(3, 4, 3, 0.3))
-    for i, (key, x0r) in enumerate((('blue', -720), ('red', -330))):                    # 同伴从后面追上来，越过她去追球
-        xr = x0r + 90 * t + 330 * max(0.0, t - 1.2)
-        mounted(fr, cam, xr, ph + 1.3 * (i + 1), 1.0, A['rb2'][key], depth=0.94, k=0.92, shade=(0.86, 0.86, 0.86))
-    rp = reins({}, ph); rp['upper_n'] = swing; rp['fore_n'] = -18; rp['torso'] = 6 + 8 * ease(t, HIT - 0.3, HIT)
-    mounted(fr, cam, x + 520 * max(0.0, t - 4.6), ph, 1.0, A['rb'], rp, extra=with_mallet)
+    for i, (key, x0r, g, kk) in enumerate((('blue', -900, GROUND - 70, 0.78), ('red', -420, GROUND + 60, 1.12))):   # 同伴在远近两条道上追上来，各不相叠
+        xr = x0r + 90 * t + 360 * max(0.0, t - 1.4)
+        if kk < 1:
+            mounted(fr, cam, xr, ph + 1.3 * (i + 1), 1.0, A['rb2'][key], depth=0.9, k=kk, shade=(0.84, 0.84, 0.84), ground=g)
+    rp = {'upper_n': swing, 'fore_n': -18, 'torso': 6 + 8 * ease(t, HIT - 0.3, HIT)}
+    mounted(fr, cam, x + 520 * max(0.0, t - 4.6), ph, 1.0, A['rb'], rp, extra=with_mallet, free=('n',))
     if HIT <= t < 6.0:
-        put(fr, A['ball'], cam, bx, min(by, GROUND - 16), scale=0.42, anchor=(0.5, 0.5), rot=600 * t, shadow=(6, 10, 6, 0.4))
+        put(fr, A['ball'], cam, bx, min(by, GROUND - 16), scale=0.7, anchor=(0.5, 0.5), rot=600 * t, shadow=(6, 10, 6, 0.4))
     put(fr, A['willow'], cam, 2300 - 620 * t, -360, scale=1.3, anchor=(0.5, 0.0), depth=1.6, shadow=None, blur=3.5)
     put(fr, A['willow'], cam, 5200 - 620 * t, -380, scale=1.3, anchor=(0.5, 0.0), depth=1.6, shadow=None, blur=3.5, flip=True)
     flakes(fr, t, amount=0.9 * (1 - ease(t, 7.0, 10.0)), seed=3, color=(0.50, 0.66, 0.78), n=180, vx=-700, vy=-30, size=(1.5, 5.0), alpha=0.5)
-    if t > 9.6:                                                 # 史官的手，一行字，墨迹洇开
+    if t > 9.0:                                                 # 史官的手，一行字，墨迹洇开：先换成一张纸
+        pp = Canvas(ctx, opaque=DARK); cover(pp, A['paper'], Cam(), depth=1.0, scale=2.2, shade=(0.62, 0.66, 0.70)); wpp = ease(t, 9.0, 9.7)
+        fr.rgb = fr.rgb * (1 - wpp) + pp.rgb * wpp
+    if t > 9.6:
         u = t - 9.6; e = back(ease(u, 0, 1.0), c=1.0)
         gx, gy = ctx.grid(); tipx, tipy = 0.47 * ctx.W, 0.56 * ctx.H
         grow = ease(u, 1.2, 4.2)
@@ -122,7 +128,7 @@ def polo(ctx, t):
             ink = ss(grow * 1.55 - (d + 0.30 * n), 0, 0.05)[..., None]
             fr.rgb = fr.rgb * (1 - ink) + np.array((0.035, 0.035, 0.04), np.float32) * ink
         hand = Canvas(ctx); c0 = Cam()
-        put(hand, A['hand'], c0, WW * 0.47 + 900 * (1 - e) + 7 * math.sin(17 * u) * (1 - grow), WH * 0.56 - 700 * (1 - e) + 4 * math.sin(23 * u) * (1 - grow), scale=0.8, anchor=(0.10, 0.94), shadow=None)
+        put(hand, A['hand'], c0, WW * 0.47 + 900 * (1 - e) + 7 * math.sin(17 * u) * (1 - grow), WH * 0.56 - 700 * (1 - e) + 4 * math.sin(23 * u) * (1 - grow), scale=0.62, anchor=(0.10, 0.94), shadow=None)
         fr.over(hand, opacity=1 - ease(u, 2.4, 3.6), shadow=(18, 22, 16, 0.45))
     return fr
 

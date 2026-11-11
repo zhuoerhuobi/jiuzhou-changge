@@ -14,9 +14,9 @@ def cover(fr, spr, cam, depth=0.3, scale=None, dx=0, dy=0, opacity=1.0, blur=0.0
     fr.blit(spr, cam.m(fr.ctx, depth) @ T(WW / 2 + dx, WH / 2 + dy) @ S(sc) @ T(-spr.w / 2, -spr.h / 2), opacity=opacity, blur=blur, shade=shade)
 
 
-def put(fr, spr, cam, x, y, scale=1.0, anchor=(0.5, 1.0), depth=1.0, rot=0.0, opacity=1.0, shadow=(10, 12, 12, 0.38), blur=0.0, shade=None, flip=False, sx=1.0):
+def put(fr, spr, cam, x, y, scale=1.0, anchor=(0.5, 1.0), depth=1.0, rot=0.0, opacity=1.0, shadow=(10, 12, 12, 0.38), blur=0.0, shade=None, flip=False, sx=1.0, sy=1.0):
     """摆一件剪纸：anchor 是它自身的定位点（默认底边中点）。sx 用于翻牌时压扁。"""
-    m = cam.m(fr.ctx, depth) @ T(x, y) @ R(rot) @ S((-scale if flip else scale) * sx, scale) @ T(-spr.w * anchor[0], -spr.h * anchor[1])
+    m = cam.m(fr.ctx, depth) @ T(x, y) @ R(rot) @ S((-scale if flip else scale) * sx, scale * sy) @ T(-spr.w * anchor[0], -spr.h * anchor[1])
     fr.blit(spr, m, opacity=opacity, shadow=shadow, blur=blur, shade=shade)
 
 
@@ -94,7 +94,7 @@ def mist(fr, t, amount=0.3, y=0.55, h=0.22, seed=11, speed=18.0, color=(0.78, 0.
 
 
 # ---------- 印 ----------
-def stamp(fr, spr, t, t0, x, y, size=300.0, cam=None, rot=-3.0, depth=1.0, opacity=1.0):
+def stamp(fr, spr, t, t0, x, y, size=300.0, cam=None, rot=-3.0, depth=1.0, opacity=1.0, flat=1.0):
     """朱印自上而下钤落。返回 (镜头震动的偏移, 落印后经过的时间)。t0 之前不画。"""
     if t < t0 - 0.28:
         return (0.0, 0.0), -1.0
@@ -102,15 +102,15 @@ def stamp(fr, spr, t, t0, x, y, size=300.0, cam=None, rot=-3.0, depth=1.0, opaci
     if t < t0:                                   # 悬在上方，带着影子压下来
         u = (t - (t0 - 0.28)) / 0.28
         k = 1.9 - 0.9 * u * u; lift = 60 * (1 - u * u)
-        put(fr, spr, cam, x, y, scale=sc * k, anchor=(0.5, 0.5), depth=depth, rot=rot - 6 * (1 - u), opacity=min(1.0, 3 * u), shadow=(lift * 0.6, lift, 10 + lift * 0.3, 0.45))
+        put(fr, spr, cam, x, y - lift * 2 * (flat < 1), scale=sc * k, sy=flat, anchor=(0.5, 0.5), depth=depth, rot=(rot - 6 * (1 - u)) * (flat >= 1), opacity=min(1.0, 3 * u), shadow=(lift * 0.6, lift, 10 + lift * 0.3, 0.45))
         return (0.0, 0.0), -1.0
     dt = t - t0
     k = 1.0 - 0.04 * math.exp(-dt * 26) * math.cos(dt * 60)
-    put(fr, spr, cam, x, y, scale=sc * k, anchor=(0.5, 0.5), depth=depth, rot=rot, shadow=(2, 3, 2, 0.35), opacity=opacity)
+    put(fr, spr, cam, x, y, scale=sc * k, sy=flat, anchor=(0.5, 0.5), depth=depth, rot=rot * (flat >= 1), shadow=(2, 3, 2, 0.35), opacity=opacity)
     if dt < 0.5:                                 # 落印时扬起的一圈纸尘
         ctx = fr.ctx; ov = np.zeros((ctx.H, ctx.W), np.float32)
         m = cam.m(ctx, depth) @ np.array([x, y, 1.0]); rr = (size * (0.62 + 1.5 * dt)) * ctx.s * (1 + (cam.zoom - 1) * depth)
-        cv2.ellipse(ov, (int(m[0]), int(m[1])), (int(rr), int(rr * 0.9)), 0, 0, 360, 1.0, max(1, int(10 * ctx.s * (1 - dt / 0.5))), cv2.LINE_AA)
+        cv2.ellipse(ov, (int(m[0]), int(m[1])), (int(rr), max(1, int(rr * 0.9 * flat))), 0, 0, 360, 1.0, max(1, int(10 * ctx.s * (1 - dt / 0.5))), cv2.LINE_AA)
         ov = cv2.GaussianBlur(ov, (0, 0), 5 * ctx.s) * 0.5 * (1 - dt / 0.5)
         fr.rgb += ov[..., None] * np.array(PAPER, np.float32)
     amp = 16 * math.exp(-dt * 9)

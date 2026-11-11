@@ -22,7 +22,7 @@ def bust(fr, cam, x, y, head, flip, t, op=1.0):
     lay = Canvas(fr.ctx); sc = 0.98; b = A['bust']; nod = 1.2 * math.sin(0.9 * t + (2 if flip else 0))
     f = -1 if flip else 1
     put(lay, b, cam, x, y, scale=sc, flip=flip, shadow=None)
-    put(lay, head, cam, x + f * 4, y - b.h * sc * 0.90, scale=sc * 0.92, anchor=(0.42, 0.93), rot=f * nod, flip=flip, shadow=(3, 5, 4, 0.3))
+    put(lay, head, cam, x + f * 6, y - b.h * sc * 0.80, scale=sc * 0.86, anchor=(0.50, 0.78) if head is A['head_b'] else (0.44, 0.97), rot=f * nod * 0.5, flip=flip, shadow=(3, 5, 4, 0.3))
     fr.over(lay, opacity=op, shadow=(14, 18, 16, 0.45))
 
 
@@ -48,9 +48,8 @@ def ridge(ctx, t):
     """3-2：风从北来，山脊上胡骑掠过，回身开弓。"""
     fr = Canvas(ctx, opaque=DARK); cam = Cam(WW / 2 - 90 + 180 * ease(t, 0, 5), WH / 2, 1.06)
     cover(fr, A['back'], cam, depth=0.3)
-    gallop(fr, cam, -900 + 760 * t, 560, t, 0.24, 0.55, 1.0, shade=(0.55, 0.55, 0.55), blur=1.2)
-    gallop(fr, cam, -1500 + 760 * t, 575, t, 0.22, 0.55, 2.4, shade=(0.5, 0.5, 0.5), blur=1.2)
-    gallop(fr, cam, -520 + 720 * t, 820, t, 0.52, 1.0, 0.0)
+    for i in range(5):                                         # 远处山脊上的一队，只见剪影
+        gallop(fr, cam, -400 - 330 * i + 520 * t, 566 + 6 * (i % 2), t, 0.20, 0.55, 1.3 * i, shade=(0.5, 0.5, 0.5), blur=1.0)
     flakes(fr, t, amount=0.9, seed=8, color=(0.45, 0.62, 0.74), n=140, vx=520, vy=60, size=(1.5, 4.0), alpha=0.6)
     wind(fr, t, strength=0.9, seed=6, color=(0.62, 0.76, 0.86))
     return fr
@@ -91,19 +90,21 @@ def court(ctx, t):
     """3-5：赵王胡服上殿，把一件短衣递向群臣；群臣一个个向后避开。3-6：他站在末尾，按住被风掀起的宽袖。"""
     fr = Canvas(ctx, opaque=DARK)
     close = ease(t, 6.6, 7.6)
-    cam = Cam(lerp(WW / 2 + 40 - 60 * ease(t, 0, 7), 360, close), lerp(WH / 2, WH / 2 + 90, close), lerp(1.0 + 0.06 * ease(t, 0, 7), 1.55, close))
+    cam = Cam(lerp(WW / 2 + 40 - 60 * ease(t, 0, 7), 520, close), lerp(WH / 2, WH / 2 + 60, close), lerp(1.0 + 0.06 * ease(t, 0, 7), 1.4, close))
     cover(fr, A['court'], cam, depth=0.35)
     kx = lerp(WW + 320, 1380, ease(t, 0.4, 3.0)); step = 1 - ease(t, 2.6, 3.0)
     for i in range(5):                                        # 群臣
         x = 560 + i * 150; rec = ease(t, 3.2 + 0.28 * (4 - i), 4.3 + 0.28 * (4 - i))
-        put(fr, A['minister'], cam, x - 44 * rec, GROUND - 8 - 4 * (4 - i), scale=0.60, depth=0.97, rot=-5.5 * rec, shadow=(10, 12, 12, 0.36), shade=(0.9, 0.9, 0.9))
+        put(fr, A['minister'], cam, x - 44 * rec, GROUND, scale=0.60, rot=-5.5 * rec, shadow=(10, 12, 12, 0.36), shade=(0.9, 0.9, 0.9))
     put(fr, A['king'], cam, kx, GROUND + 6 - 9 * abs(math.sin(7 * t)) * step, scale=0.66, rot=1.5 * math.sin(7 * t) * step, shadow=(12, 14, 13, 0.4))
     p = A['man']; lift = 0.5 + 0.5 * math.sin(2.2 * t); press = ease(t, 8.2, 9.2) * close
-    pose = stand(p, t, breathe=0.7)
-    pose['fore_n'] = lerp(-6 - 46 * lift * (0.3 + 0.7 * close), -18, press); pose['upper_n'] = lerp(2 - 16 * lift * close, -4, press)
-    pose['upper_f'] = lerp(pose['upper_f'], 52, press); pose['fore_f'] = lerp(pose['fore_f'], 40, press)
-    sleeves(p, pose, 6 * t, 9 * (1 - 0.7 * press))
-    actor(fr, p, cam, 330, GROUND + 4, pose, k=0.5)
+    q = resized(p, 0.56); pos = hip(q, 330, GROUND); pose = stand(q, t, breathe=0.7)
+    pose['upper_n'] = 4 + 10 * lift * (1 - press); pose['fore_n'] = -8 - 22 * lift * (1 - press)      # 风掀起近侧的宽袖
+    if press > 0:                                              # 另一只手伸过来按住
+        hx, hy = q.point('fore_n', 0.5, 0.55, pos, pose)
+        reach(q, pose, 'f', (hx, hy), pos, amount=press)
+    sleeves(q, pose, 6 * t, 9 * (1 - 0.7 * press))
+    actor(fr, q, cam, 330, GROUND, pose)
     wind(fr, t, strength=0.35 + 0.4 * close, seed=5, alpha=0.16)
     return fr
 
