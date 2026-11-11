@@ -68,16 +68,14 @@ def edict(ctx, t):
     down = ease(t, 3.6, 4.6)                                   # 镜头自殿上摇到殿下
     cam = Cam(WW / 2, lerp(WH / 2 - 60, WH / 2 + 150, down), lerp(1.05 + 0.05 * ease(t, 0, 4), 1.22, down))
     cover(fr, A['palace'], cam, depth=0.4)
-    put(fr, A['emperor'], cam, WW / 2, 470, scale=0.34, depth=0.5, shadow=(8, 10, 10, 0.4))
+    put(fr, A['emperor'], cam, WW / 2, 560, scale=0.34, depth=0.5, shadow=(8, 10, 10, 0.4))
     for i in range(5):
         x = 500 + i * 230; u = ease(t, 4.9 + 0.38 * i, 5.5 + 0.38 * i)
         flip_card(fr, A['xianbei'], A['hanguan'], cam, x, 1010, u, scale=0.5, depth=1.0)
         flash_at = 4.9 + 0.38 * i + 0.3
     snow(fr, t, 0.5, seed=7)
-    off, dt = stamp(fr, A['seal'], t, 1.7, WW / 2 + 430, WH / 2 - 60, size=300)
+    off, dt = stamp(fr, A['seal'], t, 1.7, WW / 2 + 430, WH / 2 - 60, size=300, opacity=1 - ease(t, 3.3, 4.2))
     shake(fr, off)
-    if t > 3.2:
-        dim(fr, 0.0)
     return fr
 
 
@@ -89,7 +87,7 @@ def unmoved(ctx, t):
     dist = 150 * (min(t, 1.8) - 0.3 * ease(t, 1.5, 2.1) * 0.6) + 150 * max(0.0, t - 4.55)
     x = 520 + dist
     look = ease(t, 2.0, 2.6) * (1 - ease(t, 3.4, 4.0)); brush = ease(t, 2.9, 3.5) * (1 - ease(t, 3.9, 4.4))
-    for t0, sx in ((1.55, 800), (5.6, 1010)):                   # 落在地上的印，比人小
+    for t0, sx in ((1.55, 930), (6.1, 720)):                   # 落在地上的印，比人小
         off, dt = stamp(fr, A['seal'], t, t0, sx, GROUND - 6, size=130, cam=cam, rot=-9)
         shake(fr, (off[0] * 0.5, off[1] * 0.5))
     pose, dy = carrying(A['woman'], 2 * math.pi * dist / 150.0 / 1.05, go, look=look, brush=brush)
@@ -106,7 +104,7 @@ def watching(ctx, t):
         xx = (300 + i * 300 + (50 + 12 * i) * t) % 1500 + 480; ph = 2 * math.pi * (t / 0.9 + i * 0.37)
         pose, dy = carrying(A['woman'], ph, 1.0)
         lady(fr, Cam(cam.cx, cam.cy, cam.zoom), xx, pose, dy * 0.3, k=0.17, depth=0.45, shade=(0.72 + 0.05 * i, 0.74, 0.78))
-    lay = Canvas(ctx); put(lay, A['emperor'], cam, 420, 1420, scale=1.5, depth=1.5, shadow=None)
+    lay = Canvas(ctx); put(lay, A['emperor'], cam, 420, 1560, scale=1.5, depth=1.5, shadow=None)
     lay.rgb *= 0.55; fr.over(lay, shadow=(20, 24, 22, 0.5))
     snow(fr, t, 0.9, seed=8)
     return fr

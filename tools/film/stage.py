@@ -94,7 +94,7 @@ def mist(fr, t, amount=0.3, y=0.55, h=0.22, seed=11, speed=18.0, color=(0.78, 0.
 
 
 # ---------- 印 ----------
-def stamp(fr, spr, t, t0, x, y, size=300.0, cam=None, rot=-3.0, depth=1.0):
+def stamp(fr, spr, t, t0, x, y, size=300.0, cam=None, rot=-3.0, depth=1.0, opacity=1.0):
     """朱印自上而下钤落。返回 (镜头震动的偏移, 落印后经过的时间)。t0 之前不画。"""
     if t < t0 - 0.28:
         return (0.0, 0.0), -1.0
@@ -106,7 +106,7 @@ def stamp(fr, spr, t, t0, x, y, size=300.0, cam=None, rot=-3.0, depth=1.0):
         return (0.0, 0.0), -1.0
     dt = t - t0
     k = 1.0 - 0.04 * math.exp(-dt * 26) * math.cos(dt * 60)
-    put(fr, spr, cam, x, y, scale=sc * k, anchor=(0.5, 0.5), depth=depth, rot=rot, shadow=(2, 3, 2, 0.35))
+    put(fr, spr, cam, x, y, scale=sc * k, anchor=(0.5, 0.5), depth=depth, rot=rot, shadow=(2, 3, 2, 0.35), opacity=opacity)
     if dt < 0.5:                                 # 落印时扬起的一圈纸尘
         ctx = fr.ctx; ov = np.zeros((ctx.H, ctx.W), np.float32)
         m = cam.m(ctx, depth) @ np.array([x, y, 1.0]); rr = (size * (0.62 + 1.5 * dt)) * ctx.s * (1 + (cam.zoom - 1) * depth)
@@ -144,3 +144,12 @@ def flip_card(fr, a, b, cam, x, y, u, scale=1.0, depth=1.0, shadow=(10, 12, 12, 
         put(fr, a, cam, x, y, scale=scale, sx=max(0.04, math.cos(math.pi * u)), depth=depth, shadow=shadow, shade=shade)
     else:
         put(fr, b, cam, x, y, scale=scale, sx=max(0.04, -math.cos(math.pi * min(u, 1.0))), depth=depth, shadow=shadow, shade=shade)
+
+
+def seal_card(ctx, t, seal, paper, t0=0.9, size=430.0, tone=(0.62, 0.66, 0.70)):
+    """印的特写：一张纸，一方印重重钤下。"""
+    fr = Canvas(ctx, opaque=(0.11, 0.12, 0.15)); cam = Cam(WW / 2, WH / 2, 1.0 + 0.03 * ease(t, 0, 3))
+    cover(fr, paper, cam, depth=1.0, scale=2.2, shade=tone)
+    off, dt = stamp(fr, seal, t, t0, WW / 2, WH / 2 + 10, size=size)
+    shake(fr, off)
+    return fr

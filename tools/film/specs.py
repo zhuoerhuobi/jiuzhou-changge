@@ -275,3 +275,44 @@ SPEC.update({
     's08-stall': dict(prompt=prop(
         'A Song dynasty tea stall seen from the side: a long low wooden counter with a row of dark tea bowls, a kettle on a small charcoal stove, a whisk and a caddy on it, under a simple plain cloth awning on two bamboo poles. Pale wood, celadon and ink grey paper. No people, no writing.')),
 })
+
+SHADOWY = 'drawn as quiet half-silhouettes in only two or three close dark tones, with no small details,'
+
+SPEC.update({
+    # ---------- 第 9 场 · 各从其便 ----------
+    's09-court': dict(transparent=False, prompt=plate(
+        'The inside of a great northern court hall built from layers of cut paper, strictly symmetrical about the vertical centre line: a tall central curtained throne alcove at the back in deep brown with gold edging, rows of dark wooden columns on both sides, hanging lamps, and a plain dark floor in the lower third. Deep brown, umber and dull gold. No people.')),
+    's09-north': dict(prompt=prop(
+        f'A group of three standing court officials of a northern steppe dynasty seen from the side, all facing RIGHT, {SHADOWY} in dark brown and umber paper: each wears a fur-trimmed hat, a close-fitting narrow-sleeved belted long robe, and boots, hands joined in front. One compact group about 800 pixels tall.')),
+    's09-south': dict(prompt=prop(
+        f'A group of three standing Chinese court officials seen from the side, all facing LEFT, {SHADOWY} in dull crimson and dark red paper: each wears a stiff black cap with two long straight horizontal wings, a wide-sleeved round-collar robe reaching the ground, and holds a narrow tablet upright in both hands. One compact group about 800 pixels tall.')),
+    's09-feast': dict(prompt=prop(
+        f'A row of six Mongol court nobles standing shoulder to shoulder at a great banquet, seen from the front, {SHADOWY} every one dressed in an IDENTICAL plain single-colour robe of golden-ochre brocade with a narrow waist and a belt, and a rounded hat; each holds a wine cup. One wide compact row about 600 pixels tall.')),
+    # ---------- 第 10 场 · 复衣冠 ----------
+    's10-back': dict(transparent=False, prompt=plate(
+        'A Ming dynasty palace courtyard built from layers of cut paper in strong vermilion red and stone blue: a long vermilion wall with a blue-green tiled coping and a closed red gate studded with gold bosses crossing the width, a deep blue sky above, and pale grey paving in the lower third. No people.')),
+    'p-badges': dict(prompt=row('Four square Ming dynasty rank badges (buzi) seen flat from the front, each a dark blue square with a gold border and clouds, about 300 pixels wide; they differ only in the bird.', [
+        'a golden pheasant', 'a peacock', 'a wild goose', 'a quail'])),
+    's10-feast': dict(prompt=prop(
+        'A Ming dynasty banquet seen from the side: a long low table with dishes, a wine ewer and cups, and behind it three faceless seated guests in wide-sleeved robes of blue, green and brown, with black gauze caps. One wide compact group.')),
+    's10-yesa': dict(ref=['m-zhou'], prompt=figure(
+        f'A Ming dynasty man wearing a yesa robe and raising a small wine cup in one hand, head in profile facing LEFT: a black gauze cap, a long-sleeved dark green robe, {Y}, with a belt, and below the waist a skirt with a flat smooth panel at the front and many dense vertical pleats at both sides, reaching the ankles; black boots.')),
+    's10-garden': dict(transparent=False, prompt=plate(
+        'A quiet Ming dynasty garden courtyard built from layers of cut paper: a long white-washed wall with a dark grey tiled coping and a round moon gate on the right, a lattice window, a pale early-spring sky, and grey stone paving in the lower third. No people, no trees.')),
+    's10-plum': dict(prompt=prop(
+        'An old plum tree for the left side of a stage: a dark gnarled trunk rising from the bottom left with angular branches spreading to the upper right, dotted with small pale pink and white plum blossoms, no leaves. The right half and lower right of the image empty.')),
+    # ---------- 第 11 场 · 剃刀 ----------
+    's11-room': dict(transparent=False, prompt=plate(
+        'A bare, dim room built from a few layers of cut paper in stone blue, indigo and black: a plain dark wall, one small high lattice window at the upper left letting in a pale slanting band of light, a bare dark floor. Very dark and empty, no furniture, no people.')),
+    's11-seated': dict(ref=['m-zhou'], prompt=row(
+        'Pieces of one faceless man seated on a low stool and seen from DIRECTLY BEHIND, for cut-out animation, same paper-cut technique and skin tone as the reference.', [
+        'his seated body from behind in a crimson red Ming round-collar robe with very wide sleeves, sitting upright on a small wooden stool, shoulders and back to the floor, WITHOUT a head',
+        'the back of his head and neck with all the black hair bound up in a topknot',
+        'the back of his head and neck with long loose black hair let down over the shoulders',
+        'the back of his head and neck with the scalp shaved bare except for a round patch at the crown from which one long thin braided queue hangs straight down',
+        'a black gauze official cap seen from behind with two short oval wings sticking out to the left and right'])),
+    's11-street': dict(transparent=False, prompt=plate(
+        'A Qing dynasty city street built from layers of cut paper in stone blue, indigo, grey and black: a long grey brick wall with a dark tiled coping, two plain shop fronts with dark wooden shutters and blank hanging signboards, a pale grey sky, and a wide grey paved street in the lower third. No people, no writing.')),
+    's11-barber': dict(prompt=prop(
+        'A Qing dynasty itinerant barber\'s carrying pole set down on the ground, seen from the side: a wooden shoulder pole with a small round charcoal stove and a brass basin hanging at one end and a tall narrow wooden stool-cabinet with a short upright post at the other end. Dark wood, brass and red paper. No people.')),
+})

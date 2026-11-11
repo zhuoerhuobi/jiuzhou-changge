@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "id": "cl-qc-event-queue-order",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "cl-qc-queue-1912-v1",
+      "type": "event",
+      "name": "民国元年剪辫令",
+      "claimIds": [
+        "cl-qc-claim-queue-order"
+      ],
+      "validTime": {
+        "originalText": "民国元年三月五日",
+        "start": {
+          "era": "CE",
+          "year": 1912
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "民国元年即公元1912年；只对应年份，不换算月日。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "cl-qc-source-gongbao",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "cl-qc-queue-1912-v1",
+      "title": "临时政府公报",
+      "creators": [],
+      "sourceType": "text",
+      "coverage": "只用民国元年三月大总统令内务部晓示人民一律剪辫一件；目前经维基百科条目转引，原件待核。"
+    }
+  ],
+  "editions": [
+    {
+      "id": "cl-qc-edition-wikipedia",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "cl-qc-queue-1912-v1",
+      "sourceId": "cl-qc-source-gongbao",
+      "label": "维基百科“剃发易服”条转引（固定修订 oldid=94196534；《临时政府公报》原件待核）",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/w/index.php?title=%E5%89%83%E5%8F%91%E6%98%93%E6%9C%8D&oldid=94196534",
+      "rights": {
+        "notes": "原令已入公有领域；本批次只取一句极短引文与日期，未搬运条目的现代叙述。"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-qc-claim-queue-order",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "cl-qc-queue-1912-v1",
+      "subjectId": "cl-qc-event-queue-order",
+      "statement": "《临时政府公报》载民国元年三月五日大总统令内务部晓示人民一律剪辫，未去辫者自令到之日起限二十日剪除净尽。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cl-event-tifa-yifu"
+      ],
+      "evidenceIds": [
+        "cl-qc-evidence-queue-order"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "转引自维基百科条目的引文，尚未核对《临时政府公报》原件；公报期号待补。",
+      "validTime": {
+        "originalText": "民国元年三月五日",
+        "start": {
+          "era": "CE",
+          "year": 1912
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "民国元年即公元1912年；只对应年份，不换算月日。"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cl-qc-evidence-queue-order",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "cl-qc-queue-1912-v1",
+      "claimId": "cl-qc-claim-queue-order",
+      "editionId": "cl-qc-edition-wikipedia",
+      "locator": "“中华民国”一节·1912年3月5日《大总统令内务部晓示人民一律剪辫文》",
+      "relation": "supports",
+      "excerpt": "凡未去辮者，於令到之日，限二十日，一律翦除淨盡",
+      "url": "https://zh.wikipedia.org/w/index.php?title=%E5%89%83%E5%8F%91%E6%98%93%E6%9C%8D&oldid=94196534"
+    }
+  ],
+  "relations": [],
+  "batches": [
+    {
+      "id": "cl-qc-queue-1912-v1",
+      "importedAt": "2026-11-11T08:00:00Z",
+      "method": "Claude 为短片《衣冠》结尾补采：读取维基百科“剃发易服”条固定修订的页面，摘出条目所引《大总统令内务部晓示人民一律剪辫文》的日期与一句引文；属转引，未见《临时政府公报》原件，留待核对。",
+      "inputs": {
+        "https://zh.wikipedia.org/w/index.php?title=%E5%89%83%E5%8F%91%E6%98%93%E6%9C%8D&oldid=94196534": "f4b50233ddfc33a3b3ca50726c7e0a4374943b262a161eb8b4b6809aba677f4d"
+      }
+    }
+  ]
+}

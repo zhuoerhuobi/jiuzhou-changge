@@ -267,7 +267,7 @@ class Puppet:
             p = self.parts[name]; op = opacity * pose.get('op:' + name, 1.0)
             if op <= 0.003:
                 continue
-            canvas.blit(pose.get('spr:' + name, p['spr']), cam_m @ ms[name], opacity=op, shade=p.get('shade'), shadow=shadow)
+            canvas.blit(pose.get('spr:' + name, p['spr']), cam_m @ ms[name], opacity=op, shade=pose.get('shade:' + name, p.get('shade')), shadow=shadow)
 
     def point(self, name, fx, fy, pos, pose, flip=False):
         """部件上一点的世界坐标（挂道具、对镜头用）。"""
@@ -332,3 +332,21 @@ def finish(ctx, frame, f, grain=0.012, vignette=0.38):
     g = np.random.default_rng(7000 + f).normal(0, 1, (ctx.H // 2, ctx.W // 2)).astype(np.float32)
     img = img + (cv2.resize(g, (ctx.W, ctx.H), interpolation=cv2.INTER_LINEAR) * grain)[..., None]
     return np.clip(img * 255 + 0.5, 0, 255).astype(np.uint8)
+
+
+def variant(p, fn, names=('torso', 'skirt', 'upper_n', 'upper_f', 'fore_n', 'fore_f')):
+    """同一副骨架换一套染过色的衣片（品色、衣缘用）。fn 把一张剪纸变成另一张。"""
+    done = {}; parts = {}
+    for n, d in p.parts.items():
+        if n in names:
+            key = id(d['spr'])
+            if key not in done:
+                done[key] = fn(d['spr'])
+            parts[n] = {**d, 'spr': done[key]}
+        else:
+            parts[n] = d
+    q = Puppet(parts, p.order, p.k)
+    for attr in ('drop', 'sprites', 'boots'):
+        if hasattr(p, attr):
+            setattr(q, attr, getattr(p, attr))
+    return q

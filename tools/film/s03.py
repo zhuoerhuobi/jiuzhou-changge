@@ -84,12 +84,7 @@ def chariot(ctx, t):
 
 def decree(ctx, t, seal='seal'):
     """3-4：第一方印。"""
-    fr = Canvas(ctx, opaque=(0.11, 0.12, 0.15)); cam = Cam(WW / 2, WH / 2, 1.0)
-    cover(fr, A['paper'], cam, depth=1.0, scale=2.2, shade=(0.62, 0.66, 0.70))
-    (dx, dy), dt = stamp(fr, A[seal], t, 0.9, WW / 2, WH / 2 + 10, size=430)
-    if dt >= 0:                                               # 落印的一震
-        M = np.float32([[1, 0, dx * ctx.s], [0, 1, dy * ctx.s]]); fr.rgb = cv2.warpAffine(fr.rgb, M, (ctx.W, ctx.H), borderMode=cv2.BORDER_REPLICATE)
-    return fr
+    return seal_card(ctx, t, A[seal], A['paper'])
 
 
 def court(ctx, t):

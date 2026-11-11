@@ -1,0 +1,133 @@
+"""第 7 场 · 她的开元：马上的遮蔽一层层变短，直到露出脸；她换上男装打马球；天边暗下来，史官落笔。"""
+import math
+from stage import *
+from horse import *
+
+A = {}
+GROUND = 975.0
+HK = 0.56
+
+
+def load():
+    if A:
+        return
+    A['back'] = Sprite.load('s07-back.webp'); A['willow'] = Sprite.load('s07-willow.webp'); A['cavalry'] = Sprite.load('s07-cavalry.webp'); A['hand'] = Sprite.load('s07-hand.webp')
+    props = split_sheet('p-hand-a.webp'); A['mallet'], A['ball'] = props[3], props[4]
+    A['horse'] = horse(HK)
+    A['ra'] = rider('w-tang-a.webp', ['head', 'torso', 'upper', 'fore', 'seat', 'hat_mili', 'hat_wei', 'hat_hu'], k=HK * 0.84,
+                    spec={'hat_mili': dict(piv=(0.5, 0.13), at=(0.50, 0.22)), 'hat_wei': dict(piv=(0.5, 0.30), at=(0.50, 0.20)), 'hat_hu': dict(piv=(0.5, 0.85), at=(0.48, 0.22))})
+    A['rb'] = rider('w-tang-b.webp', ['head', 'torso', 'upper', 'fore', 'seat'], k=HK * 0.56)
+    others = {'red': (0.20, 0.22, 0.62), 'blue': (0.55, 0.42, 0.24)}
+    GREEN = lambda r, g, b: (g > r + 0.03) & (g > b + 0.06)
+    A['rb2'] = {k: variant(A['rb'], lambda s, c=c: recolor(s, c, pick=GREEN), names=('torso', 'seat', 'upper_n', 'upper_f', 'fore_n', 'fore_f')) for k, c in others.items()}
+
+
+def mounted(fr, cam, x, ph, run, r, rpose=None, hide=(), depth=1.0, k=1.0, shade=None, extra=None, hk=None):
+    """一人一马画进同一个离屏层，再落到台上。extra(lay, 骑者髋部位置) 用来加手里的东西。"""
+    h = A['horse'] if k == 1.0 else Puppet(A['horse'].parts, A['horse'].order, HK * k)
+    stand_h = A['horse'].stand
+    pose, dy = gait(ph, 1.0, run); pos = (x, GROUND - stand_h * h.k + dy * h.k)
+    lay = Canvas(fr.ctx); h.draw(lay, cam.m(fr.ctx, depth), pos, pose)
+    sx, sy = h.point('body', 0.50, 0.10, pos, pose)
+    rr = r if k == 1.0 else Puppet(r.parts, r.order, r.k * k)
+    rp = reins({}, ph) if rpose is None else rpose
+    rp['torso'] = rp.get('torso', 0) + pose.get('body', 0)
+    rr.draw(lay, cam.m(fr.ctx, depth), (sx, sy), rp, hide=hide)
+    if extra:
+        extra(lay, rr, (sx, sy), rp)
+    if shade is not None:
+        lay.rgb *= np.array(shade, np.float32)
+    fr.over(lay, shadow=(14, 16, 14, 0.4))
+    return (sx, sy)
+
+
+def field(fr, cam, t, depth=0.22, tint=None):
+    cover(fr, A['back'], cam, depth=depth, shade=tint)
+
+
+def veils(ctx, t):
+    """7-1：羃䍦、帷帽、胡帽，一层层变短。7-2：摘下帽子，换上翻领的窄袖袍。"""
+    fr = Canvas(ctx, opaque=DARK); x = 640 + 70 * t; ph = 2 * math.pi * t / 1.25
+    near = ease(t, 8.0, 8.8)
+    cam = Cam(x + lerp(230, 40, near), lerp(WH / 2 + 40, 560, near), lerp(1.12, 1.9, near))
+    season = ease(t, 0, 8)
+    field(fr, cam, t, tint=(lerp(1.05, 0.94, season), lerp(0.96, 1.02, season), lerp(0.90, 1.04, season)))
+    stage_ = 0 if t < 2.7 else 1 if t < 5.3 else 2 if t < 9.2 else 3
+    hats = ['hat_mili', 'hat_wei', 'hat_hu']
+    rp = reins({}, ph)
+    for i, t0 in enumerate((2.7, 5.3, 9.2)):                    # 旧的一顶飞走，新的一顶落下
+        if i < 3:
+            u = (t - t0) / 0.5
+            if 0 <= u < 1:
+                rp['off:' + hats[i]] = (-220 * u, -260 * u); rp[hats[i]] = -50 * u; rp['op:' + hats[i]] = 1 - u
+        if i + 1 < 3:
+            v = (t - t0 - 0.25) / 0.5
+            if 0 <= v < 1:
+                rp['off:' + hats[i + 1]] = (0, -240 * (1 - back(v))); rp['op:' + hats[i + 1]] = min(1.0, 2 * v)
+    def vis(i):
+        t_in = (-1, 2.95, 5.55)[i]; t_out = (2.7, 5.3, 9.2)[i] + 0.5
+        return t_in <= t < t_out
+    hide = [h for i, h in enumerate(hats) if not vis(i)]
+    rp['op:hat_mili'] = rp.get('op:hat_mili', 1.0) * 0.93
+    swap = ease(t, 10.0, 10.9)                                  # 换装：一转身，已是男装
+    if swap <= 0:
+        mounted(fr, cam, x, ph, 0.0, A['ra'], rp, hide=hide)
+    else:
+        sxf = abs(math.cos(math.pi * swap)); who = A['ra'] if swap < 0.5 else A['rb']
+        rp2 = reins({}, ph); rp2['scale:torso'] = 1.0; rp2['head'] = rp2.get('head', 0) - 8 * ease(t, 11.0, 11.6)
+        for n in ('torso', 'upper_n', 'upper_f', 'head'):
+            rp2['scale:' + n] = 1.0
+        mounted(fr, cam, x, ph, 0.0, who, rp2, hide=hats)
+        if 0.02 < swap < 0.98:
+            flash(fr, t, 10.0 + 0.45 * 0.9, dur=0.25, strength=0.35)
+    put(fr, A['willow'], cam, x + 900 - 150 * t, -330, scale=1.25, anchor=(0.5, 0.0), depth=1.7, shadow=None, blur=3.0, opacity=1 - near)
+    motes(fr, t, 0.6)
+    return fr
+
+
+def polo(ctx, t):
+    """7-3：马球场。她策马挥杆，球飞过画面，同伴追上去。7-4：尘土落定，天边暗下来，史官落笔。"""
+    fr = Canvas(ctx, opaque=DARK)
+    HIT = 2.3; x = 520 + 90 * min(t, 7.0)
+    bt = max(0.0, t - HIT); bx = 520 + 90 * HIT + 190 + 980 * bt; by = GROUND - 150 - 430 * bt + 340 * bt * bt
+    follow = ease(t, HIT, HIT + 0.6) * (1 - ease(t, 4.0, 5.4))
+    late = ease(t, 7.0, 8.4)
+    cam = Cam(lerp(x + 330, min(bx, x + 1150) - 100, follow) + 260 * late, WH / 2 + 30 - 30 * late, 1.06 - 0.06 * late)
+    dark = ease(t, 8.0, 11.5)
+    field(fr, cam, t, depth=0.08, tint=(1 - 0.35 * dark, 1 - 0.48 * dark, 1 - 0.55 * dark))
+    if t > 7.6:                                                 # 天边一线铁骑
+        put(fr, A['cavalry'], cam, lerp(4200, 1700, ease(t, 7.8, 14.0)), 632, scale=1.4, anchor=(0.5, 0.5), depth=0.3, shadow=None, opacity=ease(t, 7.8, 9.0))
+    ph = 2 * math.pi * t / 0.52
+    swing = keys(t, [(0, -150), (HIT - 0.45, -165), (HIT, 35), (HIT + 0.5, 70), (HIT + 1.4, -20)])
+    def with_mallet(lay, rr, pos, rp):
+        hx, hy = rr.point('fore_n', 0.5, 0.95, pos, rp); ang = rp.get('torso', 0) + rp.get('upper_n', 0) + rp.get('fore_n', 0)
+        put(lay, A['mallet'], cam, hx, hy, scale=0.5, anchor=(0.04, 0.5), rot=ang + 90, shadow=(3, 4, 3, 0.3))
+    for i, (key, x0r) in enumerate((('blue', -720), ('red', -330))):                    # 同伴从后面追上来，越过她去追球
+        xr = x0r + 90 * t + 330 * max(0.0, t - 1.2)
+        mounted(fr, cam, xr, ph + 1.3 * (i + 1), 1.0, A['rb2'][key], depth=0.94, k=0.92, shade=(0.86, 0.86, 0.86))
+    rp = reins({}, ph); rp['upper_n'] = swing; rp['fore_n'] = -18; rp['torso'] = 6 + 8 * ease(t, HIT - 0.3, HIT)
+    mounted(fr, cam, x + 520 * max(0.0, t - 4.6), ph, 1.0, A['rb'], rp, extra=with_mallet)
+    if HIT <= t < 6.0:
+        put(fr, A['ball'], cam, bx, min(by, GROUND - 16), scale=0.42, anchor=(0.5, 0.5), rot=600 * t, shadow=(6, 10, 6, 0.4))
+    put(fr, A['willow'], cam, 2300 - 620 * t, -360, scale=1.3, anchor=(0.5, 0.0), depth=1.6, shadow=None, blur=3.5)
+    put(fr, A['willow'], cam, 5200 - 620 * t, -380, scale=1.3, anchor=(0.5, 0.0), depth=1.6, shadow=None, blur=3.5, flip=True)
+    flakes(fr, t, amount=0.9 * (1 - ease(t, 7.0, 10.0)), seed=3, color=(0.50, 0.66, 0.78), n=180, vx=-700, vy=-30, size=(1.5, 5.0), alpha=0.5)
+    if t > 9.6:                                                 # 史官的手，一行字，墨迹洇开
+        u = t - 9.6; e = back(ease(u, 0, 1.0), c=1.0)
+        gx, gy = ctx.grid(); tipx, tipy = 0.47 * ctx.W, 0.56 * ctx.H
+        grow = ease(u, 1.2, 4.2)
+        if grow > 0:
+            n = cv2.resize(tile_noise(ctx.H // 4, ctx.W // 4, 9, 77), (ctx.W, ctx.H))
+            d = np.sqrt(((gx - tipx) / ctx.W) ** 2 + ((gy - tipy) / ctx.W) ** 2) / 0.72
+            ink = ss(grow * 1.55 - (d + 0.30 * n), 0, 0.05)[..., None]
+            fr.rgb = fr.rgb * (1 - ink) + np.array((0.035, 0.035, 0.04), np.float32) * ink
+        hand = Canvas(ctx); c0 = Cam()
+        put(hand, A['hand'], c0, WW * 0.47 + 900 * (1 - e) + 7 * math.sin(17 * u) * (1 - grow), WH * 0.56 - 700 * (1 - e) + 4 * math.sin(23 * u) * (1 - grow), scale=0.8, anchor=(0.10, 0.94), shadow=None)
+        fr.over(hand, opacity=1 - ease(u, 2.4, 3.6), shadow=(18, 22, 16, 0.45))
+    return fr
+
+
+SHOTS = [('7-1', 8.0, veils, {'fade_in': 0.5}),
+         ('7-2', 4.0, lambda ctx, t: veils(ctx, 8.0 + t), {}),
+         ('7-3', 7.0, polo, {}),
+         ('7-4', 7.0, lambda ctx, t: polo(ctx, 7.0 + t), {'light': {'floor': 0.42}})]
