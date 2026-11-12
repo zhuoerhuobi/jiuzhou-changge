@@ -52,5 +52,7 @@ export const CrossIcon = () => icon(<path d="m6 6 12 12M18 6 6 18" />);
 export const SearchIcon = () => icon(<><circle cx="10.5" cy="10.5" r="6" /><path d="m15.5 15.5 4.5 4.5" /></>);
 export const LayersIcon = () => icon(<><path d="m12 4 8 4.2-8 4.2-8-4.2z" /><path d="m4 12.2 8 4.2 8-4.2M4 16 12 20.2 20 16" /></>);
 export const InfoIcon = () => icon(<><circle cx="12" cy="12" r="8" /><path d="M12 11v5.5M12 7.6v.4" /></>);
+export const ExpandIcon = () => icon(<path d="M14 5h5v5M19 5l-6.5 6.5M10 19H5v-5M5 19l6.5-6.5" />);
+export const CollapseIcon = () => icon(<path d="M19 5l-6 6M13 6v5h5M5 19l6-6M11 18v-5H6" />);
 export const PlayIcon = () => icon(<path d="M8.5 6v12l10-6z" />);
 export const PauseIcon = () => icon(<path d="M8.5 6v12M15.5 6v12" />);

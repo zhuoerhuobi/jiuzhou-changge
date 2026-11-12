@@ -24,7 +24,7 @@
 .has-folio .attribution { right: calc(var(--folio-w) + 18px); }
 .attribution a { text-decoration: none; }
 .attribution a:hover { color: var(--ink); }
-.page-gallery .attribution, .page-gallery .map-zoom, .on-cover .map-zoom, .on-cover .attribution { display: none; }
+.page-gallery .attribution, .page-gallery .map-zoom, .is-spread .attribution, .is-spread .map-zoom, .on-cover .map-zoom, .on-cover .attribution { display: none; }
 
 /* 政权名：刻本的字，疏排在疆域的视觉中心 */
 .polity-label {

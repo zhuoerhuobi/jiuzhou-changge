@@ -3,6 +3,7 @@
 .folio > * { margin-left: 30px; margin-right: 30px; }
 .folio-head, .folio-body > * { animation: ink-in var(--dur-ink) ease-out; }
 .folio-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 30px; margin-right: 18px; }
+.folio-tools { display: inline-flex; align-items: center; gap: 2px; flex: none; }
 .folio-type { display: inline-flex; align-items: center; gap: 8px; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.24em; color: var(--ink-3); }
 /* 返回条：从卷宗内跳转而来时出现，只回到上一份卷宗 */
 .folio-back { display: inline-flex; align-items: center; gap: 7px; min-width: 0; border: 0; background: none; padding: 2px 0; font: 400 var(--text-sm) var(--font-song); color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color var(--dur-fast); }
@@ -29,7 +30,7 @@
 .folio-topics { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 16px; }
 .folio-topics b { margin-right: 0; }
 .folio-quiet { margin: 0 0 12px; font: 400 var(--text-sm)/1.7 var(--font-song); color: var(--ink-3); }
-.folio-body > .eyebrow { margin: 4px 0 10px; }
+.folio-body > .eyebrow, .folio-evidence > .eyebrow { margin: 4px 0 10px; }
 .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin: 0; }
 .facts:empty { display: none; }
 .facts dt { font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.16em; color: var(--ink-3); }
@@ -126,6 +127,30 @@
 .career-name b { font: 700 var(--text-md) var(--font-song); }
 .career-main small { font: 400 var(--text-xs)/1.5 var(--font-hei); color: var(--ink-3); }
 
+/* ---------- 宽卷宗：对开或展开。画像与图放大；够宽时正文在左、列表在右 ---------- */
+.folio.is-roomy > * { margin-left: 44px; margin-right: 44px; }
+.folio.is-roomy .folio-top { margin-right: 30px; }
+.folio.is-roomy .folio-body { margin: 0; padding: 24px 44px 34px; }
+.folio.is-roomy .folio-actions { margin: 0; padding: 12px 44px 14px; }
+.folio.is-roomy .portrait-md { width: 172px; }
+.folio.is-roomy .folio-head.is-person { gap: 14px 28px; }
+.folio.is-roomy .folio-lede { max-width: 40em; font-size: 16px; }
+.folio.is-roomy .folio-evidence, .folio.is-roomy .relation-groups, .folio.is-roomy .versions { max-width: 46em; }
+.folio-columns { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 0 48px; align-items: start; }
+.folio-columns > aside > :first-child { margin-top: 0; }
+.folio-columns > aside > .facts { margin-bottom: 4px; }
+.folio.is-columns .relation-groups { max-width: none; columns: 2; column-gap: 48px; }
+.folio.is-columns .relation-group { break-inside: avoid; margin: 0 0 22px; }
+
+/* 定位小图：套“文武边栏”，只画海陆、河流与焦点的位置 */
+.locator { position: relative; height: 190px; margin: 4px 4px 22px; background: var(--sea); border: 1px solid var(--ink-2); box-shadow: 0 0 0 2px var(--sheet), 0 0 0 4px var(--frame); }
+.folio:not(.is-columns) .locator { max-width: 380px; height: 170px; }
+.locator .locator-canvas { position: absolute; inset: 0; }
+.locator button { position: absolute; inset: 0; display: grid; place-items: start end; width: 100%; padding: 6px; border: 0; background: none; color: var(--ink-2); }
+.locator button svg { width: 18px; height: 18px; padding: 2px; stroke: currentColor; stroke-width: 1.5; background: var(--sheet-strong); box-shadow: 0 0 0 1px var(--rule-strong); }
+.locator button:hover { color: var(--ink); }
+.locator-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--zhu); box-shadow: 0 0 0 2px var(--sheet-strong), 0 0 0 3px var(--zhu); }
+
 @media (max-width: 899px) {
   .folio { left: 0; right: 0; top: auto; bottom: var(--foot); width: auto; max-height: 54dvh; padding-top: 8px; border-left: 0; border-top: 1.5px solid var(--frame); animation-name: page-from-below; }
   .folio > * { margin-left: 18px; margin-right: 18px; }
@@ -137,4 +162,6 @@
   .folio-tabs { margin-top: 14px; }
   .folio-body { margin: 0; padding: 14px 18px 18px; }
   .folio-actions { padding: 10px 18px; }
+  /* 窄屏的展开：抽屉拉到满高 */
+  .folio.is-expanded { height: calc(100dvh - var(--head) - var(--foot)); max-height: none; }
 }
