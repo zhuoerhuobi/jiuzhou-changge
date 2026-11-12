@@ -268,6 +268,9 @@ const QING = new Set<string>([
   'qx-person-zu-dashou',
 ]);
 
+/** 有画像的人物，供扉页“一人”取用。 */
+export const portraitIds = [...MING, ...QING];
+
 export function portraitUrl(id: string): string {
   return `/portraits/${hasPortrait(id) ? id : 'default'}.webp`;
 }

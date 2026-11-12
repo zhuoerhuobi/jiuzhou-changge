@@ -323,7 +323,10 @@ export function App() {
       <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer">Terrain Tiles</a>
     </footer>
 
-    {cover && <Cover chronology={chronology} tours={tours || []}
+    {cover && <Cover chronology={chronology} tours={tours || []} events={eventIndex?.items || null}
+      onPerson={(id, year) => enter({ lens: 'people', focus: id, ...(year !== null ? { year } : {}) })}
+      onEvent={(id, year) => { aimOnLoad.current = id; enter({ focus: id, year }); }}
+      onQuestion={(topic, focus) => enter({ lens: 'culture', topic, ...(focus ? { focus } : {}) })}
       onEra={era => enter({ year: Math.max(era.startYear, layers.index?.dataset.minYear ?? era.startYear), camera: { ...homeCamera } })}
       onTopic={id => enter({ lens: 'culture', topic: id })} onCulture={() => enter({ lens: 'culture', topic: '' })}
       onTour={id => startTour(id)} onEnter={() => enter()} />}
