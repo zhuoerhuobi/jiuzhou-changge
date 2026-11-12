@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "objects": [],
+  "claims": [],
+  "relations": [],
+  "sources": [
+    {
+      "id": "sux-source-zizhitongjian",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "title": "资治通鉴",
+      "creators": [
+        "司马光"
+      ],
+      "sourceType": "text",
+      "url": "https://zh.wikisource.org/wiki/資治通鑑",
+      "coverage": "北宋司马光主编的编年体通史，维基文库数字转录。",
+      "rights": {
+        "checkedAt": "2026-11-11T08:00:00Z",
+        "notes": "只保存自行整理的材料说法与极短引句，不搬运整卷原文、现代校注或译文。"
+      }
+    },
+    {
+      "id": "sux-source-tongdian",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "title": "通典",
+      "creators": [
+        "杜佑"
+      ],
+      "sourceType": "text",
+      "url": "https://zh.wikisource.org/wiki/通典",
+      "coverage": "唐杜佑撰典章制度通史，维基文库数字转录。",
+      "rights": {
+        "checkedAt": "2026-11-11T08:00:00Z",
+        "notes": "只保存自行整理的材料说法与极短引句，不搬运整卷原文、现代校注或译文。"
+      }
+    }
+  ],
+  "editions": [],
+  "evidence": [],
+  "descriptions": [],
+  "batches": [
+    {
+      "id": "sux-registry-v1",
+      "importedAt": "2026-11-11T08:00:00Z",
+      "method": "隋代资料扩充的对象与来源登记：新对象逐一登记身份与类型，属性、关系与足迹都由带证据的主张支撑。",
+      "note": "先登记跨资料包共用的两种来源，供唐代采集引用；对象、主张与版本随后续批次入库。",
+      "inputs": {}
+    }
+  ]
+}
