@@ -1,6 +1,6 @@
 # 唐代资料扩充：采集方案
 
-> 状态：**已采集并接入**（2026-11-12）。GPT 的采集在 PR #100，Claude 核验、补时间与关系、撰写概述后并入 main（`data/knowledge/tang-expansion.json`）；未做完的部分见 `data/periods.json` 唐代条目的缺口。
+> 状态：**已采集并接入**（2026-11-12）。GPT 的采集在 PR #100，Claude 核验、补时间与关系、撰写概述后并入 main（`data/knowledge/tang-expansion.json`）；未做完的部分见 `data/periods.json` 唐代条目的缺口，第二轮补采的方案在 `docs/plans/tang-round2.md`。
 > 制定：2026-11-12 · Claude
 
 ## 1 目标与分工
