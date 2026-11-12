@@ -1,6 +1,6 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { activeEntries, eraAt, type Chronology, type ObjectTypeRegistry } from '@/lib/catalog';
-import type { TimelineEntry } from '@/lib/knowledge';
+import type { EventEntry } from '@/lib/knowledge';
 import { compactYear, ganzhi } from '@/lib/time';
 import type { Territory } from '@/lib/territories';
 import type { Division } from '@/lib/divisions';
@@ -11,7 +11,8 @@ export interface PolityRow { territory: Territory; pigment: string; period?: { s
 /** 年表中本年存续的政权。territory 为本年疆域记录；没有时如实标出。 */
 export interface RegimeChip { id: string; name: string; objectId?: string | null; territory?: Territory; pigment?: string; selected: boolean }
 
-type Tab = 'events' | 'polities' | 'divisions';
+type Tab = 'polities' | 'divisions';
+const HERE_FOLD = 3;
 
 interface Props {
   year: number;
@@ -21,10 +22,12 @@ interface Props {
   chronology: Chronology | null;
   registry: ObjectTypeRegistry | null;
   regimes: RegimeChip[];
-  events: TimelineEntry[];
-  eventState: 'loading' | 'ready' | 'unavailable';
+  /** 全部事件的索引，按起年排列；未载入时为 null。 */
+  events: EventEntry[] | null;
   focusId: string;
   onOpenObject: (id: string) => void;
+  /** 上一事、下一事：年份跳到那件事。 */
+  onStepEvent: (entry: EventEntry) => void;
   polities: PolityRow[];
   polityState: 'loading' | 'error' | 'ready';
   onRetry: () => void;
@@ -65,13 +68,34 @@ function YearField({ year, minYear, maxYear, onYear }: { year: number; minYear: 
   </form>;
 }
 
+/** 本年的事件，以及此前、此后最近有事的一年（各取那一年的第一件，more 是同年其余的件数）。 */
+interface Neighbor { entry: EventEntry; more: number }
+function nearby(events: EventEntry[] | null, year: number) {
+  const all = events || [];
+  const here = all.filter(entry => entry.startYear <= year && year <= (entry.endYear ?? entry.startYear));
+  const inYear = (target: EventEntry | undefined): Neighbor | null => {
+    if (!target) return null;
+    const same = all.filter(entry => entry.startYear === target.startYear);
+    return { entry: same[0], more: same.length - 1 };
+  };
+  const earlier = all.filter(entry => entry.startYear < year && !here.includes(entry));
+  return { here, previous: inYear(earlier[earlier.length - 1]), next: inYear(all.find(entry => entry.startYear > year)) };
+}
+
 /**
  * 题签与此刻：地图左上角的标题。题签竖写当前时期，旁边是年份与干支，下面是本年存续的政权；
- * “事件、政权、区划”三个数字点开是索引，回答此刻这里有什么、缺什么。
+ * 再下是本年的事件与“上一事”“下一事”，可以一件一件往前、往后走；“政权、区划”两个数字点开是索引。
  */
 export function Masthead(props: Props) {
-  const { year, chronology, registry, regimes, events, polities, divisions } = props;
+  const { year, chronology, registry, regimes, polities, divisions } = props;
   const [tab, setTab] = useState<Tab | null>(null);
+  const { here, previous, next } = useMemo(() => nearby(props.events, year), [props.events, year]);
+  const [allHere, setAllHere] = useState(false);
+  useEffect(() => setAllHere(false), [year]);
+  const shownHere = allHere || here.length <= HERE_FOLD + 1 ? here : here.slice(0, HERE_FOLD);
+  const step = (label: string, item: { entry: EventEntry; more: number }) => <button type="button" onClick={() => props.onStepEvent(item.entry)}>
+    <span>{label}</span><time>{compactYear(item.entry.startYear)}</time><b>{item.entry.name}{item.more > 0 && <small>等 {item.more + 1} 件</small>}</b>
+  </button>;
   const [limit, setLimit] = useState(12);
   const [divisionLimit, setDivisionLimit] = useState(12);
   const period = activeEntries(chronology, year).find(entry => entry.kind === 'period');
@@ -104,8 +128,22 @@ export function Masthead(props: Props) {
             </li>;
           })}
         </ul>}
+        {(here.length > 0 || previous || next) && <div className="now-events">
+          {here.length > 0 && <ul aria-label="本年事件">
+            {shownHere.map(entry => <li key={entry.id}>
+              <button type="button" className={`now-event ${entry.id === props.focusId ? 'is-selected' : ''}`} onClick={() => props.onOpenObject(entry.id)}>
+                <Seal registry={registry} type="event" size="sm" /><b>{entry.name}</b>
+                <small>{entry.originalText}{entry.certainty !== 'certain' ? ' · 约' : ''}</small>
+              </button>
+            </li>)}
+            {shownHere.length < here.length && <li><button type="button" className="more-button" onClick={() => setAllHere(true)}>另有 {here.length - shownHere.length} 件 ↓</button></li>}
+          </ul>}
+          {(previous || next) && <div className="now-steps">
+            {previous && step('上一事', previous)}
+            {next && step('下一事', next)}
+          </div>}
+        </div>}
         <div className="now-summary" role="tablist" aria-label="此刻索引">
-          <button type="button" role="tab" aria-selected={tab === 'events'} onClick={() => toggle('events')}>事件<b>{props.eventState === 'ready' ? events.length : '—'}</b></button>
           <button type="button" role="tab" aria-selected={tab === 'polities'} onClick={() => toggle('polities')}>
             政权<b>{props.polityState === 'ready' ? polities.length : '—'}</b>
             {(props.coverageGaps.length > 0 || absent.length > 0) && <span className="now-flag" title="有缺图或无疆域记录的政权">缺</span>}
@@ -116,21 +154,6 @@ export function Masthead(props: Props) {
     </div>
 
     {tab && <div className="now-drawer">
-      {tab === 'events' && <section aria-label="本年事件">
-        {props.eventState === 'loading' ? <p className="now-message" role="status"><span className="loading-dot" />正在查找 {compactYear(year)} 年的事件</p>
-          : props.eventState === 'unavailable' ? <p className="now-message">事件暂不可读。</p>
-            : events.length === 0 ? <p className="now-message">本库尚未收录 {compactYear(year)} 年的事件。</p>
-              : <ul className="event-list">
-                {events.map(entry => <li key={entry.object.id}>
-                  <button type="button" className={`event-row ${entry.object.id === props.focusId ? 'is-selected' : ''}`} onClick={() => props.onOpenObject(entry.object.id)}>
-                    <Seal registry={registry} type="event" size="sm" />
-                    <span className="event-name">{entry.object.name}</span>
-                    <span className="event-time">{entry.originalText}{entry.certainty !== 'certain' ? ' · 约' : ''}</span>
-                  </button>
-                </li>)}
-              </ul>}
-      </section>}
-
       {tab === 'polities' && <section aria-label="视野内的政权与势力">
         {absent.length > 0 && <p className="gap-note">本年存续而本库无疆域记录：{absent.map(chip => chip.name).join('、')}。</p>}
         {props.coverageGaps.length > 0 && <p className="gap-note">本年缺图：{props.coverageGaps.slice(0, 4).join('、')}{props.coverageGaps.length > 4 ? '等' : ''}。</p>}

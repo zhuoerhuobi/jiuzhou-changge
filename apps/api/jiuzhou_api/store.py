@@ -333,6 +333,25 @@ class KnowledgeStore:
         return {"items": items[offset:offset + limit], "total": len(items),
                 "limit": limit, "offset": offset}
 
+    def timeline_index(self, types: list[str] | None) -> dict[str, Any]:
+        """Every dated entry in one compact list, so the client can step between them."""
+        described = {row[0] for row in self.connection.execute(
+            "SELECT object_id FROM descriptions"
+        )}
+        items = []
+        for obj in self.spatial_objects(types, timeline=True):
+            time = HistoricalTime.model_validate(obj["validTime"])
+            first, last = time_bounds(time)
+            if first is None:
+                continue
+            items.append({
+                "id": obj["id"], "type": obj["type"], "name": obj["name"],
+                "startYear": first, "endYear": last, "certainty": time.certainty,
+                "originalText": time.original_text, "described": obj["id"] in described,
+            })
+        items.sort(key=lambda item: (item["startYear"], item["id"]))
+        return {"items": items}
+
     def object_page(
         self, *, query: str = "", object_type: str | None = None, year: int | None = None,
         span: tuple[int, int] | None = None,

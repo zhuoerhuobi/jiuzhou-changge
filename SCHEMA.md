@@ -164,6 +164,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/objects?q=长安&type=place&year=750 | 跨年份名称与外部编号检索；type、year（或成对的 start、end 区间）、bbox、sourceId 可选，limit 1—100、offset 从 0 起；返回 items/total/limit/offset。sort=birth 时按生年由早到晚排列，生年未知者在后，同年按对象 ID 排列；摘要的 birthYear 为生年或 null，公元前年份为负数，多条生年取最早的已知年份。默认按名称排列。摘要另带 startYear、endYear 与 spanBasis：人物为最早的生年与最晚的卒年，其他对象为 validTime 的起讫年，此时 spanBasis 为 own；两者都没有时退回本库记录覆盖的最早与最晚年份，spanBasis 为 records（记录覆盖不等于存续）；仍没有则三项均为 null |
 | GET /api/v1/footprints?year=1363&types=event,place&bbox=115,28,118,31 | 有明确时间的点位足迹 GeoJSON；types、bbox 可选；未指定 types 时包括全部类型 |
 | GET /api/v1/timeline?start=1351&end=1398&types=event | 对象 validTime 与闭区间相交的时间条目；types 可选；limit 1—100（默认30）、offset 从0起，返回 items/total/limit/offset |
+| GET /api/v1/timeline/index?types=event | 全部有年份的时间条目的精简索引，一次返回、不分页：`{items: [{id, type, name, startYear, endYear, certainty, originalText, described}]}`，按起年、对象 ID 排列；described 表示对象有概述。types 可选，规则同 timeline |
 | GET /api/v1/objects/resolve?layer=atlas&recordId=hvd_112264 | 将现有地图记录解析为稳定对象；layer 为 territories/china-divisions/atlas |
 | GET /api/v1/objects/{id} | 对象本体，含分期名称、足迹与主张 ID |
 | GET /api/v1/objects/{id}/dossier | 对象、全部主张、证据、版本与来源组成的结构化卷宗 |
