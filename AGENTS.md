@@ -14,7 +14,7 @@
 
 - 项目由 Claude 负责：方案、数据与后端、前端与设计、文案、验收与里程碑状态，覆盖整个仓库。
 - GPT 负责两件事：
-  - 资料采集与填充：按当前阶段方案（M3 见 `docs/plans/m3-overview.md`）采集原文、核验定位，填充 `data/knowledge/` 资料包并关联 `data/chronology.json`，开数据 PR 并附交接清单。不改前端与后端代码。
+  - 资料采集与填充：按当前阶段方案（M3 见 `docs/plans/m3-overview.md`，唐代扩充见 `docs/plans/tang-expansion.md`）采集原文、核验定位，填充 `data/knowledge/` 资料包并关联 `data/chronology.json`，开数据 PR 并附交接清单。不改前端与后端代码。
   - 代码审查：在 PR 合并后审查，问题以 issue 或修复建议交给 Claude，不直接改代码。
 - 文案由 Claude 写，GPT 不写：专题、导览、时期概要、收录范围说明、页面文字和 README 等文档。GPT 写的主张 `statement` 按方案的平实句式记录材料说法，Claude 合并前统一措辞，内容或出处有问题退回 GPT。
 - 小步开 PR，CI 通过后合并；CI 由 Claude 自己负责跑通：推送后跟进检查结果，失败自行定位修复，不留给用户处理；接口变更与实现在同一 PR 内写进 SCHEMA.md。
