@@ -408,10 +408,6 @@ export function useCulturePoints(year: number) {
   return useJson(`/api/v1/footprints?year=${year}&types=artifact,culture`, isPoints);
 }
 
-/** 区间内的事件条目（闭区间相交），供此刻与年表使用。 */
-export function useTimeline(range: { start: number; end: number } | null) {
-  return useJson(range ? `/api/v1/timeline?start=${range.start}&end=${range.end}&types=event&limit=100` : null, isTimeline);
-}
 
 /** startYear、endYear：人物为生年与卒年，其他对象为自身的起讫年；spanBasis 为 records 时只是本库记录覆盖的年份，不等于存续。 */
 /** 事件索引的一条：全部有年份的事件一次取完，按起年排列，供此刻的本年事件与上一事、下一事使用。 */
@@ -441,14 +437,6 @@ export function useTimelineOf(range: { start: number; end: number } | null, type
 }
 
 export interface ClaimEntry { claim: Claim; subject: ObjectSummary; startYear: number | null; endYear: number | null }
-export interface ClaimPage { items: ClaimEntry[]; total: number }
-function isClaimPage(value: unknown): value is ClaimPage {
-  return isRecord(value) && Array.isArray(value.items) && typeof value.total === 'number';
-}
-/** 按主张自身的年代（时间值，否则 validTime）、主题类型、属性与确定程度筛选主张。 */
-export function useClaims(query: string | null) {
-  return useJson(query ? `/api/v1/claims?${query}` : null, isClaimPage);
-}
 
 export interface ClaimProvenance { claim: Claim; evidence: Evidence[]; editions: Edition[]; sources: Source[] }
 function isProvenance(value: unknown): value is ClaimProvenance {
@@ -458,11 +446,10 @@ export function useProvenance(id: string | null) {
   return useJson(id ? `/api/v1/claims/${encodeURIComponent(id)}/provenance` : null, isProvenance);
 }
 
-/** 当前时期的人物，按生年读取所有页，未知生年排在最后。 */
-export function usePeople(range: { start: number; end: number } | null) {
-  const url = range ? `/api/v1/objects?type=person&start=${range.start}&end=${range.end}&sort=birth&limit=100` : null;
-  const cache = useRef(new Map<string, { items: ObjectSummary[]; total: number }>());
-  const [state, setState] = useState<{ url: string; data: { items: ObjectSummary[]; total: number } } | null>(null);
+/** 读完所有页：每页 100 条，按 offset 续取；同一网址只取一次。 */
+function useAllPages<T>(url: string | null, isItem: (value: unknown) => value is T) {
+  const cache = useRef(new Map<string, { items: T[]; total: number }>());
+  const [state, setState] = useState<{ url: string; data: { items: T[]; total: number } } | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
 
   useEffect(() => {
@@ -475,14 +462,13 @@ export function usePeople(range: { start: number; end: number } | null) {
     setFailed(null);
     void (async () => {
       try {
-        const items: ObjectSummary[] = [];
+        const items: T[] = [];
         let total = 0;
         do {
-          const response = await fetch(`${url}&offset=${items.length}`, { signal: controller.signal });
+          const response = await fetch(`${url}&limit=100&offset=${items.length}`, { signal: controller.signal });
           if (!response.ok) throw new Error(`${response.status}`);
           const page: unknown = await response.json();
-          if (!isObjectPage(page) || typeof page.total !== 'number' || !page.items.every(item =>
-            isObjectSummary(item) && (item.birthYear === null || Number.isInteger(item.birthYear)))) throw new Error('Unexpected response');
+          if (!isRecord(page) || !Array.isArray(page.items) || typeof page.total !== 'number' || !page.items.every(isItem)) throw new Error('Unexpected response');
           if (!page.items.length && items.length < page.total) throw new Error('Incomplete response');
           items.push(...page.items);
           total = page.total;
@@ -502,12 +488,33 @@ export function usePeople(range: { start: number; end: number } | null) {
 
   return { data: url && state?.url === url ? state.data : null, error: Boolean(url && failed === url) };
 }
+
 function isObjectSummary(value: unknown): value is ObjectSummary {
   return isRecord(value) && typeof value.id === 'string' && typeof value.type === 'string' && typeof value.name === 'string';
 }
-export function useObjectSummary(id: string) {
-  return useJson(id ? `/api/v1/objects/${encodeURIComponent(id)}` : null, isObjectSummary);
+/** 当前时期的全部人物，按生年排列，未知生年排在最后；startYear、endYear 是生年与卒年。 */
+export function usePeople(range: { start: number; end: number } | null) {
+  return useAllPages(range ? `/api/v1/objects?type=person&start=${range.start}&end=${range.end}&sort=birth` : null, isObjectSummary);
 }
+function isClaimEntry(value: unknown): value is ClaimEntry {
+  return isRecord(value) && isRecord(value.claim) && isRecord(value.subject);
+}
+/** 按条件读完全部主张（年表一个时期的生卒可以有几百条）。 */
+export function useAllClaims(query: string | null) {
+  return useAllPages(query ? `/api/v1/claims?${query}` : null, isClaimEntry);
+}
+
+/** 异说：有不同记载的对象，同一属性的各说归成一组；出处随页返回。 */
+export interface VariantSubject { subject: ObjectSummary; groups: { property: string | null; claims: Claim[] }[] }
+export interface VariantPage { items: VariantSubject[]; total: number; evidence: Evidence[]; editions: Edition[]; sources: Source[] }
+function isVariantPage(value: unknown): value is VariantPage {
+  return isRecord(value) && Array.isArray(value.items) && typeof value.total === 'number' && Array.isArray(value.evidence) && Array.isArray(value.editions) && Array.isArray(value.sources);
+}
+export const VARIANT_PAGE = 24;
+export function useVariants(range: { start: number; end: number } | null, offset: number) {
+  return useJson(range ? `/api/v1/variants?start=${range.start}&end=${range.end}&limit=${VARIANT_PAGE}&offset=${offset}` : null, isVariantPage);
+}
+
 
 export interface SourceCitations { source: Source; editions: { edition: Edition; evidence: number; claims: number }[] }
 function isCitations(value: unknown): value is SourceCitations[] {
@@ -566,7 +573,7 @@ export function useTopic(id: string | null) {
 }
 
 /** 主张的出处行：书名、定位、摘录，取自同一份组合数据，不另请求。 */
-export function citationsOf(claim: Claim, view: Composition) {
+export function citationsOf(claim: Claim, view: Pick<Composition, 'evidence' | 'editions' | 'sources'>) {
   const evidence = new Map(view.evidence.map(item => [item.id, item]));
   const editions = new Map(view.editions.map(item => [item.id, item]));
   const sources = new Map(view.sources.map(item => [item.id, item]));

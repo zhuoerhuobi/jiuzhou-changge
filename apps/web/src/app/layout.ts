@@ -13,9 +13,9 @@ const FOLIO_WIDE = 920;
 const MAP_MIN = 420;
 const WIDE = 900;
 
-export type PageKind = 'chronicle' | 'people' | 'sources' | 'periods' | 'gallery' | 'tree' | 'article' | 'tour';
+export type PageKind = 'chronicle' | 'people' | 'sources' | 'variants' | 'periods' | 'gallery' | 'tree' | 'article' | 'tour';
 
-const pageWidths: Record<Exclude<PageKind, 'gallery' | 'tree'>, number> = { chronicle: 440, people: 600, sources: 560, periods: 560, article: 620, tour: 400 };
+const pageWidths: Record<Exclude<PageKind, 'gallery' | 'people' | 'tree'>, number> = { chronicle: 440, sources: 560, variants: 560, periods: 560, article: 620, tour: 400 };
 
 export function useViewport() {
   const [width, setWidth] = useState(() => window.innerWidth);
@@ -45,7 +45,7 @@ export interface Layout {
 function pageWidth(kind: PageKind | null, viewport: number) {
   if (!kind) return 0;
   const room = viewport - RAIL;
-  if (kind === 'gallery') return room;
+  if (kind === 'gallery' || kind === 'people') return room;
   if (kind === 'tree') return Math.max(480, Math.min(780, room - 660));
   return Math.min(pageWidths[kind], room - 40);
 }
@@ -63,6 +63,11 @@ export function layoutOf(kind: PageKind | null, viewport: number, folio: boolean
   if (!folio) return { page: own, folio: 0, map: room - own, spread: false, roomy: false, columns: false };
   /* 图版墙让出一张窄卷宗的位置，墙上的图不至于挤成一列 */
   if (kind === 'gallery') return { page: room - FOLIO, folio: FOLIO, map: 0, spread: true, roomy: false, columns: false };
+  /* 画像墙与卷宗对开：卷宗取宽页，墙至少留 360px */
+  if (kind === 'people') {
+    const width = Math.max(FOLIO, Math.min(FOLIO_WIDE, room - 360));
+    return { page: room - width, folio: width, map: 0, spread: true, roomy: width >= 600, columns: width >= 820 };
+  }
   /* 与卷宗并排、会把地图挤窄的页宽；导览页不算 */
   const beside = kind === 'tour' ? 0 : own;
   const done = (width: number): Layout => ({

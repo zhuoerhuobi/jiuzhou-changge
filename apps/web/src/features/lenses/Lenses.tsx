@@ -1,179 +1,178 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import type { ObjectTypeRegistry } from '@/lib/catalog';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
+import { objectType, type Chronology, type ObjectTypeRegistry } from '@/lib/catalog';
 import {
-  editionLabel, evidenceRelationLabel, relationGroups, timeBounds, useCitations, useClaims, useDossier, useEditionClaims, useObjectSummary, usePeople, useProvenance, useRelations,
-  useTimeline, useTimelineOf, type ClaimEntry, type Edition, type TimelineEntry,
+  VARIANT_PAGE, citationsOf, editionLabel, evidenceRelationLabel, useAllClaims, useCitations, useEditionClaims, usePeople, useTimelineOf, useVariants,
+  type Claim, type Edition, type EventEntry, type ObjectSummary, type VariantPage,
 } from '@/lib/knowledge';
+import { hasPortrait } from '@/lib/portraits';
 import { compactYear, ganzhi, spanLabel } from '@/lib/time';
-import { EvidenceMark, Portrait, Seal, VariantMark } from '@/ui/marks';
+import { Eyebrow, Portrait, Seal, VariantMark } from '@/ui/marks';
 import { Page } from '@/ui/Page';
 
 import type { YearRange } from '@/app/useSpineWindow';
 
-/** 主张的出处：书名、卷次定位与摘录，展开时才请求。 */
-export function ClaimSource({ claimId }: { claimId: string }) {
-  const { data, error } = useProvenance(claimId);
-  if (error) return <p className="lens-muted">出处暂不可读。</p>;
-  if (!data) return <p className="lens-muted">正在读取出处…</p>;
-  const editions = new Map(data.editions.map(item => [item.id, item]));
-  const sources = new Map(data.sources.map(item => [item.id, item]));
-  return <div className="claim-source">
-    <p>{data.claim.statement}</p>
-    {data.claim.qualifiers && <p className="lens-muted">{data.claim.qualifiers}</p>}
-    {data.evidence.map(item => {
-      const edition = editions.get(item.editionId);
-      const source = edition ? sources.get(edition.sourceId) : undefined;
-      return <div key={item.id} className="claim-cite">
-        <p><b>{source ? `《${source.title}》` : '出处'}</b> {item.locator}</p>
-        {item.excerpt && <p className="ev-excerpt">{item.excerpt}</p>}
-      </div>;
-    })}
-  </div>;
-}
+/* ---------- 年表 ---------- */
 
-interface ChronicleItem { key: string; year: number; objectId: string; type: string; title: string; text: string; disputed: boolean; approximate: boolean }
+/** 主条目：事件、政权起讫、制度与政权的带年代记载。 */
+interface Entry { key: string; objectId: string; type: string; title: string; text: string; disputed: boolean; approximate: boolean }
+/** 生卒：同一人同一年只列一个名字，说法不同的标异。 */
+interface Life { id: string; name: string; disputed: boolean }
+interface YearBlock { entries: Entry[]; births: Life[]; deaths: Life[] }
 
-const datedProperties = 'birth,death';
-
-/** 年表：本段收录的、带年代的记录按年排列。同年条目不排先后。 */
-export function ChronicleLens({ range, year, registry, focusId, onOpen, onClose }: {
-  range: YearRange | null; year: number; registry: ObjectTypeRegistry | null; focusId: string;
+/**
+ * 年表：本段收录的、带年代的记录按年排列，同年条目不排先后。
+ * 事件、政权与制度是主条目；人物生卒收成每年末尾一行小字。同一对象同一属性在同一年的多条记载并成一条。
+ */
+export function ChronicleLens({ range, year, registry, focusId, events, onOpen, onClose }: {
+  range: YearRange | null; year: number; registry: ObjectTypeRegistry | null; focusId: string; events: EventEntry[] | null;
   onOpen: (id: string, year: number) => void; onClose: () => void;
 }) {
-  const events = useTimeline(range);
   const spans = useTimelineOf(range, 'polity');
-  const query = range ? `start=${range.start}&end=${range.end}&limit=100` : null;
-  const lives = useClaims(query && `${query}&types=person&properties=${datedProperties}`);
-  const institutions = useClaims(query && `${query}&types=institution`);
+  const query = range ? `start=${range.start}&end=${range.end}` : null;
+  const lives = useAllClaims(query && `${query}&types=person&properties=birth,death`);
+  const institutions = useAllClaims(query && `${query}&types=institution`);
   const polityProperties = registry?.types.find(item => item.id === 'polity')?.properties.map(item => item.id).join(',');
-  const polityClaims = useClaims(query && polityProperties ? `${query}&types=polity&properties=${polityProperties}` : null);
-  const failed = events.error && spans.error && lives.error;
-
-  const items = useMemo(() => {
-    const result: ChronicleItem[] = [];
-    const fromTimeline = (entry: TimelineEntry, text: string) => {
-      if (entry.startYear === null || !range || entry.startYear < range.start || entry.startYear > range.end) return;
-      result.push({
-        key: `t:${entry.object.id}`, year: entry.startYear, objectId: entry.object.id, type: entry.object.type, title: entry.object.name,
-        text, disputed: entry.certainty === 'disputed', approximate: entry.certainty === 'approximate',
-      });
-    };
-    for (const entry of events.data?.items || []) fromTimeline(entry, entry.originalText);
-    for (const entry of spans.data?.items || []) fromTimeline(entry, `政权 · ${entry.endYear !== null ? spanLabel(entry.startYear!, entry.endYear) : `${compactYear(entry.startYear!)} 起`}`);
-    const fromClaim = (entry: ClaimEntry) => {
-      if (entry.startYear === null) return;
-      result.push({
-        key: `c:${entry.claim.id}`, year: entry.startYear, objectId: entry.subject.id, type: entry.subject.type, title: entry.subject.name,
-        text: entry.claim.statement, disputed: entry.claim.certainty === 'disputed', approximate: entry.claim.certainty === 'approximate',
-      });
-    };
-    for (const page of [lives.data, institutions.data, polityClaims.data]) for (const entry of page?.items || []) fromClaim(entry);
-    return result;
-  }, [events.data, spans.data, lives.data, institutions.data, polityClaims.data, range]);
+  const polityClaims = useAllClaims(query && polityProperties ? `${query}&types=polity&properties=${polityProperties}` : null);
+  const failed = spans.error && lives.error && institutions.error;
 
   const years = useMemo(() => {
-    const groups = new Map<number, ChronicleItem[]>();
-    for (const item of items) groups.set(item.year, [...(groups.get(item.year) || []), item]);
-    return [...groups.entries()].sort(([a], [b]) => a - b);
-  }, [items]);
+    const blocks = new Map<number, YearBlock>();
+    if (!range) return [];
+    const at = (value: number) => {
+      if (!blocks.has(value)) blocks.set(value, { entries: [], births: [], deaths: [] });
+      return blocks.get(value)!;
+    };
+    const inside = (value: number | null): value is number => value !== null && value >= range.start && value <= range.end;
+    for (const entry of events || []) {
+      if (inside(entry.startYear)) at(entry.startYear).entries.push({
+        key: `e:${entry.id}`, objectId: entry.id, type: entry.type, title: entry.name, text: entry.originalText,
+        disputed: entry.certainty === 'disputed', approximate: entry.certainty === 'approximate',
+      });
+    }
+    for (const entry of spans.data?.items || []) {
+      if (inside(entry.startYear)) at(entry.startYear).entries.push({
+        key: `p:${entry.object.id}`, objectId: entry.object.id, type: entry.object.type, title: entry.object.name,
+        text: `政权 · ${entry.endYear !== null ? spanLabel(entry.startYear, entry.endYear) : `${compactYear(entry.startYear)} 起`}`,
+        disputed: entry.certainty === 'disputed', approximate: entry.certainty === 'approximate',
+      });
+    }
+    /* 同一对象同一属性在同一年的多条记载并成一条，只留第一条的陈述 */
+    const seen = new Map<string, Entry>();
+    for (const page of [institutions.data, polityClaims.data]) for (const item of page?.items || []) {
+      if (!inside(item.startYear)) continue;
+      const key = `c:${item.startYear}:${item.subject.id}:${item.claim.property || item.claim.id}`;
+      const previous = seen.get(key);
+      if (previous) { previous.disputed = previous.disputed || item.claim.certainty === 'disputed'; continue; }
+      const entry: Entry = {
+        key, objectId: item.subject.id, type: item.subject.type, title: item.subject.name, text: item.claim.statement,
+        disputed: item.claim.certainty === 'disputed', approximate: item.claim.certainty === 'approximate',
+      };
+      seen.set(key, entry);
+      at(item.startYear).entries.push(entry);
+    }
+    for (const item of lives.data?.items || []) {
+      if (!inside(item.startYear)) continue;
+      const list = item.claim.property === 'birth' ? at(item.startYear).births : at(item.startYear).deaths;
+      const previous = list.find(life => life.id === item.subject.id);
+      const disputed = item.claim.certainty === 'disputed';
+      if (previous) previous.disputed = previous.disputed || disputed;
+      else list.push({ id: item.subject.id, name: item.subject.name, disputed });
+    }
+    return [...blocks.entries()].sort(([a], [b]) => a - b);
+  }, [events, spans.data, lives.data, institutions.data, polityClaims.data, range]);
 
   const current = useRef<HTMLLIElement>(null);
   const shownYear = years.reduce<number | null>((best, [value]) => (value <= year ? value : best), null);
   useEffect(() => { current.current?.scrollIntoView({ block: 'nearest' }); }, [shownYear]);
+  const people = (label: string, list: Life[], value: number) => list.length > 0 && <span>
+    <i>{label}</i>
+    {list.map((life, index) => <Fragment key={life.id}>
+      {index > 0 && '、'}
+      <button type="button" className={life.id === focusId ? 'is-focus' : ''} onClick={() => onOpen(life.id, value)}>{life.name}</button>
+      {life.disputed && <VariantMark title="有不同记载" />}
+    </Fragment>)}
+  </span>;
 
   const note = range ? spanLabel(range.start, range.end) : '';
   return <Page title="年表" note={note} onClose={onClose}>
     {!range && <p className="lens-muted">正在确定年代范围…</p>}
     {failed && <p className="lens-muted">年表暂不可读。</p>}
-    {range && !failed && !years.length && <p className="lens-muted">{events.loading ? '正在整理…' : '这段时间暂无记录。'}</p>}
+    {range && !failed && !years.length && <p className="lens-muted">{events ? '这段时间暂无记录。' : '正在整理…'}</p>}
     <ol className="chronicle">
-      {years.map(([value, entries]) => <li key={value} ref={value === shownYear ? current : undefined} className={value === year ? 'is-current' : ''}>
+      {years.map(([value, block]) => <li key={value} ref={value === shownYear ? current : undefined} className={value === year ? 'is-current' : ''}>
         <div className="chronicle-year"><b>{compactYear(value)}</b><small>{ganzhi(value)}</small></div>
-        <ul>
-          {entries.map(item => <li key={item.key}>
-            <button type="button" className={item.objectId === focusId ? 'is-focus' : ''} onClick={() => onOpen(item.objectId, item.year)}>
-              <span className="chronicle-title"><Seal registry={registry} type={item.type} size="sm" />{item.title}
-                {item.approximate && <small>约</small>}{item.disputed && <VariantMark title="有不同记载" />}</span>
-              <span className="chronicle-text">{item.text}</span>
-            </button>
-          </li>)}
-        </ul>
+        <div className="chronicle-day">
+          {block.entries.length > 0 && <ul>
+            {block.entries.map(item => <li key={item.key}>
+              <button type="button" className={item.objectId === focusId ? 'is-focus' : ''} onClick={() => onOpen(item.objectId, value)}>
+                <span className="chronicle-title"><Seal registry={registry} type={item.type} size="sm" />{item.title}
+                  {item.approximate && <small>约</small>}{item.disputed && <VariantMark title="有不同记载" />}</span>
+                <span className="chronicle-text">{item.text}</span>
+              </button>
+            </li>)}
+          </ul>}
+          {(block.births.length > 0 || block.deaths.length > 0) && <p className="chronicle-lives">
+            {people('生', block.births, value)}{people('卒', block.deaths, value)}
+          </p>}
+        </div>
       </li>)}
     </ol>
   </Page>;
 }
 
-/** 关系：以一位人物为中心，列出与其他人物带时间、带出处的关系。不画网络图。 */
-export function PeopleLens({ centerId, year, range, registry, onOpen, onClose }: {
-  centerId: string; year: number; range: YearRange | null; registry: ObjectTypeRegistry | null; onOpen: (id: string) => void; onClose: () => void;
-}) {
-  /* 索引按生年排列；焦点人物不在当前时期时仍可查看。 */
-  const { data: listed, error } = usePeople(range);
-  const { data: focused } = useObjectSummary(centerId);
-  const missingFocused = focused?.type === 'person' && listed && !listed.items.some(item => item.id === focused.id);
-  const { data: focusedDossier } = useDossier(missingFocused ? centerId : '');
-  const births = focusedDossier?.claims
-    .filter(claim => claim.property === 'birth' && claim.value?.time)
-    .map(claim => timeBounds(claim.value?.time)?.start ?? null)
-    .filter((birth): birth is number => birth !== null) || [];
-  const people = listed && {
-    ...listed,
-    items: missingFocused && focused ? [...listed.items, { ...focused, birthYear: births.length ? Math.min(...births) : null }]
-      .sort((a, b) => {
-        const aYear = a.birthYear ?? Infinity;
-        const bYear = b.birthYear ?? Infinity;
-        return aYear < bYear ? -1 : aYear > bYear ? 1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
-      }) : listed.items,
-  };
-  const person = people?.items.find(item => item.id === centerId);
-  const { data: related } = useRelations(person ? person.id : '');
-  const [onlyCurrent, setOnlyCurrent] = useState(false);
-  const [open, setOpen] = useState('');
-  const groups = useMemo(() => {
-    if (!person || !related) return [];
-    return relationGroups(person.id, related, registry, year)
-      .map(group => ({ ...group, rows: group.rows.filter(row => row.other?.type === 'person' && (!onlyCurrent || row.current)) }))
-      .filter(group => group.rows.length);
-  }, [person, related, registry, year, onlyCurrent]);
-  const others = related && person ? related.items.filter(item => {
-    const other = related.objects.find(object => object.id === (item.fromId === person.id ? item.toId : item.fromId));
-    return other?.type !== 'person';
-  }).length : 0;
+/* ---------- 人物：画像墙 ---------- */
 
-  return <Page title="人物" onClose={onClose}>
+const lifeLabel = (item: ObjectSummary) => {
+  if (item.spanBasis !== 'own' || (item.startYear == null && item.endYear == null)) return '';
+  if (item.startYear != null && item.endYear != null) return spanLabel(item.startYear, item.endYear);
+  return item.startYear != null ? `${compactYear(item.startYear)} 生` : `卒 ${compactYear(item.endYear!)}`;
+};
+
+/**
+ * 人物：当前时期的画像墙。有画像的排图，其余排姓名目录，都按生年先后；点人打开卷宗。
+ * 人物之间的关系在卷宗的关系栏里。
+ */
+export function PeopleWall({ focusId, year, era, onOpen, onClose }: {
+  focusId: string; year: number; era: Chronology['eras'][number] | null; onOpen: (id: string) => void; onClose: () => void;
+}) {
+  const range = useMemo(() => (era ? { start: era.startYear, end: era.endYear } : null), [era]);
+  const { data, error } = usePeople(range);
+  const [alive, setAlive] = useState(false);
+  const living = (item: ObjectSummary) => item.spanBasis === 'own' && item.startYear != null && item.endYear != null && item.startYear <= year && year <= item.endYear;
+  const people = (data?.items || []).filter(item => !alive || living(item));
+  const pictured = people.filter(item => hasPortrait(item.id));
+  const named = people.filter(item => !hasPortrait(item.id));
+  const livingCount = (data?.items || []).filter(living).length;
+  /* 从别处带着焦点进来时，把这个人滚到视野里 */
+  const body = useRef<HTMLDivElement>(null);
+  useEffect(() => { body.current?.querySelector('.is-focus')?.scrollIntoView({ block: 'nearest' }); }, [focusId, data, alive]);
+  return <Page title="人物" note={era ? `${era.name} · ${spanLabel(era.startYear, era.endYear)}` : ''} onClose={onClose} className="is-wall">
     {error && <p className="lens-muted">人物暂不可读。</p>}
-    <div className="people">
-      <nav className="people-index" aria-label="人物">
-        {people && !listed?.items.length && <p className="lens-muted">这个时期暂无人物。</p>}
-        {(people?.items || []).map(item => <button key={item.id} type="button" aria-current={item.id === person?.id ? 'true' : undefined} onClick={() => onOpen(item.id)}>{item.name}</button>)}
-      </nav>
-      <div className="people-main">
-        {!person && people && people.items.length > 0 && <p className="lens-muted">选一位人物。</p>}
-        {person && <>
-          <div className="people-head">
-            <h3><Portrait id={person.id} name={person.name} size="sm" />{person.name}</h3>
-            <label><input type="checkbox" checked={onlyCurrent} onChange={event => setOnlyCurrent(event.target.checked)} /> 只看 {compactYear(year)} 年有效</label>
-          </div>
-          {related && !groups.length && <p className="lens-muted">{onlyCurrent ? '这一年暂无关系。' : '暂无人物关系。'}</p>}
-          {groups.map(group => <section key={group.label} className="people-group">
-            <h4>{group.label}<small>{group.rows.length}</small></h4>
-            <ul>
-              {group.rows.map(row => <li key={row.relation.id} className={row.current ? 'is-current' : ''}>
-                <div className="people-row">
-                  <span className="people-span">{row.span}</span>
-                  <button type="button" className="people-name" onClick={() => onOpen(row.otherId)}>{row.other?.name || row.otherId}</button>
-                  <EvidenceMark expanded={open === row.relation.id} onClick={() => setOpen(open === row.relation.id ? '' : row.relation.id)} />
-                </div>
-                {open === row.relation.id && row.relation.claimIds.map(id => <ClaimSource key={id} claimId={id} />)}
-              </li>)}
-            </ul>
-          </section>)}
-          {others > 0 && <p className="lens-foot">另有 {others} 条与事件、政权、制度的关系，见卷宗。</p>}
-        </>}
-      </div>
-    </div>
+    {data && !data.items.length && <p className="lens-muted">这个时期暂无人物。</p>}
+    {data && data.items.length > 0 && <div ref={body}>
+      {livingCount > 0 && <p className="wall-tools">
+        <button type="button" className="text-button" aria-pressed={alive} onClick={() => setAlive(!alive)}>{alive ? `全部 ${data.items.length} 人` : `${compactYear(year)} 年在世 ${livingCount} 人`}</button>
+      </p>}
+      {pictured.length > 0 && <div className="wall">
+        {pictured.map(item => <button key={item.id} type="button" className={`wall-tile ${item.id === focusId ? 'is-focus' : ''}`} onClick={() => onOpen(item.id)}>
+          <Portrait id={item.id} name={item.name} size="fill" />
+          <b>{item.name}</b>
+          <small>{lifeLabel(item)}</small>
+        </button>)}
+      </div>}
+      {named.length > 0 && <>
+        {pictured.length > 0 && <Eyebrow aside={<span className="count">{named.length}</span>}>名录</Eyebrow>}
+        <ul className="wall-names">
+          {named.map(item => <li key={item.id}>
+            <button type="button" className={item.id === focusId ? 'is-focus' : ''} onClick={() => onOpen(item.id)}><b>{item.name}</b><small>{lifeLabel(item)}</small></button>
+          </li>)}
+        </ul>
+      </>}
+    </div>}
   </Page>;
 }
+
+/* ---------- 史料 ---------- */
 
 /** 版本标签里的卷次，如"卷77"；没有卷次时用整段标签。 */
 function volumeOf(edition: Edition) {
@@ -205,27 +204,15 @@ function EditionClaims({ editionId, registry, onOpen }: { editionId: string; reg
   </ul>;
 }
 
-/** 史料：按文献与卷次浏览本库引用的位置；异说栏集中列出有不同记载的条目，并列不裁定。 */
+/** 史料：按文献与卷次浏览本库引用的位置。 */
 export function SourcesLens({ registry, onOpen, onClose }: { registry: ObjectTypeRegistry | null; onOpen: (id: string) => void; onClose: () => void }) {
-  const [tab, setTab] = useState<'works' | 'variants'>('works');
   const [open, setOpen] = useState('');
-  const { data: cited, error } = useCitations(tab === 'works');
-  const { data: disputed, error: disputedError } = useClaims(tab === 'variants' ? 'certainty=disputed&limit=100' : null);
+  const { data: cited, error } = useCitations(true);
   const texts = (cited || []).filter(item => item.source.sourceType === 'text');
   const datasets = (cited || []).filter(item => item.source.sourceType !== 'text');
-  const variants = useMemo(() => {
-    const groups = new Map<string, ClaimEntry[]>();
-    for (const entry of disputed?.items || []) groups.set(entry.subject.id, [...(groups.get(entry.subject.id) || []), entry]);
-    return [...groups.values()];
-  }, [disputed]);
-
   return <Page title="史料" onClose={onClose}>
-    <div className="tabs" role="tablist">
-      <button type="button" role="tab" aria-selected={tab === 'works'} onClick={() => setTab('works')}>文献</button>
-      <button type="button" role="tab" aria-selected={tab === 'variants'} onClick={() => setTab('variants')}>异说{disputed ? ` ${variants.length}` : ''}</button>
-    </div>
-    {tab === 'works' && <>
-      {error && <p className="lens-muted">史料暂不可读。</p>}
+    {error && <p className="lens-muted">史料暂不可读。</p>}
+    <div className="works">
       {texts.map(({ source, editions }) => <section key={source.id} className="work">
         <h3>《{source.title}》<small>{source.creators.join('、')}</small></h3>
         {source.coverage && <p className="lens-muted">{source.coverage}</p>}
@@ -247,16 +234,62 @@ export function SourcesLens({ registry, onOpen, onClose }: { registry: ObjectTyp
           {datasets.map(({ source, editions }) => <li key={source.id}><b>{source.title}</b><span>{editions.reduce((sum, item) => sum + item.claims, 0).toLocaleString('zh-CN')} 条</span></li>)}
         </ul>
       </section>}
-    </>}
-    {tab === 'variants' && <>
-      {disputedError && <p className="lens-muted">异说暂不可读。</p>}
-      {variants.map(entries => <section key={entries[0].subject.id} className="variant">
-        <h3><button type="button" onClick={() => onOpen(entries[0].subject.id)}><Seal registry={registry} type={entries[0].subject.type} size="sm" />{entries[0].subject.name}</button></h3>
-        <div className="variant-claims">
-          {entries.map(entry => <ClaimSource key={entry.claim.id} claimId={entry.claim.id} />)}
-        </div>
-      </section>)}
-    </>}
+    </div>
   </Page>;
 }
 
+/* ---------- 异说 ---------- */
+
+/** 一种说法：陈述、限定说明，以及每条出处的书名、定位与摘录。 */
+function Account({ claim, page }: { claim: Claim; page: VariantPage }) {
+  return <div className="account">
+    <p className="account-statement">{claim.statement}</p>
+    {claim.qualifiers && <p className="claim-qualifier">{claim.qualifiers}</p>}
+    {citationsOf(claim, page).map(({ evidence, source }) => <div key={evidence.id} className="claim-cite">
+      <p><b>{source ? `《${source.title.replace(/^《|》$/g, '')}》` : '出处'}</b> {evidence.locator}</p>
+      {evidence.excerpt && <p className="ev-excerpt">{evidence.excerpt}</p>}
+    </div>)}
+  </div>;
+}
+
+function VariantBatch({ range, offset, registry, focusId, onOpen, onTotal }: {
+  range: YearRange; offset: number; registry: ObjectTypeRegistry | null; focusId: string; onOpen: (id: string) => void; onTotal: (total: number) => void;
+}) {
+  const { data, error } = useVariants(range, offset);
+  useEffect(() => { if (data) onTotal(data.total); }, [data, onTotal]);
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => { box.current?.querySelector('.variant.is-focus')?.scrollIntoView({ block: 'nearest' }); }, [focusId, data]);
+  if (error) return <p className="lens-muted">异说暂不可读。</p>;
+  if (!data) return <p className="lens-muted">正在读取…</p>;
+  if (!data.total) return <p className="lens-muted">这个时期暂无并列的不同记载。</p>;
+  return <div ref={box}>
+    {data.items.map(({ subject, groups }) => {
+      const properties = objectType(registry, subject.type)?.properties || [];
+      return <section key={subject.id} className={`variant ${subject.id === focusId ? 'is-focus' : ''}`}>
+        <h3><button type="button" onClick={() => onOpen(subject.id)}><Seal registry={registry} type={subject.type} size="sm" />{subject.name}</button></h3>
+        {groups.map(group => <div key={group.property || ''} className="variant-group">
+          {group.property && <h4>{properties.find(item => item.id === group.property)?.label || group.property}</h4>}
+          <div className="variant-claims">{group.claims.map(claim => <Account key={claim.id} claim={claim} page={data} />)}</div>
+        </div>)}
+      </section>;
+    })}
+  </div>;
+}
+
+/** 异说：当前时期有不同记载的对象。同一属性的各说并排，各附出处与摘录，不裁定。 */
+export function VariantsLens({ range, era, registry, focusId, onOpen, onClose }: {
+  range: YearRange | null; era: string; registry: ObjectTypeRegistry | null; focusId: string; onOpen: (id: string) => void; onClose: () => void;
+}) {
+  const [pages, setPages] = useState(1);
+  const [total, setTotal] = useState<number | null>(null);
+  useEffect(() => { setPages(1); setTotal(null); }, [range?.start, range?.end]);
+  const rest = total === null ? 0 : total - pages * VARIANT_PAGE;
+  return <Page title="异说" note={range ? `${era} · ${spanLabel(range.start, range.end)}` : ''} onClose={onClose}>
+    {!range && <p className="lens-muted">正在确定年代范围…</p>}
+    {range && <div className="variants">
+      {Array.from({ length: pages }, (_, index) => <VariantBatch key={`${range.start}:${index}`} range={range} offset={index * VARIANT_PAGE}
+        registry={registry} focusId={focusId} onOpen={onOpen} onTotal={setTotal} />)}
+      {rest > 0 && <button type="button" className="more-button" onClick={() => setPages(pages + 1)}>另有 {rest} 个对象 ↓</button>}
+    </div>}
+  </Page>;
+}

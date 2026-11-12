@@ -165,6 +165,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/footprints?year=1363&types=event,place&bbox=115,28,118,31 | 有明确时间的点位足迹 GeoJSON；types、bbox 可选；未指定 types 时包括全部类型 |
 | GET /api/v1/timeline?start=1351&end=1398&types=event | 对象 validTime 与闭区间相交的时间条目；types 可选；limit 1—100（默认30）、offset 从0起，返回 items/total/limit/offset |
 | GET /api/v1/timeline/index?types=event | 全部有年份的时间条目的精简索引，一次返回、不分页：`{items: [{id, type, name, startYear, endYear, certainty, originalText, described}]}`，按起年、对象 ID 排列；described 表示对象有概述。types 可选，规则同 timeline |
+| GET /api/v1/variants?start=1271&end=1368 | 年代与闭区间相交、且有 certainty 为 disputed 的主张的对象，按年代、对象 ID 排列：`{items: [{subject: ObjectSummary, groups: [{property, claims}]}], total, limit, offset, evidence, editions, sources}`。同一属性的主张归成一组，没有属性的归入 property 为 null 的一组；evidence、editions、sources 只含本页主张所引的记录。对象按自身的起讫年归位，没有时按本库记录覆盖的年份，再没有则取最早的相关对象自身年代的中点，全无年代的不返回。limit 1—100（默认30）、offset 从0起 |
 | GET /api/v1/objects/resolve?layer=atlas&recordId=hvd_112264 | 将现有地图记录解析为稳定对象；layer 为 territories/china-divisions/atlas |
 | GET /api/v1/objects/{id} | 对象本体，含分期名称、足迹与主张 ID |
 | GET /api/v1/objects/{id}/dossier | 对象、全部主张、证据、版本与来源组成的结构化卷宗 |

@@ -3,7 +3,7 @@ import { objectType, type ObjectTypeRegistry } from '@/lib/catalog';
 import { hasPortrait, portraitUrl } from '@/lib/portraits';
 
 /** 人物绣像：刻本版框里的竖幅画像，没有画像时用默认剪影。 */
-export function Portrait({ id, name, size = 'md' }: { id: string; name: string; size?: 'sm' | 'md' }) {
+export function Portrait({ id, name, size = 'md' }: { id: string; name: string; size?: 'sm' | 'md' | 'fill' }) {
   return <span className={`portrait portrait-${size}${hasPortrait(id) ? '' : ' is-default'}`}>
     <img src={portraitUrl(id)} alt={name} loading="lazy" decoding="async" />
   </span>;
