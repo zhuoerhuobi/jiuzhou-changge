@@ -1941,9 +1941,9 @@
       "evidenceIds": [
         "st-evidence-sui-tongji-event-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "人数照录原文但不另作已经独立核实的人口统计。",
+      "qualifiers": "人数照录原文但不另作已经独立核实的人口统计。 《资治通鉴·隋纪四》作发河南、淮北诸郡民，与此不同。",
       "validTime": {
         "originalText": "大业元年三月辛亥",
         "start": {
@@ -3138,9 +3138,9 @@
         "st-evidence-early-dou-jiande-reign-1",
         "st-evidence-early-dou-jiande-reign-2"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "终界取被擒，不将七月处斩当作继续执政至七月；617年长乐王另录，《高祖纪》620年记称夏王另条，不将两种年次合并为一次无异议的称号日期。",
+      "qualifiers": "终界取被擒，不将七月处斩当作继续执政至七月；617年长乐王另录，《高祖纪》620年记称夏王另条，不将两种年次合并为一次无异议的称号日期。 《旧唐书·王世充窦建德传》王世充部分记擒建德在四年三月，与此不同。",
       "validTime": {
         "originalText": "武德元年冬至称夏国至武德四年五月被擒",
         "start": {
@@ -3214,9 +3214,9 @@
       "evidenceIds": [
         "st-evidence-early-xia-polity-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《新唐书·王世充窦建德传》记十四年五月更号夏王，与此不同。",
       "validTime": {
         "originalText": "武德元年冬至日",
         "start": {
@@ -3242,9 +3242,9 @@
       "evidenceIds": [
         "st-evidence-early-dou-changle-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "只记长乐王称号，不把此年直接作为夏国号的成立年。",
+      "qualifiers": "只记长乐王称号，不把此年直接作为夏国号的成立年。 《新唐书·王世充窦建德传》记丁丑为十四年五月更号夏王时所建年号，与此不同。",
       "validTime": {
         "originalText": "大业十三年正月",
         "start": {
@@ -3270,9 +3270,9 @@
       "evidenceIds": [
         "st-evidence-early-dou-xia-gaozu-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "同书《王世充窦建德传》在武德元年冬至记从请称夏国，两种记载并列，不将本纪本条当作618年建国的精确复述。",
+      "qualifiers": "同书《王世充窦建德传》在武德元年冬至记从请称夏国，两种记载并列，不将本纪本条当作618年建国的精确复述。 《新唐书·王世充窦建德传》记十四年五月更号夏王，与此不同。",
       "validTime": {
         "originalText": "武德三年正月",
         "start": {
