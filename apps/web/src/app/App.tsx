@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { HistoryMap, type FocusRequest } from '@/features/map/HistoryMap';
+import { Locator, type Spot } from '@/features/map/Locator';
 import { Rail } from '@/features/shell/Rail';
 import { Masthead, type RegimeChip } from '@/features/shell/Masthead';
 import { CommandPalette } from '@/features/shell/CommandPalette';
@@ -18,7 +19,7 @@ import { activeEntries, useChronology } from '@/lib/catalog';
 import { divisionObjectId, divisionView, placeObjectId, placeView, territoryObjectId, type ObjectView } from '@/lib/objects';
 import { covers, pointNear, timeBounds, useCulturePoints, useEventIndex, useEventPoints, useTopic, useTour, useTours, type EventEntry, type KnowledgeObject, type TopicNode } from '@/lib/knowledge';
 import { compactYear } from '@/lib/time';
-import { FOLIO, MASTHEAD, RAIL, mapPadding, pageWidth, useViewport, type PageKind } from './layout';
+import { MASTHEAD, layoutOf, mapPadding, useViewport, type PageKind } from './layout';
 import { cameraInUrl, useAtlasState, type AtlasState, type LensId } from './state';
 import { useFocus } from './useFocus';
 import { useMapLayers } from './useMapLayers';
@@ -53,6 +54,10 @@ export function App() {
   const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null);
   const focusNonce = useRef(0);
   const [trail, setTrail] = useState<Crumb[]>([]);
+  /** 读者把卷宗展开成了宽页。 */
+  const [expanded, setExpanded] = useState(false);
+  /** 导览中卷宗默认不展开，读者点了相关对象或印记才打开。 */
+  const [tourPeek, setTourPeek] = useState(false);
 
   useEffect(() => { setTrail([]); if (latest.current.focus.startsWith('chgis-tgaz-')) layers.setShowPlaces(true); }, [restored]);
   useEffect(() => { document.title = cover ? '九州长歌' : `${compactYear(state.year)} 年 · 九州长歌`; }, [state.year, cover]);
@@ -68,9 +73,12 @@ export function App() {
   const pageKind: PageKind | null = cover ? null : tourActive ? 'tour'
     : state.lens === 'culture' ? (!state.topic ? 'gallery' : readingTopic?.topic.nodes.length ? 'tree' : 'article')
       : state.lens === 'map' ? null : state.lens;
-  const pageW = pageWidth(pageKind, viewport.width, Boolean(view));
-  const padding = useMemo(() => mapPadding(viewport.width, pageW, Boolean(view)), [viewport.width, pageW, view]);
-  const mastheadFits = !cover && pageKind !== 'gallery' && (!viewport.wide || viewport.width - RAIL - pageW - (view ? FOLIO : 0) >= MASTHEAD);
+  const folioShown = Boolean(view) && !cover && (!tourActive || tourPeek);
+  const layout = useMemo(() => layoutOf(pageKind, viewport.width, folioShown, expanded), [pageKind, viewport.width, folioShown, expanded]);
+  const padding = useMemo(() => mapPadding(viewport.width, layout), [viewport.width, layout]);
+  const mastheadFits = !cover && pageKind !== 'gallery' && (!viewport.wide || layout.map >= MASTHEAD);
+  /* 展开与收起只在会改变版式时给出；对开是版式定的，收不回窄页 */
+  const canExpand = !viewport.wide || layoutOf(pageKind, viewport.width, true, true).folio !== layoutOf(pageKind, viewport.width, true, false).folio;
 
   /* ---------- 镜头与打开对象 ---------- */
   const onCamera = useCallback((camera: Camera) => {
@@ -81,7 +89,7 @@ export function App() {
     if (!target) return;
     setFocusRequest('bounds' in target ? { bounds: target.bounds, maximumZoom: target.maxZoom, nonce: ++focusNonce.current } : { point: target.point, zoom: target.zoom, fitVisibleMap, nonce: ++focusNonce.current });
   }, []);
-  const open = useCallback((id: string) => { setTrail([]); update({ focus: id, legacy: undefined }); }, [update]);
+  const open = useCallback((id: string) => { setTrail([]); setTourPeek(true); update({ focus: id, legacy: undefined }); }, [update]);
   const setYear = useCallback((year: number, replace = false) => update({ year: year === 0 ? 1 : year }, replace), [update]);
 
   const { setShowPlaces, setShowTerritories, setShowDivisions } = layers;
@@ -111,6 +119,7 @@ export function App() {
   /** 打开一个事件：时间跳到事件起年，镜头只在本年有点位时随行。 */
   const openEvent = (id: string, start: number | null) => {
     setTrail([]);
+    setTourPeek(true);
     const year = start !== null && start !== state.year ? start : state.year;
     update(year !== state.year ? { focus: id, year } : { focus: id });
     const point = year === state.year ? pointOf(id) : null;
@@ -135,7 +144,8 @@ export function App() {
   };
   /** 卷宗内跳到关联对象：记下来处；事件的时间就是它的坐标，不在本年时跳到事件起年；目标有点位时镜头随行。 */
   const openFromFolio = (id: string, target?: KnowledgeObject) => {
-    if (view) setTrail(previous => [...previous, { id: view.ref.id, title: view.title, year: state.year, camera: state.camera, range: spine.range }]);
+    if (view && folioShown) setTrail(previous => [...previous, { id: view.ref.id, title: view.title, year: state.year, camera: state.camera, range: spine.range }]);
+    setTourPeek(true);
     const bounds = target?.type === 'event' && !covers(target.validTime, state.year) ? timeBounds(target.validTime) : null;
     const year = bounds?.start ?? state.year;
     update(year !== state.year ? { focus: id, year } : { focus: id });
@@ -150,8 +160,9 @@ export function App() {
     update({ focus: previous.id, year: previous.year, camera: previous.camera });
     spine.setRange(previous.range);
   };
-  const closeFolio = () => { setTrail([]); update({ focus: '', legacy: undefined }); };
-  const openFromLens = (id: string, year?: number) => { setTrail([]); update(year !== undefined && year !== state.year ? { focus: id, year } : { focus: id }); };
+  /* 导览中的焦点属于这一步：关上卷宗只是收起，印记仍标着 */
+  const closeFolio = () => { setTrail([]); setExpanded(false); if (tourActive) setTourPeek(false); else update({ focus: '', legacy: undefined }); };
+  const openFromLens = (id: string, year?: number) => { setTrail([]); setTourPeek(true); update(year !== undefined && year !== state.year ? { focus: id, year } : { focus: id }); };
 
   /* ---------- 地图印记与此刻 ---------- */
   const marks = useMarks({ year: state.year, focusId, registry, topic: readingTopic, view, related, events: points, culture: culturePoints });
@@ -193,6 +204,7 @@ export function App() {
     const step = tourView?.tour.steps[index - 1];
     if (!tourView || !step) return;
     setTrail([]);
+    setTourPeek(false);
     const year = step.year ?? state.year;
     update({ ...patch, lens: 'map', step: index, year, focus: step.focusId || '' });
     const target = tourView.objects.find(item => item.id === step.focusId);
@@ -234,11 +246,23 @@ export function App() {
     return () => window.removeEventListener('keydown', onKey);
   }, [cover, enter]);
 
-  const className = ['atlas-app', view && 'has-folio', pageKind && `has-page page-${pageKind}`, cover && 'on-cover'].filter(Boolean).join(' ');
+  /* 对开时地图被盖住，卷宗里放一幅定位小图：焦点的点位或范围；人物取其经历的点位，专题节点取本节或例证的落点 */
+  const spot = useMemo<Spot | null>(() => {
+    if (!layout.spread || !view) return null;
+    if (view.focus && 'bounds' in view.focus) return { bounds: view.focus.bounds, shape: (selectedTerritory || selectedDivision)?.geometry };
+    if (view.focus) return { points: [view.focus.point] };
+    const node = nodeHere && readingTopic ? topicFootprint([readingTopic.objects.find(item => item.id === focusId), ...nodeHere.exemplars], state.year) : undefined;
+    if (node) return { points: [[node.longitude, node.latitude]] };
+    const traces = marks.filter(mark => mark.kind === 'trace').map(mark => mark.lngLat);
+    return traces.length ? { points: traces } : null;
+  }, [layout.spread, view?.ref.id, view?.focus, selectedTerritory, selectedDivision, nodeHere?.node.id, readingTopic, focusId, state.year, marks]);
+  const backToMap = () => { setExpanded(false); update({ lens: 'map' }); if (view?.focus) focus(view.focus); };
+
+  const className = ['atlas-app', folioShown && 'has-folio', layout.spread && 'is-spread', pageKind && `has-page page-${pageKind}`, cover && 'on-cover'].filter(Boolean).join(' ');
   const pick = (action: () => void) => { action(); setPaletteOpen(false); update({ query: '' }, true); };
   const sourceUrl = safeSourceUrl(layers.index?.dataset.sourceUrl);
 
-  return <main className={className} style={{ '--page-w': `${pageW}px` } as CSSProperties}>
+  return <main className={className} style={{ '--page-w': `${layout.page}px`, ...(viewport.wide && folioShown ? { '--folio-w': `${layout.folio}px` } : {}) } as CSSProperties}>
     <HistoryMap
       places={layers.showPlaces || search.active ? (search.active ? search.places : layers.places) : []} territories={layers.drawnTerritories} divisions={layers.divisionFrame.features}
       selected={selectedPlace?.id || ''} selectedTerritory={selectedTerritory?.properties.id || ''} selectedDivision={selectedDivision?.properties.id || ''}
@@ -276,9 +300,11 @@ export function App() {
       onGo={(start, end, hasRecords) => { spine.setRange({ start, end }); update({ year: start, lens: hasRecords ? 'chronicle' : 'map' }); }} onClose={() => setLens('map')} />}
     {state.lens === 'sources' && <SourcesLens registry={registry} onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
     {tourActive && !cover && <TourPage view={tourView} error={tourError} step={state.step} registry={registry}
-      onStep={goStep} onOpen={id => openFromLens(id)} onClose={() => update({ tour: '', step: 1 })} />}
+      onStep={goStep} onOpen={id => openFromLens(id)} onClose={() => update({ tour: '', step: 1, ...(tourPeek ? {} : { focus: '' }) })} />}
 
-    {view && !cover && <Folio view={view} registry={registry} year={state.year} dossier={dossier} dossierState={dossierState} related={related}
+    {view && folioShown && <Folio view={view} registry={registry} year={state.year} dossier={dossier} dossierState={dossierState} related={related}
+      roomy={layout.roomy} columns={layout.columns} expanded={expanded} onExpand={canExpand ? () => { setExpanded(!expanded); aimOnLoad.current = focusId; } : undefined}
+      locator={spot ? <Locator spot={spot} onOpen={backToMap} /> : undefined}
       back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio} onYear={year => setYear(year)}
       onClose={closeFolio} onFocus={() => focus(view.focus)}
       onTopic={place => { setTrail([]); update({ lens: 'culture', topic: place.topicId, focus: place.via || view.ref.id }); }}

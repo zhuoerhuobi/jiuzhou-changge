@@ -8,7 +8,7 @@ import type { ObjectVersions, ObjectView, SourceLink } from '@/lib/objects';
 import type { CareerStep, Side } from '@/lib/knowledge';
 import { compactYear, spanLabel } from '@/lib/time';
 import { safeSourceUrl } from '@/lib/atlas';
-import { CrossIcon, EvidenceMark, Eyebrow, Ornament, Portrait, Seal } from '@/ui/marks';
+import { CollapseIcon, CrossIcon, EvidenceMark, Eyebrow, ExpandIcon, Ornament, Portrait, Seal } from '@/ui/marks';
 
 type Tab = 'summary' | 'relations' | 'evidence';
 const RELATION_FOLD = 6;
@@ -156,7 +156,7 @@ function RelationsPanel({ focusId, related, registry, year, onOpen }: {
   const [opened, setOpened] = useState<Set<string>>(new Set());
   useEffect(() => { setOpened(new Set()); }, [focusId]);
   return <>
-    {groups.map(group => {
+    <div className="relation-groups">{groups.map(group => {
       const open = opened.has(group.label) || group.rows.length <= RELATION_FOLD + 1;
       const rows = open ? group.rows : group.rows.slice(0, RELATION_FOLD);
       return <section key={group.label} className="relation-group">
@@ -174,7 +174,7 @@ function RelationsPanel({ focusId, related, registry, year, onOpen }: {
         其余 {group.rows.length - RELATION_FOLD} 条<span aria-hidden="true"> ›</span>
       </button>}
     </section>;
-    })}
+    })}</div>
     {related.total > related.items.length && <p className="folio-quiet">共 {related.total} 条，这里列出前 {related.items.length} 条。</p>}
   </>;
 }
@@ -235,9 +235,17 @@ interface FolioProps {
   /** 概要栏最上方的附加内容，如专题里的“本节”。 */
   lead?: ReactNode;
   onTopic?: (place: TopicPlacement) => void;
+  /** 宽卷宗（对开或展开）：roomy 时画像与图放大，columns 时正文在左、列表在右。 */
+  roomy?: boolean;
+  columns?: boolean;
+  expanded?: boolean;
+  /** 展开或收起；版式不允许切换时不给。 */
+  onExpand?: () => void;
+  /** 定位小图：地图被书页盖住时放在概要里。 */
+  locator?: ReactNode;
 }
 
-export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onFocus, lead, onTopic }: FolioProps) {
+export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onFocus, lead, onTopic, roomy, columns, expanded, onExpand, locator }: FolioProps) {
   const [tab, setTab] = useState<Tab>('summary');
   useEffect(() => { setTab('summary'); }, [view.ref.id]);
   const definition = objectType(registry, view.type);
@@ -250,12 +258,38 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
   const person = view.type === 'person';
   const glyphs = [...view.title].length;
   const upright = person && glyphs <= 6;
-  const size = upright ? [0, 54, 54, 46, 38, 30, 25][glyphs] : glyphs <= 2 ? 68 : glyphs <= 4 ? 50 : glyphs <= 7 ? 38 : glyphs <= 11 ? 30 : 24;
-  return <section className="folio" aria-label={`${view.title}卷宗`}>
+  const size = Math.round((upright ? [0, 54, 54, 46, 38, 30, 25][glyphs] : glyphs <= 2 ? 68 : glyphs <= 4 ? 50 : glyphs <= 7 ? 38 : glyphs <= 11 ? 30 : 24) * (roomy ? 1.25 : 1));
+  /* 概要分两部分：叙述（本节、版本条、专题入口、概述、注）与列表（属性、对阵、世系、经历、此地发生） */
+  const story = <>
+    {lead}
+    {view.versions && <VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} />}
+    {!lead && onTopic && dossier?.topics && dossier.topics.length > 0 && <p className="folio-note folio-topics"><b>专题</b>
+      {dossier.topics.map(place => <button key={`${place.topicId}:${place.nodeId}`} type="button" className="text-button" onClick={() => onTopic(place)}>
+        {place.title} · {place.via ? `${place.nodeName}之例` : place.nodeName}</button>)}
+    </p>}
+    {view.description && <p className="folio-lede">{view.description}<EvidenceMark onClick={() => setTab('evidence')} label="查看依据" /></p>}
+  </>;
+  const lists = <>
+    <dl className="facts">
+      {view.facts.map(fact => <div key={fact.label} className={fact.missing ? 'is-missing' : undefined}>
+        <dt>{fact.label}</dt><dd>{fact.value}{fact.note && <small>{fact.note}</small>}</dd>
+      </div>)}
+    </dl>
+    {view.sides && view.sides.length > 0 && <Sides sides={view.sides} registry={registry} onOpen={openById} />}
+    {view.lineage && view.lineage.length > 0 && <Career title="世系" steps={view.lineage} registry={registry} onOpen={openById} />}
+    {view.career && view.career.length > 0 && <Career title="经历" steps={view.career} registry={registry} onOpen={openById} />}
+    {view.here && view.here.length > 0 && <Career title="此地发生" steps={view.here} registry={registry} onOpen={openById} />}
+  </>;
+  const notes = view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('evidence')} />}</p>);
+  const hasLists = view.facts.length > 0 || [view.sides, view.lineage, view.career, view.here].some(list => list && list.length > 0);
+  return <section className={`folio ${roomy ? 'is-roomy' : ''} ${columns ? 'is-columns' : ''} ${expanded ? 'is-expanded' : ''}`} aria-label={`${view.title}卷宗`}>
     <header className="folio-top">
       {back ? <button type="button" className="folio-back" onClick={onBack}><span aria-hidden="true">‹</span>{back}</button>
         : <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
-      <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
+      <span className="folio-tools">
+        {onExpand && <button className="icon-button" type="button" onClick={onExpand} aria-label={expanded ? '收起卷宗' : '展开卷宗'} title={expanded ? '收起' : '展开'}>{expanded ? <CollapseIcon /> : <ExpandIcon />}</button>}
+        <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
+      </span>
     </header>
     <div className={`folio-head ${person ? 'is-person' : ''} ${upright ? 'is-upright' : ''}`} key={view.ref.id}>
       {person && <Portrait id={view.ref.id} name={view.title} />}
@@ -272,27 +306,11 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       <button type="button" role="tab" aria-selected={active === 'evidence'} onClick={() => setTab('evidence')}>证据<small>{evidenceCount}</small></button>
     </div>
     <div className="folio-body" key={`${view.ref.id}:${active}`}>
-      {active === 'summary' && <>
-        {lead}
-        {view.versions && <VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} />}
-        {!lead && onTopic && dossier?.topics && dossier.topics.length > 0 && <p className="folio-note folio-topics"><b>专题</b>
-          {dossier.topics.map(place => <button key={`${place.topicId}:${place.nodeId}`} type="button" className="text-button" onClick={() => onTopic(place)}>
-            {place.title} · {place.via ? `${place.nodeName}之例` : place.nodeName}</button>)}
-        </p>}
-        {view.description && <p className="folio-lede">{view.description}<EvidenceMark onClick={() => setTab('evidence')} label="查看依据" /></p>}
-        <dl className="facts">
-          {view.facts.map(fact => <div key={fact.label} className={fact.missing ? 'is-missing' : undefined}>
-            <dt>{fact.label}</dt><dd>{fact.value}{fact.note && <small>{fact.note}</small>}</dd>
-          </div>)}
-        </dl>
-        {view.sides && view.sides.length > 0 && <Sides sides={view.sides} registry={registry} onOpen={openById} />}
-        {view.lineage && view.lineage.length > 0 && <Career title="世系" steps={view.lineage} registry={registry} onOpen={openById} />}
-        {view.career && view.career.length > 0 && <Career title="经历" steps={view.career} registry={registry} onOpen={openById} />}
-        {view.here && view.here.length > 0 && <Career title="此地发生" steps={view.here} registry={registry} onOpen={openById} />}
-        {view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('evidence')} />}</p>)}
-      </>}
+      {active === 'summary' && (columns && (hasLists || locator)
+        ? <div className="folio-columns"><div>{story}{notes}</div><aside>{locator}{lists}</aside></div>
+        : <>{story}{locator}{lists}{notes}</>)}
       {active === 'relations' && related && <RelationsPanel focusId={view.ref.id} related={related} registry={registry} year={year} onOpen={onOpen} />}
-      {active === 'evidence' && <EvidencePanel dossier={dossier} state={dossierState} year={year} extra={extra} />}
+      {active === 'evidence' && <div className="folio-evidence"><EvidencePanel dossier={dossier} state={dossierState} year={year} extra={extra} /></div>}
     </div>
     <footer className="folio-actions">
       {view.focus && <button type="button" className="button" onClick={onFocus}>定位</button>}
