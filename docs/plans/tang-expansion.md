@@ -1,6 +1,6 @@
 # 唐代资料扩充：采集方案
 
-> 状态：**待采集**（2026-11-12）。隋代扩充的对象尚未合并进 main，第 3 节标“待隋”的批次先不做；合并后这里会更新。
+> 状态：**待采集**（2026-11-12）。隋代扩充已合并进 main（`data/knowledge/sui-expansion.json`），第 3 节标“待隋”的批次可以做了。
 > 制定：2026-11-12 · Claude
 
 ## 1 目标与分工
@@ -29,7 +29,7 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 - 正史为主：《旧唐书》《新唐书》，唐末参《旧五代史》《新五代史》；参《资治通鉴》《通典》《唐会要》《唐六典》《唐律疏议》。正史无传的人物与作品取序跋正文、《四库全书总目》提要、笔记、文集、僧传、画史。
 - 原文取维基文库固定 `oldid`。页面在别的资料包里登记过版本的（在 `data/knowledge/*.json` 的 `editions` 里按 `url` 查），沿用那个版本的 id 与 oldid，不另登记。
 - 维基文库缺卷或修订异常（空白、错卷、明显脱文）时，用汉籍全文资料库或识典古籍核对，并在证据里写明所用版本。Kanseki Repository 的文本用 git 拉取。ctext 不用。不用来源不明的转载、百科、现代论著。
-- 来源（`sources`）跨包共用，先建者拥有：已有 `st-source-jiutangshu`、`st-source-xintangshu`、`st-source-suishu`、`fd-source-jiuwudaishi`、`fd-source-xinwudaishi`、`fd-source-songshi`、`mx-source-siku`（《四库全书总目》）、`mx-source-cbdb`；《资治通鉴》《通典》由隋代扩充登记为 `sux-source-zizhitongjian`、`sux-source-tongdian`（已在 main）。新书按 `tx-source-<拼音>` 登记。
+- 来源（`sources`）跨包共用，先建者拥有：已有 `st-source-jiutangshu`、`st-source-xintangshu`、`st-source-suishu`、`fd-source-jiuwudaishi`、`fd-source-xinwudaishi`、`fd-source-songshi`、`mx-source-siku`（《四库全书总目》）、`mx-source-cbdb`；隋代扩充登记的来源可直接沿用：《资治通鉴》`sux-source-zizhitongjian`、《通典》`sux-source-tongdian`、《续高僧传》`sux-source-xu-gaosengzhuan`、《历代名画记》`sux-source-lidai-minghua-ji`、《宣和画谱》`sux-source-xuanhe-huapu`、《广弘明集》`sux-source-guang-hongming-ji`、《唐摭言》`sux-source-tangzhiyan`、《朝野佥载》`sux-source-chaoye-qianzai`。新书按 `tx-source-<拼音>` 登记。
 
 ### 证据
 
@@ -104,7 +104,7 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 | 12 | `tx-refine2-v1` | 精修二：臣僚、文人、安史与黄巢 | 精修 25 个已有对象 | 待隋 |
 | 13 | `tx-geo-v1` | 地理与生卒：CBDB 生卒年、Wikidata 坐标 | — | 全部批次之后 |
 
-- “待隋”：这些批次要引用隋代扩充（`sui-expansion.json`，前缀 `sux-`）里的隋末群雄、高昌等对象，等它合并进 main、本方案状态行更新后再做。
+- “待隋”：这些批次要引用隋代扩充（`sui-expansion.json`，前缀 `sux-`）里的隋末群雄、高昌等对象；该包已在 main，可以引用。
 - 另有登记批次 `tx-registry-v1`：对象、来源与版本的 `importBatchId` 都用它，`inputs` 汇总全部已读页面；每个 PR 随新增内容更新。
 - 引用别的批次负责、但还没入库的对象：这条关系或 `relatedIds` 先不写，在交接清单“待补关系”里列出，由后做的那个批次补上。不要提前创建别的批次的对象。
 - 清单里的对象找不到可核验的原文就不建，在交接清单写明原因；清单之外确有必要的对象（多为事件地点或关系的另一端）可以加，id 按 `tx-<类型>-<拼音或英文>`，在交接清单列出。
@@ -204,7 +204,7 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 
 周边政权等地图对象的 id 见下面“各批次通用说明”；其他已有对象在 `data/knowledge/*.json` 里按名称查。
 
-隋代扩充登记的对象（合并后可用）：隋末群雄薛举 `sux-person-xue-ju`、薛仁杲 `sux-person-xue-rengao`、李轨 `sux-person-li-gui`、刘武周 `sux-person-liu-wuzhou`、梁师都 `sux-person-liang-shidu`、萧铣 `sux-person-xiao-xian`、杜伏威 `sux-person-du-fuwei`、辅公祏 `sux-person-fu-gongshi`、李子通 `sux-person-li-zitong`、林士弘 `sux-person-lin-shihong`、沈法兴 `sux-person-shen-faxing`、罗艺 `sux-person-luo-yi`、高开道 `sux-person-gao-kaidao`、李密 `sux-person-li-mi`、翟让 `sux-person-zhai-rang`、宇文化及 `sux-person-yuwen-huaji`、瓦岗军 `sux-group-wagang` 及各自的政权（`sux-polity-*`），裴矩 `sux-person-pei-ju`，高昌 `sux-polity-gaochang`，辽东城 `sux-place-liaodong-cheng`，江都 `sux-place-jiangdu`，天台宗 `sux-culture-tiantai`。以合并后的文件为准。
+隋代扩充登记的对象：隋末群雄薛举 `sux-person-xue-ju`、薛仁杲 `sux-person-xue-rengao`、李轨 `sux-person-li-gui`、刘武周 `sux-person-liu-wuzhou`、梁师都 `sux-person-liang-shidu`、萧铣 `sux-person-xiao-xian`、杜伏威 `sux-person-du-fuwei`、辅公祏 `sux-person-fu-gongshi`、李子通 `sux-person-li-zitong`、林士弘 `sux-person-lin-shihong`、沈法兴 `sux-person-shen-faxing`、罗艺 `sux-person-luo-yi`、高开道 `sux-person-gao-kaidao`、李密 `sux-person-li-mi`、翟让 `sux-person-zhai-rang`、宇文化及 `sux-person-yuwen-huaji`、瓦岗军 `sux-group-wagang` 及各自的政权（`sux-polity-*`），裴矩 `sux-person-pei-ju`，高昌 `sux-polity-gaochang`，辽东城 `sux-place-liaodong-cheng`，江都 `sux-place-jiangdu`，天台宗 `sux-culture-tiantai`；浅水原、柏壁等战役没有收，由本方案的开国批次建。
 
 ### 4.2 各批次通用说明
 
@@ -578,7 +578,7 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 | `tx-place-daminggong` | 地点 | 大明宫 | 《旧唐书》卷三十八地理志一（京师：东内大明宫，贞观八年置永安宫，龙朔二年大加兴造）；《唐会要》卷三十 |
 | `tx-place-zhaoling` | 地点 | 昭陵 | 《旧唐书》卷三太宗纪下（贞观二十三年八月葬昭陵）、卷五十一文德皇后传；《唐会要》卷二十（陪陵） |
 
-- 书画家多无正史专传：以《历代名画记》《唐朝名画录》《书断》《宣和书谱》《宣和画谱》等著录与碑志、自述为准（在 `sources` 里登记；《历代名画记》隋代扩充已登记为 `sux-source-lidai-minghua-ji`，合并后沿用）。能核验几条写几条，找不到的对象删去并说明。
+- 书画家多无正史专传：以《历代名画记》《唐朝名画录》《书断》《宣和书谱》《宣和画谱》等著录与碑志、自述为准（在 `sources` 里登记；《历代名画记》《宣和画谱》沿用隋代扩充登记的来源）。能核验几条写几条，找不到的对象删去并说明。
 - 画史里的品第与轶事写成“某书记……”；作品归属只记著录所说，不写现藏地。
 - 生卒年只收材料明载的。
 - 作品《祭侄文稿》对象类型为 work，只记文中自述的时间、人物与事由。
