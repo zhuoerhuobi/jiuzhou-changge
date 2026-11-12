@@ -204,6 +204,28 @@ def timeline(
     return store.timeline_page(start, end, types, limit, offset)
 
 
+class TimelineIndexEntry(Contract):
+    id: str
+    type: str
+    name: str
+    start_year: int
+    end_year: int | None
+    certainty: Literal["certain", "approximate", "disputed", "unknown"]
+    original_text: str
+    described: bool
+
+
+class TimelineIndex(Contract):
+    items: list[TimelineIndexEntry]
+
+
+@router.get("/timeline/index", response_model=TimelineIndex)
+def timeline_index(
+    store: Store, types: Annotated[list[str] | None, Depends(object_types)],
+) -> dict[str, Any]:
+    return store.timeline_index(types)
+
+
 class KnowledgeStatus(Contract):
     schema_version: int
     input_fingerprint: str

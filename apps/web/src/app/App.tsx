@@ -16,7 +16,7 @@ import type { Territory } from '@/lib/territories';
 import type { Division } from '@/lib/divisions';
 import { activeEntries, useChronology } from '@/lib/catalog';
 import { divisionObjectId, divisionView, placeObjectId, placeView, territoryObjectId, type ObjectView } from '@/lib/objects';
-import { covers, pointNear, timeBounds, useCulturePoints, useEventPoints, useTopic, useTour, useTours, type KnowledgeObject, type TopicNode } from '@/lib/knowledge';
+import { covers, pointNear, timeBounds, useCulturePoints, useEventIndex, useEventPoints, useTopic, useTour, useTours, type EventEntry, type KnowledgeObject, type TopicNode } from '@/lib/knowledge';
 import { compactYear } from '@/lib/time';
 import { FOLIO, MASTHEAD, RAIL, mapPadding, pageWidth, useViewport, type PageKind } from './layout';
 import { cameraInUrl, useAtlasState, type AtlasState, type LensId } from './state';
@@ -124,8 +124,9 @@ export function App() {
     const bounds = dossier.object.type === 'event' && !covers(dossier.object.validTime, state.year) ? timeBounds(dossier.object.validTime) : null;
     if (bounds?.start != null) update({ year: bounds.start }, true);
   }, [dossier, state.year, update]);
+  const { data: eventIndex } = useEventIndex();
   const openObject = (id: string) => {
-    const entry = spine.timeline?.items.find(item => item.object.id === id);
+    const entry = eventIndex?.items.find(item => item.id === id);
     if (entry) { openEvent(id, entry.startYear); return; }
     pendingJump.current = id;
     open(id);
@@ -154,8 +155,15 @@ export function App() {
 
   /* ---------- 地图印记与此刻 ---------- */
   const marks = useMarks({ year: state.year, focusId, registry, topic: readingTopic, view, related, events: points, culture: culturePoints });
-  /* 网址只带焦点、不带镜头时，卷宗数据到手后把镜头对准焦点；人物对准其经历的点位 */
+  /* 网址只带焦点、不带镜头时，卷宗数据到手后把镜头对准焦点；人物对准其经历的点位。逐事前进时卷宗换了事件，也用它跟上镜头 */
   const aimOnLoad = useRef(state.focus && !cameraInUrl() ? state.focus : '');
+  /** 上一事、下一事：年份跳到那件事；卷宗正开着事件时一并换过去。 */
+  const stepEvent = (entry: EventEntry) => {
+    if (view?.type !== 'event') { setYear(entry.startYear); return; }
+    setTrail([]);
+    aimOnLoad.current = entry.id;
+    update({ focus: entry.id, year: entry.startYear });
+  };
   useEffect(() => {
     if (!aimOnLoad.current || view?.ref.id !== aimOnLoad.current) return;
     if (view.focus) { aimOnLoad.current = ''; focus(view.focus, true); return; }
@@ -252,8 +260,8 @@ export function App() {
       ]} />
 
     {mastheadFits && <Masthead year={state.year} minYear={minYear} maxYear={maxYear} onYear={setYear} chronology={chronology} registry={registry}
-      polities={layers.polityRows} regimes={regimes} events={spine.eventsThisYear} eventState={spine.timeline ? 'ready' : spine.timelineError ? 'unavailable' : 'loading'}
-      focusId={focusId} onOpenObject={openObject} polityState={layers.loadError ? 'error' : layers.loading ? 'loading' : 'ready'} onRetry={layers.retry}
+      polities={layers.polityRows} regimes={regimes} events={eventIndex?.items || null}
+      focusId={focusId} onOpenObject={openObject} onStepEvent={stepEvent} polityState={layers.loadError ? 'error' : layers.loading ? 'loading' : 'ready'} onRetry={layers.retry}
       selectedEntity={selectedTerritory?.properties.entityId || ''} onSelectPolity={pickTerritory}
       divisions={layers.divisionListing.items} divisionLabel={layers.divisionLabel} divisionState={layers.divisionState}
       selectedDivision={selectedDivision?.properties.id || ''} onSelectDivision={pickDivision} coverageGaps={layers.coverageGaps} />}

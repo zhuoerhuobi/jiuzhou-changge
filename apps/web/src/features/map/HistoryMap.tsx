@@ -281,6 +281,12 @@ export function HistoryMap(props: Props) {
       return { element, point, width, selected: element.classList.contains('is-selected'), faint: element.classList.contains('is-faint') };
     });
     const placed: Box[] = entries.map(({ point }) => [point.x - 12, point.y - 12, point.x + 12, point.y + 12]);
+    /* 题签等压在地图上的界面元素，名称不写到它们底下 */
+    const frame = map.getContainer().getBoundingClientRect();
+    for (const element of document.querySelectorAll('[data-map-avoid]')) {
+      const box = element.getBoundingClientRect();
+      placed.push([box.left - frame.left - 8, box.top - frame.top - 8, box.right - frame.left + 8, box.bottom - frame.top + 8]);
+    }
     const free = (box: Box, self: number) => !placed.some((other, index) => index !== self && box[0] < other[2] && box[2] > other[0] && box[1] < other[3] && box[3] > other[1]);
     const order = entries.map((_, index) => index).sort((a, b) => Number(entries[b].selected) - Number(entries[a].selected));
     for (const index of order) {
