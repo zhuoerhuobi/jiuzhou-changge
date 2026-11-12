@@ -1377,7 +1377,8 @@
         "tx-geo-claim-xuanzang-death",
         "tx-religion-claim-more-years",
         "tx-religion-claim-more-translate",
-        "tx-religion-claim-more-yuhua"
+        "tx-religion-claim-more-yuhua",
+        "tx-religion-claim-gap4-xuanzang-king"
       ]
     },
     {
@@ -1400,7 +1401,8 @@
         "tx-geo-claim-yijing-birth",
         "tx-geo-claim-yijing-death",
         "tx-religion-claim-more-translated",
-        "tx-religion-claim-more-books"
+        "tx-religion-claim-more-books",
+        "tx-religion-claim-gap4-yijing-gaoseng-volume"
       ]
     },
     {
@@ -1665,7 +1667,8 @@
         "tx-poetry1-claim-more-011",
         "tx-poetry1-claim-more-012",
         "tx-poetry1-claim-more-013",
-        "tx-poetry1-claim-more-014"
+        "tx-poetry1-claim-more-014",
+        "tx-poetry1-claim-gap-lzl-dianqian"
       ]
     },
     {
@@ -1921,7 +1924,8 @@
         "tx-latetang-claim-pc-qiu-shiliang-retire",
         "tx-latetang-claim-pc-qiu-shiliang-gift",
         "tx-geo-claim-qiu-shiliang-birth",
-        "tx-geo-claim-qiu-shiliang-death"
+        "tx-geo-claim-qiu-shiliang-death",
+        "tx-latetang-claim-qiu-shiliang-843-alive"
       ]
     },
     {
@@ -2315,7 +2319,8 @@
         "tx-institutions-claim-extra-ljf-ming",
         "tx-institutions-claim-extra-ljf-hanlin",
         "tx-institutions-claim-extra-ljf-resume",
-        "tx-institutions-claim-extra-ljf-liuzhou"
+        "tx-institutions-claim-extra-ljf-liuzhou",
+        "tx-institutions-claim-gap-ljf-chen"
       ]
     },
     {
@@ -2934,7 +2939,9 @@
         "tx-tibet-claim-deepen-songtsen-gampo-rise",
         "tx-tibet-claim-deepen-songtsen-gampo-seek",
         "tx-tibet-claim-deepen-songtsen-gampo-title",
-        "tx-tibet-claim-deepen-songtsen-gampo-death"
+        "tx-tibet-claim-deepen-songtsen-gampo-death",
+        "tx-tibet-claim-cross-song-army-old",
+        "tx-tibet-claim-cross-song-army-new"
       ]
     },
     {
@@ -2972,7 +2979,9 @@
         "tx-tibet-claim-deepen-lu-dongzan-rank",
         "tx-tibet-claim-deepen-lu-dongzan-family",
         "tx-tibet-claim-deepen-lu-dongzan-heir",
-        "tx-tibet-claim-deepen-lu-dongzan-son"
+        "tx-tibet-claim-deepen-lu-dongzan-son",
+        "tx-tibet-claim-cross-dongzan-son-old",
+        "tx-tibet-claim-cross-dongzan-son-new"
       ]
     },
     {
@@ -3029,7 +3038,9 @@
         "tx-tibet-claim-deepen-geluofeng-gift",
         "tx-tibet-claim-deepen-geluofeng-tubo",
         "tx-tibet-claim-deepen-geluofeng-attack",
-        "tx-tibet-claim-deepen-geluofeng-descendant"
+        "tx-tibet-claim-deepen-geluofeng-descendant",
+        "tx-tibet-claim-cross-gelo-fort-old",
+        "tx-tibet-claim-cross-gelo-fort-new"
       ]
     },
     {
@@ -3090,7 +3101,9 @@
         "tx-tibet-claim-deepen-zhang-yichao-land",
         "tx-tibet-claim-deepen-zhang-yichao-guard",
         "tx-geo-claim-sql-zhang-yichao-death",
-        "tx-geo-claim-sql-zhang-yichao-death-xts"
+        "tx-geo-claim-sql-zhang-yichao-death-xts",
+        "tx-tibet-claim-gap-zyc-tribute",
+        "tx-tibet-claim-gap-zyc-jiedu"
       ]
     },
     {
@@ -3660,7 +3673,9 @@
         "tx-founding-claim-rich-lcq-remove",
         "tx-founding-claim-rich-lcq-death",
         "tx-founding-claim-rich-lcq-qian",
-        "tx-founding-claim-rich-lcq-heng"
+        "tx-founding-claim-rich-lcq-heng",
+        "tx-founding-claim-rich-lcq-death-oldbenji",
+        "tx-founding-claim-rich-lcq-death-chuan"
       ]
     },
     {
@@ -4383,7 +4398,8 @@
         "tx-founding-claim-rich-yc-tongjun",
         "tx-founding-claim-rich-yc-dongdu",
         "tx-geo-claim-sql-yuchi-jingde-birth",
-        "tx-geo-claim-sql-yuchi-jingde-death"
+        "tx-geo-claim-sql-yuchi-jingde-death",
+        "tx-founding-claim-collate-yc-jiexiu"
       ]
     },
     {
@@ -4402,7 +4418,8 @@
         "tx-founding-claim-rich-qs-huer",
         "tx-founding-claim-rich-qs-xiapi",
         "tx-founding-claim-rich-qs-limi",
-        "tx-founding-claim-rich-qs-jiandie"
+        "tx-founding-claim-rich-qs-jiandie",
+        "tx-founding-claim-collate-qs-huer"
       ]
     },
     {
@@ -4421,7 +4438,8 @@
         "tx-founding-claim-rich-lxg-xiaoxian",
         "tx-founding-claim-rich-lxg-jingxiang",
         "tx-founding-claim-rich-lxg-jiangling",
-        "tx-founding-claim-rich-lxg-hejian"
+        "tx-founding-claim-rich-lxg-hejian",
+        "tx-founding-claim-gap-lxg-xixian"
       ]
     },
     {
@@ -5428,7 +5446,8 @@
         "tx-arts-claim-more-li-yong-jian",
         "tx-arts-claim-cross-li-yong-courtesy-new",
         "tx-arts-claim-cross-li-yong-age-old",
-        "tx-arts-claim-cross-li-yong-age-new"
+        "tx-arts-claim-cross-li-yong-age-new",
+        "tx-arts-claim-morecross-li-native"
       ]
     },
     {
@@ -5447,7 +5466,8 @@
         "tx-arts-claim-deepen-zhang-xu-nickname",
         "tx-arts-claim-deepen-zhang-xu-office",
         "tx-arts-claim-deepen-zhang-xu-dance",
-        "tx-arts-claim-deepen-zhang-xu-followers"
+        "tx-arts-claim-deepen-zhang-xu-followers",
+        "tx-arts-claim-last-zhang-wall"
       ]
     },
     {
@@ -5512,7 +5532,8 @@
         "tx-arts-claim-more-yan-liben-xiang",
         "tx-arts-claim-more-yan-liben-title",
         "tx-arts-claim-more-yan-liben-portrait",
-        "tx-arts-claim-more-yan-liben-zhongshu"
+        "tx-arts-claim-more-yan-liben-zhongshu",
+        "tx-arts-claim-morecross-yan-post"
       ]
     },
     {
@@ -5535,7 +5556,8 @@
         "tx-arts-claim-more-wu-daozi-office",
         "tx-geo-claim-wu-daozi-birth",
         "tx-geo-claim-wu-daozi-death",
-        "tx-arts-claim-deepen-wu-daozi-doctor"
+        "tx-arts-claim-deepen-wu-daozi-doctor",
+        "tx-arts-claim-last-wu-courtesy"
       ]
     },
     {
@@ -5600,7 +5622,8 @@
         "tx-arts-claim-deepen-han-gan-portrait",
         "tx-arts-claim-deepen-han-gan-horse",
         "tx-arts-claim-cross-han-gan-native-new",
-        "tx-arts-claim-cross-han-gan-horse-new"
+        "tx-arts-claim-cross-han-gan-horse-new",
+        "tx-arts-claim-last-han-imperial-master"
       ]
     },
     {
@@ -5624,7 +5647,8 @@
         "tx-geo-claim-han-huang-birth",
         "tx-geo-claim-han-huang-death",
         "tx-arts-claim-deepen-han-huang-office",
-        "tx-arts-claim-cross-han-huang-death-old"
+        "tx-arts-claim-cross-han-huang-death-old",
+        "tx-arts-claim-morecross-han-age"
       ]
     },
     {
@@ -5856,7 +5880,8 @@
         "tx-latetang-claim-deepen-li-keyong-birthplace",
         "tx-latetang-claim-deepen-li-keyong-command",
         "tx-latetang-claim-more-keyong-expedition-old",
-        "tx-latetang-claim-more-keyong-expedition-new"
+        "tx-latetang-claim-more-keyong-expedition-new",
+        "tx-latetang-claim-cross-gap3-li-keyong-weibei"
       ]
     },
     {
@@ -5930,7 +5955,8 @@
         "tx-latetang-claim-deepen-li-maozhen-fengxiang",
         "tx-latetang-claim-deepen-li-maozhen-title",
         "tx-latetang-claim-cross-li-maozhen-title-year-old",
-        "tx-latetang-claim-cross-li-maozhen-title-year-new"
+        "tx-latetang-claim-cross-li-maozhen-title-year-new",
+        "tx-latetang-claim-cross-gap3-li-maozhen-chaoting"
       ]
     },
     {
@@ -11335,7 +11361,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-tcs-lulong-1"
+        "tx-fanzhen-evidence-tcs-lulong-1",
+        "tx-fanzhen-evidence-rest-tcs-lulong-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -11369,7 +11396,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-tcs-title-1"
+        "tx-fanzhen-evidence-tcs-title-1",
+        "tx-fanzhen-evidence-rest-tcs-title-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -11390,7 +11418,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-tcs-guards-1"
+        "tx-fanzhen-evidence-tcs-guards-1",
+        "tx-fanzhen-evidence-rest-tcs-guards-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -12092,7 +12121,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-religion-evidence-xuanzang-book-1"
+        "tx-religion-evidence-xuanzang-book-1",
+        "tx-religion-evidence-gap4-xuanzang-book-xts"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -12898,7 +12928,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-b-pd-zi-1"
+        "tx-fanzhen-evidence-b-pd-zi-1",
+        "tx-fanzhen-evidence-rest-b-pd-zi-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -12919,7 +12950,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-b-pd-native-1"
+        "tx-fanzhen-evidence-b-pd-native-1",
+        "tx-fanzhen-evidence-rest-b-pd-native-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -12940,7 +12972,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-b-pd-degree-1"
+        "tx-fanzhen-evidence-b-pd-degree-1",
+        "tx-fanzhen-evidence-rest-b-pd-degree-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -13004,7 +13037,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-b-ls-you-1"
+        "tx-fanzhen-evidence-b-ls-you-1",
+        "tx-fanzhen-evidence-rest-b-ls-you-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -13041,7 +13075,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-b-ls-die-1"
+        "tx-fanzhen-evidence-b-ls-die-1",
+        "tx-fanzhen-evidence-rest-b-ls-die-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -13819,7 +13854,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-latetang-evidence-pc-qiu-shiliang-army-1"
+        "tx-latetang-evidence-pc-qiu-shiliang-army-1",
+        "tx-latetang-evidence-cross-gap3-qiu-command-old"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -14672,7 +14708,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-institutions-evidence-li-jifu-name-1"
+        "tx-institutions-evidence-li-jifu-name-1",
+        "tx-gap2-evidence-ljf-courtesy"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -15246,7 +15283,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-tibet-evidence-a-wc-marriage-1"
+        "tx-tibet-evidence-a-wc-marriage-1",
+        "tx-tibet-evidence-corroborate-a-wc-marriage"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -15294,7 +15332,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-tibet-evidence-a-ldz-gold-1"
+        "tx-tibet-evidence-a-ldz-gold-1",
+        "tx-tibet-evidence-corroborate-a-ldz-gold"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -15310,7 +15349,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-tibet-evidence-a-jc-father-1"
+        "tx-tibet-evidence-a-jc-father-1",
+        "tx-tibet-evidence-corroborate-a-jc-father"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -15358,7 +15398,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-tibet-evidence-a-plg-name-1"
+        "tx-tibet-evidence-a-plg-name-1",
+        "tx-tibet-evidence-corroborate-a-plg-name"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -15395,7 +15436,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-tibet-evidence-a-glf-success-1"
+        "tx-tibet-evidence-a-glf-success-1",
+        "tx-tibet-evidence-corroborate-a-glf-success"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -15427,7 +15469,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-tibet-evidence-a-ymx-succession-1"
+        "tx-tibet-evidence-a-ymx-succession-1",
+        "tx-tibet-evidence-corroborate-a-ymx-succession"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -15459,7 +15502,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-tibet-evidence-a-wg-zi-1"
+        "tx-tibet-evidence-a-wg-zi-1",
+        "tx-tibet-evidence-corroborate-a-wg-zi"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -18012,7 +18056,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-zhang-xu-record-1"
+        "tx-arts-evidence-zhang-xu-record-1",
+        "tx-arts-evidence-last-zhang-native-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -18092,7 +18137,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-li-sixun-record-1"
+        "tx-arts-evidence-li-sixun-record-1",
+        "tx-arts-evidence-gap5-li-sixun-record"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -18140,7 +18186,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-han-huang-record-1"
+        "tx-arts-evidence-han-huang-record-1",
+        "tx-arts-evidence-morecross-han-huang-record"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -18302,9 +18349,9 @@
       "evidenceIds": [
         "tx-refine2-evidence-pc-fxl-courtesy-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《新唐书·房玄龄传》作名玄龄、字乔。",
       "property": "courtesyName",
       "value": {
         "valueType": "text",
@@ -18526,7 +18573,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-refine2-evidence-pc-aqx-office-1"
+        "tx-refine2-evidence-pc-aqx-office-1",
+        "tx-refine2-evidence-rebels-pc-aqx-office"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -19521,9 +19569,9 @@
       "evidenceIds": [
         "tx-refine2-evidence-st-person-shi-siming-real-name-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": ""
+      "qualifiers": "《新唐书·史思明传》记初名窣於；两者或涉传抄异文，暂并列。"
     },
     {
       "id": "tx-refine2-claim-st-person-shi-chaoyi-father",
@@ -19551,7 +19599,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-refine2-evidence-st-person-huang-chao-native-1"
+        "tx-refine2-evidence-st-person-huang-chao-native-1",
+        "tx-refine2-evidence-rebels-st-person-huang-chao-native"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -19593,7 +19642,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-refine2-evidence-st-polity-huang-qi-jintong-1"
+        "tx-refine2-evidence-st-polity-huang-qi-jintong-1",
+        "tx-refine2-evidence-rebels-st-polity-huang-qi-jintong"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -21443,7 +21493,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-han-huang-title-1"
+        "tx-arts-evidence-more-han-huang-title-1",
+        "tx-arts-evidence-morecross-more-han-huang-title"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -21459,7 +21510,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-han-huang-posthumous-1"
+        "tx-arts-evidence-more-han-huang-posthumous-1",
+        "tx-arts-evidence-morecross-more-han-huang-posthumous"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -21539,7 +21591,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-wu-daozi-native-1"
+        "tx-arts-evidence-more-wu-daozi-native-1",
+        "tx-arts-evidence-last-wu-native-paint"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -23921,7 +23974,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-deepen-wang-shuwen-hanlin-1"
+        "tx-fanzhen-evidence-deepen-wang-shuwen-hanlin-1",
+        "tx-fanzhen-evidence-rest-deepen-wang-shuwen-hanlin-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -23937,7 +23991,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-deepen-wang-shuwen-office-1"
+        "tx-fanzhen-evidence-deepen-wang-shuwen-office-1",
+        "tx-fanzhen-evidence-rest-deepen-wang-shuwen-office-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -23953,7 +24008,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-fanzhen-evidence-deepen-wang-shuwen-promotion-1"
+        "tx-fanzhen-evidence-deepen-wang-shuwen-promotion-1",
+        "tx-fanzhen-evidence-rest-deepen-wang-shuwen-promotion-new"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -26155,9 +26211,9 @@
       "evidenceIds": [
         "tx-geo-evidence-qiu-shiliang-death-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《新唐书·仇士良传》在会昌二年叙事后记其明年（843）进观军容使，表明其时仍在世，与 CBDB 所记卒年841不合；不以此推定卒年。",
       "validTime": {
         "originalText": "CBDB YearDeath 841",
         "start": {
@@ -30346,7 +30402,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-institutions-evidence-extra-ljf-hanlin-1"
+        "tx-institutions-evidence-extra-ljf-hanlin-1",
+        "tx-gap2-evidence-ljf-hanlin"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -30362,7 +30419,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-institutions-evidence-extra-ljf-resume-1"
+        "tx-institutions-evidence-extra-ljf-resume-1",
+        "tx-gap2-evidence-ljf-loyal"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -33011,7 +33069,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-yan-liben-xiang-1"
+        "tx-arts-evidence-more-yan-liben-xiang-1",
+        "tx-arts-evidence-morecross-more-yan-liben-xiang"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -33027,7 +33086,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-yan-liben-title-1"
+        "tx-arts-evidence-more-yan-liben-title-1",
+        "tx-arts-evidence-morecross-more-yan-liben-title"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -33059,7 +33119,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-yan-liben-zhongshu-1"
+        "tx-arts-evidence-more-yan-liben-zhongshu-1",
+        "tx-arts-evidence-morecross-more-yan-liben-zhongshu"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -33075,7 +33136,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-li-yong-father-1"
+        "tx-arts-evidence-more-li-yong-father-1",
+        "tx-arts-evidence-morecross-more-li-yong-father"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -33091,7 +33153,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-li-yong-recommend-1"
+        "tx-arts-evidence-more-li-yong-recommend-1",
+        "tx-arts-evidence-morecross-more-li-yong-recommend"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -33107,7 +33170,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-li-yong-office-1"
+        "tx-arts-evidence-more-li-yong-office-1",
+        "tx-arts-evidence-morecross-more-li-yong-office"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -33123,7 +33187,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-li-yong-song-1"
+        "tx-arts-evidence-more-li-yong-song-1",
+        "tx-arts-evidence-morecross-more-li-yong-song"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -33139,7 +33204,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-more-li-yong-jian-1"
+        "tx-arts-evidence-more-li-yong-jian-1",
+        "tx-arts-evidence-morecross-more-li-yong-jian"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -34749,7 +34815,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-religion-evidence-more-books-1"
+        "tx-religion-evidence-more-books-1",
+        "tx-religion-evidence-gap4-yijing-book-xts"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -40660,7 +40727,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-deepen-li-sixun-father-1"
+        "tx-arts-evidence-deepen-li-sixun-father-1",
+        "tx-arts-evidence-gap5-deepen-li-sixun-father"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -40676,7 +40744,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-deepen-li-sixun-jiangdu-1"
+        "tx-arts-evidence-deepen-li-sixun-jiangdu-1",
+        "tx-arts-evidence-gap5-deepen-li-sixun-jiangdu"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -40692,7 +40761,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-deepen-li-sixun-longxi-1"
+        "tx-arts-evidence-deepen-li-sixun-longxi-1",
+        "tx-arts-evidence-gap5-deepen-li-sixun-longxi"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -40713,7 +40783,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-deepen-li-sixun-peng-1"
+        "tx-arts-evidence-deepen-li-sixun-peng-1",
+        "tx-arts-evidence-gap5-deepen-li-sixun-peng"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -40867,7 +40938,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-deepen-han-gan-horse-1"
+        "tx-arts-evidence-deepen-han-gan-horse-1",
+        "tx-arts-evidence-last-han-horse-paint"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -42388,7 +42460,8 @@
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "tx-arts-evidence-deepen-zhang-xu-nickname-1"
+        "tx-arts-evidence-deepen-zhang-xu-nickname-1",
+        "tx-arts-evidence-last-zhang-nickname-old"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -45845,6 +45918,826 @@
       "certainty": "disputed",
       "reviewStatus": "draft",
       "qualifiers": "《旧唐书·僖宗纪》记乾符二年五月王仙芝聚众三千。"
+    },
+    {
+      "id": "tx-refine2-claim-shi-siming-real-name-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-shi-siming",
+      "statement": "《新唐书·史思明传》记史思明初名窣於。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-shi-siming-real-name-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·史思明传》记本名窣干；两者或涉传抄异文，暂并列。"
+    },
+    {
+      "id": "tx-refine2-claim-an-lushan-surname-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-an-lushan",
+      "statement": "《旧唐书·安禄山传》记安禄山本无姓氏。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-an-lushan-surname-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书》记本姓康。"
+    },
+    {
+      "id": "tx-refine2-claim-an-lushan-surname-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-an-lushan",
+      "statement": "《新唐书·安禄山传》记安禄山本姓康。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-an-lushan-surname-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书》记本无姓氏。"
+    },
+    {
+      "id": "tx-founding-claim-collate-yc-jiexiu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "subjectId": "tx-person-yuchi-jingde",
+      "statement": "《旧唐书》《新唐书》尉迟敬德传均记宋金刚败后，敬德收余众守介休。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-founding-evidence-collate-yc-jiexiu-old",
+        "tx-founding-evidence-collate-yc-jiexiu-shidian"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-founding-claim-collate-qs-huer",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "subjectId": "tx-person-qin-shubao",
+      "statement": "《旧唐书》《新唐书》秦叔宝传均记秦叔宝曾任隋将来护儿帐下。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-founding-evidence-collate-qs-huer-old",
+        "tx-founding-evidence-collate-qs-huer-shidian"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-tibet-claim-cross-song-army-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "subjectId": "tx-person-songtsen-gampo",
+      "statement": "《旧唐书·吐蕃传上》记弃宗弄赞率二十余万人至松州西境。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-tibet-evidence-cross-song-army-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·吐蕃传上》记二十万人。"
+    },
+    {
+      "id": "tx-tibet-claim-cross-song-army-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "subjectId": "tx-person-songtsen-gampo",
+      "statement": "《新唐书·吐蕃传上》记弃宗弄赞率二十万人进攻松州。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-tibet-evidence-cross-song-army-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·吐蕃传上》记二十余万人。"
+    },
+    {
+      "id": "tx-tibet-claim-cross-dongzan-son-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "subjectId": "tx-person-lu-dongzan",
+      "statement": "《旧唐书·吐蕃传上》记禄东赞之子名悉多干。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-tibet-evidence-cross-dongzan-son-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·吐蕃传上》同序作悉多于。"
+    },
+    {
+      "id": "tx-tibet-claim-cross-dongzan-son-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "subjectId": "tx-person-lu-dongzan",
+      "statement": "《新唐书·吐蕃传上》记禄东赞之子名悉多于。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-tibet-evidence-cross-dongzan-son-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·吐蕃传上》同序作悉多干。"
+    },
+    {
+      "id": "tx-tibet-claim-cross-gelo-fort-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "subjectId": "tx-person-geluofeng",
+      "statement": "《旧唐书·南蛮传》记鲜于仲通进兵迫近大和城，为南诏击败。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-tibet-evidence-cross-gelo-fort-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·南蛮传上》记其进逼白崖城后败还；两书所述进逼地点有别。"
+    },
+    {
+      "id": "tx-tibet-claim-cross-gelo-fort-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "subjectId": "tx-person-geluofeng",
+      "statement": "《新唐书·南蛮传上》记鲜于仲通进兵迫近白崖城，大败而还。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-tibet-evidence-cross-gelo-fort-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·南蛮传》记其进逼大和城而败；两书所述进逼地点有别。"
+    },
+    {
+      "id": "tx-refine2-claim-li-jing-cross-courtesy",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-li-jing",
+      "statement": "《新唐书·李靖传》记李靖字药师。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-li-jing-cross-courtesy-new"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书》称本名药师；名与字相同的记载不必然相互排斥。",
+      "property": "courtesyName",
+      "value": {
+        "valueType": "text",
+        "text": "药师"
+      }
+    },
+    {
+      "id": "tx-refine2-claim-li-jing-cross-age",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-li-jing",
+      "statement": "《旧唐书》《新唐书》李靖传均记其卒年七十九。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-li-jing-cross-age-old",
+        "tx-refine2-evidence-li-jing-cross-age-new"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-refine2-claim-li-jing-cross-posthumous",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-li-jing",
+      "statement": "《旧唐书》《新唐书》李靖传均记其谥景武。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-li-jing-cross-posthumous-old",
+        "tx-refine2-evidence-li-jing-cross-posthumous-new"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "新唐书所用固定转录作“諡日景武”。",
+      "property": "posthumousName",
+      "value": {
+        "valueType": "text",
+        "text": "景武"
+      }
+    },
+    {
+      "id": "tx-refine2-claim-shi-chaoyi-death-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-shi-chaoyi",
+      "statement": "《旧唐书》记史朝义被李怀仙在莫州生擒，首级送往朝廷。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-shi-chaoyi-death-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·史思明传》记其回幽州自缢。",
+      "property": "deathCircumstances",
+      "value": {
+        "valueType": "text",
+        "text": "莫州被李怀仙生擒，首级送往朝廷"
+      }
+    },
+    {
+      "id": "tx-refine2-claim-shi-chaoyi-death-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-shi-chaoyi",
+      "statement": "《新唐书》记史朝义回到幽州，自缢于医巫闾祠下。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-shi-chaoyi-death-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·安禄山传》记李怀仙于莫州生擒史朝义。",
+      "property": "deathCircumstances",
+      "value": {
+        "valueType": "text",
+        "text": "回幽州，自缢医巫闾祠下"
+      }
+    },
+    {
+      "id": "tx-arts-claim-morecross-han-age",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "subjectId": "tx-person-han-huang",
+      "statement": "《新唐书·韩滉传》记韩滉卒时年六十五。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-arts-evidence-morecross-han-age"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-arts-claim-morecross-yan-post",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "subjectId": "tx-person-yan-liben",
+      "statement": "《新唐书·阎立德传》记阎立本谥文贞。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-arts-evidence-morecross-yan-post"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "property": "posthumousName",
+      "value": {
+        "valueType": "text",
+        "text": "文贞"
+      }
+    },
+    {
+      "id": "tx-arts-claim-morecross-li-native",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "subjectId": "tx-person-li-yong",
+      "statement": "《新唐书·李邕传》记李邕为扬州江都人。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-arts-evidence-morecross-li-native"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书》作广陵江都；两书行政地名称谓有别，不据此断定出生地不同。",
+      "property": "nativePlace",
+      "value": {
+        "valueType": "text",
+        "text": "扬州江都"
+      }
+    },
+    {
+      "id": "tx-refine2-claim-rebels-shi-siming-yanwang-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-shi-siming",
+      "statement": "《旧唐书·史思明传》记史思明乾元二年正月称大圣燕王。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-rebels-shi-siming-yanwang-old"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·逆臣上》记同年正月称大圣周王，两个称号存在异文。"
+    },
+    {
+      "id": "tx-arts-claim-last-wu-courtesy",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "subjectId": "tx-person-wu-daozi",
+      "statement": "《唐朝名画录》记吴道玄字道子。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-arts-evidence-last-wu-courtesy"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "《历代名画记》记初名道子，玄宗改名道玄；二书记名与字的表述有别，不推定互斥。",
+      "property": "courtesyName",
+      "value": {
+        "valueType": "text",
+        "text": "道子"
+      }
+    },
+    {
+      "id": "tx-arts-claim-last-zhang-wall",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "subjectId": "tx-person-zhang-xu",
+      "statement": "《唐朝名画录》记张旭在天宫寺书写一壁。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-arts-evidence-last-zhang-wall"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "承上文吴道子于东都天宫寺作画的叙述。"
+    },
+    {
+      "id": "tx-arts-claim-last-han-imperial-master",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "subjectId": "tx-person-han-gan",
+      "statement": "《唐朝名画录》记玄宗曾令韩幹学陈闳画马。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-arts-evidence-last-han-imperial-master"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "《历代名画记》记其初师曹霸；两书所述阶段及传习关系未必互斥。"
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-fang-name-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-fang-xuanling",
+      "statement": "《新唐书·房玄龄传》记房玄龄字乔。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-fang-name-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·房玄龄传》作名乔、字玄龄。"
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-fang-age-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-fang-xuanling",
+      "statement": "《旧唐书·房玄龄传》记房玄龄卒时年七十。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-fang-age-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·房玄龄传》作年七十一。"
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-fang-age-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-fang-xuanling",
+      "statement": "《新唐书·房玄龄传》记房玄龄卒时年七十一。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-fang-age-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·房玄龄传》作年七十。"
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-yan-age-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-yan-zhenqing",
+      "statement": "《旧唐书·颜真卿传》记颜真卿被缢杀时年七十七。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-yan-age-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·颜真卿传》作年七十六。"
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-yan-age-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-yan-zhenqing",
+      "statement": "《新唐书·颜真卿传》记颜真卿被缢杀时年七十六。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-yan-age-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·颜真卿传》作年七十七。"
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-yan-zheng-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-yan-zhenqing",
+      "statement": "《旧唐书·颜真卿传》记颜真卿弹劾郑延祚后，郑氏兄弟三十年不得任官。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-yan-zheng-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·颜真卿传》记有诏终身不齿；旧书又记母丧二十九年，新书作三十年。"
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-yan-zheng-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-yan-zhenqing",
+      "statement": "《新唐书·颜真卿传》记颜真卿弹劾郑延祚后，有诏令其终身不齿。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-yan-zheng-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·颜真卿传》记郑氏兄弟三十年不齿；两书关于母丧时间也有二十九年与三十年之别。"
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-fang-native",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-fang-xuanling",
+      "statement": "《旧唐书》《新唐书》均记房玄龄为齐州临淄人。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-fang-native-1",
+        "tx-refine2-evidence-cross-min-fang-native-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-du-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-du-ruhui",
+      "statement": "《旧唐书》《新唐书》杜如晦传均记杜如晦卒时年四十六、谥成。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-du-death-1",
+        "tx-refine2-evidence-cross-min-du-death-2",
+        "tx-refine2-evidence-cross-min-du-death-3"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-wei-posthumous",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-wei-zheng",
+      "statement": "《旧唐书》《新唐书》魏徵传均记魏徵赠司空、相州都督，谥文贞。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-wei-posthumous-1",
+        "tx-refine2-evidence-cross-min-wei-posthumous-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-guo-age",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-guo-ziyi",
+      "statement": "《旧唐书》《新唐书》郭子仪传均记郭子仪卒时年八十五。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-guo-age-1",
+        "tx-refine2-evidence-cross-min-guo-age-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-yan-posthumous",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-yan-zhenqing",
+      "statement": "《旧唐书》《新唐书》颜真卿传均记颜真卿谥文忠。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-yan-posthumous-1",
+        "tx-refine2-evidence-cross-min-yan-posthumous-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-refine2-claim-cross-min-yang-age",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "subjectId": "st-person-yang-yan",
+      "statement": "《旧唐书》《新唐书》杨炎传均记杨炎遭赐死时年五十五。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-refine2-evidence-cross-min-yang-age-1",
+        "tx-refine2-evidence-cross-min-yang-age-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-latetang-claim-cross-gap3-li-keyong-weibei",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "subjectId": "tx-person-li-keyong",
+      "statement": "《旧唐书·杨复恭传》与《新唐书·刘季述传》均记李克用率军讨李茂贞，驻渭北。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-latetang-evidence-cross-gap3-li-keyong-weibei-old",
+        "tx-latetang-evidence-cross-gap3-li-keyong-weibei-new"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "旧传并记讨邠、岐二帅；此为两唐书相关人物传，李克用本传见五代史。"
+    },
+    {
+      "id": "tx-latetang-claim-cross-gap3-li-maozhen-chaoting",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "subjectId": "tx-person-li-maozhen",
+      "statement": "《旧唐书·杨复恭传》与《新唐书·刘季述传》均记乾宁二年李茂贞与王行瑜以兵入朝。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-latetang-evidence-cross-gap3-li-maozhen-chaoting-old",
+        "tx-latetang-evidence-cross-gap3-li-maozhen-chaoting-new"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "新传并记韩建随同；此为两唐书相关人物传。"
+    },
+    {
+      "id": "tx-founding-claim-rich-lcq-death-oldbenji",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "subjectId": "tx-person-li-chengqian",
+      "statement": "《旧唐书·太宗纪下》记贞观十八年十二月庶人承乾死。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-founding-evidence-rich-lcq-death-oldbenji-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·恒山王承乾传》《新唐书·常山王承乾传》记十九年卒。"
+    },
+    {
+      "id": "tx-founding-claim-rich-lcq-death-chuan",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "subjectId": "tx-person-li-chengqian",
+      "statement": "《旧唐书·太宗诸子传·恒山王承乾》记贞观十九年李承乾卒于徙所。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-founding-evidence-rich-lcq-death-chuan-1",
+        "tx-founding-evidence-rich-lcq-death-chuan-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·太宗纪下》记十八年十二月承乾死。"
+    },
+    {
+      "id": "tx-founding-claim-gap-lxg-xixian",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "subjectId": "tx-person-li-xiaogong",
+      "statement": "《旧唐书·李孝恭传》与《新唐书·李靖传》均记李孝恭进军江陵，萧铣出降。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-founding-evidence-gap-lxg-xixian-1",
+        "tx-founding-evidence-gap-lxg-xixian-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-poetry1-claim-gap-lzl-dianqian",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-poetry1-v1",
+      "subjectId": "tx-person-lu-zhaolin",
+      "statement": "《旧唐书》《新唐书》均记卢照邻任邓王府典签。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-poetry1-evidence-gap-lzl-dianqian-1",
+        "tx-poetry1-evidence-gap-lzl-dianqian-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-institutions-claim-gap-ljf-chen",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-institutions-v1",
+      "subjectId": "tx-person-li-jifu",
+      "statement": "《新唐书·李栖筠传》记李吉甫改任郴、饶二州。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-institutions-evidence-gap-ljf-chen"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书》记授柳州刺史、迁饶州；两书记载的州名及叙事详略有别，是否遗漏中间迁转待考。"
+    },
+    {
+      "id": "tx-tibet-claim-gap-zyc-tribute",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "subjectId": "tx-person-zhang-yichao",
+      "statement": "《旧唐书·宣宗本纪》记张义潮遣兄义泽献瓜、沙、伊、肃等十一州户口。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-tibet-evidence-gap-zyc-tribute"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书》记献十一州地图；户口与地图不是同一事项，不据此判冲突。"
+    },
+    {
+      "id": "tx-tibet-claim-gap-zyc-jiedu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "subjectId": "tx-person-zhang-yichao",
+      "statement": "《旧唐书·宣宗本纪》记朝廷以张义潮为瓜沙伊等州节度使。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-tibet-evidence-gap-zyc-jiedu"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-religion-claim-gap4-xuanzang-king",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-religion-v1",
+      "subjectId": "tx-person-xuanzang",
+      "statement": "《新唐书·西域上》记玄奘至天竺，尸罗逸多召见他。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-religion-evidence-gap4-xuanzang-king-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-religion-claim-gap4-yijing-gaoseng-volume",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-religion-v1",
+      "subjectId": "tx-person-yijing",
+      "statement": "《新唐书·艺文志三》著录义净《大唐西域求法高僧传》二卷。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-religion-evidence-gap4-yijing-gaoseng-volume-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-latetang-claim-qiu-shiliang-843-alive",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "subjectId": "tx-person-qiu-shiliang",
+      "statement": "《新唐书·仇士良传》在会昌二年叙事后记仇士良明年进观军容使，兼统左右军。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-latetang-evidence-qiu-shiliang-843-alive-year",
+        "tx-latetang-evidence-qiu-shiliang-843-alive-next"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "前文会昌二年为842年，其后明年为843年，此时仇士良仍在世；与 CBDB 卒于841年的记录不合。此条不推定其卒年。"
     }
   ],
   "relations": [
@@ -49888,6 +50781,244 @@
       "rights": {
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
         "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-xintangshu-shidian-089",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "识典古籍 · 《新唐书》卷八十九 · SK0724",
+      "publisher": "识典古籍",
+      "publication": "识典古籍数字文本，访问于 2026-11-12；页面未提供可见的固定修订号或可确认的底本信息",
+      "url": "https://www.shidianguji.com/zh/book/SK0724/chapter/1l9yzorzbz2ui",
+      "rights": {
+        "termsUrl": "https://www.shidianguji.com/",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "该页面不提供可见固定修订号；证据保留访问时 HTML 原始字节 SHA-256。摘录供核验，不推定底本；建议另行核查授权。"
+      }
+    },
+    {
+      "id": "tx-edition-xintangshu-222a",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐书》卷二百二十二上 · oldid 1754659",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1754659",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-xintangshu-158",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐书》卷一百五十八 · oldid 1517151",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1517151",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-xintangshu-100",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐书》卷一百 · oldid 2696691",
+      "publisher": "维基文库贡献者",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2696691",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T00:00:00Z",
+        "notes": "仅存极短古籍正文引句；数字转录底本待核。"
+      }
+    },
+    {
+      "id": "tx-edition-xintangshu-096",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐書》卷096 · oldid 2693692",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693692",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-xintangshu-097",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐書》卷097 · oldid 2693693",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693693",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-jiutangshu-120",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-jiutangshu",
+      "label": "维基文库 · 《舊唐書》卷120 · oldid 2579218",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2579218",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-jiutangshu-128",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-jiutangshu",
+      "label": "维基文库 · 《舊唐書》卷128 · oldid 2511028",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2511028",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-jiutangshu-118",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-jiutangshu",
+      "label": "维基文库 · 《舊唐書》卷118 · oldid 2606032",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606032",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-xintangshu-078",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐书》卷七十八 · oldid 7905252",
+      "publisher": "维基文库贡献者",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905252",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T00:00:00Z",
+        "notes": "仅存极短古籍正文引句；数字转录底本待核。"
+      }
+    },
+    {
+      "id": "tx-edition-xintangshu-080",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐书》卷八十 · oldid 2606300",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606300",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-jiutangshu-076",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-jiutangshu",
+      "label": "维基文库 · 《旧唐书》卷七十六 · oldid 2606315",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606315",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "id": "tx-edition-xintangshu-146",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐书》卷146 · oldid 1494711",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1494711",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T03:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "id": "tx-edition-jiutangshu-18b",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-jiutangshu",
+      "label": "维基文库 · 《旧唐书》卷18下 · oldid 2693010",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693010",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T03:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "id": "tx-edition-xintangshu-221a",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "st-source-xintangshu",
+      "label": "维基文库 · 《新唐书》卷二百二十一上 · oldid 7905151",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905151",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T03:00:00Z",
         "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句。"
       }
     }
@@ -77075,6 +78206,1462 @@
       "excerpt": "中和元年",
       "url": "https://zh.wikisource.org/w/index.php?oldid=1744306",
       "interpretation": "用于确定顺承纪年的起点。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-b-pd-zi-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-b-pd-zi",
+      "editionId": "tx-edition-xintangshu-173",
+      "locator": "卷173·裴度传·“裴度，字中立，河東聞喜人”段",
+      "relation": "supports",
+      "excerpt": "裴度，字中立，河東聞喜人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2554338",
+      "interpretation": "新书记载字中立及籍贯。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-b-pd-native-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-b-pd-native",
+      "editionId": "tx-edition-xintangshu-173",
+      "locator": "卷173·裴度传·“裴度，字中立，河東聞喜人”段",
+      "relation": "supports",
+      "excerpt": "裴度，字中立，河東聞喜人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2554338",
+      "interpretation": "新书记载籍贯。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-b-pd-degree-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-b-pd-degree",
+      "editionId": "tx-edition-xintangshu-173",
+      "locator": "卷173·裴度传·“貞元初，擢進士第”段",
+      "relation": "supports",
+      "excerpt": "貞元初，擢進士第",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2554338",
+      "interpretation": "新书只称贞元初进士及第，不提供具体年份；五年见旧书。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-b-ls-you-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-b-ls-you",
+      "editionId": "tx-edition-xintangshu-154",
+      "locator": "卷154·李晟传·李愬·“諸將素苦祐，請殺之，愬不聽，以為客”段",
+      "relation": "supports",
+      "excerpt": "諸將素苦祐，請殺之，愬不聽，以為客",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1338085",
+      "interpretation": "新书同记待李祐为客，解缚细节见旧书。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-b-ls-die-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-b-ls-die",
+      "editionId": "tx-edition-xintangshu-154",
+      "locator": "卷154·李晟传·李愬·“卒，年四十九，贈太尉”段",
+      "relation": "supports",
+      "excerpt": "卒，年四十九，贈太尉",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1338085",
+      "interpretation": "新书同记卒年四十九；卒于洛阳见旧书。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-tcs-lulong-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-tcs-lulong",
+      "editionId": "tx-edition-xintangshu-210",
+      "locator": "卷210·藩镇魏博·田承嗣·“世事盧龍軍，以豪俠聞”段",
+      "relation": "supports",
+      "excerpt": "世事盧龍軍，以豪俠聞",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693532",
+      "interpretation": "新书同记世事卢龙军。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-tcs-title-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-tcs-title",
+      "editionId": "tx-edition-xintangshu-210",
+      "locator": "卷210·藩镇魏博·田承嗣·“封雁門郡王”段",
+      "relation": "supports",
+      "excerpt": "封雁門郡王",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693532",
+      "interpretation": "新书同记封雁门郡王。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-tcs-guards-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-tcs-guards",
+      "editionId": "tx-edition-xintangshu-210",
+      "locator": "卷210·藩镇魏博·田承嗣·“又擇趫秀強力者萬人，號牙兵”段",
+      "relation": "supports",
+      "excerpt": "又擇趫秀強力者萬人，號牙兵",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693532",
+      "interpretation": "新书同记选万人为牙兵。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-deepen-wang-shuwen-hanlin-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-deepen-wang-shuwen-hanlin",
+      "editionId": "tx-edition-xintangshu-168",
+      "locator": "卷168·王叔文传·“即繇蘇州司功參軍拜起居郎、翰林學士”段",
+      "relation": "supports",
+      "excerpt": "即繇蘇州司功參軍拜起居郎、翰林學士",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2496682",
+      "interpretation": "新书同记拜翰林学士。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-deepen-wang-shuwen-office-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-deepen-wang-shuwen-office",
+      "editionId": "tx-edition-xintangshu-168",
+      "locator": "卷168·王叔文传·“乃白用杜佑領度支、鹽鐵使，己副之”段",
+      "relation": "supports",
+      "excerpt": "乃白用杜佑領度支、鹽鐵使，己副之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2496682",
+      "interpretation": "新书记为杜佑度支盐铁使之副。"
+    },
+    {
+      "id": "tx-fanzhen-evidence-rest-deepen-wang-shuwen-promotion-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-fanzhen-v1",
+      "claimId": "tx-fanzhen-claim-deepen-wang-shuwen-promotion",
+      "editionId": "tx-edition-xintangshu-168",
+      "locator": "卷168·王叔文传·“不淹時，遷戶部侍郎”段",
+      "relation": "supports",
+      "excerpt": "不淹時，遷戶部侍郎",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2496682",
+      "interpretation": "新书同记迁户部侍郎。"
+    },
+    {
+      "id": "tx-refine2-evidence-shi-siming-real-name-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-shi-siming-real-name-new",
+      "editionId": "st-edition-xintangshu-225a",
+      "locator": "卷二百二十五上·史思明传·“初名窣於”段",
+      "relation": "supports",
+      "excerpt": "初名窣於，玄宗賜其名",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606365",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-an-lushan-surname-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-an-lushan-surname-old",
+      "editionId": "tx-edition-jiutangshu-200a",
+      "locator": "逆臣传上·安禄山传·籍贯与本姓段",
+      "relation": "supports",
+      "excerpt": "本無姓氏，名軋犖山",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2306918",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-an-lushan-surname-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-an-lushan-surname-new",
+      "editionId": "st-edition-xintangshu-225a",
+      "locator": "逆臣传上·安禄山传·籍贯与本姓段",
+      "relation": "supports",
+      "excerpt": "本姓康。母阿史德",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606365",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-founding-evidence-collate-yc-jiexiu-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-collate-yc-jiexiu",
+      "editionId": "tx-edition-jiutangshu-068",
+      "locator": "卷六十八·尉迟敬德传",
+      "relation": "supports",
+      "excerpt": "敬德收其餘眾，城守介休",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1757055",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-founding-evidence-collate-yc-jiexiu-shidian",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-collate-yc-jiexiu",
+      "editionId": "tx-edition-xintangshu-shidian-089",
+      "locator": "卷八十九·尉迟敬德传",
+      "relation": "supports",
+      "excerpt": "敬德合餘衆守介休",
+      "url": "https://www.shidianguji.com/zh/book/SK0724/chapter/1l9yzorzbz2ui",
+      "interpretation": "识典古籍数字文本，访问于 2026-11-12；无可见固定修订号，底本待核。"
+    },
+    {
+      "id": "tx-founding-evidence-collate-qs-huer-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-collate-qs-huer",
+      "editionId": "tx-edition-jiutangshu-068",
+      "locator": "卷六十八·秦叔宝传",
+      "relation": "supports",
+      "excerpt": "大業中，爲隋將來護兒帳內",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1757055",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-founding-evidence-collate-qs-huer-shidian",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-collate-qs-huer",
+      "editionId": "tx-edition-xintangshu-shidian-089",
+      "locator": "卷八十九·秦琼传",
+      "relation": "supports",
+      "excerpt": "始爲隋將來䕶兒帳内",
+      "url": "https://www.shidianguji.com/zh/book/SK0724/chapter/1l9yzorzbz2ui",
+      "interpretation": "识典古籍数字文本，访问于 2026-11-12；无可见固定修订号，底本待核。"
+    },
+    {
+      "id": "tx-tibet-evidence-cross-song-army-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-cross-song-army-old",
+      "editionId": "tx-edition-jiutangshu-196a",
+      "locator": "卷一百九十六上·吐蕃传·“率其眾二十余萬，”段",
+      "relation": "supports",
+      "excerpt": "率其眾二十余萬，頓於松州西境",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2515204",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-cross-song-army-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-cross-song-army-new",
+      "editionId": "tx-edition-xintangshu-216a",
+      "locator": "卷二百一十六上·吐蕃传·“勒兵二十萬入寇松”段",
+      "relation": "supports",
+      "excerpt": "勒兵二十萬入寇松州",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693560",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-cross-dongzan-son-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-cross-dongzan-son-old",
+      "editionId": "tx-edition-jiutangshu-196a",
+      "locator": "卷一百九十六上·吐蕃传·“次贊婆，次悉多幹”段",
+      "relation": "supports",
+      "excerpt": "次贊婆，次悉多幹，次勃論",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2515204",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-cross-dongzan-son-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-cross-dongzan-son-new",
+      "editionId": "tx-edition-xintangshu-216a",
+      "locator": "卷二百一十六上·吐蕃传·“曰贊婆、曰悉多於”段",
+      "relation": "supports",
+      "excerpt": "曰贊婆、曰悉多於、曰勃論",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693560",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-cross-gelo-fort-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-cross-gelo-fort-old",
+      "editionId": "tx-edition-jiutangshu-197",
+      "locator": "卷一百九十七·南蛮传·“進兵逼大和城，為”段",
+      "relation": "supports",
+      "excerpt": "進兵逼大和城，為南詔所敗",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2513679",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-cross-gelo-fort-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-cross-gelo-fort-new",
+      "editionId": "tx-edition-xintangshu-222a",
+      "locator": "卷二百二十二上·南蛮传·“進薄白厓城，大敗”段",
+      "relation": "supports",
+      "excerpt": "進薄白厓城，大敗引還",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1754659",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-corroborate-a-wc-marriage",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-a-wc-marriage",
+      "editionId": "tx-edition-xintangshu-216a",
+      "locator": "卷二百一十六上·吐蕃传·“妻以宗女文成公主”段",
+      "relation": "supports",
+      "excerpt": "妻以宗女文成公主",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693560",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-corroborate-a-ldz-gold",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-a-ldz-gold",
+      "editionId": "tx-edition-xintangshu-216a",
+      "locator": "卷二百一十六上·吐蕃传·“遣大論薛祿東贊獻”段",
+      "relation": "supports",
+      "excerpt": "遣大論薛祿東贊獻黃金五千兩",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693560",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-corroborate-a-jc-father",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-a-jc-father",
+      "editionId": "tx-edition-xintangshu-216a",
+      "locator": "卷二百一十六上·吐蕃传·“帝以雍王守禮女為”段",
+      "relation": "supports",
+      "excerpt": "帝以雍王守禮女為金城公主妻之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693560",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-corroborate-a-plg-name",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-a-plg-name",
+      "editionId": "tx-edition-xintangshu-222a",
+      "locator": "卷二百二十二上·南蛮传·“天子詔賜皮邏閣名”段",
+      "relation": "supports",
+      "excerpt": "天子詔賜皮邏閣名歸義",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1754659",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-corroborate-a-glf-success",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-a-glf-success",
+      "editionId": "tx-edition-xintangshu-222a",
+      "locator": "卷二百二十二上·南蛮传·“歸義死，閣羅鳳立”段",
+      "relation": "supports",
+      "excerpt": "歸義死，閣羅鳳立，襲王",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1754659",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-corroborate-a-ymx-succession",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-a-ymx-succession",
+      "editionId": "tx-edition-xintangshu-222a",
+      "locator": "卷二百二十二上·南蛮传·“立其孫異牟尋以嗣”段",
+      "relation": "supports",
+      "excerpt": "立其孫異牟尋以嗣",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1754659",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-corroborate-a-wg-zi",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-a-wg-zi",
+      "editionId": "tx-edition-xintangshu-158",
+      "locator": "卷一百五十八·韦皋传·“韋臯，字城武，京”段",
+      "relation": "supports",
+      "excerpt": "韋臯，字城武，京兆萬年人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1517151",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-li-jing-cross-courtesy-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-li-jing-cross-courtesy",
+      "editionId": "tx-edition-xintangshu-093",
+      "locator": "李靖传·“李靖，字藥師，京”段",
+      "relation": "supports",
+      "excerpt": "李靖，字藥師，京兆三原人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2175677",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-li-jing-cross-age-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-li-jing-cross-age",
+      "editionId": "sux-edition-jiutangshu-067",
+      "locator": "李靖传·“薨於家，年七十九”段",
+      "relation": "supports",
+      "excerpt": "薨於家，年七十九",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2296327",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-li-jing-cross-age-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-li-jing-cross-age",
+      "editionId": "tx-edition-xintangshu-093",
+      "locator": "李靖传·“薨，年七十九”段",
+      "relation": "supports",
+      "excerpt": "薨，年七十九",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2175677",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-li-jing-cross-posthumous-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-li-jing-cross-posthumous",
+      "editionId": "sux-edition-jiutangshu-067",
+      "locator": "李靖传·“陪葬昭陵，謚曰景”段",
+      "relation": "supports",
+      "excerpt": "陪葬昭陵，謚曰景武",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2296327",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-li-jing-cross-posthumous-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-li-jing-cross-posthumous",
+      "editionId": "tx-edition-xintangshu-093",
+      "locator": "李靖传·“陪葬昭陵，諡日景”段",
+      "relation": "supports",
+      "excerpt": "陪葬昭陵，諡日景武",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2175677",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-shi-chaoyi-death-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-shi-chaoyi-death-old",
+      "editionId": "tx-edition-jiutangshu-200a",
+      "locator": "逆臣传上·史朝义败亡段",
+      "relation": "supports",
+      "excerpt": "范陽節度李懷仙于莫州生擒之，送款來降，梟首至闕下",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2306918",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-shi-chaoyi-death-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-shi-chaoyi-death-new",
+      "editionId": "st-edition-xintangshu-225a",
+      "locator": "逆臣传上·史朝义败亡段",
+      "relation": "supports",
+      "excerpt": "自漁陽回止幽州，縊死醫巫閭祠下",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606365",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-han-huang-record",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-han-huang-record",
+      "editionId": "tx-edition-xintangshu-126",
+      "locator": "卷一百二十六·韩滉传·“滉，字太沖，以蔭補左威衛騎曹參軍”段",
+      "relation": "supports",
+      "excerpt": "滉，字太沖，以蔭補左威衛騎曹參軍",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904672",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-han-huang-title",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-han-huang-title",
+      "editionId": "tx-edition-xintangshu-126",
+      "locator": "卷一百二十六·韩滉传·“二年，更封晉”段",
+      "relation": "supports",
+      "excerpt": "二年，更封晉",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904672",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-han-huang-posthumous",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-han-huang-posthumous",
+      "editionId": "tx-edition-xintangshu-126",
+      "locator": "卷一百二十六·韩滉传·“贈太傅，謚曰忠肅”段",
+      "relation": "supports",
+      "excerpt": "贈太傅，謚曰忠肅",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904672",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-yan-liben-xiang",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-yan-liben-xiang",
+      "editionId": "tx-edition-xintangshu-100",
+      "locator": "卷一百·阎立本传·“總章元年，以司平太常伯拜右相”段",
+      "relation": "supports",
+      "excerpt": "總章元年，以司平太常伯拜右相",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2696691",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-yan-liben-title",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-yan-liben-title",
+      "editionId": "tx-edition-xintangshu-100",
+      "locator": "卷一百·阎立本传·“以司平太常伯拜右相、博陵縣男”段",
+      "relation": "supports",
+      "excerpt": "以司平太常伯拜右相、博陵縣男",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2696691",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-yan-liben-zhongshu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-yan-liben-zhongshu",
+      "editionId": "tx-edition-xintangshu-100",
+      "locator": "卷一百·阎立本传·“咸亨元年，官復舊名，改中書令”段",
+      "relation": "supports",
+      "excerpt": "咸亨元年，官復舊名，改中書令",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2696691",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-li-yong-father",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-li-yong-father",
+      "editionId": "st-edition-xintangshu-202",
+      "locator": "卷二百二·李邕传·“揚州江都人。父善，有雅行”段",
+      "relation": "supports",
+      "excerpt": "揚州江都人。父善，有雅行",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612253",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-li-yong-recommend",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-li-yong-recommend",
+      "editionId": "st-edition-xintangshu-202",
+      "locator": "卷二百二·李邕传·“嶠為內史，與監察御史張廷珪薦邕”段",
+      "relation": "supports",
+      "excerpt": "嶠為內史，與監察御史張廷珪薦邕",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612253",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-li-yong-office",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-li-yong-office",
+      "editionId": "st-edition-xintangshu-202",
+      "locator": "卷二百二·李邕传·“才任諫諍，乃召拜左拾遺”段",
+      "relation": "supports",
+      "excerpt": "才任諫諍，乃召拜左拾遺",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612253",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-li-yong-song",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-li-yong-song",
+      "editionId": "st-edition-xintangshu-202",
+      "locator": "卷二百二·李邕传·“璟所陳社稷大計，陛下當聽”段",
+      "relation": "supports",
+      "excerpt": "璟所陳社稷大計，陛下當聽",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612253",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-more-li-yong-jian",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-li-yong-jian",
+      "editionId": "st-edition-xintangshu-202",
+      "locator": "卷二百二·李邕传·“中宗立，鄭普思以方技幸，擢秘書監。邕諫曰”段",
+      "relation": "supports",
+      "excerpt": "中宗立，鄭普思以方技幸，擢秘書監。邕諫曰",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612253",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-han-age",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-morecross-han-age",
+      "editionId": "tx-edition-xintangshu-126",
+      "locator": "卷一百二十六·韩滉传·“滉尋卒，年六十五，贈太傅”段",
+      "relation": "supports",
+      "excerpt": "滉尋卒，年六十五，贈太傅",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904672",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-yan-post",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-morecross-yan-post",
+      "editionId": "tx-edition-xintangshu-100",
+      "locator": "卷一百·阎立本传·“卒，諡曰文貞”段",
+      "relation": "supports",
+      "excerpt": "卒，諡曰文貞",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2696691",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-morecross-li-native",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-morecross-li-native",
+      "editionId": "st-edition-xintangshu-202",
+      "locator": "卷二百二·李邕传·“李邕，字泰和，揚州江都人”段",
+      "relation": "supports",
+      "excerpt": "李邕，字泰和，揚州江都人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612253",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-rebels-pc-aqx-office",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-pc-aqx-office",
+      "editionId": "tx-edition-jiutangshu-200a",
+      "locator": "卷二百上·安禄山传·“少子慶緒，鴻臚卿”段",
+      "relation": "supports",
+      "excerpt": "少子慶緒，鴻臚卿",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2306918",
+      "interpretation": "旧书亦记安庆绪任鸿胪卿。"
+    },
+    {
+      "id": "tx-refine2-evidence-rebels-st-person-huang-chao-native",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-st-person-huang-chao-native",
+      "editionId": "st-edition-xintangshu-225c",
+      "locator": "卷二百二十五下·黄巢传·“黃巢，曹州冤句人”段",
+      "relation": "supports",
+      "excerpt": "黃巢，曹州冤句人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=12125086",
+      "interpretation": "新书亦记曹州冤句。"
+    },
+    {
+      "id": "tx-refine2-evidence-rebels-st-polity-huang-qi-jintong",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-st-polity-huang-qi-jintong",
+      "editionId": "st-edition-xintangshu-225c",
+      "locator": "卷二百二十五下·黄巢传·“大赦，建元為金統”段",
+      "relation": "supports",
+      "excerpt": "大赦，建元為金統",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=12125086",
+      "interpretation": "新书亦记年号金统；国号大齐见本段前文。"
+    },
+    {
+      "id": "tx-refine2-evidence-rebels-shi-siming-yanwang-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-rebels-shi-siming-yanwang-old",
+      "editionId": "tx-edition-jiutangshu-200a",
+      "locator": "卷二百上·史思明传·“僭稱為大聖燕王”段",
+      "relation": "supports",
+      "excerpt": "僭稱為大聖燕王",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2306918",
+      "interpretation": "新唐书同事作大圣周王，参照既有新书主张。"
+    },
+    {
+      "id": "tx-arts-evidence-last-zhang-nickname-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-deepen-zhang-xu-nickname",
+      "editionId": "tx-edition-jiutangshu-190b",
+      "locator": "旧唐书卷一百九十中·贺知章传·“若有神助，時人號爲張顛。”段",
+      "relation": "supports",
+      "excerpt": "若有神助，時人號爲張顛。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2027718",
+      "interpretation": "旧书亦记此称号。"
+    },
+    {
+      "id": "tx-arts-evidence-last-zhang-native-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-zhang-xu-record",
+      "editionId": "st-edition-xintangshu-202",
+      "locator": "新唐书卷二百二·李白传·“旭，蘇州吳人。嗜酒”段",
+      "relation": "supports",
+      "excerpt": "旭，蘇州吳人。嗜酒",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612253",
+      "interpretation": "新书支持其为吴人；草书及旧书吴郡称谓见原有证据。"
+    },
+    {
+      "id": "tx-arts-evidence-last-wu-native-paint",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-more-wu-daozi-native",
+      "editionId": "tx-edition-tangchaominghualu-001",
+      "locator": "唐朝名画录·“吳道玄字道子，東京陽翟人也”段",
+      "relation": "supports",
+      "excerpt": "吳道玄字道子，東京陽翟人也",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=846409",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-last-han-horse-paint",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-deepen-han-gan-horse",
+      "editionId": "tx-edition-tangchaominghualu-001",
+      "locator": "唐朝名画录·“韓幹繼之於後。寫渥窪之狀”段",
+      "relation": "supports",
+      "excerpt": "韓幹繼之於後。寫渥窪之狀",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=846409",
+      "interpretation": "原文上承陈闳画马。"
+    },
+    {
+      "id": "tx-arts-evidence-last-wu-courtesy",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-last-wu-courtesy",
+      "editionId": "tx-edition-tangchaominghualu-001",
+      "locator": "唐朝名画录·“吳道玄字道子，東京陽翟人也”段",
+      "relation": "supports",
+      "excerpt": "吳道玄字道子，東京陽翟人也",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=846409",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-last-zhang-wall",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-last-zhang-wall",
+      "editionId": "tx-edition-tangchaominghualu-001",
+      "locator": "唐朝名画录·“又張旭長史亦書一壁，都邑上庶皆雲”段",
+      "relation": "supports",
+      "excerpt": "又張旭長史亦書一壁，都邑上庶皆雲",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=846409",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-last-han-imperial-master",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-last-han-imperial-master",
+      "editionId": "tx-edition-tangchaominghualu-001",
+      "locator": "唐朝名画录·“上令師陳閎畫馬，帝怪其不同”段",
+      "relation": "supports",
+      "excerpt": "上令師陳閎畫馬，帝怪其不同",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=846409",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-fang-name-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-fang-name-new",
+      "editionId": "tx-edition-xintangshu-096",
+      "locator": "新唐書/卷096·“房玄齡，字喬”段",
+      "relation": "supports",
+      "excerpt": "房玄齡，字喬",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693692",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-fang-age-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-fang-age-old",
+      "editionId": "st-edition-jiutangshu-066",
+      "locator": "旧唐书·房玄龄杜如晦传·“尋薨，年七十”段",
+      "relation": "supports",
+      "excerpt": "尋薨，年七十",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2034579",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-fang-age-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-fang-age-new",
+      "editionId": "tx-edition-xintangshu-096",
+      "locator": "新唐書/卷096·“薨，年七十一”段",
+      "relation": "supports",
+      "excerpt": "薨，年七十一",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693692",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-yan-age-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-yan-age-old",
+      "editionId": "tx-edition-jiutangshu-128",
+      "locator": "舊唐書/卷128·“遂縊殺之，年七十”段",
+      "relation": "supports",
+      "excerpt": "遂縊殺之，年七十七",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2511028",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-yan-age-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-yan-age-new",
+      "editionId": "st-edition-xintangshu-153",
+      "locator": "新唐书·颜真卿传·“遂縊殺之，年七十”段",
+      "relation": "supports",
+      "excerpt": "遂縊殺之，年七十六",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602290",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-yan-zheng-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-yan-zheng-old",
+      "editionId": "tx-edition-jiutangshu-128",
+      "locator": "舊唐書/卷128·“兄弟三十年不齒”段",
+      "relation": "supports",
+      "excerpt": "兄弟三十年不齒",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2511028",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-yan-zheng-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-yan-zheng-new",
+      "editionId": "st-edition-xintangshu-153",
+      "locator": "新唐书·颜真卿传·“有詔終身不齒”段",
+      "relation": "supports",
+      "excerpt": "有詔終身不齒",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602290",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-fang-native-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-fang-native",
+      "editionId": "st-edition-jiutangshu-066",
+      "locator": "旧唐书·房玄龄杜如晦传·“齊州臨淄人”段",
+      "relation": "supports",
+      "excerpt": "齊州臨淄人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2034579",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-fang-native-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-fang-native",
+      "editionId": "tx-edition-xintangshu-096",
+      "locator": "新唐書/卷096·“齊州臨淄人”段",
+      "relation": "supports",
+      "excerpt": "齊州臨淄人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693692",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-du-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-du-death",
+      "editionId": "st-edition-jiutangshu-066",
+      "locator": "旧唐书·房玄龄杜如晦传·“年四十六。太宗哭”段",
+      "relation": "supports",
+      "excerpt": "年四十六。太宗哭之甚慟，廢朝三日，贈司空，徙封萊國公，諡曰成",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2034579",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-du-death-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-du-death",
+      "editionId": "tx-edition-xintangshu-096",
+      "locator": "新唐書/卷096·“薨，年四十六”段",
+      "relation": "supports",
+      "excerpt": "薨，年四十六",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693692",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-du-death-3",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-du-death",
+      "editionId": "tx-edition-xintangshu-096",
+      "locator": "新唐書/卷096·“及葬，加司空，諡”段",
+      "relation": "supports",
+      "excerpt": "及葬，加司空，諡曰成",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693692",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-wei-posthumous-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-wei-posthumous",
+      "editionId": "st-edition-jiutangshu-071",
+      "locator": "旧唐书·魏徵传·“贈司空、相州都督”段",
+      "relation": "supports",
+      "excerpt": "贈司空、相州都督，謚曰文貞",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2020238",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-wei-posthumous-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-wei-posthumous",
+      "editionId": "tx-edition-xintangshu-097",
+      "locator": "新唐書/卷097·“贈司空、相州都督”段",
+      "relation": "supports",
+      "excerpt": "贈司空、相州都督，諡曰文貞",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693693",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-guo-age-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-guo-age",
+      "editionId": "tx-edition-jiutangshu-120",
+      "locator": "舊唐書/卷120·“時年八十五”段",
+      "relation": "supports",
+      "excerpt": "時年八十五",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2579218",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-guo-age-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-guo-age",
+      "editionId": "st-edition-xintangshu-137",
+      "locator": "新唐书·郭子仪传·“薨，年八十五”段",
+      "relation": "supports",
+      "excerpt": "薨，年八十五",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=982743",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-yan-posthumous-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-yan-posthumous",
+      "editionId": "tx-edition-jiutangshu-128",
+      "locator": "舊唐書/卷128·“謚曰文忠”段",
+      "relation": "supports",
+      "excerpt": "謚曰文忠",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2511028",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-yan-posthumous-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-yan-posthumous",
+      "editionId": "st-edition-xintangshu-153",
+      "locator": "新唐书·颜真卿传·“諡文忠”段",
+      "relation": "supports",
+      "excerpt": "諡文忠",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2602290",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-yang-age-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-yang-age",
+      "editionId": "tx-edition-jiutangshu-118",
+      "locator": "舊唐書/卷118·“賜死，年五十五”段",
+      "relation": "supports",
+      "excerpt": "賜死，年五十五",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606032",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-refine2-evidence-cross-min-yang-age-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-refine2-v1",
+      "claimId": "tx-refine2-claim-cross-min-yang-age",
+      "editionId": "st-edition-xintangshu-145",
+      "locator": "新唐书·杨炎传·“賜死，年五十五”段",
+      "relation": "supports",
+      "excerpt": "賜死，年五十五",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904414",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-latetang-evidence-cross-gap3-qiu-command-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "claimId": "tx-latetang-claim-pc-qiu-shiliang-army",
+      "editionId": "tx-edition-jiutangshu-184",
+      "locator": "卷一百八十四·王守澄传·任命仇士良段",
+      "relation": "supports",
+      "excerpt": "乃以士良為左軍中尉",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1542535",
+      "interpretation": "旧书称左军中尉。"
+    },
+    {
+      "id": "tx-latetang-evidence-cross-gap3-li-keyong-weibei-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "claimId": "tx-latetang-claim-cross-gap3-li-keyong-weibei",
+      "editionId": "tx-edition-jiutangshu-184",
+      "locator": "卷一百八十四·杨复恭传·乾宁二年段",
+      "relation": "supports",
+      "excerpt": "李克用率師渡河，討邠、岐二帥，軍於渭北",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1542535",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-latetang-evidence-cross-gap3-li-keyong-weibei-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "claimId": "tx-latetang-claim-cross-gap3-li-keyong-weibei",
+      "editionId": "tx-edition-xintangshu-208",
+      "locator": "卷二百零八·刘季述传·乾宁二年段",
+      "relation": "supports",
+      "excerpt": "李克用率師討茂貞，次渭北",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693529",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-latetang-evidence-cross-gap3-li-maozhen-chaoting-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "claimId": "tx-latetang-claim-cross-gap3-li-maozhen-chaoting",
+      "editionId": "tx-edition-jiutangshu-184",
+      "locator": "卷一百八十四·杨复恭传·乾宁二年段",
+      "relation": "supports",
+      "excerpt": "乾寧二年春，李茂貞、王行瑜以兵入朝",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1542535",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-latetang-evidence-cross-gap3-li-maozhen-chaoting-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "claimId": "tx-latetang-claim-cross-gap3-li-maozhen-chaoting",
+      "editionId": "tx-edition-xintangshu-208",
+      "locator": "卷二百零八·刘季述传·乾宁二年段",
+      "relation": "supports",
+      "excerpt": "乾寧二年，茂貞與王行瑜、韓建以兵入朝",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693529",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-arts-evidence-gap5-li-sixun-record",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-li-sixun-record",
+      "editionId": "tx-edition-xintangshu-078",
+      "locator": "卷七十八·宗室传·“思訓善畫，世所謂「李將軍山水」者”段",
+      "relation": "supports",
+      "excerpt": "思訓善畫，世所謂「李將軍山水」者",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905252",
+      "interpretation": "新书宗室传附见，与旧书同记该项。"
+    },
+    {
+      "id": "tx-arts-evidence-gap5-deepen-li-sixun-father",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-deepen-li-sixun-father",
+      "editionId": "tx-edition-xintangshu-078",
+      "locator": "卷七十八·宗室传·“孝斌為原州都督府長史。生子思訓”段",
+      "relation": "supports",
+      "excerpt": "孝斌為原州都督府長史。生子思訓",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905252",
+      "interpretation": "新书宗室传附见，与旧书同记该项。"
+    },
+    {
+      "id": "tx-arts-evidence-gap5-deepen-li-sixun-jiangdu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-deepen-li-sixun-jiangdu",
+      "editionId": "tx-edition-xintangshu-078",
+      "locator": "卷七十八·宗室传·“生子思訓，為江都令”段",
+      "relation": "supports",
+      "excerpt": "生子思訓，為江都令",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905252",
+      "interpretation": "新书宗室传附见，与旧书同记该项。"
+    },
+    {
+      "id": "tx-arts-evidence-gap5-deepen-li-sixun-longxi",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-deepen-li-sixun-longxi",
+      "editionId": "tx-edition-xintangshu-078",
+      "locator": "卷七十八·宗室传·“封隴西郡公”段",
+      "relation": "supports",
+      "excerpt": "封隴西郡公",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905252",
+      "interpretation": "新书宗室传附见，与旧书同记该项。"
+    },
+    {
+      "id": "tx-arts-evidence-gap5-deepen-li-sixun-peng",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-arts-v1",
+      "claimId": "tx-arts-claim-deepen-li-sixun-peng",
+      "editionId": "tx-edition-xintangshu-078",
+      "locator": "卷七十八·宗室传·“開元初，進彭國公”段",
+      "relation": "supports",
+      "excerpt": "開元初，進彭國公",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905252",
+      "interpretation": "新书宗室传附见，与旧书同记该项。"
+    },
+    {
+      "id": "tx-founding-evidence-rich-lcq-death-oldbenji-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-rich-lcq-death-oldbenji",
+      "editionId": "st-edition-jiutangshu-003",
+      "locator": "卷三·太宗纪下·“十二月辛丑，庶人承乾死”段",
+      "relation": "supports",
+      "excerpt": "十二月辛丑，庶人承乾死",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2488779",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-founding-evidence-rich-lcq-death-chuan-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-rich-lcq-death-chuan",
+      "editionId": "tx-edition-jiutangshu-076",
+      "locator": "卷七十六·太宗诸子传·恒山王承乾·“十九年，承乾卒於徙所”段",
+      "relation": "supports",
+      "excerpt": "十九年，承乾卒於徙所",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606315",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-founding-evidence-rich-lcq-death-chuan-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-rich-lcq-death-chuan",
+      "editionId": "tx-edition-xintangshu-080",
+      "locator": "卷八十·太宗诸子传·常山王承乾·“十九年死”段",
+      "relation": "supports",
+      "excerpt": "十九年死，帝為廢朝，葬以國公禮",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606300",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-founding-evidence-gap-lxg-xixian-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-gap-lxg-xixian",
+      "editionId": "tx-edition-jiutangshu-060",
+      "locator": "卷六十·宗室传·李孝恭",
+      "relation": "supports",
+      "excerpt": "既內外阻絕，銑於是出降",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612199",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-founding-evidence-gap-lxg-xixian-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-founding-v1",
+      "claimId": "tx-founding-claim-gap-lxg-xixian",
+      "editionId": "tx-edition-xintangshu-093",
+      "locator": "卷九十三·李靖传",
+      "relation": "supports",
+      "excerpt": "孝恭軍繼進，銑大懼，檄召江南兵，不及到，明日降",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2175677",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-poetry1-evidence-gap-lzl-dianqian-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-poetry1-v1",
+      "claimId": "tx-poetry1-claim-gap-lzl-dianqian",
+      "editionId": "sux-edition-jiutangshu-190a",
+      "locator": "卷一百九十上·文苑传·卢照邻",
+      "relation": "supports",
+      "excerpt": "初授鄧王府典簽",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2610767",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-poetry1-evidence-gap-lzl-dianqian-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-poetry1-v1",
+      "claimId": "tx-poetry1-claim-gap-lzl-dianqian",
+      "editionId": "st-edition-xintangshu-201",
+      "locator": "卷二百一·文艺传·卢照邻",
+      "relation": "supports",
+      "excerpt": "調鄧王府典簽",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2446706",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-gap2-evidence-ljf-courtesy",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-institutions-v1",
+      "claimId": "tx-institutions-claim-li-jifu-name",
+      "editionId": "tx-edition-xintangshu-146",
+      "locator": "新唐书卷一百四十六·李栖筠传·“子吉甫。吉甫字弘憲”段",
+      "relation": "supports",
+      "excerpt": "子吉甫。吉甫字弘憲",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1494711",
+      "interpretation": "本引文支持字弘宪；赵郡籍见原有旧书证据。"
+    },
+    {
+      "id": "tx-gap2-evidence-ljf-hanlin",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-institutions-v1",
+      "claimId": "tx-institutions-claim-extra-ljf-hanlin",
+      "editionId": "tx-edition-xintangshu-146",
+      "locator": "新唐书卷一百四十六·李栖筠传·“俄入翰林為學士，遷中書舍人”段",
+      "relation": "supports",
+      "excerpt": "俄入翰林為學士，遷中書舍人",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1494711",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-gap2-evidence-ljf-loyal",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-institutions-v1",
+      "claimId": "tx-institutions-claim-extra-ljf-resume",
+      "editionId": "tx-edition-xintangshu-146",
+      "locator": "新唐书卷一百四十六·李栖筠传·“起吉甫為忠州刺史”段",
+      "relation": "supports",
+      "excerpt": "起吉甫為忠州刺史",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1494711",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-institutions-evidence-gap-ljf-chen",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-institutions-v1",
+      "claimId": "tx-institutions-claim-gap-ljf-chen",
+      "editionId": "tx-edition-xintangshu-146",
+      "locator": "新唐书卷一百四十六·李栖筠传·“改郴、饒二州。會前刺史繼死”段",
+      "relation": "supports",
+      "excerpt": "改郴、饒二州。會前刺史繼死",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1494711",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-gap-zyc-tribute",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-gap-zyc-tribute",
+      "editionId": "tx-edition-jiutangshu-18b",
+      "locator": "旧唐书卷十八下·宣宗本纪·“張義潮遣兄義澤以瓜、沙、伊、肅等十一州戶口來獻”段",
+      "relation": "supports",
+      "excerpt": "張義潮遣兄義澤以瓜、沙、伊、肅等十一州戶口來獻",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693010",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-tibet-evidence-gap-zyc-jiedu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-tibet-v1",
+      "claimId": "tx-tibet-claim-gap-zyc-jiedu",
+      "editionId": "tx-edition-jiutangshu-18b",
+      "locator": "旧唐书卷十八下·宣宗本纪·“以義潮為瓜沙伊等州節度使”段",
+      "relation": "supports",
+      "excerpt": "以義潮為瓜沙伊等州節度使",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693010",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-religion-evidence-gap4-xuanzang-king-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-religion-v1",
+      "claimId": "tx-religion-claim-gap4-xuanzang-king",
+      "editionId": "tx-edition-xintangshu-221a",
+      "locator": "卷二百二十一上·西域传上·中天竺·“會唐浮屠玄奘”段",
+      "relation": "supports",
+      "excerpt": "會唐浮屠玄奘至其國，尸羅逸多召見",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905151",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-religion-evidence-gap4-yijing-gaoseng-volume-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-religion-v1",
+      "claimId": "tx-religion-claim-gap4-yijing-gaoseng-volume",
+      "editionId": "tx-edition-xintangshu-059",
+      "locator": "卷五十九·艺文志三·“義淨大唐西域求法高僧傳”段",
+      "relation": "supports",
+      "excerpt": "義淨大唐西域求法高僧傳二卷",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017623",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-religion-evidence-gap4-xuanzang-book-xts",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-religion-v1",
+      "claimId": "tx-religion-claim-xuanzang-book",
+      "editionId": "tx-edition-xintangshu-059",
+      "locator": "卷五十九·艺文志三·“玄奘大唐西域記”段",
+      "relation": "supports",
+      "excerpt": "玄奘大唐西域記十二卷",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017623",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-religion-evidence-gap4-yijing-book-xts",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-religion-v1",
+      "claimId": "tx-religion-claim-more-books",
+      "editionId": "tx-edition-xintangshu-059",
+      "locator": "卷五十九·艺文志三·“義淨大唐西域求法高僧傳”段",
+      "relation": "supports",
+      "excerpt": "義淨大唐西域求法高僧傳二卷",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017623",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-latetang-evidence-qiu-shiliang-843-alive-year",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "claimId": "tx-latetang-claim-qiu-shiliang-843-alive",
+      "editionId": "tx-edition-xintangshu-207",
+      "locator": "卷二百零七·仇士良传·会昌二年叙事起点",
+      "relation": "supports",
+      "excerpt": "會昌二年，上尊號",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693528",
+      "interpretation": "两段连续纪事：“明年”承前文会昌二年。"
+    },
+    {
+      "id": "tx-latetang-evidence-qiu-shiliang-843-alive-next",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-latetang-v1",
+      "claimId": "tx-latetang-claim-qiu-shiliang-843-alive",
+      "editionId": "tx-edition-xintangshu-207",
+      "locator": "卷二百零七·仇士良传·紧接会昌二年事后“明年”段",
+      "relation": "supports",
+      "excerpt": "明年，進觀軍容使，兼統左右軍",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693528",
+      "interpretation": "两段连续纪事：“明年”承前文会昌二年。"
     }
   ],
   "batches": [
@@ -77464,7 +80051,23 @@
         "新唐書/卷083@oldid=2605952": "4b5cadc68c770cada8e0c060e1090fbe0720c64711d7087eedb7e95e3da76852",
         "新五代史/卷04@oldid=1744306": "5e289455c56c0e153706ee9582e48758acf8ba55468352b7d1d8cf40b1da5a98",
         "新唐書/卷223下@oldid=2081033": "6892171f23ca768cf9b21362f604bacac3b3e0d562d4e94c8109cb9af87e90f5",
-        "資治通鑑/卷252@oldid=1968421": "a1139758937cd56b9cc380762db0e311591e2ad8bb3a08a47bffffc483c995e8"
+        "資治通鑑/卷252@oldid=1968421": "a1139758937cd56b9cc380762db0e311591e2ad8bb3a08a47bffffc483c995e8",
+        "识典古籍/新唐書卷089@SK0724/1l9yzorzbz2ui fetched 2026-11-12 HTML": "99152d089cfc8611be44e9190ea6e93bdc6796d7b8f4a2d616c09f02fa98b360",
+        "新唐書/卷222上@oldid=1754659": "37f62b87083bce2fc2bbbb15786dabfb4fc38fd880b02fc9e28b9d28ba48082e",
+        "新唐書/卷158@oldid=1517151": "03da105af2f044964098da24f0680302909612fa65a7b3ed8904a24230dd028f",
+        "新唐書/卷93@oldid=2175677": "611fe01cf7d0d5371310808caba760b1188236e4273920028e1bb60cf964bdb8",
+        "新唐書/卷100@oldid=2696691": "57027990a0a10eeb90aafafc1e94de72590c79aa4f50edaf9dcddd54395d3d3b",
+        "新唐書/卷096@oldid=2693692": "675df6e5616b2414f6315373a78807a6cbae7bcc4d8bab31656d67dcc42838ac",
+        "新唐書/卷097@oldid=2693693": "3f2c71435374909b020f731c6613fa255a93ee72619fc952445f9c5ab1b2b404",
+        "舊唐書/卷120@oldid=2579218": "90b75a053e2ebca5dbd5b474fc485d3fd66aff2fc2b28b1aebc7291a1709574b",
+        "舊唐書/卷128@oldid=2511028": "e59bea786730b58c3b9d81937423981e6d75aab5f879c623b9dbae9c20d5e9a5",
+        "舊唐書/卷118@oldid=2606032": "73bb6dd2483129ceb64ae3254ab1bf9866fe17429658b00e27aa97a3c3a47d53",
+        "新唐書/卷78@oldid=7905252": "c8708d705264549d05de2b44c6afa107e2ebb003d40e4fd4f5218241687ff8fe",
+        "新唐書/卷080@oldid=2606300": "c09e64c38644d9fce1f2535e58e91788c51f3e748caf3b180dda16122952ab56",
+        "舊唐書/卷76@oldid=2606315": "092437e069f6602d1a841a3c271cefb12735174df0ff77307f676062d891050d",
+        "新唐書/卷146@oldid=1494711": "b290fd31f5690e769bbe4660d2bfebdaf053905331834793334f33688edfdbe1",
+        "舊唐書/卷18下@oldid=2693010": "9a89232ad6b5632bdbe69f4f590af34d1846f0c9ff8a8111e7bbc05d5572263b",
+        "新唐書/卷221上@oldid=7905151": "18fc50c593bb81c0387271616df5adf6e6637538b6cb8c77539c59667fa11c8a"
       }
     },
     {
@@ -77611,7 +80214,9 @@
         "六祖壇經/行由品@oldid=7911710": "372066f871e87be7d59ee6bbb1cac74c1d528d259d10e5aafcb4cd12eb11ccf3",
         "南海寄歸內法傳/卷第一@oldid=8731127": "4013dabfe541e52f38e2dd6e4b86e49068ee97842c5da2ec10b3a96e57e35041",
         "大唐西域記/序一@oldid=2323526": "20a312ccd068502aa314b4225429dd10e62f52d544ca3bee41877a16cdf7e771",
-        "新唐書/卷196@oldid=2605994": "1f29f510e48b52487f1ff14a23174a0fdb75c1dee1030ab64d6fd1c6ca35add3"
+        "新唐書/卷196@oldid=2605994": "1f29f510e48b52487f1ff14a23174a0fdb75c1dee1030ab64d6fd1c6ca35add3",
+        "新唐書/卷221上@oldid=7905151": "18fc50c593bb81c0387271616df5adf6e6637538b6cb8c77539c59667fa11c8a",
+        "新唐書/卷059@oldid=2017623": "479cf496bb737654bafaf283e866fb6908466ff0aad569300c7a97b700332542"
       }
     },
     {
@@ -77657,7 +80262,10 @@
         "新唐書/卷044@oldid=2017555": "358c1423b308e9360c280ce140a8adf4cd7b97aecd114fe8866f82d3d25bb363",
         "新唐書/卷046@oldid=2024340": "1b2d71a5623d797bbd7bdf0fc606b6ca8a548f3d169debb1650ec253934add3c",
         "新唐書/卷050@oldid=2017599": "970d339c3be196a481c91e756d5f792f55f2d35ba10b46b69081c25b15d1db79",
-        "新唐書/卷058@oldid=2017622": "ff05a540ee9cbbd189f6c3c379560cfc7819bc972cca2488640b33bf5e0737c8"
+        "新唐書/卷058@oldid=2017622": "ff05a540ee9cbbd189f6c3c379560cfc7819bc972cca2488640b33bf5e0737c8",
+        "新唐書/卷146@oldid=1494711": "b290fd31f5690e769bbe4660d2bfebdaf053905331834793334f33688edfdbe1",
+        "新唐書/卷198@oldid=7904528": "903d4b33212c002c7261e04b1d8993a03fa7ebd5a12374d7d064abe91adbaa33",
+        "舊唐書/卷18下@oldid=2693010": "9a89232ad6b5632bdbe69f4f590af34d1846f0c9ff8a8111e7bbc05d5572263b"
       }
     },
     {
@@ -77697,7 +80305,12 @@
         "舊唐書/卷140@oldid=2602284": "a5b37dbd96db520100c045da701600a972533e34b3acf6e0f42f49ebb5ec30cf",
         "新唐書/卷216上@oldid=2693560": "a5ebc6b65b3fd120fa9dc31c077f46c5f25c01a6f8e281838e679a934c6d0486",
         "新唐書/卷216下@oldid=2693632": "584bee5753d45cc932c6de21277e6070b8309d70968a12e984e81fd11f5f12e8",
-        "唐蕃會盟碑@oldid=2666813": "6ac85486a412c59c89f8048a37df725489a77e96a22d9a5a64d814a91708d316"
+        "唐蕃會盟碑@oldid=2666813": "6ac85486a412c59c89f8048a37df725489a77e96a22d9a5a64d814a91708d316",
+        "新唐書/卷222上@oldid=1754659": "37f62b87083bce2fc2bbbb15786dabfb4fc38fd880b02fc9e28b9d28ba48082e",
+        "新唐書/卷158@oldid=1517151": "03da105af2f044964098da24f0680302909612fa65a7b3ed8904a24230dd028f",
+        "新唐書/卷146@oldid=1494711": "b290fd31f5690e769bbe4660d2bfebdaf053905331834793334f33688edfdbe1",
+        "新唐書/卷198@oldid=7904528": "903d4b33212c002c7261e04b1d8993a03fa7ebd5a12374d7d064abe91adbaa33",
+        "舊唐書/卷18下@oldid=2693010": "9a89232ad6b5632bdbe69f4f590af34d1846f0c9ff8a8111e7bbc05d5572263b"
       }
     },
     {
@@ -77751,7 +80364,10 @@
         "新唐書/卷086@oldid=1490066": "f054b08e6294b33a7c7f99413e3c79cafb1d1e112e8f3ca0809f4d7ff44b1cab",
         "新唐書/卷079@oldid=2611199": "b6f4d10c1e3fd6cc663ec931c825d76b181d2d56e7a668cd388112b23ae771d4",
         "新唐書/卷076@oldid=2574495": "14153f49894eec93b824002702b6eaa8f8ccc462e8f836f3d81167a470007ba4",
-        "新唐書/卷215上@oldid=2693552": "547f5791df2a7774bf630dc1c49f82db601c035e11a5be58c3eef500cf7f7174"
+        "新唐書/卷215上@oldid=2693552": "547f5791df2a7774bf630dc1c49f82db601c035e11a5be58c3eef500cf7f7174",
+        "识典古籍/新唐書卷089@SK0724/1l9yzorzbz2ui fetched 2026-11-12 HTML": "99152d089cfc8611be44e9190ea6e93bdc6796d7b8f4a2d616c09f02fa98b360",
+        "新唐書/卷080@oldid=2606300": "c09e64c38644d9fce1f2535e58e91788c51f3e748caf3b180dda16122952ab56",
+        "舊唐書/卷76@oldid=2606315": "092437e069f6602d1a841a3c271cefb12735174df0ff77307f676062d891050d"
       }
     },
     {
@@ -77860,7 +80476,10 @@
         "宋高僧傳/卷14@oldid=1548043": "f534b613cc0d4a47a700e553030e6f348a6adecd072b0ffa19d36fa2aec7042c",
         "宣和書譜@oldid=2617228": "74eaedddb07d94e14d47555b93567ecf19f76240b99be07ead69312e816be81c",
         "舊唐書/卷129@oldid=1754380": "8a17afbd98011c041f52c6754e24def251cb2a42a7492b69d11e91b956ad370b",
-        "唐朝名畫錄@oldid=846409": "892ed2d9a9ab51ed64dea86494976e8daa684d9a6d705301c96a63e2f7d6f3d3"
+        "唐朝名畫錄@oldid=846409": "892ed2d9a9ab51ed64dea86494976e8daa684d9a6d705301c96a63e2f7d6f3d3",
+        "新唐書/卷126@oldid=7904672": "6bc7ba35d6e0b63c1d7fe92ea9123d2ad9c6faa0533be45db80a9f52e0255805",
+        "新唐書/卷100@oldid=2696691": "57027990a0a10eeb90aafafc1e94de72590c79aa4f50edaf9dcddd54395d3d3b",
+        "新唐書/卷78@oldid=7905252": "c8708d705264549d05de2b44c6afa107e2ebb003d40e4fd4f5218241687ff8fe"
       }
     },
     {
@@ -77891,7 +80510,14 @@
         "新唐書/卷198@oldid=7904528": "903d4b33212c002c7261e04b1d8993a03fa7ebd5a12374d7d064abe91adbaa33",
         "舊唐書/卷160@oldid=2689841": "11e48df8c18739bf6eee8813707fe5376e496e807006bd92277480cb931a51bb",
         "舊唐書/卷190下@oldid=2636533": "594249e23cb1eef80257a070e0eb5d088d7fbf93e206198f8c2873627c7e02df",
-        "新唐書/卷163@oldid=1502987": "b9f2ba7799b0428aed15322d05f631f5230886330b86a4371027f3a10cd2cb51"
+        "新唐書/卷163@oldid=1502987": "b9f2ba7799b0428aed15322d05f631f5230886330b86a4371027f3a10cd2cb51",
+        "新唐書/卷93@oldid=2175677": "611fe01cf7d0d5371310808caba760b1188236e4273920028e1bb60cf964bdb8",
+        "新唐書/卷225下@oldid=12125086": "58ce0b2d1a98c70010616305a49da1f9e717df3dc702d5af859d07d16c1bb1a3",
+        "新唐書/卷096@oldid=2693692": "675df6e5616b2414f6315373a78807a6cbae7bcc4d8bab31656d67dcc42838ac",
+        "新唐書/卷097@oldid=2693693": "3f2c71435374909b020f731c6613fa255a93ee72619fc952445f9c5ab1b2b404",
+        "舊唐書/卷120@oldid=2579218": "90b75a053e2ebca5dbd5b474fc485d3fd66aff2fc2b28b1aebc7291a1709574b",
+        "舊唐書/卷128@oldid=2511028": "e59bea786730b58c3b9d81937423981e6d75aab5f879c623b9dbae9c20d5e9a5",
+        "舊唐書/卷118@oldid=2606032": "73bb6dd2483129ceb64ae3254ab1bf9866fe17429658b00e27aa97a3c3a47d53"
       }
     },
     {
