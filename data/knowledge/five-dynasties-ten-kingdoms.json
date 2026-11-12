@@ -676,9 +676,37 @@
       "type": "place",
       "name": "扬州",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "wikidata": "Q57906"
+      },
       "validTime": null,
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.43625,
+          "latitude": 32.39117,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-yangzhou-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "587—684年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 587
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。",
+            "end": {
+              "era": "CE",
+              "year": 684
+            }
+          }
+        }
+      ],
       "claimIds": [
         "fd-claim-east-yangzhou-place"
       ]
@@ -1468,8 +1496,36 @@
       "type": "place",
       "name": "太原",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q1333589"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 112.47122,
+          "latitude": 37.71472,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-taiyuan-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "604—979年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 604
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。",
+            "end": {
+              "era": "CE",
+              "year": 979
+            }
+          }
+        }
+      ],
       "claimIds": [
         "fd-claim-taiyuan-place"
       ]
