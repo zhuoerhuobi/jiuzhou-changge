@@ -50,6 +50,11 @@
 .map-mark.is-faint .map-mark-name { display: none; }
 .map-mark.is-faint:hover .map-mark-name { display: inline; }
 .map-mark.is-selected { opacity: 1; z-index: 1; }
+/* 名称避让：右侧挤不下排左侧；两侧都挤不下只留印，悬停时显示 */
+.map-mark.is-left .map-mark-name { position: absolute; right: 100%; top: 50%; margin-right: 9px; translate: 0 -50%; }
+.map-mark.is-bare .map-mark-name { display: none; }
+.map-mark.is-bare:hover .map-mark-name { display: inline; }
+.map-mark:hover { z-index: 2; }
 .map-mark.is-selected .map-mark-seal { color: var(--on-ink); background: var(--zhu); border-color: var(--zhu); }
 .map-mark.is-selected .map-mark-name { color: var(--zhu); }
 

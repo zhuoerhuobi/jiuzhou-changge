@@ -86,5 +86,5 @@
   color-scheme: light;
 }
 @media (max-width: 899px) {
-  :root { --rail: 0px; --head: 52px; --foot: 64px; }
+  :root { --rail: 0px; --head: 52px; --foot: 96px; }
 }

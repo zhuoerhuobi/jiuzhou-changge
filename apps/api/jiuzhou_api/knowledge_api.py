@@ -89,6 +89,9 @@ class ObjectSummary(Contract):
     names: list[ObjectName]
     valid_time: HistoricalTime | None
     birth_year: int | None = None
+    start_year: int | None = None
+    end_year: int | None = None
+    span_basis: Literal["own", "records"] | None = None
 
 
 class TopicPlacement(Contract):

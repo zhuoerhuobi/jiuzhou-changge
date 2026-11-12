@@ -145,7 +145,7 @@ export function Masthead(props: Props) {
                     <button type="button" className={`polity-row ${selected ? 'is-selected' : ''}`} onClick={() => props.onSelectPolity(row.territory)} aria-pressed={selected}>
                       <i className={`dab ${item.kind === 'relation' ? 'is-relation' : ''}`} style={{ background: row.pigment, borderColor: row.pigment }} />
                       <span className="polity-name">{item.name}</span>
-                      <span className={`polity-span ${row.period ? '' : 'is-missing'}`}>{row.period ? `至 ${compactYear(row.period.endYear)}` : item.kind === 'relation' ? '势力范围' : '分期待补'}</span>
+                      {(row.period || item.kind === 'relation') && <span className="polity-span">{row.period ? `至 ${compactYear(row.period.endYear)}` : '势力范围'}</span>}
                     </button>
                   </li>;
                 })}

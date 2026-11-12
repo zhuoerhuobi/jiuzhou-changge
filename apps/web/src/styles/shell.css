@@ -70,7 +70,6 @@ li:last-child > .event-row { border-bottom: 0; }
 .polity-row, .division-row { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 34px; padding: 4px; border: 0; border-bottom: 1px solid var(--rule); background: none; text-align: left; }
 .polity-name, .division-name { font: 700 var(--text-md)/1.3 var(--font-song); letter-spacing: 0.06em; min-width: 0; overflow-wrap: anywhere; }
 .polity-span, .division-kind { margin-left: auto; font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); white-space: nowrap; }
-.polity-span.is-missing { color: var(--ink-4); }
 
 /* ---------- 搜索 ---------- */
 .palette-backdrop { position: fixed; inset: 0; z-index: 20; display: flex; justify-content: center; align-items: flex-start; padding: 13vh 16px 0; background: rgba(46, 34, 14, 0.2); animation: ink-in var(--dur-ink) ease-out; }

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ObjectTypeRegistry } from '@/lib/catalog';
 import {
-  evidenceRelationLabel, relationGroups, timeBounds, useCitations, useClaims, useDossier, useEditionClaims, useObjectSummary, usePeople, useProvenance, useRelations,
+  editionLabel, evidenceRelationLabel, relationGroups, timeBounds, useCitations, useClaims, useDossier, useEditionClaims, useObjectSummary, usePeople, useProvenance, useRelations,
   useTimeline, useTimelineOf, type ClaimEntry, type Edition, type TimelineEntry,
 } from '@/lib/knowledge';
 import { compactYear, ganzhi, spanLabel } from '@/lib/time';
@@ -177,7 +177,8 @@ export function PeopleLens({ centerId, year, range, registry, onOpen, onClose }:
 
 /** 版本标签里的卷次，如"卷77"；没有卷次时用整段标签。 */
 function volumeOf(edition: Edition) {
-  return edition.label.match(/卷\s*([^\s·（]+)/)?.[0].replace(/\s/g, '') || edition.label;
+  const label = editionLabel(edition.label);
+  return label.match(/卷\s*([^\s·（》]+)/)?.[0].replace(/\s/g, '') || label;
 }
 function volumeOrder(edition: Edition) {
   const value = Number(volumeOf(edition).replace(/^卷0*/, ''));
@@ -230,11 +231,11 @@ export function SourcesLens({ registry, onOpen, onClose }: { registry: ObjectTyp
         {source.coverage && <p className="lens-muted">{source.coverage}</p>}
         <ul className="volumes">
           {[...editions].sort((a, b) => volumeOrder(a.edition) - volumeOrder(b.edition)).map(({ edition, claims }) => <li key={edition.id}>
-            <button type="button" aria-expanded={open === edition.id} title={edition.label} onClick={() => setOpen(open === edition.id ? '' : edition.id)}>
+            <button type="button" aria-expanded={open === edition.id} title={editionLabel(edition.label)} onClick={() => setOpen(open === edition.id ? '' : edition.id)}>
               <b>{volumeOf(edition)}</b><span>{claims} 条</span>
             </button>
             {open === edition.id && <div className="volume-claims">
-              <p className="lens-muted">{edition.label}{edition.url && <> · <a href={edition.url} target="_blank" rel="noreferrer">查看该版本</a></>}</p>
+              <p className="lens-muted">{editionLabel(edition.label)}{edition.url && <> · <a href={edition.url} target="_blank" rel="noreferrer">查看该版本</a></>}</p>
               <EditionClaims editionId={edition.id} registry={registry} onOpen={onOpen} />
             </div>}
           </li>)}
