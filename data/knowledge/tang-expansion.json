@@ -40,7 +40,15 @@
         "tx-kaiyuan-claim-ygz-title",
         "tx-kaiyuan-claim-ygz-death",
         "tx-kaiyuan-claim-ygz-zhangkuan",
-        "tx-kaiyuan-claim-ygz-zhangyou"
+        "tx-kaiyuan-claim-ygz-zhangyou",
+        "tx-kaiyuan-claim-ygz-xianyu-old",
+        "tx-kaiyuan-claim-ygz-xianyu-new",
+        "tx-kaiyuan-claim-ygz-limi-old",
+        "tx-kaiyuan-claim-ygz-limi-new",
+        "tx-kaiyuan-claim-ygz-son-old",
+        "tx-kaiyuan-claim-ygz-son-new",
+        "tx-kaiyuan-claim-ygz-wife-old",
+        "tx-kaiyuan-claim-ygz-wife-new"
       ]
     },
     {
@@ -196,7 +204,9 @@
         "tx-kaiyuan-claim-zhang-yue-exam",
         "tx-kaiyuan-claim-zhang-yue-weiyuanzhong",
         "tx-kaiyuan-claim-zhang-yue-qingzhong",
-        "tx-kaiyuan-claim-zhang-yue-prince"
+        "tx-kaiyuan-claim-zhang-yue-prince",
+        "tx-kaiyuan-claim-zy-death-age",
+        "tx-kaiyuan-claim-zy-posthumous"
       ]
     },
     {
@@ -216,7 +226,9 @@
         "tx-kaiyuan-claim-zhang-jiuling-office",
         "tx-kaiyuan-claim-zhang-jiuling-dismiss",
         "tx-kaiyuan-claim-zhang-jiuling-death",
-        "tx-kaiyuan-claim-zhang-jiuling-posthumous"
+        "tx-kaiyuan-claim-zhang-jiuling-posthumous",
+        "tx-kaiyuan-claim-zjl-zhou-old",
+        "tx-kaiyuan-claim-zjl-zhou-new"
       ]
     },
     {
@@ -253,7 +265,17 @@
         "tx-kaiyuan-claim-office-new",
         "tx-kaiyuan-claim-fengshan-ritual-benji",
         "tx-kaiyuan-claim-fengshan-she-benji"
-      ]
+      ],
+      "validTime": {
+        "originalText": "开元十三年十一月",
+        "start": {
+          "era": "CE",
+          "year": 725
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "开元十三年=725年；十一月庚寅祭天，按朔闰表核对约当公元725年12月，仅保留年精度。"
+      }
     },
     {
       "id": "tx-event-pei-yaoqing-caoyun",
@@ -270,7 +292,8 @@
         "tx-kaiyuan-claim-pei-yaoqing-caoyun-appointment",
         "tx-kaiyuan-claim-pei-yaoqing-caoyun-amount",
         "tx-kaiyuan-claim-caoyun-warehouse",
-        "tx-kaiyuan-claim-caoyun-savings-zhi"
+        "tx-kaiyuan-claim-caoyun-savings-zhi",
+        "tx-kaiyuan-claim-caoyun-savings-tongjian"
       ]
     },
     {
@@ -287,8 +310,19 @@
         "tx-kaiyuan-claim-zhang-jiuling-dismissed-dismiss",
         "tx-kaiyuan-claim-zhang-jiuling-dismissed-counsel",
         "tx-kaiyuan-claim-zhang-jiuling-dismissed-later",
-        "tx-kaiyuan-claim-zhang-jiuling-dismissed-benji"
-      ]
+        "tx-kaiyuan-claim-zhang-jiuling-dismissed-benji",
+        "tx-kaiyuan-claim-zhang-jiuling-tongjian"
+      ],
+      "validTime": {
+        "originalText": "开元二十四年十一月壬寅",
+        "start": {
+          "era": "CE",
+          "year": 737
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "开元二十四年=736年；十一月壬寅按朔闰表核对约当公元737年1月，仅保留年精度。"
+      }
     },
     {
       "id": "tx-person-li-mi-changyuan",
@@ -309,7 +343,11 @@
         "tx-anshi-claim-lm-hangzhou",
         "tx-anshi-claim-lm-chancellor",
         "tx-anshi-claim-lm-title",
-        "tx-anshi-claim-lm-death-new"
+        "tx-anshi-claim-lm-death-new",
+        "tx-anshi-claim-lm-soldiers-old",
+        "tx-anshi-claim-lm-soldiers-new",
+        "tx-anshi-claim-lm-officials-old",
+        "tx-anshi-claim-lm-officials-new"
       ]
     },
     {
@@ -330,7 +368,9 @@
         "tx-anshi-claim-lfg-change",
         "tx-anshi-claim-lfg-situ",
         "tx-anshi-claim-lfg-bolu",
-        "tx-anshi-claim-lfg-death"
+        "tx-anshi-claim-lfg-death",
+        "tx-anshi-claim-lfg-fengxiang-name",
+        "tx-anshi-claim-lfg-death-new"
       ]
     },
     {
@@ -389,7 +429,11 @@
       "claimIds": [
         "tx-anshi-claim-mawei-yang",
         "tx-anshi-claim-mawei-guards",
-        "tx-anshi-claim-mawei-place-event"
+        "tx-anshi-claim-mawei-place-event",
+        "tx-anshi-claim-collate-third-mawei-chen",
+        "tx-anshi-claim-tj-collate-mawei-day-old",
+        "tx-anshi-claim-tj-collate-mawei-day-new",
+        "tx-anshi-claim-tj-collate-mawei-day-tj"
       ],
       "validTime": {
         "originalText": "天宝十五载六月",
@@ -416,7 +460,8 @@
         "tx-anshi-claim-lingwu-arrive",
         "tx-anshi-claim-lingwu-accession",
         "tx-anshi-claim-lingwu-era",
-        "tx-anshi-claim-lingwu-report"
+        "tx-anshi-claim-lingwu-report",
+        "tx-anshi-claim-collate-third-lingwu-pei"
       ],
       "validTime": {
         "originalText": "至德元载七月",
@@ -443,7 +488,9 @@
         "tx-anshi-claim-xiang-attack",
         "tx-anshi-claim-xiang-battle",
         "tx-anshi-claim-xiang-guo",
-        "tx-anshi-claim-xiang-wei"
+        "tx-anshi-claim-xiang-wei",
+        "tx-anshi-claim-collate-third-xiang-fushui",
+        "tx-anshi-claim-collate-third-xiang-si"
       ],
       "validTime": {
         "originalText": "乾元二年三月",
@@ -470,7 +517,10 @@
         "tx-anshi-claim-tibet-enter",
         "tx-anshi-claim-tibet-retreat",
         "tx-anshi-claim-tibet-emperor",
-        "tx-anshi-claim-tibet-emperor-flee"
+        "tx-anshi-claim-tibet-emperor-flee",
+        "tx-anshi-claim-collate-third-tibet-recovery-old",
+        "tx-anshi-claim-collate-third-tibet-recovery-new",
+        "tx-anshi-claim-collate-third-tibet-wangfu"
       ],
       "validTime": {
         "originalText": "广德元年十月",
@@ -595,7 +645,9 @@
         "tx-anshi-claim-tongguan-retreat",
         "tx-anshi-claim-tongguan-confirm",
         "tx-anshi-claim-tongguan-collate-day-old",
-        "tx-anshi-claim-tongguan-collate-day-new"
+        "tx-anshi-claim-tongguan-collate-day-new",
+        "tx-anshi-claim-tj-collate-tong-exit",
+        "tx-anshi-claim-tj-collate-tong-battle"
       ],
       "validTime": {
         "originalText": "天宝十五载六月",
@@ -659,7 +711,9 @@
         "tx-anshi-claim-pgh-daning",
         "tx-anshi-claim-pgh-luoyang",
         "tx-anshi-claim-pgh-dongdu-surrender-old",
-        "tx-anshi-claim-pgh-dongdu-surrender-new"
+        "tx-anshi-claim-pgh-dongdu-surrender-new",
+        "tx-anshi-claim-pgh-post-mother-office-old",
+        "tx-anshi-claim-pgh-post-mother-office-new"
       ]
     },
     {
@@ -681,7 +735,8 @@
         "tx-kaiyuan-claim-wzs-demoted",
         "tx-kaiyuan-claim-wzs-gift",
         "tx-kaiyuan-claim-wzs-mishi-old",
-        "tx-kaiyuan-claim-wzs-mishi-new"
+        "tx-kaiyuan-claim-wzs-mishi-new",
+        "tx-kaiyuan-claim-wzs-death-year"
       ]
     },
     {
@@ -742,7 +797,9 @@
         "tx-kaiyuan-claim-gls-title",
         "tx-kaiyuan-claim-gls-exile",
         "tx-kaiyuan-claim-gls-death",
-        "tx-kaiyuan-claim-gls-burial"
+        "tx-kaiyuan-claim-gls-burial",
+        "tx-kaiyuan-claim-gls-office-new",
+        "tx-kaiyuan-claim-gls-age"
       ]
     },
     {
@@ -3214,7 +3271,8 @@
       "kind": "source_record",
       "relatedIds": [
         "st-person-li-heng",
-        "st-place-lingwu"
+        "st-place-lingwu",
+        "cliopatria-8f74f33d4c9968fc"
       ],
       "evidenceIds": [
         "tx-anshi-evidence-lingwu-accession-1"
@@ -3288,7 +3346,8 @@
       "kind": "source_record",
       "relatedIds": [
         "st-person-guo-ziyi",
-        "st-person-shi-siming"
+        "st-person-shi-siming",
+        "cliopatria-8f74f33d4c9968fc"
       ],
       "evidenceIds": [
         "tx-anshi-evidence-xiang-battle-1"
@@ -3364,7 +3423,8 @@
       "kind": "source_record",
       "relatedIds": [
         "js-place-changan",
-        "st-person-guo-ziyi"
+        "st-person-guo-ziyi",
+        "cliopatria-8f74f33d4c9968fc"
       ],
       "evidenceIds": [
         "tx-anshi-evidence-tibet-retreat-1"
@@ -3434,7 +3494,8 @@
       "statement": "《旧唐书·代宗纪》记广德二年十月仆固怀恩引吐蕃军攻邠州。",
       "kind": "source_record",
       "relatedIds": [
-        "cliopatria-6dc1c99e37810975"
+        "cliopatria-6dc1c99e37810975",
+        "tx-person-pugu-huaien"
       ],
       "evidenceIds": [
         "tx-anshi-evidence-pugu-tibet-1"
@@ -3518,7 +3579,9 @@
       "statement": "《旧唐书·忠义传下》记许远与姚誾守睢阳城。",
       "kind": "source_record",
       "relatedIds": [
-        "tx-place-suiyang"
+        "tx-place-suiyang",
+        "tx-person-xu-yuan",
+        "cliopatria-8f74f33d4c9968fc"
       ],
       "evidenceIds": [
         "tx-anshi-evidence-suiyang-xuyuan-1"
@@ -3638,7 +3701,9 @@
       "statement": "《旧唐书·玄宗纪下》记哥舒翰至潼关后被帐下火拔归仁所执，潼关失守。",
       "kind": "source_record",
       "relatedIds": [
-        "tx-place-tongguan"
+        "tx-place-tongguan",
+        "tx-person-geshu-han",
+        "cliopatria-8f74f33d4c9968fc"
       ],
       "evidenceIds": [
         "tx-anshi-evidence-tongguan-capture-1"
@@ -4330,9 +4395,9 @@
       "evidenceIds": [
         "tx-kaiyuan-evidence-gls-early-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": ""
+      "qualifiers": "《新唐书·高力士传》作先天中。"
     },
     {
       "id": "tx-kaiyuan-claim-gls-title",
@@ -5163,7 +5228,8 @@
       "statement": "《旧唐书·史思明传》记史朝义奔汴州，张献诚拒绝接纳，史朝义转往幽州。",
       "kind": "source_record",
       "relatedIds": [
-        "st-person-shi-chaoyi"
+        "st-person-shi-chaoyi",
+        "st-polity-an-shi-yan"
       ],
       "evidenceIds": [
         "tx-anshi-evidence-chaoyi-bianzhou-1"
@@ -5217,7 +5283,8 @@
       "statement": "《旧唐书·仆固怀恩传》记仆固怀恩与回纥左杀为先锋。",
       "kind": "source_record",
       "relatedIds": [
-        "tx-person-pugu-huaien"
+        "tx-person-pugu-huaien",
+        "cliopatria-8f74f33d4c9968fc"
       ],
       "evidenceIds": [
         "tx-anshi-evidence-chaoyi-huaien-1"
@@ -5433,6 +5500,638 @@
         "valueType": "text",
         "text": "安庆绪渡河败时杀之"
       }
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-collate-third-tibet-recovery-old",
+      "subjectId": "tx-event-tibet-changan-763",
+      "statement": "《旧唐书·代宗纪》记广德元年十月庚寅郭子仪收复京城。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-collate-third-tibet-recovery-old-1"
+      ],
+      "certainty": "disputed",
+      "qualifiers": "《新唐书·代宗纪》作十月癸巳。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-collate-third-tibet-recovery-new",
+      "subjectId": "tx-event-tibet-changan-763",
+      "statement": "《新唐书·代宗纪》记广德元年十月癸巳郭子仪收复京师。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-collate-third-tibet-recovery-new-1"
+      ],
+      "certainty": "disputed",
+      "qualifiers": "《旧唐书·代宗纪》作十月庚寅。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-collate-third-tibet-wangfu",
+      "subjectId": "tx-event-tibet-changan-763",
+      "statement": "《旧唐书·代宗纪》记王甫聚集京城人士在朱雀街击鼓，吐蕃军溃退。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-collate-third-tibet-wangfu-1"
+      ],
+      "certainty": "certain",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-collate-third-mawei-chen",
+      "subjectId": "tx-event-mawei",
+      "statement": "《新唐书·玄宗纪》记陈玄礼在马嵬杀杨国忠、魏方进和杨暄。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-collate-third-mawei-chen-1"
+      ],
+      "certainty": "certain",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-collate-third-lingwu-pei",
+      "subjectId": "tx-event-lingwu-accession",
+      "statement": "《新唐书·肃宗纪》记裴冕等请求皇太子即皇帝位。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-collate-third-lingwu-pei-1"
+      ],
+      "certainty": "certain",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-collate-third-xiang-fushui",
+      "subjectId": "tx-event-xiangzhou-759",
+      "statement": "《新唐书·肃宗纪》记乾元二年三月九节度兵在滏水溃败。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-collate-third-xiang-fushui-1"
+      ],
+      "certainty": "certain",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-collate-third-xiang-si",
+      "subjectId": "tx-event-xiangzhou-759",
+      "statement": "《新唐书·肃宗纪》记九节度兵溃败后史思明杀安庆绪。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-collate-third-xiang-si-1"
+      ],
+      "certainty": "certain",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-tj-collate-tong-exit",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-event-tongguan-fall",
+      "statement": "《资治通鉴·唐纪三十四》记天宝十五载六月丙戌哥舒翰引兵出关。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-tj-collate-tong-exit-1"
+      ],
+      "certainty": "certain",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-tj-collate-tong-battle",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-event-tongguan-fall",
+      "statement": "《资治通鉴·唐纪三十四》记天宝十五载六月庚寅哥舒翰军与崔乾祐军会战。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-tj-collate-tong-battle-1"
+      ],
+      "certainty": "certain",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-tj-collate-mawei-day-old",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-event-mawei",
+      "statement": "《旧唐书·玄宗纪下》记天宝十五载六月丙辰玄宗至马嵬驿。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-tj-collate-mawei-day-old-1"
+      ],
+      "certainty": "disputed",
+      "qualifiers": "本固定修订作丙辰；《新唐书·玄宗纪》作丁酉，《资治通鉴·唐纪三十四》作丙申。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-tj-collate-mawei-day-new",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-event-mawei",
+      "statement": "《新唐书·玄宗纪》记天宝十五载六月丁酉玄宗至马嵬。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-tj-collate-mawei-day-new-1"
+      ],
+      "certainty": "disputed",
+      "qualifiers": "《旧唐书·玄宗纪下》此固定修订作丙辰；《资治通鉴·唐纪三十四》作丙申。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "kind": "source_record",
+      "reviewStatus": "draft",
+      "id": "tx-anshi-claim-tj-collate-mawei-day-tj",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-event-mawei",
+      "statement": "《资治通鉴·唐纪三十四》记天宝十五载六月丙申玄宗至马嵬驿。",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-tj-collate-mawei-day-tj-1"
+      ],
+      "certainty": "disputed",
+      "qualifiers": "《旧唐书·玄宗纪下》此固定修订作丙辰；《新唐书·玄宗纪》作丁酉。"
+    },
+    {
+      "id": "tx-kaiyuan-claim-caoyun-savings-tongjian",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "subjectId": "tx-event-pei-yaoqing-caoyun",
+      "statement": "《资治通鉴》记裴耀卿转运三年运米七百万斛，省雇车钱三十万缗。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-caoyun-savings-tongjian-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·食货志下》作省陆运之佣四十万贯。"
+    },
+    {
+      "id": "tx-kaiyuan-claim-zhang-jiuling-tongjian",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "subjectId": "tx-event-zhang-jiuling-dismissed",
+      "statement": "《资治通鉴》记开元二十四年十一月壬寅裴耀卿与张九龄并罢政事。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-zhang-jiuling-tongjian-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-zjl-zhou-old",
+      "subjectId": "tx-person-zhang-jiuling",
+      "statement": "《旧唐书·张九龄传》记张九龄所荐周子谅被令在朝堂杖杀。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-zjl-zhou-old-1",
+        "tx-kaiyuan-evidence-zjl-zhou-old-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·张九龄传》记周子谅被杖后流放，死于途中。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-zjl-zhou-new",
+      "subjectId": "tx-person-zhang-jiuling",
+      "statement": "《新唐书·张九龄传》记张九龄所荐周子谅被杖后流放，死于途中。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-zjl-zhou-new-1",
+        "tx-kaiyuan-evidence-zjl-zhou-new-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·张九龄传》记周子谅被令在朝堂杖杀。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-zy-death-age",
+      "subjectId": "tx-person-zhang-yue",
+      "statement": "《新唐书·张说传》记张说卒时年六十四。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-zy-death-age-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-zy-posthumous",
+      "subjectId": "tx-person-zhang-yue",
+      "statement": "《新唐书·张说传》记张说获谥文贞。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-zy-posthumous-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "property": "posthumousName",
+      "value": {
+        "valueType": "text",
+        "text": "文贞"
+      }
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-ygz-xianyu-old",
+      "subjectId": "tx-person-yang-guozhong",
+      "statement": "《旧唐书·杨国忠传》记杨国忠令鲜于仲通率八万兵征南诏。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-ygz-xianyu-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·杨国忠传》作六万人。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-ygz-xianyu-new",
+      "subjectId": "tx-person-yang-guozhong",
+      "statement": "《新唐书·杨国忠传》记杨国忠荐鲜于仲通率六万兵征南诏。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-ygz-xianyu-new-1",
+        "tx-kaiyuan-evidence-ygz-xianyu-new-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·杨国忠传》作八万人。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-ygz-limi-old",
+      "subjectId": "tx-person-yang-guozhong",
+      "statement": "《旧唐书·杨国忠传》记杨国忠令李宓率七万兵再征南诏。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-ygz-limi-old-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·杨国忠传》作十余万人。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-ygz-limi-new",
+      "subjectId": "tx-person-yang-guozhong",
+      "statement": "《新唐书·杨国忠传》记李宓率十余万兵攻南诏阁罗凤。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-ygz-limi-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·杨国忠传》记杨国忠令李宓率七万人。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-ygz-son-old",
+      "subjectId": "tx-person-yang-guozhong",
+      "statement": "《旧唐书·杨国忠传》记杨国忠子昢娶万春公主。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-ygz-son-old-1",
+        "tx-kaiyuan-evidence-ygz-son-old-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·杨国忠传》作子出。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-ygz-son-new",
+      "subjectId": "tx-person-yang-guozhong",
+      "statement": "《新唐书·杨国忠传》记杨国忠子出娶万春公主。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-ygz-son-new-1",
+        "tx-kaiyuan-evidence-ygz-son-new-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·杨国忠传》作子昢。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-ygz-wife-old",
+      "subjectId": "tx-person-yang-guozhong",
+      "statement": "《旧唐书·杨国忠传》记杨国忠妻裴柔在国忠死后自刎。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-ygz-wife-old-1",
+        "tx-kaiyuan-evidence-ygz-wife-old-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·杨国忠传》记裴柔为追兵所斩。"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-claim-ygz-wife-new",
+      "subjectId": "tx-person-yang-guozhong",
+      "statement": "《新唐书·杨国忠传》记杨国忠妻裴柔与其子晞在陈仓为追兵所斩。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-ygz-wife-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·杨国忠传》记裴柔与虢国夫人自刎。"
+    },
+    {
+      "id": "tx-anshi-claim-lm-soldiers-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-person-li-mi-changyuan",
+      "statement": "《旧唐书·李泌传》记陈、许戍边卒三千人自京西逃归，李泌派兵击杀。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-lm-soldiers-old-1",
+        "tx-anshi-evidence-lm-soldiers-old-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·李泌传》作淮西兵四千人逃归。"
+    },
+    {
+      "id": "tx-anshi-claim-lm-soldiers-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-person-li-mi-changyuan",
+      "statement": "《新唐书·李泌传》记淮西兵四千人逃归，李泌于险要处拦击并杀之。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-lm-soldiers-new-1",
+        "tx-anshi-evidence-lm-soldiers-new-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·李泌传》作陈、许戍边卒三千人逃归。"
+    },
+    {
+      "id": "tx-anshi-claim-lm-officials-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-person-li-mi-changyuan",
+      "statement": "《旧唐书·李泌传》记李泌请求恢复张延赏所减官员，皇帝采纳其请求。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-lm-officials-old-1",
+        "tx-anshi-evidence-lm-officials-old-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·李泌传》记皇帝未听从其请求。"
+    },
+    {
+      "id": "tx-anshi-claim-lm-officials-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-person-li-mi-changyuan",
+      "statement": "《新唐书·李泌传》记李泌请求恢复张延赏所减官员，皇帝未听从。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-lm-officials-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·李泌传》记皇帝采纳其请求。"
+    },
+    {
+      "id": "tx-anshi-claim-lfg-fengxiang-name",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-person-li-fuguo",
+      "statement": "《旧唐书·李辅国传》记李辅国随肃宗至凤翔，获授太子詹事，改名辅国。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-lfg-fengxiang-name-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-anshi-claim-lfg-death-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-person-li-fuguo",
+      "statement": "《新唐书·李辅国传》记代宗派人于夜间刺杀李辅国，时年五十九。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-lfg-death-new-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
+    },
+    {
+      "id": "tx-anshi-claim-pgh-post-mother-office-old",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-person-pugu-huaien",
+      "statement": "《旧唐书·仆固怀恩传》记其母死后，朝廷遥授仆固怀恩太师、兼中书令、大宁王。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-pgh-post-mother-office-old-1",
+        "tx-anshi-evidence-pgh-post-mother-office-old-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·仆固怀恩传》作太保兼中书令、大宁郡王。"
+    },
+    {
+      "id": "tx-anshi-claim-pgh-post-mother-office-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "subjectId": "tx-person-pugu-huaien",
+      "statement": "《新唐书·仆固怀恩传》记其母死后，朝廷授仆固怀恩太保兼中书令、大宁郡王。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-anshi-evidence-pgh-post-mother-office-new-1",
+        "tx-anshi-evidence-pgh-post-mother-office-new-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·仆固怀恩传》作太师、兼中书令、大宁王。"
+    },
+    {
+      "id": "tx-kaiyuan-claim-gls-office-new",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "subjectId": "tx-person-gao-lishi",
+      "statement": "《新唐书·高力士传》记高力士先天中知内侍省事。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-gls-office-new-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·高力士传》作开元初。"
+    },
+    {
+      "id": "tx-kaiyuan-claim-wzs-death-year",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "subjectId": "tx-person-wang-zhongsi",
+      "statement": "《旧唐书·王忠嗣传》记王忠嗣天宝七载移汉东郡太守，次年暴卒，年四十五。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-wzs-death-year-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "天宝七载明年",
+          "start": {
+            "era": "CE",
+            "year": 749
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "天宝元载=742年，七载明年为八载=749年，按年号序数换算，仅保留年精度。"
+        }
+      },
+      "validTime": {
+        "originalText": "天宝七载明年",
+        "start": {
+          "era": "CE",
+          "year": 749
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "天宝元载=742年，七载明年为八载=749年，按年号序数换算，仅保留年精度。"
+      }
+    },
+    {
+      "id": "tx-kaiyuan-claim-gls-age",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "subjectId": "tx-person-gao-lishi",
+      "statement": "《新唐书·高力士传》记高力士卒时年七十九。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-kaiyuan-evidence-gls-age-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": ""
     }
   ],
   "relations": [
@@ -5591,6 +6290,166 @@
       "claimIds": [
         "tx-anshi-claim-mawei-place-event"
       ]
+    },
+    {
+      "id": "tx-anshi-relation-third-lingwu-liheng",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "st-person-li-heng",
+      "toId": "tx-event-lingwu-accession",
+      "claimIds": [
+        "tx-anshi-claim-lingwu-accession"
+      ],
+      "participation": {
+        "role": "即位",
+        "sideId": "cliopatria-8f74f33d4c9968fc"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-xiang-guo",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "st-person-guo-ziyi",
+      "toId": "tx-event-xiangzhou-759",
+      "claimIds": [
+        "tx-anshi-claim-xiang-battle"
+      ],
+      "participation": {
+        "role": "相州行营统兵作战",
+        "sideId": "cliopatria-8f74f33d4c9968fc"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-xiang-shi",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "st-person-shi-siming",
+      "toId": "tx-event-xiangzhou-759",
+      "claimIds": [
+        "tx-anshi-claim-xiang-battle"
+      ],
+      "participation": {
+        "role": "与相州行营交战",
+        "sideId": "st-person-shi-siming"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-tibet-guo",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "st-person-guo-ziyi",
+      "toId": "tx-event-tibet-changan-763",
+      "claimIds": [
+        "tx-anshi-claim-tibet-retreat"
+      ],
+      "participation": {
+        "role": "收复京城",
+        "sideId": "cliopatria-8f74f33d4c9968fc"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-pugu-pugu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "tx-person-pugu-huaien",
+      "toId": "tx-event-pugu-huaien-revolt",
+      "claimIds": [
+        "tx-anshi-claim-pugu-tibet"
+      ],
+      "participation": {
+        "role": "引吐蕃攻邠州",
+        "sideId": "cliopatria-6dc1c99e37810975"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-suiyang-xuyuan",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "tx-person-xu-yuan",
+      "toId": "tx-event-suiyang",
+      "claimIds": [
+        "tx-anshi-claim-suiyang-xuyuan"
+      ],
+      "participation": {
+        "role": "守睢阳",
+        "sideId": "cliopatria-8f74f33d4c9968fc"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-tongguan-geshu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "tx-person-geshu-han",
+      "toId": "tx-event-tongguan-fall",
+      "claimIds": [
+        "tx-anshi-claim-tongguan-capture"
+      ],
+      "participation": {
+        "role": "潼关兵败被执",
+        "sideId": "cliopatria-8f74f33d4c9968fc"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-luoyang-an",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "st-person-an-lushan",
+      "toId": "tx-event-luoyang-fall-755",
+      "claimIds": [
+        "tx-anshi-claim-luoyang-fall-date"
+      ],
+      "participation": {
+        "role": "攻陷东京",
+        "sideId": "st-person-an-lushan"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-chaoyi-chaoyi",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "st-person-shi-chaoyi",
+      "toId": "tx-event-shi-chaoyi-end",
+      "claimIds": [
+        "tx-anshi-claim-chaoyi-bianzhou"
+      ],
+      "participation": {
+        "role": "败走汴州、幽州",
+        "sideId": "st-polity-an-shi-yan"
+      }
+    },
+    {
+      "id": "tx-anshi-relation-third-chaoyi-pugu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relationType": "participated",
+      "fromId": "tx-person-pugu-huaien",
+      "toId": "tx-event-shi-chaoyi-end",
+      "claimIds": [
+        "tx-anshi-claim-chaoyi-huaien"
+      ],
+      "participation": {
+        "role": "为先锋",
+        "sideId": "cliopatria-8f74f33d4c9968fc"
+      }
     }
   ],
   "sources": [],
@@ -6161,6 +7020,37 @@
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
         "checkedAt": "2026-11-12T03:00:00Z",
         "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-zizhitongjian-218",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "sux-source-zizhitongjian",
+      "label": "维基文库 · 《资治通鉴》卷二百一十八 · oldid 1996147",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1996147",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句，不采现代校勘注、译文或整卷转录。"
+      }
+    },
+    {
+      "id": "tx-edition-zizhitongjian-214",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "sux-source-zizhitongjian",
+      "label": "维基文库 · 《资治通鉴》卷二百一十四 · oldid 2209406",
+      "publisher": "维基文库贡献者",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2209406",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T00:00:00Z",
+        "notes": "仅存极短古籍正文引句；数字转录底本待核。"
       }
     }
   ],
@@ -9726,6 +10616,630 @@
       "excerpt": "東京平，安慶緒以翰度河。及敗，乃殺之",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2073487",
       "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-collate-third-tibet-recovery-old-1",
+      "claimId": "tx-anshi-claim-collate-third-tibet-recovery-old",
+      "editionId": "tx-edition-jiutangshu-011",
+      "locator": "卷十一·代宗纪·广德元年十月",
+      "excerpt": "庚寅，子儀收京城",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2332579"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-collate-third-tibet-recovery-new-1",
+      "claimId": "tx-anshi-claim-collate-third-tibet-recovery-new",
+      "editionId": "st-edition-xintangshu-006",
+      "locator": "卷六·代宗纪·广德元年十月",
+      "excerpt": "癸巳，吐蕃潰，郭子儀復京師",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017071"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-collate-third-tibet-wangfu-1",
+      "claimId": "tx-anshi-claim-collate-third-tibet-wangfu",
+      "editionId": "tx-edition-jiutangshu-011",
+      "locator": "卷十一·代宗纪·广德元年十月",
+      "excerpt": "舊將王甫誘聚京城惡少，齊擊街鼓於朱雀街，蕃軍震懾，狼狽奔潰",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2332579"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-collate-third-mawei-chen-1",
+      "claimId": "tx-anshi-claim-collate-third-mawei-chen",
+      "editionId": "st-edition-xintangshu-005",
+      "locator": "卷五·玄宗纪·天宝十五载六月",
+      "excerpt": "左龍武大將軍陳玄禮殺楊國忠及御史大夫魏方進、太常卿楊暄",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017326"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-collate-third-lingwu-pei-1",
+      "claimId": "tx-anshi-claim-collate-third-lingwu-pei",
+      "editionId": "st-edition-xintangshu-006",
+      "locator": "卷六·肃宗纪·至德元载七月",
+      "excerpt": "壬戌，裴冕等請皇太子即皇帝位",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017071"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-collate-third-xiang-fushui-1",
+      "claimId": "tx-anshi-claim-collate-third-xiang-fushui",
+      "editionId": "st-edition-xintangshu-006",
+      "locator": "卷六·肃宗纪·乾元二年三月",
+      "excerpt": "九節度之師潰于滏水",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017071"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-collate-third-xiang-si-1",
+      "claimId": "tx-anshi-claim-collate-third-xiang-si",
+      "editionId": "st-edition-xintangshu-006",
+      "locator": "卷六·肃宗纪·乾元二年三月",
+      "excerpt": "九節度之師潰于滏水。史思明殺安慶緒",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017071"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-tj-collate-tong-exit-1",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-tj-collate-tong-exit",
+      "editionId": "tx-edition-zizhitongjian-218",
+      "locator": "卷二百一十八·唐纪三十四·天宝十五载六月",
+      "excerpt": "丙戌，引兵出關",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1996147"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-tj-collate-tong-battle-1",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-tj-collate-tong-battle",
+      "editionId": "tx-edition-zizhitongjian-218",
+      "locator": "卷二百一十八·唐纪三十四·天宝十五载六月",
+      "excerpt": "庚寅。官軍與乾祐會戰",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1996147"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-tj-collate-mawei-day-old-1",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-tj-collate-mawei-day-old",
+      "editionId": "tx-edition-jiutangshu-009",
+      "locator": "卷九·玄宗纪下·天宝十五载六月",
+      "excerpt": "丙辰，次馬嵬驛",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2307860"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-tj-collate-mawei-day-new-1",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-tj-collate-mawei-day-new",
+      "editionId": "st-edition-xintangshu-005",
+      "locator": "卷五·玄宗纪·天宝十五载六月",
+      "excerpt": "丁酉，次馬嵬",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2017326"
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "relation": "supports",
+      "interpretation": "",
+      "id": "tx-anshi-evidence-tj-collate-mawei-day-tj-1",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-tj-collate-mawei-day-tj",
+      "editionId": "tx-edition-zizhitongjian-218",
+      "locator": "卷二百一十八·唐纪三十四·天宝十五载六月",
+      "excerpt": "丙申，至馬嵬驛",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1996147"
+    },
+    {
+      "id": "tx-kaiyuan-evidence-caoyun-savings-tongjian-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "claimId": "tx-kaiyuan-claim-caoyun-savings-tongjian",
+      "editionId": "tx-edition-zizhitongjian-214",
+      "locator": "卷二百一十四·唐纪三十·开元二十二年八月",
+      "relation": "supports",
+      "excerpt": "凡三歳，運米七百萬斛，省僦車錢三十萬緡。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2209406",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-kaiyuan-evidence-zhang-jiuling-tongjian-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "claimId": "tx-kaiyuan-claim-zhang-jiuling-tongjian",
+      "editionId": "tx-edition-zizhitongjian-214",
+      "locator": "卷二百一十四·唐纪三十·开元二十四年十一月",
+      "relation": "supports",
+      "excerpt": "壬寅，以耀爲左丞相，九齡爲右丞相，並罷政事。",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2209406",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-zjl-zhou-old-1",
+      "claimId": "tx-kaiyuan-claim-zjl-zhou-old",
+      "editionId": "tx-edition-jiutangshu-099",
+      "locator": "卷九十九·张九龄传·“初，九齡為相”段",
+      "relation": "supports",
+      "excerpt": "上親加詰問，令於朝堂決殺之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904637",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-zjl-zhou-new-1",
+      "claimId": "tx-kaiyuan-claim-zjl-zhou-new",
+      "editionId": "tx-edition-xintangshu-126",
+      "locator": "卷一百二十六·张九龄传·“嘗薦長安尉周子諒”段",
+      "relation": "supports",
+      "excerpt": "帝怒，杖子諒於朝堂，流州，死於道",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904672",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-zy-death-age-1",
+      "claimId": "tx-kaiyuan-claim-zy-death-age",
+      "editionId": "tx-edition-xintangshu-125",
+      "locator": "卷一百二十五·张说传·“十七年，復爲右丞相”段",
+      "relation": "supports",
+      "excerpt": "十八年卒，年六十四",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1959039",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-zy-posthumous-1",
+      "claimId": "tx-kaiyuan-claim-zy-posthumous",
+      "editionId": "tx-edition-xintangshu-125",
+      "locator": "卷一百二十五·张说传·“十七年，復爲右丞相”段",
+      "relation": "supports",
+      "excerpt": "贈太師，謚曰文貞",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1959039",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-zjl-zhou-old-2",
+      "claimId": "tx-kaiyuan-claim-zjl-zhou-old",
+      "editionId": "tx-edition-jiutangshu-099",
+      "locator": "卷九十九·张九龄传·“初，九齡為相”段",
+      "relation": "supports",
+      "excerpt": "初，九齡為相，薦長安尉周子諒為監察御史",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904637",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-zjl-zhou-new-2",
+      "claimId": "tx-kaiyuan-claim-zjl-zhou-new",
+      "editionId": "tx-edition-xintangshu-126",
+      "locator": "卷一百二十六·张九龄传·“嘗薦長安尉周子諒”段",
+      "relation": "supports",
+      "excerpt": "嘗薦長安尉周子諒為監察御史",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7904672",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-xianyu-old-1",
+      "claimId": "tx-kaiyuan-claim-ygz-xianyu-old",
+      "editionId": "tx-edition-jiutangshu-106",
+      "locator": "卷一百六·杨国忠传·“國忠薦閬州人鮮于仲通”段",
+      "relation": "supports",
+      "excerpt": "鮮于仲通為益州長史，令率精兵八萬討南蠻",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7902172",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-xianyu-new-1",
+      "claimId": "tx-kaiyuan-claim-ygz-xianyu-new",
+      "editionId": "tx-edition-xintangshu-206",
+      "locator": "卷二百六·杨国忠传·“先此，南詔質子閤羅鳳亡去”段",
+      "relation": "supports",
+      "excerpt": "國忠薦鮮于仲通為蜀郡長史，率兵六萬討之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2165004",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-limi-old-1",
+      "claimId": "tx-kaiyuan-claim-ygz-limi-old",
+      "editionId": "tx-edition-jiutangshu-106",
+      "locator": "卷一百六·杨国忠传·“國忠又使司馬李宓”段",
+      "relation": "supports",
+      "excerpt": "國忠又使司馬李宓率師七萬再討南蠻",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7902172",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-limi-new-1",
+      "claimId": "tx-kaiyuan-claim-ygz-limi-new",
+      "editionId": "tx-edition-xintangshu-206",
+      "locator": "卷二百六·杨国忠传·“尋遣劍南留後李宓”段",
+      "relation": "supports",
+      "excerpt": "尋遣劍南留後李宓率兵十餘萬擊閤羅鳳",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2165004",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-xianyu-new-2",
+      "claimId": "tx-kaiyuan-claim-ygz-xianyu-new",
+      "editionId": "tx-edition-xintangshu-206",
+      "locator": "卷二百六·杨国忠传·“先此，南詔質子閤羅鳳亡去”段",
+      "relation": "supports",
+      "excerpt": "南詔質子閤羅鳳亡去，帝欲討之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2165004",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-son-old-1",
+      "claimId": "tx-kaiyuan-claim-ygz-son-old",
+      "editionId": "tx-edition-jiutangshu-106",
+      "locator": "卷一百六·杨国忠传·“國忠子：暄、昢、曉、晞”段",
+      "relation": "supports",
+      "excerpt": "昢為鴻臚卿，尚萬春公主",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7902172",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-son-new-1",
+      "claimId": "tx-kaiyuan-claim-ygz-son-new",
+      "editionId": "tx-edition-xintangshu-206",
+      "locator": "卷二百六·杨国忠传·“四子：暄、出、曉、晞”段",
+      "relation": "supports",
+      "excerpt": "出尚萬春公主，位鴻臚卿",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2165004",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-wife-old-1",
+      "claimId": "tx-kaiyuan-claim-ygz-wife-old",
+      "editionId": "tx-edition-jiutangshu-106",
+      "locator": "卷一百六·杨国忠传·“國忠子：暄、昢、曉、晞”段",
+      "relation": "supports",
+      "excerpt": "國忠既死，柔與虢國夫人皆自剄死",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7902172",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-wife-new-1",
+      "claimId": "tx-kaiyuan-claim-ygz-wife-new",
+      "editionId": "tx-edition-xintangshu-206",
+      "locator": "卷二百六·杨国忠传·“四子：暄、出、曉、晞”段",
+      "relation": "supports",
+      "excerpt": "晞及國忠妻裴柔同奔陳倉，為追兵所斬",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2165004",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-son-old-2",
+      "claimId": "tx-kaiyuan-claim-ygz-son-old",
+      "editionId": "tx-edition-jiutangshu-106",
+      "locator": "卷一百六·杨国忠传·“國忠子：暄、昢、曉、晞”段",
+      "relation": "supports",
+      "excerpt": "國忠子：暄、昢、曉、晞",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7902172",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-son-new-2",
+      "claimId": "tx-kaiyuan-claim-ygz-son-new",
+      "editionId": "tx-edition-xintangshu-206",
+      "locator": "卷二百六·杨国忠传·“四子：暄、出、曉、晞”段",
+      "relation": "supports",
+      "excerpt": "四子：暄、出、曉、晞",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2165004",
+      "interpretation": ""
+    },
+    {
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "id": "tx-kaiyuan-evidence-ygz-wife-old-2",
+      "claimId": "tx-kaiyuan-claim-ygz-wife-old",
+      "editionId": "tx-edition-jiutangshu-106",
+      "locator": "卷一百六·杨国忠传·“國忠子：暄、昢、曉、晞”段",
+      "relation": "supports",
+      "excerpt": "國忠娶蜀倡裴氏女曰裴柔",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7902172",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lm-soldiers-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lm-soldiers-old",
+      "editionId": "tx-edition-jiutangshu-130",
+      "locator": "卷一百三十·李泌传·“時陳、許戍邊卒三千”段",
+      "relation": "supports",
+      "excerpt": "時陳、許戍邊卒三千自京西逃歸",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612679",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lm-soldiers-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lm-soldiers-new",
+      "editionId": "tx-edition-xintangshu-139",
+      "locator": "卷一百三十九·李泌传·“淮西兵防秋屯鄜州”段",
+      "relation": "supports",
+      "excerpt": "淮西兵防秋屯鄜州，已而四千人亡歸",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1551312",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lm-officials-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lm-officials-old",
+      "editionId": "tx-edition-jiutangshu-130",
+      "locator": "卷一百三十·李泌传·“初，張延賞大減官員”段",
+      "relation": "supports",
+      "excerpt": "泌請復之，以從人欲",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612679",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lm-officials-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lm-officials-new",
+      "editionId": "tx-edition-xintangshu-139",
+      "locator": "卷一百三十九·李泌传·“初，張延賞減天下吏員”段",
+      "relation": "supports",
+      "excerpt": "泌請復之，帝未從",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1551312",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lm-soldiers-old-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lm-soldiers-old",
+      "editionId": "tx-edition-jiutangshu-130",
+      "locator": "卷一百三十·李泌传·“時陳、許戍邊卒三千”段",
+      "relation": "supports",
+      "excerpt": "泌潛師險隘，左右攻擊，盡誅之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612679",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lm-soldiers-new-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lm-soldiers-new",
+      "editionId": "tx-edition-xintangshu-139",
+      "locator": "卷一百三十九·李泌传·“淮西兵防秋屯鄜州”段",
+      "relation": "supports",
+      "excerpt": "泌邀險悉擊殺之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1551312",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lm-officials-old-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lm-officials-old",
+      "editionId": "tx-edition-jiutangshu-130",
+      "locator": "卷一百三十·李泌传·“初，張延賞大減官員”段",
+      "relation": "supports",
+      "excerpt": "上從之，人人以爲便",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612679",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lfg-fengxiang-name-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lfg-fengxiang-name",
+      "editionId": "tx-edition-jiutangshu-184",
+      "locator": "卷一百八十四·李辅国传·“從幸鳳翔”段",
+      "relation": "supports",
+      "excerpt": "從幸鳳翔，授太子詹事，改名輔國",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1542535",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-lfg-death-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-lfg-death-new",
+      "editionId": "tx-edition-xintangshu-208",
+      "locator": "卷二百八·李辅国传·“自輔國徙太上皇”段",
+      "relation": "supports",
+      "excerpt": "遣俠者夜刺殺之，年五十九",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693529",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-pgh-post-mother-office-old-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-pgh-post-mother-office-old",
+      "editionId": "tx-edition-jiutangshu-121",
+      "locator": "卷一百二十一·仆固怀恩传·“其母月餘日竟以壽終”段",
+      "relation": "supports",
+      "excerpt": "又遙授太師、兼中書令、大寧王",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2579120",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-pgh-post-mother-office-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-pgh-post-mother-office-new",
+      "editionId": "tx-edition-xintangshu-224a",
+      "locator": "卷二百二十四上·仆固怀恩传·“帝念舊勛，不加罪”段",
+      "relation": "supports",
+      "excerpt": "又下詔拜懷恩太保兼中書令、大寧郡王",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2401752",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-pgh-post-mother-office-old-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-pgh-post-mother-office-old",
+      "editionId": "tx-edition-jiutangshu-121",
+      "locator": "卷一百二十一·仆固怀恩传·“其母月餘日竟以壽終”段",
+      "relation": "supports",
+      "excerpt": "其母月餘日竟以壽終",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2579120",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-anshi-evidence-pgh-post-mother-office-new-2",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-anshi-v1",
+      "claimId": "tx-anshi-claim-pgh-post-mother-office-new",
+      "editionId": "tx-edition-xintangshu-224a",
+      "locator": "卷二百二十四上·仆固怀恩传·“帝念舊勛，不加罪”段",
+      "relation": "supports",
+      "excerpt": "詔輦其母歸京師，厚恤之，以壽終",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2401752",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-kaiyuan-evidence-gls-office-new-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "claimId": "tx-kaiyuan-claim-gls-office-new",
+      "editionId": "tx-edition-xintangshu-207",
+      "locator": "卷二百七·宦者传上·高力士·“先天中”段",
+      "relation": "supports",
+      "excerpt": "先天中，以誅蕭、岑等功爲右監門衞將軍，知內侍省事",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693528",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-kaiyuan-evidence-wzs-death-year-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "claimId": "tx-kaiyuan-claim-wzs-death-year",
+      "editionId": "tx-edition-jiutangshu-103",
+      "locator": "卷一百三·王忠嗣传·“七載，量移漢東郡太守”段",
+      "relation": "supports",
+      "excerpt": "七載，量移漢東郡太守。明年，暴卒，年四十五",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2515342",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-kaiyuan-evidence-gls-age-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-kaiyuan-v1",
+      "claimId": "tx-kaiyuan-claim-gls-age",
+      "editionId": "tx-edition-xintangshu-207",
+      "locator": "卷二百七·宦者传上·高力士·“寶應元年赦還”段",
+      "relation": "supports",
+      "excerpt": "慟而卒，年七十九",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693528",
+      "interpretation": ""
     }
   ],
   "batches": [
@@ -9774,7 +11288,9 @@
         "舊唐書/卷49@oldid=2557914": "d95c0b130d46d0de393a920aa4cda180f792e05b766c70f643f8e207a4e9625e",
         "舊唐書/卷8@oldid=2543063": "7935b588b584853229980e44e93e86772989a6e8ca5a17be8d59f35fcb5e06fa",
         "舊唐書/卷200上@oldid=2306918": "0d02a661628ebbf4a92caa9a525d5f2b7b63e61b20e691fd317733fd155d0549",
-        "新唐書/卷225上@oldid=2606365": "8f98c3a06e058b17350166e0562b129a1f0ab780784c0e867a0e5c3369f08ef2"
+        "新唐書/卷225上@oldid=2606365": "8f98c3a06e058b17350166e0562b129a1f0ab780784c0e867a0e5c3369f08ef2",
+        "資治通鑑/卷218@oldid=1996147": "b96ec256746f1845689fffa46817a72dd1ed4ea1f0f0413b9974af4e12b3e86f",
+        "資治通鑑/卷214@oldid=2209406": "8bb621372a77da667145418c3b54dff4870b8040611f777e872782352ed96c28"
       }
     },
     {
@@ -9805,7 +11321,8 @@
         "舊唐書/卷104@oldid=2020474": "a03f1e8f8c851905386fa475198302df977c5dc9c9797bf67dd941b98f6b3f20",
         "新唐書/卷135@oldid=2073487": "d64fc2c28aa6ad43224b3a90444b6a6fdacfb197122bc85cf2d588ef189c0b13",
         "舊唐書/卷49@oldid=2557914": "d95c0b130d46d0de393a920aa4cda180f792e05b766c70f643f8e207a4e9625e",
-        "舊唐書/卷8@oldid=2543063": "7935b588b584853229980e44e93e86772989a6e8ca5a17be8d59f35fcb5e06fa"
+        "舊唐書/卷8@oldid=2543063": "7935b588b584853229980e44e93e86772989a6e8ca5a17be8d59f35fcb5e06fa",
+        "資治通鑑/卷214@oldid=2209406": "8bb621372a77da667145418c3b54dff4870b8040611f777e872782352ed96c28"
       }
     },
     {
@@ -9832,7 +11349,8 @@
         "新唐書/卷006@oldid=2017071": "ba916c12b6cdb4b9ba6e30dd0211d0149791a5fbaef64d0e190213f9a58e82b5",
         "新唐書/卷005@oldid=2017326": "03c452a504132ea53119c9b03adb165f05b4b89da7b0c18221f81f6fdff83ea9",
         "舊唐書/卷200上@oldid=2306918": "0d02a661628ebbf4a92caa9a525d5f2b7b63e61b20e691fd317733fd155d0549",
-        "新唐書/卷225上@oldid=2606365": "8f98c3a06e058b17350166e0562b129a1f0ab780784c0e867a0e5c3369f08ef2"
+        "新唐書/卷225上@oldid=2606365": "8f98c3a06e058b17350166e0562b129a1f0ab780784c0e867a0e5c3369f08ef2",
+        "資治通鑑/卷218@oldid=1996147": "b96ec256746f1845689fffa46817a72dd1ed4ea1f0f0413b9974af4e12b3e86f"
       }
     }
   ]
