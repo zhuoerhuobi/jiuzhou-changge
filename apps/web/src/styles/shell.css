@@ -30,7 +30,7 @@
 .masthead { position: absolute; z-index: 3; left: calc(var(--rail) + var(--page-w) + 30px); top: 26px; width: 330px; pointer-events: none; }
 .masthead > * { pointer-events: auto; }
 /* 留白：题字下的纸色晕开，不用框 */
-.masthead::before { content: ""; position: absolute; z-index: -1; inset: -40px -130px -70px -60px; pointer-events: none; background: radial-gradient(ellipse 62% 60% at 34% 42%, rgba(238, 228, 205, 0.94) 0 46%, rgba(238, 228, 205, 0) 100%); }
+.masthead::before { content: ""; position: absolute; z-index: -1; inset: -40px -130px -70px -60px; pointer-events: none; background: radial-gradient(ellipse 66% 64% at 36% 44%, rgba(238, 228, 205, 0.96) 0 56%, rgba(238, 228, 205, 0) 100%); }
 .masthead-title { display: flex; align-items: flex-start; gap: 18px; width: max-content; max-width: 100%; }
 /* 题签：书衣上竖写书名的那张签，这里写当前时期 */
 .tiqian { flex: none; writing-mode: vertical-rl; padding: 13px 8px 11px; font: 900 27px/1 var(--font-song); letter-spacing: 0.18em; color: var(--ink); background: var(--sheet-strong); border: 2px solid var(--frame); box-shadow: inset 0 0 0 2px var(--sheet-strong), inset 0 0 0 3px var(--frame); }
@@ -51,6 +51,21 @@
 .regime-chip:disabled { cursor: default; color: var(--ink-2); }
 .regime-chip.is-absent { color: var(--ink-2); font-weight: 400; }
 .regime-chip.is-absent .dab { background: transparent !important; border: 1px dashed var(--ink-3) !important; }
+/* 本年的事，与此前、此后最近的一件：一件一件往前、往后走 */
+.now-events { margin-top: 10px; max-width: 290px; }
+.now-events ul { list-style: none; margin: 0 0 4px; padding: 0; }
+.now-event { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 8px; width: 100%; padding: 3px 0; border: 0; background: none; text-align: left; color: var(--ink); }
+.now-event b { font: 700 var(--text-md)/1.4 var(--font-song); letter-spacing: 0.04em; transition: color var(--dur-fast); }
+.now-event small { grid-column: 2; font: 400 var(--text-xs)/1.4 var(--font-hei); color: var(--ink-3); }
+.now-event:hover b, .now-event.is-selected b { color: var(--zhu); }
+.now-steps { display: grid; }
+.now-steps button { display: grid; grid-template-columns: auto 2.6em minmax(0, 1fr); align-items: baseline; column-gap: 8px; padding: 2px 0; border: 0; background: none; text-align: left; color: var(--ink-2); }
+.now-steps span { font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.16em; color: var(--ink-3); }
+.now-steps time { font: 500 var(--text-md)/1.2 var(--font-num); white-space: nowrap; }
+.now-steps b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 var(--text-sm)/1.6 var(--font-song); }
+.now-steps small { margin-left: 6px; font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); }
+.now-steps button:hover { color: var(--ink); }
+.now-steps button:hover b { text-decoration: underline; text-underline-offset: 3px; }
 .now-summary { display: flex; align-items: baseline; gap: 16px; margin-top: 9px; }
 .now-summary button { display: inline-flex; align-items: baseline; gap: 5px; border: 0; border-bottom: 1px solid transparent; background: none; padding: 0 0 2px; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.16em; color: var(--ink-3); transition: color var(--dur-fast); }
 .now-summary b { font: 500 var(--text-lg)/1 var(--font-num); letter-spacing: 0; color: var(--ink); }
@@ -60,13 +75,9 @@
 .now-drawer { max-height: calc(100dvh - var(--foot) - 300px); min-height: 80px; overflow-y: auto; margin-top: 14px; padding: 4px 16px 8px; background: var(--sheet); box-shadow: var(--shadow-page); animation: ink-in var(--dur-ink) ease-out; }
 .now-message, .palette-empty { margin: 10px 0; font: 400 var(--text-sm)/1.8 var(--font-song); color: var(--ink-3); }
 .now-hint { margin: 8px 0 0; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.2em; color: var(--ink-3); }
-.event-list, .polity-list, .division-list { list-style: none; margin: 4px 0 0; padding: 0; }
-.event-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 9px; width: 100%; padding: 8px 4px; border: 0; border-bottom: 1px solid var(--rule); background: none; text-align: left; }
-li:last-child > .event-row { border-bottom: 0; }
-.event-row:hover, .polity-row:hover, .division-row:hover { background: var(--sheet-deep); }
-.event-row.is-selected .event-name, .polity-row.is-selected .polity-name, .division-row.is-selected .division-name { color: var(--zhu); }
-.event-name { font: 700 var(--text-md) var(--font-song); }
-.event-time { grid-column: 2; font: 400 var(--text-xs)/1.5 var(--font-hei); color: var(--ink-3); }
+.polity-list, .division-list { list-style: none; margin: 4px 0 0; padding: 0; }
+.polity-row:hover, .division-row:hover { background: var(--sheet-deep); }
+.polity-row.is-selected .polity-name, .division-row.is-selected .division-name { color: var(--zhu); }
 .polity-row, .division-row { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 34px; padding: 4px; border: 0; border-bottom: 1px solid var(--rule); background: none; text-align: left; }
 .polity-name, .division-name { font: 700 var(--text-md)/1.3 var(--font-song); letter-spacing: 0.06em; min-width: 0; overflow-wrap: anywhere; }
 .polity-span, .division-kind { margin-left: auto; font: 400 var(--text-xs) var(--font-hei); color: var(--ink-3); white-space: nowrap; }

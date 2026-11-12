@@ -414,6 +414,15 @@ export function useTimeline(range: { start: number; end: number } | null) {
 }
 
 /** startYear、endYear：人物为生年与卒年，其他对象为自身的起讫年；spanBasis 为 records 时只是本库记录覆盖的年份，不等于存续。 */
+/** 事件索引的一条：全部有年份的事件一次取完，按起年排列，供此刻的本年事件与上一事、下一事使用。 */
+export interface EventEntry { id: string; type: string; name: string; startYear: number; endYear: number | null; certainty: Claim['certainty']; originalText: string; described: boolean }
+function isEventIndex(value: unknown): value is { items: EventEntry[] } {
+  return isRecord(value) && Array.isArray(value.items) && value.items.every(item => isRecord(item) && typeof item.id === 'string' && Number.isInteger(item.startYear));
+}
+export function useEventIndex() {
+  return useJson('/api/v1/timeline/index?types=event', isEventIndex);
+}
+
 export interface ObjectSummary { id: string; type: string; name: string; birthYear?: number | null; startYear?: number | null; endYear?: number | null; spanBasis?: 'own' | 'records' | null }
 function isObjectPage(value: unknown): value is { items: ObjectSummary[]; total: number } {
   return isRecord(value) && Array.isArray(value.items);
