@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { objectType, type ObjectTypeRegistry } from '@/lib/catalog';
 import {
-  certaintyLabel, claimKindLabel, covers, evidenceRelationLabel, nameAt, relationGroups, timeBounds, timeLabel,
+  certaintyLabel, claimKindLabel, covers, editionLabel, evidenceRelationLabel, nameAt, relationGroups, timeBounds, timeLabel,
   type Claim, type Dossier, type KnowledgeObject, type RelatedObjects, type TopicPlacement,
 } from '@/lib/knowledge';
 import type { ObjectVersions, ObjectView, SourceLink } from '@/lib/objects';
@@ -65,7 +65,7 @@ function ClaimEvidence({ claim, dossier }: { claim: Claim; dossier: Dossier }) {
         <div className="ev-body">
           <p className="ev-source">
             {url ? <a href={url} target="_blank" rel="noreferrer">{source?.title || '未登记来源'} <span aria-hidden="true">↗</span></a> : <b>{source?.title || '未登记来源'}</b>}
-            {edition && <small>{edition.label}</small>}
+            {edition && <small>{editionLabel(edition.label)}</small>}
           </p>
           <p className="ev-locator">{item.locator}</p>
           {item.excerpt && <blockquote className="ev-excerpt">{item.excerpt}</blockquote>}
@@ -106,7 +106,7 @@ function Passages({ dossier }: { dossier: Dossier }) {
         const title = `${source ? bookTitle(source.title) : ''}${passage.locator}`;
         return <li key={passage.editionId + passage.locator}>
           {url ? <a href={url} target="_blank" rel="noreferrer">{title} <span aria-hidden="true">↗</span></a> : <span>{title}</span>}
-          {edition && <small>{edition.label}</small>}
+          {edition && <small>{editionLabel(edition.label)}</small>}
         </li>;
       })}
     </ul>

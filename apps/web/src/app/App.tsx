@@ -19,7 +19,7 @@ import { divisionObjectId, divisionView, placeObjectId, placeView, territoryObje
 import { covers, pointNear, timeBounds, useCulturePoints, useEventPoints, useTopic, useTour, useTours, type KnowledgeObject, type TopicNode } from '@/lib/knowledge';
 import { compactYear } from '@/lib/time';
 import { FOLIO, MASTHEAD, RAIL, mapPadding, pageWidth, useViewport, type PageKind } from './layout';
-import { useAtlasState, type AtlasState, type LensId } from './state';
+import { cameraInUrl, useAtlasState, type AtlasState, type LensId } from './state';
 import { useFocus } from './useFocus';
 import { useMapLayers } from './useMapLayers';
 import { topicFootprint, useMarks } from './useMarks';
@@ -154,6 +154,18 @@ export function App() {
 
   /* ---------- 地图印记与此刻 ---------- */
   const marks = useMarks({ year: state.year, focusId, registry, topic: readingTopic, view, related, events: points, culture: culturePoints });
+  /* 网址只带焦点、不带镜头时，卷宗数据到手后把镜头对准焦点；人物对准其经历的点位 */
+  const aimOnLoad = useRef(state.focus && !cameraInUrl() ? state.focus : '');
+  useEffect(() => {
+    if (!aimOnLoad.current || view?.ref.id !== aimOnLoad.current) return;
+    if (view.focus) { aimOnLoad.current = ''; focus(view.focus, true); return; }
+    if (!related) return;
+    aimOnLoad.current = '';
+    const traces = marks.filter(mark => mark.kind === 'trace').map(mark => mark.lngLat);
+    if (!traces.length) return;
+    const lngs = traces.map(point => point[0]), lats = traces.map(point => point[1]);
+    focus({ bounds: [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)], maxZoom: 6 });
+  });
   const onSelectMark = (id: string) => {
     if (view?.career?.some(item => item.id === id)) { openFromFolio(id, related?.objects.find(item => item.id === id)); return; }
     openObject(id);
@@ -265,7 +277,7 @@ export function App() {
       lead={nodeHere ? <NodeSection context={nodeHere} registry={registry} onNode={openNode} onOpen={openFromFolio} onTopic={id => update({ topic: id })} /> : undefined} />}
 
     <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={layers.index?.changeYears || []} onYear={setYear}
-      range={spine.range} onRange={spine.setRange} focusId={focusId} focusSpan={focusSpan} />
+      range={spine.range} onRange={spine.setRange} focusId={focusId} focusSpan={focusSpan} compact={!viewport.wide} />
 
     {layers.loading && !cover && <div className="map-toast" role="status"><span className="loading-dot" />正在展开 {compactYear(state.year)} 年</div>}
     <footer className="attribution">
@@ -279,7 +291,7 @@ export function App() {
       onEra={era => enter({ year: Math.max(era.startYear, layers.index?.dataset.minYear ?? era.startYear), camera: { ...homeCamera } })}
       onTopic={id => enter({ lens: 'culture', topic: id })} onCulture={() => enter({ lens: 'culture', topic: '' })}
       onTour={id => startTour(id)} onEnter={() => enter()} />}
-    {paletteOpen && !cover && <CommandPalette year={state.year} query={state.query} onQuery={value => update({ query: value }, true)} registry={registry}
+    {paletteOpen && !cover && <CommandPalette year={state.year} query={state.query} onQuery={value => update({ query: value }, true)} registry={registry} chronology={chronology}
       territories={search.territories} divisions={search.divisions} places={search.places} objects={search.objects}
       onPickTerritory={item => pick(() => pickTerritory(item))} onPickDivision={item => pick(() => pickDivision(item))}
       onPickPlace={item => pick(() => pickPlace(item))} onPickObject={id => pick(() => openObject(id))} onClose={closePalette} />}

@@ -78,7 +78,7 @@ export function territoryView(territory: Territory, year: number, pigment: strin
     subtitle: item.nativeName && item.nativeName !== item.name ? item.nativeName : undefined,
     pigment,
     span: period ? { label: '分期', start: period.startYear, end: period.endYear, hasEvidence: period.sources.length > 0 } : undefined,
-    facts: period ? [] : [{ label: '分期', value: '分期待补', missing: true }],
+    facts: [],
     versions: detail && detail.records.length > 1 ? {
       label: `疆域版本 · ${detail.records.length} 条源图记录`,
       start: detail.records[0].startYear,

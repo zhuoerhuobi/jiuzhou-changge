@@ -268,6 +268,33 @@ export function HistoryMap(props: Props) {
     }
   }
 
+  /** 印记名称避让：先排右侧，挤不下排左侧，再挤不下只留印（悬停或选中时显示）。印本身不动。 */
+  function layoutMarks() {
+    const map = mapRef.current;
+    if (!map) return;
+    type Box = [number, number, number, number];
+    const entries = [...markEntries.current.values()].map(marker => {
+      const element = marker.getElement();
+      const point = map.project(marker.getLngLat());
+      const text = element.querySelector('.map-mark-name')?.textContent || '';
+      const width = [...text].reduce((sum, char) => sum + (char.charCodeAt(0) > 0x2e7f ? 13.2 : 7), 8);
+      return { element, point, width, selected: element.classList.contains('is-selected'), faint: element.classList.contains('is-faint') };
+    });
+    const placed: Box[] = entries.map(({ point }) => [point.x - 12, point.y - 12, point.x + 12, point.y + 12]);
+    const free = (box: Box, self: number) => !placed.some((other, index) => index !== self && box[0] < other[2] && box[2] > other[0] && box[1] < other[3] && box[3] > other[1]);
+    const order = entries.map((_, index) => index).sort((a, b) => Number(entries[b].selected) - Number(entries[a].selected));
+    for (const index of order) {
+      const { element, point, width, selected, faint } = entries[index];
+      if (faint && !selected) { element.classList.remove('is-left', 'is-bare'); continue; }
+      const right: Box = [point.x + 14, point.y - 9, point.x + 20 + width, point.y + 9];
+      const left: Box = [point.x - 20 - width, point.y - 9, point.x - 14, point.y + 9];
+      const side = free(right, index) ? 'right' : free(left, index) ? 'left' : selected ? 'right' : 'none';
+      element.classList.toggle('is-left', side === 'left');
+      element.classList.toggle('is-bare', side === 'none');
+      if (side !== 'none') placed.push(side === 'left' ? left : right);
+    }
+  }
+
   useEffect(() => {
     if (!container.current) return;
     setReady(false);
@@ -291,7 +318,7 @@ export function HistoryMap(props: Props) {
       latest.current.onVisibleDivisions(divisionIds);
     };
     let frame = 0;
-    const scheduleLabels = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(layoutLabels); };
+    const scheduleLabels = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(() => { layoutLabels(); layoutMarks(); }); };
     map.on('load', () => setReady(true));
     map.on('idle', reportVisible);
     map.on('move', scheduleLabels);
@@ -552,6 +579,7 @@ export function HistoryMap(props: Props) {
     }
     markEntries.current.forEach((marker, key) => { if (!next.has(key)) marker.remove(); });
     markEntries.current = next;
+    layoutMarks();
   }, [props.marks, ready]);
 
   return <div className="map-stage">

@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import type { ObjectTypeRegistry } from '@/lib/catalog';
+import { eraOfSpan, type Chronology, type ObjectTypeRegistry } from '@/lib/catalog';
 import { compactYear, spanLabel } from '@/lib/time';
 import type { Territory } from '@/lib/territories';
 import type { Division } from '@/lib/divisions';
@@ -14,6 +14,7 @@ interface Props {
   query: string;
   onQuery: (query: string) => void;
   registry: ObjectTypeRegistry | null;
+  chronology: Chronology | null;
   territories: Territory[];
   divisions: Division[];
   places: HistoricalPlace[];
@@ -24,6 +25,18 @@ interface Props {
   onPickPlace: (place: HistoricalPlace) => void;
   onPickObject: (id: string) => void;
   onClose: () => void;
+}
+
+/** 结果行右侧的“朝代 · 年代”，同名同姓的靠它分辨；没有年代的写类型名。 */
+function when(item: ObjectSummary, chronology: Chronology | null, fallback: string) {
+  const { startYear: start, endYear: end } = item;
+  if (start == null && end == null) return fallback;
+  const person = item.type === 'person';
+  const era = eraOfSpan(chronology?.eras, start, end, person)?.name || '';
+  if (item.spanBasis === 'records') return era || fallback;
+  const years = start != null && end != null ? spanLabel(start, end)
+    : start != null ? `${compactYear(start)} ${person ? '生' : '起'}` : `${person ? '卒' : '至'} ${compactYear(end!)}`;
+  return [era, years].filter(Boolean).join(' · ');
 }
 
 /** 搜索：⌘K 或书口的放大镜打开，浮在页面上方。上下键选择，回车打开，Esc 关闭。 */
@@ -61,7 +74,7 @@ export function CommandPalette(props: Props) {
         {total === 0 && <p className="palette-empty">没有匹配。</p>}
         {props.objects.length > 0 && <p className="palette-scope">不限年份</p>}
         {props.objects.map(item => <button type="button" role="option" aria-selected={false} key={item.id} className="result-row" onClick={() => props.onPickObject(item.id)}>
-          <Seal registry={registry} type={item.type} size="sm" /><span>{item.name}</span><small>{registry?.types.find(type => type.id === item.type)?.label || ''}</small>
+          <Seal registry={registry} type={item.type} size="sm" /><span>{item.name}</span><small>{when(item, props.chronology, registry?.types.find(type => type.id === item.type)?.label || '')}</small>
         </button>)}
         {total > props.objects.length && <p className="palette-scope">{compactYear(props.year)} 年的地图</p>}
         {props.territories.slice(0, 12).map(territory => <button type="button" role="option" aria-selected={false} key={territory.properties.id} className="result-row" onClick={() => props.onPickTerritory(territory)}>

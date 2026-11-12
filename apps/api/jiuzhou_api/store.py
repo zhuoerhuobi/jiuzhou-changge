@@ -95,6 +95,25 @@ def life_clipper(bundle: KnowledgeBundle) -> Callable[[str, int | None, int | No
 
     return clip
 
+def _signed(path: str) -> str:
+    return (f"CASE json_extract(r.payload, '{path}.era') "
+            f"WHEN 'BCE' THEN -json_extract(r.payload, '{path}.year') "
+            f"WHEN 'CE' THEN json_extract(r.payload, '{path}.year') END")
+
+
+# Earliest recorded birth year and latest recorded death year of one person.
+LIFE_YEARS = f"""
+SELECT MIN(CASE WHEN json_extract(r.payload, '$.property')='birth'
+                THEN {_signed('$.value.time.start')} END),
+       MAX(CASE WHEN json_extract(r.payload, '$.property')='death'
+                THEN COALESCE({_signed('$.value.time.end')}, {_signed('$.value.time.start')}) END)
+FROM claims c INDEXED BY claims_subject
+CROSS JOIN records r ON r.kind='claims' AND r.id=c.id
+WHERE c.subject_id=? AND json_extract(r.payload, '$.property') IN ('birth', 'death')
+  AND json_extract(r.payload, '$.value.time.precision') IN ('year', 'range')
+"""
+
+
 def database_path() -> Path:
     default = Path(__file__).resolve().parents[3] / ".local" / "knowledge.sqlite3"
     return Path(os.environ.get("KNOWLEDGE_DB_PATH", str(default))).resolve()
@@ -381,8 +400,28 @@ class KnowledgeStore:
             item = {key: obj[key] for key in ("id", "type", "name", "names", "validTime")}
             if sort_by == "birth":
                 item["birthYear"] = row[1]
+            item["startYear"], item["endYear"], item["spanBasis"] = self.object_span(obj)
             items.append(item)
         return {"items": items, "total": total, "limit": limit, "offset": offset}
+
+    def object_span(self, obj: dict[str, Any]) -> tuple[int | None, int | None, str | None]:
+        """An object's own years for listings: a person's birth and death, otherwise validTime.
+
+        Falls back to the span this library holds records for, flagged "records":
+        record coverage is not the object's lifetime.
+        """
+        if obj["type"] == "person":
+            start, end = self.connection.execute(LIFE_YEARS, (obj["id"],)).fetchone()
+        else:
+            time = HistoricalTime.model_validate(obj["validTime"]) if obj.get("validTime") else None
+            start, end = time_bounds(time)
+        if start is not None or end is not None:
+            return start, end, "own"
+        start, end = self.connection.execute(
+            "SELECT MIN(start_year), MAX(end_year) FROM observations WHERE object_id=?",
+            (obj["id"],),
+        ).fetchone()
+        return start, end, "records" if start is not None or end is not None else None
 
     def related_page(
         self, object_id: str, *, year: int | None = None, relation_type: str | None = None,

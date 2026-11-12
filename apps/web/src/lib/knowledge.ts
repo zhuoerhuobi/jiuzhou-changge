@@ -60,6 +60,20 @@ export interface Evidence {
   url?: string | null;
 }
 export interface Edition { id: string; sourceId: string; label: string; publisher?: string | null; publication?: string | null; url?: string | null }
+
+/**
+ * 版本标签给读者看的写法。资料里的标签记着固定修订号、采集时间与“待核”之类的工作备注，
+ * 这些留在数据里供追溯，界面上不显示；出处链接仍指向固定版本。
+ */
+export function editionLabel(label: string) {
+  return label
+    .replace(/[（(][^（）()]*(?:待核|采集|读取|Object ID|ID\s*\d)[^（）()]*[）)]/g, '')
+    .replace(/固定修订/g, '')
+    .replace(/\s*[·,，]?\s*(?:oldid|revision)\s*[=:：]?\s*\d+/gi, '')
+    .replace(/(?:\s*·\s*)+$/, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
 export interface Source { id: string; title: string; creators: string[]; sourceType: string; url?: string | null; coverage: string }
 /** 对象概述：整理文字，只概括所引主张。 */
 export interface Passage { editionId: string; locator: string }
@@ -399,7 +413,8 @@ export function useTimeline(range: { start: number; end: number } | null) {
   return useJson(range ? `/api/v1/timeline?start=${range.start}&end=${range.end}&types=event&limit=100` : null, isTimeline);
 }
 
-export interface ObjectSummary { id: string; type: string; name: string; birthYear?: number | null }
+/** startYear、endYear：人物为生年与卒年，其他对象为自身的起讫年；spanBasis 为 records 时只是本库记录覆盖的年份，不等于存续。 */
+export interface ObjectSummary { id: string; type: string; name: string; birthYear?: number | null; startYear?: number | null; endYear?: number | null; spanBasis?: 'own' | 'records' | null }
 function isObjectPage(value: unknown): value is { items: ObjectSummary[]; total: number } {
   return isRecord(value) && Array.isArray(value.items);
 }
