@@ -163,7 +163,9 @@
       "type": "person",
       "name": "欧阳询",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "3685"
+      },
       "footprints": [],
       "claimIds": [
         "sc-m-claim-ouyang-learned-wang",
@@ -178,7 +180,9 @@
       "type": "person",
       "name": "柳公权",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "33589"
+      },
       "footprints": [],
       "claimIds": [
         "sc-m-claim-liu-learning",
