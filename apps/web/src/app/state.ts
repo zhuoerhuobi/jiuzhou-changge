@@ -70,6 +70,8 @@ export function atlasUrl(state: AtlasState) {
 
 
 const onCover = () => window.location.search === '';
+/** 网址里有没有写镜头。手写或外来的链接常常只带年份与焦点。 */
+export const cameraInUrl = () => { const params = new URLSearchParams(window.location.search); return params.has('lng') && params.has('lat'); };
 
 /** 读写时空坐标。update 合并补丁并写入网址；replace 为真时不新增历史记录（拖动、镜头等连续变化）。 */
 export function useAtlasState(region: RegionBounds) {

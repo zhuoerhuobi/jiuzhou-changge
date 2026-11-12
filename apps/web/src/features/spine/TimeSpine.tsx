@@ -17,6 +17,8 @@ interface Props {
   onRange: (range: YearRange | null) => void;
   focusId: string;
   focusSpan?: YearRange;
+  /** 窄屏：上面是当前朝代的年份尺，下面是可横向滑动的朝代条；不分全史与近景。 */
+  compact?: boolean;
 }
 
 const HEIGHT = 58;
@@ -49,7 +51,7 @@ function lensAround(center: number, span: number, minYear: number, maxYear: numb
   return { start: signed(start), end: signed(Math.min(hi, start + span)) };
 }
 
-export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, range: lens, onRange: onLens, focusId, focusSpan }: Props) {
+export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onYear, range: wideLens, onRange: onLens, focusId, focusSpan, compact = false }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [width, setWidth] = useState(800);
   const [hover, setHover] = useState<number | null>(null);
@@ -57,6 +59,20 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
   const dragging = useRef(false);
   const latestYear = useRef(year);
   latestYear.current = year;
+  const currentEra = eraAt(chronology?.eras, year);
+  /* 窄屏的年份尺取整个朝代；边界年归后一段，所以止于下一段起年的前一年 */
+  const compactLens = useMemo(() => {
+    if (!compact || !currentEra || !chronology) return null;
+    const last = currentEra === chronology.eras[chronology.eras.length - 1];
+    return { start: currentEra.startYear, end: last ? currentEra.endYear : stepYear(currentEra.endYear, -1) };
+  }, [compact, currentEra, chronology]);
+  const lens = compact ? compactLens : wideLens;
+  const eraNav = useRef<HTMLOListElement>(null);
+  useEffect(() => {
+    const nav = eraNav.current;
+    const chip = nav?.querySelector<HTMLElement>('[aria-current="true"]');
+    if (nav && chip) nav.scrollTo({ left: chip.offsetLeft - (nav.clientWidth - chip.clientWidth) / 2 });
+  }, [currentEra, compact]);
 
   useEffect(() => {
     const element = svgRef.current;
@@ -113,7 +129,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
   /** 滚轮缩放：全史中向前滚进入所在朝代的近景；近景中围绕光标缩放，放大超过六百年回到全史。横向滚动平移。 */
   function onWheel(event: WheelEvent<SVGSVGElement>) {
     const at = yearAt(event);
-    if (at === null) return;
+    if (at === null || compact) return;
     if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
       if (!lens) return;
       const span = astro(lens.end) - astro(lens.start);
@@ -139,19 +155,18 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
   const ticks = useMemo(() => {
     if (!lens || !scale) return [];
     const span = astro(lens.end) - astro(lens.start);
-    const step = [5, 10, 20, 50, 100].find(value => (span / value) * 46 <= width) || 100;
+    const step = [5, 10, 20, 50, 100, 200, 500, 1000].find(value => (span / value) * 46 <= width) || 1000;
     const result: number[] = [];
     for (let value = Math.ceil(astro(lens.start) / step) * step; value <= astro(lens.end); value += step) result.push(signed(value));
     return result;
   }, [lens, scale, width]);
 
   const cursorX = scale ? scale.toX(year) + (lens ? scale.toX(year + 1) - scale.toX(year) : 0) / 2 : 0;
-  const currentEra = eraAt(chronology?.eras, year);
   const x0 = 6;
   const x1 = width - 6;
   const clipX = (value: number) => Math.max(x0, Math.min(x1, value));
 
-  return <section className={`spine ${lens ? 'is-near' : ''}`} aria-label="历史时间">
+  return <section className={`spine ${lens ? 'is-near' : ''} ${compact ? 'is-compact' : ''}`} aria-label="历史时间">
     <button type="button" className={`play-button ${playing ? 'is-playing' : ''}`} onClick={() => setPlaying(!playing)}
       aria-label={playing ? '暂停' : '按疆域变化播放'} title={playing ? '暂停' : '按疆域变化播放'}>
       {playing ? <PauseIcon /> : <PlayIcon />}
@@ -161,7 +176,7 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
         aria-label={lens ? `时间轴近景，${compactYear(lens.start)} 至 ${compactYear(lens.end)} 年` : '中国王朝时间轴，按王朝和分裂时期分段'}
         aria-valuemin={minYear} aria-valuemax={maxYear} aria-valuenow={year} aria-valuetext={`${compactYear(year)} 年`}
         onPointerDown={onPointerDown} onPointerMove={onPointerMove} onWheel={onWheel}
-        onDoubleClick={event => { if (!lens) { const at = yearAt(event); if (at !== null) onLens(eraRange(at)); } }}
+        onDoubleClick={event => { if (!lens && !compact) { const at = yearAt(event); if (at !== null) onLens(eraRange(at)); } }}
         onPointerUp={() => { dragging.current = false; }} onPointerLeave={() => setHover(null)} onKeyDown={onKeyDown}>
         {chronology && scale && bands && <>
           {/* 朝代分格：每段一格，深浅相间、竖线分隔，当前朝代染赭 */}
@@ -226,9 +241,13 @@ export function TimeSpine({ chronology, year, minYear, maxYear, changeYears, onY
       {/* 游标上的年签：年份只在这里和题签上出现 */}
       {scale && (!lens || inLens(year, year)) && <span className="spine-flag" style={{ left: `${(cursorX / width) * 100}%` }} aria-hidden="true">{compactYear(year)}</span>}
     </div>
-    <button type="button" className="spine-lens" onClick={() => onLens(lens ? null : eraRange(year))}
+    {compact ? <ol className="spine-eras-nav" ref={eraNav} aria-label="朝代">
+      {(chronology?.eras || []).map(era => <li key={era.name}>
+        <button type="button" aria-current={era === currentEra ? 'true' : undefined} onClick={() => { setPlaying(false); onYear(clamp(era.startYear)); }}>{era.name}</button>
+      </li>)}
+    </ol> : <button type="button" className="spine-lens" onClick={() => onLens(lens ? null : eraRange(year))}
       title={lens ? '回到全史' : '放大到当前朝代'}>
       {lens ? '全史' : '近景'}
-    </button>
+    </button>}
   </section>;
 }

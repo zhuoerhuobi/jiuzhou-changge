@@ -75,6 +75,25 @@ export function eraAt<T extends { startYear: number; endYear: number }>(eras: T[
   return eras?.find((era, index) => era.startYear <= year && (year < era.endYear || (index === eras.length - 1 && year === era.endYear))) || null;
 }
 
+/**
+ * 一段年代主要落在哪个时代分段：取相交年数最多的一段。人物按成年以后算（生年加二十），
+ * 免得开国者被归到前朝。只知一端时按那一年算。
+ */
+export function eraOfSpan<T extends { name: string; startYear: number; endYear: number }>(eras: T[] | undefined, start: number | null | undefined, end: number | null | undefined, person = false) {
+  if (!eras?.length || (start == null && end == null)) return null;
+  let from = start ?? end!;
+  const to = end ?? start!;
+  if (person && start != null && end != null && end - start > 25) from = start + 20;
+  if (from >= to) return eraAt(eras, to) || (to < eras[0].startYear ? null : eras[eras.length - 1]);
+  let best: T | null = null;
+  let most = 0;
+  for (const era of eras) {
+    const shared = Math.min(to, era.endYear) - Math.max(from, era.startYear);
+    if (shared > most) { most = shared; best = era; }
+  }
+  return best;
+}
+
 export function eraHeading(chronology: Chronology | null, year: number) {
   const active = activeEntries(chronology, year);
   const period = active.find(entry => entry.kind === 'period');

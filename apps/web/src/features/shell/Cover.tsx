@@ -13,7 +13,7 @@ function eraCounts(period: Period | undefined) {
   return counted.filter(([id]) => types[id]).map(([id, label]) => ({ label, count: types[id] }));
 }
 
-/** 小注只排两行，每行十来个字；放不下的整个名字略去，不截半个。 */
+/** 小注只排两行。每个名字整个排、不折行，样式把第三行起裁掉；这里只按字数先收一道，免得排进去又看不见。 */
 function fit(names: string[], room = 23) {
   const kept: string[] = [];
   let used = 0;
@@ -23,7 +23,7 @@ function fit(names: string[], room = 23) {
     kept.push(name);
     used += size;
   }
-  return kept.join('　');
+  return kept;
 }
 
 /**
@@ -64,7 +64,7 @@ export function Cover({ chronology, tours, onEra, onTopic, onCulture, onTour, on
             <button type="button" className={counts.length ? '' : 'is-empty'} onClick={() => onEra(era)}
               onMouseEnter={() => setHovered(era.name)} onFocus={() => setHovered(era.name)} aria-label={`${era.name}，${spanLabel(era.startYear, era.endYear)}`}>
               <b>{era.name}</b>
-              {note && <span className="cover-era-note">{note}</span>}
+              {note.length > 0 && <span className="cover-era-note">{note.map(name => <i key={name}>{name}</i>)}</span>}
               <span className="cover-era-foot">
                 {counts.map(item => <small key={item.label}>{item.label}<em>{item.count}</em></small>)}
                 <time>{compactYear(era.startYear)}</time>
