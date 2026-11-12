@@ -151,7 +151,9 @@
       "type": "person",
       "name": "姚崇",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "26935"
+      },
       "footprints": [],
       "claimIds": [
         "tx-kaiyuan-claim-yao-chong-name",
@@ -163,7 +165,9 @@
         "tx-kaiyuan-claim-yao-chong-death",
         "tx-kaiyuan-claim-yao-chong-posthumous",
         "tx-kaiyuan-claim-father-old",
-        "tx-kaiyuan-claim-father-new"
+        "tx-kaiyuan-claim-father-new",
+        "tx-geo-claim-yao-chong-birth",
+        "tx-geo-claim-yao-chong-death"
       ]
     },
     {
@@ -217,7 +221,9 @@
       "type": "person",
       "name": "张九龄",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "3130"
+      },
       "footprints": [],
       "claimIds": [
         "tx-kaiyuan-claim-zhang-jiuling-courtesy",
@@ -228,7 +234,9 @@
         "tx-kaiyuan-claim-zhang-jiuling-death",
         "tx-kaiyuan-claim-zhang-jiuling-posthumous",
         "tx-kaiyuan-claim-zjl-zhou-old",
-        "tx-kaiyuan-claim-zjl-zhou-new"
+        "tx-kaiyuan-claim-zjl-zhou-new",
+        "tx-geo-claim-zhang-jiuling-birth",
+        "tx-geo-claim-zhang-jiuling-death"
       ]
     },
     {
@@ -332,7 +340,9 @@
       "type": "person",
       "name": "李泌",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32847"
+      },
       "footprints": [],
       "claimIds": [
         "tx-anshi-claim-lm-courtesy",
@@ -347,7 +357,9 @@
         "tx-anshi-claim-lm-soldiers-old",
         "tx-anshi-claim-lm-soldiers-new",
         "tx-anshi-claim-lm-officials-old",
-        "tx-anshi-claim-lm-officials-new"
+        "tx-anshi-claim-lm-officials-new",
+        "tx-geo-claim-li-mi-changyuan-birth",
+        "tx-geo-claim-li-mi-changyuan-death"
       ]
     },
     {
@@ -622,11 +634,26 @@
       "type": "place",
       "name": "潼关",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q6757995"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 110.286,
+          "latitude": 34.606,
+          "nature": "location",
+          "claimIds": [
+            "tx-geo-claim-tongguan-position"
+          ],
+          "sourceId": "tx-source-wikidata"
+        }
+      ],
       "claimIds": [
         "tx-anshi-claim-tongguan-defend",
-        "tx-anshi-claim-tongguan-guard"
+        "tx-anshi-claim-tongguan-guard",
+        "tx-geo-claim-tongguan-position"
       ]
     },
     {
@@ -638,7 +665,20 @@
       "name": "潼关失守",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 110.286,
+          "latitude": 34.606,
+          "nature": "location",
+          "claimIds": [
+            "tx-geo-claim-tongguan-position",
+            "tx-anshi-claim-tongguan-capture"
+          ],
+          "sourceId": "tx-source-wikidata"
+        }
+      ],
       "claimIds": [
         "tx-anshi-claim-tongguan-battle",
         "tx-anshi-claim-tongguan-capture",
@@ -831,7 +871,9 @@
       "type": "person",
       "name": "裴耀卿",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "11765"
+      },
       "footprints": [],
       "claimIds": [
         "tx-kaiyuan-claim-pyq-courtesy",
@@ -842,7 +884,9 @@
         "tx-kaiyuan-claim-pyq-title",
         "tx-kaiyuan-claim-pyq-old-order",
         "tx-kaiyuan-claim-pyq-new-order",
-        "tx-kaiyuan-claim-pyq-posthumous"
+        "tx-kaiyuan-claim-pyq-posthumous",
+        "tx-geo-claim-pei-yaoqing-birth",
+        "tx-geo-claim-pei-yaoqing-death"
       ]
     },
     {
@@ -1370,11 +1414,15 @@
       "type": "person",
       "name": "王勃",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30982"
+      },
       "footprints": [],
       "claimIds": [
         "tx-poetry1-claim-wang-bo-courtesy",
-        "tx-poetry1-claim-wang-bo-native"
+        "tx-poetry1-claim-wang-bo-native",
+        "tx-geo-claim-wang-bo-birth",
+        "tx-geo-claim-wang-bo-death"
       ]
     },
     {
@@ -1482,13 +1530,17 @@
       "type": "person",
       "name": "武元衡",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "24654"
+      },
       "footprints": [],
       "claimIds": [
         "tx-fanzhen-claim-b-wyh-zi",
         "tx-fanzhen-claim-b-wyh-native",
         "tx-fanzhen-claim-b-wyh-jinshi",
-        "tx-fanzhen-claim-b-wyh-post"
+        "tx-fanzhen-claim-b-wyh-post",
+        "tx-geo-claim-wu-yuanheng-birth",
+        "tx-geo-claim-wu-yuanheng-death"
       ]
     },
     {
@@ -1547,7 +1599,9 @@
       "type": "person",
       "name": "牛僧孺",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32054"
+      },
       "footprints": [],
       "claimIds": [
         "tx-latetang-claim-pc-niu-sengru-courtesy",
@@ -1555,7 +1609,9 @@
         "tx-latetang-claim-pc-niu-sengru-posthumous",
         "tx-latetang-claim-pc-niu-sengru-title",
         "tx-latetang-claim-pc-niu-sengru-wei",
-        "tx-latetang-claim-pc-niu-sengru-zhongshu"
+        "tx-latetang-claim-pc-niu-sengru-zhongshu",
+        "tx-geo-claim-niu-sengru-birth",
+        "tx-geo-claim-niu-sengru-death"
       ]
     },
     {
@@ -1566,7 +1622,9 @@
       "type": "person",
       "name": "李德裕",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "15161"
+      },
       "footprints": [],
       "claimIds": [
         "tx-latetang-claim-pc-li-deyu-courtesy",
@@ -1574,7 +1632,9 @@
         "tx-latetang-claim-pc-li-deyu-father",
         "tx-latetang-claim-pc-li-deyu-west",
         "tx-latetang-claim-pc-li-deyu-fourthousand",
-        "tx-latetang-claim-pc-li-deyu-title"
+        "tx-latetang-claim-pc-li-deyu-title",
+        "tx-geo-claim-li-deyu-birth",
+        "tx-geo-claim-li-deyu-death"
       ]
     },
     {
@@ -2073,10 +2133,25 @@
       "type": "place",
       "name": "大慈恩寺",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q5370929"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 108.95946,
+          "latitude": 34.21912,
+          "nature": "location",
+          "claimIds": [
+            "tx-geo-claim-daciensi-position"
+          ],
+          "sourceId": "tx-source-wikidata"
+        }
+      ],
       "claimIds": [
-        "tx-religion-claim-daci-en-si"
+        "tx-religion-claim-daci-en-si",
+        "tx-geo-claim-daciensi-position"
       ]
     },
     {
@@ -2087,10 +2162,25 @@
       "type": "place",
       "name": "法门寺",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q614916"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 107.905,
+          "latitude": 34.4399,
+          "nature": "location",
+          "claimIds": [
+            "tx-geo-claim-famensi-position"
+          ],
+          "sourceId": "tx-source-wikidata"
+        }
+      ],
       "claimIds": [
-        "tx-religion-claim-famen-si"
+        "tx-religion-claim-famen-si",
+        "tx-geo-claim-famensi-position"
       ]
     },
     {
@@ -2101,10 +2191,14 @@
       "type": "person",
       "name": "孔颖达",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "92271"
+      },
       "footprints": [],
       "claimIds": [
-        "tx-learning-claim-kong-yingda-initial"
+        "tx-learning-claim-kong-yingda-initial",
+        "tx-geo-claim-kong-yingda-birth",
+        "tx-geo-claim-kong-yingda-death"
       ]
     },
     {
@@ -2227,10 +2321,14 @@
       "type": "person",
       "name": "陆羽",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "33859"
+      },
       "footprints": [],
       "claimIds": [
-        "tx-learning-claim-lu-yu-initial"
+        "tx-learning-claim-lu-yu-initial",
+        "tx-geo-claim-lu-yu-birth",
+        "tx-geo-claim-lu-yu-death"
       ]
     },
     {
@@ -3083,10 +3181,14 @@
       "type": "person",
       "name": "白居易",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32227"
+      },
       "footprints": [],
       "claimIds": [
-        "tx-poetry2-claim-bai-courtesy"
+        "tx-poetry2-claim-bai-courtesy",
+        "tx-geo-claim-bai-juyi-birth",
+        "tx-geo-claim-bai-juyi-death"
       ]
     },
     {
@@ -3097,10 +3199,14 @@
       "type": "person",
       "name": "元稹",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32248"
+      },
       "footprints": [],
       "claimIds": [
-        "tx-poetry2-claim-yuan-courtesy"
+        "tx-poetry2-claim-yuan-courtesy",
+        "tx-geo-claim-yuan-zhen-birth",
+        "tx-geo-claim-yuan-zhen-death"
       ]
     },
     {
@@ -3125,10 +3231,14 @@
       "type": "person",
       "name": "柳宗元",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "3605"
+      },
       "footprints": [],
       "claimIds": [
-        "tx-poetry2-claim-liuzongyuan-courtesy"
+        "tx-poetry2-claim-liuzongyuan-courtesy",
+        "tx-geo-claim-liu-zongyuan-birth",
+        "tx-geo-claim-liu-zongyuan-death"
       ]
     },
     {
@@ -3153,10 +3263,14 @@
       "type": "person",
       "name": "杜牧",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "21194"
+      },
       "footprints": [],
       "claimIds": [
-        "tx-poetry2-claim-dumu-courtesy"
+        "tx-poetry2-claim-dumu-courtesy",
+        "tx-geo-claim-du-mu-birth",
+        "tx-geo-claim-du-mu-death"
       ]
     },
     {
@@ -3167,10 +3281,14 @@
       "type": "person",
       "name": "李商隐",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "24412"
+      },
       "footprints": [],
       "claimIds": [
-        "tx-poetry2-claim-lishangyin-courtesy"
+        "tx-poetry2-claim-lishangyin-courtesy",
+        "tx-geo-claim-li-shangyin-birth",
+        "tx-geo-claim-li-shangyin-death"
       ]
     },
     {
@@ -3181,10 +3299,14 @@
       "type": "person",
       "name": "温庭筠",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "94814"
+      },
       "footprints": [],
       "claimIds": [
-        "tx-poetry2-claim-wentingyun-courtesy"
+        "tx-poetry2-claim-wentingyun-courtesy",
+        "tx-geo-claim-wen-tingyun-birth",
+        "tx-geo-claim-wen-tingyun-death"
       ]
     },
     {
@@ -3496,11 +3618,15 @@
       "type": "person",
       "name": "虞世南",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "22793"
+      },
       "footprints": [],
       "claimIds": [
         "tx-founding-claim-a-ysn-zi",
-        "tx-founding-claim-a-ysn-native"
+        "tx-founding-claim-a-ysn-native",
+        "tx-geo-claim-yu-shinan-birth",
+        "tx-geo-claim-yu-shinan-death"
       ]
     },
     {
@@ -3511,11 +3637,15 @@
       "type": "person",
       "name": "马周",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "20679"
+      },
       "footprints": [],
       "claimIds": [
         "tx-founding-claim-a-mz-zi",
-        "tx-founding-claim-a-mz-native"
+        "tx-founding-claim-a-mz-native",
+        "tx-geo-claim-ma-zhou-birth",
+        "tx-geo-claim-ma-zhou-death"
       ]
     },
     {
@@ -4384,11 +4514,15 @@
       "type": "person",
       "name": "陆贽",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "33705"
+      },
       "footprints": [],
       "claimIds": [
         "tx-fanzhen-claim-rem-lz-zi",
-        "tx-fanzhen-claim-rem-lz-native"
+        "tx-fanzhen-claim-rem-lz-native",
+        "tx-geo-claim-lu-zhi-birth",
+        "tx-geo-claim-lu-zhi-death"
       ]
     },
     {
@@ -4442,11 +4576,15 @@
       "type": "person",
       "name": "高骈",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "94356"
+      },
       "footprints": [],
       "claimIds": [
         "tx-latetang-claim-rem-gp-zi",
-        "tx-latetang-claim-rem-gp-native"
+        "tx-latetang-claim-rem-gp-native",
+        "tx-geo-claim-gao-pian-birth",
+        "tx-geo-claim-gao-pian-death"
       ]
     },
     {
@@ -18205,6 +18343,1654 @@
       "certainty": "certain",
       "reviewStatus": "draft",
       "qualifiers": ""
+    },
+    {
+      "id": "tx-geo-claim-tongguan-position",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-place-tongguan",
+      "statement": "Wikidata 所记潼关坐标，取作潼关的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-tongguan-position-1"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为 Wikidata 条目“潼关”所记代表点，不代表唐代城址或范围。"
+    },
+    {
+      "id": "tx-geo-claim-daciensi-position",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-place-daci-en-si",
+      "statement": "Wikidata 所记大慈恩寺坐标，取作大慈恩寺的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-daciensi-position-1"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为 Wikidata 条目“大慈恩寺”所记代表点，不代表唐代城址或范围。"
+    },
+    {
+      "id": "tx-geo-claim-famensi-position",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-place-famen-si",
+      "statement": "Wikidata 所记法门寺坐标，取作法门寺的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-famensi-position-1"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为 Wikidata 条目“法门寺”所记代表点，不代表唐代城址或范围。"
+    },
+    {
+      "id": "tx-geo-claim-yao-chong-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-yao-chong",
+      "statement": "CBDB 记姚崇生于651年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-yao-chong-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 651",
+        "start": {
+          "era": "CE",
+          "year": 651
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 651",
+          "start": {
+            "era": "CE",
+            "year": 651
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-yao-chong-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-yao-chong",
+      "statement": "CBDB 记姚崇卒于721年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-yao-chong-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 721",
+        "start": {
+          "era": "CE",
+          "year": 721
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 721",
+          "start": {
+            "era": "CE",
+            "year": 721
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-zhang-jiuling-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-zhang-jiuling",
+      "statement": "CBDB 记张九龄生于678年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-zhang-jiuling-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 678",
+        "start": {
+          "era": "CE",
+          "year": 678
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 678",
+          "start": {
+            "era": "CE",
+            "year": 678
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-zhang-jiuling-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-zhang-jiuling",
+      "statement": "CBDB 记张九龄卒于740年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-zhang-jiuling-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 740",
+        "start": {
+          "era": "CE",
+          "year": 740
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 740",
+          "start": {
+            "era": "CE",
+            "year": 740
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-li-mi-changyuan-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-li-mi-changyuan",
+      "statement": "CBDB 记李泌生于722年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-li-mi-changyuan-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 722",
+        "start": {
+          "era": "CE",
+          "year": 722
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 722",
+          "start": {
+            "era": "CE",
+            "year": 722
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-li-mi-changyuan-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-li-mi-changyuan",
+      "statement": "CBDB 记李泌卒于789年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-li-mi-changyuan-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 789",
+        "start": {
+          "era": "CE",
+          "year": 789
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 789",
+          "start": {
+            "era": "CE",
+            "year": 789
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-pei-yaoqing-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-pei-yaoqing",
+      "statement": "CBDB 记裴耀卿生于681年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-pei-yaoqing-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 681",
+        "start": {
+          "era": "CE",
+          "year": 681
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 681",
+          "start": {
+            "era": "CE",
+            "year": 681
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-pei-yaoqing-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-pei-yaoqing",
+      "statement": "CBDB 记裴耀卿卒于743年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-pei-yaoqing-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 743",
+        "start": {
+          "era": "CE",
+          "year": 743
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 743",
+          "start": {
+            "era": "CE",
+            "year": 743
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-wang-bo-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-wang-bo",
+      "statement": "CBDB 记王勃生于650年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-wang-bo-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 650",
+        "start": {
+          "era": "CE",
+          "year": 650
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 650",
+          "start": {
+            "era": "CE",
+            "year": 650
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-wang-bo-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-wang-bo",
+      "statement": "CBDB 记王勃卒于676年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-wang-bo-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 676",
+        "start": {
+          "era": "CE",
+          "year": 676
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 676",
+          "start": {
+            "era": "CE",
+            "year": 676
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-wu-yuanheng-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-wu-yuanheng",
+      "statement": "CBDB 记武元衡生于758年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-wu-yuanheng-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 758",
+        "start": {
+          "era": "CE",
+          "year": 758
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 758",
+          "start": {
+            "era": "CE",
+            "year": 758
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-wu-yuanheng-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-wu-yuanheng",
+      "statement": "CBDB 记武元衡卒于815年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-wu-yuanheng-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 815",
+        "start": {
+          "era": "CE",
+          "year": 815
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 815",
+          "start": {
+            "era": "CE",
+            "year": 815
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-niu-sengru-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-niu-sengru",
+      "statement": "CBDB 记牛僧孺生于780年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-niu-sengru-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 780",
+        "start": {
+          "era": "CE",
+          "year": 780
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 780",
+          "start": {
+            "era": "CE",
+            "year": 780
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-niu-sengru-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-niu-sengru",
+      "statement": "CBDB 记牛僧孺卒于848年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-niu-sengru-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 848",
+        "start": {
+          "era": "CE",
+          "year": 848
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 848",
+          "start": {
+            "era": "CE",
+            "year": 848
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-li-deyu-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-li-deyu",
+      "statement": "CBDB 记李德裕生于787年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-li-deyu-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 787",
+        "start": {
+          "era": "CE",
+          "year": 787
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 787",
+          "start": {
+            "era": "CE",
+            "year": 787
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-li-deyu-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-li-deyu",
+      "statement": "CBDB 记李德裕卒于850年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-li-deyu-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 850",
+        "start": {
+          "era": "CE",
+          "year": 850
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 850",
+          "start": {
+            "era": "CE",
+            "year": 850
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-kong-yingda-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-kong-yingda",
+      "statement": "CBDB 记孔颖达生于574年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-kong-yingda-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 574",
+        "start": {
+          "era": "CE",
+          "year": 574
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 574",
+          "start": {
+            "era": "CE",
+            "year": 574
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-kong-yingda-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-kong-yingda",
+      "statement": "CBDB 记孔颖达卒于648年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-kong-yingda-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 648",
+        "start": {
+          "era": "CE",
+          "year": 648
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 648",
+          "start": {
+            "era": "CE",
+            "year": 648
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-lu-yu-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-lu-yu",
+      "statement": "CBDB 记陆羽生于733年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-lu-yu-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 733",
+        "start": {
+          "era": "CE",
+          "year": 733
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 733",
+          "start": {
+            "era": "CE",
+            "year": 733
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-lu-yu-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-lu-yu",
+      "statement": "CBDB 记陆羽卒于805年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-lu-yu-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 805",
+        "start": {
+          "era": "CE",
+          "year": 805
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 805",
+          "start": {
+            "era": "CE",
+            "year": 805
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-bai-juyi-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-bai-juyi",
+      "statement": "CBDB 记白居易生于772年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-bai-juyi-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 772",
+        "start": {
+          "era": "CE",
+          "year": 772
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 772",
+          "start": {
+            "era": "CE",
+            "year": 772
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-bai-juyi-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-bai-juyi",
+      "statement": "CBDB 记白居易卒于846年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-bai-juyi-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 846",
+        "start": {
+          "era": "CE",
+          "year": 846
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 846",
+          "start": {
+            "era": "CE",
+            "year": 846
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-yuan-zhen-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-yuan-zhen",
+      "statement": "CBDB 记元稹生于779年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-yuan-zhen-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 779",
+        "start": {
+          "era": "CE",
+          "year": 779
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 779",
+          "start": {
+            "era": "CE",
+            "year": 779
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-yuan-zhen-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-yuan-zhen",
+      "statement": "CBDB 记元稹卒于831年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-yuan-zhen-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 831",
+        "start": {
+          "era": "CE",
+          "year": 831
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 831",
+          "start": {
+            "era": "CE",
+            "year": 831
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-liu-zongyuan-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-liu-zongyuan",
+      "statement": "CBDB 记柳宗元生于773年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-liu-zongyuan-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 773",
+        "start": {
+          "era": "CE",
+          "year": 773
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 773",
+          "start": {
+            "era": "CE",
+            "year": 773
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-liu-zongyuan-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-liu-zongyuan",
+      "statement": "CBDB 记柳宗元卒于819年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-liu-zongyuan-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 819",
+        "start": {
+          "era": "CE",
+          "year": 819
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 819",
+          "start": {
+            "era": "CE",
+            "year": 819
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-du-mu-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-du-mu",
+      "statement": "CBDB 记杜牧生于803年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-du-mu-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 803",
+        "start": {
+          "era": "CE",
+          "year": 803
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 803",
+          "start": {
+            "era": "CE",
+            "year": 803
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-du-mu-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-du-mu",
+      "statement": "CBDB 记杜牧卒于853年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-du-mu-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 853",
+        "start": {
+          "era": "CE",
+          "year": 853
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 853",
+          "start": {
+            "era": "CE",
+            "year": 853
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-li-shangyin-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-li-shangyin",
+      "statement": "CBDB 记李商隐生于813年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-li-shangyin-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 813",
+        "start": {
+          "era": "CE",
+          "year": 813
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 813",
+          "start": {
+            "era": "CE",
+            "year": 813
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-li-shangyin-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-li-shangyin",
+      "statement": "CBDB 记李商隐卒于858年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-li-shangyin-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 858",
+        "start": {
+          "era": "CE",
+          "year": 858
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 858",
+          "start": {
+            "era": "CE",
+            "year": 858
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-wen-tingyun-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-wen-tingyun",
+      "statement": "CBDB 记温庭筠生于812年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-wen-tingyun-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 812",
+        "start": {
+          "era": "CE",
+          "year": 812
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 812",
+          "start": {
+            "era": "CE",
+            "year": 812
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-wen-tingyun-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-wen-tingyun",
+      "statement": "CBDB 记温庭筠卒于870年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-wen-tingyun-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 870",
+        "start": {
+          "era": "CE",
+          "year": 870
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 870",
+          "start": {
+            "era": "CE",
+            "year": 870
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-yu-shinan-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-yu-shinan",
+      "statement": "CBDB 记虞世南生于558年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-yu-shinan-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 558",
+        "start": {
+          "era": "CE",
+          "year": 558
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 558",
+          "start": {
+            "era": "CE",
+            "year": 558
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-yu-shinan-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-yu-shinan",
+      "statement": "CBDB 记虞世南卒于638年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-yu-shinan-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 638",
+        "start": {
+          "era": "CE",
+          "year": 638
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 638",
+          "start": {
+            "era": "CE",
+            "year": 638
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-ma-zhou-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-ma-zhou",
+      "statement": "CBDB 记马周生于601年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-ma-zhou-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 601",
+        "start": {
+          "era": "CE",
+          "year": 601
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 601",
+          "start": {
+            "era": "CE",
+            "year": 601
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-ma-zhou-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-ma-zhou",
+      "statement": "CBDB 记马周卒于648年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-ma-zhou-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 648",
+        "start": {
+          "era": "CE",
+          "year": 648
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 648",
+          "start": {
+            "era": "CE",
+            "year": 648
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-lu-zhi-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-lu-zhi",
+      "statement": "CBDB 记陆贽生于754年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-lu-zhi-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 754",
+        "start": {
+          "era": "CE",
+          "year": 754
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 754",
+          "start": {
+            "era": "CE",
+            "year": 754
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-lu-zhi-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-lu-zhi",
+      "statement": "CBDB 记陆贽卒于805年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-lu-zhi-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 805",
+        "start": {
+          "era": "CE",
+          "year": 805
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 805",
+          "start": {
+            "era": "CE",
+            "year": 805
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-gao-pian-birth",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-gao-pian",
+      "statement": "CBDB 记高骈生于821年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-gao-pian-birth-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 821",
+        "start": {
+          "era": "CE",
+          "year": 821
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 821",
+          "start": {
+            "era": "CE",
+            "year": 821
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
+    },
+    {
+      "id": "tx-geo-claim-gao-pian-death",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "subjectId": "tx-person-gao-pian",
+      "statement": "CBDB 记高骈卒于887年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "tx-geo-evidence-gao-pian-death-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 887",
+        "start": {
+          "era": "CE",
+          "year": 887
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 887",
+          "start": {
+            "era": "CE",
+            "year": 887
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      }
     }
   ],
   "relations": [
@@ -18733,6 +20519,23 @@
       "rights": {
         "checkedAt": "2026-11-12T02:00:00Z",
         "notes": "只保存极短碑文引句，不采现代疏释。"
+      }
+    },
+    {
+      "id": "tx-source-wikidata",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "title": "Wikidata · 唐代地点 P625 坐标",
+      "creators": [
+        "Wikidata contributors"
+      ],
+      "sourceType": "dataset",
+      "url": "https://www.wikidata.org/",
+      "coverage": "地点条目的 P625 坐标，作为近似点位，按条目修订号固定。",
+      "rights": {
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "Wikidata 数据按 CC0 发布；仅保存坐标与修订号。"
       }
     }
   ],
@@ -20950,6 +22753,54 @@
         "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
         "checkedAt": "2026-11-12T02:00:00Z",
         "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句。"
+      }
+    },
+    {
+      "id": "tx-edition-wd-Q6757995",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "tx-source-wikidata",
+      "label": "Q6757995 P625 · revision 2515949131",
+      "publisher": "Wikidata contributors",
+      "publication": "按条目修订号固定；坐标作为近似参照。",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6757995.json?revision=2515949131"
+    },
+    {
+      "id": "tx-edition-wd-Q5370929",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "tx-source-wikidata",
+      "label": "Q5370929 P625 · revision 2515943348",
+      "publisher": "Wikidata contributors",
+      "publication": "按条目修订号固定；坐标作为近似参照。",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5370929.json?revision=2515943348"
+    },
+    {
+      "id": "tx-edition-wd-Q614916",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "tx-source-wikidata",
+      "label": "Q614916 P625 · revision 2550153304",
+      "publisher": "Wikidata contributors",
+      "publication": "按条目修订号固定；坐标作为近似参照。",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q614916.json?revision=2550153304"
+    },
+    {
+      "id": "tx-edition-cbdb-20261112",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-registry-v1",
+      "sourceId": "mx-source-cbdb",
+      "label": "CBDB 在线 API · 2026-11-12 查阅",
+      "publisher": "Harvard University 等",
+      "publication": "按人物编号查阅的在线记录，未固定数据库版本号",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php",
+      "rights": {
+        "checkedAt": "2026-11-12T02:00:00Z",
+        "notes": "只取生卒年并注明人物编号，不复制传记资料。"
       }
     }
   ],
@@ -31496,6 +33347,565 @@
       "excerpt": "用筆在心，心正則筆正",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2588778",
       "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-tongguan-position-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-tongguan-position",
+      "editionId": "tx-edition-wd-Q6757995",
+      "locator": "Q6757995·P625·revision 2515949131",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 34.606, \"longitude\": 110.286",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6757995.json?revision=2515949131",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-daciensi-position-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-daciensi-position",
+      "editionId": "tx-edition-wd-Q5370929",
+      "locator": "Q5370929·P625·revision 2515943348",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 34.21912, \"longitude\": 108.95946",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q5370929.json?revision=2515943348",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-famensi-position-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-famensi-position",
+      "editionId": "tx-edition-wd-Q614916",
+      "locator": "Q614916·P625·revision 2550153304",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 34.4399, \"longitude\": 107.905",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q614916.json?revision=2550153304",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-yao-chong-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-yao-chong-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 26935 · YearBirth",
+      "relation": "supports",
+      "excerpt": "651",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=26935&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-yao-chong-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-yao-chong-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 26935 · YearDeath",
+      "relation": "supports",
+      "excerpt": "721",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=26935&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-zhang-jiuling-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-zhang-jiuling-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 3130 · YearBirth",
+      "relation": "supports",
+      "excerpt": "678",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=3130&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-zhang-jiuling-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-zhang-jiuling-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 3130 · YearDeath",
+      "relation": "supports",
+      "excerpt": "740",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=3130&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-li-mi-changyuan-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-li-mi-changyuan-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32847 · YearBirth",
+      "relation": "supports",
+      "excerpt": "722",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32847&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-li-mi-changyuan-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-li-mi-changyuan-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32847 · YearDeath",
+      "relation": "supports",
+      "excerpt": "789",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32847&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-pei-yaoqing-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-pei-yaoqing-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 11765 · YearBirth",
+      "relation": "supports",
+      "excerpt": "681",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=11765&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-pei-yaoqing-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-pei-yaoqing-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 11765 · YearDeath",
+      "relation": "supports",
+      "excerpt": "743",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=11765&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-wang-bo-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-wang-bo-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 30982 · YearBirth",
+      "relation": "supports",
+      "excerpt": "650",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=30982&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-wang-bo-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-wang-bo-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 30982 · YearDeath",
+      "relation": "supports",
+      "excerpt": "676",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=30982&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-wu-yuanheng-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-wu-yuanheng-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 24654 · YearBirth",
+      "relation": "supports",
+      "excerpt": "758",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=24654&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-wu-yuanheng-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-wu-yuanheng-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 24654 · YearDeath",
+      "relation": "supports",
+      "excerpt": "815",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=24654&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-niu-sengru-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-niu-sengru-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32054 · YearBirth",
+      "relation": "supports",
+      "excerpt": "780",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32054&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-niu-sengru-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-niu-sengru-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32054 · YearDeath",
+      "relation": "supports",
+      "excerpt": "848",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32054&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-li-deyu-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-li-deyu-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 15161 · YearBirth",
+      "relation": "supports",
+      "excerpt": "787",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=15161&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-li-deyu-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-li-deyu-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 15161 · YearDeath",
+      "relation": "supports",
+      "excerpt": "850",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=15161&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-kong-yingda-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-kong-yingda-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 92271 · YearBirth",
+      "relation": "supports",
+      "excerpt": "574",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=92271&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-kong-yingda-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-kong-yingda-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 92271 · YearDeath",
+      "relation": "supports",
+      "excerpt": "648",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=92271&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-lu-yu-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-lu-yu-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 33859 · YearBirth",
+      "relation": "supports",
+      "excerpt": "733",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=33859&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-lu-yu-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-lu-yu-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 33859 · YearDeath",
+      "relation": "supports",
+      "excerpt": "805",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=33859&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-bai-juyi-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-bai-juyi-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32227 · YearBirth",
+      "relation": "supports",
+      "excerpt": "772",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32227&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-bai-juyi-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-bai-juyi-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32227 · YearDeath",
+      "relation": "supports",
+      "excerpt": "846",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32227&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-yuan-zhen-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-yuan-zhen-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32248 · YearBirth",
+      "relation": "supports",
+      "excerpt": "779",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32248&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-yuan-zhen-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-yuan-zhen-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32248 · YearDeath",
+      "relation": "supports",
+      "excerpt": "831",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32248&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-liu-zongyuan-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-liu-zongyuan-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 3605 · YearBirth",
+      "relation": "supports",
+      "excerpt": "773",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=3605&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-liu-zongyuan-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-liu-zongyuan-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 3605 · YearDeath",
+      "relation": "supports",
+      "excerpt": "819",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=3605&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-du-mu-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-du-mu-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 21194 · YearBirth",
+      "relation": "supports",
+      "excerpt": "803",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=21194&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-du-mu-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-du-mu-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 21194 · YearDeath",
+      "relation": "supports",
+      "excerpt": "853",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=21194&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-li-shangyin-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-li-shangyin-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 24412 · YearBirth",
+      "relation": "supports",
+      "excerpt": "813",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=24412&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-li-shangyin-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-li-shangyin-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 24412 · YearDeath",
+      "relation": "supports",
+      "excerpt": "858",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=24412&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-wen-tingyun-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-wen-tingyun-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 94814 · YearBirth",
+      "relation": "supports",
+      "excerpt": "812",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=94814&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-wen-tingyun-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-wen-tingyun-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 94814 · YearDeath",
+      "relation": "supports",
+      "excerpt": "870",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=94814&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-yu-shinan-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-yu-shinan-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 22793 · YearBirth",
+      "relation": "supports",
+      "excerpt": "558",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=22793&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-yu-shinan-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-yu-shinan-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 22793 · YearDeath",
+      "relation": "supports",
+      "excerpt": "638",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=22793&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-ma-zhou-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-ma-zhou-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 20679 · YearBirth",
+      "relation": "supports",
+      "excerpt": "601",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=20679&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-ma-zhou-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-ma-zhou-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 20679 · YearDeath",
+      "relation": "supports",
+      "excerpt": "648",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=20679&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-lu-zhi-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-lu-zhi-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 33705 · YearBirth",
+      "relation": "supports",
+      "excerpt": "754",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=33705&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-lu-zhi-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-lu-zhi-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 33705 · YearDeath",
+      "relation": "supports",
+      "excerpt": "805",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=33705&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-gao-pian-birth-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-gao-pian-birth",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 94356 · YearBirth",
+      "relation": "supports",
+      "excerpt": "821",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=94356&o=json",
+      "interpretation": ""
+    },
+    {
+      "id": "tx-geo-evidence-gao-pian-death-1",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-12T02:00:00Z",
+      "importBatchId": "tx-geo-v1",
+      "claimId": "tx-geo-claim-gao-pian-death",
+      "editionId": "tx-edition-cbdb-20261112",
+      "locator": "CBDB 人物 94356 · YearDeath",
+      "relation": "supports",
+      "excerpt": "887",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=94356&o=json",
+      "interpretation": ""
     }
   ],
   "batches": [
@@ -31684,7 +34094,30 @@
         "唐蕃會盟碑@oldid=2666813": "6ac85486a412c59c89f8048a37df725489a77e96a22d9a5a64d814a91708d316",
         "舊五代史/卷84@oldid=513001": "33408caea754c62dec04262b5bfdf63e7fa9342bdde0d06d8c48ad9ce41779f8",
         "舊唐書/卷165@oldid=2588778": "19fb4a6827f68fdfb11cb11d1fbe6f2e258130f29a70f2f0ae426bccc422aeb4",
-        "宋史/卷319@oldid=1744467": "23052151ab89f94d8670e8da58a13a4061d5868801b089d6672a66b3763e56c2"
+        "宋史/卷319@oldid=1744467": "23052151ab89f94d8670e8da58a13a4061d5868801b089d6672a66b3763e56c2",
+        "Q6757995@revision=2515949131": "c5fa497a37dadf753d39dde2f79a0084cc748ab5eda63c154266c25831a63207",
+        "Q5370929@revision=2515943348": "f30d4bfa88ffe22dfcc312794347955e37c0baa4af213e3b82d6b375caf3f603",
+        "Q614916@revision=2550153304": "5bea65b702a5348911b934168dbe201027e140309df458c2539c64209e09829f",
+        "CBDB person 26935@2026-11-12": "c3aa6918e640487d33dede2bde1646edca5df75fa5ec27f3d6f5d875d6c03e25",
+        "CBDB person 3130@2026-11-12": "2aa396261082734eacec92440e087b0bff3a3b70e8dddcf01e18ff969d2ae5fa",
+        "CBDB person 32847@2026-11-12": "bc78e1227af41fb8e56e2f98fc27ba7ac47eca6081da189bbab48a90acb168ad",
+        "CBDB person 11765@2026-11-12": "e3bea9facf9ce1711109eace8885f06e65078ab2093289a9c11581a95a65c96f",
+        "CBDB person 30982@2026-11-12": "b7c2217cdabb646c30634f41c816ef0b40ef3a7c4400f0028851e0b00aed6f40",
+        "CBDB person 24654@2026-11-12": "2c7ef2946d1456e19bd92714ca41c31873b91e3214e11d24c5e78733ae60531f",
+        "CBDB person 32054@2026-11-12": "cc273f86040aa641e6240e5adf97bc0add476a769572d7ae177c74af06ae65de",
+        "CBDB person 15161@2026-11-12": "5a44b8142f8ccb6ec32c1239d5fb8fc3a5e77dde327548d16a1774383eaea000",
+        "CBDB person 92271@2026-11-12": "922a5f27b72a51e2106a41785fadc05b219a73976160d2aea0acc1333fafda64",
+        "CBDB person 33859@2026-11-12": "12f50364ad72164f9e63b042d0d48ecfa96cb13cc2f17303cab87587c33f4adf",
+        "CBDB person 32227@2026-11-12": "917a5d30f1185113e3c17344100ef79fb29095e8b09b87067ca23b54442c5a24",
+        "CBDB person 32248@2026-11-12": "9e4de40529b125e4873da11e8726d971c1055c44862be23c7878edb1293fb34a",
+        "CBDB person 3605@2026-11-12": "9da836af4a2c70d36cf1c2b88162d01416e610f01403dd429b18b744e82ae7ab",
+        "CBDB person 21194@2026-11-12": "a41180eb4be04315da29608768f5e8d3a7876295c3502dcee8d2df50f3d10519",
+        "CBDB person 24412@2026-11-12": "57fef9928a294f0f79586771a7dd6dac4ff189e48dc32644e5b506a96388951d",
+        "CBDB person 94814@2026-11-12": "4a438856f54cc185cd69e8b9a30f8dbe90a85f575fc451ed686bf46b3975dea4",
+        "CBDB person 22793@2026-11-12": "9b2382da9db20c62ad6e6263ee5fa189835b7e57cc2c26d961dbf8f0aa8af8aa",
+        "CBDB person 20679@2026-11-12": "57bca68f7c1e9bdc98a5022791692f39a29d5b72beb8ab93b77785d4bab9c7f4",
+        "CBDB person 33705@2026-11-12": "989fad9844743e0cb4b9b693e7e108b68996b9a44188e64c92318beb644c0b82",
+        "CBDB person 94356@2026-11-12": "af1a699cdcbe5f141c8dedcc3252093d00e7c42a50861e4edb8ea05523026679"
       }
     },
     {
@@ -32062,6 +34495,37 @@
         "舊唐書/卷7@oldid=2594161": "c542c20e18e7ea69523b0d4b0b5f0ab464359b5f978020d907f3ed4131c28446",
         "舊唐書/卷6@oldid=2585366": "03a6d661fe63c011809f1040134942a224d08cc7177111e554355429c812e444",
         "舊唐書/卷8@oldid=2543063": "7935b588b584853229980e44e93e86772989a6e8ca5a17be8d59f35fcb5e06fa"
+      }
+    },
+    {
+      "id": "tx-geo-v1",
+      "importedAt": "2026-11-12T02:00:00Z",
+      "method": "按固定修订采集史料原文。",
+      "note": "对象初录，后续补对勘与关系。",
+      "inputs": {
+        "Q6757995@revision=2515949131": "c5fa497a37dadf753d39dde2f79a0084cc748ab5eda63c154266c25831a63207",
+        "Q5370929@revision=2515943348": "f30d4bfa88ffe22dfcc312794347955e37c0baa4af213e3b82d6b375caf3f603",
+        "Q614916@revision=2550153304": "5bea65b702a5348911b934168dbe201027e140309df458c2539c64209e09829f",
+        "CBDB person 26935@2026-11-12": "c3aa6918e640487d33dede2bde1646edca5df75fa5ec27f3d6f5d875d6c03e25",
+        "CBDB person 3130@2026-11-12": "2aa396261082734eacec92440e087b0bff3a3b70e8dddcf01e18ff969d2ae5fa",
+        "CBDB person 32847@2026-11-12": "bc78e1227af41fb8e56e2f98fc27ba7ac47eca6081da189bbab48a90acb168ad",
+        "CBDB person 11765@2026-11-12": "e3bea9facf9ce1711109eace8885f06e65078ab2093289a9c11581a95a65c96f",
+        "CBDB person 30982@2026-11-12": "b7c2217cdabb646c30634f41c816ef0b40ef3a7c4400f0028851e0b00aed6f40",
+        "CBDB person 24654@2026-11-12": "2c7ef2946d1456e19bd92714ca41c31873b91e3214e11d24c5e78733ae60531f",
+        "CBDB person 32054@2026-11-12": "cc273f86040aa641e6240e5adf97bc0add476a769572d7ae177c74af06ae65de",
+        "CBDB person 15161@2026-11-12": "5a44b8142f8ccb6ec32c1239d5fb8fc3a5e77dde327548d16a1774383eaea000",
+        "CBDB person 92271@2026-11-12": "922a5f27b72a51e2106a41785fadc05b219a73976160d2aea0acc1333fafda64",
+        "CBDB person 33859@2026-11-12": "12f50364ad72164f9e63b042d0d48ecfa96cb13cc2f17303cab87587c33f4adf",
+        "CBDB person 32227@2026-11-12": "917a5d30f1185113e3c17344100ef79fb29095e8b09b87067ca23b54442c5a24",
+        "CBDB person 32248@2026-11-12": "9e4de40529b125e4873da11e8726d971c1055c44862be23c7878edb1293fb34a",
+        "CBDB person 3605@2026-11-12": "9da836af4a2c70d36cf1c2b88162d01416e610f01403dd429b18b744e82ae7ab",
+        "CBDB person 21194@2026-11-12": "a41180eb4be04315da29608768f5e8d3a7876295c3502dcee8d2df50f3d10519",
+        "CBDB person 24412@2026-11-12": "57fef9928a294f0f79586771a7dd6dac4ff189e48dc32644e5b506a96388951d",
+        "CBDB person 94814@2026-11-12": "4a438856f54cc185cd69e8b9a30f8dbe90a85f575fc451ed686bf46b3975dea4",
+        "CBDB person 22793@2026-11-12": "9b2382da9db20c62ad6e6263ee5fa189835b7e57cc2c26d961dbf8f0aa8af8aa",
+        "CBDB person 20679@2026-11-12": "57bca68f7c1e9bdc98a5022791692f39a29d5b72beb8ab93b77785d4bab9c7f4",
+        "CBDB person 33705@2026-11-12": "989fad9844743e0cb4b9b693e7e108b68996b9a44188e64c92318beb644c0b82",
+        "CBDB person 94356@2026-11-12": "af1a699cdcbe5f141c8dedcc3252093d00e7c42a50861e4edb8ea05523026679"
       }
     }
   ]
