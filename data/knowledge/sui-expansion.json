@@ -81,7 +81,9 @@
       "type": "person",
       "name": "李德林",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "175331"
+      },
       "footprints": [],
       "claimIds": [
         "sux-founding-claim-ldl-courtesy",
@@ -133,7 +135,9 @@
       "type": "person",
       "name": "韩擒虎",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "432925"
+      },
       "footprints": [],
       "claimIds": [
         "sux-founding-claim-hqh-courtesy",
@@ -159,7 +163,9 @@
       "type": "person",
       "name": "贺若弼",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "466025"
+      },
       "footprints": [],
       "claimIds": [
         "sux-founding-claim-hrb-courtesy",
@@ -189,7 +195,9 @@
       "type": "person",
       "name": "史万岁",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "26423"
+      },
       "footprints": [],
       "claimIds": [
         "sux-founding-claim-swr-native",
@@ -204,7 +212,8 @@
         "sux-founding-claim-swr-bribe",
         "sux-founding-claim-swr-dahou",
         "sux-founding-claim-swr-yangsu",
-        "sux-founding-claim-swr-death"
+        "sux-founding-claim-swr-death",
+        "sux-founding-claim-swr-dahou-tj"
       ]
     },
     {
@@ -305,7 +314,30 @@
       "name": "尉迟迥起兵",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 114.4002,
+          "latitude": 36.2748,
+          "validTime": {
+            "originalText": "大象二年六月",
+            "start": {
+              "era": "CE",
+              "year": 580
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "大象元年=579年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-ye-cheng-position",
+            "sux-founding-claim-yr-zhou-ye"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-founding-claim-yr-ji-qibing",
         "sux-founding-claim-yr-zhou-qi",
@@ -352,7 +384,8 @@
         "sux-founding-claim-ls-su-zhongxuan",
         "sux-founding-claim-ls-tj-zhongxuan",
         "sux-founding-claim-ls-fendao",
-        "sux-founding-claim-ls-outcome"
+        "sux-founding-claim-ls-outcome",
+        "sux-founding-claim-ls-msz"
       ],
       "validTime": {
         "originalText": "开皇九年至十年",
@@ -410,7 +443,30 @@
       "name": "废太子勇",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 108.93719,
+          "latitude": 34.31799,
+          "validTime": {
+            "originalText": "开皇二十年十月",
+            "start": {
+              "era": "CE",
+              "year": 600
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "开皇元年=581年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "js-claim-geo-place-changan",
+            "sux-founding-claim-ft-return-zhuan"
+          ],
+          "nature": "location",
+          "sourceId": "chgis-tgaz"
+        }
+      ],
       "claimIds": [
         "sux-founding-claim-ft-ji",
         "sux-founding-claim-ft-gaojiong",
@@ -443,7 +499,30 @@
       "name": "隋文帝之崩",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 107.78555555555555,
+          "latitude": 34.67916666666667,
+          "validTime": {
+            "originalText": "仁寿四年七月",
+            "start": {
+              "era": "CE",
+              "year": 604
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "仁寿元年=601年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-renshou-gong-position",
+            "sux-founding-claim-rsg-wendi"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-founding-claim-wd-ji",
         "sux-founding-claim-wd-yizhao",
@@ -476,7 +555,30 @@
       "name": "汉王谅起兵",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 112.47122,
+          "latitude": 37.71472,
+          "validTime": {
+            "originalText": "仁寿四年",
+            "start": {
+              "era": "CE",
+              "year": 604
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "仁寿元年=601年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-taiyuan-position",
+            "sux-founding-claim-lr-zhuan-taiyuan"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-founding-claim-lr-ji",
         "sux-founding-claim-lr-qi",
@@ -511,8 +613,36 @@
       "type": "place",
       "name": "仁寿宫",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q15927430"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 107.78555555555555,
+          "latitude": 34.67916666666667,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-renshou-gong-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "601—604年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 601
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。",
+            "end": {
+              "era": "CE",
+              "year": 604
+            }
+          }
+        }
+      ],
       "claimIds": [
         "sux-founding-claim-rsg-ying",
         "sux-founding-claim-rsg-yangsu",
@@ -520,7 +650,8 @@
         "sux-founding-claim-rsg-xinggong",
         "sux-founding-claim-rsg-wendi",
         "sux-founding-claim-rsg-yangguang",
-        "sux-founding-claim-rsg-yuwenkai"
+        "sux-founding-claim-rsg-yuwenkai",
+        "sux-geo-claim-renshou-gong-position"
       ]
     },
     {
@@ -764,7 +895,34 @@
       "name": "营建大兴城",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 108.93719,
+          "latitude": 34.31799,
+          "validTime": {
+            "originalText": "开皇二年六月至三年三月",
+            "start": {
+              "era": "CE",
+              "year": 582
+            },
+            "end": {
+              "era": "CE",
+              "year": 583
+            },
+            "precision": "range",
+            "certainty": "certain",
+            "conversionBasis": "开皇元年=581年，按朔闰表核对，二年六月丙申当公历582年7月，三年三月丙辰当公历583年4月，仅保留年精度。"
+          },
+          "claimIds": [
+            "js-claim-geo-place-changan",
+            "sux-institutions-claim-dx-name"
+          ],
+          "nature": "location",
+          "sourceId": "chgis-tgaz"
+        }
+      ],
       "claimIds": [
         "sux-institutions-claim-dx-zhao",
         "sux-institutions-claim-dx-chuangzao",
@@ -801,7 +959,30 @@
       "name": "开广通渠",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 108.93719,
+          "latitude": 34.31799,
+          "validTime": {
+            "originalText": "开皇四年",
+            "start": {
+              "era": "CE",
+              "year": 584
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "开皇元年=581年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "js-claim-geo-place-changan",
+            "sux-institutions-claim-gt-shihuo"
+          ],
+          "nature": "location",
+          "sourceId": "chgis-tgaz"
+        }
+      ],
       "claimIds": [
         "sux-institutions-claim-gt-ji",
         "sux-institutions-claim-gt-guan",
@@ -832,7 +1013,30 @@
       "name": "开山阳渎",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.43625,
+          "latitude": 32.39117,
+          "validTime": {
+            "originalText": "开皇七年四月",
+            "start": {
+              "era": "CE",
+              "year": 587
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "开皇元年=581年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-yangzhou-position",
+            "sux-institutions-claim-sy-ji"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-institutions-claim-sy-ji",
         "sux-institutions-claim-sy-tj",
@@ -858,7 +1062,34 @@
       "name": "营建东都",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 112.59631,
+          "latitude": 34.73157,
+          "validTime": {
+            "originalText": "仁寿四年十一月至大业二年正月",
+            "start": {
+              "era": "CE",
+              "year": 604
+            },
+            "end": {
+              "era": "CE",
+              "year": 606
+            },
+            "precision": "range",
+            "certainty": "certain",
+            "conversionBasis": "仁寿元年=601年、大业元年=605年，按朔闰表核对，仁寿四年十一月整月在公历604年，大业二年正月当公历606年，仅保留年精度。"
+          },
+          "claimIds": [
+            "tk-claim-geo-luoyang",
+            "sux-institutions-claim-dd-zhao"
+          ],
+          "nature": "location",
+          "sourceId": "chgis-tgaz"
+        }
+      ],
       "claimIds": [
         "sux-institutions-claim-dd-zhao",
         "sux-institutions-claim-dd-ying",
@@ -1086,15 +1317,30 @@
       "type": "artifact",
       "name": "安济桥",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q551446"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 114.76325,
+          "latitude": 37.72016667,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-anji-bridge-position"
+          ],
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-institutions-claim-ab-1",
         "sux-institutions-claim-ab-2",
         "sux-institutions-claim-ab-3",
         "sux-institutions-claim-ab-4",
         "sux-institutions-claim-ab-5",
-        "sux-institutions-claim-ab-6"
+        "sux-institutions-claim-ab-6",
+        "sux-geo-claim-anji-bridge-position"
       ]
     },
     {
@@ -1105,7 +1351,9 @@
       "type": "person",
       "name": "长孙晟",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "31065"
+      },
       "footprints": [],
       "claimIds": [
         "sux-steppe-claim-zs-courtesy",
@@ -1128,7 +1376,9 @@
         "sux-steppe-claim-zs-607",
         "sux-steppe-claim-zs-death",
         "sux-steppe-claim-zs-yanmen",
-        "sux-steppe-claim-zs-posth"
+        "sux-steppe-claim-zs-posth",
+        "sux-geo-claim-zhangsun-sheng-birth",
+        "sux-geo-claim-zhangsun-sheng-death"
       ]
     },
     {
@@ -1189,7 +1439,9 @@
           ]
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "134635"
+      },
       "footprints": [],
       "claimIds": [
         "sux-steppe-claim-sb-parent",
@@ -1270,7 +1522,9 @@
           ]
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444909"
+      },
       "footprints": [],
       "claimIds": [
         "sux-steppe-claim-sh-accession",
@@ -1540,7 +1794,30 @@
       "name": "炀帝西巡与设西海四郡",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 100.45122,
+          "latitude": 38.92892,
+          "validTime": {
+            "originalText": "大业五年",
+            "start": {
+              "era": "CE",
+              "year": 609
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "大业元年=605年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-zhangye-position",
+            "sux-steppe-claim-zy-609"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-steppe-claim-xx-start",
         "sux-steppe-claim-xx-envoy",
@@ -1583,7 +1860,30 @@
       "name": "雁门之围",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 112.9571,
+          "latitude": 39.06477,
+          "validTime": {
+            "originalText": "大业十一年",
+            "start": {
+              "era": "CE",
+              "year": 615
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "大业元年=605年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-yanmen-position",
+            "sux-steppe-claim-ym-start2"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-steppe-claim-ym-start",
         "sux-steppe-claim-ym-start2",
@@ -1638,13 +1938,38 @@
       "type": "place",
       "name": "张掖",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q539323"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 100.45122,
+          "latitude": 38.92892,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-zhangye-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "609年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 609
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。"
+          }
+        }
+      ],
       "claimIds": [
         "sux-steppe-claim-zy-zhi",
         "sux-steppe-claim-zy-xian",
         "sux-steppe-claim-zy-hushi",
-        "sux-steppe-claim-zy-609"
+        "sux-steppe-claim-zy-609",
+        "sux-geo-claim-zhangye-position"
       ]
     },
     {
@@ -1672,14 +1997,39 @@
       "type": "place",
       "name": "雁门",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q1157514"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 112.9571,
+          "latitude": 39.06477,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-yanmen-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "615年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 615
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。"
+          }
+        }
+      ],
       "claimIds": [
         "sux-steppe-claim-ym-zhi",
         "sux-steppe-claim-ym-xian",
         "sux-steppe-claim-ym-pl-615",
         "sux-steppe-claim-ym-pl-tj",
-        "sux-steppe-claim-ym-pl-regret"
+        "sux-steppe-claim-ym-pl-regret",
+        "sux-geo-claim-yanmen-position"
       ]
     },
     {
@@ -1690,7 +2040,9 @@
       "type": "person",
       "name": "宇文述",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "173124"
+      },
       "footprints": [],
       "claimIds": [
         "sux-east-claim-ywsh-courtesy",
@@ -1720,7 +2072,9 @@
       "type": "person",
       "name": "来护儿",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "178574"
+      },
       "footprints": [],
       "claimIds": [
         "sux-east-claim-lhe-courtesy",
@@ -1796,7 +2150,9 @@
       "type": "person",
       "name": "陈稜",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "380528"
+      },
       "footprints": [],
       "claimIds": [
         "sux-east-claim-cl-courtesy",
@@ -1939,7 +2295,30 @@
       "name": "大业八年征高丽",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 125.7475,
+          "latitude": 39.016666666666666,
+          "validTime": {
+            "originalText": "大业八年",
+            "start": {
+              "era": "CE",
+              "year": 612
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "大业元年=605年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "mx-geo-claim-pyongyang-position",
+            "sux-east-claim-g612-edict"
+          ],
+          "nature": "location",
+          "sourceId": "mx-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-east-claim-g612-gather",
         "sux-east-claim-g612-edict",
@@ -1983,7 +2362,30 @@
       "name": "大业九年再征高丽",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 125.7475,
+          "latitude": 39.016666666666666,
+          "validTime": {
+            "originalText": "大业九年",
+            "start": {
+              "era": "CE",
+              "year": 613
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "大业元年=605年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "mx-geo-claim-pyongyang-position",
+            "sux-east-claim-g613-liao"
+          ],
+          "nature": "location",
+          "sourceId": "mx-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-east-claim-g613-draft",
         "sux-east-claim-g613-restore",
@@ -2190,7 +2592,9 @@
       "type": "person",
       "name": "李密",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30886"
+      },
       "footprints": [],
       "claimIds": [
         "sux-collapse-claim-lm-courtesy-sui",
@@ -2207,7 +2611,9 @@
         "sux-collapse-claim-lm-wei-appoint",
         "sux-collapse-claim-lm-tang-noble",
         "sux-collapse-claim-lm-death",
-        "sux-collapse-claim-lm-death-circ"
+        "sux-collapse-claim-lm-death-circ",
+        "sux-geo-claim-li-mi-birth",
+        "sux-geo-claim-li-mi-death"
       ]
     },
     {
@@ -2218,7 +2624,9 @@
       "type": "person",
       "name": "翟让",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444864"
+      },
       "footprints": [],
       "claimIds": [
         "sux-collapse-claim-zr-native",
@@ -2265,7 +2673,9 @@
       "type": "person",
       "name": "宇文化及",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "173126"
+      },
       "footprints": [],
       "claimIds": [
         "sux-collapse-claim-yh-father",
@@ -2314,7 +2724,9 @@
       "type": "person",
       "name": "裴虔通",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "380601"
+      },
       "footprints": [],
       "claimIds": [
         "sux-collapse-claim-pq-native",
@@ -2391,7 +2803,9 @@
       "type": "person",
       "name": "虞世基",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "22792"
+      },
       "footprints": [],
       "claimIds": [
         "sux-collapse-claim-ys-courtesy",
@@ -2536,7 +2950,30 @@
       "name": "炀帝三幸江都",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.43625,
+          "latitude": 32.39117,
+          "validTime": {
+            "originalText": "大业十二年七月",
+            "start": {
+              "era": "CE",
+              "year": 616
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "大业元年=605年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-jiangdu-position",
+            "sux-collapse-claim-j16-go"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-collapse-claim-j16-go",
         "sux-collapse-claim-j16-minxiang",
@@ -2660,7 +3097,30 @@
       "name": "江都之变",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.43625,
+          "latitude": 32.39117,
+          "validTime": {
+            "originalText": "义宁二年三月",
+            "start": {
+              "era": "CE",
+              "year": 618
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "义宁元年=617年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-jiangdu-position",
+            "sux-collapse-claim-c-night"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-collapse-claim-c-cause",
         "sux-collapse-claim-c-plot",
@@ -2733,7 +3193,30 @@
       "name": "偃师之战",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 112.77955,
+          "latitude": 34.72296,
+          "validTime": {
+            "originalText": "武德元年九月",
+            "start": {
+              "era": "CE",
+              "year": 618
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "武德元年=618年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-yanshi-position",
+            "sux-collapse-claim-y-days"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-collapse-claim-y-cause",
         "sux-collapse-claim-y-debate",
@@ -2804,7 +3287,30 @@
       "name": "宇文化及败亡",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 115.98333333333,
+          "latitude": 36.45,
+          "validTime": {
+            "originalText": "武德二年",
+            "start": {
+              "era": "CE",
+              "year": 619
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "武德元年=618年，按年号序数换算，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-liaocheng-position",
+            "sux-collapse-claim-e-shentong"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-collapse-claim-e-weizhou",
         "sux-collapse-claim-e-shentong",
@@ -2857,15 +3363,44 @@
       "type": "place",
       "name": "江都",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q57906"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.43625,
+          "latitude": 32.39117,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-jiangdu-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "616—618年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 616
+            },
+            "precision": "range",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。",
+            "end": {
+              "era": "CE",
+              "year": 618
+            }
+          }
+        }
+      ],
       "claimIds": [
         "sux-collapse-claim-jd-geo",
         "sux-collapse-claim-jd-gong",
         "sux-collapse-claim-jd-first",
         "sux-collapse-claim-jd-second",
         "sux-collapse-claim-jd-rank",
-        "sux-collapse-claim-jd-third"
+        "sux-collapse-claim-jd-third",
+        "sux-geo-claim-jiangdu-position"
       ]
     },
     {
@@ -2876,7 +3411,9 @@
       "type": "person",
       "name": "薛举",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444796"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-xj-native",
@@ -2897,7 +3434,8 @@
         "sux-warlords-claim-xj-posthumous",
         "sux-warlords-claim-xj-posthumous-x",
         "sux-warlords-claim-xj-death-t",
-        "sux-warlords-claim-xj-posthumous-t"
+        "sux-warlords-claim-xj-posthumous-t",
+        "sux-geo-claim-xue-ju-death"
       ]
     },
     {
@@ -2915,7 +3453,9 @@
           ]
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444795"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-rg-kin",
@@ -2927,7 +3467,8 @@
         "sux-warlords-claim-rg-qianshui",
         "sux-warlords-claim-rg-surrender",
         "sux-warlords-claim-rg-surrender-x",
-        "sux-warlords-claim-rg-death-t"
+        "sux-warlords-claim-rg-death-t",
+        "sux-geo-claim-xue-rengao-death"
       ]
     },
     {
@@ -2968,7 +3509,9 @@
       "type": "person",
       "name": "刘武周",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444800"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-lw-native",
@@ -2983,7 +3526,8 @@
         "sux-warlords-claim-lw-vs-tang",
         "sux-warlords-claim-lw-death",
         "sux-warlords-claim-lw-death-x",
-        "sux-warlords-claim-lw-flee-t"
+        "sux-warlords-claim-lw-flee-t",
+        "sux-geo-claim-liu-wuzhou-death"
       ]
     },
     {
@@ -2994,7 +3538,9 @@
       "type": "person",
       "name": "梁师都",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444852"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-lsd-native",
@@ -3008,7 +3554,8 @@
         "sux-warlords-claim-lsd-tang",
         "sux-warlords-claim-lsd-liuwuzhou",
         "sux-warlords-claim-lsd-fall",
-        "sux-warlords-claim-lsd-fall-x"
+        "sux-warlords-claim-lsd-fall-x",
+        "sux-geo-claim-liang-shidu-death"
       ]
     },
     {
@@ -3019,7 +3566,9 @@
       "type": "person",
       "name": "萧铣",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444814"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-xx-lineage",
@@ -3038,7 +3587,9 @@
         "sux-warlords-claim-xx-gai",
         "sux-warlords-claim-xx-gai-x",
         "sux-warlords-claim-xx-fall",
-        "sux-warlords-claim-xx-fall-x"
+        "sux-warlords-claim-xx-fall-x",
+        "sux-geo-claim-xiao-xian-birth",
+        "sux-geo-claim-xiao-xian-death"
       ]
     },
     {
@@ -3049,7 +3600,9 @@
       "type": "person",
       "name": "杜伏威",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "380632"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-df-native",
@@ -3075,7 +3628,9 @@
       "type": "person",
       "name": "辅公祏",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444823"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-fg-native",
@@ -3089,7 +3644,8 @@
         "sux-warlords-claim-fg-fall",
         "sux-warlords-claim-fg-fall-x",
         "sux-warlords-claim-fg-rebel-t",
-        "sux-warlords-claim-fg-fall-t"
+        "sux-warlords-claim-fg-fall-t",
+        "sux-geo-claim-fu-gongshi-death"
       ]
     },
     {
@@ -3100,7 +3656,9 @@
       "type": "person",
       "name": "李子通",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444833"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-lz-native",
@@ -3112,7 +3670,8 @@
         "sux-warlords-claim-lz-vs-shen",
         "sux-warlords-claim-lz-fall",
         "sux-warlords-claim-lz-fall-x",
-        "sux-warlords-claim-lz-emperor-t"
+        "sux-warlords-claim-lz-emperor-t",
+        "sux-geo-claim-li-zitong-death"
       ]
     },
     {
@@ -3136,7 +3695,8 @@
         "sux-warlords-claim-ls-xunzhou-x",
         "sux-warlords-claim-ls-death",
         "sux-warlords-claim-ls-death-x",
-        "sux-warlords-claim-ls-xunzhou-t"
+        "sux-warlords-claim-ls-xunzhou-t",
+        "sux-warlords-claim-ls-rise-tj"
       ]
     },
     {
@@ -3147,7 +3707,9 @@
       "type": "person",
       "name": "沈法兴",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444828"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-sf-native",
@@ -3159,7 +3721,8 @@
         "sux-warlords-claim-sf-fall",
         "sux-warlords-claim-sf-fall-x",
         "sux-warlords-claim-sf-liang-t",
-        "sux-warlords-claim-sf-fall-t"
+        "sux-warlords-claim-sf-fall-t",
+        "sux-geo-claim-shen-faxing-death"
       ]
     },
     {
@@ -3170,7 +3733,9 @@
       "type": "person",
       "name": "罗艺",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "380390"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-ly-courtesy",
@@ -3196,7 +3761,9 @@
       "type": "person",
       "name": "高开道",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "379794"
+      },
       "footprints": [],
       "claimIds": [
         "sux-warlords-claim-gk-native",
@@ -3364,7 +3931,8 @@
         "sux-warlords-claim-xx-capital-x",
         "sux-warlords-claim-xx-ruler",
         "sux-warlords-claim-xx-span",
-        "sux-warlords-claim-xx-span-x"
+        "sux-warlords-claim-xx-span-x",
+        "sux-warlords-claim-xx-era-tj"
       ],
       "validTime": {
         "originalText": "大业十三年至武德四年",
@@ -3518,7 +4086,9 @@
       "type": "person",
       "name": "颜之推",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32426"
+      },
       "footprints": [],
       "claimIds": [
         "sux-culture-claim-yz-courtesy",
@@ -3654,7 +4224,9 @@
       "type": "person",
       "name": "牛弘",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32044"
+      },
       "footprints": [],
       "claimIds": [
         "sux-culture-claim-nh-courtesy",
@@ -3668,7 +4240,10 @@
         "sux-culture-claim-nh-noble",
         "sux-culture-claim-nh-death",
         "sux-culture-claim-nh-posth",
-        "sux-culture-claim-nh-works"
+        "sux-culture-claim-nh-works",
+        "sux-culture-claim-nh-works-bs",
+        "sux-geo-claim-niu-hong-birth",
+        "sux-geo-claim-niu-hong-death"
       ]
     },
     {
@@ -3679,7 +4254,9 @@
       "type": "person",
       "name": "薛道衡",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "18767"
+      },
       "footprints": [],
       "claimIds": [
         "sux-culture-claim-xdh-courtesy",
@@ -3694,7 +4271,8 @@
         "sux-culture-claim-xdh-xiangzhou",
         "sux-culture-claim-xdh-song",
         "sux-culture-claim-xdh-death",
-        "sux-culture-claim-xdh-works"
+        "sux-culture-claim-xdh-works",
+        "sux-culture-claim-xdh-early-bs"
       ]
     },
     {
@@ -3705,7 +4283,9 @@
       "type": "person",
       "name": "卢思道",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "31534"
+      },
       "footprints": [],
       "claimIds": [
         "sux-culture-claim-lsd-courtesy",
@@ -3718,7 +4298,9 @@
         "sux-culture-claim-lsd-wuyang",
         "sux-culture-claim-lsd-kaihuang",
         "sux-culture-claim-lsd-liuqing",
-        "sux-culture-claim-lsd-death"
+        "sux-culture-claim-lsd-death",
+        "sux-culture-claim-lsd-works",
+        "sux-culture-claim-lsd-works-bs"
       ]
     },
     {
@@ -3747,7 +4329,9 @@
         "sux-culture-claim-zy-death-bz",
         "sux-culture-claim-zy-works",
         "sux-culture-claim-zy-yangdi",
-        "sux-culture-claim-zy-fanwei"
+        "sux-culture-claim-zy-fanwei",
+        "sux-culture-claim-zy-jingming-xu",
+        "sux-culture-claim-zy-jingming-bz"
       ]
     },
     {
@@ -3777,7 +4361,9 @@
       "type": "person",
       "name": "巢元方",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "10013"
+      },
       "footprints": [],
       "claimIds": [
         "sux-culture-claim-cyf-xu",
@@ -3805,7 +4391,8 @@
         "sux-culture-claim-wb-sukui",
         "sux-culture-claim-wb-predict",
         "sux-culture-claim-wb-death",
-        "sux-culture-claim-wb-pingyu"
+        "sux-culture-claim-wb-pingyu",
+        "sux-culture-claim-wb-yuepu-bs"
       ]
     },
     {
@@ -4034,7 +4621,34 @@
       "name": "仁寿分送舍利建塔",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 107.78555555555555,
+          "latitude": 34.67916666666667,
+          "validTime": {
+            "originalText": "仁寿元年至二年",
+            "start": {
+              "era": "CE",
+              "year": 601
+            },
+            "end": {
+              "era": "CE",
+              "year": 602
+            },
+            "precision": "range",
+            "certainty": "certain",
+            "conversionBasis": "仁寿元年=601年，按年号序数换算；《广弘明集》载仁寿元年六月十三日立舍利塔诏及仁寿二年正月二十三日复分布五十一州，仅保留年精度。"
+          },
+          "claimIds": [
+            "sux-geo-claim-renshou-gong-position",
+            "sux-culture-claim-rs-wangshao"
+          ],
+          "nature": "location",
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-culture-claim-rs-jiyao",
         "sux-culture-claim-rs-zhao",
@@ -4224,12 +4838,37 @@
       "type": "place",
       "name": "邺城",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q1274372"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 114.4002,
+          "latitude": 36.2748,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-ye-cheng-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "580年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 580
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。"
+          }
+        }
+      ],
       "claimIds": [
         "sux-founding-claim-ye-zhou",
         "sux-founding-claim-ye-hui",
-        "sux-founding-claim-ye-gaojiong"
+        "sux-founding-claim-ye-gaojiong",
+        "sux-geo-claim-ye-cheng-position"
       ]
     },
     {
@@ -4279,12 +4918,27 @@
       "type": "place",
       "name": "秦州",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q164397"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 105.7202,
+          "latitude": 34.58309,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-qinzhou-position"
+          ],
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-warlords-claim-qz-1",
         "sux-warlords-claim-qz-2",
-        "sux-warlords-claim-qz-3"
+        "sux-warlords-claim-qz-3",
+        "sux-geo-claim-qinzhou-position"
       ]
     },
     {
@@ -4295,12 +4949,27 @@
       "type": "place",
       "name": "渔阳",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q1205847"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 117.40139,
+          "latitude": 40.04428,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-yuyang-position"
+          ],
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-warlords-claim-yy-1",
         "sux-warlords-claim-yy-2",
-        "sux-warlords-claim-yy-3"
+        "sux-warlords-claim-yy-3",
+        "sux-geo-claim-yuyang-position"
       ]
     },
     {
@@ -4327,12 +4996,27 @@
       "type": "place",
       "name": "洺州",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q1332278"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 114.48889,
+          "latitude": 36.77667,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-mingzhou-position"
+          ],
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-refine2-claim-mz-qianxia-jiu",
         "sux-refine2-claim-mz-qianxia-xin",
-        "sux-refine2-claim-mz-sanzhong"
+        "sux-refine2-claim-mz-sanzhong",
+        "sux-geo-claim-mingzhou-position"
       ]
     },
     {
@@ -4388,12 +5072,37 @@
       "type": "place",
       "name": "偃师",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q1337479"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 112.77955,
+          "latitude": 34.72296,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-yanshi-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "618年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 618
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。"
+          }
+        }
+      ],
       "claimIds": [
         "sux-collapse-claim-ysh-limi",
         "sux-collapse-claim-ysh-fall",
-        "sux-collapse-claim-ysh-take"
+        "sux-collapse-claim-ysh-take",
+        "sux-geo-claim-yanshi-position"
       ]
     },
     {
@@ -4404,12 +5113,37 @@
       "type": "place",
       "name": "聊城",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q373564"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 115.98333333333,
+          "latitude": 36.45,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-liaocheng-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "619年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 619
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。"
+          }
+        }
+      ],
       "claimIds": [
         "sux-collapse-claim-lc-huaji",
         "sux-collapse-claim-lc-shentong",
-        "sux-collapse-claim-lc-dou"
+        "sux-collapse-claim-lc-dou",
+        "sux-geo-claim-liaocheng-position"
       ]
     },
     {
@@ -4443,7 +5177,8 @@
         "sux-east-claim-gj-brother",
         "sux-east-claim-gj-lhe",
         "sux-east-claim-gj-invest",
-        "sux-east-claim-gj-death"
+        "sux-east-claim-gj-death",
+        "sux-east-claim-gj-death-tj"
       ]
     },
     {
@@ -4471,13 +5206,28 @@
       "type": "place",
       "name": "毗陵",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q57970"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 119.96916666666667,
+          "latitude": 31.812166666666666,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-piling-position"
+          ],
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "sux-warlords-claim-pl-1",
         "sux-warlords-claim-pl-2",
         "sux-warlords-claim-pl-3",
-        "sux-warlords-claim-pl-4"
+        "sux-warlords-claim-pl-4",
+        "sux-geo-claim-piling-position"
       ]
     },
     {
@@ -4520,12 +5270,15 @@
       "type": "division",
       "name": "西海郡",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "wikidata": "Q10885263"
+      },
       "footprints": [],
       "claimIds": [
         "sux-steppe-claim-xh-zhi",
         "sux-steppe-claim-xh-ji",
-        "sux-steppe-claim-xh-83"
+        "sux-steppe-claim-xh-83",
+        "sux-geo-claim-sux-division-xihai-position"
       ]
     },
     {
@@ -5610,7 +6363,7 @@
     {
       "id": "sux-founding-claim-swr-dahou",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-founding-v1",
       "subjectId": "sux-person-shi-wansui",
       "statement": "《隋书·史万岁传》记开皇末达头可汗入塞，万岁率柱国张定和、大将军李药王、杨义臣等出塞，至大斤山与突厥军相遇，达头闻其为敦煌戍卒史万岁而惧，引去，万岁追百余里，大破之；《隋书·高祖纪下》记开皇十九年四月，遣行军总管史万岁击破达头可汗。",
@@ -5624,9 +6377,9 @@
         "sux-founding-evidence-swr-dahou-2",
         "sux-founding-evidence-swr-dahou-3"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《资治通鉴·隋纪三》把史万岁出塞至大斤山一战系于开皇二十年四月，与《高祖纪下》十九年四月不同。",
       "validTime": {
         "originalText": "开皇十九年四月",
         "start": {
@@ -8583,7 +9336,7 @@
     {
       "id": "sux-founding-claim-ls-ji-xunfu",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-founding-v1",
       "subjectId": "sux-event-lingnan-submission",
       "statement": "《隋书·高祖纪下》记开皇十年八月壬申，遣柱国、襄阳郡公韦洸，上开府、东莱郡公王景，并持节巡抚岭南，百越皆服。",
@@ -8594,9 +9347,9 @@
       "evidenceIds": [
         "sux-founding-evidence-ls-ji-xunfu-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《隋书·慕容三藏传》记韦洸开皇九年已在广州中流矢而卒，与此不同。",
       "validTime": {
         "originalText": "开皇十年八月",
         "start": {
@@ -22106,7 +22859,7 @@
     {
       "id": "sux-east-claim-ywsh-xuangan",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-east-v1",
       "subjectId": "sux-person-yuwen-shu",
       "statement": "《隋书·宇文述传》记杨玄感起兵，炀帝召宇文述班师，令他驰驿赴河阳发诸郡兵讨玄感；述与来护儿列阵当其前，遣屈突通以奇兵击其后，在阌乡皇天原大破玄感军，斩玄感，传首行在所。",
@@ -22123,14 +22876,14 @@
         "sux-east-evidence-ywsh-xuangan-2",
         "sux-east-evidence-ywsh-xuangan-3"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": ""
+      "qualifiers": "《隋书·杨玄感传》记玄感令弟积善杀己，与此不同。"
     },
     {
       "id": "sux-east-claim-ywsh-xuangan-benji",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-east-v1",
       "subjectId": "sux-person-yuwen-shu",
       "statement": "《隋书·炀帝纪下》记大业九年八月壬寅，左翊卫大将军宇文述等在阌乡击破杨玄感，斩之，余党全部平定。",
@@ -22142,9 +22895,9 @@
       "evidenceIds": [
         "sux-east-evidence-ywsh-xuangan-benji-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《隋书·杨玄感传》记玄感令弟积善杀己，与此不同。",
       "validTime": {
         "originalText": "大业九年八月",
         "start": {
@@ -25303,7 +26056,7 @@
     {
       "id": "sux-east-claim-gj-death",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-east-v1",
       "subjectId": "sux-person-gao-jianwu",
       "statement": "《旧唐书·东夷传·高丽》记贞观十六年，西部大人盖苏文领兵入王宫杀建武，立建武之弟大阳的儿子藏为王。",
@@ -25314,9 +26067,9 @@
       "evidenceIds": [
         "sux-east-evidence-gj-death-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《资治通鉴·唐纪十二》作东部大人泉盖苏文，与此不同。",
       "validTime": {
         "originalText": "贞观十六年",
         "start": {
@@ -26727,9 +27480,9 @@
       "evidenceIds": [
         "sux-collapse-evidence-lm-death-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "CBDB 记其卒于618年，与此不同。",
       "validTime": {
         "originalText": "武德元年十二月庚子",
         "start": {
@@ -34521,7 +35274,7 @@
     {
       "id": "sux-warlords-claim-xx-era",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-warlords-v1",
       "subjectId": "sux-polity-liang-xiao-xian",
       "statement": "《旧唐书·萧铣传》记萧铣自称梁王时建元为凤鸣。",
@@ -34532,9 +35285,9 @@
       "evidenceIds": [
         "sux-warlords-evidence-xx-era-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《资治通鉴·隋纪八》作改元鸣凤，与此不同。",
       "property": "eraName",
       "value": {
         "valueType": "text",
@@ -34544,7 +35297,7 @@
     {
       "id": "sux-warlords-claim-xx-era-x",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-warlords-v1",
       "subjectId": "sux-polity-liang-xiao-xian",
       "statement": "《新唐书·萧铣传》记萧铣自称梁王时建元为凤鸣。",
@@ -34555,9 +35308,9 @@
       "evidenceIds": [
         "sux-warlords-evidence-xx-era-x-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《资治通鉴·隋纪八》作改元鸣凤，与此不同。",
       "property": "eraName",
       "value": {
         "valueType": "text",
@@ -36029,7 +36782,7 @@
     {
       "id": "sux-warlords-claim-ls-rise-x",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-warlords-v1",
       "subjectId": "sux-person-lin-shihong",
       "statement": "《新唐书·林士弘传》记林士弘隋季与同乡操师乞起事，师乞自号元兴王，建元天成，大业十二年据豫章，以士弘为大将军。",
@@ -36041,9 +36794,9 @@
         "sux-warlords-evidence-ls-rise-x-1",
         "sux-warlords-evidence-ls-rise-x-2"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《资治通鉴·隋纪七》作建元始兴，与此不同。",
       "validTime": {
         "originalText": "大业十二年",
         "start": {
@@ -39951,7 +40704,7 @@
     {
       "id": "sux-culture-claim-wb-yuepu",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-culture-v1",
       "subjectId": "sux-person-wan-baochang",
       "statement": "《隋书·艺术传》记万宝常撰《乐谱》六十四卷，论八音旋相为宫之法、改弦移柱之变，为八十四调、一百四十四律，变化终于一千八百声。",
@@ -39961,9 +40714,9 @@
         "sux-culture-evidence-wb-yuepu-1",
         "sux-culture-evidence-wb-yuepu-2"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": ""
+      "qualifiers": "《北史·艺术传》作一百四十律，与此不同。"
     },
     {
       "id": "sux-culture-claim-wb-sukui",
@@ -40998,7 +41751,7 @@
     {
       "id": "sux-culture-claim-nh-works",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-culture-v1",
       "subjectId": "sux-person-niu-hong",
       "statement": "《隋书·牛弘传》记牛弘有文集十三卷行于世。",
@@ -41007,9 +41760,9 @@
       "evidenceIds": [
         "sux-culture-evidence-nh-works-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": ""
+      "qualifiers": "《北史·牛弘传》作十二卷，与此不同。"
     },
     {
       "id": "sux-culture-claim-xs-zhi",
@@ -41337,12 +42090,11 @@
       "updatedAt": "2026-11-11T08:00:00Z",
       "importBatchId": "sux-culture-v1",
       "subjectId": "sux-person-lu-sidao",
-      "statement": "《隋书·卢思道传》记卢思道卒于京师，年五十二，高祖甚惜之，遣使吊祭；有集三十卷行于时。",
+      "statement": "《隋书·卢思道传》记卢思道卒于京师，年五十二，高祖甚惜之，遣使吊祭。",
       "kind": "source_record",
       "relatedIds": [],
       "evidenceIds": [
-        "sux-culture-evidence-lsd-death-1",
-        "sux-culture-evidence-lsd-death-2"
+        "sux-culture-evidence-lsd-death-1"
       ],
       "certainty": "certain",
       "reviewStatus": "draft",
@@ -41398,7 +42150,7 @@
     {
       "id": "sux-culture-claim-xdh-early",
       "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
       "importBatchId": "sux-culture-v1",
       "subjectId": "sux-person-xue-daoheng",
       "statement": "《隋书·薛道衡传》记薛道衡六岁而孤，专精好学，十三岁讲《左氏传》，见子产相郑之功，作《国侨赞》，颇有词致，见者奇之。",
@@ -41408,9 +42160,9 @@
         "sux-culture-evidence-xdh-early-1",
         "sux-culture-evidence-xdh-early-2"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": ""
+      "qualifiers": "《北史·薛道衡传》作十岁，与此不同。"
     },
     {
       "id": "sux-culture-claim-xdh-qi",
@@ -49698,6 +50450,1170 @@
         "certainty": "certain",
         "conversionBasis": "传文此段上承“四年”，故为武德四年；武德元年=618年，按年号序数换算，仅保留年精度。"
       }
+    },
+    {
+      "id": "sux-founding-claim-ls-msz",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-founding-v1",
+      "subjectId": "sux-event-lingnan-submission",
+      "statement": "《隋书·慕容三藏传》记开皇九年岭南酋长王仲宣起兵围广州，诏柱国、襄阳公韦洸为行军总管，慕容三藏为副；至广州交战，韦洸中流矢而卒。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cliopatria-cc8200240151b318"
+      ],
+      "evidenceIds": [
+        "sux-founding-evidence-ls-msz-1",
+        "sux-founding-evidence-ls-msz-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《资治通鉴·隋纪一》把王仲宣围广州、韦洸中流矢卒系于开皇十年；《隋书·高祖纪下》记开皇十年八月仍遣韦洸巡抚岭南。",
+      "validTime": {
+        "originalText": "开皇九年",
+        "start": {
+          "era": "CE",
+          "year": 589
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "开皇元年=581年，九年=589年，按年号序数换算，仅保留年精度。"
+      }
+    },
+    {
+      "id": "sux-founding-claim-swr-dahou-tj",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-founding-v1",
+      "subjectId": "sux-person-shi-wansui",
+      "statement": "《资治通鉴·隋纪三》记开皇二十年四月壬戌达头可汗犯塞，诏晋王广、杨素出灵武道，汉王谅、史万岁出马邑道；史万岁出塞至大斤山与突厥相遇。",
+      "kind": "source_record",
+      "relatedIds": [
+        "sux-person-datou",
+        "cliopatria-cc8200240151b318"
+      ],
+      "evidenceIds": [
+        "sux-founding-evidence-swr-dahou-tj-1",
+        "sux-founding-evidence-swr-dahou-tj-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《隋书·高祖纪下》记开皇十九年四月遣史万岁击破达头可汗，与此系年不同。",
+      "validTime": {
+        "originalText": "开皇二十年四月",
+        "start": {
+          "era": "CE",
+          "year": 600
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "开皇元年=581年，二十年=600年，按年号序数换算，仅保留年精度。"
+      }
+    },
+    {
+      "id": "sux-warlords-claim-ls-rise-tj",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-warlords-v1",
+      "subjectId": "sux-person-lin-shihong",
+      "statement": "《资治通鉴·隋纪七》记鄱阳人操师乞自称元兴王，建元始兴，攻陷豫章郡，以同乡林士弘为大将军。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cliopatria-cc8200240151b318"
+      ],
+      "evidenceIds": [
+        "sux-warlords-evidence-ls-rise-tj-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《新唐书·林士弘传》作建元天成，与此不同。",
+      "validTime": {
+        "originalText": "大业十二年",
+        "start": {
+          "era": "CE",
+          "year": 616
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "大业元年=605年，十二年=616年，按年号序数换算，仅保留年精度。"
+      }
+    },
+    {
+      "id": "sux-warlords-claim-xx-era-tj",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-warlords-v1",
+      "subjectId": "sux-polity-liang-xiao-xian",
+      "statement": "《资治通鉴·隋纪八》记萧铣筑坛燔燎，自称梁王，改元鸣凤。",
+      "kind": "source_record",
+      "relatedIds": [
+        "sux-person-xiao-xian"
+      ],
+      "evidenceIds": [
+        "sux-warlords-evidence-xx-era-tj-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·萧铣传》《新唐书·萧铣传》作凤鸣，与此不同。",
+      "property": "eraName",
+      "value": {
+        "valueType": "text",
+        "text": "鸣凤"
+      },
+      "validTime": {
+        "originalText": "大业十三年十月",
+        "start": {
+          "era": "CE",
+          "year": 617
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "大业元年=605年，十三年=617年，按年号序数换算，仅保留年精度。"
+      }
+    },
+    {
+      "id": "sux-east-claim-xg-death-zhuan",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-east-v1",
+      "subjectId": "st-person-yang-xuangan",
+      "statement": "《隋书·杨玄感传》记杨玄感兵败，自知不免，令弟积善杀己，积善抽刀斫杀他后自刺不死，被追兵所执。",
+      "kind": "source_record",
+      "relatedIds": [
+        "st-event-yang-xuangan-rebellion"
+      ],
+      "evidenceIds": [
+        "sux-east-evidence-xg-death-zhuan-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《隋书·宇文述传》《隋书·炀帝纪下》记宇文述等斩杨玄感，与此不同。"
+    },
+    {
+      "id": "sux-east-claim-gj-death-tj",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-east-v1",
+      "subjectId": "sux-person-gao-jianwu",
+      "statement": "《资治通鉴·唐纪十二》记营州都督张俭奏报，高丽东部大人泉盖苏文弑其王武。",
+      "kind": "source_record",
+      "relatedIds": [
+        "cliopatria-f1cab7e9ccbe758f"
+      ],
+      "evidenceIds": [
+        "sux-east-evidence-gj-death-tj-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《旧唐书·东夷传·高丽》作西部大人盖苏文，与此不同。"
+    },
+    {
+      "id": "sux-culture-claim-zy-jingming-xu",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "subjectId": "sux-person-zhiyi",
+      "statement": "《续高僧传·智顗传》记智顗著《净名疏》，至《佛道品》有三十七卷。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sux-culture-evidence-zy-jingming-xu-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《隋天台智者大师别传》作二十八卷，与此不同。"
+    },
+    {
+      "id": "sux-culture-claim-zy-jingming-bz",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "subjectId": "sux-person-zhiyi",
+      "statement": "《隋天台智者大师别传》记智顗奉敕撰《净名经疏》，至《佛道品》为二十八卷。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sux-culture-evidence-zy-jingming-bz-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《续高僧传·智顗传》作三十七卷，与此不同。"
+    },
+    {
+      "id": "sux-culture-claim-nh-works-bs",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "subjectId": "sux-person-niu-hong",
+      "statement": "《北史·牛弘传》记牛弘有文集十二卷行于世。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sux-culture-evidence-nh-works-bs-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《隋书·牛弘传》作十三卷，与此不同。"
+    },
+    {
+      "id": "sux-culture-claim-xdh-early-bs",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "subjectId": "sux-person-xue-daoheng",
+      "statement": "《北史·薛道衡传》记薛道衡十岁讲《左传》，见子产相郑之功，作《国侨赞》。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sux-culture-evidence-xdh-early-bs-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《隋书·薛道衡传》作十三岁，与此不同。"
+    },
+    {
+      "id": "sux-culture-claim-wb-yuepu-bs",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "subjectId": "sux-person-wan-baochang",
+      "statement": "《北史·艺术传》记万宝常所论为八十四调、一百四十律，变化终于一千八百声。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sux-culture-evidence-wb-yuepu-bs-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《隋书·艺术传》作一百四十四律，与此不同。"
+    },
+    {
+      "id": "sux-culture-claim-lsd-works",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "subjectId": "sux-person-lu-sidao",
+      "statement": "《隋书·卢思道传》记卢思道有集三十卷行于时。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sux-culture-evidence-lsd-works-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《北史·卢思道传》作集二十卷，与此不同。"
+    },
+    {
+      "id": "sux-culture-claim-lsd-works-bs",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "subjectId": "sux-person-lu-sidao",
+      "statement": "《北史·卢思道传》记卢思道有集二十卷行于世。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "evidenceIds": [
+        "sux-culture-evidence-lsd-works-bs-1"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "《隋书·卢思道传》作三十卷，与此不同。"
+    },
+    {
+      "id": "sux-geo-claim-zhangsun-sheng-birth",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-zhangsun-sheng",
+      "statement": "CBDB 记长孙晟生于552年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 552",
+        "start": {
+          "era": "CE",
+          "year": 552
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 552",
+          "start": {
+            "era": "CE",
+            "year": 552
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-zhangsun-sheng-birth-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-zhangsun-sheng-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-zhangsun-sheng",
+      "statement": "CBDB 记长孙晟卒于609年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 609",
+        "start": {
+          "era": "CE",
+          "year": 609
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 609",
+          "start": {
+            "era": "CE",
+            "year": 609
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-zhangsun-sheng-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-li-mi-birth",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-li-mi",
+      "statement": "CBDB 记李密生于582年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 582（開皇二年）",
+        "start": {
+          "era": "CE",
+          "year": 582
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 582（開皇二年）",
+          "start": {
+            "era": "CE",
+            "year": 582
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-li-mi-birth-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-li-mi-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-li-mi",
+      "statement": "CBDB 记李密卒于618年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "qualifiers": "与《旧唐书·高祖纪》作619年的记载不同，并列不裁定。",
+      "validTime": {
+        "originalText": "CBDB YearDeath 618（武德元年）",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 618（武德元年）",
+          "start": {
+            "era": "CE",
+            "year": 618
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-li-mi-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-xue-ju-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-xue-ju",
+      "statement": "CBDB 记薛举卒于618年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 618（武德元年）",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 618（武德元年）",
+          "start": {
+            "era": "CE",
+            "year": 618
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-xue-ju-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-xue-rengao-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-xue-rengao",
+      "statement": "CBDB 记薛仁杲卒于618年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 618（武德元年）",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 618（武德元年）",
+          "start": {
+            "era": "CE",
+            "year": 618
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-xue-rengao-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-liu-wuzhou-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-liu-wuzhou",
+      "statement": "CBDB 记刘武周卒于622年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 622（武德五年）",
+        "start": {
+          "era": "CE",
+          "year": 622
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 622（武德五年）",
+          "start": {
+            "era": "CE",
+            "year": 622
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-liu-wuzhou-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-liang-shidu-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-liang-shidu",
+      "statement": "CBDB 记梁师都卒于628年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 628（貞觀二年）",
+        "start": {
+          "era": "CE",
+          "year": 628
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 628（貞觀二年）",
+          "start": {
+            "era": "CE",
+            "year": 628
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-liang-shidu-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-xiao-xian-birth",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-xiao-xian",
+      "statement": "CBDB 记萧铣生于583年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 583（開皇三年）",
+        "start": {
+          "era": "CE",
+          "year": 583
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 583（開皇三年）",
+          "start": {
+            "era": "CE",
+            "year": 583
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-xiao-xian-birth-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-xiao-xian-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-xiao-xian",
+      "statement": "CBDB 记萧铣卒于621年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 621（武德四年）",
+        "start": {
+          "era": "CE",
+          "year": 621
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 621（武德四年）",
+          "start": {
+            "era": "CE",
+            "year": 621
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-xiao-xian-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-fu-gongshi-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-fu-gongshi",
+      "statement": "CBDB 记辅公祏卒于624年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 624（武德七年）",
+        "start": {
+          "era": "CE",
+          "year": 624
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 624（武德七年）",
+          "start": {
+            "era": "CE",
+            "year": 624
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-fu-gongshi-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-li-zitong-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-li-zitong",
+      "statement": "CBDB 记李子通卒于621年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 621（武德四年）",
+        "start": {
+          "era": "CE",
+          "year": 621
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 621（武德四年）",
+          "start": {
+            "era": "CE",
+            "year": 621
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-li-zitong-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-shen-faxing-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-shen-faxing",
+      "statement": "CBDB 记沈法兴卒于620年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 620（武德三年）",
+        "start": {
+          "era": "CE",
+          "year": 620
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 620（武德三年）",
+          "start": {
+            "era": "CE",
+            "year": 620
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-shen-faxing-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-niu-hong-birth",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-niu-hong",
+      "statement": "CBDB 记牛弘生于545年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearBirth 545",
+        "start": {
+          "era": "CE",
+          "year": 545
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "birth",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearBirth 545",
+          "start": {
+            "era": "CE",
+            "year": 545
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-niu-hong-birth-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-niu-hong-death",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-person-niu-hong",
+      "statement": "CBDB 记牛弘卒于610年。",
+      "kind": "source_record",
+      "relatedIds": [],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "qualifiers": "",
+      "validTime": {
+        "originalText": "CBDB YearDeath 610",
+        "start": {
+          "era": "CE",
+          "year": 610
+        },
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+      },
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "time": {
+          "originalText": "CBDB YearDeath 610",
+          "start": {
+            "era": "CE",
+            "year": 610
+          },
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "照录 CBDB 所记公元年，不另换算。"
+        }
+      },
+      "evidenceIds": [
+        "sux-geo-evidence-niu-hong-death-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-renshou-gong-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-renshou-gong",
+      "statement": "Wikidata 所记隋仁寿宫唐九成宫遗址坐标，取作仁寿宫的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "sux-event-renshou-sheli",
+        "sux-event-wendi-death"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“隋仁寿宫唐九成宫遗址”（描述为“imperial residence of the Tang dynasty”）所记代表点，取遗址条目代表点，不代表隋代宫城范围。",
+      "evidenceIds": [
+        "sux-geo-evidence-renshou-gong-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-anji-bridge-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-artifact-anji-bridge",
+      "statement": "Wikidata 所记赵州桥坐标，取作安济桥的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“赵州桥”（描述为“open-spandrel arch bridge in Hebei Province, China”）所记代表点，取今桥代表点。",
+      "evidenceIds": [
+        "sux-geo-evidence-anji-bridge-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-zhangye-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-zhangye",
+      "statement": "Wikidata 所记甘州区坐标，取作张掖的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "sux-event-xixun-609"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“甘州区”（描述为“中国甘肃省张掖市的市辖区”）所记代表点，取今甘州区代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-zhangye-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-yanmen-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-yanmen",
+      "statement": "Wikidata 所记代县坐标，取作雁门的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "sux-event-yanmen-615"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“代县”（描述为“中国山西省县份”）所记代表点，取今代县代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-yanmen-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-jiangdu-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-jiangdu",
+      "statement": "Wikidata 所记扬州市坐标，取作江都的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "sux-event-jiangdu-616",
+        "sux-event-jiangdu-coup"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“扬州市”（描述为“中国江苏省的地级市”）所记代表点，取今扬州市代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-jiangdu-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-yangzhou-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "fd-place-yangzhou",
+      "statement": "Wikidata 所记扬州市坐标，取作扬州的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "sux-event-shanyang-du",
+        "tx-event-xu-jingye-rising"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“扬州市”（描述为“中国江苏省的地级市”）所记代表点，取今扬州市代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-yangzhou-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-ye-cheng-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-ye-cheng",
+      "statement": "Wikidata 所记邺坐标，取作邺城的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "sux-event-yuchi-jiong-rising"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“邺”（描述为“中国古代国都遗址”）所记代表点，取遗址条目代表点，不代表当时城址范围。",
+      "evidenceIds": [
+        "sux-geo-evidence-ye-cheng-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-qinzhou-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-qinzhou",
+      "statement": "Wikidata 所记秦州区坐标，取作秦州的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“秦州区”（描述为“中国甘肃省天水市的市辖区”）所记代表点，取今秦州区代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-qinzhou-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-yuyang-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-yuyang",
+      "statement": "Wikidata 所记蓟州区坐标，取作渔阳的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“蓟州区”（描述为“天津市市辖区”）所记代表点，取今蓟州区代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-yuyang-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-mingzhou-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-mingzhou",
+      "statement": "Wikidata 所记永年区坐标，取作洺州的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“永年区”（描述为“district of Handan”）所记代表点，取今永年区代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-mingzhou-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-yanshi-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-yanshi",
+      "statement": "Wikidata 所记偃师区坐标，取作偃师的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "sux-event-yanshi-618"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“偃师区”（描述为“洛阳市市辖区”）所记代表点，取今偃师区代表点，不代表当时城址。",
+      "evidenceIds": [
+        "sux-geo-evidence-yanshi-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-liaocheng-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-liaocheng",
+      "statement": "Wikidata 所记聊城市坐标，取作聊城的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "sux-event-yuwen-huaji-end"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“聊城市”（描述为“中国山东省的地级市”）所记代表点，取今聊城市代表点，不代表当时城址。",
+      "evidenceIds": [
+        "sux-geo-evidence-liaocheng-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-piling-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-place-piling",
+      "statement": "Wikidata 所记常州市坐标，取作毗陵的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“常州市”（描述为“中國江蘇省的地級市”）所记代表点，取今常州市代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-piling-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-sux-division-xihai-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "sux-division-xihai",
+      "statement": "Wikidata 所记伏俟城坐标，取作西海郡的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“伏俟城”（描述为“吐谷浑都城”）所记代表点，取伏俟城遗址代表点，不代表郡的辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-sux-division-xihai-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-liyang-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "st-place-liyang",
+      "statement": "Wikidata 所记浚县坐标，取作黎阳的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "st-event-yang-xuangan-rebellion"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“浚县”（描述为“鹤壁市的一个县”）所记代表点，取今浚县代表点，不代表当时城址。",
+      "evidenceIds": [
+        "sux-geo-evidence-liyang-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-leshou-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "st-place-leshou",
+      "statement": "Wikidata 所记献县坐标，取作乐寿的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“献县”（描述为“沧州市的一个县”）所记代表点，取今献县代表点，不代表当时城址。",
+      "evidenceIds": [
+        "sux-geo-evidence-leshou-position-1"
+      ]
+    },
+    {
+      "id": "sux-geo-claim-taiyuan-position",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "subjectId": "fd-place-taiyuan",
+      "statement": "Wikidata 所记晋源区坐标，取作太原的近似位置。",
+      "kind": "interpretation",
+      "relatedIds": [
+        "fd-event-northern-han-surrender-979",
+        "sux-event-yang-liang-rising"
+      ],
+      "certainty": "approximate",
+      "reviewStatus": "draft",
+      "qualifiers": "点位为条目“晋源区”（描述为“中国太原市的市辖区”）所记代表点，取今晋源区代表点，不代表当时城址或辖域。",
+      "evidenceIds": [
+        "sux-geo-evidence-taiyuan-position-1"
+      ]
     }
   ],
   "relations": [
@@ -57157,6 +59073,23 @@
         "checkedAt": "2026-11-11T08:00:00Z",
         "notes": "只保存自行整理的材料说法与极短引句，不搬运整卷原文、现代校注或译文。"
       }
+    },
+    {
+      "id": "sux-source-wikidata",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "title": "Wikidata · 隋代地点 P625 坐标",
+      "creators": [
+        "Wikidata contributors"
+      ],
+      "sourceType": "dataset",
+      "url": "https://www.wikidata.org/",
+      "coverage": "地点条目的 P625 坐标；本批用作近似点位，按条目修订号固定。",
+      "rights": {
+        "checkedAt": "2026-11-11T08:00:00Z",
+        "notes": "只保存自行整理的材料说法与极短引句，不搬运整卷原文、现代校注或译文。"
+      }
     }
   ],
   "editions": [
@@ -58839,6 +60772,304 @@
         "checkedAt": "2026-11-11T08:00:00Z",
         "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句，不采现代校勘注、译文或整卷转录。"
       }
+    },
+    {
+      "id": "sux-edition-suishu-065",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "st-source-suishu",
+      "label": "维基文库 · 《隋书》卷六十五 · oldid 2180334",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2180334",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T09:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句，不采现代校勘注、译文或整卷转录。"
+      }
+    },
+    {
+      "id": "sux-edition-zizhitongjian-196",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-zizhitongjian",
+      "label": "维基文库 · 《资治通鉴》卷一百九十六 · oldid 617858",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=617858",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T09:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句，不采现代校勘注、译文或整卷转录。"
+      }
+    },
+    {
+      "id": "sux-edition-beishi-072",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "ns-source-beishi",
+      "label": "维基文库 · 《北史》卷七十二 · oldid 1153541",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1153541",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T09:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句，不采现代校勘注、译文或整卷转录。"
+      }
+    },
+    {
+      "id": "sux-edition-beishi-036",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "ns-source-beishi",
+      "label": "维基文库 · 《北史》卷三十六 · oldid 2183261",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2183261",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T09:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句，不采现代校勘注、译文或整卷转录。"
+      }
+    },
+    {
+      "id": "sux-edition-beishi-090",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "ns-source-beishi",
+      "label": "维基文库 · 《北史》卷九十 · oldid 2611619",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2611619",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T09:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句，不采现代校勘注、译文或整卷转录。"
+      }
+    },
+    {
+      "id": "sux-edition-beishi-030",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "ns-source-beishi",
+      "label": "维基文库 · 《北史》卷三十 · oldid 1754359",
+      "publisher": "维基文库贡献者",
+      "publication": "固定页面修订号，不推定原刻或现代点校底本",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1754359",
+      "rights": {
+        "termsUrl": "https://zh.wikisource.org/wiki/Wikisource:版权方针",
+        "checkedAt": "2026-11-12T09:00:00Z",
+        "notes": "固定数字转录修订，纸本底本待核。仅保存自行整理的材料说法及极短古文引句，不采现代校勘注、译文或整卷转录。"
+      }
+    },
+    {
+      "id": "sux-edition-cbdb-20261112",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "mx-source-cbdb",
+      "label": "CBDB 在线 API · 2026-11-12 查阅",
+      "publisher": "Harvard University 等",
+      "publication": "按人物编号查阅的在线记录，未固定数据库版本号",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php",
+      "rights": {
+        "checkedAt": "2026-11-11T08:00:00Z",
+        "notes": "只取生卒年并注明人物编号，不复制传记资料。"
+      }
+    },
+    {
+      "id": "sux-edition-wd-Q15927430",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q15927430 P625 · revision 2563660589",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2563660589"
+    },
+    {
+      "id": "sux-edition-wd-Q551446",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q551446 P625 · revision 2515872516",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2515872516"
+    },
+    {
+      "id": "sux-edition-wd-Q539323",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q539323 P625 · revision 2560929644",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2560929644"
+    },
+    {
+      "id": "sux-edition-wd-Q1157514",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q1157514 P625 · revision 2526576718",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526576718"
+    },
+    {
+      "id": "sux-edition-wd-Q57906",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q57906 P625 · revision 2559903587",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2559903587"
+    },
+    {
+      "id": "sux-edition-wd-Q57906",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q57906 P625 · revision 2559903587",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2559903587"
+    },
+    {
+      "id": "sux-edition-wd-Q1274372",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q1274372 P625 · revision 2546963597",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2546963597"
+    },
+    {
+      "id": "sux-edition-wd-Q164397",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q164397 P625 · revision 2561529672",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2561529672"
+    },
+    {
+      "id": "sux-edition-wd-Q1205847",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q1205847 P625 · revision 2559883734",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2559883734"
+    },
+    {
+      "id": "sux-edition-wd-Q1332278",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q1332278 P625 · revision 2526580347",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526580347"
+    },
+    {
+      "id": "sux-edition-wd-Q1337479",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q1337479 P625 · revision 2526580919",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526580919"
+    },
+    {
+      "id": "sux-edition-wd-Q373564",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q373564 P625 · revision 2565827965",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2565827965"
+    },
+    {
+      "id": "sux-edition-wd-Q57970",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q57970 P625 · revision 2559998818",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2559998818"
+    },
+    {
+      "id": "sux-edition-wd-Q10885263",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q10885263 P625 · revision 2550903843",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2550903843"
+    },
+    {
+      "id": "sux-edition-wd-Q1198741",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q1198741 P625 · revision 2526578230",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526578230"
+    },
+    {
+      "id": "sux-edition-wd-Q165345",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q165345 P625 · revision 2526608140",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526608140"
+    },
+    {
+      "id": "sux-edition-wd-Q1333589",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-registry-v1",
+      "sourceId": "sux-source-wikidata",
+      "label": "Q1333589 P625 · revision 2526580542",
+      "publisher": "Wikidata contributors",
+      "publication": "2026-11-12 查阅的条目修订；坐标为条目所记，不代表历史城址范围",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526580542"
     }
   ],
   "evidence": [
@@ -88951,18 +91182,6 @@
       "url": "https://zh.wikisource.org/w/index.php?oldid=1517594"
     },
     {
-      "id": "sux-culture-evidence-lsd-death-2",
-      "createdAt": "2026-11-11T08:00:00Z",
-      "updatedAt": "2026-11-11T08:00:00Z",
-      "importBatchId": "sux-culture-v1",
-      "claimId": "sux-culture-claim-lsd-death",
-      "editionId": "sux-edition-suishu-057",
-      "locator": "卷五十七·卢思道传·“歲餘，被征”段",
-      "relation": "supports",
-      "excerpt": "有集三十卷，行于時",
-      "url": "https://zh.wikisource.org/w/index.php?oldid=1517594"
-    },
-    {
       "id": "sux-culture-evidence-xdh-courtesy-1",
       "createdAt": "2026-11-11T08:00:00Z",
       "updatedAt": "2026-11-11T08:00:00Z",
@@ -96634,6 +98853,570 @@
       "relation": "supports",
       "excerpt": "以府庫財物悉分士卒，各令散去",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2019961"
+    },
+    {
+      "id": "sux-founding-evidence-ls-msz-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-founding-v1",
+      "claimId": "sux-founding-claim-ls-msz",
+      "editionId": "sux-edition-suishu-065",
+      "locator": "卷六十五·慕容三藏传·开皇九年",
+      "relation": "supports",
+      "excerpt": "其年，嶺南酋長王仲宣反，圍廣州，詔令柱國、襄陽公韋洸為行軍總管，三藏為副",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2180334"
+    },
+    {
+      "id": "sux-founding-evidence-ls-msz-2",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-founding-v1",
+      "claimId": "sux-founding-claim-ls-msz",
+      "editionId": "sux-edition-suishu-065",
+      "locator": "卷六十五·慕容三藏传·开皇九年",
+      "relation": "supports",
+      "excerpt": "洸為流矢所中，卒，詔令三藏檢校廣州道行軍事",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2180334"
+    },
+    {
+      "id": "sux-founding-evidence-swr-dahou-tj-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-founding-v1",
+      "claimId": "sux-founding-claim-swr-dahou-tj",
+      "editionId": "sux-edition-zizhitongjian-179",
+      "locator": "卷一百七十九·隋纪三·开皇二十年四月",
+      "relation": "supports",
+      "excerpt": "夏，四月，壬戌，突厥達頭可汗犯塞，詔命晉王廣、楊素出靈武道，漢王諒、史萬歲出馬邑道以擊之",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2086017"
+    },
+    {
+      "id": "sux-founding-evidence-swr-dahou-tj-2",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-founding-v1",
+      "claimId": "sux-founding-claim-swr-dahou-tj",
+      "editionId": "sux-edition-zizhitongjian-179",
+      "locator": "卷一百七十九·隋纪三·开皇二十年四月",
+      "relation": "supports",
+      "excerpt": "史萬歲出塞，至大斤山，與虜相遇",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2086017"
+    },
+    {
+      "id": "sux-warlords-evidence-ls-rise-tj-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-warlords-v1",
+      "claimId": "sux-warlords-claim-ls-rise-tj",
+      "editionId": "sux-edition-zizhitongjian-183",
+      "locator": "卷一百八十三·隋纪七·大业十二年",
+      "relation": "supports",
+      "excerpt": "鄱陽賊帥操師乞自稱元興王，建元始興，攻陷豫章郡，以其鄉人林士弘為大將軍",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1554162"
+    },
+    {
+      "id": "sux-warlords-evidence-xx-era-tj-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-warlords-v1",
+      "claimId": "sux-warlords-claim-xx-era-tj",
+      "editionId": "sux-edition-zizhitongjian-184",
+      "locator": "卷一百八十四·隋纪八·大业十三年十月",
+      "relation": "supports",
+      "excerpt": "丙申，銑築壇燔燎，自稱梁王，改元鳴鳳",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=11123005"
+    },
+    {
+      "id": "sux-east-evidence-xg-death-zhuan-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-east-v1",
+      "claimId": "sux-east-claim-xg-death-zhuan",
+      "editionId": "st-edition-suishu-070",
+      "locator": "卷七十·杨玄感传·“至葭蘆戍，玄感窘迫”段",
+      "relation": "supports",
+      "excerpt": "積善抽刀斫殺之，因自刺，不死",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1744319"
+    },
+    {
+      "id": "sux-east-evidence-gj-death-tj-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-east-v1",
+      "claimId": "sux-east-claim-gj-death-tj",
+      "editionId": "sux-edition-zizhitongjian-196",
+      "locator": "卷一百九十六·唐纪十二·贞观十六年十一月",
+      "relation": "supports",
+      "excerpt": "營州都督張儉奏高麗東部大人泉蓋蘇文弒其王武",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=617858"
+    },
+    {
+      "id": "sux-culture-evidence-zy-jingming-xu-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "claimId": "sux-culture-claim-zy-jingming-xu",
+      "editionId": "sux-edition-xu-gaosengzhuan-017",
+      "locator": "卷十七·习禅篇之二·智顗传·“所著《法华疏》”段",
+      "relation": "supports",
+      "excerpt": "又著《淨名疏》，至〈佛道品〉有三十七卷",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1740503"
+    },
+    {
+      "id": "sux-culture-evidence-zy-jingming-bz-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "claimId": "sux-culture-claim-zy-jingming-bz",
+      "editionId": "sux-edition-tiantai-biezhuan-main",
+      "locator": "《隋天台智者大师别传》·“智者弘法三十餘年”段",
+      "relation": "supports",
+      "excerpt": "奉勅撰淨名經疏。至佛道品為二十八卷",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2650896"
+    },
+    {
+      "id": "sux-culture-evidence-nh-works-bs-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "claimId": "sux-culture-claim-nh-works-bs",
+      "editionId": "sux-edition-beishi-072",
+      "locator": "卷七十二·牛弘传·“弘榮寵當世”段",
+      "relation": "supports",
+      "excerpt": "有文集十二卷行於世",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1153541"
+    },
+    {
+      "id": "sux-culture-evidence-xdh-early-bs-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "claimId": "sux-culture-claim-xdh-early-bs",
+      "editionId": "sux-edition-beishi-036",
+      "locator": "卷三十六·薛道衡传·“子道衡，字玄卿”段",
+      "relation": "supports",
+      "excerpt": "年十歲，講《左傳》，見子產相鄭之功，作《國僑贊》",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2183261"
+    },
+    {
+      "id": "sux-culture-evidence-wb-yuepu-bs-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "claimId": "sux-culture-claim-wb-yuepu-bs",
+      "editionId": "sux-edition-beishi-090",
+      "locator": "卷九十·艺术传下·万宝常·“萬寶常，不知何許人也”段",
+      "relation": "supports",
+      "excerpt": "為八十四調，一百四十律，變化終於一千八百聲",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2611619"
+    },
+    {
+      "id": "sux-culture-evidence-lsd-works-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "claimId": "sux-culture-claim-lsd-works",
+      "editionId": "sux-edition-suishu-057",
+      "locator": "卷五十七·卢思道传·“歲餘，被征”段",
+      "relation": "supports",
+      "excerpt": "有集三十卷，行于時",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1517594"
+    },
+    {
+      "id": "sux-culture-evidence-lsd-works-bs-1",
+      "createdAt": "2026-11-12T09:00:00Z",
+      "updatedAt": "2026-11-12T09:00:00Z",
+      "importBatchId": "sux-culture-v1",
+      "claimId": "sux-culture-claim-lsd-works-bs",
+      "editionId": "sux-edition-beishi-030",
+      "locator": "卷三十·卢思道传·“開皇初，以母老”段",
+      "relation": "supports",
+      "excerpt": "集二十卷，行於世",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1754359"
+    },
+    {
+      "id": "sux-geo-evidence-zhangsun-sheng-birth-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-zhangsun-sheng-birth",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 31065 · YearBirth",
+      "relation": "supports",
+      "excerpt": "\"YearBirth\": \"552\", \"EraBirth\": \"未詳\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=31065&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-zhangsun-sheng-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-zhangsun-sheng-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 31065 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"609\", \"EraDeath\": \"未詳\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=31065&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-li-mi-birth-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-li-mi-birth",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 30886 · YearBirth",
+      "relation": "supports",
+      "excerpt": "\"YearBirth\": \"582\", \"EraBirth\": \"開皇\", \"EraYearBirth\": \"2\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=30886&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-li-mi-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-li-mi-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 30886 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"618\", \"EraDeath\": \"武德\", \"EraYearDeath\": \"1\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=30886&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-xue-ju-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-xue-ju-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444796 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"618\", \"EraDeath\": \"武德\", \"EraYearDeath\": \"1\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444796&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-xue-rengao-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-xue-rengao-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444795 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"618\", \"EraDeath\": \"武德\", \"EraYearDeath\": \"1\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444795&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-liu-wuzhou-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-liu-wuzhou-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444800 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"622\", \"EraDeath\": \"武德\", \"EraYearDeath\": \"5\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444800&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-liang-shidu-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-liang-shidu-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444852 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"628\", \"EraDeath\": \"貞觀\", \"EraYearDeath\": \"2\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444852&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-xiao-xian-birth-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-xiao-xian-birth",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444814 · YearBirth",
+      "relation": "supports",
+      "excerpt": "\"YearBirth\": \"583\", \"EraBirth\": \"開皇\", \"EraYearBirth\": \"3\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444814&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-xiao-xian-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-xiao-xian-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444814 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"621\", \"EraDeath\": \"武德\", \"EraYearDeath\": \"4\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444814&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-fu-gongshi-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-fu-gongshi-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444823 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"624\", \"EraDeath\": \"武德\", \"EraYearDeath\": \"7\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444823&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-li-zitong-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-li-zitong-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444833 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"621\", \"EraDeath\": \"武德\", \"EraYearDeath\": \"4\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444833&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-shen-faxing-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-shen-faxing-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 444828 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"620\", \"EraDeath\": \"武德\", \"EraYearDeath\": \"3\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=444828&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-niu-hong-birth-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-niu-hong-birth",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32044 · YearBirth",
+      "relation": "supports",
+      "excerpt": "\"YearBirth\": \"545\", \"EraBirth\": \"未詳\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32044&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-niu-hong-death-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-niu-hong-death",
+      "editionId": "sux-edition-cbdb-20261112",
+      "locator": "CBDB 人物 32044 · YearDeath",
+      "relation": "supports",
+      "excerpt": "\"YearDeath\": \"610\", \"EraDeath\": \"未詳\"",
+      "url": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=32044&o=json"
+    },
+    {
+      "id": "sux-geo-evidence-renshou-gong-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-renshou-gong-position",
+      "editionId": "sux-edition-wd-Q15927430",
+      "locator": "Q15927430·P625·revision 2563660589",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 34.67916666666667, \"longitude\": 107.78555555555555",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2563660589"
+    },
+    {
+      "id": "sux-geo-evidence-anji-bridge-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-anji-bridge-position",
+      "editionId": "sux-edition-wd-Q551446",
+      "locator": "Q551446·P625·revision 2515872516",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 37.72016667, \"longitude\": 114.76325",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2515872516"
+    },
+    {
+      "id": "sux-geo-evidence-zhangye-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-zhangye-position",
+      "editionId": "sux-edition-wd-Q539323",
+      "locator": "Q539323·P625·revision 2560929644",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 38.92892, \"longitude\": 100.45122",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2560929644"
+    },
+    {
+      "id": "sux-geo-evidence-yanmen-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-yanmen-position",
+      "editionId": "sux-edition-wd-Q1157514",
+      "locator": "Q1157514·P625·revision 2526576718",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 39.06477, \"longitude\": 112.9571",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526576718"
+    },
+    {
+      "id": "sux-geo-evidence-jiangdu-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-jiangdu-position",
+      "editionId": "sux-edition-wd-Q57906",
+      "locator": "Q57906·P625·revision 2559903587",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 32.39117, \"longitude\": 119.43625",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2559903587"
+    },
+    {
+      "id": "sux-geo-evidence-yangzhou-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-yangzhou-position",
+      "editionId": "sux-edition-wd-Q57906",
+      "locator": "Q57906·P625·revision 2559903587",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 32.39117, \"longitude\": 119.43625",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2559903587"
+    },
+    {
+      "id": "sux-geo-evidence-ye-cheng-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-ye-cheng-position",
+      "editionId": "sux-edition-wd-Q1274372",
+      "locator": "Q1274372·P625·revision 2546963597",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 36.2748, \"longitude\": 114.4002",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2546963597"
+    },
+    {
+      "id": "sux-geo-evidence-qinzhou-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-qinzhou-position",
+      "editionId": "sux-edition-wd-Q164397",
+      "locator": "Q164397·P625·revision 2561529672",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 34.58309, \"longitude\": 105.7202",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2561529672"
+    },
+    {
+      "id": "sux-geo-evidence-yuyang-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-yuyang-position",
+      "editionId": "sux-edition-wd-Q1205847",
+      "locator": "Q1205847·P625·revision 2559883734",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 40.04428, \"longitude\": 117.40139",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2559883734"
+    },
+    {
+      "id": "sux-geo-evidence-mingzhou-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-mingzhou-position",
+      "editionId": "sux-edition-wd-Q1332278",
+      "locator": "Q1332278·P625·revision 2526580347",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 36.77667, \"longitude\": 114.48889",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526580347"
+    },
+    {
+      "id": "sux-geo-evidence-yanshi-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-yanshi-position",
+      "editionId": "sux-edition-wd-Q1337479",
+      "locator": "Q1337479·P625·revision 2526580919",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 34.72296, \"longitude\": 112.77955",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526580919"
+    },
+    {
+      "id": "sux-geo-evidence-liaocheng-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-liaocheng-position",
+      "editionId": "sux-edition-wd-Q373564",
+      "locator": "Q373564·P625·revision 2565827965",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 36.45, \"longitude\": 115.98333333333",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2565827965"
+    },
+    {
+      "id": "sux-geo-evidence-piling-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-piling-position",
+      "editionId": "sux-edition-wd-Q57970",
+      "locator": "Q57970·P625·revision 2559998818",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 31.812166666666666, \"longitude\": 119.96916666666667",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2559998818"
+    },
+    {
+      "id": "sux-geo-evidence-sux-division-xihai-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-sux-division-xihai-position",
+      "editionId": "sux-edition-wd-Q10885263",
+      "locator": "Q10885263·P625·revision 2550903843",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 37.02636, \"longitude\": 99.58279",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2550903843"
+    },
+    {
+      "id": "sux-geo-evidence-liyang-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-liyang-position",
+      "editionId": "sux-edition-wd-Q1198741",
+      "locator": "Q1198741·P625·revision 2526578230",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 35.67157, \"longitude\": 114.54399",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526578230"
+    },
+    {
+      "id": "sux-geo-evidence-leshou-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-leshou-position",
+      "editionId": "sux-edition-wd-Q165345",
+      "locator": "Q165345·P625·revision 2526608140",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 38.18955, \"longitude\": 116.11978",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526608140"
+    },
+    {
+      "id": "sux-geo-evidence-taiyuan-position-1",
+      "createdAt": "2026-11-11T08:00:00Z",
+      "updatedAt": "2026-11-11T08:00:00Z",
+      "importBatchId": "sux-geo-v1",
+      "claimId": "sux-geo-claim-taiyuan-position",
+      "editionId": "sux-edition-wd-Q1333589",
+      "locator": "Q1333589·P625·revision 2526580542",
+      "relation": "supports",
+      "excerpt": "\"latitude\": 37.71472, \"longitude\": 112.47122",
+      "url": "https://www.wikidata.org/w/index.php?oldid=2526580542"
     }
   ],
   "descriptions": [
@@ -102990,8 +105773,6 @@
         "sux-refine1-claim-yj-xiangguo-sui",
         "sux-refine1-claim-yj-xiangguo-zhou",
         "sux-refine1-claim-rz-chanwei-edict",
-        "ns-claim-e-sui-replaces-zhou",
-        "st-claim-sui-replaces-zhou-event",
         "sux-refine1-claim-rz-out-zhouwang",
         "sux-refine1-claim-rz-jie-guogong-zhou",
         "sux-refine1-claim-rz-out-jie-sui",
@@ -103021,11 +105802,9 @@
       "objectId": "st-person-yang-tong",
       "text": "杨侗，字仁谨，元德太子与小刘良娣之子，炀帝之孙。大业二年立为越王，炀帝巡幸时常留守东都。宇文化及杀炀帝之后，元文都等议以侗为元德太子之子、属籍最近，共同尊立，改元皇泰；《隋书》记他谥炀帝曰明，庙号世祖。王世充破李密后自为郑王，总百揆，加九锡，杨侗不能禁；段达等人请他禅位，他答称“天下者，高祖之天下，东都者，世祖之东都”，终因不得已逊位，被幽于含凉殿，封潞国公。《旧唐书》记二年（据《高祖纪》为武德二年）四月王世充假侗诏禅位，六月遣侄行本鸩杀侗，谥曰恭皇帝。",
       "claimIds": [
-        "st-claim-sui-tong-identity",
         "sux-refine1-claim-yt-kin",
         "sux-refine1-claim-yt-yue-wang",
         "sux-refine1-claim-yt-liushou-dongdu",
-        "st-claim-sui-tong-reign",
         "sux-refine1-claim-yt-era-huangtai",
         "sux-refine1-claim-yg-posth-huangtai",
         "sux-refine1-claim-yg-temple-huangtai",
@@ -103034,7 +105813,6 @@
         "sux-refine1-claim-yt-xunwei-sui",
         "sux-refine1-claim-yt-xunwei-jiutang",
         "sux-refine1-claim-yt-lu-guogong",
-        "st-claim-sui-tong-death",
         "sux-refine1-claim-yt-death-jiutang",
         "sux-refine1-claim-yt-posth-gong"
       ],
@@ -103066,9 +105844,7 @@
       "objectId": "st-event-tongji-canal",
       "text": "大业元年三月辛亥，炀帝发河南诸郡男女百余万开通济渠，自西苑引谷、洛水达于河，又自板渚引河通于淮。《资治通鉴》记此事由尚书右丞皇甫议征发河南、淮北诸郡民，渠自板渚历荥泽入汴，又自大梁之东引汴水入泗达于淮，并发淮南民十余万开邗沟，自山阳至扬子入江；渠宽四十步，渠旁筑御道、植柳，自长安至江都置离宫四十余所。《隋书·食货志》称自板渚引河达于淮海者为御河。同月又遣王弘等往江南造龙舟及杂船数万艘。",
       "claimIds": [
-        "st-claim-sui-tongji-event",
         "sux-refine1-claim-tc-e-jiapu",
-        "st-claim-sui-tongji-route",
         "sux-refine1-claim-tp-route-tj",
         "sux-refine1-claim-tc-e-hangou",
         "sux-refine1-claim-tc-e-ships",
@@ -103103,7 +105879,6 @@
       "objectId": "st-place-tongji-canal",
       "text": "通济渠，《隋书·炀帝纪上》记其自西苑引谷、洛水达于河，又自板渚引河通于淮；《资治通鉴》记其自西苑引谷、洛水达于河，复自板渚引河历荥泽入汴，又自大梁之东引汴水入泗，达于淮。《隋书·食货志》记炀帝即位后开渠引谷、洛水，自苑西入而东注于洛，又自板渚引河达于淮海，称之为御河。大业七年二月乙亥，炀帝自江都乘龙舟入通济渠，前往涿郡。",
       "claimIds": [
-        "st-claim-sui-tongji-route",
         "sux-refine1-claim-tp-route-tj",
         "sux-refine1-claim-tp-route-zhi",
         "sux-refine1-claim-tp-use-611"
@@ -103136,15 +105911,12 @@
       "objectId": "st-person-yang-hao",
       "text": "杨浩，秦孝王杨俊与崔氏所生之子，高祖之孙。大业二年九月乙丑，炀帝立他为秦王，以奉秦孝王之嗣；后任河阳都尉，杨玄感起兵时，因与宇文述两处往来，被有司以诸侯交通内臣弹劾，废免。宇文化及杀炀帝后，不杀杨浩，立他为帝，《隋书·恭帝纪》记其事在义宁二年三月。化及败于黎阳后北走魏县，鸩杀杨浩，自称皇帝，国号许；《旧唐书·高祖纪》记其事在武德元年九月。",
       "claimIds": [
-        "st-claim-sui-hao-identity",
         "sux-refine1-claim-yh-grandson",
         "sux-refine1-claim-yh-qin-wang",
         "sux-refine1-claim-yh-hedu",
         "sux-refine1-claim-yh-fei-mian",
-        "st-claim-sui-hao-reign",
         "sux-refine1-claim-yh-huaji-lijia",
-        "sux-refine1-claim-yh-poison",
-        "st-claim-sui-hao-death"
+        "sux-refine1-claim-yh-poison"
       ],
       "passages": [
         {
@@ -103174,10 +105946,7 @@
       "objectId": "cliopatria-cc8200240151b318",
       "text": "隋由杨坚受周静帝禅位建立，开皇元年二月甲子即皇帝位，改元开皇，易周氏官仪。开皇二年十二月名新都曰大兴城，三年三月高祖入居；大业元年诏营建东京，二年正月东京成，五年改称东都。此后年号依次为仁寿、大业，义宁元年恭帝即位，改元义宁。《隋书·地理志上》记开皇三年废诸郡，九年平定江表，大业时改州为郡，五年平定吐谷浑后更置四郡，总计郡一百九十、县一千二百五十五，户八百九十万七千五百四十六，口四千六百一万九千九百五十六，东西九千三百里，南北一万四千八百一十五里。义宁二年五月戊午恭帝逊位于唐，被封为酅国公。",
       "claimIds": [
-        "st-claim-sui-polity-foundation",
         "sux-refine1-claim-sp-era-kaihuang",
-        "st-claim-sui-polity-capital",
-        "st-claim-sui-polity-east-capital",
         "sux-refine1-claim-sp-dongjing-built",
         "sux-refine1-claim-sp-dongdu-renamed",
         "sux-refine1-claim-sp-era-renshou",
@@ -103187,8 +105956,7 @@
         "sux-refine1-claim-sp-counties",
         "sux-refine1-claim-sp-households",
         "sux-refine1-claim-sp-population",
-        "sux-refine1-claim-sp-extent",
-        "st-claim-sui-polity-abdication"
+        "sux-refine1-claim-sp-extent"
       ],
       "passages": [
         {
@@ -103222,19 +105990,16 @@
       "objectId": "st-person-yang-you",
       "text": "杨侑，元德太子之子，母韦妃，炀帝之孙。《隋书·恭帝纪》记他大业三年立为陈王，数年后徙为代王，《炀帝纪上》则记大业二年八月封为代王；炀帝亲征辽东时令他在京师总留事，大业十一年随幸晋阳，拜太原太守，不久镇守京师。义宁元年，唐公率百僚立他为帝，遥尊炀帝为太上皇，《隋书》记即位在十一月壬戌，《旧唐书》记癸亥，并改元义宁；甲子，唐公进封唐王。义宁二年五月戊午他下诏逊于旧邸，《隋书》记当日封酅国公，《旧唐书》记六月癸未。武德二年五月卒，谥曰恭。",
       "claimIds": [
-        "st-claim-sui-you-identity",
         "sux-refine1-claim-yy-chen-wang",
         "sux-refine1-claim-yy-dai-wang",
         "sux-refine1-claim-yy-liushou",
         "sux-refine1-claim-yy-taiyuan",
-        "st-claim-sui-you-reign",
         "sux-refine1-claim-yy-era-yining",
         "sux-refine1-claim-yy-enthrone-jiutang",
         "sux-refine1-claim-yy-tang-gong",
         "sux-refine1-claim-yy-abdication-edict",
         "sux-refine1-claim-yy-jie-guogong-sui",
         "sux-refine1-claim-yy-jie-guogong-jiutang",
-        "st-claim-sui-you-death",
         "sux-refine1-claim-yy-posth-gong"
       ],
       "passages": [
@@ -103265,20 +106030,17 @@
       "objectId": "st-person-yang-guang",
       "text": "杨广，一名英，小字阿𡡉，高祖第二子，母为文献独孤皇后。在周封雁门郡公，开皇元年封晋王，拜柱国、并州总管，后徙为扬州总管，镇江都；开皇二十年十一月以晋王广为皇太子。仁寿四年七月高祖崩，他在仁寿宫即位，次年改元大业，立妃萧氏为皇后，并先后在大业元年八月、六年三月、十二年七月三次幸江都。义宁二年三月发生宫变，他崩于温室，时年五十，先葬吴公台下，唐平江南后改葬雷塘。他的谥号，唐所上为“炀”，皇泰主杨侗所上为“明”（庙号世祖），窦建德所上为“闵”。",
       "claimIds": [
-        "st-claim-sui-guang-identity",
         "sux-refine1-claim-yg-xiaozi",
         "sux-refine1-claim-yg-mother",
         "sux-refine1-claim-yg-yanmen-gong",
         "sux-refine1-claim-yg-jin-wang",
         "sux-refine1-claim-yg-yangzhou",
         "sux-refine1-claim-yg-crown-prince",
-        "st-claim-sui-guang-reign",
         "sux-refine1-claim-yg-era-daye",
         "sux-refine1-claim-yg-xiao-hou",
         "sux-refine1-claim-yg-jiangdu-605",
         "sux-refine1-claim-yg-jiangdu-610",
         "sux-refine1-claim-yg-jiangdu-616",
-        "st-claim-sui-guang-death",
         "sux-refine1-claim-yg-burial-wugongtai",
         "sux-refine1-claim-yg-burial-jiutang",
         "sux-refine1-claim-yg-posth-tang",
@@ -103319,9 +106081,7 @@
       "objectId": "ns-person-yang-jian",
       "text": "杨坚，弘农郡华阴人，小名那罗延，大统七年六月生于冯翊般若寺，袭爵隋国公。大象二年五月周宣帝崩，他被任为假黄钺、左大丞相，九月称大丞相，十二月进爵为王；大定元年二月，《隋书》记他受相国、九锡，《周书》记二月庚申为相国，两书日期不同。二月甲子周静帝逊位，他在临光殿即皇帝位，改元开皇。《隋书》记高祖五子同为文献皇后所生，开皇元年立独孤氏为皇后、勇为皇太子。仁寿元年改元仁寿，仁寿四年七月丁未崩于大宝殿，十月己卯葬太陵，庙号高祖，谥文，杨广继位。",
       "claimIds": [
-        "st-claim-sui-jian-identity",
         "sux-refine1-claim-yj-xiaoming",
-        "st-claim-sui-jian-birth",
         "sux-refine1-claim-yj-noble-suiguo",
         "sux-refine1-claim-rz-xuandi-death-sui",
         "sux-refine1-claim-rz-xuandi-death-zhou",
@@ -103331,17 +106091,13 @@
         "sux-refine1-claim-yj-xiangguo-sui",
         "sux-refine1-claim-yj-xiangguo-zhou",
         "sux-refine1-claim-rz-chanwei-edict",
-        "ns-claim-p-yang-jian-accession",
-        "st-claim-sui-jian-reign",
         "sux-refine1-claim-yj-era-kaihuang",
         "sux-refine1-claim-yj-five-sons",
         "sux-refine1-claim-yj-queen",
         "sux-refine1-claim-yj-era-renshou",
-        "st-claim-sui-jian-death",
         "sux-refine1-claim-yj-burial",
         "sux-refine1-claim-yj-temple",
-        "sux-refine1-claim-yj-posth",
-        "st-claim-sui-jian-guang-succession"
+        "sux-refine1-claim-yj-posth"
       ],
       "passages": [
         {
@@ -103386,11 +106142,8 @@
         "sux-refine1-claim-cc-jingkou-chen",
         "sux-refine1-claim-cc-battle-sui",
         "sux-refine1-claim-cc-battle-chen",
-        "ns-claim-e-sui-conquest-chen-record",
-        "st-claim-sui-conquest-chen-event",
         "sux-refine1-claim-cc-out-juan2",
         "sux-refine1-claim-cc-zhi-chen",
-        "ns-claim-e-sui-conquest-chen-result",
         "sux-refine1-claim-cc-out-kaixuan"
       ],
       "passages": [
@@ -103468,13 +106221,10 @@
       "objectId": "st-person-gao-jiong",
       "text": "高颎，字昭玄，自称渤海蓨人。开皇元年二月任尚书左仆射兼纳言，同年奉诏与郑译、杨素等更定新律，又为输籍定样，请遍下诸州，帝从之。开皇九年晋王杨广伐陈，他任元帅长史，陈平后命斩张丽华，并以功进爵齐国公。太子勇失爱时，他对帝说“长幼有序，其可废乎”。十八年他谏阻伐辽东，帝不从，仍以元帅长史随汉王杨谅出征，遇霖潦疾疫而还。十九年八月他坐事免官，不久被囚于内史省鞫问，除名为民。炀帝朝他因言“近来朝廷殊无纲纪”，被指谤讪朝政，大业三年七月被杀，诸子徙边。《隋书》另记苏威、杨素、贺若弼等人皆为他所推荐。",
       "claimIds": [
-        "st-claim-sui-gao-identity",
         "sux-refine2-claim-gj-courtesy",
         "sux-refine2-claim-gj-native",
-        "st-claim-sui-gao-appointment",
         "sux-refine2-claim-gj-xinlv",
         "sux-refine2-claim-gj-shuji",
-        "st-claim-sui-gao-chen-campaign",
         "sux-refine2-claim-gj-zhanglihua",
         "sux-refine2-claim-gj-qiguo",
         "sux-refine2-claim-gj-feiyong",
@@ -103482,7 +106232,6 @@
         "sux-refine2-claim-gj-mianguan",
         "sux-refine2-claim-gj-chuming",
         "sux-refine2-claim-gj-deathcirc",
-        "st-claim-sui-gao-death",
         "sux-refine2-claim-gj-tuijian"
       ],
       "passages": [
@@ -103521,11 +106270,9 @@
       "objectId": "st-person-yang-su",
       "text": "杨素，字处道，弘农华阴人。开皇元年他奉诏与高颎、郑译等更定新律；伐陈时任行军元帅，引舟师趋三峡，平陈后进爵郢国公，因王谊前封于郢而请改封，于是改封越国公。开皇十年江南人李稜等聚众起事，他任行军总管率众讨平；十二年十二月拜尚书右仆射，与高颎专掌朝政。他奉命监营仁寿宫，夷山堙谷，作者多死。传记其任灵州道行军总管破突厥达头在十八年，《突厥传》则系杨素出灵州于十九年。二十年晋王杨广任灵朔道行军元帅，他为长史，传称立杨广为太子出于其谋；仁寿四年他矫诏调东宫兵士宿卫，又受命率军平汉王杨谅起兵。大业二年拜司徒，改封楚公，卒官，谥景武。",
       "claimIds": [
-        "st-claim-sui-yangsu-identity",
         "sux-refine2-claim-ys-courtesy",
         "sux-refine2-claim-ys-native",
         "sux-refine2-claim-gj-xinlv",
-        "st-claim-sui-yangsu-chen-campaign",
         "sux-refine2-claim-ys-yueguo",
         "sux-refine2-claim-ys-jiangnan",
         "sux-refine2-claim-ys-pu",
@@ -103535,9 +106282,7 @@
         "sux-refine2-claim-ys-fei-yong",
         "sux-refine2-claim-ys-wendi",
         "sux-refine2-claim-ys-pingliang",
-        "st-claim-sui-yangsu-appointment",
         "sux-refine2-claim-ys-chugong",
-        "st-claim-sui-yangsu-death",
         "sux-refine2-claim-ys-posthumous"
       ],
       "passages": [
@@ -103576,7 +106321,6 @@
       "objectId": "st-person-su-wei",
       "text": "苏威，字无畏，京兆武功人，父苏绰为魏度支尚书。隋初追赠其父邳国公，由他承袭。开皇三年他奉敕与牛弘等更定新律，本传称律令格式多为他所定；九年拜尚书右仆射，与高颎参掌朝政。开皇十二年七月，他因何妥所奏朋党事与卢恺一同除名，十四年七月复拜纳言；大业三年高颎、贺若弼被诛，他坐与相连免官。炀帝朝他与宇文述、裴矩、裴蕴、虞世基参掌朝政，时人称“五贵”，并进封房公。宇文化及杀炀帝后，他先后事化及、李密、越王侗，王充称帝后署太师。秦王平王充后，他至长安请见不许，卒于家，时年八十二。",
       "claimIds": [
-        "st-claim-sui-suwei-identity",
         "sux-refine2-claim-sw-courtesy",
         "sux-refine2-claim-sw-native",
         "sux-refine2-claim-sw-bi",
@@ -103589,9 +106333,7 @@
         "sux-refine2-claim-sw-wugui",
         "sux-refine2-claim-sw-fang",
         "sux-refine2-claim-sw-suiwang",
-        "sux-refine2-claim-sw-deathcirc",
-        "st-claim-sui-suwei-death-record",
-        "st-claim-sui-suwei-appointment"
+        "sux-refine2-claim-sw-deathcirc"
       ],
       "passages": [
         {
@@ -103625,15 +106367,11 @@
       "objectId": "st-person-yang-xuangan",
       "text": "杨玄感，司徒杨素之子，父卒后起拜鸿胪卿，袭爵楚国公，迁礼部尚书。《隋书》记他自以累世尊显，内不自安，与诸弟潜谋废帝、立秦王浩，从征吐谷浑还至大斗拔谷时欲袭击行宫，叔父慎劝阻乃止。炀帝征辽东，命他于黎阳督运，他与王仲伯等谋，欲令帝所军众饥馁，每为逗留。大业九年六月乙巳他在黎阳起兵，李密到后他以密为谋主，密献上、中、下三计，他说“公之下计，乃上策矣”，密计遂不行。八月壬寅官军破之于阌乡，他令弟积善杀己。此后《隋书》记公卿请改玄感姓为枭氏，《资治通鉴》则记更姓枭氏的是积善。",
       "claimIds": [
-        "st-claim-sui-xuangan-identity",
         "sux-refine2-claim-yxg-chu",
         "sux-refine2-claim-yxg-libu",
         "sux-refine2-claim-yxg-plot",
         "sux-refine2-claim-yxg-dujun",
-        "st-claim-sui-xuangan-revolt-record",
         "sux-refine2-claim-yxg-sance",
-        "st-claim-sui-xuangan-death-annals",
-        "st-claim-sui-xuangan-death-biography",
         "sux-refine2-claim-yxg-gaixing-sui",
         "sux-refine2-claim-yxg-gaixing-tj"
       ],
@@ -103669,7 +106407,6 @@
       "objectId": "st-event-yang-xuangan-rebellion",
       "text": "杨玄感起兵发生于大业九年炀帝征辽东之时。《隋书》记玄感奉命在黎阳督运，遣家奴假称来护儿失军期而反，六月乙巳入黎阳，署官属，移书傍郡会于仓所；丙辰逼东都，越王侗、民部尚书樊子盖勒兵备御，玄感屯上春门，众至十余万。炀帝遣陈稜攻元务本于黎阳，宇文述、来护儿等相继赴援，《资治通鉴》记来护儿闻东都被围即日回军。玄感听李子雄劝，释东都西图关中，攻弘农宫三日不下，追兵赶到，八月壬寅败于阌乡，令弟积善杀己，余党悉平。《资治通鉴》另记其后推玄感党与，所杀三万余人，流徙者六千余人。",
       "claimIds": [
-        "st-claim-sui-xuangan-event",
         "sux-refine2-claim-ev-pretext",
         "sux-refine2-claim-ev-donghou",
         "sux-refine2-claim-ev-guanjun",
@@ -103677,7 +106414,6 @@
         "sux-refine2-claim-ev-xizou",
         "sux-refine2-claim-ev-minxiang",
         "sux-refine2-claim-ev-outcome",
-        "st-claim-sui-xuangan-event-outcome",
         "sux-refine2-claim-ev-aftermath"
       ],
       "passages": [
@@ -103710,7 +106446,6 @@
       "claimIds": [
         "sux-refine2-claim-ly-cang",
         "sux-refine2-claim-ly-dujun",
-        "st-claim-sui-liyang-place",
         "sux-refine2-claim-ly-liyangzhou",
         "sux-refine2-claim-ly-limi"
       ],
@@ -103777,19 +106512,16 @@
         "sux-refine2-claim-dj-native",
         "sux-refine2-claim-dj-begin",
         "sux-refine2-claim-dj-shida",
-        "st-claim-early-dou-changle",
         "sux-refine2-claim-dj-changle",
         "sux-refine2-claim-dj-dingchou-jiu",
         "sux-refine2-claim-dj-dingchou-xin",
         "sux-refine2-claim-dj-wufeng",
-        "st-claim-early-dou-xia-gaozu",
         "sux-refine2-claim-dj-xiawang-xin",
         "sux-refine2-claim-dj-xia-tong",
         "sux-refine2-claim-dj-hua-ji-jiu",
         "sux-refine2-claim-dj-hua-ji-xin",
         "sux-refine2-claim-dj-capture-jiu-wang",
         "sux-refine2-claim-dj-capture-xin",
-        "st-claim-early-dou-jiande-death",
         "sux-refine2-claim-dj-death-xin"
       ],
       "passages": [
@@ -103831,7 +106563,6 @@
         "sux-refine2-claim-wsc-zhengwang-j",
         "sux-refine2-claim-wsc-zhengwang-s",
         "sux-refine2-claim-wsc-fei-tong",
-        "st-claim-early-wang-shichong-reign",
         "sux-refine2-claim-wsc-kaiming",
         "sux-refine2-claim-wsc-surrender-jiu",
         "sux-refine2-claim-wsc-surrender-xin",
@@ -103870,10 +106601,8 @@
       "objectId": "st-polity-dou-xia",
       "text": "夏是窦建德所建政权。《旧唐书》记武德元年冬至日窦建德在金城宫设会，有五大鸟降于乐寿，因改年为五凤，从孔德绍之请称夏国；《新唐书》记宗城人献玄圭，孔德绍称国宜称夏，建德然之，改元五凤。都城始在乐寿，号金城宫，后于二年八月陷洺州，迁都于此，号万春宫。官属方面，两书记裴矩所任尚书仆射有左、右之异，另有崔君肃为侍中、何稠为工部尚书。武德四年建德被擒后，齐善行与裴矩、曹旦及建德妻举山东之地，奉传国八玺来降，两书皆记自起兵至灭凡六年。",
       "claimIds": [
-        "st-claim-early-xia-polity",
         "sux-refine2-claim-xd-era-wufeng",
         "sux-refine2-claim-xd-guohao-xin",
-        "st-claim-early-xia-capital",
         "sux-refine2-claim-xd-capital-leshou-xin",
         "sux-refine2-claim-xd-capital-mingzhou",
         "sux-refine2-claim-xd-guanshu-jiu",
@@ -103904,7 +106633,6 @@
       "objectId": "st-polity-wang-zheng",
       "text": "郑是王世充所建政权。《旧唐书》《新唐书》记武德二年四月王世充废越王侗，即皇帝位，建元开明，国号郑，封兄世衡、世伟、世惲为王，立子玄应为皇太子；《隋书》记其破李密后，东尽于海，南至于江，悉来归附。世充在东都称帝，对唐自称洛阳为己之分地。武德三年窦建德遣人结好并陈救援之意，世充遣使乞师；同年七月秦王率兵攻之，世充镇堡相次来降，四年二月战败后婴城自守，两书皆记自世充称帝至灭凡三年。",
       "claimIds": [
-        "st-claim-early-zheng-polity",
         "sux-refine2-claim-zh-era-kaiming",
         "sux-refine2-claim-zh-guohao-xin",
         "sux-refine2-claim-zh-territory",
@@ -103944,7 +106672,6 @@
       "objectId": "st-place-leshou",
       "text": "乐寿是窦建德称王建都之地。《新唐书》记大业十三年正月窦建德筑坛场于河间乐寿，自立为长乐王；《旧唐书》记武德元年冬至日窦建德于金城宫设会，有五大鸟降于乐寿，群鸟数万从之，经日而去，因改年为五凤。窦建德始都乐寿，号金城宫，备百官，准开皇故事，新旧书所记相同，后来迁都洺州。",
       "claimIds": [
-        "st-claim-early-leshou-place",
         "sux-refine2-claim-ls-changle",
         "sux-refine2-claim-ls-wuniao",
         "sux-refine2-claim-ls-doudu-xin"
@@ -104153,7 +106880,8 @@
         "隋書/卷52@oldid=1517597": "f0142554cc450d2f4b796e7ed41b90953f6bfc331cf726504bb83306de88ae0e",
         "隋書/卷53@oldid=1740931": "a889e5b106892c9264d857facd616f1ffa761d35d032577fcd4717c7896a011b",
         "隋書/卷68@oldid=2180360": "1b36cb5013805c8e1449d220066f47b8ada01b4ef4c6568d7a99afc9b2158d65",
-        "隋書/卷80@oldid=2453464": "c7bb3a58e860ceafdd04d159e397507d881cabc77d5689c5c06b2c2233f50429"
+        "隋書/卷80@oldid=2453464": "c7bb3a58e860ceafdd04d159e397507d881cabc77d5689c5c06b2c2233f50429",
+        "隋書/卷65@oldid=2180334": "b5bdd568c4cb8a88332ea9c47bca5ac14b69abfc27d97cc0fc038e578ee30a31"
       }
     },
     {
@@ -104243,7 +106971,9 @@
         "隋書/卷61@oldid=11122971": "434a1bb2940c72a24086f6b0053ab85ce21b9c43a293a1bdfabde1dc34cad73d",
         "隋書/卷64@oldid=2180380": "cc9fc673c81b8c28c64bdbf80df63751fd530d842db84abd9c2bf07a8d54a904",
         "隋書/卷81@oldid=2639100": "52527afc31a2cba6581fa24d1046c6755f88a5707e85a6f2c69cf2df3ed9b01f",
-        "隋書/卷82@oldid=2589046": "88adade28ed069e97b6d42236c549d0f978422936ac64972f342bcd2d60ce726"
+        "隋書/卷82@oldid=2589046": "88adade28ed069e97b6d42236c549d0f978422936ac64972f342bcd2d60ce726",
+        "隋書/卷70@oldid=1744319": "80f253314f5f65863a0aec518aa1a1114edcf5cd85e5ca426fbb04a43a4b7b9c",
+        "資治通鑑/卷196@oldid=617858": "9b79e2eed5c4dd8ed91fe3307b14c81ed05806b30f2011e7a34947ce2c9b14ae"
       }
     },
     {
@@ -104292,7 +107022,9 @@
         "資治通鑑/卷186@oldid=1502766": "ec5d334f984b5d390379ae280bee78d15a8e7b39567943cacd81e557588084c4",
         "資治通鑑/卷187@oldid=1502771": "3340e734e6167cacaf5165ee7e13f42b642d9d2367ad0a9c8ebdba7b0e3df8c7",
         "資治通鑑/卷188@oldid=1567784": "59d9c95e7109632906ca8a541f1233218770367d3d48d2bcfc285f7fb842f1b6",
-        "資治通鑑/卷190@oldid=1502800": "580a961bf2c4f809996835dbcb87f50e655d2743f7c995d05d518a53358048ac"
+        "資治通鑑/卷190@oldid=1502800": "580a961bf2c4f809996835dbcb87f50e655d2743f7c995d05d518a53358048ac",
+        "資治通鑑/卷183@oldid=1554162": "c24302ca340c51276489aece70c8274d1a21d4cb6fcb48f465e55eb392196085",
+        "資治通鑑/卷184@oldid=11123005": "9737df27e7d48a9eddbbb92aaddba6ae5e50caa9882e9a00ff52ea6ca51f8845"
       }
     },
     {
@@ -104334,7 +107066,11 @@
         "隋書/卷75@oldid=2635911": "8ba9fb11de65bcf8074f9fb2bd5b4a183fac1d7257c43f9dac1b12f39c2fe6d3",
         "隋書/卷78@oldid=11122973": "b448ef531a1953b2cbfe3afa646493451aaece9094c83486071637941207b624",
         "顏氏家訓/卷第1@oldid=2596812": "786edb533f0cbca0e2fc3407800f7c9dbae8dd60389122fc0426ccbd54818008",
-        "顏氏家訓/卷第7@oldid=10682324": "15a07d9497a0f94f49d7a8cca37475c550151d9833556cceebf82abeb7ad932a"
+        "顏氏家訓/卷第7@oldid=10682324": "15a07d9497a0f94f49d7a8cca37475c550151d9833556cceebf82abeb7ad932a",
+        "北史/卷072@oldid=1153541": "09580259b057294c7e3106e6cedf2ad7a4ec759458068f48830dd0dbc75cdbb8",
+        "北史/卷036@oldid=2183261": "b00d86a92e8a01f1406a7ba278971a341f59dc5788fd34274bdaf8a8392cdc7d",
+        "北史/卷090@oldid=2611619": "9c1eb12a3a70dd00e9da9464a1bd77ebac1c10b8441cebe30e67aea3807c1ce9",
+        "北史/卷030@oldid=1754359": "890a7164ac22070bb7160071f37d2f2d773c1df3605764b593f1e2742e21b9f3"
       }
     },
     {
@@ -104391,6 +107127,13 @@
         "隋書/卷84@oldid=1744316": "74dd53276402d7dbddff533a8c0012baaa628dff0da240b2bb8af0a28ff49422",
         "隋書/卷85@oldid=2180348": "9c6955d40e8eb64c541ebeb62f7a6af6bf81984f5ce7b93ef03daceb1fd25212"
       }
+    },
+    {
+      "id": "sux-geo-v1",
+      "importedAt": "2026-11-11T08:00:00Z",
+      "method": "按身份比定结果从 CBDB 在线接口与 Wikidata 取生卒年和 P625 坐标，按人物编号与条目修订号固定；身份须朝代相符且有籍贯、字号、别名或卒年之一相合。",
+      "note": "CBDB 只有估算卒年（Tackett 估算）的人物只记编号；今地不明确或有争议的地点不比定。与史书卒年不同的并列为 disputed。",
+      "inputs": {}
     }
   ]
 }

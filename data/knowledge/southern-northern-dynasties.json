@@ -589,7 +589,30 @@
         "certainty": "certain",
         "conversionBasis": "按所引正史年号编年对应公元年，仅保留年精度；不换算月日。废位、受禅、死亡分别记录，纪年未明不补足。"
       },
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 118.76899,
+          "latitude": 32.05256,
+          "validTime": {
+            "originalText": "隋灭陈",
+            "start": {
+              "era": "CE",
+              "year": 589
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按所引正史年号编年对应公元年，仅保留年精度；不换算月日。废位、受禅、死亡分别记录，纪年未明不补足。"
+          },
+          "claimIds": [
+            "js-claim-geo-place-jiankang",
+            "st-claim-sui-conquest-chen-event"
+          ],
+          "nature": "location",
+          "sourceId": "chgis-tgaz"
+        }
+      ],
       "claimIds": [
         "ns-claim-e-sui-conquest-chen-record",
         "ns-claim-e-sui-conquest-chen-result"

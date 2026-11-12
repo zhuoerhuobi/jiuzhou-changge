@@ -37,7 +37,9 @@
       "type": "person",
       "name": "杨侑",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "35370"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-sui-you-identity",
@@ -85,7 +87,9 @@
       "type": "person",
       "name": "高颎",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "149170"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-sui-gao-identity",
@@ -119,7 +123,9 @@
       "type": "person",
       "name": "苏威",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "11599"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-sui-suwei-identity",
@@ -135,7 +141,9 @@
       "type": "person",
       "name": "杨玄感",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "410018"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-sui-xuangan-identity",
@@ -152,8 +160,32 @@
       "type": "place",
       "name": "黎阳",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q1198741"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 114.54399,
+          "latitude": 35.67157,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-liyang-position"
+          ],
+          "sourceId": "sux-source-wikidata",
+          "validTime": {
+            "originalText": "613年（仅作本库所收事件的定位参照）",
+            "start": {
+              "era": "CE",
+              "year": 613
+            },
+            "precision": "year",
+            "certainty": "approximate",
+            "conversionBasis": "现代坐标与各年事件分别存证，不推定古城范围。"
+          }
+        }
+      ],
       "claimIds": [
         "st-claim-sui-liyang-place"
       ]
@@ -205,7 +237,30 @@
       "name": "杨玄感起兵",
       "names": [],
       "externalIds": {},
-      "footprints": [],
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 112.59631,
+          "latitude": 34.73157,
+          "validTime": {
+            "originalText": "大业九年六月至八月",
+            "start": {
+              "era": "CE",
+              "year": 613
+            },
+            "precision": "year",
+            "certainty": "certain",
+            "conversionBasis": "按所引本纪年号和顺承编年对应公元年；只存年精度，不换算月日，不由年龄或在位总数倒算。"
+          },
+          "claimIds": [
+            "tk-claim-geo-luoyang",
+            "sux-refine2-claim-ev-donghou"
+          ],
+          "nature": "location",
+          "sourceId": "chgis-tgaz"
+        }
+      ],
       "claimIds": [
         "st-claim-sui-xuangan-event",
         "st-claim-sui-xuangan-event-outcome"
@@ -375,7 +430,9 @@
       "type": "person",
       "name": "王世充",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "134932"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-wang-shichong-reign"
@@ -610,8 +667,22 @@
       "type": "place",
       "name": "乐寿",
       "names": [],
-      "externalIds": {},
-      "footprints": [],
+      "externalIds": {
+        "wikidata": "Q165345"
+      },
+      "footprints": [
+        {
+          "form": "point",
+          "precision": "approximate",
+          "longitude": 116.11978,
+          "latitude": 38.18955,
+          "nature": "location",
+          "claimIds": [
+            "sux-geo-claim-leshou-position"
+          ],
+          "sourceId": "sux-source-wikidata"
+        }
+      ],
       "claimIds": [
         "st-claim-early-leshou-place"
       ]
