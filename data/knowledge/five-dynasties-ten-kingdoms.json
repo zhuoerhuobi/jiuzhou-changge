@@ -35,7 +35,9 @@
       "type": "person",
       "name": "朱温",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "377600"
+      },
       "validTime": null,
       "footprints": [],
       "claimIds": [

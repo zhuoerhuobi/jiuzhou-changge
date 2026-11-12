@@ -241,7 +241,9 @@
       "type": "person",
       "name": "李渊",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "13059"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-li-yuan-reign"
@@ -255,7 +257,9 @@
       "type": "person",
       "name": "李世民",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "13060"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-li-shimin-reign",
@@ -270,7 +274,9 @@
       "type": "person",
       "name": "李治",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "19241"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-li-zhi-reign",
@@ -285,7 +291,9 @@
       "type": "person",
       "name": "李显",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "19242"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-li-xian-first",
@@ -316,7 +324,9 @@
       "type": "person",
       "name": "武曌",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "93663"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-wu-zhao-reign"
@@ -330,7 +340,9 @@
       "type": "person",
       "name": "李重茂",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "92998"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-li-chongmao-reign"
@@ -344,7 +356,9 @@
       "type": "person",
       "name": "窦建德",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "444865"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-dou-jiande-reign",
@@ -375,7 +389,9 @@
       "type": "person",
       "name": "房玄龄",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "17130"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-fang-identity",
@@ -390,7 +406,9 @@
       "type": "person",
       "name": "杜如晦",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "30864"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-du-identity",
@@ -405,7 +423,9 @@
       "type": "person",
       "name": "魏徵",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "15610"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-wei-identity",
@@ -420,7 +440,9 @@
       "type": "person",
       "name": "李靖",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "31312"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-early-li-jing-identity"
@@ -618,7 +640,9 @@
           "name": "唐玄宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "19244"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-longji-reign",
@@ -637,7 +661,9 @@
           "name": "唐肃宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "92944"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-heng-reign",
@@ -656,7 +682,9 @@
           "name": "唐代宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "19246"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-yu-daizong-reign",
@@ -675,7 +703,9 @@
           "name": "唐德宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "19247"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-kuo-reign",
@@ -694,7 +724,9 @@
           "name": "唐顺宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "189199"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-song-reign",
@@ -713,7 +745,9 @@
           "name": "唐宪宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "166933"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-chun-reign",
@@ -732,7 +766,9 @@
           "name": "唐穆宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "189264"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-heng-muzong-reign",
@@ -751,7 +787,9 @@
           "name": "唐敬宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "189266"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-zhan-reign",
@@ -770,7 +808,9 @@
           "name": "唐文宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "189272"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-ang-reign",
@@ -789,7 +829,9 @@
           "name": "唐武宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "19253"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-yan-wuzong-reign",
@@ -808,7 +850,9 @@
           "name": "唐宣宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "19254"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-chen-reign",
@@ -827,7 +871,9 @@
           "name": "唐懿宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "93105"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-cui-reign",
@@ -846,7 +892,9 @@
           "name": "唐僖宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "189295"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-xuan-xizong-reign",
@@ -865,7 +913,9 @@
           "name": "唐昭宗"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "189298"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-ye-zhaozong-reign",
@@ -885,7 +935,9 @@
           "name": "唐哀帝"
         }
       ],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "339634"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-li-zhu-reign"
@@ -1000,7 +1052,9 @@
       "type": "person",
       "name": "史思明",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32814"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-shi-siming-reign",
@@ -1015,7 +1069,9 @@
       "type": "person",
       "name": "史朝义",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32815"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-shi-chaoyi-reign"
@@ -1029,7 +1085,9 @@
       "type": "person",
       "name": "黄巢",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "3409"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-huang-chao-reign",
@@ -1149,7 +1207,9 @@
       "type": "person",
       "name": "郭子仪",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "94373"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-fig-guo-ziyi-career",
@@ -1164,7 +1224,9 @@
       "type": "person",
       "name": "颜真卿",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "95025"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-fig-yan-zhenqing-career",
@@ -1179,7 +1241,9 @@
       "type": "person",
       "name": "韩愈",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "3332"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-fig-han-yu-career",
@@ -1194,7 +1258,9 @@
       "type": "person",
       "name": "李白",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "32540"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-fig-li-bai-career",
@@ -1209,7 +1275,9 @@
       "type": "person",
       "name": "杜甫",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "3915"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-fig-du-fu-shiyi",
@@ -1224,7 +1292,9 @@
       "type": "person",
       "name": "杨炎",
       "names": [],
-      "externalIds": {},
+      "externalIds": {
+        "cbdb": "20876"
+      },
       "footprints": [],
       "claimIds": [
         "st-claim-late-fig-yang-yan-career",
@@ -3460,9 +3530,9 @@
       "evidenceIds": [
         "st-evidence-early-fang-identity-1"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": ""
+      "qualifiers": "《新唐书·房玄龄传》作名玄龄、字乔，与此不同。"
     },
     {
       "id": "st-claim-early-fang-office",
@@ -4771,9 +4841,9 @@
       "relatedIds": [
         "st-polity-an-shi-yan"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "《旧唐书·史思明传》记乾元二年正月所称为大圣燕王，与此处的大圣周王不同。",
       "evidenceIds": [
         "st-evidence-late-shi-siming-reign-1",
         "st-evidence-late-shi-siming-reign-2"
@@ -4804,9 +4874,9 @@
       "relatedIds": [
         "st-polity-an-shi-yan"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
-      "qualifiers": "",
+      "qualifiers": "史朝义的结局另有两说：《旧唐书·史思明传》记李怀仙在莫州生擒他，《新唐书·史思明传》记他在幽州医巫闾祠下自缢。",
       "evidenceIds": [
         "st-evidence-late-shi-chaoyi-reign-1",
         "st-evidence-late-shi-chaoyi-reign-2"
@@ -5357,12 +5427,13 @@
       "relatedIds": [
         "cliopatria-8f74f33d4c9968fc"
       ],
-      "certainty": "certain",
+      "certainty": "disputed",
       "reviewStatus": "draft",
       "evidenceIds": [
         "st-evidence-late-fig-han-yu-career-1",
         "st-evidence-late-fig-han-yu-career-2"
-      ]
+      ],
+      "qualifiers": "《旧唐书·韩愈传》记韩愈为昌黎人；贬所在其所用转录本中作连州山阳令，与此不同。"
     },
     {
       "id": "st-claim-late-fig-han-yu-death",
