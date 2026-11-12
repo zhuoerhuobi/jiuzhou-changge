@@ -110,6 +110,10 @@
 .node-links a { color: var(--ink-2); }
 .node-steps { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; }
 
+.folio.is-roomy .node-plate { width: 40%; max-width: 250px; }
+.folio.is-roomy .node-figures.is-grid { grid-template-columns: repeat(3, 1fr); }
+.folio.is-roomy .node-figures:not(.is-grid) .node-figure img { max-height: 380px; }
+
 @media (max-width: 899px) {
   .page.is-gallery .page-head { padding: 14px 8px 10px 18px; }
   .page.is-gallery .page-body { padding: 0 18px 24px; }
