@@ -589,6 +589,61 @@ class KnowledgeStore:
         return {"items": items[offset:offset + limit], "total": len(items),
                 "limit": limit, "offset": offset}
 
+    def variants(self, start: int, end: int, limit: int, offset: int) -> dict[str, Any]:
+        """Objects with disputed claims whose years meet [start, end], claims grouped by property.
+
+        An object is placed by its own years, else by the years this library holds records for,
+        else at the middle of the earliest related object's own years; objects with no years
+        anywhere are left out. Evidence, editions and sources cover the returned page only.
+        """
+        by_subject: dict[str, list[dict[str, Any]]] = {}
+        for (payload,) in self.connection.execute(
+            "SELECT r.payload FROM claims c JOIN records r ON r.kind='claims' AND r.id=c.id "
+            "WHERE json_extract(r.payload, '$.certainty')='disputed' ORDER BY c.id"
+        ):
+            claim = json.loads(payload)
+            by_subject.setdefault(claim["subjectId"], []).append(claim)
+        items = []
+        for ident, claims in by_subject.items():
+            obj = self.get("objects", ident)
+            own = self.object_span(obj)
+            first, last = own[0], own[1]
+            if own[2] is None:
+                # Undated: stand at the middle of the earliest related object's own years.
+                near = [(low, high) for (neighbor,) in self.connection.execute(
+                    "SELECT CASE WHEN from_id=? THEN to_id ELSE from_id END FROM relations "
+                    "WHERE from_id=? OR to_id=?", (ident, ident, ident),
+                ) for low, high, basis in [self.object_span(self.get("objects", neighbor))]
+                    if basis == "own"]
+                if near:
+                    low, high = min(near, key=lambda span: span[0] if span[0] is not None
+                                    else span[1])
+                    first = last = ((low if low is not None else high)
+                                    + (high if high is not None else low)) // 2
+            if first is None and last is None:
+                continue
+            low = first if first is not None else last
+            high = last if last is not None else first
+            if low > end or high < start:
+                continue
+            groups: dict[str | None, list[dict[str, Any]]] = {}
+            for claim in claims:
+                groups.setdefault(claim.get("property"), []).append(claim)
+            subject = {key: obj[key] for key in ("id", "type", "name", "names", "validTime")}
+            subject["startYear"], subject["endYear"], subject["spanBasis"] = own
+            items.append({"subject": subject, "placed": low, "groups": [
+                {"property": name, "claims": group} for name, group in groups.items()]})
+        items.sort(key=lambda item: (item.pop("placed"), item["subject"]["id"]))
+        total = len(items)
+        items = items[offset:offset + limit]
+        evidence = [record for item in items for group in item["groups"]
+                    for claim in group["claims"]
+                    for record in self.many("evidence", claim["evidenceIds"])]
+        editions = self.many("editions", [item["editionId"] for item in evidence])
+        sources = self.many("sources", [item["sourceId"] for item in editions])
+        return {"items": items, "total": total, "limit": limit, "offset": offset,
+                "evidence": evidence, "editions": editions, "sources": sources}
+
     def citations(self) -> list[dict[str, Any]]:
         """Every source with its editions and how many evidence records and claims cite each."""
         counts = {row[0]: (row[1], row[2]) for row in self.connection.execute(

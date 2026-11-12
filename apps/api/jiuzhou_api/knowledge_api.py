@@ -355,6 +355,30 @@ def claims(
                             certainty=certainty, limit=limit, offset=offset)
 
 
+class VariantGroup(Contract):
+    property: str | None
+    claims: list[Claim]
+
+
+class VariantSubject(Contract):
+    subject: ObjectSummary
+    groups: list[VariantGroup]
+
+
+class Variants(Page[VariantSubject]):
+    evidence: list[Evidence]
+    editions: list[Edition]
+    sources: list[Source]
+
+
+@router.get("/variants", response_model=Variants)
+def variants(store: Store, start: Year, end: Year,
+             limit: Limit = 30, offset: Offset = 0) -> dict[str, Any]:
+    if start > end:
+        raise HTTPException(status_code=422, detail="start 不得晚于 end。")
+    return store.variants(start, end, limit, offset)
+
+
 @router.get("/claims/{claim_id}", response_model=Claim)
 def claim(claim_id: str, store: Store) -> dict[str, Any]:
     return record(store, "claims", claim_id)

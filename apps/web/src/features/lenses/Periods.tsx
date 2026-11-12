@@ -55,7 +55,7 @@ export function PeriodsLens({ year, registry, onGo, onClose }: {
                   <span>《{work.source.title}》</span><small>{work.claims} 条</small>
                 </li>)}
               </ul>
-              {period.coverage.disputedClaims > 0 && <p className="lens-muted">其中 {period.coverage.disputedClaims} 条有不同记载，各说并列，见“史料”透镜的异说栏。</p>}
+              {period.coverage.disputedClaims > 0 && <p className="lens-muted">其中 {period.coverage.disputedClaims} 条有不同记载，各说并列，见“异说”。</p>}
             </div>}
             {period.note && period.note.gaps.length > 0 && <div className="period-gaps">
               <h4>已知缺口</h4>

@@ -9,6 +9,8 @@ import type { CareerStep, Side } from '@/lib/knowledge';
 import { compactYear, spanLabel } from '@/lib/time';
 import { safeSourceUrl } from '@/lib/atlas';
 import { CollapseIcon, CrossIcon, EvidenceMark, Eyebrow, ExpandIcon, Ornament, Portrait, Seal } from '@/ui/marks';
+import { ClaimSource } from '@/ui/ClaimSource';
+import { hasPortrait } from '@/lib/portraits';
 
 type Tab = 'summary' | 'relations' | 'evidence';
 const RELATION_FOLD = 6;
@@ -154,7 +156,8 @@ function RelationsPanel({ focusId, related, registry, year, onOpen }: {
 }) {
   const groups = useMemo(() => relationGroups(focusId, related, registry, year), [focusId, related, registry, year]);
   const [opened, setOpened] = useState<Set<string>>(new Set());
-  useEffect(() => { setOpened(new Set()); }, [focusId]);
+  const [cited, setCited] = useState('');
+  useEffect(() => { setOpened(new Set()); setCited(''); }, [focusId]);
   return <>
     <div className="relation-groups">{groups.map(group => {
       const open = opened.has(group.label) || group.rows.length <= RELATION_FOLD + 1;
@@ -163,11 +166,16 @@ function RelationsPanel({ focusId, related, registry, year, onOpen }: {
       <Eyebrow aside={<span className="count">{group.rows.length}</span>}>{group.label}</Eyebrow>
       <ul className="relation-list">
         {rows.map(row => <li key={row.relation.id} className={row.current ? undefined : 'is-other-year'}>
-          <button type="button" onClick={() => onOpen(row.otherId, row.other)}>
-            {row.other && <Seal registry={registry} type={row.other.type} size="sm" />}
-            <b>{row.other ? nameAt(row.other, year) : row.otherId}</b>
-            <small>{[row.role, row.side, row.span].filter(Boolean).join(' · ')}</small>
-          </button>
+          <div className="relation-row">
+            <button type="button" onClick={() => onOpen(row.otherId, row.other)}>
+              {row.other?.type === 'person' && hasPortrait(row.otherId) ? <Portrait id={row.otherId} name={row.other.name} size="sm" />
+                : row.other && <Seal registry={registry} type={row.other.type} size="sm" />}
+              <b>{row.other ? nameAt(row.other, year) : row.otherId}</b>
+              <small>{[row.role, row.side, row.span].filter(Boolean).join(' · ')}</small>
+            </button>
+            {row.relation.claimIds.length > 0 && <EvidenceMark expanded={cited === row.relation.id} onClick={() => setCited(cited === row.relation.id ? '' : row.relation.id)} />}
+          </div>
+          {cited === row.relation.id && row.relation.claimIds.map(id => <ClaimSource key={id} claimId={id} />)}
         </li>)}
       </ul>
       {!open && <button type="button" className="text-button relation-more" onClick={() => setOpened(previous => new Set(previous).add(group.label))}>

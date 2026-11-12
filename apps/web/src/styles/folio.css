@@ -93,8 +93,13 @@
 /* 关系：按关系名分组；非本年的关系减淡 */
 .relation-group + .relation-group { margin-top: 18px; }
 .relation-list { list-style: none; margin: 6px 0 0; padding: 0; }
-.relation-list button { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 9px; width: 100%; padding: 8px 4px; border: 0; border-bottom: 1px solid var(--rule); background: none; text-align: left; }
-.relation-list button:hover { background: var(--sheet-deep); }
+.relation-list li { border-bottom: 1px solid var(--rule); }
+.relation-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px; }
+.relation-row > button { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 9px; width: 100%; padding: 8px 4px; border: 0; background: none; text-align: left; }
+.relation-row > button:hover { background: var(--sheet-deep); }
+.relation-row .portrait-sm { width: 24px; }
+.relation-row .mark-zheng { margin: 0 4px 0 0; }
+.relation-list .claim-source { margin: 2px 0 10px; }
 .relation-list b { font: 700 var(--text-md) var(--font-song); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .relation-list small { max-width: 190px; font: 400 var(--text-xs)/1.5 var(--font-hei); color: var(--ink-3); text-align: right; }
 .relation-list .is-other-year b, .relation-list .is-other-year .seal { color: var(--ink-3); }

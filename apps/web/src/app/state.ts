@@ -9,7 +9,7 @@ import { defaultRegionBounds, homeCamera, regionCamera, type Camera, type Region
 export interface LegacyFocus { layer: 'territory' | 'division' | 'place'; id: string }
 /** focus 是焦点对象的统一 ID，跨年份不变。 */
 /** 透镜：观察同一时空坐标的方式。切换透镜不改年份与焦点。 */
-export const lensIds = ['map', 'chronicle', 'people', 'sources', 'culture', 'periods'] as const;
+export const lensIds = ['map', 'chronicle', 'people', 'culture', 'variants', 'sources', 'periods'] as const;
 export type LensId = typeof lensIds[number];
 /** tour/step：正在走的导览及其步骤（从 1 起）；导览驱动年份、焦点与地图。topic：文明透镜里打开的专题。 */
 export interface AtlasState { year: number; query: string; focus: string; legacy?: LegacyFocus; camera: Camera; lens: LensId; tour: string; step: number; topic: string }
