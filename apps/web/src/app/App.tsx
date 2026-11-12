@@ -8,7 +8,7 @@ import { Cover } from '@/features/shell/Cover';
 import { About } from '@/features/shell/About';
 import { Folio } from '@/features/folio/Folio';
 import { TimeSpine } from '@/features/spine/TimeSpine';
-import { ChronicleLens, PeopleLens, SourcesLens } from '@/features/lenses/Lenses';
+import { ChronicleLens, PeopleWall, SourcesLens, VariantsLens } from '@/features/lenses/Lenses';
 import { PeriodsLens } from '@/features/lenses/Periods';
 import { CultureLens, NodeSection, nodeContext } from '@/features/culture/Topics';
 import { TourPage } from '@/features/tour/TourPage';
@@ -76,7 +76,7 @@ export function App() {
   const folioShown = Boolean(view) && !cover && (!tourActive || tourPeek);
   const layout = useMemo(() => layoutOf(pageKind, viewport.width, folioShown, expanded), [pageKind, viewport.width, folioShown, expanded]);
   const padding = useMemo(() => mapPadding(viewport.width, layout), [viewport.width, layout]);
-  const mastheadFits = !cover && pageKind !== 'gallery' && (!viewport.wide || layout.map >= MASTHEAD);
+  const mastheadFits = !cover && pageKind !== 'gallery' && pageKind !== 'people' && (!viewport.wide || layout.map >= MASTHEAD);
   /* 展开与收起只在会改变版式时给出；对开是版式定的，收不回窄页 */
   const canExpand = !viewport.wide || layoutOf(pageKind, viewport.width, true, true).folio !== layoutOf(pageKind, viewport.width, true, false).folio;
 
@@ -291,8 +291,10 @@ export function App() {
       selectedDivision={selectedDivision?.properties.id || ''} onSelectDivision={pickDivision} coverageGaps={layers.coverageGaps} />}
 
     {state.lens === 'chronicle' && <ChronicleLens range={spine.range || spine.eraRange} year={state.year} registry={registry} focusId={focusId}
-      onOpen={openFromLens} onClose={() => setLens('map')} />}
-    {state.lens === 'people' && <PeopleLens centerId={focusId} year={state.year} range={spine.eraRange} registry={registry}
+      events={eventIndex?.items || null} onOpen={openFromLens} onClose={() => setLens('map')} />}
+    {state.lens === 'people' && !cover && <PeopleWall focusId={focusId} year={state.year} era={spine.era}
+      onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
+    {state.lens === 'variants' && <VariantsLens range={spine.eraRange} era={spine.era?.name || ''} registry={registry} focusId={focusId}
       onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
     {state.lens === 'culture' && !cover && <CultureLens registry={registry} year={state.year} chronology={chronology} topicId={state.topic} view={topicView} viewError={topicError}
       focusId={focusId} onTopic={id => update({ topic: id })} onNode={openNode} onOpen={id => openFromLens(id)} onYear={year => setYear(year)} onClose={() => setLens('map')} />}

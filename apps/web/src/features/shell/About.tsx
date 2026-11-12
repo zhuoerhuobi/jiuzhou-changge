@@ -73,7 +73,8 @@ export function About({ onClose, territoryIndex, divisionIndex, places, chronolo
           <p>人物、事件与史料按时期逐段收录。</p>
           <p className="about-links">
             <button type="button" className="text-button" onClick={() => onLens('periods')}>时期目录</button>
-            <button type="button" className="text-button" onClick={() => onLens('sources')}>史料与异说</button>
+            <button type="button" className="text-button" onClick={() => onLens('sources')}>史料</button>
+            <button type="button" className="text-button" onClick={() => onLens('variants')}>异说</button>
           </p>
         </article>
       </div>
