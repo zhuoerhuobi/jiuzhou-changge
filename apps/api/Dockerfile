@@ -15,7 +15,7 @@ RUN uv sync --frozen --no-dev
 
 COPY apps/api/jiuzhou_api ./jiuzhou_api
 
-RUN useradd --create-home --uid 10001 jiuzhou
+RUN useradd --create-home --uid 1000 jiuzhou
 USER jiuzhou
 EXPOSE 8000
 CMD ["uvicorn", "jiuzhou_api.main:app", "--host", "0.0.0.0", "--port", "8000"]

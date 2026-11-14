@@ -159,7 +159,7 @@ docker compose up -d --wait
 
 打开 <http://127.0.0.1:18088>。Nginx 提供页面，`/api/` 转发给 API，`/media/`、`/portraits/`、`/atlas/` 直接映射 `resources/`。静态文件不存在时返回 404，页面路由才回退到首页。
 
-NAS 正式目录为 `/volume1/docker/JiuzhouChangge`，与其他 Docker 应用并列。目录只放 `compose.yaml`、`.env`、`storage/knowledge.sqlite3` 和 `resources/`，不依赖仓库检出、宿主机 Python 或 Node。镜像在同一 NAS 构建后，把这四项复制到正式目录，再运行 `docker compose up -d --wait`。
+NAS 正式目录为 `/volume1/docker/JiuzhouChangge`，与其他 Docker 应用并列。目录只放 `compose.yaml`、`.env`、`storage/knowledge.sqlite3` 和 `resources/`，不依赖仓库检出、宿主机 Python 或 Node。API 与 Nginx 工作进程使用 UID 1000，与 NAS 目录所有者一致。镜像在同一 NAS 构建后，把这四项复制到正式目录，再运行 `docker compose up -d --wait`。
 
 `/api/health` 检查进程存活，`/api/ready` 检查 SQLite 表结构和运行目录数据。业务 API 统一读取 SQLite，运行容器不挂载 `data/`。更新代码只切换 `.env` 中的镜像版本并执行 `docker compose up -d --wait`，不会重建数据库或覆盖媒体。
 
