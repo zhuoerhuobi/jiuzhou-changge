@@ -5,7 +5,7 @@ import os
 import sqlite3
 import tempfile
 from collections.abc import Callable, Iterator
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 from pathlib import Path
 from typing import Any
 
@@ -14,7 +14,7 @@ from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegis
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 from jiuzhou_api.territories import TerritoryEntity, build_territory_entity
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 LABEL_PROPERTIES = ("templeName", "eraName", "imperialTitle", "nobleTitle", "title")
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
                "topics", "tours", "descriptions", "media")
@@ -66,6 +66,66 @@ CREATE TABLE map_features (
 CREATE INDEX features_year ON map_features(layer, start_year, end_year);
 CREATE INDEX features_entity ON map_features(layer, entity_id, start_year);
 """
+
+ACCOUNT_SCHEMA = """
+CREATE TABLE users (
+  id TEXT PRIMARY KEY, username TEXT NOT NULL COLLATE NOCASE UNIQUE,
+  display_name TEXT NOT NULL, password_hash TEXT NOT NULL,
+  role TEXT NOT NULL CHECK(role IN ('admin','editor')),
+  active INTEGER NOT NULL CHECK(active IN (0,1)),
+  created_at TEXT NOT NULL, updated_at TEXT NOT NULL
+);
+CREATE TABLE sessions (
+  token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL REFERENCES users(id),
+  csrf_token TEXT NOT NULL, created_at INTEGER NOT NULL, expires_at INTEGER NOT NULL
+);
+CREATE INDEX sessions_user ON sessions(user_id);
+CREATE TABLE login_attempts (
+  username TEXT PRIMARY KEY, started_at INTEGER NOT NULL, failures INTEGER NOT NULL
+);
+"""
+
+
+def migrate(path: Path | None = None, *, online: bool = True) -> None:
+    """Upgrade in place; never rebuild historical data to add application tables."""
+    target = path or database_path()
+    connection = sqlite3.connect(target.as_uri() + "?mode=rw", uri=True, timeout=5)
+    try:
+        with connection:
+            connection.execute("PRAGMA journal_mode=WAL")
+            connection.execute("BEGIN IMMEDIATE")
+            version = connection.execute("PRAGMA user_version").fetchone()[0]
+            if version == 3:
+                for statement in ACCOUNT_SCHEMA.split(";"):
+                    if statement.strip():
+                        connection.execute(statement)
+                connection.execute("PRAGMA user_version=4")
+                version = 4
+            if version != SCHEMA_VERSION:
+                raise ValueError(f"Unsupported database schema: {version}")
+            if online:
+                connection.execute(
+                    "INSERT INTO metadata VALUES ('onlineAuthoring','true') "
+                    "ON CONFLICT(key) DO UPDATE SET value='true'",
+                )
+            connection.commit()
+    finally:
+        connection.close()
+
+
+@contextmanager
+def write_store(path: Path | None = None) -> Iterator["KnowledgeStore"]:
+    target = path or database_path()
+    connection = sqlite3.connect(
+        target.as_uri() + "?mode=rw", uri=True, timeout=5, check_same_thread=False,
+    )
+    try:
+        connection.execute("PRAGMA foreign_keys=ON")
+        with connection:
+            connection.execute("BEGIN IMMEDIATE")
+            yield KnowledgeStore(connection)
+    finally:
+        connection.close()
 
 
 
@@ -155,6 +215,12 @@ def rebuild(
     """Validate first, then publish a complete index with one atomic rename."""
     bundle.validate_graph(registry)
     path = path or database_path()
+    if path.exists():
+        with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as existing:
+            if existing.execute(
+                "SELECT value FROM metadata WHERE key='onlineAuthoring' AND value='true'",
+            ).fetchone():
+                raise ValueError("数据库已启用在线维护，不能整库重建。请使用增量资料包。")
     path.parent.mkdir(parents=True, exist_ok=True)
     descriptor, name = tempfile.mkstemp(prefix=".knowledge-", suffix=".sqlite3", dir=path.parent)
     os.close(descriptor)
@@ -164,7 +230,7 @@ def rebuild(
         with sqlite3.connect(temporary) as connection:
             connection.execute("PRAGMA foreign_keys=ON")
             connection.executescript(SCHEMA)
-            connection.execute(f"PRAGMA user_version={SCHEMA_VERSION}")
+            connection.execute("PRAGMA user_version=3")
             connection.executemany(
                 "INSERT INTO metadata VALUES (?, ?)",
                 [(key, encode(value)) for key, value in metadata.items()],
@@ -256,6 +322,7 @@ def rebuild(
                 ])
         # Close before rename so existing readers finish on their consistent old snapshot.
         connection.close()
+        migrate(temporary, online=False)
         os.replace(temporary, path)
     finally:
         if connection is not None:
@@ -932,7 +999,7 @@ def open_store(path: Path | None = None) -> Iterator[KnowledgeStore]:
     try:
         connection.execute("PRAGMA query_only=ON")
         if connection.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION:
-            raise ValueError("Knowledge index schema changed; rebuild the index")
+            raise ValueError("Database schema changed; run the application migration")
         yield KnowledgeStore(connection)
     finally:
         connection.close()

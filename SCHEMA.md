@@ -4,7 +4,9 @@
 
 地图图层（疆域、区划、地名）、统一对象、主张、关系与追溯链均从 SQLite 提供，地图记录返回 `objectId`。`ingest.py` 从现有资料准备数据库；开发默认 `.local/knowledge.sqlite3`，正式部署为独立持久化目录中的 `storage/knowledge.sqlite3`，由 `KNOWLEDGE_DB_PATH` 指定。运行时不依赖原资料文件，应用启动不执行导入。前端以对象 ID 为焦点（URL 参数 `focus`），卷宗的概述、属性、关系与证据读取 `/objects/{id}/dossier` 与 `/objects/{id}/relations`；地图绘制仍用原图层接口。JSON 字段用 camelCase，Python 字段用 snake_case。
 
-SQLite `user_version=3`：保留现有知识记录与查询索引，新增 `catalogs` 保存地图索引、地名、来源登记、对象类型、年表、时期目录与疆域勘正；`map_features` 保存带年代、层级、截面年和稳定记录 ID 的完整 GeoJSON Feature。按年份查出候选记录后，沿用现有区划截面及来源优先规则。媒体二进制文件不进数据库，由 Nginx 映射独立资源目录，媒体出处与许可仍随知识记录保存。
+SQLite `user_version=4`：保留现有知识记录、`catalogs` 与 `map_features`，从版本 3 原地增加 `users`、`sessions`、`login_attempts`，不重新导入历史资料。启用 WAL，API 对持久化 storage 目录读写；查询连接保持只读，写事务独立。媒体二进制文件不进数据库，由 Nginx 映射独立资源目录，媒体出处与许可仍随知识记录保存。
+
+应用启动迁移并设置 `onlineAuthoring=true`。此后数据库是运行资料的权威来源；开发 ingest 默认保留原库，`--force` 也不能整库替换。下面的整库导入规则只适用于尚未启用在线维护的初始化数据库。
 
 ## 导入与完整性
 
@@ -147,6 +149,22 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 ## 当前 API
 
+账户接口：访客可读取会话并登录；其余操作须登录，成员管理仅管理员可用。Cookie 为 `jiuzhou_session`（HttpOnly、SameSite=Lax、路径 `/api`，HTTPS 时 Secure），14 天有效；数据库只保存随机凭证的 SHA-256。所有写请求要求 Origin 与当前入口同源；登录后还须传 `X-CSRF-Token`，取自 session 响应的 csrfToken。Nginx 保留带端口的 Host，API 只在内部网络接收其代理请求。401 为未登录，403 为权限或来源不符，409 为用户名重复或最后一位管理员限制，422 为输入错误，429 为五分钟内十次登录失败。用户名为 3—32 位字母、数字、下划线或短横线，密码 10—128 位，Argon2id 散列。所有用户响应均不含密码散列。
+
+| 方法与路径 | 输入及返回 |
+| --- | --- |
+| GET /api/v1/session | `{user, csrfToken}`；访客两项为 null；禁止缓存 |
+| POST /api/v1/session | `{username, password}`，设置 Cookie 并返回会话；无公开注册 |
+| DELETE /api/v1/session | 退出当前设备，204 |
+| PATCH /api/v1/account | `{displayName}`，返回更新后的 User |
+| PUT /api/v1/account/password | `{currentPassword, password}`；保留当前会话，撤销其他会话，204 |
+| GET /api/v1/users | 管理员读取成员 User 列表 |
+| POST /api/v1/users | `{username, displayName, role}`；role 默认为 editor；201 返回 `{user, initialPassword}`，初始密码只显示一次 |
+| PATCH /api/v1/users/{id} | `{displayName, role, active}`；停用或角色变更撤销该成员全部会话，不能停用或降级最后一位有效管理员 |
+| PUT /api/v1/users/{id}/password | 管理员重设其他成员密码，返回 `{user, initialPassword}` 并撤销其全部会话；本人在账户栏目修改 |
+
+User 为 `{id, username, displayName, role: admin|editor, active, createdAt, updatedAt}`。第一位管理员通过 `python -m jiuzhou_api.manage` 交互创建，已有管理员时拒绝再次初始化。账户和会话均保留在同一 SQLite 中，容器重建不丢失。
+
 | 方法与路径 | 返回内容 |
 | --- | --- |
 | GET /api/health | API 存活状态，不检查数据库 |
@@ -195,4 +213,4 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 时间条目为 `{object: ObjectSummary, startYear, endYear, precision, certainty, originalText, claimIds}`。使用对象明确的 validTime，不把地图记录覆盖期拼成完整存续；未知时间不返回，开放边界为 null。按起年、止年、对象 ID 排序；同年排序不表示事件先后。types 是逗号分隔的已登记类型，空值、未知类型、年份0及反向区间均返回422。数据库未就绪时返回503。
 
-已实现离线资料导入与统一只读查询，并接入元末明初的首批人物和事件资料；未提供公开 HTTP 写入接口。专题与导览以资料包形式入库，只读提供。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。
+已实现离线初始化、统一查询和账户接口。历史资料编辑与网页资料包导入仍待实现。专题与导览以资料包形式入库，只读提供。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。
