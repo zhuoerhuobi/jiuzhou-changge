@@ -84,7 +84,7 @@ npm run dev
 | `apps/web/public/atlas/` | 自然地理底图与淡色地势瓦片 |
 | `apps/web/public/media/` | 对象图片（资料包 `media` 中带 file 的条目），由 `uv run scripts/fetch_media.py` 下载并转为 WebP |
 
-区划覆盖并不均匀。1820 年有 26 个省级、318 个府级区域；1911 年有 18 个省级、267 个府级、1,499 个县级区域。更早的连续资料主要在华南和东南，例如 250 年有 25 个郡级区域，950 年有 96 个府州区域。1820 年的省界源包读不全，省级范围由同年府界按隶属合并而成。
+区划覆盖并不均匀。NAS 本次导入成功读取 1820 年原始省界，包含 32 条省级、318 条府级截面记录；1911 年的省县截面包含 18 条省级、1,499 条县级记录，府级优先使用 V6 连续资料。实际覆盖与数量由区划索引提供，源包、转换方法与哈希见 `data/china-divisions/provenance.json`。
 
 重建地图数据（已有的原始响应和底图缓存会复用）：
 
@@ -135,19 +135,35 @@ docker compose config --quiet
 
 ## 容器
 
-```bash
-docker compose up --build
-```
+正式运行只有 `web`、`api` 两个服务，API 镜像使用项目支持的 Python 3.13。SQLite 和媒体目录独立持久化；应用启动不导入、不重建数据，编辑和网页资料包导入尚未实现。
 
-打开 <http://127.0.0.1:8080>，Nginx 提供网页并代理 API，API 容器启动时从挂载的资料重建知识库。端口等配置见 `.env.example`，默认只监听本机。
-
-PostgreSQL/PostGIS 预留给下一阶段，可单独启动，但还没有建表或接入：
+先在仓库工作区准备首次部署的数据和资源：
 
 ```bash
-docker compose --profile storage up -d db
+mkdir -p storage resources
+cp -R apps/web/public/media apps/web/public/portraits apps/web/public/atlas resources/
+PYTHONPATH=apps/api MEDIA_ROOT=resources uv run --project apps/api python -m jiuzhou_api.ingest --database storage/knowledge.sqlite3
+chmod 644 storage/knowledge.sqlite3
 ```
 
-Compose 里的数据库凭据只用于本地开发。容器入口需要在有 Docker 的机器上验证，项目尚未部署上线。
+区划几何先按上面的本地启动步骤导入。此处复用已有开发命令生成部署数据库，不增加独立导入服务。`MEDIA_ROOT` 指向含 `media/`、`portraits/` 的资源目录。
+
+构建带版本号的应用镜像：
+
+```bash
+cp .env.example .env
+# 将 .env 中 APP_VERSION 设为本次提交号。
+docker compose -f compose.yaml -f compose.build.yaml build
+docker compose up -d --wait
+```
+
+打开 <http://127.0.0.1:18088>。Nginx 提供页面，`/api/` 转发给 API，`/media/`、`/portraits/`、`/atlas/` 直接映射 `resources/`。静态文件不存在时返回 404，页面路由才回退到首页。
+
+NAS 正式目录为 `/volume1/docker/JiuzhouChangge`，与其他 Docker 应用并列。目录只放 `compose.yaml`、`.env`、`storage/knowledge.sqlite3` 和 `resources/`，不依赖仓库检出、宿主机 Python 或 Node。镜像在同一 NAS 构建后，把这四项复制到正式目录，再运行 `docker compose up -d --wait`。
+
+`/api/health` 检查进程存活，`/api/ready` 检查 SQLite 表结构和运行目录数据。业务 API 统一读取 SQLite，运行容器不挂载 `data/`。更新代码只切换 `.env` 中的镜像版本并执行 `docker compose up -d --wait`，不会重建数据库或覆盖媒体。
+
+数据库初次准备仍使用现有开发导入命令；后续在线编辑和资料包导入将在主应用内实现，届时按记录更新同一个数据库，不使用整库替换覆盖在线修改。
 
 ## 目录
 
@@ -158,7 +174,8 @@ data/                 地图、区划、知识资料包、年表与来源登记
 scripts/              地名、疆域、区划导入与底图构建
 docs/plans/           分阶段的技术方案
 .github/workflows/    构建与静态检查
-compose.yaml          网页、API 与可选的 PostGIS
+compose.yaml          正式运行的网页、API 与持久化目录
+compose.build.yaml    从仓库构建应用镜像的覆盖配置
 ```
 
 - [PROJECT.md](PROJECT.md)：目标、边界、当前状态与里程碑

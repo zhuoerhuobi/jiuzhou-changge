@@ -2,11 +2,13 @@
 
 项目中的一切历史内容都抽象为**对象**：政权、区划、地点、人物、事件、制度、文化等只是对象的类型。对象的属性记为带证据的**主张**，对象之间的联系记为带时间与证据的**关系**。模型位于 `apps/api/jiuzhou_api/domain.py`，类型登记表位于 `data/object-types.json`。
 
-地图图层（疆域、区划、地名）继续由各自文件和接口提供，现均返回 `objectId`。统一对象、主张、关系与追溯链由 `ingest.py` 从已有资料导入 `.local/knowledge.sqlite3`，`knowledge_api.py` 提供只读查询。SQLite 是可重建索引，原资料与显式传入的知识资料包是依据；未接入 PostgreSQL。前端以对象 ID 为焦点（URL 参数 `focus`），卷宗的概述、属性、关系与证据读取 `/objects/{id}/dossier` 与 `/objects/{id}/relations`；地图绘制仍用图层接口，图层记录由 `lib/objects.ts` 适配后并入同一对象的知识库卷宗。JSON 字段用 camelCase，Python 字段用 snake_case。
+地图图层（疆域、区划、地名）、统一对象、主张、关系与追溯链均从 SQLite 提供，地图记录返回 `objectId`。`ingest.py` 从现有资料准备数据库；开发默认 `.local/knowledge.sqlite3`，正式部署为独立持久化目录中的 `storage/knowledge.sqlite3`，由 `KNOWLEDGE_DB_PATH` 指定。运行时不依赖原资料文件，应用启动不执行导入。前端以对象 ID 为焦点（URL 参数 `focus`），卷宗的概述、属性、关系与证据读取 `/objects/{id}/dossier` 与 `/objects/{id}/relations`；地图绘制仍用原图层接口。JSON 字段用 camelCase，Python 字段用 snake_case。
+
+SQLite `user_version=3`：保留现有知识记录与查询索引，新增 `catalogs` 保存地图索引、地名、来源登记、对象类型、年表、时期目录与疆域勘正；`map_features` 保存带年代、层级、截面年和稳定记录 ID 的完整 GeoJSON Feature。按年份查出候选记录后，沿用现有区划截面及来源优先规则。媒体二进制文件不进数据库，由 Nginx 映射独立资源目录，媒体出处与许可仍随知识记录保存。
 
 ## 导入与完整性
 
-`npm run import:knowledge` 导入已保存的资料及默认的 `data/knowledge/*.json`，不联网；容器使用同一批资料包。`--without-divisions` 排除本地区划几何，`--database <路径>` 指定索引位置；缺少区划几何会在状态中明确标识。每个批次保存输入文件 SHA-256、处理方法和带时区的导入时间；同样输入重复运行不重建。批次记录不等于保留了每一版历史索引，旧索引和修订历史尚未归档。
+`npm run import:knowledge` 导入已保存的资料及默认的 `data/knowledge/*.json`，不联网；生成的数据库可独立用于正式容器。`--without-divisions` 排除本地区划几何，`--database <路径>` 指定数据库位置；缺少区划几何会在状态中明确标识。每个批次保存输入文件 SHA-256、处理方法和带时区的导入时间；同样输入重复运行不重建。批次记录不等于保留了每一版历史索引，旧索引和修订历史尚未归档。
 
 可重复传入 `--bundle <JSON路径>`，在仓库资料包之外追加 `KnowledgeBundle`：`schemaVersion: 1`，以及 objects、claims、relations、sources、editions、evidence、mapRecords、topics、tours、descriptions、batches 数组；省略的数组为空。对象和记录使用本文件的领域模型，系统时间必须显式提供。每次重建必须列出完整的附加资料包；上次资料包缺失时拒绝静默撤下，明确撤下用 `--force`。同一 ID 内容冲突时拒绝合并。导入会关联新增主张和证据的反向 ID，再校验整张图：类型及属性值类型、对象引用、关系端点类型、主张与证据双向引用、来源版本、足迹与几何所属对象，以及专题、导览与对象概述引用的对象与主张；一个对象至多一段概述。校验成功才原子替换索引，失败保留旧库。
 
@@ -148,6 +150,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | 方法与路径 | 返回内容 |
 | --- | --- |
 | GET /api/health | API 存活状态，不检查数据库 |
+| GET /api/ready | 检查 SQLite 表结构和运行目录数据；未就绪返回 503 |
 | GET /api/v1/overview | 当前数据集 ID、实际地点与来源数、模块状态 |
 | GET /api/v1/atlas | 地图数据集信息与全部已导入的地点记录，供前端按年份/名称筛选 |
 | GET /api/v1/territories/index | 疆域数据集、有效年范围、变化年份与朝代入口 |
@@ -186,10 +189,10 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | GET /api/v1/tours/{id} | 导览及其各步引用的对象、主张、证据、版本与来源 |
 | GET /docs | FastAPI 交互式接口文档 |
 
-对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；对象有生年或卒年主张时，其时间记录先按生卒年裁剪，生前身后的称号、追赠等记录不使对象匹配生卒年以外的年份；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入/损坏的查询库返回 503。原地图仍可在知识索引未导入时使用，overview 的 `knowledgeReady` 为 false 时知识计数未就绪。
+对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；对象有生年或卒年主张时，其时间记录先按生卒年裁剪，生前身后的称号、追赠等记录不使对象匹配生卒年以外的年份；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入、损坏或表结构版本不符的数据库返回 503。地图和知识查询共用此数据库，不回退到仓库文件。
 
 点位 Feature 的 `id` 为 `<objectId>:point:<足迹序号>`；geometry 仅有 Point。properties 含 objectId、type、name（当年分期名称，未匹配则用对象名）、precision（exact/approximate/schematic）、nature、startYear/endYear、validTime、claimIds、sourceId。仅按足迹自己的 validTime 筛选，未知时间不返回，不沿用对象寿命或邻年位置；开放边界为 null，单年起讫相同。同对象可有多条足迹，序号随资料版本可变，焦点应保存 objectId。
 
-时间条目为 `{object: ObjectSummary, startYear, endYear, precision, certainty, originalText, claimIds}`。使用对象明确的 validTime，不把地图记录覆盖期拼成完整存续；未知时间不返回，开放边界为 null。按起年、止年、对象 ID 排序；同年排序不表示事件先后。types 是逗号分隔的已登记类型，空值、未知类型、年份0及反向区间均返回422。两个新接口沿用知识索引未就绪时503，原地图接口仍独立可用。
+时间条目为 `{object: ObjectSummary, startYear, endYear, precision, certainty, originalText, claimIds}`。使用对象明确的 validTime，不把地图记录覆盖期拼成完整存续；未知时间不返回，开放边界为 null。按起年、止年、对象 ID 排序；同年排序不表示事件先后。types 是逗号分隔的已登记类型，空值、未知类型、年份0及反向区间均返回422。数据库未就绪时返回503。
 
 已实现离线资料导入与统一只读查询，并接入元末明初的首批人物和事件资料；未提供公开 HTTP 写入接口。专题与导览以资料包形式入库，只读提供。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。

@@ -1,4 +1,4 @@
-"""Rebuildable SQLite query index. Source files remain the authority for imported data."""
+"""Persistent SQLite storage for knowledge, catalogs and historical map geometry."""
 
 import json
 import os
@@ -9,10 +9,12 @@ from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
+from jiuzhou_api.china_divisions import select_divisions
 from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegistry
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
+from jiuzhou_api.territories import TerritoryEntity, build_territory_entity
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 LABEL_PROPERTIES = ("templeName", "eraName", "imperialTitle", "nobleTitle", "title")
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
                "topics", "tours", "descriptions", "media")
@@ -52,6 +54,17 @@ CREATE TABLE map_records (
   UNIQUE(layer, record_id)
 );
 CREATE INDEX maps_object ON map_records(object_id, start_year, end_year);
+CREATE TABLE catalogs (name TEXT PRIMARY KEY, payload TEXT NOT NULL);
+CREATE TABLE map_features (
+  layer TEXT NOT NULL, record_id TEXT NOT NULL, position INTEGER NOT NULL,
+  entity_id TEXT NOT NULL REFERENCES objects(id),
+  start_year INTEGER NOT NULL, end_year INTEGER NOT NULL,
+  level TEXT, snapshot_year INTEGER, payload TEXT NOT NULL,
+  PRIMARY KEY (layer, record_id),
+  FOREIGN KEY (layer, record_id) REFERENCES map_records(layer, record_id)
+);
+CREATE INDEX features_year ON map_features(layer, start_year, end_year);
+CREATE INDEX features_entity ON map_features(layer, entity_id, start_year);
 """
 
 
@@ -137,6 +150,7 @@ def named_at(obj: dict[str, Any], year: int) -> str:
 def rebuild(
     bundle: KnowledgeBundle, registry: ObjectTypeRegistry, metadata: dict[str, Any],
     path: Path | None = None,
+    *, catalogs: dict[str, Any], layers: dict[str, tuple[dict[str, Any], ...]],
 ) -> None:
     """Validate first, then publish a complete index with one atomic rename."""
     bundle.validate_graph(registry)
@@ -228,6 +242,18 @@ def rebuild(
                  item.start_year, item.end_year)
                 for item in bundle.map_records
             ])
+            connection.executemany("INSERT INTO catalogs VALUES (?, ?)", [
+                (name, encode(payload)) for name, payload in catalogs.items()
+            ])
+            for layer, features in layers.items():
+                connection.executemany(
+                    "INSERT INTO map_features VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)", [
+                    (layer, item["id"], position, item["properties"]["objectId"],
+                     item["properties"]["startYear"], item["properties"]["endYear"],
+                     item["properties"].get("level"), item["properties"].get("snapshotYear"),
+                     encode(item))
+                    for position, item in enumerate(features)
+                ])
         # Close before rename so existing readers finish on their consistent old snapshot.
         connection.close()
         os.replace(temporary, path)
@@ -240,6 +266,44 @@ def rebuild(
 class KnowledgeStore:
     def __init__(self, connection: sqlite3.Connection):
         self.connection = connection
+
+    def catalog(self, name: str) -> Any:
+        row = self.connection.execute(
+            "SELECT payload FROM catalogs WHERE name=?", (name,),
+        ).fetchone()
+        if row is None:
+            raise sqlite3.DatabaseError(f"Missing catalog: {name}")
+        return json.loads(row[0])
+
+    def object_types(self) -> ObjectTypeRegistry:
+        return ObjectTypeRegistry.model_validate(self.catalog("object-types"))
+
+    def map_frame(self, layer: str, year: int) -> dict[str, Any]:
+        rows = self.connection.execute(
+            "SELECT payload FROM map_features WHERE layer=? AND start_year<=? "
+            "AND end_year>=? AND (snapshot_year IS NULL OR snapshot_year=?) ORDER BY position",
+            (layer, year, year, year),
+        )
+        return {"type": "FeatureCollection", "year": year,
+                "features": [json.loads(row[0]) for row in rows]}
+
+    def divisions(self, year: int, level: str) -> dict[str, Any]:
+        included = self.connection.execute(
+            "SELECT value FROM metadata WHERE key='divisionGeometryIncluded'",
+        ).fetchone()
+        if not json.loads(included[0]):
+            raise FileNotFoundError("Division geometry has not been imported")
+        return select_divisions(self.map_frame("china-divisions", year)["features"], year, level)
+
+    def territory_entity(self, entity_id: str) -> TerritoryEntity | None:
+        rows = self.connection.execute(
+            "SELECT json_extract(payload, '$.properties') FROM map_features "
+            "WHERE layer='territories' AND entity_id=? ORDER BY start_year, position",
+            (entity_id,),
+        )
+        return build_territory_entity(
+            entity_id, [json.loads(row[0]) for row in rows], self.catalog("territory-calibration"),
+        )
 
     def get(self, kind: str, ident: str) -> dict[str, Any] | None:
         row = self.connection.execute(

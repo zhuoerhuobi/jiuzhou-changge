@@ -133,7 +133,48 @@
       "archiveUrl": "https://yugong.fudan.edu.cn/V4_Layer1820_Province_Bou.rar",
       "sha256": "c89b71892ac9c6e8b76a7ded9acadf979ec94ee0d45f0897b636bc6ee64612ad",
       "archiveBytes": 698493,
-      "conversionError": "File CRC error"
+      "sourceCrs": "GEOGCS[\"unnamed\",DATUM[\"Pulkovo_1942\",SPHEROID[\"Krassovsky\",6378245,298.3]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST]]",
+      "sourceFeatureCount": 32,
+      "sourceFields": [
+        "NAME_PY",
+        "NAME_CH",
+        "NAME_FT",
+        "X_COOR",
+        "Y_COOR",
+        "PRES_LOC",
+        "TYPE_PY",
+        "TYPE_CH",
+        "LEV_RANGE",
+        "BEG_YR",
+        "BEG_RULE",
+        "END_YR",
+        "END_RULE",
+        "DYN_PY",
+        "DYN_CH",
+        "LEV1_PY",
+        "LEV1_CH",
+        "LEV2_PY",
+        "LEV2_CH",
+        "COUNT_PY",
+        "COUN_CH",
+        "NOTE_ID",
+        "OBJ_TYPE",
+        "SYS_ID",
+        "GEO_ID",
+        "GEO_SRC",
+        "COMPILER",
+        "GEOCOMPLR",
+        "CHECKER",
+        "ENT_DATE"
+      ],
+      "sourceBounds": [
+        69.756578,
+        3.853723,
+        144.751587,
+        55.923805
+      ],
+      "convertedFeatureCount": 32,
+      "coordinateOperation": "unavailable until proj_trans is called"
     },
     {
       "id": "1820-prefecture",
@@ -377,13 +418,12 @@
     "prefectureTransition": "V4 through 222 BCE; V6 from 221 BCE through 1911"
   },
   "statistics": {
-    "repairedGeometry": 238,
+    "repairedGeometry": 241,
     "v4PrefectureReplacedByV6": 2016,
     "missingName": 2,
     "snapshotDateFromLayer": 2,
     "v6ExcludedByCalibration": 4,
-    "v6TimeCalibrated": 1,
-    "provinceGroupsDerivedFrom1820Prefectures": 26
+    "v6TimeCalibrated": 1
   },
   "calibration": {
     "path": "data/china-divisions/calibration.json",
@@ -515,8 +555,8 @@
   },
   "output": {
     "path": ".local/china-divisions/divisions.geojson.gz",
-    "recordCount": 6458,
-    "compressedBytes": 13212264,
-    "sha256": "4da8c013d3c6327b5c2517264c51ae86076ef89ec325319eb2e2a1f6c6d74ef6"
+    "recordCount": 6464,
+    "compressedBytes": 13183955,
+    "sha256": "9aa35915eb02a05b14a77f713aba83ef244890fb3dcf530e0123433e5683cec3"
   }
 }
