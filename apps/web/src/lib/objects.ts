@@ -159,7 +159,7 @@ export function withKnowledge(view: ObjectView, dossier: Dossier | null, year: n
 }
 
 /** 人物的生卒：取生年、卒年属性的第一条记载。 */
-function lifeSpan(dossier: Dossier): ObjectView['span'] {
+export function lifeSpan(dossier: Pick<Dossier, 'claims'>): ObjectView['span'] {
   const year = (property: string) => {
     const claim = dossier.claims.find(item => item.property === property && item.value?.time);
     return claim ? timeBounds(claim.value!.time)?.start ?? null : null;
