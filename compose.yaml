@@ -6,8 +6,10 @@ services:
     restart: unless-stopped
     environment:
       KNOWLEDGE_DB_PATH: /app/storage/knowledge.sqlite3
+      MEDIA_UPLOAD_DIR: /app/media-uploads
     volumes:
       - ./storage:/app/storage
+      - ./resources/media/uploads:/app/media-uploads
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/ready', timeout=3)"]
       interval: 15s

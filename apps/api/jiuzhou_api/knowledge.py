@@ -1,5 +1,6 @@
 """Validated interchange format for the shared historical knowledge store."""
 
+from collections.abc import Callable
 from datetime import datetime
 from typing import Any, Literal, Self
 
@@ -106,11 +107,21 @@ class KnowledgeBundle(Contract):
     media: list[Media] = Field(default_factory=list)
     batches: list[ImportBatch] = Field(default_factory=list)
 
-    def validate_graph(self, registry: ObjectTypeRegistry) -> None:
+    def validate_graph(
+        self, registry: ObjectTypeRegistry,
+        resolve: Callable[[str, str], Any | None] | None = None,
+    ) -> None:
+        # Online revisions validate the edited graph against records already in SQLite.
+        collections: dict[int, tuple[str, dict[str, Any]]] = {}
         def index(items: list[Any], name: str) -> dict[str, Any]:
             result = {item.id: item for item in items}
             if len(result) != len(items):
                 raise ValueError(f"Duplicate {name} identifiers")
+            kind = {
+                "map record": "map_records", "evidence": "evidence", "media": "media",
+                "batch": "batches",
+            }.get(name, name + "s")
+            collections[id(result)] = (kind, result)
             return result
 
         objects = index(self.objects, "object")
@@ -129,6 +140,10 @@ class KnowledgeBundle(Contract):
         relation_types = {item.id: item for item in registry.relation_types}
 
         def require(ident: str, collection: dict[str, Any], context: str) -> Any:
+            if ident not in collection and resolve and id(collection) in collections:
+                value = resolve(collections[id(collection)][0], ident)
+                if value is not None:
+                    collection[ident] = value
             if ident not in collection:
                 raise ValueError(f"{context}: unknown reference {ident}")
             return collection[ident]
@@ -250,7 +265,6 @@ class KnowledgeBundle(Contract):
                 for ident in step.claim_ids:
                     require(ident, claims, tour.id)
         primaries: set[str] = set()
-        files: set[str] = set()
         for item in self.media:
             if item.import_batch_id:
                 require(item.import_batch_id, batches, item.id)
@@ -261,10 +275,6 @@ class KnowledgeBundle(Contract):
                 if item.object_id in primaries:
                     raise ValueError(f"{item.object_id} has more than one primary image")
                 primaries.add(item.object_id)
-            if item.file:
-                if item.file in files:
-                    raise ValueError(f"{item.id}: image file {item.file} is used twice")
-                files.add(item.file)
         orders = [topic.order for topic in self.topics if topic.order is not None]
         if len(set(orders)) != len(orders):
             raise ValueError("Topics need distinct orders")
