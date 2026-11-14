@@ -1,4 +1,3 @@
-import { useEffect } from 'react';
 import type { AtlasData } from '@/lib/atlas';
 import { safeSourceUrl } from '@/lib/atlas';
 import type { Chronology } from '@/lib/catalog';
@@ -6,10 +5,9 @@ import type { TerritoryIndex } from '@/lib/territories';
 import type { DivisionIndex } from '@/lib/divisions';
 import { compactYear } from '@/lib/time';
 import type { LensId } from '@/app/state';
-import { CrossIcon, Eyebrow } from '@/ui/marks';
+import { Eyebrow } from '@/ui/marks';
 
 interface Props {
-  onClose: () => void;
   territoryIndex: TerritoryIndex | null;
   divisionIndex: DivisionIndex | null;
   places: AtlasData | null;
@@ -18,18 +16,9 @@ interface Props {
 }
 
 /** 收录说明：这里有什么、缺什么、来自哪里，以及尚未开始的板块。 */
-export function About({ onClose, territoryIndex, divisionIndex, places, chronology, onLens }: Props) {
-  useEffect(() => {
-    const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [onClose]);
-  return <div className="about-backdrop" onClick={onClose}>
-    <section className="about" role="dialog" aria-modal="true" aria-label="数据说明" onClick={event => event.stopPropagation()}>
-      <header className="about-head">
-        <h2>数据说明</h2>
-        <button type="button" className="icon-button" onClick={onClose} aria-label="关闭数据说明"><CrossIcon /></button>
-      </header>
+export function DataNotes({ territoryIndex, divisionIndex, places, chronology, onLens }: Props) {
+  return <>
+      <h3 className="settings-title">数据说明</h3>
       <div className="about-grid">
         <article>
           <Eyebrow>疆域</Eyebrow>
@@ -78,6 +67,5 @@ export function About({ onClose, territoryIndex, divisionIndex, places, chronolo
           </p>
         </article>
       </div>
-    </section>
-  </div>;
+  </>;
 }
