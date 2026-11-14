@@ -24,6 +24,7 @@ export function Editor({ id, registry, onClose, onSaved }: { id: string | 'new';
   const [comparison, setComparison] = useState<EditingDraft | null>(null);
   const [note, setNote] = useState('');
   const [invalidClaim, setInvalidClaim] = useState<string>();
+  const [invalidRelation, setInvalidRelation] = useState<string>();
   const [confirmation, setConfirmation] = useState<{ message: string; accept: () => void; label: string } | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const confirm: Confirm = (message, accept, label = '确认') => setConfirmation({ message, accept, label });
@@ -54,9 +55,10 @@ export function Editor({ id, registry, onClose, onSaved }: { id: string | 'new';
   const update = (apply: (current: EditingDraft) => EditingDraft) => setDraft(current => current ? apply(current) : current);
   const save = async (event: FormEvent) => {
     event.preventDefault(); if (!draft || !original) return;
-    setBusy(true); setError(''); setConflict(false); setInvalidClaim(undefined);
+    setBusy(true); setError(''); setConflict(false); setInvalidClaim(undefined); setInvalidRelation(undefined);
+    const payload = savePayload(draft, original, note);
     try {
-      const saved = await request<EditingDraft>(creating ? '/api/v1/objects' : `/api/v1/objects/${encodeURIComponent(draft.object.id)}/editing`, creating ? 'POST' : 'PUT', savePayload(draft, original, note));
+      const saved = await request<EditingDraft>(creating ? '/api/v1/objects' : `/api/v1/objects/${encodeURIComponent(draft.object.id)}/editing`, creating ? 'POST' : 'PUT', payload);
       setDraft(saved); setOriginal(saved); setNote('');
       invalidateKnowledge(); onSaved(saved.object.id);
     } catch (cause) {
@@ -66,8 +68,11 @@ export function Editor({ id, registry, onClose, onSaved }: { id: string | 'new';
         if (Array.isArray(cause.detail)) {
           const area = cause.detail[0]?.loc?.[1];
           const index = cause.detail[0]?.loc?.[2];
-          if (area === 'claims') setInvalidClaim(draft.claims[index]?.id);
-          if (area === 'evidence') setInvalidClaim(draft.evidence[index]?.claimId);
+          const recordId = (payload as Record<string, unknown>)[area] as { id: string }[] | undefined;
+          const id = recordId?.[index]?.id;
+          if (area === 'claims') setInvalidClaim(id);
+          if (area === 'evidence') setInvalidClaim(draft.evidence.find(item => item.id === id)?.claimId);
+          if (area === 'relations') setInvalidRelation(id);
           setSection(area === 'object' || area === 'objects' ? 'basic' : area === 'descriptions' ? 'description' : area === 'relations' ? 'relations' : area === 'media' ? 'media' : 'claims');
           setPreview(false);
         }
@@ -95,7 +100,7 @@ export function Editor({ id, registry, onClose, onSaved }: { id: string | 'new';
           {section === 'basic' && <BasicFields draft={draft} update={update} registry={registry} creating={creating} />}
           {section === 'description' && <DescriptionFields draft={draft} update={update} confirm={confirm} />}
           {section === 'claims' && <ClaimsFields draft={draft} update={update} registry={registry} confirm={confirm} focusId={invalidClaim} />}
-          {section === 'relations' && <RelationFields draft={draft} update={update} registry={registry} confirm={confirm} />}
+          {section === 'relations' && <RelationFields draft={draft} update={update} registry={registry} confirm={confirm} focusId={invalidRelation} />}
           {section === 'media' && <MediaFields draft={draft} update={update} onBusy={setUploading} confirm={confirm} />}
           <label className="revision-note">修订说明<input value={note} maxLength={1000} onChange={event => setNote(event.target.value)} /></label>
         </fieldset></form>}
