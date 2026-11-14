@@ -11,6 +11,8 @@ __pycache__/
 !.env.example
 *.log
 .local/
+storage/
+resources/
 data/raw/
 data/private/
 data/processed/

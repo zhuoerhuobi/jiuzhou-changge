@@ -11,7 +11,6 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import AfterValidator
 
 from jiuzhou_api.atlas import nonzero_year
-from jiuzhou_api.catalog import load_object_types
 from jiuzhou_api.domain import (
     Claim,
     Contract,
@@ -43,7 +42,7 @@ def current_store() -> Iterator[KnowledgeStore]:
         except (OSError, sqlite3.Error, ValueError) as exc:
             raise HTTPException(
                 status_code=503,
-                detail="知识查询库暂不可用，请运行 npm run import:knowledge 重建。",
+                detail="历史数据库暂不可用。",
             ) from exc
         yield store
 
@@ -174,12 +173,12 @@ class TimelineEntry(Contract):
     claim_ids: list[str]
 
 
-def object_types(types: Annotated[str | None, Query(max_length=200)] = None
+def object_types(store: Store, types: Annotated[str | None, Query(max_length=200)] = None
                  ) -> list[str] | None:
     if types is None:
         return None
     result = list(dict.fromkeys(item.strip() for item in types.split(",")))
-    if not set(result) <= {item.id for item in load_object_types().types}:
+    if not set(result) <= {item.id for item in store.object_types().types}:
         raise HTTPException(status_code=422, detail="types 应为逗号分隔的已登记对象类型。")
     return result
 
@@ -267,7 +266,7 @@ def objects(
     limit: Limit = 30,
     offset: Offset = 0,
 ) -> dict[str, Any]:
-    if object_type and object_type not in {item.id for item in load_object_types().types}:
+    if object_type and object_type not in {item.id for item in store.object_types().types}:
         raise HTTPException(status_code=422, detail="对象类型未登记。")
     if (start is None) != (end is None) or (start is not None and end is not None and start > end):
         raise HTTPException(status_code=422,
@@ -314,7 +313,7 @@ def object_relations(
 ) -> dict[str, Any]:
     record(store, "objects", object_id)
     if relation_type and relation_type not in {
-        item.id for item in load_object_types().relation_types
+        item.id for item in store.object_types().relation_types
     }:
         raise HTTPException(status_code=422, detail="关系类型未登记。")
     return store.related_page(object_id, year=year, relation_type=relation_type,
@@ -348,7 +347,7 @@ def claims(
     if start is not None and end is not None and start > end:
         raise HTTPException(status_code=422, detail="start 不得晚于 end。")
     names = [item for item in (properties or "").split(",") if item] or None
-    known = {prop.id for kind in load_object_types().types for prop in kind.properties}
+    known = {prop.id for kind in store.object_types().types for prop in kind.properties}
     if names and not set(names) <= known:
         raise HTTPException(status_code=422, detail="属性未登记。")
     return store.claim_page(start=start, end=end, types=types, properties=names,

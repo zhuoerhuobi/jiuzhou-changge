@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 from jiuzhou_api.atlas import load_atlas
-from jiuzhou_api.catalog import data_root, load_chronology, load_object_types
+from jiuzhou_api.catalog import data_root, load_chronology, load_object_types, load_period_notes
 from jiuzhou_api.china_divisions import geometry_path, load_all_divisions, load_division_index
 from jiuzhou_api.domain import (
     Claim,
@@ -45,6 +45,8 @@ def input_files(bundles: list[Path], without_divisions: bool) -> dict[str, Path]
         "atlas/places.json": atlas,
         "object-types.json": data_root() / "object-types.json",
         "chronology.json": data_root() / "chronology.json",
+        "periods.json": data_root() / "periods.json",
+        "china-divisions/index.json": ROOT / "data/china-divisions/index.json",
         "territories/index.json": data_directory() / "index.json",
         "territories/territories.geojson.gz": data_directory() / "territories.geojson.gz",
         "territories/calibration.json": data_directory() / "calibration.json",
@@ -57,7 +59,6 @@ def input_files(bundles: list[Path], without_divisions: bool) -> dict[str, Path]
         inputs[f"processor/{module}.py"] = Path(__file__).with_name(f"{module}.py")
     if not without_divisions and geometry_path().exists():
         inputs["china-divisions/geometry"] = geometry_path()
-        inputs["china-divisions/index.json"] = ROOT / "data/china-divisions/index.json"
     raw = atlas.parent / "raw" / "details"
     for path in sorted(raw.glob("*.json")):
         inputs[f"atlas/raw/details/{path.name}"] = path
@@ -318,22 +319,38 @@ def import_knowledge(
     for evidence in bundle.evidence:
         if (claim := claims.get(evidence.claim_id)) and evidence.id not in claim.evidence_ids:
             claim.evidence_ids.append(evidence.id)
-    public = ROOT / "apps" / "web" / "public"
+    public = Path(os.environ.get("MEDIA_ROOT", str(ROOT / "apps" / "web" / "public")))
     missing = [item.file for item in bundle.media
                if item.file and not (public / item.file).is_file()]
     if missing:
         raise ValueError(f"缺少图片文件 {missing[0]} 等 {len(missing)} 个，"
                          "请先运行 uv run scripts/fetch_media.py。")
-    for entry in load_chronology().entries:
+    chronology = load_chronology()
+    for entry in chronology.entries:
         if entry.object_id and entry.object_id not in objects:
             raise ValueError(f"Chronology {entry.id}: unknown object {entry.object_id}")
+    registry = load_object_types()
+    catalogs = {
+        "atlas": load_atlas().model_dump(mode="json", by_alias=True, round_trip=True),
+        "sources": [item.model_dump(mode="json", by_alias=True) for item in load_sources()],
+        "object-types": registry.model_dump(mode="json", by_alias=True),
+        "chronology": chronology.model_dump(mode="json", by_alias=True),
+        "periods": load_period_notes(chronology).model_dump(mode="json", by_alias=True),
+        "territory-index": load_territory_index().model_dump(mode="json", by_alias=True),
+        "territory-calibration": json.loads(
+            (data_directory() / "calibration.json").read_text(encoding="utf-8")),
+        "division-index": load_division_index().model_dump(mode="json", by_alias=True),
+    }
+    layers = {"territories": load_all_territories()}
+    if included_divisions:
+        layers["china-divisions"] = load_all_divisions()
     metadata = {
         "schemaVersion": 1, "inputFingerprint": fingerprint,
         "builtAt": now.isoformat(), "divisionGeometryIncluded": included_divisions,
         "bundleFiles": [file.name for file in paths],
         "note": "记录覆盖年代不等于对象存续；缺少时间或空间时保持未知。查询库由源文件重建。",
     }
-    rebuild(bundle, load_object_types(), metadata, target)
+    rebuild(bundle, registry, metadata, target, catalogs=catalogs, layers=layers)
     with open_store(target) as store:
         return {"changed": True, **store.metadata()}
 

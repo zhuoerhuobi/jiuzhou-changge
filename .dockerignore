@@ -14,4 +14,9 @@ data/atlas/raw/*
 !data/atlas/raw/details
 backups
 .local
+storage
+resources
+apps/web/public/media
+apps/web/public/portraits
+apps/web/public/atlas
 .DS_Store

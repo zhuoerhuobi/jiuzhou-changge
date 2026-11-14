@@ -243,6 +243,12 @@ def load_territory_entity(entity_id: str) -> TerritoryEntity | None:
         for feature in features
         if feature["properties"]["entityId"] == entity_id
     ]
+    return build_territory_entity(entity_id, matches, calibration)
+
+
+def build_territory_entity(
+    entity_id: str, matches: list[dict[str, Any]], calibration: dict[str, Any],
+) -> TerritoryEntity | None:
     if not matches:
         return None
     matches.sort(key=lambda item: item["startYear"])
