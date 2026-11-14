@@ -3,17 +3,20 @@ import type { EditingDraft } from '@/lib/authoring';
 import type { ObjectTypeRegistry } from '@/lib/catalog';
 import { claimKindLabel, timeLabel } from '@/lib/knowledge';
 import { safeSourceUrl } from '@/lib/atlas';
+import { lifeSpan } from '@/lib/objects';
+import { spanLabel } from '@/lib/time';
 import { Eyebrow, Portrait, Seal } from '@/ui/marks';
 
 /** 只读预览直接使用本次表单里的资料，不请求已保存的旧记录。 */
 export function EditorPreview({ draft, registry }: { draft: EditingDraft; registry: ObjectTypeRegistry }) {
   const [tab, setTab] = useState('summary');
   const image = draft.media.find(item => item.primary && item.file);
+  const life = draft.object.type === 'person' ? lifeSpan(draft) : undefined;
   const nameOf = (id: string) => [draft.object, ...draft.references].find(item => item.id === id)?.name || id;
   return <section className="editor-preview" aria-label="卷宗预览">
     <p className="preview-label">卷宗预览</p>
     <div className="preview-title"><Seal registry={registry} type={draft.object.type} /><h2>{draft.object.name || '未命名对象'}</h2></div>
-    <p className="preview-time">{timeLabel(draft.object.validTime)}</p>
+    <p className="preview-time">{life ? `${life.label} ${spanLabel(life.start, life.end)}` : timeLabel(draft.object.validTime)}</p>
     <div className="tabs" role="tablist" aria-label="预览内容">{[['summary', '概要'], ['relations', '关系'], ['evidence', '证据']].map(([id, label]) => <button type="button" role="tab" key={id} aria-selected={tab === id} onClick={() => setTab(id)}>{label}</button>)}</div>
     {tab === 'summary' && <div className="preview-body">
       {image ? <figure><img src={`/${image.file}`} alt={image.caption} /><figcaption>{image.caption}</figcaption></figure> : draft.object.type === 'person' && <Portrait id={draft.object.id} name={draft.object.name} />}
