@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { LensId } from '@/app/state';
-import { InfoIcon, LayersIcon, RedSeal, SearchIcon } from '@/ui/marks';
+import { SettingsIcon, LayersIcon, RedSeal, SearchIcon } from '@/ui/marks';
 
 export interface LayerToggle { id: string; label: string; on: boolean; toggle: () => void }
 
@@ -9,12 +9,12 @@ const lenses: { id: LensId; label: string }[] = [
 ];
 
 /**
- * 书口：书页外侧的一条。上有品牌印（回扉页），中间竖排透镜与导览，下面是搜索、图层与数据说明。
+ * 书口：书页外侧的一条。上有品牌印（回扉页），中间竖排透镜与导览，下面是搜索、图层与设置。
  * 窄屏横放在页面顶部。
  */
-export function Rail({ lens, tourActive, hasTours, tourStep, layers, onHome, onLens, onTour, onSearch, onAbout }: {
+export function Rail({ lens, tourActive, hasTours, tourStep, layers, onHome, onLens, onTour, onSearch, onSettings }: {
   lens: LensId; tourActive: boolean; hasTours: boolean; tourStep: string; layers: LayerToggle[];
-  onHome: () => void; onLens: (id: LensId) => void; onTour: () => void; onSearch: () => void; onAbout: () => void;
+  onHome: () => void; onLens: (id: LensId) => void; onTour: () => void; onSearch: () => void; onSettings: () => void;
 }) {
   const [layersOpen, setLayersOpen] = useState(false);
   const menu = useRef<HTMLDivElement>(null);
@@ -51,7 +51,7 @@ export function Rail({ lens, tourActive, hasTours, tourStep, layers, onHome, onL
           {layers.map(layer => <button key={layer.id} type="button" aria-pressed={layer.on} onClick={layer.toggle}><i aria-hidden="true" />{layer.label}</button>)}
         </div>}
       </div>
-      <button type="button" className="rail-tool" onClick={onAbout} aria-label="数据说明" title="数据说明"><InfoIcon /></button>
+      <button type="button" className="rail-tool" onClick={onSettings} aria-label="设置" aria-haspopup="dialog" title="设置"><SettingsIcon /></button>
     </div>
   </header>;
 }

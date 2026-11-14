@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { HistoryMap, type FocusRequest } from '@/features/map/HistoryMap';
 import { Locator, type Spot } from '@/features/map/Locator';
-import { Rail } from '@/features/shell/Rail';
+import { Rail, type LayerToggle } from '@/features/shell/Rail';
 import { Masthead, type RegimeChip } from '@/features/shell/Masthead';
 import { CommandPalette } from '@/features/shell/CommandPalette';
 import { Cover } from '@/features/shell/Cover';
-import { About } from '@/features/shell/About';
+import { Settings } from '@/features/shell/Settings';
 import { Folio } from '@/features/folio/Folio';
 import { TimeSpine } from '@/features/spine/TimeSpine';
 import { ChronicleLens, PeopleWall, SourcesLens, VariantsLens } from '@/features/lenses/Lenses';
@@ -50,7 +50,7 @@ export function App() {
   const search = useSearch(state.query, layers);
 
   const [paletteOpen, setPaletteOpen] = useState(Boolean(state.query));
-  const [aboutOpen, setAboutOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null);
   const focusNonce = useRef(0);
   const [trail, setTrail] = useState<Crumb[]>([]);
@@ -261,6 +261,11 @@ export function App() {
   const className = ['atlas-app', folioShown && 'has-folio', layout.spread && 'is-spread', pageKind && `has-page page-${pageKind}`, cover && 'on-cover'].filter(Boolean).join(' ');
   const pick = (action: () => void) => { action(); setPaletteOpen(false); update({ query: '' }, true); };
   const sourceUrl = safeSourceUrl(layers.index?.dataset.sourceUrl);
+  const layerToggles: LayerToggle[] = [
+    { id: 'territories', label: '政权疆域', on: layers.showTerritories, toggle: () => layers.setShowTerritories(!layers.showTerritories) },
+    { id: 'divisions', label: '内部区划', on: layers.showDivisions, toggle: () => layers.setShowDivisions(!layers.showDivisions) },
+    { id: 'places', label: '历史地名', on: layers.showPlaces, toggle: () => layers.setShowPlaces(!layers.showPlaces) },
+  ];
 
   return <main className={className} style={{ '--page-w': `${layout.page}px`, ...(viewport.wide && folioShown ? { '--folio-w': `${layout.folio}px` } : {}) } as CSSProperties}>
     <HistoryMap
@@ -276,12 +281,7 @@ export function App() {
     <Rail lens={state.lens} tourActive={tourActive} hasTours={Boolean(tours?.length)}
       tourStep={state.tour && tourView ? `${state.step}/${tourView.tour.steps.length}` : ''}
       onHome={() => { setTrail([]); leave(); }} onLens={setLens} onTour={() => startTour()}
-      onSearch={() => setPaletteOpen(true)} onAbout={() => setAboutOpen(true)}
-      layers={[
-        { id: 'territories', label: '疆域', on: layers.showTerritories, toggle: () => setShowTerritories(!layers.showTerritories) },
-        { id: 'divisions', label: '区划', on: layers.showDivisions, toggle: () => setShowDivisions(!layers.showDivisions) },
-        { id: 'places', label: '地名', on: layers.showPlaces, toggle: () => setShowPlaces(!layers.showPlaces) },
-      ]} />
+      onSearch={() => setPaletteOpen(true)} onSettings={() => setSettingsOpen(true)} layers={layerToggles} />
 
     {mastheadFits && <Masthead year={state.year} minYear={minYear} maxYear={maxYear} onYear={setYear} chronology={chronology} registry={registry}
       polities={layers.polityRows} regimes={regimes} events={eventIndex?.items || null}
@@ -334,7 +334,8 @@ export function App() {
       territories={search.territories} divisions={search.divisions} places={search.places} objects={search.objects}
       onPickTerritory={item => pick(() => pickTerritory(item))} onPickDivision={item => pick(() => pickDivision(item))}
       onPickPlace={item => pick(() => pickPlace(item))} onPickObject={id => pick(() => openObject(id))} onClose={closePalette} />}
-    {aboutOpen && <About onClose={() => setAboutOpen(false)} territoryIndex={layers.index} divisionIndex={layers.divisionIndex} places={layers.placeData} chronology={chronology}
-      onLens={id => { setAboutOpen(false); if (cover) enter({ lens: id }); else setLens(id); }} />}
+    {settingsOpen && <Settings onClose={() => setSettingsOpen(false)} layers={layerToggles}
+      territoryIndex={layers.index} divisionIndex={layers.divisionIndex} places={layers.placeData} chronology={chronology}
+      onLens={id => { setSettingsOpen(false); if (cover) enter({ lens: id }); else setLens(id); }} />}
   </main>;
 }
