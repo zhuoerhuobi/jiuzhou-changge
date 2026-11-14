@@ -17,6 +17,8 @@ import './styles/pages.css';
 import './styles/culture.css';
 import './styles/cover.css';
 import './styles/design.css';
+import './styles/authoring.css';
+import { SessionProvider } from './lib/session';
 import { App } from './app/App';
 import { DesignSamples } from './features/shell/DesignSamples';
 
@@ -24,6 +26,6 @@ const view = new URLSearchParams(window.location.search).get('view');
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    {view === 'design' ? <DesignSamples /> : <App />}
+    {view === 'design' ? <DesignSamples /> : <SessionProvider><App /></SessionProvider>}
   </StrictMode>,
 );

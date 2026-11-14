@@ -2,17 +2,22 @@ import { useEffect, useRef, useState, type ComponentProps } from 'react';
 import { CrossIcon, Eyebrow } from '@/ui/marks';
 import { DataNotes } from './DataNotes';
 import type { LayerToggle } from './Rail';
+import { useSession } from '@/lib/session';
+import { AccountPanel, MembersPanel } from '@/features/settings/Accounts';
 
-type Section = 'browsing' | 'data';
+type Section = 'account' | 'browsing' | 'members' | 'data';
+const labels = { account: '账户', browsing: '浏览', members: '成员', data: '数据说明' };
 
 interface Props extends ComponentProps<typeof DataNotes> {
   layers: LayerToggle[];
   onClose: () => void;
 }
 
-/** 设置共用一个弹窗；栏目只收已有能力，后续账户与资料管理接在这里。 */
+/** 设置只列出当前账户可用的栏目。 */
 export function Settings({ layers, onClose, ...dataNotes }: Props) {
-  const [section, setSection] = useState<Section>('browsing');
+  const [section, setSection] = useState<Section>('account');
+  const { session: { user } } = useSession();
+  const current = section === 'members' && user?.role !== 'admin' ? 'account' : section;
   const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -35,11 +40,13 @@ export function Settings({ layers, onClose, ...dataNotes }: Props) {
       </header>
       <div className="settings-body">
         <nav className="settings-nav" aria-label="设置栏目">
-          <button type="button" aria-current={section === 'browsing' ? 'page' : undefined} onClick={() => setSection('browsing')}>浏览</button>
-          <button type="button" aria-current={section === 'data' ? 'page' : undefined} onClick={() => setSection('data')}>数据说明</button>
+          {(['account', 'browsing', ...(user?.role === 'admin' ? ['members' as const] : []), 'data'] as Section[]).map(id =>
+            <button key={id} type="button" aria-current={current === id ? 'page' : undefined} onClick={() => setSection(id)}>{labels[id]}</button>)}
         </nav>
-        <section className="settings-content" aria-label={section === 'browsing' ? '浏览设置' : '数据说明'} key={section}>
-          {section === 'browsing' ? <>
+        <section className="settings-content" aria-label={labels[current]} key={current}>
+          {current === 'account' && <AccountPanel />}
+          {current === 'members' && <MembersPanel />}
+          {current === 'browsing' && <>
             <h3 className="settings-title">浏览</h3>
             <Eyebrow>地图图层</Eyebrow>
             <div className="settings-layers">
@@ -48,7 +55,8 @@ export function Settings({ layers, onClose, ...dataNotes }: Props) {
                 <input type="checkbox" role="switch" checked={layer.on} onChange={layer.toggle} />
               </label>)}
             </div>
-          </> : <DataNotes {...dataNotes} />}
+          </>}
+          {current === 'data' && <DataNotes {...dataNotes} />}
         </section>
       </div>
     </div>

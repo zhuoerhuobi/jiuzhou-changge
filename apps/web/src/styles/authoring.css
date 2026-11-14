@@ -1,0 +1,39 @@
+/* 设置和资料修订共用纸页上的表单，沿用宋体标题与墨色操作。 */
+.edit-form { display: grid; gap: 18px; }
+.edit-form label { display: grid; gap: 6px; font: 500 var(--text-sm)/1.6 var(--font-hei); }
+.edit-form input:not([type="checkbox"]), .edit-form select, .edit-form textarea { width: 100%; min-width: 0; padding: 9px 11px; border: 1px solid var(--rule-strong); border-radius: 0; background: var(--sheet-strong); color: var(--ink); font: 400 var(--text-md)/1.6 var(--font-hei); }
+.edit-form textarea { resize: vertical; min-height: 100px; }
+.edit-form input:focus, .edit-form select:focus, .edit-form textarea:focus { border-color: var(--ink); }
+.edit-form h4 { margin: 0; font: 700 var(--text-lg)/1.5 var(--font-song); }
+.edit-form .check-field { display: flex; align-items: center; gap: 8px; }
+.check-field input { accent-color: var(--ink); width: 16px; height: 16px; }
+.form-actions { display: flex; justify-content: flex-end; gap: 12px; flex-wrap: wrap; }
+.form-error { margin: 0 0 18px; padding: 10px 12px; border-left: 3px solid var(--ink); background: var(--sheet-deep); white-space: pre-line; font-size: var(--text-sm); overflow-wrap: anywhere; }
+.form-note, .form-hint { color: var(--ink-3); font: 400 var(--text-sm)/1.7 var(--font-hei); }
+.form-note { margin: 0 0 18px; }
+.form-hint { font-size: var(--text-xs); }
+.account-form { max-width: 370px; margin: 0 0 32px; }
+.account-identity { display: grid; grid-template-columns: max-content auto; gap: 2px 16px; align-items: baseline; margin: 0 0 28px; }
+.account-identity b { font: 700 var(--text-xl)/1.5 var(--font-song); }
+.account-identity span { color: var(--ink-2); font-size: var(--text-sm); }
+.account-identity small { grid-column: 1 / -1; color: var(--ink-3); }
+.settings-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+.settings-title-row .settings-title { margin: 0; }
+.settings-nav button { flex-shrink: 0; white-space: nowrap; }
+.member-form { padding: 20px 0; margin-bottom: 16px; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong); }
+.member-list { list-style: none; margin: 0; padding: 0; }
+.member-list > li { display: grid; grid-template-columns: minmax(90px, 1fr) 60px 50px auto; align-items: center; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--rule); font-size: var(--text-sm); }
+.member-list b { display: block; font: 700 var(--text-md)/1.6 var(--font-song); overflow-wrap: anywhere; }
+.member-list small { display: block; color: var(--ink-3); }
+.member-status { color: var(--ink-3); }
+.member-actions { display: flex; gap: 14px; }
+.initial-password { display: grid; justify-items: start; gap: 10px; padding: 16px; margin-bottom: 24px; border: 1px solid var(--rule-strong); background: var(--sheet); }
+.initial-password p { margin: 0; }
+.initial-password code { padding: 6px 8px; font-size: 18px; user-select: all; overflow-wrap: anywhere; }
+.initial-password small { color: var(--ink-3); }
+button:disabled { cursor: default; opacity: 0.5; }
+@media (max-width: 899px) {
+  .member-list > li { grid-template-columns: minmax(90px, 1fr) auto auto; gap: 6px 12px; }
+  .member-actions { grid-column: 1 / -1; justify-content: flex-end; padding-top: 6px; }
+  .settings-title-row .button { padding-inline: 12px; white-space: nowrap; }
+}

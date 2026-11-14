@@ -1,12 +1,14 @@
-"""Read-only historical atlas and knowledge APIs backed by persistent SQLite."""
+"""Historical atlas, knowledge and authoring APIs backed by persistent SQLite."""
 
 import sqlite3
+from contextlib import asynccontextmanager
 from typing import Annotated, Literal
 
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
 
+from jiuzhou_api.accounts import router as accounts_router
 from jiuzhou_api.atlas import Atlas
 from jiuzhou_api.catalog import (
     Chronology,
@@ -21,19 +23,29 @@ from jiuzhou_api.china_divisions import (
 from jiuzhou_api.domain import Authoring, Contract, ObjectTypeRegistry, Source
 from jiuzhou_api.knowledge_api import Store
 from jiuzhou_api.knowledge_api import router as knowledge_router
+from jiuzhou_api.store import migrate
 from jiuzhou_api.territories import (
     TerritoryCollection,
     TerritoryEntity,
     TerritoryIndex,
 )
 
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    migrate()
+    yield
+
+
 app = FastAPI(
     title="九州长歌 API",
     version="0.1.0",
     description="统一对象与证据查询、历代年表和历史地图。业务数据存储在独立持久化的 SQLite 中。",
+    lifespan=lifespan,
 )
 app.add_middleware(GZipMiddleware, minimum_size=1024)
 app.include_router(knowledge_router)
+app.include_router(accounts_router)
 
 
 @app.exception_handler(sqlite3.Error)

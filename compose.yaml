@@ -7,7 +7,7 @@ services:
     environment:
       KNOWLEDGE_DB_PATH: /app/storage/knowledge.sqlite3
     volumes:
-      - ./storage:/app/storage:ro
+      - ./storage:/app/storage
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/ready', timeout=3)"]
       interval: 15s
