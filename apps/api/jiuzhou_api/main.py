@@ -1,4 +1,4 @@
-"""Read-only historical atlas, source register and project overview endpoints."""
+"""Read-only historical atlas and knowledge APIs backed by persistent SQLite."""
 
 import sqlite3
 from typing import Annotated, Literal
@@ -6,40 +6,31 @@ from typing import Annotated, Literal
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
-from pydantic import ValidationError
 
-from jiuzhou_api.atlas import Atlas, load_atlas
+from jiuzhou_api.atlas import Atlas
 from jiuzhou_api.catalog import (
     Chronology,
     PeriodNote,
-    load_chronology,
-    load_object_types,
-    load_period_notes,
+    PeriodNotes,
 )
 from jiuzhou_api.china_divisions import (
     DivisionCollection,
     DivisionFilter,
     DivisionIndex,
-    load_division_index,
-    load_divisions,
 )
 from jiuzhou_api.domain import Authoring, Contract, ObjectTypeRegistry, Source
+from jiuzhou_api.knowledge_api import Store
 from jiuzhou_api.knowledge_api import router as knowledge_router
-from jiuzhou_api.registry import load_sources
-from jiuzhou_api.store import open_store
 from jiuzhou_api.territories import (
     TerritoryCollection,
     TerritoryEntity,
     TerritoryIndex,
-    load_territories,
-    load_territory_entity,
-    load_territory_index,
 )
 
 app = FastAPI(
     title="九州长歌 API",
     version="0.1.0",
-    description="统一对象与证据查询、历代年表和历史地图。原资料保留在版本化文件，知识查询使用可重建的本地索引。",
+    description="统一对象与证据查询、历代年表和历史地图。业务数据存储在独立持久化的 SQLite 中。",
 )
 app.add_middleware(GZipMiddleware, minimum_size=1024)
 app.include_router(knowledge_router)
@@ -48,7 +39,7 @@ app.include_router(knowledge_router)
 @app.exception_handler(sqlite3.Error)
 def knowledge_database_error(_request: Request, _exc: sqlite3.Error) -> JSONResponse:
     return JSONResponse(status_code=503, content={
-        "detail": "知识查询库暂不可用，请运行 npm run import:knowledge 重建。",
+        "detail": "历史数据库暂不可用。",
     })
 
 
@@ -86,68 +77,34 @@ class Overview(Contract):
     knowledge_version: str | None = None
 
 
-def registered_sources() -> list[Source]:
-    try:
-        return load_sources()
-    except (OSError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="来源登记暂不可用，请检查配置与数据格式。"
-        ) from exc
-
-
-def current_atlas() -> Atlas:
-    try:
-        return load_atlas()
-    except FileNotFoundError as exc:
-        raise HTTPException(status_code=503, detail="历史地图数据尚未载入。") from exc
-    except (OSError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="历史地图数据暂不可用，请检查配置与数据格式。"
-        ) from exc
-
-
-def current_territory_index() -> TerritoryIndex:
-    try:
-        return load_territory_index()
-    except FileNotFoundError as exc:
-        raise HTTPException(status_code=503, detail="历史疆域索引尚未载入。") from exc
-    except (OSError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="历史疆域索引暂不可用，请检查配置与数据格式。"
-        ) from exc
-
-
 @app.get("/api/health", response_model=Health, tags=["运行状态"])
 def health() -> Health:
     """Liveness only; does not assert database availability or content readiness."""
     return Health()
 
 
+@app.get("/api/ready", response_model=Health, tags=["运行状态"])
+def ready(store: Store) -> Health:
+    """The database schema and runtime catalogs must be available."""
+    store.catalog("chronology")
+    return Health()
+
+
 @app.get("/api/v1/overview", response_model=Overview, tags=["项目概况"])
-def overview() -> Overview:
-    atlas = current_atlas()
-    counts = Counts(places=len(atlas.places), sources=len(registered_sources()))
-    knowledge_ready = False
-    knowledge_version = None
-    try:
-        with open_store() as store:
-            metadata = store.metadata()
-        totals, types = metadata["counts"], metadata["objectTypes"]
-        counts = Counts(
-            places=types.get("place", 0), sources=totals.get("sources", 0),
-            events=types.get("event", 0), people=types.get("person", 0),
-            objects=totals.get("objects", 0), claims=totals.get("claims", 0),
-            polities=types.get("polity", 0), divisions=types.get("division", 0),
-            relations=totals.get("relations", 0), editions=totals.get("editions", 0),
-            evidence=totals.get("evidence", 0),
-        )
-        knowledge_ready = True
-        knowledge_version = metadata["inputFingerprint"]
-    except (OSError, sqlite3.Error, ValueError):
-        pass  # Existing map endpoints remain usable before the knowledge index is imported.
+def overview(store: Store) -> Overview:
+    metadata = store.metadata()
+    totals, types = metadata["counts"], metadata["objectTypes"]
+    counts = Counts(
+        places=types.get("place", 0), sources=totals.get("sources", 0),
+        events=types.get("event", 0), people=types.get("person", 0),
+        objects=totals.get("objects", 0), claims=totals.get("claims", 0),
+        polities=types.get("polity", 0), divisions=types.get("division", 0),
+        relations=totals.get("relations", 0), editions=totals.get("editions", 0),
+        evidence=totals.get("evidence", 0),
+    )
     return Overview(
-        dataset_version=atlas.dataset.id,
-        counts=counts, knowledge_ready=knowledge_ready, knowledge_version=knowledge_version,
+        dataset_version=store.catalog("atlas")["dataset"]["id"],
+        counts=counts, knowledge_ready=True, knowledge_version=metadata["inputFingerprint"],
         modules=[
             Module(id="map", title="历史地图", status="available"),
             Module(id="timeline", title="历史时间轴"),
@@ -160,55 +117,43 @@ def overview() -> Overview:
 
 
 @app.get("/api/v1/atlas", response_model=Atlas, tags=["历史地图"])
-def atlas() -> Atlas:
+def atlas(store: Store) -> Atlas:
     """Return dated historical place points with their source references."""
-    return current_atlas()
+    return Atlas.model_validate(store.catalog("atlas"))
 
 
 @app.get("/api/v1/sources", response_model=list[Source], tags=["史料考据"])
-def sources() -> list[Source]:
-    return registered_sources()
+def sources(store: Store) -> list[dict]:
+    return store.catalog("sources")
 
 
 @app.get("/api/v1/territories/index", response_model=TerritoryIndex, tags=["历史疆域"])
-def territory_index() -> TerritoryIndex:
+def territory_index(store: Store) -> TerritoryIndex:
     """Dataset provenance, available years, change years and navigation periods."""
-    return current_territory_index()
+    return TerritoryIndex.model_validate(store.catalog("territory-index"))
 
 
 @app.get("/api/v1/territories", response_model=TerritoryCollection, tags=["历史疆域"])
 def territories(
+    store: Store,
     year: int = Query(description="历史年份：公元前用负数，不含公元0年"),
 ) -> JSONResponse:
     """Return all global polities and relations whose inclusive year interval contains year."""
-    index = current_territory_index()
+    index = TerritoryIndex.model_validate(store.catalog("territory-index"))
     if year == 0 or not index.dataset.min_year <= year <= index.dataset.max_year:
         raise HTTPException(status_code=422, detail="年份超出数据范围，或使用了不存在的公元0年。")
-    try:
-        return JSONResponse(content=load_territories(year))
-    except FileNotFoundError as exc:
-        raise HTTPException(status_code=503, detail="历史疆域数据尚未载入。") from exc
-    except (OSError, EOFError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="历史疆域数据暂不可用，请检查配置与数据格式。"
-        ) from exc
+    return JSONResponse(content=store.map_frame("territories", year))
 
 
 @app.get("/api/v1/china-divisions/index", response_model=DivisionIndex, tags=["中国行政区划"])
-def china_division_index() -> DivisionIndex:
+def china_division_index(store: Store) -> DivisionIndex:
     """Coverage by administrative level, source layers and available snapshot years."""
-    try:
-        return load_division_index()
-    except FileNotFoundError as exc:
-        raise HTTPException(status_code=503, detail="中国行政区划索引尚未载入。") from exc
-    except (OSError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="中国行政区划索引暂不可用，请检查配置与数据格式。"
-        ) from exc
+    return DivisionIndex.model_validate(store.catalog("division-index"))
 
 
 @app.get("/api/v1/china-divisions", response_model=DivisionCollection, tags=["中国行政区划"])
 def china_divisions(
+    store: Store,
     year: Annotated[int, Query(description="历史年份：公元前用负数，不含公元0年")],
     level: Annotated[DivisionFilter, Query(description="行政层级，默认返回全部层级")] = "all",
 ) -> JSONResponse:
@@ -216,35 +161,21 @@ def china_divisions(
     if year == 0:
         raise HTTPException(status_code=422, detail="历史纪年不存在公元0年。")
     try:
-        return JSONResponse(content=load_divisions(year, level))
+        return JSONResponse(content=store.divisions(year, level))
     except FileNotFoundError as exc:
         raise HTTPException(status_code=503, detail="本地中国行政区划数据尚未载入。") from exc
-    except (OSError, EOFError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="中国行政区划数据暂不可用，请检查配置与数据格式。"
-        ) from exc
 
 
 @app.get("/api/v1/object-types", response_model=ObjectTypeRegistry, tags=["对象模型"])
-def object_types() -> ObjectTypeRegistry:
+def object_types(store: Store) -> ObjectTypeRegistry:
     """Registered object kinds (政权、人物、事件……) and relation kinds with their properties."""
-    try:
-        return load_object_types()
-    except (OSError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="对象类型登记表暂不可用，请检查配置与数据格式。"
-        ) from exc
+    return store.object_types()
 
 
 @app.get("/api/v1/chronology", response_model=Chronology, tags=["历史时间轴"])
-def chronology() -> Chronology:
+def chronology(store: Store) -> Chronology:
     """Era segments and regime spans used by the time spine, with their cited sources."""
-    try:
-        return load_chronology()
-    except (OSError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="历代年表暂不可用，请检查配置与数据格式。"
-        ) from exc
+    return Chronology.model_validate(store.catalog("chronology"))
 
 
 class PeriodWork(Contract):
@@ -275,29 +206,17 @@ class PeriodCatalog(Contract):
 
 
 @app.get("/api/v1/periods", response_model=PeriodCatalog, tags=["历史时间轴"])
-def periods() -> PeriodCatalog:
+def periods(store: Store) -> PeriodCatalog:
     """Each time-spine era with its written scope and what the knowledge index holds for it."""
-    try:
-        catalog = load_chronology()
-        notes = load_period_notes(catalog)
-    except (OSError, ValidationError, ValueError) as exc:
-        raise HTTPException(
-            status_code=503, detail="时期目录暂不可用，请检查配置与数据格式。"
-        ) from exc
+    catalog = Chronology.model_validate(store.catalog("chronology"))
+    notes = PeriodNotes.model_validate(store.catalog("periods"))
     written = {item.era: item for item in notes.periods}
-    coverage: list[PeriodCoverage | None] = [None] * len(catalog.eras)
-    ready = False
-    try:
-        with open_store() as store:
-            anchors = {entry.object_id: (entry.start_year, entry.end_year)
-                       for entry in catalog.entries if entry.kind == "regime" and entry.object_id}
-            coverage = [PeriodCoverage.model_validate(item) for item in store.period_coverage(
-                [(era.start_year, era.end_year) for era in catalog.eras], anchors)]
-        ready = True
-    except (OSError, sqlite3.Error, ValueError):
-        coverage = [None] * len(catalog.eras)
+    anchors = {entry.object_id: (entry.start_year, entry.end_year)
+               for entry in catalog.entries if entry.kind == "regime" and entry.object_id}
+    coverage = [PeriodCoverage.model_validate(item) for item in store.period_coverage(
+        [(era.start_year, era.end_year) for era in catalog.eras], anchors)]
     return PeriodCatalog(
-        note=notes.note, authoring=notes.authoring, knowledge_ready=ready,
+        note=notes.note, authoring=notes.authoring, knowledge_ready=True,
         periods=[Period(era=era.name, start_year=era.start_year, end_year=era.end_year,
                         note=written.get(era.name), coverage=coverage[index])
                  for index, era in enumerate(catalog.eras)],
@@ -309,16 +228,9 @@ def periods() -> PeriodCatalog:
     response_model=TerritoryEntity,
     tags=["历史疆域"],
 )
-def territory_entity(entity_id: str) -> TerritoryEntity:
+def territory_entity(entity_id: str, store: Store) -> TerritoryEntity:
     """All dated source records of one polity (without geometry) and its calibrated periods."""
-    try:
-        entity = load_territory_entity(entity_id)
-    except FileNotFoundError as exc:
-        raise HTTPException(status_code=503, detail="历史疆域数据尚未载入。") from exc
-    except (OSError, EOFError, ValidationError, ValueError, KeyError) as exc:
-        raise HTTPException(
-            status_code=503, detail="历史疆域数据暂不可用，请检查配置与数据格式。"
-        ) from exc
+    entity = store.territory_entity(entity_id)
     if entity is None:
         raise HTTPException(status_code=404, detail="没有这个政权或势力的疆域记录。")
     return entity

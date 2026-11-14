@@ -161,8 +161,14 @@ def _read_features(version: FileVersion) -> tuple[dict[str, Any], ...]:
 
 @lru_cache(maxsize=64)
 def _year_slice(version: FileVersion, year: int, level: DivisionFilter) -> dict[str, Any]:
+    return select_divisions(_read_features(version), year, level)
+
+
+def select_divisions(
+    records: tuple[dict[str, Any], ...] | list[dict[str, Any]], year: int, level: str,
+) -> dict[str, Any]:
     features = []
-    for feature in _read_features(version):
+    for feature in records:
         properties = feature["properties"]
         if not properties["startYear"] <= year <= properties["endYear"]:
             continue
