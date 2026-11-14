@@ -13,6 +13,7 @@ __pycache__/
 .local/
 storage/
 resources/
+apps/web/public/media/uploads/
 data/raw/
 data/private/
 data/processed/

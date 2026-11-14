@@ -7,6 +7,9 @@ import { CommandPalette } from '@/features/shell/CommandPalette';
 import { Cover } from '@/features/shell/Cover';
 import { Settings } from '@/features/shell/Settings';
 import { Folio } from '@/features/folio/Folio';
+import { Editor } from '@/features/editor/Editor';
+import { useSession } from '@/lib/session';
+import { invalidateKnowledge } from '@/lib/useJson';
 import { TimeSpine } from '@/features/spine/TimeSpine';
 import { ChronicleLens, PeopleWall, SourcesLens, VariantsLens } from '@/features/lenses/Lenses';
 import { PeriodsLens } from '@/features/lenses/Periods';
@@ -35,6 +38,7 @@ interface Crumb { id: string; title: string; year: number; camera: Camera; range
  * 取数与派生放在 use* 钩子里，这里只留跨板块的动作：打开对象、跳年、导览与专题。
  */
 export function App() {
+  const { session } = useSession();
   const { data: chronology } = useChronology();
   const viewport = useViewport();
   const regionRef = useRef(defaultRegionBounds);
@@ -51,6 +55,10 @@ export function App() {
 
   const [paletteOpen, setPaletteOpen] = useState(Boolean(state.query));
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [editorId, setEditorId] = useState<string | null>(null);
+  const [savedNotice, setSavedNotice] = useState('');
+  useEffect(() => { if (!savedNotice) return; const timer = window.setTimeout(() => setSavedNotice(''), 5000); return () => window.clearTimeout(timer); }, [savedNotice]);
+  const edit = (id: string) => { setSettingsOpen(false); setSavedNotice(''); setEditorId(id); };
   const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null);
   const focusNonce = useRef(0);
   const [trail, setTrail] = useState<Crumb[]>([]);
@@ -240,11 +248,12 @@ export function App() {
   const closePalette = () => { setPaletteOpen(false); if (state.query) update({ query: '' }, true); };
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
+      if (editorId) return;
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); if (cover) enter(); setPaletteOpen(true); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [cover, enter]);
+  }, [cover, enter, editorId]);
 
   /* 对开时地图被盖住，卷宗里放一幅定位小图：焦点的点位或范围；人物取其经历的点位，专题节点取本节或例证的落点 */
   const spot = useMemo<Spot | null>(() => {
@@ -268,6 +277,7 @@ export function App() {
   ];
 
   return <main className={className} style={{ '--page-w': `${layout.page}px`, ...(viewport.wide && folioShown ? { '--folio-w': `${layout.folio}px` } : {}) } as CSSProperties}>
+    <div inert={Boolean(editorId)}>
     <HistoryMap
       places={layers.showPlaces || search.active ? (search.active ? search.places : layers.places) : []} territories={layers.drawnTerritories} divisions={layers.divisionFrame.features}
       selected={selectedPlace?.id || ''} selectedTerritory={selectedTerritory?.properties.id || ''} selectedDivision={selectedDivision?.properties.id || ''}
@@ -305,6 +315,7 @@ export function App() {
       onStep={goStep} onOpen={id => openFromLens(id)} onClose={() => update({ tour: '', step: 1, ...(tourPeek ? {} : { focus: '' }) })} />}
 
     {view && folioShown && <Folio view={view} registry={registry} year={state.year} dossier={dossier} dossierState={dossierState} related={related}
+      onEdit={session.user && dossier && registry ? () => edit(focusId) : undefined}
       roomy={layout.roomy} columns={layout.columns} expanded={expanded} onExpand={canExpand ? () => { setExpanded(!expanded); aimOnLoad.current = focusId; } : undefined}
       locator={spot ? <Locator spot={spot} onOpen={backToMap} /> : undefined}
       back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio} onYear={year => setYear(year)}
@@ -334,8 +345,11 @@ export function App() {
       territories={search.territories} divisions={search.divisions} places={search.places} objects={search.objects}
       onPickTerritory={item => pick(() => pickTerritory(item))} onPickDivision={item => pick(() => pickDivision(item))}
       onPickPlace={item => pick(() => pickPlace(item))} onPickObject={id => pick(() => openObject(id))} onClose={closePalette} />}
-    {settingsOpen && <Settings onClose={() => setSettingsOpen(false)} layers={layerToggles}
+    {savedNotice && <p className="saved-notice" role="status">{savedNotice}</p>}
+    {settingsOpen && <Settings onClose={() => setSettingsOpen(false)} layers={layerToggles} registry={registry} onEdit={edit}
       territoryIndex={layers.index} divisionIndex={layers.divisionIndex} places={layers.placeData} chronology={chronology}
       onLens={id => { setSettingsOpen(false); if (cover) enter({ lens: id }); else setLens(id); }} />}
+    </div>
+    {editorId && registry && <Editor id={editorId} registry={registry} onClose={() => { setEditorId(null); invalidateKnowledge(); }} onSaved={id => { setEditorId(null); setSavedNotice('资料已保存。'); if (cover) enter({ focus: id }); else open(id); }} />}
   </main>;
 }

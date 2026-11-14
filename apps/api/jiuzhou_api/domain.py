@@ -406,15 +406,15 @@ class Tour(Record):
 class Media(Record):
     """An image or an outbound picture-rich page about an object.
 
-    Images shown in the app live in the repository (apps/web/public/<file>, processed by
-    scripts/fetch_media.py from sourceUrl). Long articles and galleries stay outside as links.
+    Images use resource-relative paths. Offline assets live under apps/web/public, while
+    online uploads live in the independent Nginx resource volume. Articles remain links.
     """
 
     object_id: Identifier
     kind: Literal["photo", "rubbing", "drawing", "scan", "map", "other", "article", "gallery"]
     file: str | None = Field(
         default=None, pattern=r"^media/[a-z0-9][a-z0-9/_-]*\.webp$",
-        description="仓库内图片，相对 apps/web/public；为空时本条是外部链接",
+        description="资源相对路径，正式部署由 Nginx 映射；为空时本条是外部链接",
     )
     source_url: str | None = Field(default=None, description="原图文件地址")
     page_url: str = Field(min_length=1, description="来源页：文件说明页、馆藏条目或外部文章")

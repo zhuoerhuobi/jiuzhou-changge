@@ -10,6 +10,7 @@ from fastapi.responses import JSONResponse
 
 from jiuzhou_api.accounts import router as accounts_router
 from jiuzhou_api.atlas import Atlas
+from jiuzhou_api.authoring import router as authoring_router
 from jiuzhou_api.catalog import (
     Chronology,
     PeriodNote,
@@ -29,6 +30,7 @@ from jiuzhou_api.territories import (
     TerritoryEntity,
     TerritoryIndex,
 )
+from jiuzhou_api.uploads import router as uploads_router
 
 
 @asynccontextmanager
@@ -46,6 +48,8 @@ app = FastAPI(
 app.add_middleware(GZipMiddleware, minimum_size=1024)
 app.include_router(knowledge_router)
 app.include_router(accounts_router)
+app.include_router(authoring_router)
+app.include_router(uploads_router)
 
 
 @app.exception_handler(sqlite3.Error)
@@ -136,7 +140,7 @@ def atlas(store: Store) -> Atlas:
 
 @app.get("/api/v1/sources", response_model=list[Source], tags=["史料考据"])
 def sources(store: Store) -> list[dict]:
-    return store.catalog("sources")
+    return store.listing("sources")
 
 
 @app.get("/api/v1/territories/index", response_model=TerritoryIndex, tags=["历史疆域"])

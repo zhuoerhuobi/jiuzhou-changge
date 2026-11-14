@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ObjectTypeRegistry } from './catalog';
 import { compactYear, spanLabel } from './time';
-import { isRecord, useJson } from './useJson';
+import { isRecord, useDataRevision, useJson } from './useJson';
 
 /* 统一知识库的只读接口，类型与 SCHEMA.md 一致。知识库不可用时请求失败，调用方退回图层数据。 */
 
@@ -12,7 +12,7 @@ export interface HistoricalTime {
   end?: HistoricalYear | null;
   precision: 'year' | 'range' | 'unknown';
   certainty?: string;
-  conversionBasis?: string;
+  conversionBasis?: string | null;
 }
 export interface ObjectName { name: string; validTime?: HistoricalTime | null; claimIds: string[] }
 export interface Footprint {
@@ -80,7 +80,7 @@ export interface Passage { editionId: string; locator: string }
 export interface ObjectDescription { id: string; objectId: string; text: string; claimIds: string[]; passages?: Passage[] }
 /** 对象在专题树中的位置：本身是节点（via 为空），或是某节点对象的例证。 */
 export interface TopicPlacement { topicId: string; title: string; nodeId: string; nodeName: string; via?: string | null }
-export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null; topics?: TopicPlacement[] }
+export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null; topics?: TopicPlacement[]; media?: Media[] }
 export interface Participation { role: string; sideId?: string | null }
 export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
 /** 相邻对象的短属性（庙号、年号、称号），供世系等列表直接显示。 */
@@ -448,11 +448,14 @@ export function useProvenance(id: string | null) {
 
 /** 读完所有页：每页 100 条，按 offset 续取；同一网址只取一次。 */
 function useAllPages<T>(url: string | null, isItem: (value: unknown) => value is T) {
+  const generation = useDataRevision();
+  const cacheGeneration = useRef(generation);
   const cache = useRef(new Map<string, { items: T[]; total: number }>());
   const [state, setState] = useState<{ url: string; data: { items: T[]; total: number } } | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
 
   useEffect(() => {
+    if (cacheGeneration.current !== generation) { cache.current.clear(); cacheGeneration.current = generation; setState(null); }
     if (!url) return;
     const hit = cache.current.get(url);
     if (hit) { setState({ url, data: hit }); setFailed(null); return; }
@@ -484,7 +487,7 @@ function useAllPages<T>(url: string | null, isItem: (value: unknown) => value is
       }
     })();
     return () => { active = false; controller.abort(); window.clearTimeout(timer); };
-  }, [url]);
+  }, [url, generation]);
 
   return { data: url && state?.url === url ? state.data : null, error: Boolean(url && failed === url) };
 }

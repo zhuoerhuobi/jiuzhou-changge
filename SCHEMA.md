@@ -4,7 +4,7 @@
 
 地图图层（疆域、区划、地名）、统一对象、主张、关系与追溯链均从 SQLite 提供，地图记录返回 `objectId`。`ingest.py` 从现有资料准备数据库；开发默认 `.local/knowledge.sqlite3`，正式部署为独立持久化目录中的 `storage/knowledge.sqlite3`，由 `KNOWLEDGE_DB_PATH` 指定。运行时不依赖原资料文件，应用启动不执行导入。前端以对象 ID 为焦点（URL 参数 `focus`），卷宗的概述、属性、关系与证据读取 `/objects/{id}/dossier` 与 `/objects/{id}/relations`；地图绘制仍用原图层接口。JSON 字段用 camelCase，Python 字段用 snake_case。
 
-SQLite `user_version=4`：保留现有知识记录、`catalogs` 与 `map_features`，从版本 3 原地增加 `users`、`sessions`、`login_attempts`，不重新导入历史资料。启用 WAL，API 对持久化 storage 目录读写；查询连接保持只读，写事务独立。媒体二进制文件不进数据库，由 Nginx 映射独立资源目录，媒体出处与许可仍随知识记录保存。
+SQLite `user_version=5`：保留现有知识记录、`catalogs` 与 `map_features`，版本 3 → 4 增加账户与会话，4 → 5 增加 `change_log`，均原地迁移，不重新导入历史资料。启用 WAL，查询连接使用只读事务获得同一请求的一致快照，写事务使用 BEGIN IMMEDIATE、外键和 5 秒等待。媒体二进制文件不进数据库，由 Nginx 映射独立资源目录，出处与许可仍随知识记录保存。
 
 应用启动迁移并设置 `onlineAuthoring=true`。此后数据库是运行资料的权威来源；开发 ingest 默认保留原库，`--force` 也不能整库替换。下面的整库导入规则只适用于尚未启用在线维护的初始化数据库。
 
@@ -115,7 +115,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 **专题树。** 文明透镜下一级是专题，如“文字”。专题树是共享对象图上的一个整理视图，不另存一套图。节点为对象节点 `{id, objectId, text, claimIds, lane, main, year?, figure?, plate?}` 或问题节点 `{id, kind: "question", title, text, lane, year?, attach}`。对象节点的 text 是整理文字，至少引一条主张；问题节点是思辨入口，不进知识库，不需要主张，`attach` 指向本专题的其他节点。`lane` 是列号（0—12，0 为主干），`main` 标记主干；`year` 是纵向位置的页面纪年，对象节点缺省取对象起年。`figure` 指定代表图像所属的对象，树上的小图取它的主图；缺省取节点对象自己的主图，再缺省取第一件例证的图。`plate` 是立像图片的路径（可空）：立像属艺术层的再创作，不是例证，不入 `media`；有立像的节在树上以立像为封面，画成竖幅，整棵树的行距随之放大。专题可带 `lanes`（各列的名称，按列号排列）：有列名的树在顶上标出列名，并把同一列上下相邻的两节用列线相连；列线只表示先后，不是演变主张，两节之间已有演变或影响连线时不再画。树上的边不存在专题里，而是取节点对象之间的 `evolved_into`（演变为 / 源出）与 `influenced`（影响 / 受其影响）关系：多条进入同一对象即合流，一个对象发出多条即分叉。`exemplified_by`（例见 / 例证）把“隶书”这类抽象对象连到具体的器物、文献、地点或事件，地图落点取例证对象的足迹，抽象对象本身不补坐标。“演变为”“影响”多为研究判断，所引主张标为 `interpretation`。导入校验：节点 ID 在专题内唯一，同一对象在一个专题树上只出现一次，问题节点的 attach 指向本专题的其他节点，figure 指向已收录的对象，有列名时每个节点的列号都有对应的列名，各专题的 order 不重复。
 
-**图片。** Media 挂在对象上，分两种。页面上展示的图片存进仓库：`file` 是相对 `apps/web/public` 的路径（`media/<专题或批次>/<名称>.webp`），由 `uv run scripts/fetch_media.py` 从 `sourceUrl`（原图文件地址）下载，转为长边不超过 1600px 的 WebP、去掉元数据；`license` 必填，照来源页原样记录。`primary` 标记对象的主图，每个对象至多一张。长篇文章、馆藏图集等图很多的页面不下载，只记 `pageUrl`，`kind` 为 article 或 gallery，界面以外链打开。`pageUrl`、`sourceUrl` 均须 https；`caption` 平实写明是什么、年代、出土地或藏处。导入时检查 file 指向的图片已在仓库里，同一文件不被两条记录共用。
+**图片。** Media 挂在对象上，分两种。`file` 是资源相对路径：开发资料位于 `apps/web/public/media/<专题或批次>/<名称>.webp`，正式部署资源独立持久化，在线上传为 `media/uploads/<hash>.webp`。图像转成长边不超过 1600px 的 WebP、去掉元数据；`sourceUrl` 保存原图地址，`license` 必填并照来源页记录。`primary` 标记对象主图，每个对象至多一张。长文章、馆藏图集只记 pageUrl，kind 为 article 或 gallery，界面以外链打开。pageUrl、sourceUrl 均须 https；caption 记录图像内容与出处。初始化检查资源文件已存在，在线修订检查新上传哈希文件已发布，同一不可变文件可以被多条记录引用。
 
 关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空；所据篇章的版本与来源并入 editions、sources）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称；另返回 `topics`：对象所在的专题树节点 `{topicId, title, nodeId, nodeName, via}`，对象本身是节点时 via 为空，作为某节点对象的例证时 via 为该节点对象的 ID。
 
@@ -149,6 +149,31 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 ## 当前 API
 
+### 在线修订
+
+访客读取接口保持公开；以下接口要求编辑者或管理员登录，写入使用相同的会话、Origin 和 CSRF 边界。
+
+| 方法与路径 | 内容 |
+| --- | --- |
+| GET /api/v1/objects/{id}/editing | 返回对象及当前编辑所需的 claims、evidence、relations、descriptions、sources、editions、media、references 和 referenceClaims；包含完整修订号，禁止缓存。referenceClaims 是其他对象的只读引用依据，不并入当前对象的可编辑记载 |
+| PUT /api/v1/objects/{id}/editing | 原子保存该对象及本次相关变更，返回最新 EditingView；网址 ID 与输入对象 ID 须相同 |
+| POST /api/v1/objects | 同一输入结构，新建对象并返回 EditingView，201 |
+| GET /api/v1/authoring/sources?q=史记 | 编辑器选择来源，最多 50 条 |
+| GET /api/v1/authoring/editions?source_id=source-shiji | 该来源的全部版本 |
+| POST /api/v1/media/uploads | multipart 的 file 字段；JPEG、PNG、WebP，最多 10 MB、4000 万像素；输出 `{file,width,height}`，201 |
+
+保存输入为 `{object, claims?, evidence?, relations?, descriptions?, sources?, editions?, media?, removed?, note?}`。object 必填，各种数组只提交实际新增或修改的记录；每条为 `{id, expectedRevision, data}`，新记录的 expectedRevision 为 null，已有记录为读取到的修订号。data 只收该种记录的业务字段，不接受系统时间、实际 revision、录入者、账户角色或导入批次；具体字段以 OpenAPI 的输入模型为准。服务器保留 createdAt，生成 updatedAt 与下一修订号。已有对象类型不在单条修订中改变。
+
+来源和版本只允许补建；已有共享条目供选择，避免一次人物修订更改所有引用。`removed` 为 `{kind,id,expectedRevision}` 列表，kind 仅可为 claims、evidence、relations、descriptions、media；省略记录不表示删除。禁止从当前卷宗覆盖或删除不属于它的资料；删除仍被其他概述、专题、关系等引用的记载或出处时返回 422。对象本体删除、共享来源改写、地图几何和专题编排没有写接口。
+
+复用 KnowledgeBundle 的类型、属性与引用校验，并从 SQLite 解析已存在的引用。所有将覆盖或删除的记录都核对修订号，冲突返回 409 及涉及记录的 expectedRevision/currentRevision；界面保留输入，可查看当前资料或确认后重新载入。记录、双向关系索引、名称检索、时间空间观察、修订摘要在同一事务提交。`change_log` 只记操作者、对象、时间、说明和修改前后修订号，不是完整内容版本库。状态接口增加 onlineAuthoring、contentRevision、lastEditedAt。
+
+图像按 EXIF 方向归正，去元数据，长边最多 1600px，转成 WebP 后按内容 SHA-256 发布到 `media/uploads/<hash>.webp`。文件完成发布后，保存资料才可引用它；写库失败可能保留未引用文件，不删除已发布哈希文件。API 只读写上传目录，Nginx 只读映射所有资源。共享同一图像的记录可以引用同一路径。上传文件不进入 Git，亦不进入应用镜像。
+
+保存后，当前客户端失效知识查询缓存并重新取数；其他浏览者重新进入或刷新获取更新，不做实时推送。卷宗响应增加 media，显示图像及其来源与许可。
+
+### 账户与查询
+
 账户接口：访客可读取会话并登录；其余操作须登录，成员管理仅管理员可用。Cookie 为 `jiuzhou_session`（HttpOnly、SameSite=Lax、路径 `/api`，HTTPS 时 Secure），14 天有效；数据库只保存随机凭证的 SHA-256。所有写请求要求 Origin 与当前入口同源；登录后还须传 `X-CSRF-Token`，取自 session 响应的 csrfToken。Nginx 保留带端口的 Host，API 只在内部网络接收其代理请求。401 为未登录，403 为权限或来源不符，409 为用户名重复或最后一位管理员限制，422 为输入错误，429 为五分钟内十次登录失败。用户名为 3—32 位字母、数字、下划线或短横线，密码 10—128 位，Argon2id 散列。所有用户响应均不含密码散列。
 
 | 方法与路径 | 输入及返回 |
@@ -179,7 +204,7 @@ User 为 `{id, username, displayName, role: admin|editor, active, createdAt, upd
 | GET /api/v1/object-types | 对象类型与关系类型登记表 |
 | GET /api/v1/chronology | 时间脊使用的时代分段与政权区间，带来源 |
 | GET /api/v1/periods | 时期目录：每个时代分段的说明（可空）与收录统计；知识库不可用时 `knowledgeReady` 为 false、`coverage` 为 null，说明照常返回 |
-| GET /api/v1/sources | 从 data/sources.json 读取的来源登记列表 |
+| GET /api/v1/sources | SQLite 中当前来源列表，含在线补建的来源 |
 | GET /api/v1/knowledge/status | 当前索引版本、实际数量、导入批次 ID 与区划几何是否已导入；未导入返回 503 |
 | GET /api/v1/import-batches/{id} | 导入时间、方法和逐输入文件 SHA-256 |
 | GET /api/v1/objects?q=长安&type=place&year=750 | 跨年份名称与外部编号检索；type、year（或成对的 start、end 区间）、bbox、sourceId 可选，limit 1—100、offset 从 0 起；返回 items/total/limit/offset。sort=birth 时按生年由早到晚排列，生年未知者在后，同年按对象 ID 排列；摘要的 birthYear 为生年或 null，公元前年份为负数，多条生年取最早的已知年份。默认按名称排列。摘要另带 startYear、endYear 与 spanBasis：人物为最早的生年与最晚的卒年，其他对象为 validTime 的起讫年，此时 spanBasis 为 own；两者都没有时退回本库记录覆盖的最早与最晚年份，spanBasis 为 records（记录覆盖不等于存续）；仍没有则三项均为 null |
@@ -213,4 +238,4 @@ User 为 `{id, username, displayName, role: admin|editor, active, createdAt, upd
 
 时间条目为 `{object: ObjectSummary, startYear, endYear, precision, certainty, originalText, claimIds}`。使用对象明确的 validTime，不把地图记录覆盖期拼成完整存续；未知时间不返回，开放边界为 null。按起年、止年、对象 ID 排序；同年排序不表示事件先后。types 是逗号分隔的已登记类型，空值、未知类型、年份0及反向区间均返回422。数据库未就绪时返回503。
 
-已实现离线初始化、统一查询和账户接口。历史资料编辑与网页资料包导入仍待实现。专题与导览以资料包形式入库，只读提供。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。
+已实现离线初始化、统一查询、账户和在线修订。网页资料包导入待实现。专题与导览以资料包形式入库，只读提供。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。

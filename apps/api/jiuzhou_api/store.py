@@ -14,7 +14,7 @@ from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegis
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 from jiuzhou_api.territories import TerritoryEntity, build_territory_entity
 
-SCHEMA_VERSION = 4
+SCHEMA_VERSION = 5
 LABEL_PROPERTIES = ("templeName", "eraName", "imperialTitle", "nobleTitle", "title")
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
                "topics", "tours", "descriptions", "media")
@@ -101,6 +101,17 @@ def migrate(path: Path | None = None, *, online: bool = True) -> None:
                         connection.execute(statement)
                 connection.execute("PRAGMA user_version=4")
                 version = 4
+            if version == 4:
+                connection.execute("""CREATE TABLE change_log (
+                    id TEXT PRIMARY KEY, actor_id TEXT NOT NULL REFERENCES users(id),
+                    object_id TEXT NOT NULL REFERENCES objects(id), created_at TEXT NOT NULL,
+                    note TEXT NOT NULL, changes TEXT NOT NULL
+                )""")
+                connection.execute(
+                    "CREATE INDEX changes_object ON change_log(object_id,created_at)",
+                )
+                connection.execute("PRAGMA user_version=5")
+                version = 5
             if version != SCHEMA_VERSION:
                 raise ValueError(f"Unsupported database schema: {version}")
             if online:
@@ -661,7 +672,11 @@ class KnowledgeStore:
         return {"object": obj, "claims": claims, "evidence": evidence, "editions": editions,
                 "sources": self.many("sources", source_ids),
                 "references": self.many("objects", references),
-                "description": description, "topics": self.placements(object_id)}
+                "description": description, "topics": self.placements(object_id),
+                "media": [json.loads(row[0]) for row in self.connection.execute(
+                    "SELECT payload FROM records WHERE kind='media' "
+                    "AND json_extract(payload,'$.objectId')=? ORDER BY id", (object_id,),
+                )]}
 
     def placements(self, object_id: str) -> list[dict[str, Any]]:
         """Topic tree nodes holding this object, directly or through an exemplified_by relation."""
@@ -998,6 +1013,7 @@ def open_store(path: Path | None = None) -> Iterator[KnowledgeStore]:
     connection = sqlite3.connect(target.as_uri() + "?mode=ro", uri=True, check_same_thread=False)
     try:
         connection.execute("PRAGMA query_only=ON")
+        connection.execute("BEGIN")
         if connection.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION:
             raise ValueError("Database schema changed; run the application migration")
         yield KnowledgeStore(connection)

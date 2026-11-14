@@ -112,6 +112,7 @@ class Dossier(Contract):
     references: list[HistoricalObject] = []
     description: ObjectDescription | None = None
     topics: list[TopicPlacement] = []
+    media: list[Media] = []
 
 
 class ClaimProvenance(Contract):
@@ -226,6 +227,9 @@ def timeline_index(
 
 
 class KnowledgeStatus(Contract):
+    online_authoring: bool = False
+    content_revision: int = 0
+    last_edited_at: str | None = None
     schema_version: int
     input_fingerprint: str
     built_at: datetime
