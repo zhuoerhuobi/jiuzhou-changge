@@ -1,7 +1,7 @@
 """Import existing atlas records and optional knowledge bundles, without network access.
 
 Run: uv run --project apps/api python -m jiuzhou_api.ingest (PYTHONPATH=apps/api).
-The SQLite file is disposable; source records and curated bundles remain authoritative.
+Repository inputs bootstrap a database. An online database must never be replaced.
 """
 
 import argparse
@@ -9,6 +9,7 @@ import hashlib
 import json
 import os
 import sqlite3
+from contextlib import closing
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
@@ -259,11 +260,22 @@ def import_knowledge(
     *, bundles: list[Path] | None = None, without_divisions: bool = False,
     path: Path | None = None, force: bool = False,
 ) -> dict[str, Any]:
+    target = path or database_path()
+    if target.exists():
+        with closing(sqlite3.connect(target.as_uri() + "?mode=ro", uri=True)) as connection:
+            online = connection.execute(
+                "SELECT value FROM metadata WHERE key='onlineAuthoring' AND value='true'",
+            ).fetchone()
+        if online:
+            if force:
+                raise ValueError("数据库已启用在线维护，--force 不能覆盖账户与修订。")
+            with open_store(target) as store:
+                return {"changed": False, **store.metadata(),
+                        "note": "数据库已启用在线维护，保留当前资料；仓库变更须增量导入。"}
     # Repository bundles always participate; explicit bundles add to, rather than replace, them.
     paths = list(dict.fromkeys(file.resolve() for file in [
         *sorted((data_root() / "knowledge").glob("*.json")), *(bundles or []),
     ]))
-    target = path or database_path()
     inputs = input_files(paths, without_divisions)
     hashes = {key: digest(file.read_bytes()) for key, file in inputs.items()}
     fingerprint = digest(encode(hashes).encode())
