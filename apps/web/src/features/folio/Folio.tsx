@@ -239,6 +239,7 @@ interface FolioProps {
   onOpen: (id: string, target?: KnowledgeObject) => void;
   onYear: (year: number) => void;
   onClose: () => void;
+  onEdit?: () => void;
   onFocus: () => void;
   /** 概要栏最上方的附加内容，如专题里的“本节”。 */
   lead?: ReactNode;
@@ -253,7 +254,7 @@ interface FolioProps {
   locator?: ReactNode;
 }
 
-export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onFocus, lead, onTopic, roomy, columns, expanded, onExpand, locator }: FolioProps) {
+export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onEdit, onFocus, lead, onTopic, roomy, columns, expanded, onExpand, locator }: FolioProps) {
   const [tab, setTab] = useState<Tab>('summary');
   useEffect(() => { setTab('summary'); }, [view.ref.id]);
   const definition = objectType(registry, view.type);
@@ -264,6 +265,7 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
   const openById = (id: string) => onOpen(id, related?.objects.find(item => item.id === id));
   /* 人物名竖排在绣像旁，像刻本绣像页的题名；其余对象横排。字号随字数收放 */
   const person = view.type === 'person';
+  const primaryImage = dossier?.media?.find(item => item.file && item.primary);
   const glyphs = [...view.title].length;
   const upright = person && glyphs <= 6;
   const size = Math.round((upright ? [0, 54, 54, 46, 38, 30, 25][glyphs] : glyphs <= 2 ? 68 : glyphs <= 4 ? 50 : glyphs <= 7 ? 38 : glyphs <= 11 ? 30 : 24) * (roomy ? 1.25 : 1));
@@ -276,6 +278,11 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
         {place.title} · {place.via ? `${place.nodeName}之例` : place.nodeName}</button>)}
     </p>}
     {view.description && <p className="folio-lede">{view.description}<EvidenceMark onClick={() => setTab('evidence')} label="查看依据" /></p>}
+    {person && primaryImage && <p className="folio-image-credit">{primaryImage.caption} <a href={primaryImage.pageUrl} target="_blank" rel="noreferrer">来源</a> {primaryImage.license}</p>}
+    {!lead && dossier?.media && <div className="folio-media">{dossier.media.filter(item => !(person && item === primaryImage)).map(item => <figure key={item.id}>
+      {item.file && <img src={`/${item.file}`} alt={item.caption} loading="lazy" />}
+      <figcaption>{item.caption} <a href={item.pageUrl} target="_blank" rel="noreferrer">来源</a>{item.license && <small>{item.license}</small>}</figcaption>
+    </figure>)}</div>}
   </>;
   const lists = <>
     <dl className="facts">
@@ -295,12 +302,13 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       {back ? <button type="button" className="folio-back" onClick={onBack}><span aria-hidden="true">‹</span>{back}</button>
         : <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
       <span className="folio-tools">
+        {onEdit && <button className="text-button" type="button" onClick={onEdit}>编辑</button>}
         {onExpand && <button className="icon-button" type="button" onClick={onExpand} aria-label={expanded ? '收起卷宗' : '展开卷宗'} title={expanded ? '收起' : '展开'}>{expanded ? <CollapseIcon /> : <ExpandIcon />}</button>}
         <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
       </span>
     </header>
     <div className={`folio-head ${person ? 'is-person' : ''} ${upright ? 'is-upright' : ''}`} key={view.ref.id}>
-      {person && <Portrait id={view.ref.id} name={view.title} />}
+      {person && (primaryImage ? <figure className="portrait portrait-md"><img src={`/${primaryImage.file}`} alt={primaryImage.caption} /></figure> : <Portrait id={view.ref.id} name={view.title} />)}
       <h2 className="folio-title" style={{ fontSize: size }}>{view.title}</h2>
       <div className="folio-meta">
         {back && <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
