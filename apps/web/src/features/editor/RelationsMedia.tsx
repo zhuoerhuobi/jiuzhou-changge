@@ -1,12 +1,13 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { ObjectTypeRegistry } from '@/lib/catalog';
 import type { Media, Relation } from '@/lib/knowledge';
 import { newId, type EditingDraft } from '@/lib/authoring';
 import { errorMessage, useSession } from '@/lib/session';
 import { ClaimChecks, ObjectPicker, TimeFields, type Confirm, type UpdateDraft } from './Fields';
 
-export function RelationFields({ draft, update, registry, confirm }: { draft: EditingDraft; update: UpdateDraft; registry: ObjectTypeRegistry; confirm: Confirm }) {
+export function RelationFields({ draft, update, registry, confirm, focusId }: { draft: EditingDraft; update: UpdateDraft; registry: ObjectTypeRegistry; confirm: Confirm; focusId?: string }) {
   const [selected, setSelected] = useState(draft.relations[0]?.id || '');
+  useEffect(() => { if (focusId) setSelected(focusId); }, [focusId]);
   const relation = draft.relations.find(item => item.id === selected) || draft.relations[0];
   const outgoing = relation?.fromId === draft.object.id;
   const definitions = registry.relationTypes.filter(type => (outgoing ? type.fromTypes : type.toTypes).includes(draft.object.type));
