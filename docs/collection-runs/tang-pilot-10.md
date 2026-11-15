@@ -1,6 +1,6 @@
 # 唐代十人试采交接
 
-本次以 NAS 正式 SQLite 的只读快照（contentRevision 6，2026-11-15 10:41:04 UTC）为基线，使用 gpt-6.1-terra、medium 阅读两《唐书》固定修订；候选包不自动进入正式数据库。费用和 token 未测，不能据此计算成本。候选采用批次 `tx-founding2-pilot10-v1`；完整文本与检查报告保留在 `.local/collection/tang-pilot-10/`。
+本次以 NAS 正式 SQLite 的只读快照（contentRevision 6，2026-11-15 18:41:04，Asia/Shanghai）为基线，使用 gpt-6.1-terra、medium 阅读两《唐书》固定修订。试采结束后，经用户明确要求，已于 2026-11-15 21:11:28（Asia/Shanghai）通过主应用正式入库，contentRevision 更新为 7，详见[入库收据](../../data/knowledge-candidates/tang-pilot-10.import.json)。费用和 token 未测，不能据此计算成本。采集批次为 `tx-founding2-pilot10-v1`；完整文本与检查报告保留在 `.local/collection/tang-pilot-10/`。
 
 统计以史书等 `sourceType=text` 的人物主张为准，排除 CBDB 等 dataset；时间按主张 `validTime` 或 `value.time` 有明确年份计算。关系数包含基线和本批以该人物为任一端的关系。候选有 37 条新主张、44 条新证据、1 条亲属关系，另给 7 条已有主张补 `validTime`；候选没有新增对象、来源、版本或概述。
 
@@ -53,3 +53,9 @@
 以同一 NAS 快照在本地建立隔离库，用现有主应用的 prepare_package / build_preview 实际预检：82 条新增记录（37 主张、44 证据、1 关系）、7 条时间修订冲突、10 个关联对象更新；默认保留及选择这 7 项修订的两种预览均无引用问题。预检未向正式数据库写入。npm run check、npm run build 和 git diff --check 通过。
 
 本次 JSON workflow 由指定模型的 agent 执行，各确定性节点调用既有脚本。中间原文、草稿与结果可复用；该配置不是新增的通用 workflow 调度程序。相同模型保持 medium 完成了提取与返修，父侧提供了三轮语义审查反馈；详细修正记录见 run.json。
+
+## 后续正式入库
+
+主应用导入任务 `3db2d268-9ffb-48fb-a415-01e059a7372b` 已 committed，操作者 zehb。实际新增 82 条记录，更新 17 条：37 条新主张、44 条新证据、1 条新关系，以及 7 条旧主张补时间、10 个对象反向关联更新；未跳过记录。82/17 是数据库记录数，不是新增人物数。
+
+已逐人从正式卷宗和关系接口读回，合计 109 条史书主张、41 条带年史书主张；外网浏览器打开李孝恭卷宗已显示“卒 640 年”，无 JS 异常。正式库对象仍为 9,335 个。后续采集必须以导入后的正式数据为基线，不再重导本包或仅据 Git 中旧资料判断缺项。

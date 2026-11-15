@@ -408,7 +408,11 @@
     },
     "report": {
       "path": "docs/collection-runs/tang-pilot-10.md",
-      "sha256": "0ce6250441d4b11946895b1c4c4acda1c32006b6442b136557d366d1fca50ef6"
+      "sha256": "b20f018dd741dff7ede91c2d967a416afe2f43202e233a81285e2f97a66c5b98"
+    },
+    "importReceipt": {
+      "path": "data/knowledge-candidates/tang-pilot-10.import.json",
+      "sha256": "b0c70e839bd55f1baa74ea6e80e4a7d3ceb34725d9ce924cdfecd3e329a3a239"
     },
     "localCheck": ".local\\collection\\tang-pilot-10\\check.json"
   },
@@ -430,8 +434,19 @@
     },
     "localChecks": ["npm run check", "npm run build", "git diff --check"]
   },
+  "followUpPublication": {
+    "requestedBy": "user",
+    "status": "committed",
+    "jobId": "3db2d268-9ffb-48fb-a415-01e059a7372b",
+    "committedAt": "2026-11-15T13:11:28.499852+00:00",
+    "contentRevision": 7,
+    "created": 82,
+    "updated": 17,
+    "dossierReadback": "all ten verified",
+    "externalBrowser": "Li Xiaogong shows death year 640; no JavaScript errors"
+  },
   "limitations": [
-    "No formal database import or end-user validation.",
+    "The initial collection ended at candidate output; the subsequent production import and readback are recorded in followUpPublication.",
     "Li Chengqian has three dated historical-text claims, two describing variants of the same grant.",
     "Semantic review and further comparison remain necessary."
   ]

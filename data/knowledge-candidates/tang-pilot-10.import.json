@@ -1,0 +1,36 @@
+{
+  "format": "jiuzhou.import-receipt.v1",
+  "package": "data/knowledge-candidates/tang-pilot-10.json",
+  "packageSha256": "b5455bf802624955d2babdf8d05ba74e04023b3941592982a89da86baf867c1e",
+  "environment": "NAS production",
+  "endpoint": "http://192.168.31.10:18088",
+  "jobId": "3db2d268-9ffb-48fb-a415-01e059a7372b",
+  "actor": "zehb",
+  "status": "committed",
+  "committedAt": "2026-11-15T13:11:28.499852+00:00",
+  "contentRevisionBefore": 6,
+  "contentRevisionAfter": 7,
+  "created": 82,
+  "updated": 17,
+  "skipped": 0,
+  "changes": {
+    "claims": {"created": 37, "updated": 7, "existingChangedBusinessFields": ["validTime"]},
+    "evidence": {"created": 44, "updated": 0},
+    "relations": {"created": 1, "updated": 0},
+    "objects": {"created": 0, "updatedReverseLinks": 10}
+  },
+  "verification": {
+    "allTenDossiersReadBack": true,
+    "historicalTextClaims": 109,
+    "datedHistoricalTextClaims": 41,
+    "liXiaogongDeathYear": 640,
+    "liChengqianMotherKinReadBack": true,
+    "externalBrowserUrl": "https://jzcg.zehb.cn:228/?year=640&lens=people&focus=tx-person-li-xiaogong",
+    "externalBrowserShowsDeathYear": true,
+    "externalBrowserJavaScriptErrors": 0
+  },
+  "remaining": [
+    "Li Chengqian has three dated text claims, two describing variants of the same title grant.",
+    "The pilot did not exhaust every biography; residual attributes and source comparison remain subject to the round-two plan."
+  ]
+}
