@@ -10351,7 +10351,11 @@
         "tx-person-aluoben",
         "tx-culture-chan"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-religion2-v1-part01/receipt.json",
+      "jobId": "64dfd428-6512-4213-ad43-7587618ad605",
+      "candidateSha256": "5f3a823d3580eaeb752050897f8b0b5afc8e3faa5161db627d685fc1d1157d66",
+      "contentRevision": 33
     },
     {
       "id": "tx-religion2-v1-part02",
