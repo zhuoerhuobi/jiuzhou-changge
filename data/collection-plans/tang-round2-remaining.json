@@ -10579,7 +10579,11 @@
         "sc-person-liu-gongquan",
         "fd-person-zhu-wen"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-refine3-v1-part02/receipt.json",
+      "jobId": "011694ef-b11d-4d50-93c1-78589ff9d161",
+      "candidateSha256": "26a00626fb1d9f63651396276998d0110e84320a06ed909679743d07d120f0d2",
+      "contentRevision": 45
     },
     {
       "id": "tx-neighbors-v1-part01",
