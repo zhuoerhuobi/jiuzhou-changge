@@ -10449,7 +10449,11 @@
         "tx-person-gao-shi",
         "tx-person-cen-shen"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-poetry12-v1-part01/receipt.json",
+      "jobId": "accb375e-30e7-451d-a978-1495c73d57f5",
+      "candidateSha256": "488d7e3c0f5696ff7550007852e0a0866f7416352d6ad0753472d72407a073d3",
+      "contentRevision": 38
     },
     {
       "id": "tx-poetry12-v1-part02",
