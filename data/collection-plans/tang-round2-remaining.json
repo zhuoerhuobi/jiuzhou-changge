@@ -10600,7 +10600,11 @@
         "tx-person-shilong",
         "tx-person-moyanchuo"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-neighbors-v1-part01/receipt.json",
+      "jobId": "c4548adb-e87b-45ec-9178-e6007386ea68",
+      "candidateSha256": "342a26ac43ed062a4a692b550efbe65e82e8b30a3a9b8490807d375b0dc34ab2",
+      "contentRevision": 46
     },
     {
       "id": "tx-neighbors-v1-part02",
