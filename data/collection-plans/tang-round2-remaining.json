@@ -10038,7 +10038,11 @@
         "tx-person-yuwen-rong",
         "tx-person-pei-yaoqing"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-kaiyuan2-v1-part01/receipt.json",
+      "jobId": "e946be16-dd5e-4424-aaf0-e5b2149d8842",
+      "candidateSha256": "d1c361259985d1b815285f117759e4a852534588c0561f057c5de87a420f9535",
+      "contentRevision": 16
     },
     {
       "id": "tx-kaiyuan2-v1-part02",
