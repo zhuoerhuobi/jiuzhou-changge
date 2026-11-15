@@ -10017,7 +10017,11 @@
         "tx-event-tanglong-coup",
         "tx-event-xiantian-coup"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-wuzhou2-v1-part02/receipt.json",
+      "jobId": "23a71fd3-31ad-4f92-97f0-efd589b2577a",
+      "candidateSha256": "568c893f4d1cfbb3916b1db3cc6e689c378cab7b94fb4b37f35224eee5455e0b",
+      "contentRevision": 15
     },
     {
       "id": "tx-kaiyuan2-v1-part01",
