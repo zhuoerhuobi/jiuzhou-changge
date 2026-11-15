@@ -10312,7 +10312,11 @@
         "tx-event-baekje-660",
         "tx-event-baekgang"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-east2-v1-part01/receipt.json",
+      "jobId": "a451f122-015a-4c60-9d6d-73ba2b66a679",
+      "candidateSha256": "0b22e00f0d70b0ef1c7582ba8a69fe9213beb722c3f4a08218fff0b94154b181",
+      "contentRevision": 31
     },
     {
       "id": "tx-east2-v1-part02",
