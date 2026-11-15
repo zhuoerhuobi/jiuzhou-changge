@@ -10098,7 +10098,11 @@
         "tx-place-tongguan",
         "tx-place-mawei"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-anshi2-v1-part02/receipt.json",
+      "jobId": "c678ed2b-c082-4f5e-af7c-599fb102d6a0",
+      "candidateSha256": "193e64bdd83a7539c8f4f6c1ffe7b9464d4fa87f552243c032ceb79c697daf77",
+      "contentRevision": 19
     },
     {
       "id": "tx-anshi2-v1-part03",
