@@ -10258,7 +10258,11 @@
         "tx-person-zhang-yichao",
         "tx-polity-guiyijun"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-tibet2-v1-part01/receipt.json",
+      "jobId": "dba227d9-cfaa-4f7b-aaa2-6be858f57a2a",
+      "candidateSha256": "a017ac3b962d52f661d9862e0d82adbceed35f371f8329bf3e53bc13b27ea5dd",
+      "contentRevision": 28
     },
     {
       "id": "tx-tibet2-v1-part02",
