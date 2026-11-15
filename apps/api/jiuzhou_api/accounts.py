@@ -7,7 +7,6 @@ import uuid
 from collections.abc import Iterator
 from datetime import UTC, datetime
 from typing import Annotated, Literal
-from urllib.parse import urlsplit
 
 from argon2 import PasswordHasher
 from argon2.exceptions import VerifyMismatchError
@@ -102,21 +101,11 @@ def session_for(request: Request, store: KnowledgeStore) -> tuple[Session, str]:
     return Session(), digest
 
 
-def same_origin(request: Request) -> None:
-    origin = request.headers.get("origin")
-    if origin is None:
-        raise HTTPException(403, "请求缺少来源，请从本站页面操作。")
-    source = urlsplit(origin)
-    if source.scheme != request.url.scheme or source.netloc != request.url.netloc:
-        raise HTTPException(403, "请从本站页面操作。")
-
-
 def require_session(request: Request, store: KnowledgeStore) -> Session:
     session, _ = session_for(request, store)
     if session.user is None:
         raise HTTPException(401, "请先登录。")
     if request.method not in {"GET", "HEAD"}:
-        same_origin(request)
         if not secrets.compare_digest(
             request.headers.get("x-csrf-token", ""), session.csrf_token,
         ):
@@ -181,7 +170,7 @@ def get_session(request: Request, response: Response, store: Store) -> Session:
     return session_for(request, store)[0]
 
 
-@router.post("/session", response_model=Session, dependencies=[Depends(same_origin)])
+@router.post("/session", response_model=Session)
 def login(data: Login, request: Request, response: Response) -> Session:
     now = int(time.time())
     # Failed attempts must commit even though the response is 401.
