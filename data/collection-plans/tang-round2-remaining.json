@@ -10110,7 +10110,11 @@
       "objectIds": [
         "tx-place-suiyang"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-anshi2-v1-part03/receipt.json",
+      "jobId": "7f812e4e-7880-4e18-830c-299687a42dfb",
+      "candidateSha256": "32a17e3b2e273123b3f6bfb0313da895e5ec45bd9781e7e625f1f8e506045de4",
+      "contentRevision": 20
     },
     {
       "id": "tx-fanzhen2-v1-part01",
