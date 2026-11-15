@@ -10386,7 +10386,11 @@
         "tx-place-daci-en-si",
         "tx-place-famen-si"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-religion2-v1-part03/receipt.json",
+      "jobId": "6d3a0892-c74a-4458-9584-a9255fe16700",
+      "candidateSha256": "792595b4fc2aee0eca87268423d966876faf9df749bba8b8a33f8548b34972be",
+      "contentRevision": 35
     },
     {
       "id": "tx-learning2-v1-part01",
