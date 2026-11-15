@@ -10216,7 +10216,11 @@
         "tx-polity-xueyantuo",
         "tx-polity-dashi"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-west2-v1-part01/receipt.json",
+      "jobId": "b9232e89-4fe4-47f0-a693-7d7ecccf9844",
+      "candidateSha256": "3d96f0995ba736f1eab2c28e26ec274bef3c8d3580175541aba204744cb78b3a",
+      "contentRevision": 26
     },
     {
       "id": "tx-west2-v1-part02",
