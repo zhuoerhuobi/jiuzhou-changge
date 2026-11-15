@@ -18,7 +18,7 @@ export const statusLabel: Record<ImportStatus, string> = { uploaded: '待检查'
 export const recordStatusLabel: Record<RecordStatus, string> = { new: '新增', same: '相同', conflict: '冲突', linked: '关联更新' };
 export const recordKey = (record: Pick<ImportRecord, 'kind' | 'id'>) => `${record.kind}:${record.id}`;
 export const importDate = (value: string) => new Date(value).toLocaleString('zh-CN', { hour12: false });
-export const fieldLabel: Record<string, string> = {
+export const fieldLabel: Record<string, string> = Object.assign(Object.create(null), {
   type: '类型', name: '名称', names: '分期名称', externalIds: '外部编号', validTime: '年代', footprints: '足迹', claimIds: '所据记载', evidenceIds: '出处关联',
   statement: '陈述', kind: '种类', subjectId: '主题对象', property: '属性', value: '属性值', relatedIds: '涉及对象', qualifiers: '限定说明', certainty: '确定程度',
   reviewStatus: '审核状态', reviewNote: '审核说明', reviewedAt: '审核时间', rights: '使用权限', relationType: '关系类型', fromId: '关系前项', toId: '关系后项', participation: '参与身份',
@@ -28,4 +28,4 @@ export const fieldLabel: Record<string, string> = {
   researchQuestion: '核心问题', summary: '概要', scope: '收录范围', year: '年份', order: '排列顺序', plate: '图版', objectIds: '对象', sections: '章节', nodes: '节点', lanes: '列名', topicId: '所属专题', steps: '导览步骤',
   originalText: '原始纪年', start: '起年', end: '止年', era: '纪元', precision: '精度', conversionBasis: '换算依据', longitude: '经度', latitude: '纬度', geometryRef: '几何记录', nature: '性质', form: '形态',
   method: '方法', aiAssisted: 'AI 辅助', note: '说明', acquisition: '获取', localProcessing: '本地处理', externalModel: '外部模型', publicDisplay: '展示', redistribution: '再分发', commercialUse: '商业使用', termsUrl: '条款链接', checkedAt: '复核时间', notes: '备注',
-};
+});
