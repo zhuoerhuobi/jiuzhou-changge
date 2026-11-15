@@ -10174,7 +10174,11 @@
         "tx-person-gao-pian",
         "tx-person-li-maozhen"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-latetang2-v1-part01/receipt.json",
+      "jobId": "1ca56c32-608b-4987-b050-f44606f56620",
+      "candidateSha256": "ebc37f7c0f3585c254399420895b334d83c76bddb4c50b17bf03c4ca28130093",
+      "contentRevision": 24
     },
     {
       "id": "tx-latetang2-v1-part02",
