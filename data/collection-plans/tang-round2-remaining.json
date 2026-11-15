@@ -9975,7 +9975,11 @@
         "tx-event-eastern-turk-fall",
         "tx-event-chengqian-deposed"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-founding2-v1-part03/receipt.json",
+      "jobId": "50d17304-2fce-430c-b472-93a2c761fee3",
+      "candidateSha256": "dd9dd2a502d41bf13850986d0053a40952b286dd23b26dddcd75e9d1f588fb58",
+      "contentRevision": 13
     },
     {
       "id": "tx-wuzhou2-v1-part01",
