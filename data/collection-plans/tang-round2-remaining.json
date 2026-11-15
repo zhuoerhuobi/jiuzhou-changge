@@ -10056,7 +10056,11 @@
         "tx-event-pei-yaoqing-caoyun",
         "tx-event-zhang-jiuling-dismissed"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-kaiyuan2-v1-part02/receipt.json",
+      "jobId": "30fe3a74-78af-485e-88fe-bd054a79c63f",
+      "candidateSha256": "2ff008444680ae1930b287bbb879c944bfa05b81c03ae979bac462e179e19784",
+      "contentRevision": 17
     },
     {
       "id": "tx-anshi2-v1-part01",
