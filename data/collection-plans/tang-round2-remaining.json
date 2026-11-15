@@ -10330,7 +10330,11 @@
         "tx-place-anshi-cheng",
         "tx-place-yingzhou"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-east2-v1-part02/receipt.json",
+      "jobId": "8e908829-dd46-4dda-aa9f-4e85eb4c72bf",
+      "candidateSha256": "7a3871d12a87fbb12daa82b7b7ffb7f88eec295a1dc3bc6c57e7d56091656c31",
+      "contentRevision": 32
     },
     {
       "id": "tx-religion2-v1-part01",
