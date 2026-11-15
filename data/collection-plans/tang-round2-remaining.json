@@ -10620,7 +10620,11 @@
         "tx-event-nanzhao-chengdu-829",
         "tx-event-annan-866"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-neighbors-v1-part02/receipt.json",
+      "jobId": "8f424b79-6922-4344-836b-9d8b834a1a26",
+      "candidateSha256": "2c5f431a3225e76c63bc4885e5ef2ece09448b3e85f2c4f30b5cd932864969e6",
+      "contentRevision": 47
     },
     {
       "id": "tx-institutions2-v1-part01",
