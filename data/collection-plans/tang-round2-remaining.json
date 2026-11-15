@@ -10560,7 +10560,11 @@
         "st-person-li-bai",
         "st-person-du-fu"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-refine3-v1-part01/receipt.json",
+      "jobId": "0af43585-d5a8-4b14-aac3-f55e0eeae62a",
+      "candidateSha256": "4a58b9e2c805edea521e71e235e0b93380efbacf54e8ae7b25037f55bac501ef",
+      "contentRevision": 44
     },
     {
       "id": "tx-refine3-v1-part02",
