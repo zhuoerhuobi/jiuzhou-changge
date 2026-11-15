@@ -10195,7 +10195,11 @@
         "tx-event-zhaozong-luoyang",
         "tx-event-baimayi"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-latetang2-v1-part02/receipt.json",
+      "jobId": "d726ee39-607f-489e-8355-b9f631aa6d3e",
+      "candidateSha256": "d02d17b2c262f5354d7d1990921958c3b11805169228b78b01ef2982606af9c6",
+      "contentRevision": 25
     },
     {
       "id": "tx-west2-v1-part01",
