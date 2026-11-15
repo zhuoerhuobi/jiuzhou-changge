@@ -10150,7 +10150,11 @@
         "tx-event-yongzhen-reform",
         "tx-event-huaixi"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-fanzhen2-v1-part02/receipt.json",
+      "jobId": "5cc781f7-2144-4cc5-b8c3-76115472a482",
+      "candidateSha256": "fe69ac11752db12617eca93c20299dd57413d7f5481498760fc167729d15a2cc",
+      "contentRevision": 22
     },
     {
       "id": "tx-latetang2-v1-part01",
