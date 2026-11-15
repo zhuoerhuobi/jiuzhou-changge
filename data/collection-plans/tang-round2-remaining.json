@@ -10484,7 +10484,11 @@
         "tx-work-changhen-ge",
         "tx-work-baishi-changqing-ji"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-poetry22-v1-part01/receipt.json",
+      "jobId": "610ce67d-caad-4537-bca0-a8926ecb6e64",
+      "candidateSha256": "d0a40603ab6b1dbf7d7bf4bd1dbce7a42bdc111c952e759cd2bf3988949d59c1",
+      "contentRevision": 40
     },
     {
       "id": "tx-poetry22-v1-part02",
