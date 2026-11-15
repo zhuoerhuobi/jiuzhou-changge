@@ -9907,7 +9907,11 @@
         "st-person-li-cui",
         "st-person-li-xuan-xizong"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-emperors-v1-part02/receipt.json",
+      "jobId": "e4a01ebb-a757-4b5d-a7b8-e2252465fbde",
+      "candidateSha256": "037be0d035f0a7154047b064c22cf8e3ae471c336ba6581ee4a53aac36099b43",
+      "contentRevision": 9
     },
     {
       "id": "tx-emperors-v1-part03",
