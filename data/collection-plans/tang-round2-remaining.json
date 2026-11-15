@@ -10428,7 +10428,11 @@
         "tx-event-zhenguan-xiushi",
         "tx-event-kaiyuan-ceying"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-learning2-v1-part02/receipt.json",
+      "jobId": "913f818e-7d4e-499a-a6c3-0ca560bca6aa",
+      "candidateSha256": "b045f36d91865b3aea1f20dfb2e490603a9e72728bfd00e12b21eec8f5f4d774",
+      "contentRevision": 37
     },
     {
       "id": "tx-poetry12-v1-part01",
