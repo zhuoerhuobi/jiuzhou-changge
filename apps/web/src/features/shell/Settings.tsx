@@ -14,11 +14,12 @@ interface Props extends ComponentProps<typeof DataNotes> {
   layers: LayerToggle[];
   onClose: () => void;
   onEdit: (id: string) => void;
+  onImport: (id: string) => void;
   registry: ObjectTypeRegistry | null;
 }
 
 /** 设置只列出当前账户可用的栏目。 */
-export function Settings({ layers, onClose, onEdit, registry, ...dataNotes }: Props) {
+export function Settings({ layers, onClose, onEdit, onImport, registry, ...dataNotes }: Props) {
   const [section, setSection] = useState<Section>('account');
   const { session: { user } } = useSession();
   const current = (section === 'members' && user?.role !== 'admin') || (section === 'manage' && !user) ? 'account' : section;
@@ -50,7 +51,7 @@ export function Settings({ layers, onClose, onEdit, registry, ...dataNotes }: Pr
         <section className="settings-content" aria-label={labels[current]} key={current}>
           {current === 'account' && <AccountPanel />}
           {current === 'members' && <MembersPanel />}
-          {current === 'manage' && <ManagementPanel onEdit={onEdit} registry={registry} />}
+          {current === 'manage' && <ManagementPanel onEdit={onEdit} onImport={onImport} registry={registry} />}
           {current === 'browsing' && <>
             <h3 className="settings-title">浏览</h3>
             <Eyebrow>地图图层</Eyebrow>
