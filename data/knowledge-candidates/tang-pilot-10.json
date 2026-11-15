@@ -1,0 +1,2748 @@
+{
+  "schemaVersion": 1,
+  "objects": [],
+  "claims": [
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-sikong",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·长孙无忌传》记贞观七年十月长孙无忌被册拜司空。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-wuji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "七年十月",
+        "start": {
+          "era": "CE",
+          "year": 633
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“七年十月”承上下文为贞观七年十月；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-zhangsun-wuji-sikong-evidence-3e75c3a0f28413a6"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-situ",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·长孙无忌传》记贞观十六年长孙无忌被册拜司徒。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-wuji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十六年",
+        "start": {
+          "era": "CE",
+          "year": 642
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十六年”承上下文为贞观十六年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-zhangsun-wuji-situ-evidence-0fa40be1234b85a4"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-history",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·长孙无忌传》记永徽二年长孙无忌监修国史。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-wuji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "永徽二年",
+        "start": {
+          "era": "CE",
+          "year": 651
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "永徽元年=650年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-zhangsun-wuji-history-evidence-86efcbd12699d595"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-restoration",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·长孙无忌传》记上元元年朝廷追复长孙无忌官爵。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-wuji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "上元元年",
+        "start": {
+          "era": "CE",
+          "year": 674
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "上元元年=674年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-zhangsun-wuji-restoration-evidence-6b732d49b2168220"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-ji-wude7",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·李勣传》记武德七年李勣奉诏与李孝恭讨辅公祏。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-ji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "七年",
+        "start": {
+          "era": "CE",
+          "year": 624
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“七年”承上下文为武德七年；武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-ji-wude7-evidence-22d35bbece84863b"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-ji-yingguo",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·李勣传》记贞观十一年李勣改封英国公。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-ji",
+      "property": "nobleTitle",
+      "value": {
+        "valueType": "text",
+        "text": "英国公",
+        "number": null,
+        "unit": null,
+        "time": null,
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十一年",
+        "start": {
+          "era": "CE",
+          "year": 637
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十一年”承上下文为贞观十一年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-ji-yingguo-evidence-89f61b2ba47563da"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-ji-taichang",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·李勣传》记贞观二十二年李勣转任太常卿，仍同中书门下三品。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-ji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "二十二年",
+        "start": {
+          "era": "CE",
+          "year": 648
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“二十二年”承上下文为贞观二十二年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-ji-taichang-evidence-36d7f8ad238db77b"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-ji-sikong",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·李勣传》记永徽四年李勣被册拜司空。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-ji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "四年",
+        "start": {
+          "era": "CE",
+          "year": 653
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“四年”承上下文为永徽四年；永徽元年=650年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-ji-sikong-evidence-e79608e7f6601e7d"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-xinzhou",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·宗室传·河间王孝恭》记武德二年李孝恭任信州总管。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-xiaogong",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "武德二年",
+        "start": {
+          "era": "CE",
+          "year": 619
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-xiaogong-xinzhou-evidence-daff4eb112e08e9e"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-xiangzhou",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·宗室传·河间王孝恭》记武德六年李孝恭迁襄州道行台尚书左仆射。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-xiaogong",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "六年",
+        "start": {
+          "era": "CE",
+          "year": 623
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“六年”承上下文为武德六年；武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-xiaogong-xiangzhou-evidence-810b488ebae80b1e"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-jiujiang",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·宗室传·河间王孝恭》记武德七年李孝恭自荆州向九江进军，李靖、李勣等受其节度。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-xiaogong",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "七年",
+        "start": {
+          "era": "CE",
+          "year": 624
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“七年”承上下文为武德七年；武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-xiaogong-jiujiang-evidence-045fd30037c7077e",
+        "tx-founding2-pilot10-v1-claim-li-xiaogong-jiujiang-evidence-d6cc9269b7f9cd48"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-death",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·宗室传·河间王孝恭》记贞观十四年李孝恭去世，年五十。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-xiaogong",
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "text": null,
+        "number": null,
+        "unit": null,
+        "time": {
+          "originalText": "十四年",
+          "start": {
+            "era": "CE",
+            "year": 640
+          },
+          "end": null,
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "原文“十四年”承上下文为贞观十四年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+        },
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十四年",
+        "start": {
+          "era": "CE",
+          "year": 640
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十四年”承上下文为贞观十四年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-xiaogong-death-evidence-d5210b430364ad0b"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-hou-junji-chenzhou",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·侯君集传》记贞观十一年侯君集受授陈州刺史。",
+      "kind": "source_record",
+      "subjectId": "tx-person-hou-junji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十一年",
+        "start": {
+          "era": "CE",
+          "year": 637
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十一年”承上下文为贞观十一年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-hou-junji-chenzhou-evidence-4651e25f8c42009d",
+        "tx-founding2-pilot10-v1-claim-hou-junji-chenzhou-evidence-ce9f2aa8cb244d22"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-hou-junji-military",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·侯君集传》记贞观九年三月，侯君集在鄯州建议李靖精选精锐疾进。",
+      "kind": "source_record",
+      "subjectId": "tx-person-hou-junji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "九年三月",
+        "start": {
+          "era": "CE",
+          "year": 635
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“九年三月”承上下文为贞观九年三月；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-hou-junji-military-evidence-053aca5a4ea883cb",
+        "tx-founding2-pilot10-v1-claim-hou-junji-military-evidence-32faf026ce80971c"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-hou-junji-libu",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·侯君集传》记贞观十二年侯君集拜吏部尚书，进位光禄大夫。",
+      "kind": "source_record",
+      "subjectId": "tx-person-hou-junji",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "明年",
+        "start": {
+          "era": "CE",
+          "year": 638
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“明年”承上贞观十一年，为贞观十二年；贞观元年=627年，换算为638年，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-hou-junji-libu-evidence-a9de8424c08ff2c7"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-chu-suiliang-huangmen",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·褚遂良传》记贞观十八年褚遂良拜黄门侍郎，参综朝政。",
+      "kind": "source_record",
+      "subjectId": "tx-person-chu-suiliang",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十八年",
+        "start": {
+          "era": "CE",
+          "year": 644
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十八年”承上下文为贞观十八年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-chu-suiliang-huangmen-evidence-5b34d77f51f69c40"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-chu-suiliang-dali",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·褚遂良传》记贞观二十一年褚遂良检校大理卿。",
+      "kind": "source_record",
+      "subjectId": "tx-person-chu-suiliang",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "二十一年",
+        "start": {
+          "era": "CE",
+          "year": 647
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“二十一年”承上下文为贞观二十一年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-chu-suiliang-dali-evidence-a1ad1e7068cee222"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-chu-suiliang-libu",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·褚遂良传》记永徽三年褚遂良被征拜吏部尚书、同中书门下三品，监修国史。",
+      "kind": "source_record",
+      "subjectId": "tx-person-chu-suiliang",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "三年",
+        "start": {
+          "era": "CE",
+          "year": 652
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“三年”承上下文为永徽三年；永徽元年=650年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-chu-suiliang-libu-evidence-b1390abab634963e"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-retire",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·虞世南传》记贞观十二年虞世南请求致仕获准。",
+      "kind": "source_record",
+      "subjectId": "tx-person-yu-shinan",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十二年",
+        "start": {
+          "era": "CE",
+          "year": 638
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十二年”承上下文为贞观十二年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-yu-shinan-retire-evidence-f2e8f64aa8635ba0"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-county",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《新唐书·虞世南传》记贞观八年虞世南进封县公。",
+      "kind": "source_record",
+      "subjectId": "tx-person-yu-shinan",
+      "property": "nobleTitle",
+      "value": {
+        "valueType": "text",
+        "text": "县公",
+        "number": null,
+        "unit": null,
+        "time": null,
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "贞观八年",
+        "start": {
+          "era": "CE",
+          "year": 634
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-yu-shinan-county-evidence-7a67404f71512b49"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-secretary",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·虞世南传》记贞观七年虞世南转秘书监。",
+      "kind": "source_record",
+      "subjectId": "tx-person-yu-shinan",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "七年",
+        "start": {
+          "era": "CE",
+          "year": 633
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“七年”承上下文为贞观七年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-yu-shinan-secretary-evidence-c414ad4cccfdc097"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-collection",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·虞世南传》记虞世南有文集三十卷，褚亮为之作序。",
+      "kind": "source_record",
+      "subjectId": "tx-person-yu-shinan",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": null,
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-yu-shinan-collection-evidence-38335fd953371118"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-disaster",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·虞世南传》记贞观八年山崩水灾后，虞世南建议审察囚徒。",
+      "kind": "source_record",
+      "subjectId": "tx-person-yu-shinan",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "八年",
+        "start": {
+          "era": "CE",
+          "year": 634
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“八年”承上下文为贞观八年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-yu-shinan-disaster-evidence-06a32eccfd7ec5c6",
+        "tx-founding2-pilot10-v1-claim-yu-shinan-disaster-evidence-6bb53ac494143b38"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-memorial",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·马周传》记贞观五年马周为常何陈述二十余条时政建议，由常何上奏。",
+      "kind": "source_record",
+      "subjectId": "tx-person-ma-zhou",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "贞观五年",
+        "start": {
+          "era": "CE",
+          "year": 631
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-ma-zhou-memorial-evidence-6fb59d5aee747287"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-yushi",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·马周传》记贞观六年马周任监察御史。",
+      "kind": "source_record",
+      "subjectId": "tx-person-ma-zhou",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "六年",
+        "start": {
+          "era": "CE",
+          "year": 632
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“六年”承上下文为贞观六年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-ma-zhou-yushi-evidence-d6747a73734a9f5b"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-zhongshu",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·马周传》记贞观十二年马周转中书舍人。",
+      "kind": "source_record",
+      "subjectId": "tx-person-ma-zhou",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十二年",
+        "start": {
+          "era": "CE",
+          "year": 638
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十二年”承上下文为贞观十二年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-ma-zhou-zhongshu-evidence-5f42c3054a100fe4"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-ling",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·马周传》记贞观十八年马周迁中书令，仍兼太子右庶子。",
+      "kind": "source_record",
+      "subjectId": "tx-person-ma-zhou",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十八年",
+        "start": {
+          "era": "CE",
+          "year": 644
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十八年”承上下文为贞观十八年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-ma-zhou-ling-evidence-4bd3a67e034782f6",
+        "tx-founding2-pilot10-v1-claim-ma-zhou-ling-evidence-fd1dfa230c02f241"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-death",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·马周传》记贞观二十二年马周去世，年四十八。",
+      "kind": "source_record",
+      "subjectId": "tx-person-ma-zhou",
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "text": null,
+        "number": null,
+        "unit": null,
+        "time": {
+          "originalText": "二十二年",
+          "start": {
+            "era": "CE",
+            "year": 648
+          },
+          "end": null,
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "原文“二十二年”承上下文为贞观二十二年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+        },
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "二十二年",
+        "start": {
+          "era": "CE",
+          "year": 648
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“二十二年”承上下文为贞观二十二年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-ma-zhou-death-evidence-b5ed21d920a098ff"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-huanghou-death",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·后妃传上·太宗文德皇后》记贞观十年六月己卯长孙皇后崩于立政殿，年三十六。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-huanghou",
+      "property": "death",
+      "value": {
+        "valueType": "time",
+        "text": null,
+        "number": null,
+        "unit": null,
+        "time": {
+          "originalText": "十年六月己卯",
+          "start": {
+            "era": "CE",
+            "year": 636
+          },
+          "end": null,
+          "precision": "year",
+          "certainty": "certain",
+          "conversionBasis": "原文“十年六月己卯”承上下文为贞观十年六月己卯；贞观元年=627年，按年号序数换算，仅保留年精度。"
+        },
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十年六月己卯",
+        "start": {
+          "era": "CE",
+          "year": 636
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十年六月己卯”承上下文为贞观十年六月己卯；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-zhangsun-huanghou-death-evidence-69b4b94898b8011c"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-huanghou-posthumous",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·后妃传上·太宗文德皇后》记上元元年八月长孙皇后被改上尊号文德顺圣皇后。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-huanghou",
+      "property": "title",
+      "value": {
+        "valueType": "text",
+        "text": "文德顺圣皇后",
+        "number": null,
+        "unit": null,
+        "time": null,
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "上元元年八月",
+        "start": {
+          "era": "CE",
+          "year": 674
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "上元元年=674年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-zhangsun-huanghou-posthumous-evidence-3bd910642800eb78"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·高祖二十二子传·隐太子建成》记武德二年李建成率桑显和进击司竹祝山海并平定。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-jiancheng",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "二年",
+        "start": {
+          "era": "CE",
+          "year": 619
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“二年”承上下文为武德二年；武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu-evidence-3f199a92c04a5108",
+        "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu-evidence-8c66fbdb29565638",
+        "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu-evidence-914a277e46d5c176"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-jiancheng-liu",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·高祖二十二子传·隐太子建成》记武德四年李建成奉诏讨稽胡刘仚成。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-jiancheng",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "四年",
+        "start": {
+          "era": "CE",
+          "year": 621
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“四年”承上下文为武德四年；武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-jiancheng-liu-evidence-1ff01d5d8a57532c"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-jiancheng-posthumous",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·高祖二十二子传·隐太子建成》记贞观十六年五月李建成被追赠皇太子。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-jiancheng",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十六年五月",
+        "start": {
+          "era": "CE",
+          "year": 642
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十六年五月”承上下文为贞观十六年五月；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-jiancheng-posthumous-evidence-434487aeaa9ee80c"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-chengqian-hengshan",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·太宗诸子传·恒山王承乾》记武德三年李承乾受封恒山王。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-chengqian",
+      "property": "nobleTitle",
+      "value": {
+        "valueType": "text",
+        "text": "恒山王",
+        "number": null,
+        "unit": null,
+        "time": null,
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "武德三年",
+        "start": {
+          "era": "CE",
+          "year": 620
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "《新唐书》作常山郡王，与《旧唐书》作恒山王不同。",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-chengqian-hengshan-evidence-d37b8471a5832284"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-chengqian-changshan",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《新唐书·太宗诸子传》记武德三年李承乾始封常山郡王。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-chengqian",
+      "property": "nobleTitle",
+      "value": {
+        "valueType": "text",
+        "text": "常山郡王",
+        "number": null,
+        "unit": null,
+        "time": null,
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "武德三年",
+        "start": {
+          "era": "CE",
+          "year": 620
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "《新唐书》作常山郡王，与《旧唐书》作恒山王不同。",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-chengqian-changshan-evidence-e82d6d9cb1ab6c52"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-chengqian-name",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《新唐书·太宗诸子传》记李承乾字高明。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-chengqian",
+      "property": "courtesyName",
+      "value": {
+        "valueType": "text",
+        "text": "高明",
+        "number": null,
+        "unit": null,
+        "time": null,
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": null,
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-chengqian-name-evidence-607534886b0d2422"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-chengqian-mother",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《新唐书·太宗诸子传》记文德皇后生李承乾。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-chengqian",
+      "property": null,
+      "value": null,
+      "relatedIds": [
+        "tx-person-zhangsun-huanghou"
+      ],
+      "validTime": null,
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding2-pilot10-v1-claim-li-chengqian-mother-evidence-0f238fb214abe0fe"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding-claim-rich-zswj-shangshu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 2,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·长孙无忌传》记贞观元年长孙无忌任吏部尚书。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-wuji",
+      "property": null,
+      "value": null,
+      "relatedIds": [
+        "cliopatria-8f74f33d4c9968fc"
+      ],
+      "validTime": {
+        "originalText": "贞观元年",
+        "start": {
+          "era": "CE",
+          "year": 627
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding-evidence-rich-zswj-shangshu-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding-claim-rich-hjj-bingbu",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 2,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·侯君集传》记侯君集在贞观四年任兵部尚书。",
+      "kind": "source_record",
+      "subjectId": "tx-person-hou-junji",
+      "property": null,
+      "value": null,
+      "relatedIds": [
+        "cliopatria-8f74f33d4c9968fc"
+      ],
+      "validTime": {
+        "originalText": "贞观四年",
+        "start": {
+          "era": "CE",
+          "year": 630
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding-evidence-rich-hjj-bingbu-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding-claim-rich-csl-qiju",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 2,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·褚遂良传》记褚遂良在贞观十年由秘书郎迁起居郎。",
+      "kind": "source_record",
+      "subjectId": "tx-person-chu-suiliang",
+      "property": null,
+      "value": null,
+      "relatedIds": [
+        "cliopatria-8f74f33d4c9968fc"
+      ],
+      "validTime": {
+        "originalText": "贞观十年",
+        "start": {
+          "era": "CE",
+          "year": 636
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding-evidence-rich-csl-qiju-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding-claim-rich-zshh-crown",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 2,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·后妃传上·太宗文德皇后》记武德九年长孙氏被册为皇太子妃。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-huanghou",
+      "property": "title",
+      "value": {
+        "valueType": "text",
+        "text": "皇太子妃",
+        "number": null,
+        "unit": null,
+        "time": null,
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "九年",
+        "start": {
+          "era": "CE",
+          "year": 626
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“九年”承上下文为武德九年；武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding-evidence-rich-zshh-crown-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding-claim-rich-zshh-qin",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 2,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·后妃传上·太宗文德皇后》记武德元年长孙氏被册为秦王妃。",
+      "kind": "source_record",
+      "subjectId": "tx-person-zhangsun-huanghou",
+      "property": "nobleTitle",
+      "value": {
+        "valueType": "text",
+        "text": "秦王妃",
+        "number": null,
+        "unit": null,
+        "time": null,
+        "objectId": null
+      },
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "武德元年",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding-evidence-rich-zshh-qin-1"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding-claim-a-ljc-taizi",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 2,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·高祖二十二子传·隐太子建成》记李建成被立为皇太子。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-jiancheng",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "武德元年",
+        "start": {
+          "era": "CE",
+          "year": 618
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "武德元年=618年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "",
+      "evidenceIds": [
+        "tx-founding-evidence-a-ljc-taizi-1",
+        "tx-residual-evidence-2"
+      ],
+      "certainty": "certain",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "tx-founding-claim-rich-lcq-death-chuan",
+      "createdAt": "2026-11-12T02:00:00Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 2,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "statement": "《旧唐书·太宗诸子传·恒山王承乾》记贞观十九年李承乾卒于徙所。",
+      "kind": "source_record",
+      "subjectId": "tx-person-li-chengqian",
+      "property": null,
+      "value": null,
+      "relatedIds": [],
+      "validTime": {
+        "originalText": "十九年",
+        "start": {
+          "era": "CE",
+          "year": 645
+        },
+        "end": null,
+        "precision": "year",
+        "certainty": "certain",
+        "conversionBasis": "原文“十九年”承上下文为贞观十九年；贞观元年=627年，按年号序数换算，仅保留年精度。"
+      },
+      "qualifiers": "《旧唐书·太宗纪下》记十八年十二月承乾死。",
+      "evidenceIds": [
+        "tx-founding-evidence-rich-lcq-death-chuan-1",
+        "tx-founding-evidence-rich-lcq-death-chuan-2"
+      ],
+      "certainty": "disputed",
+      "reviewStatus": "draft",
+      "reviewNote": "",
+      "reviewedAt": null,
+      "rights": {
+        "acquisition": "unknown",
+        "localProcessing": "unknown",
+        "externalModel": "unknown",
+        "publicDisplay": "unknown",
+        "redistribution": "unknown",
+        "commercialUse": "unknown",
+        "termsUrl": null,
+        "checkedAt": null,
+        "notes": ""
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "tx-founding2-pilot10-v1-relation-li-chengqian-mother",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "relationType": "kin",
+      "fromId": "tx-person-li-chengqian",
+      "toId": "tx-person-zhangsun-huanghou",
+      "validTime": null,
+      "claimIds": [
+        "tx-founding2-pilot10-v1-claim-li-chengqian-mother"
+      ],
+      "participation": null
+    }
+  ],
+  "sources": [],
+  "editions": [],
+  "evidence": [
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-sikong-evidence-3e75c3a0f28413a6",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-sikong",
+      "editionId": "tx-edition-jiutangshu-065",
+      "locator": "卷六十五·长孙无忌传·“七年十月，冊拜司空”段",
+      "relation": "supports",
+      "excerpt": "七年十月，冊拜司空",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1768276"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-situ-evidence-0fa40be1234b85a4",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-situ",
+      "editionId": "tx-edition-jiutangshu-065",
+      "locator": "卷六十五·长孙无忌传·“十六年，冊拜司徒”段",
+      "relation": "supports",
+      "excerpt": "十六年，冊拜司徒",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1768276"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-history-evidence-86efcbd12699d595",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-history",
+      "editionId": "tx-edition-jiutangshu-065",
+      "locator": "卷六十五·长孙无忌传·“永徽二年，監修國史”段",
+      "relation": "supports",
+      "excerpt": "永徽二年，監修國史",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1768276"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-restoration-evidence-6b732d49b2168220",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-zhangsun-wuji-restoration",
+      "editionId": "tx-edition-jiutangshu-065",
+      "locator": "卷六十五·长孙无忌传·“上元元年，優詔追復無忌官”段",
+      "relation": "supports",
+      "excerpt": "上元元年，優詔追復無忌官爵",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1768276"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-ji-wude7-evidence-22d35bbece84863b",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-ji-wude7",
+      "editionId": "sux-edition-jiutangshu-067",
+      "locator": "卷六十七·李勣传·“七年，詔與趙郡王孝恭討輔”段",
+      "relation": "supports",
+      "excerpt": "七年，詔與趙郡王孝恭討輔公祏",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2296327"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-ji-yingguo-evidence-89f61b2ba47563da",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-ji-yingguo",
+      "editionId": "sux-edition-jiutangshu-067",
+      "locator": "卷六十七·李勣传·“十一年，改封英國公”段",
+      "relation": "supports",
+      "excerpt": "十一年，改封英國公",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2296327"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-ji-taichang-evidence-36d7f8ad238db77b",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-ji-taichang",
+      "editionId": "sux-edition-jiutangshu-067",
+      "locator": "卷六十七·李勣传·“二十二年，轉太常卿，仍同”段",
+      "relation": "supports",
+      "excerpt": "二十二年，轉太常卿，仍同中書門下三品",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2296327"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-ji-sikong-evidence-e79608e7f6601e7d",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-ji-sikong",
+      "editionId": "sux-edition-jiutangshu-067",
+      "locator": "卷六十七·李勣传·“四年，冊拜司空”段",
+      "relation": "supports",
+      "excerpt": "四年，冊拜司空",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2296327"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-xinzhou-evidence-daff4eb112e08e9e",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-xiaogong-xinzhou",
+      "editionId": "tx-edition-jiutangshu-060",
+      "locator": "卷六十·宗室传·河间王孝恭·“武德二年，授信州總管”段",
+      "relation": "supports",
+      "excerpt": "武德二年，授信州總管",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612199"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-xiangzhou-evidence-810b488ebae80b1e",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-xiaogong-xiangzhou",
+      "editionId": "tx-edition-jiutangshu-060",
+      "locator": "卷六十·宗室传·河间王孝恭·“六年，遷襄州道行台尚書左”段",
+      "relation": "supports",
+      "excerpt": "六年，遷襄州道行台尚書左僕射",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612199"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-jiujiang-evidence-d6cc9269b7f9cd48",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-xiaogong-jiujiang",
+      "editionId": "tx-edition-jiutangshu-060",
+      "locator": "卷六十·宗室传·河间王孝恭·“七年，孝恭自荊州趣九江”段",
+      "relation": "supports",
+      "excerpt": "七年，孝恭自荊州趣九江",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612199"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-jiujiang-evidence-045fd30037c7077e",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-xiaogong-jiujiang",
+      "editionId": "tx-edition-jiutangshu-060",
+      "locator": "卷六十·宗室传·河间王孝恭·“李靖、李勣、黃君漢、張鎮”段",
+      "relation": "supports",
+      "excerpt": "李靖、李勣、黃君漢、張鎮州、盧祖尚並受孝恭節度",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612199"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-xiaogong-death-evidence-d5210b430364ad0b",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-xiaogong-death",
+      "editionId": "tx-edition-jiutangshu-060",
+      "locator": "卷六十·宗室传·河间王孝恭·“十四年，暴薨，年五十”段",
+      "relation": "supports",
+      "excerpt": "十四年，暴薨，年五十",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612199"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-hou-junji-chenzhou-evidence-4651e25f8c42009d",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-hou-junji-chenzhou",
+      "editionId": "tx-edition-jiutangshu-069",
+      "locator": "卷六十九·侯君集传·“授君集陳州刺史”段",
+      "relation": "supports",
+      "excerpt": "授君集陳州刺史",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2610556"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-hou-junji-chenzhou-evidence-ce9f2aa8cb244d22",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-hou-junji-chenzhou",
+      "editionId": "tx-edition-xintangshu-094",
+      "locator": "卷九十四·侯君集传·“會詔世封功臣”段",
+      "relation": "supports",
+      "excerpt": "授陳州刺史，更封陳",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693689"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-hou-junji-military-evidence-053aca5a4ea883cb",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-hou-junji-military",
+      "editionId": "tx-edition-jiutangshu-069",
+      "locator": "卷六十九·侯君集传·“宜簡精銳，長驅疾進”段",
+      "relation": "supports",
+      "excerpt": "宜簡精銳，長驅疾進",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2610556"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-hou-junji-military-evidence-32faf026ce80971c",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-hou-junji-military",
+      "editionId": "tx-edition-jiutangshu-069",
+      "locator": "卷六十九·侯君集传·“九年三月，師次鄯州，君集”段",
+      "relation": "supports",
+      "excerpt": "九年三月，師次鄯州，君集言於靖曰",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2610556"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-hou-junji-libu-evidence-a9de8424c08ff2c7",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-hou-junji-libu",
+      "editionId": "tx-edition-jiutangshu-069",
+      "locator": "卷六十九·侯君集传·“明年，拜吏部尚書，進位光”段",
+      "relation": "supports",
+      "excerpt": "明年，拜吏部尚書，進位光祿大夫",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2610556"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-chu-suiliang-huangmen-evidence-5b34d77f51f69c40",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-chu-suiliang-huangmen",
+      "editionId": "tx-edition-jiutangshu-080",
+      "locator": "卷八十·褚遂良传·“十八年，拜黃門侍郎，參綜”段",
+      "relation": "supports",
+      "excerpt": "十八年，拜黃門侍郎，參綜朝政",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588763"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-chu-suiliang-dali-evidence-a1ad1e7068cee222",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-chu-suiliang-dali",
+      "editionId": "tx-edition-jiutangshu-080",
+      "locator": "卷八十·褚遂良传·“二十一年，以本官檢校大理”段",
+      "relation": "supports",
+      "excerpt": "二十一年，以本官檢校大理卿",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588763"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-chu-suiliang-libu-evidence-b1390abab634963e",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-chu-suiliang-libu",
+      "editionId": "tx-edition-jiutangshu-080",
+      "locator": "卷八十·褚遂良传·“三年，征拜吏部尚書、同中”段",
+      "relation": "supports",
+      "excerpt": "三年，征拜吏部尚書、同中書門下三品，監修國史",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588763"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-retire-evidence-f2e8f64aa8635ba0",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-yu-shinan-retire",
+      "editionId": "tx-edition-jiutangshu-072",
+      "locator": "卷七十二·虞世南传·“十二年，又表請致仕，優制”段",
+      "relation": "supports",
+      "excerpt": "十二年，又表請致仕，優制許之",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588719"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-county-evidence-7a67404f71512b49",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-yu-shinan-county",
+      "editionId": "tx-edition-xintangshu-102",
+      "locator": "卷一百二·虞世南传·“貞觀八年，進封縣公”段",
+      "relation": "supports",
+      "excerpt": "貞觀八年，進封縣公",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=5042944"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-secretary-evidence-c414ad4cccfdc097",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-yu-shinan-secretary",
+      "editionId": "tx-edition-jiutangshu-072",
+      "locator": "卷七十二·虞世南传·“七年，轉秘書監”段",
+      "relation": "supports",
+      "excerpt": "七年，轉秘書監",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588719"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-collection-evidence-38335fd953371118",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-yu-shinan-collection",
+      "editionId": "tx-edition-jiutangshu-072",
+      "locator": "卷七十二·虞世南传·“有集三十捲，令褚亮為之序”段",
+      "relation": "supports",
+      "excerpt": "有集三十捲，令褚亮為之序",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588719"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-disaster-evidence-06a32eccfd7ec5c6",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-yu-shinan-disaster",
+      "editionId": "tx-edition-jiutangshu-072",
+      "locator": "卷七十二·虞世南传·“然陰淫過久，恐有冤獄，宜”段",
+      "relation": "supports",
+      "excerpt": "然陰淫過久，恐有冤獄，宜省繫囚",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588719"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-yu-shinan-disaster-evidence-6bb53ac494143b38",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-yu-shinan-disaster",
+      "editionId": "tx-edition-xintangshu-102",
+      "locator": "卷一百二·虞世南传·“貞觀八年”段",
+      "relation": "supports",
+      "excerpt": "恐有冤獄枉系，宜省錄累囚",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=5042944"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-memorial-evidence-6fb59d5aee747287",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-ma-zhou-memorial",
+      "editionId": "tx-edition-jiutangshu-074",
+      "locator": "卷七十四·马周传·“周乃為何陳便宜二十餘事”段",
+      "relation": "supports",
+      "excerpt": "周乃為何陳便宜二十餘事",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2428100"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-yushi-evidence-d6747a73734a9f5b",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-ma-zhou-yushi",
+      "editionId": "tx-edition-jiutangshu-074",
+      "locator": "卷七十四·马周传·“六年，授監察御史”段",
+      "relation": "supports",
+      "excerpt": "六年，授監察御史",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2428100"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-zhongshu-evidence-5f42c3054a100fe4",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-ma-zhou-zhongshu",
+      "editionId": "tx-edition-jiutangshu-074",
+      "locator": "卷七十四·马周传·“十二年，轉中書舍人”段",
+      "relation": "supports",
+      "excerpt": "十二年，轉中書舍人",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2428100"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-ling-evidence-4bd3a67e034782f6",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-ma-zhou-ling",
+      "editionId": "tx-edition-jiutangshu-074",
+      "locator": "卷七十四·马周传·“十八年，遷中書令，依舊兼”段",
+      "relation": "supports",
+      "excerpt": "十八年，遷中書令，依舊兼太子右庶子",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2428100"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-ling-evidence-fd1dfa230c02f241",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-ma-zhou-ling",
+      "editionId": "tx-edition-xintangshu-098",
+      "locator": "卷九十八·马周传·“周善敷奏”段",
+      "relation": "supports",
+      "excerpt": "十八年，遷中書令，猶兼庶子",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693694"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-ma-zhou-death-evidence-b5ed21d920a098ff",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-ma-zhou-death",
+      "editionId": "tx-edition-jiutangshu-074",
+      "locator": "卷七十四·马周传·“二十二年卒，年四十八”段",
+      "relation": "supports",
+      "excerpt": "二十二年卒，年四十八",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2428100"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-huanghou-death-evidence-69b4b94898b8011c",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-zhangsun-huanghou-death",
+      "editionId": "tx-edition-jiutangshu-051",
+      "locator": "卷五十一·后妃传上·太宗文德皇后·“十年六月己卯，崩於立政殿”段",
+      "relation": "supports",
+      "excerpt": "十年六月己卯，崩於立政殿，時年三十六",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2646536"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-zhangsun-huanghou-posthumous-evidence-3bd910642800eb78",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-zhangsun-huanghou-posthumous",
+      "editionId": "tx-edition-jiutangshu-051",
+      "locator": "卷五十一·后妃传上·太宗文德皇后·“上元元年八月，改上尊號曰”段",
+      "relation": "supports",
+      "excerpt": "上元元年八月，改上尊號曰文德順聖皇后",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2646536"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu-evidence-8c66fbdb29565638",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu",
+      "editionId": "tx-edition-jiutangshu-064",
+      "locator": "卷六十四·高祖二十二子传·隐太子建成·“詔建成率將軍桑顯和進擊山”段",
+      "relation": "supports",
+      "excerpt": "詔建成率將軍桑顯和進擊山海，平之",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2573897"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu-evidence-914a277e46d5c176",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu",
+      "editionId": "tx-edition-jiutangshu-064",
+      "locator": "卷六十四·高祖二十二子传·隐太子建成·“二年，司竹群盜祝山海有眾”段",
+      "relation": "supports",
+      "excerpt": "二年，司竹群盜祝山海有眾一千",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2573897"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu-evidence-3f199a92c04a5108",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-jiancheng-sizhu",
+      "editionId": "tx-edition-xintangshu-079",
+      "locator": "卷七十九·隐太子建成·“高祖受禪”段",
+      "relation": "supports",
+      "excerpt": "詔率將軍桑顯和擊司竹群盜，平之",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2611199"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-jiancheng-liu-evidence-1ff01d5d8a57532c",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-jiancheng-liu",
+      "editionId": "tx-edition-jiutangshu-064",
+      "locator": "卷六十四·高祖二十二子传·隐太子建成·“四年，稽胡酋帥劉仚成擁部”段",
+      "relation": "supports",
+      "excerpt": "四年，稽胡酋帥劉仚成擁部落數萬人為邊害，又詔建成率師討之",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2573897"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-jiancheng-posthumous-evidence-434487aeaa9ee80c",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-jiancheng-posthumous",
+      "editionId": "tx-edition-jiutangshu-064",
+      "locator": "卷六十四·高祖二十二子传·隐太子建成·“十六年五月，又追贈皇太子”段",
+      "relation": "supports",
+      "excerpt": "十六年五月，又追贈皇太子",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2573897"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-chengqian-hengshan-evidence-d37b8471a5832284",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-chengqian-hengshan",
+      "editionId": "tx-edition-jiutangshu-076",
+      "locator": "卷七十六·太宗诸子传·恒山王承乾·“武德三年，封恆山王”段",
+      "relation": "supports",
+      "excerpt": "武德三年，封恆山王",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606315"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-chengqian-changshan-evidence-e82d6d9cb1ab6c52",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-chengqian-changshan",
+      "editionId": "tx-edition-xintangshu-080",
+      "locator": "卷八十·太宗诸子传·“武德三年，始王常山郡”段",
+      "relation": "supports",
+      "excerpt": "武德三年，始王常山郡",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606300"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-chengqian-name-evidence-607534886b0d2422",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-chengqian-name",
+      "editionId": "tx-edition-xintangshu-080",
+      "locator": "卷八十·太宗诸子传·“常山湣王承乾字高明”段",
+      "relation": "supports",
+      "excerpt": "常山湣王承乾字高明",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606300"
+    },
+    {
+      "id": "tx-founding2-pilot10-v1-claim-li-chengqian-mother-evidence-0f238fb214abe0fe",
+      "createdAt": "2026-11-15T10:56:33.818386Z",
+      "updatedAt": "2026-11-15T10:56:33.818386Z",
+      "revision": 1,
+      "revisionNote": "",
+      "importBatchId": "tx-founding2-pilot10-v1",
+      "claimId": "tx-founding2-pilot10-v1-claim-li-chengqian-mother",
+      "editionId": "tx-edition-xintangshu-080",
+      "locator": "卷八十·太宗诸子传·“文德皇后生承乾”段",
+      "relation": "supports",
+      "excerpt": "文德皇后生承乾",
+      "interpretation": "",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606300"
+    }
+  ],
+  "mapRecords": [],
+  "topics": [],
+  "tours": [],
+  "descriptions": [],
+  "media": [],
+  "batches": [
+    {
+      "id": "tx-founding2-pilot10-v1",
+      "importedAt": "2026-11-15T10:56:33.818386Z",
+      "method": "gpt-6.1-terra / medium; manually read fixed editions",
+      "inputs": {
+        "维基文库 · 《旧唐书》卷六十五 · oldid 1768276@oldid=1768276": "85599f0252c3126fc89207f71da00eb3b0d53d01f92c6b0472124033356574e7",
+        "维基文库 · 《旧唐书》卷六十七 · oldid 2296327@oldid=2296327": "959ae857cf36c0de33f6c5271d544d5248c76a6ba61158dbfa9bf10db564832e",
+        "维基文库 · 《旧唐书》卷六十 · oldid 2612199@oldid=2612199": "963aefa738a77c735f2e0c8feeb88182f353a3cbd86a10cb99431a92a84b7d4b",
+        "维基文库 · 《旧唐书》卷六十九 · oldid 2610556@oldid=2610556": "4f3d32c073a326349d1c68f8c98a72710d6c972784a611c21afc85f3a6f27fd0",
+        "维基文库 · 《新唐书》卷九十四 · oldid 2693689@oldid=2693689": "313595785efbeddd6a2e5a77bea8c32ec1f8e33678564ef7d6e3e9df3e0fa7e8",
+        "维基文库 · 《旧唐书》卷八十 · oldid 2588763@oldid=2588763": "0696c846c673c178894615992b773f2add99b9b65f18fc6a60b306eac1837906",
+        "维基文库 · 《旧唐书》卷七十二 · oldid 2588719@oldid=2588719": "7ee09d860981fdd88196d0e15bcf2a78449eebe331515ef2835beb7509745406",
+        "维基文库 · 《新唐书》卷一百二 · oldid 5042944@oldid=5042944": "578f82847b95544f54d2815598551077111aded0bd1d2ec2b6a1245ee3422a4d",
+        "维基文库 · 《旧唐书》卷七十四 · oldid 2428100@oldid=2428100": "514bb474c7b4254c3eeafd3568a3f88fadbf0b6d2fa5470274df500f3c4ecb45",
+        "维基文库 · 《新唐书》卷九十八 · oldid 2693694@oldid=2693694": "0cd5d12823dd99fc5912428266076a33026f22346d47a5870c55acc28647cf07",
+        "维基文库 · 《旧唐书》卷五十一 · oldid 2646536@oldid=2646536": "f6e26c412908a4dec16855fe0088390621663b2162eecf03793aa7323ec03d78",
+        "维基文库 · 《旧唐书》卷六十四 · oldid 2573897@oldid=2573897": "3d9785168e4895c5ead9d263d161fe850fd1d506bee7f2a4593cb8a256b76644",
+        "维基文库 · 《新唐书》卷七十九 · oldid 2611199@oldid=2611199": "b6f4d10c1e3fd6cc663ec931c825d76b181d2d56e7a668cd388112b23ae771d4",
+        "维基文库 · 《旧唐书》卷七十六 · oldid 2606315@oldid=2606315": "092437e069f6602d1a841a3c271cefb12735174df0ff77307f676062d891050d",
+        "维基文库 · 《新唐书》卷八十 · oldid 2606300@oldid=2606300": "c09e64c38644d9fce1f2535e58e91788c51f3e748caf3b180dda16122952ab56"
+      },
+      "note": "仅采用固定修订本传中明确记载；未达目标的缺项见交接。"
+    }
+  ]
+}
