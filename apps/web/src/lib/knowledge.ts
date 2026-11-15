@@ -446,21 +446,21 @@ export function useProvenance(id: string | null) {
   return useJson(id ? `/api/v1/claims/${encodeURIComponent(id)}/provenance` : null, isProvenance);
 }
 
-/** 读完所有页：每页 100 条，按 offset 续取；同一网址只取一次。 */
+/** 每页 100 条，按 offset 续取并逐页显示；每页独立计时，完整结果按网址缓存。 */
 function useAllPages<T>(url: string | null, isItem: (value: unknown) => value is T) {
   const generation = useDataRevision();
   const cacheGeneration = useRef(generation);
   const cache = useRef(new Map<string, { items: T[]; total: number }>());
-  const [state, setState] = useState<{ url: string; data: { items: T[]; total: number } } | null>(null);
+  const [state, setState] = useState<{ url: string; generation: number; data: { items: T[]; total: number }; complete: boolean } | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     if (cacheGeneration.current !== generation) { cache.current.clear(); cacheGeneration.current = generation; setState(null); }
     if (!url) return;
     const hit = cache.current.get(url);
-    if (hit) { setState({ url, data: hit }); setFailed(null); return; }
+    if (hit) { setState({ url, generation, data: hit, complete: true }); setFailed(null); return; }
     const controller = new AbortController();
-    const timer = window.setTimeout(() => controller.abort(), 20_000);
     let active = true;
     setFailed(null);
     void (async () => {
@@ -468,28 +468,36 @@ function useAllPages<T>(url: string | null, isItem: (value: unknown) => value is
         const items: T[] = [];
         let total = 0;
         do {
-          const response = await fetch(`${url}&limit=100&offset=${items.length}`, { signal: controller.signal });
-          if (!response.ok) throw new Error(`${response.status}`);
-          const page: unknown = await response.json();
-          if (!isRecord(page) || !Array.isArray(page.items) || typeof page.total !== 'number' || !page.items.every(isItem)) throw new Error('Unexpected response');
-          if (!page.items.length && items.length < page.total) throw new Error('Incomplete response');
-          items.push(...page.items);
-          total = page.total;
+          const timer = window.setTimeout(() => controller.abort(), 20_000);
+          try {
+            const response = await fetch(`${url}&limit=100&offset=${items.length}`, { signal: controller.signal });
+            if (!response.ok) throw new Error(`${response.status}`);
+            const page: unknown = await response.json();
+            if (!isRecord(page) || !Array.isArray(page.items) || typeof page.total !== 'number' || !page.items.every(isItem)) throw new Error('Unexpected response');
+            if (!page.items.length && items.length < page.total) throw new Error('Incomplete response');
+            if (!active) return;
+            items.push(...page.items);
+            total = page.total;
+            setState({ url, generation, data: { items: [...items], total }, complete: items.length >= total });
+          } finally {
+            window.clearTimeout(timer);
+          }
         } while (items.length < total);
-        if (!active) return;
         const data = { items, total };
         cache.current.set(url, data);
-        setState({ url, data });
       } catch {
         if (active) setFailed(url);
-      } finally {
-        window.clearTimeout(timer);
       }
     })();
-    return () => { active = false; controller.abort(); window.clearTimeout(timer); };
-  }, [url, generation]);
+    return () => { active = false; controller.abort(); };
+  }, [url, generation, attempt]);
 
-  return { data: url && state?.url === url ? state.data : null, error: Boolean(url && failed === url) };
+  const current = url && state?.url === url && state.generation === generation ? state : null;
+  const error = Boolean(url && failed === url);
+  return {
+    data: current?.data || null, error, loading: Boolean(url && !current?.complete && !error),
+    retry: () => { if (url) cache.current.delete(url); setState(null); setFailed(null); setAttempt(value => value + 1); },
+  };
 }
 
 function isObjectSummary(value: unknown): value is ObjectSummary {

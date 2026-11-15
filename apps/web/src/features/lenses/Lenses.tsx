@@ -136,7 +136,7 @@ export function PeopleWall({ focusId, year, era, onOpen, onClose }: {
   focusId: string; year: number; era: Chronology['eras'][number] | null; onOpen: (id: string) => void; onClose: () => void;
 }) {
   const range = useMemo(() => (era ? { start: era.startYear, end: era.endYear } : null), [era]);
-  const { data, error } = usePeople(range);
+  const { data, error, loading, retry } = usePeople(range);
   const [alive, setAlive] = useState(false);
   const living = (item: ObjectSummary) => item.spanBasis === 'own' && item.startYear != null && item.endYear != null && item.startYear <= year && year <= item.endYear;
   const people = (data?.items || []).filter(item => !alive || living(item));
@@ -147,7 +147,8 @@ export function PeopleWall({ focusId, year, era, onOpen, onClose }: {
   const body = useRef<HTMLDivElement>(null);
   useEffect(() => { body.current?.querySelector('.is-focus')?.scrollIntoView({ block: 'nearest' }); }, [focusId, data, alive]);
   return <Page title="人物" note={era ? `${era.name} · ${spanLabel(era.startYear, era.endYear)}` : ''} onClose={onClose} className="is-wall">
-    {error && <p className="lens-muted">人物暂不可读。</p>}
+    {error && <p className="lens-muted" role="alert">{data ? '其余人物加载失败。' : '人物加载失败。'}<button type="button" className="text-button" onClick={retry}>重新加载</button></p>}
+    {(!range || loading) && <p className="lens-muted" role="status">{data ? `已载入 ${data.items.length} / ${data.total} 人，正在加载其余人物…` : '正在加载人物…'}</p>}
     {data && !data.items.length && <p className="lens-muted">这个时期暂无人物。</p>}
     {data && data.items.length > 0 && <div ref={body}>
       {livingCount > 0 && <p className="wall-tools">
