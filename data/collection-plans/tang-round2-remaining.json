@@ -9996,7 +9996,11 @@
         "tx-person-wu-sansi",
         "tx-person-zhang-yizhi"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-wuzhou2-v1-part01/receipt.json",
+      "jobId": "a2681d68-afd6-4791-bae6-6f096654d2e1",
+      "candidateSha256": "b27d2ee0c28f11eba2469ef3e770f06622953b15b415f0cf1543ff6089695524",
+      "contentRevision": 14
     },
     {
       "id": "tx-wuzhou2-v1-part02",
