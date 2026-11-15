@@ -10463,7 +10463,11 @@
         "tx-work-tengwangge-xu",
         "tx-work-heyue-yingling-ji"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-poetry12-v1-part02/receipt.json",
+      "jobId": "0d0b0ff2-4054-4bc7-99b3-99d2c1ef6710",
+      "candidateSha256": "4032405cd5a7077bc1bb6286270b46931fbef5d583cb5de93fce2b847a0d070b",
+      "contentRevision": 39
     },
     {
       "id": "tx-poetry22-v1-part01",
