@@ -10407,7 +10407,11 @@
         "tx-person-sun-simiao",
         "tx-person-lu-yu"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-learning2-v1-part01/receipt.json",
+      "jobId": "fdbd8496-1f0d-4c1c-8706-e69a52605dbe",
+      "candidateSha256": "f6402ed306506528b6c159473f826c73435dd8204e96af89f8ec4356d368c792",
+      "contentRevision": 36
     },
     {
       "id": "tx-learning2-v1-part02",
