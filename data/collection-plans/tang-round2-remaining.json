@@ -10673,7 +10673,11 @@
       "objectIds": [
         "tx-work-tang-huiyao"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-dianzhi-work-01/receipt.json",
+      "jobId": "ca19f1fd-2697-4caf-afca-0e2cb6cb0dcd",
+      "candidateSha256": "d1fb0ef979ecb9bb0e7e93f57999825d6400ab6e6dfd5ce7e690eb43fdfcd953",
+      "contentRevision": 50
     },
     {
       "id": "tx-dianzhi-text",
