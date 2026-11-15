@@ -1,0 +1,88 @@
+{
+  "format": "jiuzhou.collection-workflow.v1",
+  "id": "tang-pilot-10",
+  "executor": "codex-agent",
+  "model": "gpt-6.1-terra",
+  "reasoningEffort": "medium",
+  "batchId": "tx-founding2-pilot10-v1",
+  "artifactDirectory": ".local/collection/tang-pilot-10",
+  "baseline": {
+    "policy": "read-only snapshot of current NAS SQLite",
+    "path": ".local/collection/tang-pilot-10/base.json"
+  },
+  "targets": [
+    {"id": "tx-person-zhangsun-wuji", "name": "长孙无忌"},
+    {"id": "tx-person-li-ji", "name": "李勣"},
+    {"id": "tx-person-li-xiaogong", "name": "李孝恭"},
+    {"id": "tx-person-hou-junji", "name": "侯君集"},
+    {"id": "tx-person-chu-suiliang", "name": "褚遂良"},
+    {"id": "tx-person-yu-shinan", "name": "虞世南"},
+    {"id": "tx-person-ma-zhou", "name": "马周"},
+    {"id": "tx-person-zhangsun-huanghou", "name": "长孙皇后"},
+    {"id": "tx-person-li-jiancheng", "name": "李建成"},
+    {"id": "tx-person-li-chengqian", "name": "李承乾"}
+  ],
+  "requirements": {
+    "plan": "docs/plans/tang-round2.md",
+    "historicalTextClaimsTarget": [10, 14],
+    "datedHistoricalTextClaimsTarget": 4,
+    "relationsMinimum": 1,
+    "compareSources": ["旧唐书", "新唐书"],
+    "preserveExistingStatementsAndEvidence": true,
+    "quantityTargetsDoNotOverrideEvidence": true,
+    "outputMode": "candidate package and review report"
+  },
+  "nodes": [
+    {
+      "id": "baseline", "tool": "scripts.collect.snapshot", "owner": "parent",
+      "outputs": ["base.json"]
+    },
+    {
+      "id": "inventory", "tool": "scripts.collect.tasks", "dependsOn": ["baseline"],
+      "mode": "selected targets, summary", "outputs": ["before.json"]
+    },
+    {
+      "id": "sources", "tool": "scripts.collect.lookup + scripts.collect.fetch",
+      "dependsOn": ["inventory"], "mode": "reuse registered editions; fixed versions; cached once",
+      "outputs": ["sources/*.json", "materials.json"]
+    },
+    {
+      "id": "passages", "tool": "scripts.collect.passages", "dependsOn": ["sources"],
+      "mode": "find biographies, then select continuous ranges with explicit boundaries",
+      "outputs": ["passages/*.json"]
+    },
+    {
+      "id": "tasks", "tool": "scripts.collect.tasks", "dependsOn": ["passages"],
+      "mode": "one compact reading task per target", "outputs": ["tasks/*.json"]
+    },
+    {
+      "id": "extract", "tool": "model", "dependsOn": ["tasks"],
+      "mode": "read both histories; add supported claims, dates and relations",
+      "outputs": ["draft.json", "object-notes.json"]
+    },
+    {
+      "id": "assemble", "tool": "scripts.collect.assemble", "dependsOn": ["extract"],
+      "outputs": ["bundle.json"]
+    },
+    {
+      "id": "check", "tool": "scripts.collect.check", "dependsOn": ["assemble"],
+      "repairPolicy": "return only failing records and their source paragraphs to the same model",
+      "outputs": ["check.json"]
+    },
+    {
+      "id": "semantic-review", "tool": "parent-agent", "dependsOn": ["check"],
+      "mode": "review structured attributes, source attribution, year context, variants and relationships",
+      "repairPolicy": "return concrete issues to the original Terra medium agent, then assemble/check again",
+      "outputs": ["review notes in run.json"]
+    },
+    {
+      "id": "report", "tool": "agent + deterministic counts", "dependsOn": ["semantic-review"],
+      "outputs": ["run.json", "comparison.json", "report.md"]
+    }
+  ],
+  "deliverables": {
+    "package": "data/knowledge-candidates/tang-pilot-10.json",
+    "report": "docs/collection-runs/tang-pilot-10.md",
+    "trace": "data/knowledge-candidates/tang-pilot-10.run.json"
+  }
+}

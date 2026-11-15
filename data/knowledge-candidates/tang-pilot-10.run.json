@@ -1,0 +1,438 @@
+{
+  "format": "jiuzhou.collection-run.v1",
+  "workflow": "workflows/collection/tang-pilot-10.json",
+  "model": "gpt-6.1-terra",
+  "reasoningEffort": "medium",
+  "batchId": "tx-founding2-pilot10-v1",
+  "startedAt": "2026-11-15T18:41:24+08:00",
+  "startTimeBasis": "inventory output file creation time; preparation began earlier",
+  "finishedAt": "2026-11-15T10:56:39.774221+00:00",
+  "tokenUsage": "not measured",
+  "cost": "not measured",
+  "baseline": {
+    "path": ".local\\collection\\tang-pilot-10\\base.json",
+    "sha256": "b371eb47122ad2c1d11ceeb10c91d430cbfef1c9c463c700748636663900609f",
+    "capturedAt": "2026-11-15T10:41:04.779803+00:00",
+    "contentRevision": 6
+  },
+  "workflowInitialSha256": "20c26efd1979238c57de37aa78487dd6670e4fe3020ef6e4a510adbff85d9bd2",
+  "workflowSha256": "ea5165957bb262e9538808bb2eb26df8a917e44962ff742ecc920d0faf06af20",
+  "workflowRefinement": "Made the performed parent semantic review and scoped repair cycle an explicit reusable node after the pilot exposed omissions that structural checks did not catch.",
+  "sources": [
+    {
+      "editionId": "sux-edition-jiutangshu-067",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2296327",
+      "revision": "oldid=2296327",
+      "sha256": "959ae857cf36c0de33f6c5271d544d5248c76a6ba61158dbfa9bf10db564832e",
+      "renderSha256": "c23dcdb9ce108b98d948fa20c39b3bd389a4c42f3285e3a8c5eb08978fd4be63",
+      "textSha256": "caff2284b6558c8c39b425e9f6d18c036bfb33646f4f815ee277da03261b7934"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-051",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2646536",
+      "revision": "oldid=2646536",
+      "sha256": "f6e26c412908a4dec16855fe0088390621663b2162eecf03793aa7323ec03d78",
+      "renderSha256": "3c7112c56812adc241c8acdbd5ce9c4bd68e74278d4e897aa37425b02ce226e6",
+      "textSha256": "31ea4c7771ef5e189104e385bfef070596252a2be820a14a2d489ee828468ee9"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-060",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612199",
+      "revision": "oldid=2612199",
+      "sha256": "963aefa738a77c735f2e0c8feeb88182f353a3cbd86a10cb99431a92a84b7d4b",
+      "renderSha256": "fadfc0d27b04fc5aa2b37236800ee5129aeb1af6e737fdc521204b356bfe3ea4",
+      "textSha256": "741ae88619ed84116dd37feebb0f60dca0de048cb63e832f9e07f3a3a4f8359c"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-064",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2573897",
+      "revision": "oldid=2573897",
+      "sha256": "3d9785168e4895c5ead9d263d161fe850fd1d506bee7f2a4593cb8a256b76644",
+      "renderSha256": "9ca5e4634df18f8418c40f99e370a565396ddd171763ad9c020f21a0a0e0720d",
+      "textSha256": "0a0320a409dd0a989da3426887e5dfc40a424c83be9db60e982a5c4b5b68b450"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-065",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1768276",
+      "revision": "oldid=1768276",
+      "sha256": "85599f0252c3126fc89207f71da00eb3b0d53d01f92c6b0472124033356574e7",
+      "renderSha256": "3fd2376512e8f31b95158993fb148981fc796c56410b21f59583f304f2fa3d6c",
+      "textSha256": "241bb5b2fdb0a28a23f998c55f1d5bd05b1ff5d85c2be2121ecd6c819efef5b2"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-069",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2610556",
+      "revision": "oldid=2610556",
+      "sha256": "4f3d32c073a326349d1c68f8c98a72710d6c972784a611c21afc85f3a6f27fd0",
+      "renderSha256": "70b12481a5025aa90aaf3f0d4355d06eea0e7ed6e1a777faeb7a05cbed665b4f",
+      "textSha256": "79b7bd1f15c4df57f46bd02ab1e665fd3d7d17e488326aea2a1f6deb0019bdf3"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-072",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588719",
+      "revision": "oldid=2588719",
+      "sha256": "7ee09d860981fdd88196d0e15bcf2a78449eebe331515ef2835beb7509745406",
+      "renderSha256": "af81fd5d09fb03c5fb2c89634f083bfdc44f5f807a4ab6bfdc7907a3a4207e87",
+      "textSha256": "b489b89c489b93e85f12e2c02b721f0f7f96dfcf4c168dcc889d34de79a70c64"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-074",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2428100",
+      "revision": "oldid=2428100",
+      "sha256": "514bb474c7b4254c3eeafd3568a3f88fadbf0b6d2fa5470274df500f3c4ecb45",
+      "renderSha256": "0522f9e918d01b8252eeb0bedeb118a026802f01c7c366152b51ed0c0ecfd4da",
+      "textSha256": "ca9803d2e3e93cd0bf06295ffdf4cce26db0e86e6feb96595eb5e8ef2d9a4468"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-076",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606315",
+      "revision": "oldid=2606315",
+      "sha256": "092437e069f6602d1a841a3c271cefb12735174df0ff77307f676062d891050d",
+      "renderSha256": "c8c5f3d049517258e94400ecff3aa4eb7d7afa8812c33a73e622226ffb781088",
+      "textSha256": "48803ecbffafef9cbd45f00843174262025729921677f1934df07c8b0010032e"
+    },
+    {
+      "editionId": "tx-edition-jiutangshu-080",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588763",
+      "revision": "oldid=2588763",
+      "sha256": "0696c846c673c178894615992b773f2add99b9b65f18fc6a60b306eac1837906",
+      "renderSha256": "a367db23c02839ab60c08f19eda0fb59473ec4b2e79c8c67ad7f89bea170b3f8",
+      "textSha256": "74cb91dcbd3728f07a97a5b605f92d8a0854dcd69a2ef9cf8bad87977d9a5bf3"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-076",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2574495",
+      "revision": "oldid=2574495",
+      "sha256": "14153f49894eec93b824002702b6eaa8f8ccc462e8f836f3d81167a470007ba4",
+      "renderSha256": "a45d1e57fd8c15f1db666b4a68fee79454ee16b07da1e772b9fbf83d5dad18e2",
+      "textSha256": "e439f7faab11a778575ab175a499391aeb98850cca8da01c04dbfc42a7d5fc6c"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-078",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905252",
+      "revision": "oldid=7905252",
+      "sha256": "c8708d705264549d05de2b44c6afa107e2ebb003d40e4fd4f5218241687ff8fe",
+      "renderSha256": "f7eb25b59db507ebb81d28731828e1e9352413009b0eaf6682430ce94fbc0fac",
+      "textSha256": "060203444ba92e68b08126c65f032cc84d37c80024ec5684dc6c68dcb6312d9d"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-079",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2611199",
+      "revision": "oldid=2611199",
+      "sha256": "b6f4d10c1e3fd6cc663ec931c825d76b181d2d56e7a668cd388112b23ae771d4",
+      "renderSha256": "59f576aa4480d419dcc003038a082433f17d04952d54b8d630175afec0468d04",
+      "textSha256": "3eb5c804808fe4e68532e4de5dd0285f8f807d2f96b2f1a54786c4343a852499"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-080",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606300",
+      "revision": "oldid=2606300",
+      "sha256": "c09e64c38644d9fce1f2535e58e91788c51f3e748caf3b180dda16122952ab56",
+      "renderSha256": "8dc1c8861269fb70dc76de6bbc62e1ddb42c51e8fb5c133112f21cbd12414ebb",
+      "textSha256": "85d068a1e8fbc8482a6eaabc24ddcf1f0972ce6fa4e7f0ac207eb90829974739"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-093",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2175677",
+      "revision": "oldid=2175677",
+      "sha256": "611fe01cf7d0d5371310808caba760b1188236e4273920028e1bb60cf964bdb8",
+      "renderSha256": "af5affe0e4c59ec7ebd6189d582d53f616e4ba7ddfc1adff98a86f55d81d8eb4",
+      "textSha256": "686ac9db8b147fcc38040be69017bc416e6b634d632a9afb12e4083a84265983"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-094",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693689",
+      "revision": "oldid=2693689",
+      "sha256": "313595785efbeddd6a2e5a77bea8c32ec1f8e33678564ef7d6e3e9df3e0fa7e8",
+      "renderSha256": "f1255e77d1390eb337a52011c810c7dd16b352e5481b3f1ae083675552c7e110",
+      "textSha256": "a3704ee5e74d042877bf42cfacd2505661dca142ea5eb095eff1ed1366a4e6ff"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-098",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693694",
+      "revision": "oldid=2693694",
+      "sha256": "0cd5d12823dd99fc5912428266076a33026f22346d47a5870c55acc28647cf07",
+      "renderSha256": "709c2ea9211f47aeb4eef773cd5d7645b34af153e7f6a1789b818de7f13b1a22",
+      "textSha256": "c5858a9cb3ee45609c064e5f6d61a59705032745f1d369401a9e3f5884c6ab54"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-102",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=5042944",
+      "revision": "oldid=5042944",
+      "sha256": "578f82847b95544f54d2815598551077111aded0bd1d2ec2b6a1245ee3422a4d",
+      "renderSha256": "6656a94b7f189f8f1be3c402245e7ab1c0ea1e499a7202f4b8dfff60fd861b70",
+      "textSha256": "df1d50573373ed6b404e8c34530603399653d623ad4a711b213ae1eae1c15454"
+    },
+    {
+      "editionId": "tx-edition-xintangshu-105",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1313076",
+      "revision": "oldid=1313076",
+      "sha256": "3e61c704e1b17ce4d982caa220a02bde8579e94dd4538a540bde170d678ff7ff",
+      "renderSha256": "a456e7c0e076a3e7c09bc2e5936d12761b8bb3c7f603b58c48eaeddf2c16cb28",
+      "textSha256": "566d56b296df5d00227ddbb5ec7dda4c450a6fccbc471495673ba91a52a35766"
+    }
+  ],
+  "passages": [
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\chu-suiliang-tx-edition-jiutangshu-080.json",
+      "editionId": "tx-edition-jiutangshu-080",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588763",
+      "start": "p000001",
+      "end": "p000018"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\chu-suiliang-tx-edition-xintangshu-105.json",
+      "editionId": "tx-edition-xintangshu-105",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1313076",
+      "start": "p000024",
+      "end": "p000038"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\hou-junji-tx-edition-jiutangshu-069.json",
+      "editionId": "tx-edition-jiutangshu-069",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2610556",
+      "start": "p000002",
+      "end": "p000006"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\hou-junji-tx-edition-xintangshu-094.json",
+      "editionId": "tx-edition-xintangshu-094",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693689",
+      "start": "p000003",
+      "end": "p000011"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\li-chengqian-tx-edition-jiutangshu-076.json",
+      "editionId": "tx-edition-jiutangshu-076",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606315",
+      "start": "p000005",
+      "end": "p000007"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\li-chengqian-tx-edition-xintangshu-080.json",
+      "editionId": "tx-edition-xintangshu-080",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2606300",
+      "start": "p000003",
+      "end": "p000005"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\li-ji-sux-edition-jiutangshu-067.json",
+      "editionId": "sux-edition-jiutangshu-067",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2296327",
+      "start": "p000022",
+      "end": "p000028"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\li-ji-tx-edition-xintangshu-093.json",
+      "editionId": "tx-edition-xintangshu-093",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2175677",
+      "start": "p000023",
+      "end": "p000039"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\li-jiancheng-tx-edition-jiutangshu-064.json",
+      "editionId": "tx-edition-jiutangshu-064",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2573897",
+      "start": "p000002",
+      "end": "p000006"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\li-jiancheng-tx-edition-xintangshu-079.json",
+      "editionId": "tx-edition-xintangshu-079",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2611199",
+      "start": "p000005",
+      "end": "p000017"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\li-xiaogong-tx-edition-jiutangshu-060.json",
+      "editionId": "tx-edition-jiutangshu-060",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2612199",
+      "start": "p000026",
+      "end": "p000027"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\li-xiaogong-tx-edition-xintangshu-078.json",
+      "editionId": "tx-edition-xintangshu-078",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=7905252",
+      "start": "p000045",
+      "end": "p000052"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\ma-zhou-tx-edition-jiutangshu-074.json",
+      "editionId": "tx-edition-jiutangshu-074",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2428100",
+      "start": "p000010",
+      "end": "p000020"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\ma-zhou-tx-edition-xintangshu-098.json",
+      "editionId": "tx-edition-xintangshu-098",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2693694",
+      "start": "p000027",
+      "end": "p000046"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\yu-shinan-tx-edition-jiutangshu-072.json",
+      "editionId": "tx-edition-jiutangshu-072",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2588719",
+      "start": "p000001",
+      "end": "p000007"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\yu-shinan-tx-edition-xintangshu-102.json",
+      "editionId": "tx-edition-xintangshu-102",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=5042944",
+      "start": "p000017",
+      "end": "p000027"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\zhangsun-huanghou-tx-edition-jiutangshu-051.json",
+      "editionId": "tx-edition-jiutangshu-051",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2646536",
+      "start": "p000010",
+      "end": "p000015"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\zhangsun-huanghou-tx-edition-xintangshu-076.json",
+      "editionId": "tx-edition-xintangshu-076",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2574495",
+      "start": "p000011",
+      "end": "p000016"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\zhangsun-wuji-tx-edition-jiutangshu-065.json",
+      "editionId": "tx-edition-jiutangshu-065",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1768276",
+      "start": "p000009",
+      "end": "p000020"
+    },
+    {
+      "path": ".local\\collection\\tang-pilot-10\\passages\\zhangsun-wuji-tx-edition-xintangshu-105.json",
+      "editionId": "tx-edition-xintangshu-105",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1313076",
+      "start": "p000003",
+      "end": "p000014"
+    }
+  ],
+  "nodes": [
+    {
+      "node": "inventory",
+      "status": "success",
+      "command": "uv run --project apps/api python -m scripts.collect.tasks base.json --object <10 target IDs> --min-claims 10 --min-dated 4 --summary -o before.json",
+      "output": ".local\\collection\\tang-pilot-10\\before.json"
+    },
+    {
+      "node": "lookup",
+      "status": "success",
+      "command": "uv run --project apps/api python -m scripts.collect.lookup --snapshot base.json --kind editions --query <book> --limit 200",
+      "outputs": [
+        ".local\\collection\\tang-pilot-10\\editions-old.json",
+        ".local\\collection\\tang-pilot-10\\editions-new.json"
+      ]
+    },
+    {
+      "node": "fetch",
+      "status": "success",
+      "command": "uv run --project apps/api python -m scripts.collect.fetch <baseline fixed URL> --edition <ID> --title <label> -o <source JSON>",
+      "count": 19,
+      "outputDirectory": ".local\\collection\\tang-pilot-10\\sources"
+    },
+    {
+      "node": "passages",
+      "status": "success",
+      "command": "uv run --project apps/api python -m scripts.collect.passages <source> --find <opening>; then --start <N> --end <M>",
+      "count": 20,
+      "outputDirectories": [
+        ".local\\collection\\tang-pilot-10\\positions",
+        ".local\\collection\\tang-pilot-10\\passages"
+      ]
+    },
+    {
+      "node": "tasks",
+      "status": "success",
+      "command": "uv run --project apps/api python -m scripts.collect.tasks base.json --object <ID> --source <old biography> --source <new biography> --min-claims 10 --min-dated 4",
+      "count": 10,
+      "outputDirectory": ".local\\collection\\tang-pilot-10\\tasks"
+    },
+    {
+      "node": "extract",
+      "status": "success",
+      "operation": "model read cached biographies and prior claims, authored rows; extract.py serializes them as draft",
+      "output": ".local\\collection\\tang-pilot-10\\draft.json"
+    },
+    {
+      "node": "assemble",
+      "status": "success",
+      "command": "uv run --project apps/api python -m scripts.collect.assemble draft.json --snapshot base.json --source <20 passages> --batch tx-founding2-pilot10-v1 --method <model and reading method>",
+      "output": "data/knowledge-candidates/tang-pilot-10.json"
+    },
+    {
+      "node": "check",
+      "status": "success",
+      "command": "uv run --project apps/api python -m scripts.collect.check data/knowledge-candidates/tang-pilot-10.json --snapshot base.json --source <20 passages> -o check.json",
+      "quoteCheck": "cached-paragraphs",
+      "verifiedExcerpts": 44,
+      "counts": {
+        "new": 82,
+        "same": 0,
+        "conflict": 7
+      },
+      "output": ".local\\collection\\tang-pilot-10\\check.json"
+    },
+    {
+      "node": "semantic-review",
+      "status": "success",
+      "owner": "parent-agent",
+      "operation": "Three rounds of concrete semantic review feedback; the original Terra medium agent applied the repairs and reran assembly and checks.",
+      "output": "parentReview"
+    },
+    {
+      "node": "report",
+      "status": "success",
+      "output": "docs/collection-runs/tang-pilot-10.md"
+    }
+  ],
+  "repairRounds": 5,
+  "repairDetails": [
+    "Corrected duplicate topic and strengthened citations during drafting.",
+    "Added explicit locator and additional source-supported facts.",
+    "Parent review requested structured death/title properties, anchored era conversions and fuller supporting excerpts; corrected and rechecked.",
+    "Parent review requested mother-child kin, paired disputed title variants, explicit claim certainty, and per-person source comparison; added and rechecked.",
+    "Parent review identified relative-year wording; preserved original year wording and explained contextual conversion, including 明年 after 贞观十一年."
+  ],
+  "errorAndCorrection": "Initially suspected baseline Li Xiaogong Xintangshu evidence pointed to wrong volume; inspection showed it explicitly cited the Li Jing biography in volume 93. The suspicion was withdrawn; no baseline evidence was changed.",
+  "outputs": {
+    "candidate": {
+      "path": "data/knowledge-candidates/tang-pilot-10.json",
+      "sha256": "b5455bf802624955d2babdf8d05ba74e04023b3941592982a89da86baf867c1e"
+    },
+    "report": {
+      "path": "docs/collection-runs/tang-pilot-10.md",
+      "sha256": "0ce6250441d4b11946895b1c4c4acda1c32006b6442b136557d366d1fca50ef6"
+    },
+    "localCheck": ".local\\collection\\tang-pilot-10\\check.json"
+  },
+  "parentReview": {
+    "candidateSha256": "b5455bf802624955d2babdf8d05ba74e04023b3941592982a89da86baf867c1e",
+    "independentExcerptCheck": {"passed": true, "verified": 44, "maximumCharacters": 28},
+    "regnalYearCalculationsChecked": 41,
+    "existingClaimChanges": {"count": 7, "businessFields": ["validTime"]},
+    "oldEvidencePreserved": true,
+    "semanticReview": "sampled; including structured attributes, dated passages, title variants and kin",
+    "mainApplicationPreview": {
+      "baseline": "isolated copy of the same historical snapshot",
+      "newRecords": 82,
+      "conflicts": 7,
+      "linkedObjectUpdates": 10,
+      "defaultKeepIssues": [],
+      "selectedCandidateIssues": [],
+      "productionDataWritten": false
+    },
+    "localChecks": ["npm run check", "npm run build", "git diff --check"]
+  },
+  "limitations": [
+    "No formal database import or end-user validation.",
+    "Li Chengqian has three dated historical-text claims, two describing variants of the same grant.",
+    "Semantic review and further comparison remain necessary."
+  ]
+}
