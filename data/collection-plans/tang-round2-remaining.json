@@ -9886,7 +9886,11 @@
         "st-person-li-heng",
         "st-person-li-yu-daizong"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-emperors-v1-part01/receipt.json",
+      "jobId": "d23c419e-6026-4c59-81c4-e9bb570de3a8",
+      "candidateSha256": "9adbc6fab517bb13ac0f2d8278ef2831beee14cdb8a51b0cdca2f4569de59d1c",
+      "contentRevision": 8
     },
     {
       "id": "tx-emperors-v1-part02",
