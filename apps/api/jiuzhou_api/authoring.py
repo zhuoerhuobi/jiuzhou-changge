@@ -1,7 +1,6 @@
 """Object revisions: one transaction for domain records, indexes and attribution."""
 
 import json
-import uuid
 from datetime import UTC, datetime
 from typing import Any, Literal
 
@@ -31,16 +30,12 @@ from jiuzhou_api.domain import (
     Source,
     UsageRights,
 )
-from jiuzhou_api.knowledge import ImportBatch, KnowledgeBundle, MapRecord, time_bounds
+from jiuzhou_api.knowledge import ImportBatch, KnowledgeBundle
 from jiuzhou_api.knowledge_api import Store
-from jiuzhou_api.store import KnowledgeStore, encode, life_clipper
+from jiuzhou_api.store import KnowledgeStore
+from jiuzhou_api.writing import MODELS, persist_records
 
 router = APIRouter(prefix="/api/v1", tags=["资料修订"])
-MODELS = {
-    "objects": HistoricalObject, "claims": Claim, "evidence": Evidence,
-    "relations": Relation, "descriptions": ObjectDescription, "media": Media,
-    "sources": Source, "editions": Edition, "map_records": MapRecord,
-}
 OWNED = ("claims", "evidence", "relations", "descriptions", "media")
 
 
@@ -221,74 +216,6 @@ def find_editions(source_id: str, store: Store, _session: SignedIn):
     )])
 
 
-def refresh_object_index(store: KnowledgeStore, ident: str) -> None:
-    obj = HistoricalObject.model_validate(store.get("objects", ident))
-    claims = [Claim.model_validate(item) for item in store.many("claims", obj.claim_ids)]
-    clip = life_clipper(KnowledgeBundle(claims=claims))
-    search = " ".join([obj.id, obj.name, *[item.name for item in obj.names],
-                       *obj.external_ids.values()]).casefold()
-    store.connection.execute(
-        "INSERT INTO objects VALUES (?,?,?,?) ON CONFLICT(id) DO UPDATE SET "
-        "type=excluded.type,name=excluded.name,search=excluded.search",
-        (ident, obj.type, obj.name, search),
-    )
-    store.connection.execute("DELETE FROM observations WHERE object_id=?", (ident,))
-    observations = []
-    if obj.valid_time:
-        observations.append((*time_bounds(obj.valid_time), None, None, None, None, None))
-    for footprint in obj.footprints:
-        record = (MapRecord.model_validate(store.get("map_records", footprint.geometry_ref))
-                  if footprint.geometry_ref else None)
-        bbox = record.bbox if record else (
-            footprint.longitude, footprint.latitude, footprint.longitude, footprint.latitude,
-        )
-        start, end = time_bounds(footprint.valid_time)
-        if record:
-            start = max(start, record.start_year) if start is not None else record.start_year
-            end = min(end, record.end_year) if end is not None else record.end_year
-        observations.append((start, end, *bbox, footprint.source_id))
-    times = [claim.valid_time for claim in claims]
-    for row in store.connection.execute(
-        "SELECT r.payload FROM relations x JOIN records r ON r.kind='relations' AND r.id=x.id "
-        "WHERE x.from_id=? OR x.to_id=?", (ident, ident),
-    ):
-        times.append(Relation.model_validate_json(row[0]).valid_time)
-    observations.extend((*time_bounds(value), None, None, None, None, None)
-                        for value in times if value is not None)
-    store.connection.executemany("INSERT INTO observations VALUES (?,?,?,?,?,?,?,?)", [
-        (ident, *span, *item[2:]) for item in observations
-        if (span := clip(ident, item[0], item[1])) is not None
-    ])
-
-
-def index_record(store: KnowledgeStore, kind: str, item: Any) -> None:
-    if kind == "claims":
-        store.connection.execute(
-            "INSERT INTO claims VALUES (?,?) ON CONFLICT(id) DO UPDATE SET "
-            "subject_id=excluded.subject_id", (item.id, item.subject_id),
-        )
-    elif kind == "relations":
-        store.connection.execute(
-            "INSERT INTO relations VALUES (?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET "
-            "from_id=excluded.from_id,to_id=excluded.to_id,relation_type=excluded.relation_type,"
-            "start_year=excluded.start_year,end_year=excluded.end_year",
-            (item.id, item.from_id, item.to_id, item.relation_type, *time_bounds(item.valid_time)),
-        )
-    elif kind == "descriptions":
-        store.connection.execute(
-            "INSERT INTO descriptions VALUES (?,?) ON CONFLICT(id) DO UPDATE SET "
-            "object_id=excluded.object_id", (item.id, item.object_id),
-        )
-    elif kind == "editions":
-        store.connection.execute("INSERT INTO editions VALUES (?,?)", (item.id, item.source_id))
-    elif kind == "evidence":
-        store.connection.execute(
-            "INSERT INTO evidence VALUES (?,?,?) ON CONFLICT(id) DO UPDATE SET "
-            "claim_id=excluded.claim_id,edition_id=excluded.edition_id",
-            (item.id, item.claim_id, item.edition_id),
-        )
-
-
 def check_revision(kind: str, ident: str, expected: int | None, current: dict | None) -> None:
     actual = current["revision"] if current else None
     if actual != expected:
@@ -408,66 +335,17 @@ def save_editing(data: EditorSave, access: tuple, *, creating: bool) -> dict[str
     except ValueError as exc:
         raise HTTPException(422, f"资料引用不成立：{exc}") from exc
 
-    changes = []
-    affected = {ident}
-    for kind, record_id in removed:
-        if kind in {"claims", "evidence", "relations", "descriptions"}:
-            store.connection.execute(f"DELETE FROM {kind} WHERE id=?", (record_id,))
-        store.connection.execute("DELETE FROM records WHERE kind=? AND id=?", (kind, record_id))
-        changes.append({"kind": kind, "id": record_id,
-                        "before": originals[kind, record_id]["revision"], "after": None})
-    # Insert the object before its claims and relations to satisfy foreign keys.
+    changed = {}
     for (kind, record_id), item in pending.items():
         old = originals[kind, record_id]
         new = item.model_dump(mode="json", by_alias=True)
-        business = getattr(data, kind, None)
-        fields = (type(data.object.data).model_fields if kind == "objects"
-                  else next(type(entry.data).model_fields
-                            for entry in business if entry.id == record_id))
+        entries = [data.object] if kind == "objects" else getattr(data, kind)
+        fields = next(type(entry.data).model_fields for entry in entries if entry.id == record_id)
         aliases = [type(item).model_fields[field].alias for field in fields]
-        if old and kind != "objects" and all(old.get(key) == new.get(key) for key in aliases):
-            continue
-        store.connection.execute(
-            "INSERT INTO records VALUES (?,?,?) ON CONFLICT(kind,id) "
-            "DO UPDATE SET payload=excluded.payload", (kind, record_id, encode(new)),
-        )
-        if kind == "objects":
-            store.connection.execute(
-                "INSERT INTO objects(id,type,name,search) VALUES (?,?,?,'') "
-                "ON CONFLICT(id) DO NOTHING", (ident, item.type, item.name),
-            )
-        index_record(store, kind, item)
-        changes.append({"kind": kind, "id": record_id,
-                        "before": old["revision"] if old else None, "after": item.revision})
-        if kind == "relations":
-            affected.update([item.from_id, item.to_id])
-    for (kind, _), old in originals.items():
-        if kind == "relations" and old:
-            affected.update([old["fromId"], old["toId"]])
-    # Deleting a cited claim/evidence is allowed only after every reference is removed.
-    for kind, record_id in removed:
-        field = "claimIds" if kind == "claims" else "evidenceIds" if kind == "evidence" else None
-        if field:
-            reference = store.connection.execute(
-                "SELECT r.kind,r.id,r.payload FROM records r,json_tree(r.payload) j "
-                "WHERE j.value=? AND j.fullkey LIKE ? LIMIT 1", (record_id, f"%.{field}[%"),
-            ).fetchone()
-            if reference:
-                raise HTTPException(422, f"这条资料仍被 {reference[0]} / {reference[1]} 引用。")
-    for object_id in affected:
-        refresh_object_index(store, object_id)
-    revision = store.connection.execute(
-        "SELECT value FROM metadata WHERE key='contentRevision'",
-    ).fetchone()
-    store.connection.executemany(
-        "INSERT INTO metadata VALUES (?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value", [
-            ("contentRevision", encode(int(revision[0]) + 1 if revision else 1)),
-            ("lastEditedAt", encode(now)),
-        ],
-    )
-    store.connection.execute("INSERT INTO change_log VALUES (?,?,?,?,?,?)", (
-        str(uuid.uuid4()), session.user.id, ident, now, data.note, encode(changes),
-    ))
+        if not old or kind == "objects" or any(old.get(key) != new.get(key) for key in aliases):
+            changed[kind, record_id] = item
+    persist_records(store, changed, originals, removed, session.user.id, data.note,
+                    primary_object_id=ident)
     return editing_view(store, ident)
 
 

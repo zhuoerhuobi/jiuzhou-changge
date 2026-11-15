@@ -22,6 +22,7 @@ from jiuzhou_api.china_divisions import (
     DivisionIndex,
 )
 from jiuzhou_api.domain import Authoring, Contract, ObjectTypeRegistry, Source
+from jiuzhou_api.imports import router as imports_router
 from jiuzhou_api.knowledge_api import Store
 from jiuzhou_api.knowledge_api import router as knowledge_router
 from jiuzhou_api.store import migrate
@@ -50,6 +51,7 @@ app.include_router(knowledge_router)
 app.include_router(accounts_router)
 app.include_router(authoring_router)
 app.include_router(uploads_router)
+app.include_router(imports_router)
 
 
 @app.exception_handler(sqlite3.Error)

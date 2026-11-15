@@ -18,6 +18,7 @@ import './styles/culture.css';
 import './styles/cover.css';
 import './styles/design.css';
 import './styles/authoring.css';
+import './styles/imports.css';
 import { SessionProvider } from './lib/session';
 import { App } from './app/App';
 import { DesignSamples } from './features/shell/DesignSamples';
