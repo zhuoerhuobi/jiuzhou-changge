@@ -10131,7 +10131,11 @@
         "tx-person-wang-shuwen",
         "tx-person-pei-du"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-fanzhen2-v1-part01/receipt.json",
+      "jobId": "a6b2023c-d4dd-46b2-994b-c2a1a6283b35",
+      "candidateSha256": "556ffd1942ca1849bb8ae7d7e1793d15563b548811b80a7bf7b30f0a26ee30cb",
+      "contentRevision": 21
     },
     {
       "id": "tx-fanzhen2-v1-part02",
