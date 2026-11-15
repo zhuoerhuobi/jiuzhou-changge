@@ -35,7 +35,7 @@ jobs:
           enable-cache: true
           cache-dependency-glob: apps/api/uv.lock
       - run: uv sync --project apps/api --frozen --python 3.12
-      - run: uv run --project apps/api ruff check apps/api
-      - run: uv run --project apps/api python -m compileall -q apps/api/jiuzhou_api
+      - run: uv run --project apps/api ruff check --config apps/api/pyproject.toml apps/api scripts/collect
+      - run: uv run --project apps/api python -m compileall -q apps/api/jiuzhou_api scripts/collect
       - run: PYTHONPATH=apps/api uv run --project apps/api python -m jiuzhou_api.ingest --without-divisions
       - run: docker compose config --quiet
