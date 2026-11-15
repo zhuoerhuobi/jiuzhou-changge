@@ -10520,7 +10520,11 @@
         "tx-person-zhou-fang",
         "tx-person-han-gan"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-arts2-v1-part01/receipt.json",
+      "jobId": "b97c21d9-ec43-4f18-8ab0-8ae6f0597f39",
+      "candidateSha256": "cb460cfb39476f57fd9b1dacee6584a61726d2a9528249c510ac5e923d0c6e07",
+      "contentRevision": 42
     },
     {
       "id": "tx-arts2-v1-part02",
