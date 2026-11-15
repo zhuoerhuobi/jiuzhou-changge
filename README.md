@@ -120,6 +120,8 @@ uv run scripts/import_china_divisions.py
 
 ## 检查
 
+资料采集可以组合独立的快照、原文缓存、篇章切分、任务生成、资料包组装与检查节点，见[资料采集工具](docs/collection-tools.md)。这些工具复用知识模型，不调用模型 API，也不直接写正式数据库。
+
 ```bash
 npm run check
 ```

@@ -12,7 +12,7 @@
     "import:knowledge": "PYTHONPATH=apps/api uv run --project apps/api python -m jiuzhou_api.ingest",
     "build": "npm run build --workspace @jiuzhou/web",
     "typecheck": "npm run typecheck --workspace @jiuzhou/web",
-    "check:api": "uv run --project apps/api ruff check apps/api && uv run --project apps/api python -m compileall -q apps/api/jiuzhou_api",
+    "check:api": "uv run --project apps/api ruff check --config apps/api/pyproject.toml apps/api scripts/collect && uv run --project apps/api python -m compileall -q apps/api/jiuzhou_api scripts/collect",
     "check": "npm run typecheck && npm run check:api",
     "preview": "npm run preview --workspace @jiuzhou/web"
   }
