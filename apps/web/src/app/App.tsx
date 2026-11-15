@@ -8,6 +8,7 @@ import { Cover } from '@/features/shell/Cover';
 import { Settings } from '@/features/shell/Settings';
 import { Folio } from '@/features/folio/Folio';
 import { Editor } from '@/features/editor/Editor';
+import { ImportWorkspace } from '@/features/imports/ImportWorkspace';
 import { useSession } from '@/lib/session';
 import { invalidateKnowledge } from '@/lib/useJson';
 import { TimeSpine } from '@/features/spine/TimeSpine';
@@ -56,9 +57,11 @@ export function App() {
   const [paletteOpen, setPaletteOpen] = useState(Boolean(state.query));
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [editorId, setEditorId] = useState<string | null>(null);
+  const [importId, setImportId] = useState<string | null>(null);
   const [savedNotice, setSavedNotice] = useState('');
   useEffect(() => { if (!savedNotice) return; const timer = window.setTimeout(() => setSavedNotice(''), 5000); return () => window.clearTimeout(timer); }, [savedNotice]);
   const edit = (id: string) => { setSettingsOpen(false); setSavedNotice(''); setEditorId(id); };
+  const beginImport = (id: string) => { setSettingsOpen(false); setSavedNotice(''); setImportId(id); };
   const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null);
   const focusNonce = useRef(0);
   const [trail, setTrail] = useState<Crumb[]>([]);
@@ -248,12 +251,12 @@ export function App() {
   const closePalette = () => { setPaletteOpen(false); if (state.query) update({ query: '' }, true); };
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      if (editorId) return;
+      if (editorId || importId) return;
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); if (cover) enter(); setPaletteOpen(true); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [cover, enter, editorId]);
+  }, [cover, enter, editorId, importId]);
 
   /* 对开时地图被盖住，卷宗里放一幅定位小图：焦点的点位或范围；人物取其经历的点位，专题节点取本节或例证的落点 */
   const spot = useMemo<Spot | null>(() => {
@@ -277,7 +280,7 @@ export function App() {
   ];
 
   return <main className={className} style={{ '--page-w': `${layout.page}px`, ...(viewport.wide && folioShown ? { '--folio-w': `${layout.folio}px` } : {}) } as CSSProperties}>
-    <div inert={Boolean(editorId)}>
+    <div inert={Boolean(editorId || importId)}>
     <HistoryMap
       places={layers.showPlaces || search.active ? (search.active ? search.places : layers.places) : []} territories={layers.drawnTerritories} divisions={layers.divisionFrame.features}
       selected={selectedPlace?.id || ''} selectedTerritory={selectedTerritory?.properties.id || ''} selectedDivision={selectedDivision?.properties.id || ''}
@@ -346,10 +349,11 @@ export function App() {
       onPickTerritory={item => pick(() => pickTerritory(item))} onPickDivision={item => pick(() => pickDivision(item))}
       onPickPlace={item => pick(() => pickPlace(item))} onPickObject={id => pick(() => openObject(id))} onClose={closePalette} />}
     {savedNotice && <p className="saved-notice" role="status">{savedNotice}</p>}
-    {settingsOpen && <Settings onClose={() => setSettingsOpen(false)} layers={layerToggles} registry={registry} onEdit={edit}
+    {settingsOpen && <Settings onClose={() => setSettingsOpen(false)} layers={layerToggles} registry={registry} onEdit={edit} onImport={beginImport}
       territoryIndex={layers.index} divisionIndex={layers.divisionIndex} places={layers.placeData} chronology={chronology}
       onLens={id => { setSettingsOpen(false); if (cover) enter({ lens: id }); else setLens(id); }} />}
     </div>
     {editorId && registry && <Editor id={editorId} registry={registry} onClose={() => { setEditorId(null); invalidateKnowledge(); }} onSaved={id => { setEditorId(null); setSavedNotice('资料已保存。'); if (cover) enter({ focus: id }); else open(id); }} />}
+    {importId && <ImportWorkspace id={importId} onClose={() => setImportId(null)} onOpen={id => { setImportId(null); if (cover) enter({ focus: id }); else open(id); }} />}
   </main>;
 }

@@ -4,7 +4,7 @@
 
 地图图层（疆域、区划、地名）、统一对象、主张、关系与追溯链均从 SQLite 提供，地图记录返回 `objectId`。`ingest.py` 从现有资料准备数据库；开发默认 `.local/knowledge.sqlite3`，正式部署为独立持久化目录中的 `storage/knowledge.sqlite3`，由 `KNOWLEDGE_DB_PATH` 指定。运行时不依赖原资料文件，应用启动不执行导入。前端以对象 ID 为焦点（URL 参数 `focus`），卷宗的概述、属性、关系与证据读取 `/objects/{id}/dossier` 与 `/objects/{id}/relations`；地图绘制仍用原图层接口。JSON 字段用 camelCase，Python 字段用 snake_case。
 
-SQLite `user_version=5`：保留现有知识记录、`catalogs` 与 `map_features`，版本 3 → 4 增加账户与会话，4 → 5 增加 `change_log`，均原地迁移，不重新导入历史资料。启用 WAL，查询连接使用只读事务获得同一请求的一致快照，写事务使用 BEGIN IMMEDIATE、外键和 5 秒等待。媒体二进制文件不进数据库，由 Nginx 映射独立资源目录，出处与许可仍随知识记录保存。
+SQLite `user_version=6`：保留现有知识记录、`catalogs` 与 `map_features`，版本 3 → 4 增加账户与会话，4 → 5 增加 `change_log`，5 → 6 增加 `import_jobs`，均原地迁移，不重新导入历史资料。启用 WAL，查询连接使用只读事务获得同一请求的一致快照，写事务使用 BEGIN IMMEDIATE、外键和 5 秒等待。媒体二进制文件不进数据库，由 Nginx 映射独立资源目录，出处与许可仍随知识记录保存。
 
 应用启动迁移并设置 `onlineAuthoring=true`。此后数据库是运行资料的权威来源；开发 ingest 默认保留原库，`--force` 也不能整库替换。下面的整库导入规则只适用于尚未启用在线维护的初始化数据库。
 
@@ -149,6 +149,31 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 ## 当前 API
 
+### 资料包导入
+
+编辑者和管理员在“设置 → 资料管理”上传 JSON 或 ZIP，在同一个 API 内检查、比较和确认；所有任务接口只对本人开放，写请求继续要求会话 CSRF token，不检查 Origin。
+
+| 方法与路径 | 内容 |
+| --- | --- |
+| POST /api/v1/imports | multipart 的 file 字段；创建任务并同步检查，201 返回 ImportJob。内容未通过时 status 为 invalid、issues 列出位置和原因，不写入历史记录 |
+| GET /api/v1/imports | 最近 30 个本人任务摘要，包含实际结果数量 |
+| GET /api/v1/imports/{id} | 任务状态、比较记录、覆盖选择、检查 token、问题及提交结果 |
+| POST /api/v1/imports/{id}/preview | `{overwrite: ["种类:记录ID"]}`，重新检查所选覆盖；新增自动选用，相同跳过，冲突默认保留当前 |
+| GET /api/v1/imports/{id}/record?kind=objects&record_id=... | 当前与包内业务字段、预览图地址及 stale 标识 |
+| GET /api/v1/imports/{id}/media/{hash}.webp | 本人暂存图像预览，不经公共资源映射 |
+| POST /api/v1/imports/{id}/commit | `{token}`，按已检查选择原子提交；同任务重复确认返回第一次结果 |
+| DELETE /api/v1/imports/{id} | 取消未提交任务并清理其暂存目录，204；已导入任务不提供撤回 |
+
+JSON 沿用 `KnowledgeBundle` schemaVersion 1，支持 objects、claims、evidence、relations、descriptions、sources、editions、media、topics、tours；mapRecords 非空时拒绝，地图数据仍通过原开发命令准备。ZIP 根目录放 bundle.json，随包图像位于 media/；不下载远程 URL。上传最多 100 MB，ZIP 展开最多 250 MB、5000 个成员，路径须为包内相对路径，不接受符号链接、重复路径或加密 ZIP。随包图像复用编辑器的 JPEG/PNG/WebP 解码、尺寸检查及 WebP 规范化。
+
+记录的 createdAt、updatedAt、revision、revisionNote、importBatchId 由服务器维护，输入中这些字段可省略，比较时不计入。每种记录以稳定 ID 区分，包内重复 ID 拒绝；不按同名合并，不隐式删除现有记录，已有对象类型保持不变。对象 claimIds、主张 evidenceIds 按实际 subjectId/claimId 归属补齐；明确给出的引用会检查存在性与归属，这两组反向索引不作为内容冲突字段。补齐涉及已有记录时在预览中标记“关联更新”。其他业务字段按整条记录选用包内或当前版本。
+
+预览复用领域模型与图校验，引用可以指向同包或已入库记录，并检查受影响的概述唯一性、主图唯一性、关系依据与地图来源引用。检查 token 绑定原包 SHA-256、业务内容、选择及相关记录/查询成员版本。确认前在只读快照验证，写事务中复核相关版本和成员后调用共用 writing.py 写记录、查询索引、修订摘要和本任务结果；相关编辑或新增冲突返回 409，要求重新检查，无关修改不使任务失效。记录与任务状态一并提交，进程中断不会留下半批资料。
+
+import_jobs 状态为 uploaded（文件已接收，可重新检查）、invalid、preview、committed、cancelled。原包、规范化 bundle.json 和图像暂存于 storage/imports/{id}/，不公开映射；已提交任务保留原包与实际修订结果。确认先发布不可变哈希图像，后提交数据库；失败可能保留未引用图像，不在失败处理里删除共享文件。取消只清理该任务的暂存目录。JSON 图像引用须已入库或已上传，新图像使用 ZIP 携带。
+
+结果包含 created、updated、skipped、committedAt 及逐条 changes（种类、ID、标题和前后修订号），关联更新包含在实际 updated 中。对象相关修改写入 change_log，所有记录的批次与操作者可从 import_jobs 和导入批次追溯。当前客户端完成后失效知识查询缓存，其他浏览者重新进入或刷新获取更新。
+
 ### 在线修订
 
 访客读取接口保持公开；以下接口要求编辑者或管理员登录，写入使用相同的会话和 CSRF 边界。
@@ -238,4 +263,4 @@ User 为 `{id, username, displayName, role: admin|editor, active, createdAt, upd
 
 时间条目为 `{object: ObjectSummary, startYear, endYear, precision, certainty, originalText, claimIds}`。使用对象明确的 validTime，不把地图记录覆盖期拼成完整存续；未知时间不返回，开放边界为 null。按起年、止年、对象 ID 排序；同年排序不表示事件先后。types 是逗号分隔的已登记类型，空值、未知类型、年份0及反向区间均返回422。数据库未就绪时返回503。
 
-已实现离线初始化、统一查询、账户和在线修订。网页资料包导入待实现。专题与导览以资料包形式入库，只读提供。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。
+已实现离线初始化、统一查询、账户、在线修订与主应用资料包导入。专题与导览可随资料包入库，单条网页编排未实现。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。

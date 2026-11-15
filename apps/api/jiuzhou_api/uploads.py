@@ -32,9 +32,7 @@ class UploadedImage(Contract):
     height: int
 
 
-@router.post("/media/uploads", response_model=UploadedImage, status_code=201)
-def upload_image(file: UploadFile, _session: SignedIn) -> UploadedImage:
-    data = file.file.read(10 * 1024 * 1024 + 1)
+def normalize_image(data: bytes) -> tuple[bytes, int, int]:
     if len(data) > 10 * 1024 * 1024:
         raise HTTPException(413, "图像不能超过 10 MB。")
     try:
@@ -50,7 +48,10 @@ def upload_image(file: UploadFile, _session: SignedIn) -> UploadedImage:
             image.save(output, "WEBP", quality=85, method=4)
     except (UnidentifiedImageError, OSError, Image.DecompressionBombError) as exc:
         raise HTTPException(422, "图像无法读取，请重新导出后上传。") from exc
-    encoded = output.getvalue()
+    return output.getvalue(), image.width, image.height
+
+
+def publish_image(encoded: bytes) -> str:
     digest = hashlib.sha256(encoded).hexdigest()
     directory = uploads_directory()
     directory.mkdir(parents=True, exist_ok=True)
@@ -62,6 +63,10 @@ def upload_image(file: UploadFile, _session: SignedIn) -> UploadedImage:
         os.replace(temporary_path, directory / f"{digest}.webp")
     finally:
         temporary_path.unlink(missing_ok=True)
-    return UploadedImage(
-        file=f"media/uploads/{digest}.webp", width=image.width, height=image.height,
-    )
+    return f"media/uploads/{digest}.webp"
+
+
+@router.post("/media/uploads", response_model=UploadedImage, status_code=201)
+def upload_image(file: UploadFile, _session: SignedIn) -> UploadedImage:
+    encoded, width, height = normalize_image(file.file.read(10 * 1024 * 1024 + 1))
+    return UploadedImage(file=publish_image(encoded), width=width, height=height)

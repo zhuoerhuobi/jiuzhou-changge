@@ -14,7 +14,7 @@ from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegis
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 from jiuzhou_api.territories import TerritoryEntity, build_territory_entity
 
-SCHEMA_VERSION = 5
+SCHEMA_VERSION = 6
 LABEL_PROPERTIES = ("templeName", "eraName", "imperialTitle", "nobleTitle", "title")
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
                "topics", "tours", "descriptions", "media")
@@ -112,6 +112,20 @@ def migrate(path: Path | None = None, *, online: bool = True) -> None:
                 )
                 connection.execute("PRAGMA user_version=5")
                 version = 5
+            if version == 5:
+                connection.execute("""CREATE TABLE import_jobs (
+                    id TEXT PRIMARY KEY, user_id TEXT NOT NULL REFERENCES users(id),
+                    filename TEXT NOT NULL, sha256 TEXT NOT NULL, size INTEGER NOT NULL,
+                    created_at TEXT NOT NULL, updated_at TEXT NOT NULL,
+                    status TEXT NOT NULL CHECK(status IN
+                        ('uploaded','invalid','preview','committed','cancelled')),
+                    preview TEXT NOT NULL, result TEXT
+                )""")
+                connection.execute(
+                    "CREATE INDEX imports_user ON import_jobs(user_id,created_at)",
+                )
+                connection.execute("PRAGMA user_version=6")
+                version = 6
             if version != SCHEMA_VERSION:
                 raise ValueError(f"Unsupported database schema: {version}")
             if online:
