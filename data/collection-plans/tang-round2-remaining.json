@@ -10539,7 +10539,11 @@
         "tx-place-daminggong",
         "tx-place-zhaoling"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-arts2-v1-part02/receipt.json",
+      "jobId": "8e932138-7616-4b38-a4b0-f6f9c9ae700d",
+      "candidateSha256": "81e25c465800bef7b4dac5d725e11733a377c49c26339904fddf2a15230173a0",
+      "contentRevision": 43
     },
     {
       "id": "tx-refine3-v1-part01",
