@@ -10077,7 +10077,11 @@
         "tx-event-luoyang-fall-755",
         "tx-event-tongguan-fall"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-anshi2-v1-part01/receipt.json",
+      "jobId": "43f511c6-b7c0-49bb-8f43-7e83e91080c7",
+      "candidateSha256": "f232d732de2063190febc4d4eb9e7a0c78169ce1217189162fc30011b20d78a4",
+      "contentRevision": 18
     },
     {
       "id": "tx-anshi2-v1-part02",
