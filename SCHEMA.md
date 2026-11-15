@@ -151,7 +151,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 ### 在线修订
 
-访客读取接口保持公开；以下接口要求编辑者或管理员登录，写入使用相同的会话、Origin 和 CSRF 边界。
+访客读取接口保持公开；以下接口要求编辑者或管理员登录，写入使用相同的会话和 CSRF 边界。
 
 | 方法与路径 | 内容 |
 | --- | --- |
@@ -174,7 +174,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 ### 账户与查询
 
-账户接口：访客可读取会话并登录；其余操作须登录，成员管理仅管理员可用。Cookie 为 `jiuzhou_session`（HttpOnly、SameSite=Lax、路径 `/api`，HTTPS 时 Secure），14 天有效；数据库只保存随机凭证的 SHA-256。所有写请求要求 Origin 与当前入口同源；登录后还须传 `X-CSRF-Token`，取自 session 响应的 csrfToken。Nginx 保留带端口的 Host，API 只在内部网络接收其代理请求。401 为未登录，403 为权限或来源不符，409 为用户名重复或最后一位管理员限制，422 为输入错误，429 为五分钟内十次登录失败。用户名为 3—32 位字母、数字、下划线或短横线，密码 10—128 位，Argon2id 散列。所有用户响应均不含密码散列。
+账户接口：访客可读取会话并登录；其余操作须登录，成员管理仅管理员可用。Cookie 为 `jiuzhou_session`（HttpOnly、SameSite=Lax、路径 `/api`，HTTPS 时 Secure），14 天有效；数据库只保存随机凭证的 SHA-256。不检查 Origin 来源，登录后写入仍须传 `X-CSRF-Token`，取自 session 响应的 csrfToken。Nginx 保留带端口的 Host，API 只在内部网络接收其代理请求。401 为未登录，403 为权限或 CSRF 不符，409 为用户名重复或最后一位管理员限制，422 为输入错误，429 为五分钟内十次登录失败。用户名为 3—32 位字母、数字、下划线或短横线，密码 10—128 位，Argon2id 散列。所有用户响应均不含密码散列。
 
 | 方法与路径 | 输入及返回 |
 | --- | --- |
