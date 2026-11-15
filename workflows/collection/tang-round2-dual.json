@@ -1,0 +1,41 @@
+{
+  "format": "jiuzhou.collection-workflow.v1",
+  "id": "tang-round2-dual",
+  "executor": "codex-agent",
+  "plan": "data/collection-plans/tang-round2-remaining.json",
+  "handoff": "docs/handoffs/tang-round2.md",
+  "rules": {
+    "maxPrimaryObjectsPerBatch": 10,
+    "sequence": "finish each batch, including review, import and readback or documented source gap, before starting the next",
+    "coordination": "main session dispatches and mechanically validates only; it does not perform semantic historical review",
+    "sources": "fixed revisions and complete relevant passages; insufficient evidence is a documented gap, not a reason to invent",
+    "authorization": "follow the new session's explicit authorization to write; no invented per-batch approval",
+    "baseline": "read-only current production SQLite snapshot at each batch; use existing API preview for relevant version conflicts",
+    "reviewBinding": "report final candidate SHA-256; after business changes review changed records and affected dependencies, retain review of unchanged records; formatting or timestamp alone needs no semantic rereview",
+    "noEmptyImport": "check.ok must be true; repair failures first. Only an ok empty package is recorded as a gap without upload"
+  },
+  "roles": {
+    "collector": {
+      "model": "gpt-6.1-terra",
+      "reasoningEffort": "medium",
+      "forkTurns": "none",
+      "responsibilities": ["snapshot and inventory", "fixed sources and continuous passages", "draft and assemble", "mechanical check", "targeted repair and reassembly"]
+    },
+    "reviewer": {
+      "model": "gpt-6.1-terra",
+      "reasoningEffort": "medium",
+      "forkTurns": "none",
+      "responsibilities": ["independently read candidate, corresponding original texts, baseline and both plans", "review all new or modified records including objects, claims, relations, evidence, sources and editions; check identity, attribution, meaning, dates, differences, duplicates and evidence support", "produce candidate SHA-256 bound report with blocking issues, warnings, gaps, reviewed records and pass status"],
+      "independence": "do not rely on collector summary or check.ok as semantic evidence"
+    }
+  },
+  "steps": [
+    {"id": "prepare", "owner": "collector", "tools": ["snapshot", "lookup", "tasks", "fetch", "passages"], "outputs": ["base.json", "sources/", "passages/", "tasks/"]},
+    {"id": "draft", "owner": "collector", "tools": ["assemble", "check"], "outputs": ["draft.json", "bundle.json", "check.json"]},
+    {"id": "review", "owner": "reviewer", "inputs": ["bundle.json", "base.json", "passages/", "docs/plans/tang-round2.md", "docs/plans/tang-expansion.md"], "outputs": ["review.json"]},
+    {"id": "repair", "owner": "collector", "when": "blocking issues", "action": "repair targeted records, reassemble and rerun check; independently review changed business records and affected dependencies"},
+    {"id": "publish", "owner": "coordinator", "when": "check.ok and importable and reviewer passed for exact candidate SHA", "action": "use existing main application package preview, compare conflicts and commit; read back and record receipt, then update queue"}
+  ],
+  "reviewReport": {"required": ["candidateSha256", "status", "blockingIssues", "warnings", "gaps", "reviewedRecords"], "statusValues": ["pass", "blocked"]},
+  "artifacts": ".local/collection/tang-round2/<small-batch>/"
+}
