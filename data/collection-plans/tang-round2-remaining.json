@@ -9941,7 +9941,11 @@
         "tx-person-ma-zhou",
         "tx-person-zhangsun-huanghou"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-founding2-v1-part01/receipt.json",
+      "jobId": "6c650903-cff4-45e4-bbca-f9a4ae4e82a1",
+      "candidateSha256": "1410abbd9a4bbbfa7b105ea01a503e70f396f1a7efd5b8d0f854d7d4fad0a9f6",
+      "contentRevision": 11
     },
     {
       "id": "tx-founding2-v1-part02",
