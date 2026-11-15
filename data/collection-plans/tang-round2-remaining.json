@@ -10641,7 +10641,11 @@
         "tx-institution-duhufu",
         "tx-institution-queyan"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-institutions2-v1-part01/receipt.json",
+      "jobId": "854ca975-17dc-42f1-9cad-91105cb1af8e",
+      "candidateSha256": "e5a67fae87182944cccf368d76dad07a4ceee45f880cb58ae410d5c121be0d81",
+      "contentRevision": 48
     },
     {
       "id": "tx-institutions2-v1-part02",
