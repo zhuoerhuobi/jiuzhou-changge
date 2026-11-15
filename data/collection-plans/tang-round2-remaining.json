@@ -10372,7 +10372,11 @@
         "tx-work-nanhai-jigui",
         "tx-work-tanjing"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-religion2-v1-part02/receipt.json",
+      "jobId": "9b66e7ac-3b85-40e1-8e79-3a7d4b26ea90",
+      "candidateSha256": "b1f3782cfb4000379fb91b9420912c12e72f6da586f1d61a0534a4998fce3322",
+      "contentRevision": 34
     },
     {
       "id": "tx-religion2-v1-part03",
