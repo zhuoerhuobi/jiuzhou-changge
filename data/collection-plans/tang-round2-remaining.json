@@ -9920,7 +9920,11 @@
         "st-person-li-ye-zhaozong",
         "st-person-li-zhu"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-emperors-v1-part03/receipt.json",
+      "jobId": "18fe8a8f-4dc9-4140-b222-1a9c097429af",
+      "candidateSha256": "7c945a35f82f3917c62dda7f65a5a43c38ce9cf8474552779868df108b911b2a",
+      "contentRevision": 10
     },
     {
       "id": "tx-founding2-v1-part01",
