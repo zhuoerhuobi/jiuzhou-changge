@@ -10661,7 +10661,11 @@
         "tx-person-du-you",
         "tx-person-li-jifu"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-institutions2-v1-part02/receipt.json",
+      "jobId": "11624052-2855-4d27-b9c3-b3bbb53e42ad",
+      "candidateSha256": "765d6a55c0c96e3d2606e016446608e09cbcd4e371f2ac5cb5d152a228c3e7b5",
+      "contentRevision": 49
     },
     {
       "id": "tx-dianzhi-work-01",
