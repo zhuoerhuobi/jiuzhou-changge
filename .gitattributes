@@ -1,0 +1,4 @@
+# Keep recorded artifact hashes stable across Windows and NAS checkouts.
+/workflows/collection/*.json text eol=lf
+/data/knowledge-candidates/*.json text eol=lf
+/docs/collection-runs/*.md text eol=lf
