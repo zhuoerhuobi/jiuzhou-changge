@@ -15,7 +15,9 @@
     "capturedAt": "2026-11-15T10:41:04.779803+00:00",
     "contentRevision": 6
   },
-  "workflowSha256": "20c26efd1979238c57de37aa78487dd6670e4fe3020ef6e4a510adbff85d9bd2",
+  "workflowInitialSha256": "20c26efd1979238c57de37aa78487dd6670e4fe3020ef6e4a510adbff85d9bd2",
+  "workflowSha256": "ea5165957bb262e9538808bb2eb26df8a917e44962ff742ecc920d0faf06af20",
+  "workflowRefinement": "Made the performed parent semantic review and scoped repair cycle an explicit reusable node after the pilot exposed omissions that structural checks did not catch.",
   "sources": [
     {
       "editionId": "sux-edition-jiutangshu-067",
@@ -376,6 +378,13 @@
         "conflict": 7
       },
       "output": ".local\\collection\\tang-pilot-10\\check.json"
+    },
+    {
+      "node": "semantic-review",
+      "status": "success",
+      "owner": "parent-agent",
+      "operation": "Three rounds of concrete semantic review feedback; the original Terra medium agent applied the repairs and reran assembly and checks.",
+      "output": "parentReview"
     },
     {
       "node": "report",

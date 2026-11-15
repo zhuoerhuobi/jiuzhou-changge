@@ -70,7 +70,13 @@
       "outputs": ["check.json"]
     },
     {
-      "id": "report", "tool": "agent + deterministic counts", "dependsOn": ["check"],
+      "id": "semantic-review", "tool": "parent-agent", "dependsOn": ["check"],
+      "mode": "review structured attributes, source attribution, year context, variants and relationships",
+      "repairPolicy": "return concrete issues to the original Terra medium agent, then assemble/check again",
+      "outputs": ["review notes in run.json"]
+    },
+    {
+      "id": "report", "tool": "agent + deterministic counts", "dependsOn": ["semantic-review"],
       "outputs": ["run.json", "comparison.json", "report.md"]
     }
   ],
