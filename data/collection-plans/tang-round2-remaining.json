@@ -10291,7 +10291,11 @@
       "objectIds": [
         "tx-place-shazhou"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-tibet2-v1-part03/receipt.json",
+      "jobId": "dd09fbd5-a061-4fbd-acab-b650757d5545",
+      "candidateSha256": "896b48aa6b3b76ae593148ac519e5c9e43ee781a30b216d2e0872a5f6ffe8cbc",
+      "contentRevision": 30
     },
     {
       "id": "tx-east2-v1-part01",
