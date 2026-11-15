@@ -10237,7 +10237,11 @@
         "tx-place-suiye",
         "tx-place-qiuci"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-west2-v1-part02/receipt.json",
+      "jobId": "9c4d189a-c6d0-4910-825c-4b6c7837c9a4",
+      "candidateSha256": "d2ff348dc718c1e671e1d7d3b62051768ef1edfabe039009afc871b1d028c1e3",
+      "contentRevision": 27
     },
     {
       "id": "tx-tibet2-v1-part01",
