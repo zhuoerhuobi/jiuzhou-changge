@@ -10279,7 +10279,11 @@
         "tx-artifact-tangbo-stele",
         "tx-place-luoxie"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-tibet2-v1-part02/receipt.json",
+      "jobId": "85dde6e3-3325-4e2e-b173-53449aa9b432",
+      "candidateSha256": "6be42c7dc40afb4b8d801560fd728eb29c120c0fc321d4ec953fa911d1ae1287",
+      "contentRevision": 29
     },
     {
       "id": "tx-tibet2-v1-part03",
