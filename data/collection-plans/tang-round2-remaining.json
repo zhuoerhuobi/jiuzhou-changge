@@ -10499,7 +10499,11 @@
         "tx-culture-xinyuefu",
         "tx-culture-chuanqi"
       ],
-      "status": "pending"
+      "status": "completed",
+      "receipt": ".local/collection/tang-round2/tx-poetry22-v1-part02/receipt.json",
+      "jobId": "f0551d63-8169-48c4-b910-1e6bc960ed28",
+      "candidateSha256": "27a883b82dd88f32122b0238a70a5384333724769c8865ca84528d5564322cb3",
+      "contentRevision": 41
     },
     {
       "id": "tx-arts2-v1-part01",
