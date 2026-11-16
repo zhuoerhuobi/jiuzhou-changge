@@ -10692,6 +10692,13 @@
           "jobId": "f66b3e50-5cc5-4e9e-9dc5-c92059d76a7b",
           "candidateSha256": "34f308ffba5f9d37df51e2f0046231b72ce221e0107f2f8195e65f22d19b5ca8",
           "contentRevision": 51
+        },
+        {
+          "id": "tx-dianzhi-text-part02",
+          "receipt": ".local/collection/tang-round2/tx-dianzhi-text-part02/receipt.json",
+          "jobId": "cd437933-b860-45c3-99a4-12173699d572",
+          "candidateSha256": "bc6e4b6cb91950f67e6885ecc628e7ea8cbd783131f03471ea5fb1820f6a7a7f",
+          "contentRevision": 52
         }
       ]
     },
