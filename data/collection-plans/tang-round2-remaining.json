@@ -10684,7 +10684,16 @@
       "kind": "special",
       "objectIds": [],
       "status": "pending",
-      "scope": "按四书正文对已有制度对象逐组执行；每组最多10个主对象，不重复计数。"
+      "scope": "按四书正文对已有制度对象逐组执行；每组最多10个主对象，不重复计数。",
+      "completedGroups": [
+        {
+          "id": "tx-dianzhi-text-part01",
+          "receipt": ".local/collection/tang-round2/tx-dianzhi-text-part01/receipt.json",
+          "jobId": "f66b3e50-5cc5-4e9e-9dc5-c92059d76a7b",
+          "candidateSha256": "34f308ffba5f9d37df51e2f0046231b72ce221e0107f2f8195e65f22d19b5ca8",
+          "contentRevision": 51
+        }
+      ]
     },
     {
       "id": "tx-geo2",
