@@ -10720,7 +10720,7 @@
       "id": "tx-geo2",
       "kind": "special",
       "objectIds": [],
-      "status": "pending",
+      "status": "completed",
       "scope": "主题完成后处理事件点位及 PR #100 所列43人和周边新人的 CBDB 回查，每组最多10个主对象，不重复计数。",
       "completedGroups": [
         {
@@ -10764,6 +10764,13 @@
           "receipt": ".local/collection/tang-round2/tx-geo2-part06/receipt.json",
           "candidateSha256": "12c6467844f73ff01709f1d476f4493e978af1871c278fff296ca6f1341f62b4",
           "contentRevision": 57
+        },
+        {
+          "id": "tx-geo2-events-part01",
+          "receipt": ".local/collection/tang-round2/tx-geo2-events-part01/receipt.json",
+          "jobId": "5de48bb8-ba57-4864-9e49-e200c9cc6615",
+          "candidateSha256": "50719099189fd418251db3a22f5fff98b1558765b3d6c969578263bec5f80bef",
+          "contentRevision": 58
         }
       ]
     }
