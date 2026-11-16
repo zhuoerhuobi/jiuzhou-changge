@@ -10729,6 +10729,13 @@
           "jobId": "dd78a23c-ba6d-4feb-b6b2-f91bdd8fb6f8",
           "candidateSha256": "a6d2326b50ea183a0608caa8fefa8351f85240675e2f7e676929e5d6c00cd304",
           "contentRevision": 55
+        },
+        {
+          "id": "tx-geo2-part02",
+          "receipt": ".local/collection/tang-round2/tx-geo2-part02/receipt.json",
+          "jobId": "3aa955b7-a203-435a-9f2e-46ee3cbe9464",
+          "candidateSha256": "333ea63202765dcf4eb424c5fe154be1ee21de1607fd866415b015b9e938eddf",
+          "contentRevision": 56
         }
       ]
     }
