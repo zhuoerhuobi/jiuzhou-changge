@@ -10743,6 +10743,27 @@
           "jobId": "0f3288a1-2815-44c0-9b86-db3f9b7c2023",
           "candidateSha256": "42726bf7d6a9a8401203f3182564c79c825f15ac8d0529ae43db8d9811930667",
           "contentRevision": 57
+        },
+        {
+          "id": "tx-geo2-part04",
+          "status": "no_changes",
+          "receipt": ".local/collection/tang-round2/tx-geo2-part04/receipt.json",
+          "candidateSha256": "bcda3286d803de01a407461cd9688e24a12fae7fcf1fb18d4554395e2d982175",
+          "contentRevision": 57
+        },
+        {
+          "id": "tx-geo2-part05",
+          "status": "no_changes",
+          "receipt": ".local/collection/tang-round2/tx-geo2-part05/receipt.json",
+          "candidateSha256": "440fd94e3e6b79925d01214f45e3f553f1d4a6802bdfa0c39856f31cd4b8ac0b",
+          "contentRevision": 57
+        },
+        {
+          "id": "tx-geo2-part06",
+          "status": "no_changes",
+          "receipt": ".local/collection/tang-round2/tx-geo2-part06/receipt.json",
+          "candidateSha256": "12c6467844f73ff01709f1d476f4493e978af1871c278fff296ca6f1341f62b4",
+          "contentRevision": 57
         }
       ]
     }
