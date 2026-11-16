@@ -91,7 +91,8 @@
       "spatial": ["region"],
       "properties": [
         { "id": "unitCount", "label": "设置数", "valueType": "number", "description": "制度规定的机构或单位数，单位写设置的名称（如卫、所）；不等于实有规模" },
-        { "id": "staffCount", "label": "编制定员", "valueType": "number", "description": "制度规定的岗位编制定员，须注明岗位与时期；不等于实际任职人数" }
+        { "id": "staffCount", "label": "编制定员", "valueType": "number", "description": "制度规定的岗位编制定员，须注明岗位与时期；不等于实际任职人数" },
+        { "id": "allotmentArea", "label": "授田面积定额", "valueType": "number", "description": "制度规定的授田面积定额，须注明对象、田地类别与时期；不等于实际占有面积" }
       ]
     },
     {
