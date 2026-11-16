@@ -10721,7 +10721,16 @@
       "kind": "special",
       "objectIds": [],
       "status": "pending",
-      "scope": "主题完成后处理事件点位及 PR #100 所列43人和周边新人的 CBDB 回查，每组最多10个主对象，不重复计数。"
+      "scope": "主题完成后处理事件点位及 PR #100 所列43人和周边新人的 CBDB 回查，每组最多10个主对象，不重复计数。",
+      "completedGroups": [
+        {
+          "id": "tx-geo2-part01",
+          "receipt": ".local/collection/tang-round2/tx-geo2-part01/receipt.json",
+          "jobId": "dd78a23c-ba6d-4feb-b6b2-f91bdd8fb6f8",
+          "candidateSha256": "a6d2326b50ea183a0608caa8fefa8351f85240675e2f7e676929e5d6c00cd304",
+          "contentRevision": 55
+        }
+      ]
     }
   ],
   "specials": [
