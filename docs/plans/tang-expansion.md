@@ -1,22 +1,23 @@
 # 唐代资料扩充：采集方案
 
-> 状态：**已采集并接入**（2026-11-12）。GPT 的采集在 PR #100，Claude 核验、补时间与关系、撰写概述后并入 main（`data/knowledge/tang-expansion.json`）；未做完的部分见 `data/periods.json` 唐代条目的缺口，第二轮补采的方案在 `docs/plans/tang-round2.md`。
+> 状态：**已采集并接入**（2026-11-12）。GPT 的采集在 PR #100，Claude 核验、补时间与关系、撰写概述后并入 main（`data/knowledge/tang-expansion.json`）；第二轮补采也已完成，结果见 `docs/handoffs/tang-round2.md`。
 > 制定：2026-11-12 · Claude
+> 后续采集按 [对象采集方法](../collection-tools.md#采集方法) 合编概要与关系；本方案对象和来源范围可供参考，不再使用旧的概述禁令、主张数量指标和逐条独立复核要求。
 
 ## 1 目标与分工
 
-按清代扩充（`data/knowledge/qing-expansion.json`，PR #74）的标准扩充唐代（618—907）：新增约 280 个对象，给 `sui-tang.json` 已有的唐代对象补属性，新、旧《唐书》逐人对勘。宁少勿滥，核验不了的删去，在交接清单里写明，不为凑数硬收。
+第一轮按清代扩充（`data/knowledge/qing-expansion.json`，PR #74）的范围扩充唐代（618—907）：新增约 280 个对象，并给 `sui-tang.json` 已有的唐代对象补属性。后续按当前对象采集方法整理所需材料，资料不足时如实记录。
 
 | 谁 | 做什么 | 不做什么 |
 | --- | --- | --- |
-| GPT | 按第 3、4 节逐批采集原文、核验定位，把对象、主张、证据、关系、来源、版本、批次填进 `data/knowledge/tang-expansion.json`；每个数据 PR 附第 5 节的交接清单 | 不写对象概述（不填 `descriptions`），不写专题、导览、时期概要、收录范围与 README 等文档；不改 `tang-expansion.json` 以外的文件；不改前端与后端代码 |
-| Claude | 本方案与对象清单；每个 PR 按 oldid 重新抓取页面逐条核对；统一主张措辞；撰写全部对象概述；`periods.json`、README、PROJECT、SCHEMA；已有对象的外部编号与足迹；合并 | 不替 GPT 重做采集；出处有问题的条目退回或删除 |
+| GPT | 按对象和来源收集相关记载，合编对象概述、经历与关系，按需补充主张和证据；使用现有检查及导入流程 | 不因采集任务顺手改前端与后端代码；专题、导览等其他文案按原分工处理 |
+| Claude | 本方案与对象清单；按需要抽查资料与对象内容，处理时期目录、其他文案和合并 | 不要求重新逐条采集或复核已有内容 |
 
-GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`、参与关系的 `role`、事件 `outcome` 的值、证据的 `interpretation`、批次的 `method` 与 `note`。都按第 2 节的平实写法照材料记，不发挥，不串联成文；合并前由 Claude 统一。
+采集者直接依据来源撰写或充实对象概述；关键属性、经历和关系按需要结构化。概要保留所据篇章，主张通常一条合适证据即可，不以条目数量代替内容丰富度。
 
 ## 2 标准
 
-格式与粒度照 `qing-expansion.json`，字段见 SCHEMA.md。可对照的样例（按 id 在该文件里查）：
+字段见 SCHEMA.md，以下 `qing-expansion.json` 样例供查询对象和出处格式；概要与结构化粒度按当前采集方法执行：
 
 - 人物对象与属性主张、证据：`qx-person-fan-wencheng`，`qx-conquest-claim-fwc-courtesy`、`qx-conquest-claim-fwc-taizu`。
 - 关系（归附、带角色与阵营的参与）：`qx-conquest-relation-fwc-nurhaci`、`qx-conquest-relation-fwc-dalinghe`。
@@ -28,23 +29,23 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 
 - 正史为主：《旧唐书》《新唐书》，唐末参《旧五代史》《新五代史》；参《资治通鉴》《通典》《唐会要》《唐六典》《唐律疏议》。正史无传的人物与作品取序跋正文、《四库全书总目》提要、笔记、文集、僧传、画史。
 - 原文取维基文库固定 `oldid`。页面在别的资料包里登记过版本的（在 `data/knowledge/*.json` 的 `editions` 里按 `url` 查），沿用那个版本的 id 与 oldid，不另登记。
-- 维基文库缺卷或修订异常（空白、错卷、明显脱文）时，用汉籍全文资料库或识典古籍核对，并在证据里写明所用版本。Kanseki Repository 的文本用 git 拉取。ctext 不用。不用来源不明的转载、百科、现代论著。
+- 维基文库缺卷或修订异常时，可用汉籍全文资料库、识典古籍、Kanseki Repository 或其他可信学术资料；记录实际使用的版本和位置。来源不明的转载不纳入，现代整理和转引应标明性质。
 - 来源（`sources`）跨包共用，先建者拥有：已有 `st-source-jiutangshu`、`st-source-xintangshu`、`st-source-suishu`、`fd-source-jiuwudaishi`、`fd-source-xinwudaishi`、`fd-source-songshi`、`mx-source-siku`（《四库全书总目》）、`mx-source-cbdb`；隋代扩充登记的来源可直接沿用：《资治通鉴》`sux-source-zizhitongjian`、《通典》`sux-source-tongdian`、《续高僧传》`sux-source-xu-gaosengzhuan`、《历代名画记》`sux-source-lidai-minghua-ji`、《宣和画谱》`sux-source-xuanhe-huapu`、《广弘明集》`sux-source-guang-hongming-ji`、《唐摭言》`sux-source-tangzhiyan`、《朝野佥载》`sux-source-chaoye-qianzai`。新书按 `tx-source-<拼音>` 登记。
 
 ### 证据
 
 - `excerpt` 与该修订页面的**显示文字逐字一致**：繁体原文、标点照录，专名号、书名号、增删字模板里的字都算正文。显示文字以 `https://zh.wikisource.org/w/index.php?oldid=<N>&action=render` 返回的页面去掉标签后的文字为准（去掉样式、隐藏元素与脚注回链），比对时忽略空白。引句不要用省略号拼接，不要跨过行内小注（显示为〈……〉）；不引卷末的现代校勘记。
-- 只存极短引句（一般 8—40 字），不搬整段原文、现代点校注或译文。一条主张的不同分句各配一句引句更好。
+- 每条新主张通常保留一条合适的证据，已有证据和来源优先复用；引句保持简短，不搬整段原文、现代点校注或译文。
 - `locator` 写成“卷X·篇名·段落”：卷号用汉字（卷六十七、卷一百九十上）；篇名用简体通行写法；段落写原纪年（“贞观四年二月”）或可检索的段首（“‘李靖，本名藥師’段”，段首引原文）。
-- 每个批次的 `inputs` 记所读页面：键为 `<页面标题>@oldid=<N>`，值为该修订 wikitext（`…&action=raw`）的 SHA-256。
+- 所读页面的版本和 SHA-256 保存在 `fetch` 原文文档中；`assemble` 只将本包新证据引用的页面自动写入批次 `inputs`。仅供概要 `passages` 使用的来源保留版本与定位，不为填满 `inputs` 增加多余证据。
 - 维基文库的 `api.php` 限流很严，取页面用 `index.php`（`action=raw`、`action=render`、`action=info`）即可。
 
 ### 主张
 
-- `statement` 用简体中文、平实句式“《书名·篇名》记……”，只复述材料的说法，一条说一件事；不写评价、因果推断与修辞（“标志着”“由此开启”“著名”“杰出”之类）。
-- 属性主张带 `property` 与 `value`：人物的字、籍贯（用材料里的当时地名）、庙号、年号、谥号、爵位、称号、帝号、生年、卒年、死亡记载；事件的结果；政权的年号、都城；文献的成书。一个人有多个年号、爵位的各立一条。可用属性见 `data/object-types.json`。
+- `statement` 用简体中文、平实句式“《书名·篇名》记……”，准确记录有依据的内容；有关联的记载可合并，不把不同时间强行套用到整条主张。
+- 属性主张带 `property` 与 `value`；需要结构化的年号、爵位等按各自值记录，其余相关记载可整理进概要。可用属性见 `data/object-types.json`。
 - `kind` 一般是 `source_record`；地理比定之类的研究判断用 `interpretation`。`reviewStatus` 都是 `draft`。
-- 各类对象的主张条数：人物 6—12 条，事件 4—8 条，制度 5—8 条，文献 3—6 条，地点 2—4 条，政权与群体 4—8 条。材料薄的可以少，但不要空。
+- 主张按对象需要和现有数据模型保留，不设各类对象的条数配额。
 
 ### 纪年
 
@@ -53,8 +54,8 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 
 ### 异说
 
-- 两书之间，或同书纪、传、志之间不一致的（年月、人名、数字、经过），各立一条主张，都标 `certainty: "disputed"`，各自在 `qualifiers` 写明“某书某篇作……，与此不同”，不裁定。
-- 新、旧《唐书》对勘是本轮的硬任务，见 4.2。
+- 重要的年月、人名、数字和经过异说在概要中说明各自来源；需要结构化查询时可分别保留并标 `disputed`，不强行裁定。
+- 新、旧《唐书》均可作为相关来源；不要求为每条记载重复对勘。
 
 ### 贬称与定性
 
@@ -73,7 +74,7 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 
 ### 文件与 id
 
-- 只有一个文件 `data/knowledge/tang-expansion.json`（`schemaVersion: 1`），各 PR 依次追加。不填 `descriptions`、`topics`、`tours`、`media`。
+- 后续资料包可填写 `descriptions` 及必要的对象、主张、关系、证据和来源；专题、导览和媒体按具体任务范围处理。在线维护的数据通过主应用增量导入。
 - id：对象用第 4 节定好的（不改 id、类型与名称）；主张 `tx-<批次>-claim-<拼音缩写>`，证据 `tx-<批次>-evidence-<同名>-<序号>`，关系 `tx-<批次>-relation-<拼音缩写>`，版本 `tx-edition-<书>-<卷号三位，上中下作 a/b/c>`，来源 `tx-source-<书>`。批次名取批次 id 中间一段，如 `tx-anshi-claim-…`。
 - 对象记录的 `importBatchId` 是 `tx-registry-v1`；事件、政权、制度、文献等有可确定年代的写 `validTime`，人物不写（生卒由主张表达）；别名写进 `names` 并引一条主张；`claimIds` 列出本对象的主张。版本的 `label` 写成“维基文库 · 《旧唐书》卷六十七 · oldid 1234567”，其余字段照清代样例。
 - 同一批次的记录用同一个带时区的时间戳。
@@ -208,7 +209,7 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 
 ### 4.2 各批次通用说明
 
-- **新、旧《唐书》对勘是本轮的硬任务**（时期目录里登记的缺口）。有传的人物以《旧唐书》本传为主，**逐人读《新唐书》本传对勘**：字、籍贯、官爵、谥号、卒年与享年、关键事件的年月与数字、人名用字，凡两书不同的，各立一条主张并标 `disputed`，各自在 `qualifiers` 写明对方怎么说；两书一致的，主张引《旧唐书》，可再加一条《新唐书》的证据。事件的年月再对勘本纪与《资治通鉴》。出处提示里只写了《旧唐书》卷次，《新唐书》对应的卷在维基文库按人名检索定位。
+- 新、旧《唐书》及本纪、《资治通鉴》可作为相关来源。按对象读取所选来源的相关记载并合编概要；重要异说注明出处，需要结构化时再分别记录，不为一致记载重复添加证据。
 - 页面标题：`舊唐書/卷67`（不补零，分卷如 `卷190上`）、`新唐書/卷093`（三位，分卷如 `卷225上`）、`資治通鑑/卷195`、`唐會要/卷063`、`通典/卷014`、`全唐文/卷0299`（四位）。
 - 政权对象：唐 `cliopatria-8f74f33d4c9968fc`，武周 `cliopatria-a6da360cda4da091`，东突厥 `cliopatria-878c28c6aa8e126c`，西突厥 `cliopatria-f87138265138fd89`，后突厥 `cliopatria-81fd1034117e4982`，回纥（回鹘）`cliopatria-b4b6a3c77b926751`，吐蕃 `cliopatria-6dc1c99e37810975`，吐谷浑 `cliopatria-778cca53995688a5`，南诏 `cliopatria-297cfc436a8191ea`，高句丽（唐书称高丽）`cliopatria-f1cab7e9ccbe758f`，百济 `cliopatria-7b5a3e003b4c6dc4`，新罗 `cliopatria-27388dd247cbde73`（统一后 `cliopatria-1fc5945c7ccd59a1`），渤海 `cliopatria-0bb40b3a1fb4bda3`，安史燕 `st-polity-an-shi-yan`，黄巢齐 `st-polity-huang-qi`。长安 `js-place-changan`，洛阳 `tk-place-luoyang`。其余见 4.1。
 - 纪年：武周用周正的年月（载初元年正月即689年十一月，至久视元年十月复夏正）、天宝三载至至德三载称“载”、肃宗上元二年九月至宝应元年以建子月为岁首——这几段不要按常规月序换算，`conversionBasis` 里写明，只取能确定的公历年。“上元”“贞元”等重名年号按上下文取。
@@ -734,7 +735,7 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 | `st-event-wu-zhou` | 武周改号 | 《旧唐书》卷六则天皇后纪（载初元年九月九日壬午改国号为周，改元天授）；`outcome`；对勘《新唐书》卷四 |
 
 - 只补现有主张没有的内容；现有主张见 `data/knowledge/sui-tang.json`。庙号、谥号、年号、爵位、称号都写成属性主张（`templeName`、`posthumousName`、`eraName`、`nobleTitle`、`title`、`imperialTitle`），引本纪篇首或卷末原文。
-- 唐诸帝的谥号屡次加改（如太宗：文皇帝→文武圣皇帝→文武大圣大广孝皇帝）：初谥与本纪卷末所记最终谥号各立一条，注明何年所上。
+- 唐诸帝的谥号可能屡次加改；依据材料在概要中说明，需要结构化检索的谥号按有据的名称和时间记录。
 - 新、旧《唐书》本纪的月日、年龄不同处并列（如诸帝崩年享年）。
 - 数值主张的 `value` 写 `{"valueType": "number", "number": 数, "unit": "户"}`，引句保留原文数字。
 - 开国、武周两个批次的新对象（长孙无忌、尉迟敬德、李建成、狄仁杰、张柬之等，id 见 4.1 与各批次的表）可在 `relatedIds` 与 `participated`、`kin` 里引用。
@@ -772,7 +773,7 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 | `sc-person-liu-gongquan` | 柳公权 | 字诚悬、京兆华原人、“心正则笔正”、卒年。《旧唐书》卷一百六十五柳公绰传附，《新唐书》卷一百六十三 |
 
 - 只补现有主张没有的内容；现有主张见 `data/knowledge/sui-tang.json`。现有身份主张里已含字与籍贯的，仍另立 `courtesyName`、`nativePlace` 属性主张，引同一段原文即可。
-- 本批是新、旧《唐书》对勘的重点：每人两书本传逐项对读，字、籍贯、卒年、享年、谥号与关键事迹不同的并列。李白、杜甫、韩愈的籍贯与死因各说要并列。
+- 本批可参考新、旧《唐书》本传；李白、杜甫、韩愈等人的重要籍贯或死因异说据所用来源在概要中说明。
 - 安史、黄巢诸人：两书列入“逆臣传”等，篇名照用；“贼”“伪”“僭”只留在引句里，称号、国号、年号照材料写成属性主张。
 - 欧阳询、柳公权是文字专题已建对象（见仓库 `data/knowledge/script.json`），先看它们已有的主张，不要重复。
 
@@ -786,13 +787,4 @@ GPT 落笔的文字只有数据字段：主张的 `statement` 与 `qualifiers`�
 
 ## 5 交接清单
 
-每个数据 PR 的说明里附：
-
-1. 本批收录条数：各类对象、主张、证据、关系、异说对数。
-2. 所读页面与 `oldid`（按书列卷次）。
-3. 清单里想收但核验不了而删去的对象或条目，各一句原因；清单外新增的对象及理由。
-4. 发现的异说：哪两处、各怎么说、如何并列；其中另一半是仓库已有主张（不在本文件里）的单独列出。
-5. 待补关系：因对方对象尚未入库而没写的关系。
-6. 需要 Claude 判断的地方：对象归属与名称、时间口径、纪年疑点、用了非维基文库版本之处、对已有对象的修改建议（外部编号、足迹、应补标异说的已有主张）。
-
-合并后的事由 Claude 做：统一 `statement` 措辞，撰写概述，更新 `periods.json` 的唐代概要、收录范围与缺口，以及 README、PROJECT、SCHEMA。
+后续数据 PR 简述完成的对象与概要、使用的来源版本、检查和导入结果，以及实际缺口或重要异说。对象概述随采集完成；时期目录等其他文案按具体任务处理。

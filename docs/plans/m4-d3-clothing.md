@@ -28,7 +28,7 @@
 
 ### 1.1 节点草稿
 
-供讨论和 GPT 采集；出处方向未经核验，入库前逐条核对。列、主干与整理文字由 Claude 在资料入库后排定。
+供讨论和采集；出处方向未经核验，实际使用时检查来源与定位并按需要抽查。列、主干与专题整理文字按原分工排定。
 
 | 列 | 节点 | 类型 | 年代 | 落点（见于） | 出处方向 |
 | --- | --- | --- | --- | --- | --- |
@@ -67,13 +67,13 @@
 
 为“服饰”专题尽可能多地采集史料证据和图片：从蚕丝、上衣下裳、深衣、胡服与裤、袍衫，到冕服、品色、补服，再到冠帽发式、织造与棉布，以及各政权的服制。
 
-**只采集，不加工。** GPT 收原文、定位、对象、关系、足迹和图片。整理文字、概述、专题本身（树的节点、列、主干）、图版和页面文字都由 Claude 写。
+采集者收集原文、定位、对象、关系、足迹和图片，并可依据来源撰写或补充对象概述；专题本身（树的节点、列、主干）、图版等其他文案按原分工处理。对象采集方法见 [资料采集工具](../collection-tools.md#采集方法)。
 
 ## 3 文件与编号
 
 - 资料包：`data/knowledge/clothing.json`，格式与已有资料包相同，id 前缀 `cl-`。超过约 200 条主张就拆开：`clothing.json`（传世文献、形制与制度）、`clothing-artifacts.json`（器物、足迹与图片），分两个 PR。
 - 已有对象直接引用，不另建：赵武灵王 `pq-person-zhao-wuling`、管仲 `pq-person-guan-zhong`、孔子 `pq-person-kong-qiu`、元宏 `ns-person-yuan-hong`、宇文邕 `ns-person-yuwen-yong`、平城 `ns-place-pingcheng`、洛阳 `tk-place-luoyang`、杨广 `st-person-yang-guang`、李世民 `st-person-li-shimin`、武曌 `st-person-wu-zhao`、耶律德光 `sljx-person-yelu-deguang`、忽必烈 `y9-person-khubilai`、朱元璋 `ym-person-zhu-yuanzhang`、朱翊钧 `m10-person-zhu-yijun`、多尔衮 `q11-person-dorgon`、福临 `q11-person-fulin`、弘历 `q11-person-hongli`、袁世凯 `q11-person-yuan-shikai`、沈括 `sc-person-shen-kuo`、《梦溪笔谈》`sc-work-mengxi-bitan`。新建前先在 `data/knowledge/` 里查名。
-- 不填 `descriptions`、`topics`、`tours`。
+- 根据资料填写或补充 `descriptions`；`topics`、`tours` 按具体专题任务处理。
 
 ## 4 收什么
 

@@ -1,6 +1,6 @@
 # 资料采集工具节点
 
-唐代第二轮新会话请从 [执行交接](handoffs/tang-round2.md) 进入。
+本页的采集方法适用于后续资料任务；唐代第二轮的完成状态与历史交接见 [执行交接](handoffs/tang-round2.md)。旧方案中的主张数量、禁止对象概述和逐条独立复核要求不再作为后续任务的默认规则。
 
 这些工具准备阅读材料、生成任务和组装资料包；模型只负责阅读、提取和判断。每个节点单独运行，不调用模型 API，不绑定 workflow 引擎，也不自动写入正式数据库。
 
@@ -12,6 +12,18 @@ uv run --project apps/api python -m scripts.collect.lookup --help
 ```
 
 所有节点使用 UTF-8 JSON，`-o 文件` 保存结果，省略 `-o` 输出到标准输出；JSON 主输入支持 `-` 从标准输入读取。成功退出码为 0，输入或检查失败为 1；命令行参数错误为 2。文件结果先完整写入再替换，抓取或组装失败不覆盖上次成功结果；检查失败仍写出问题报告。原始材料和中间结果放 `.local/collection/`，不入 Git。
+
+## 采集方法
+
+1. **围绕对象收集资料。** 在本批选定的几方可信来源中，尽量收集该对象的全部相关记载，查找别名并读取本传和相关连续段落；同名、转引和无法取得的材料如实说明。保留来源、版本和可定位的篇章，同一原文在本批缓存一次并供概要、经历、关系复用。
+2. **先合编可读的对象内容。** 根据资料撰写或充实 `descriptions`，连贯说明对象的背景、经历、重要事件和有据的影响；人物、事件、制度等按各自材料组织。资料充分时一般可写约 400—800 字，重要对象可以更长，材料少则照实写短，不为字数或字段凑内容。来源分歧和不确定性保留原有口径，不能凭叙事补造事实。
+3. **只保留必要的结构化记录。** 为检索、属性、时间线、经历和对象关系复用或新增必要的主张、关系；不把概要每句话都拆成主张，也不设主张、带年或关系数量指标。一条新主张通常配一条合适证据即可；同一原文段落可供多个主张引用，有实质异说时分别保留相应出处。已有主张和证据优先复用。
+4. **按现有模型保存来源。** 一个对象至多一条 `ObjectDescription`，已有概述使用其 ID 补充，不新增第二条；`claimIds` 至少引用一条相关主张，`passages` 引用所据版本和卷篇定位，AI 辅助整理的 `authoring.aiAssisted` 写 `true`。当前 `Evidence` 必须关联单条主张、`Relation` 至少引用一条能覆盖两端的主张；同一段原文可被多条主张分别引用，不要假定一条证据记录能直接挂到对象或多个主张上。完整原文按许可在本地缓存，资料包保留版本、定位和必要短引句。
+5. **轻量校验与交付。** 采集者检查概要、身份、关键时间和来源是否相符，运行现有组装与机械检查；复核可抽取部分对象或有疑问的关系、日期和出处，不强制逐条独立对读。通过后使用主应用现有预览、增量导入和读回；有冲突时比较相关记录，空包记录缺口而不上传。
+
+可按用户意愿复用现有角色并让两组并行；同一轮尽量共用快照和原文，导入前依据最新预览核对相关变化。只向主会话返回进度、缺口和待处理问题，减少阶段性往返及空等待；会话变长时压缩交接，避免反复携带旧批次全文。
+
+与唐代第二轮相近规模的任务，以全部参与会话的累计输入加输出低于 10 亿 token 为目标；缓存输入已包含在输入中，不重复相加。按批查看实际用量，优先保留概要与必要来源；若执行环境没有可用的实时总计或硬限制，应如实报告，不能把目标计数冒称包含缓存的硬上限。
 
 ## 节点与接口
 
@@ -103,7 +115,16 @@ uv run --project apps/api python -m scripts.collect.tasks .local/collection/base
       "editionId": "已有版本ID",
       "paragraphId": "p000003",
       "excerpt": "从该段逐字摘取的短引句"
-    }]
+    }],
+    "relatedIds": ["已有政权ID"]
+  }],
+  "descriptions": [{
+    "key": "person-overview",
+    "objectId": "已有对象ID",
+    "text": "依据所引主张和来源篇章合编的连贯概述。",
+    "claimIds": ["@claims/person-appointment"],
+    "passages": [{"editionId": "已有版本ID", "locator": "卷X·篇名·段落"}],
+    "authoring": {"method": "依据来源整理", "aiAssisted": true, "note": ""}
   }],
   "relations": [{
     "key": "person-served",
@@ -119,6 +140,8 @@ uv run --project apps/api python -m scripts.collect.tasks .local/collection/base
 关系的依据必须实际提到两端：需要时在主张中提供 `relatedIds`。主张默认 `source_record` / `draft`，不自动推断年代或关系。纪年、类型属性、异说、关系方向仍按 SCHEMA 与本轮采集要求填写。
 
 `citations` 是组装器的简写。它核对指定段落中的引句，生成稳定证据 ID、版本 URL 和可检索段首定位；可补充 `locator`、`relation`、`interpretation`。也可以直接填写标准 `evidence` 集合。没有可核实原文的内容不会由工具补造。
+
+`fetch` 的原文文档保留页面版本和内容摘要。当前 `assemble` 只把本包新证据引用到的原文摘要自动写入批次 `inputs`；仅被概述 `passages` 引用的来源不会自动写入 `inputs`。这些来源仍通过版本和卷篇定位关联概述，原文文档及其摘要保留在本地，无需为填满 `inputs` 而新增多余证据。
 
 ```sh
 uv run --project apps/api python -m scripts.collect.assemble .local/collection/draft.json --snapshot .local/collection/base.json --source .local/collection/biography.json --batch tx-example-v1 --method '实际使用的模型与采集方法' -o .local/collection/bundle.json
@@ -141,7 +164,7 @@ uv run --project apps/api python -m scripts.collect.check .local/collection/bund
 - `warnings`：没有短引句的证据、相同版本 URL 的其他已有 ID 等。
 - `quoteCheck` / `verifiedExcerpts`：明确说明是否做了原文核对。`--structure-only` 可以只做结构检查，但报告标记 skipped。
 
-只把失败记录、问题和对应原文交回模型。引句匹配只能证明文字存在，不能证明其足以支持主张；漏采、同名辨析和异说处理仍需语义复核。新增内容也可能影响既有关系或概述，因此遇到全局引用错误时要查看所指记录，而非忽略。
+只把失败记录、问题和对应原文交回模型。引句匹配只能证明文字存在；采集者仍需检查概要与材料是否相符，同名辨析、关键时间和异说可结合实际抽查。遇到全局引用错误时查看所指记录。
 
 ## 组合 workflow
 

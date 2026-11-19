@@ -1,6 +1,8 @@
 {
   "format": "jiuzhou.collection-workflow.v1",
   "id": "tang-pilot-10",
+  "status": "completed_historical",
+  "note": "Historical pilot configuration and targets, retained for provenance; do not rerun. Future collection follows docs/collection-tools.md.",
   "executor": "codex-agent",
   "model": "gpt-6.1-terra",
   "reasoningEffort": "medium",

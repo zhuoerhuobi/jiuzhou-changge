@@ -6,13 +6,13 @@
 
 为文明下的“文字”专题尽可能多地采集史料证据和图片：从刻画符号、甲骨、金文，到篆、隶、草、行、楷、印刷体，再到契丹、西夏、女真、八思巴、满文，以及字书、石经、纸与印刷。
 
-**只采集，不加工。** GPT 收原文、定位、对象、关系、足迹和图片。整理文字、概述、专题本身（树的节点、列、主干）、图版和页面文字都由 Claude 写。
+采集者收集原文、定位、对象、关系、足迹和图片，并可依据来源撰写或补充对象概述；专题本身（树的节点、列、主干）、图版等其他文案按原分工处理。对象采集方法见 [资料采集工具](../collection-tools.md#采集方法)。
 
 ## 2 文件与编号
 
 - 资料包：`data/knowledge/script.json`，格式与已有资料包相同，id 前缀 `sc-`。超过约 200 条主张就拆开：`script.json`（传世文献与字体）、`script-artifacts.json`（器物、足迹与图片），分两个 PR。
 - 已有对象直接引用，不另建：秦始皇 `qh-person-ying-zheng`、李斯 `qh-person-li-si`、赵高 `qh-person-zhao-gao`、咸阳 `qh-place-xianyang`、洛阳 `tk-place-luoyang`、耶律阿保机 `sljx-person-yelu-abaoji`、李元昊 `sljx-person-liyuanhao`、颜真卿 `st-person-yan-zhenqing`、赵孟頫 `y9-person-zhao-mengfu`、玄烨 `q11-person-xuanye`。新建前先在 `data/knowledge/` 里查名。
-- 不填 `descriptions`、`topics`、`tours`。
+- 根据资料填写或补充 `descriptions`；`topics`、`tours` 按具体专题任务处理。
 
 ## 3 收什么
 
