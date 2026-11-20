@@ -22,8 +22,8 @@
 
 ## 正式环境与发布
 
-NAS：`192.168.31.10:22`，用户 zehb，项目 `/home/zehb/Projects/jiuzhou-changge`，正式库 `/volume1/docker/JiuzhouChangge/storage/knowledge.sqlite3`；应用入口 `http://192.168.31.10:18088`。当前 Windows 用户可用本机 DPAPI PSCredential：`.local/collection/access/nas-credential.xml` 和 `.local/collection/access/app-credential.xml`，用 PowerShell `Import-Clixml` 读取，在进程内用 `GetNetworkCredential().Password` 进行 SSH 和应用登录，不打印、不写入仓库。SSH 免密不可用；可通过进程内凭据使用 Python Paramiko。凭据仅此 Windows 用户可解密，不需要记忆明文。
+NAS：`192.168.31.10:22`，用户 zehb，项目 `/home/zehb/Projects/jiuzhou-changge`，正式库 `/volume1/docker/JiuzhouChangge/storage/knowledge.sqlite3`；应用入口 `http://192.168.31.10:18088`。SSH 优先使用本机 `~/.ssh/config` 别名与密钥登录；无密钥配置时，当前 Windows 用户可用本机 DPAPI PSCredential：`.local/collection/access/nas-credential.xml` 和 `.local/collection/access/app-credential.xml`，用 PowerShell `Import-Clixml` 读取，在进程内用 `GetNetworkCredential().Password` 进行 SSH 和应用登录，不打印、不写入仓库。若受限于本地免密开关，可通过进程内凭据使用 Python Paramiko。凭据仅此 Windows 用户可解密，不需要记忆明文。
 
 应用登录可用 PowerShell 的 `$login = Invoke-RestMethod -Method Post -Uri http://192.168.31.10:18088/api/v1/session -ContentType application/json -Body $body -SessionVariable session`，JSON body 的 `username` 和 `password` 从 `Import-Clixml` 的 PSCredential 在进程内取得。后续写请求同时带 `-WebSession $session` 和 `-Headers @{'X-CSRF-Token'=$login.csrfToken}`，这是现有接口要求：`POST /api/v1/imports` multipart 表单字段 `file` 上传候选，`POST /api/v1/imports/{id}/preview` 提交所选 `overwrite`，`POST /api/v1/imports/{id}/commit` 传最新预览 token；具体结构以 `apps/api/jiuzhou_api/imports.py` 和应用界面为准。
 
-快照使用正式 SQLite 的只读事务及正常 WAL，不复制单独数据库文件；可通过 NAS 现有 Docker 镜像 `jiuzhou-changge-api:da438ac` 一次性运行采集工具（项目只读、storage 只读、输出目录可写，`PYTHONPATH=/app/apps/api`），或在已有 uv 环境运行。导入使用主应用既有登录、候选上传、预检、冲突比较和确认流程；不得直接 SQL 替换。导入后记录 job、增改跳过数和 revision，并从应用读回本批对象及概述、关系等改动。不要重跑整个正式 ingest。
+快照使用正式 SQLite 的只读事务及正常 WAL，不复制单独数据库文件；可通过 NAS 当前运行版本的 `jiuzhou-changge-api:<APP_VERSION>` 镜像（标签见 `/volume1/docker/JiuzhouChangge/.env`）一次性运行采集工具（项目只读、storage 只读、输出目录可写，`PYTHONPATH=/app/apps/api`），或在已有 uv 环境运行。导入使用主应用既有登录、候选上传、预检、冲突比较和确认流程；不得直接 SQL 替换。导入后记录 job、增改跳过数和 revision，并从应用读回本批对象及概述、关系等改动。不要重跑整个正式 ingest。

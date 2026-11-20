@@ -1,5 +1,6 @@
 # M4 · D3 服饰专题：设想与资料采集说明（交 GPT）
 
+> 状态：**已完成并合并**（PR #63、#64；后经 D4 改版调整，见 `m4-d4-clothing-revision.md`）。
 > 制定：2026-11-09 · Claude。总方案见 `m4-civilization.md`，字段见 SCHEMA.md“专题树”“图片”两段，采集做法同 `m4-d1-script.md`。改版与补充采集见 `m4-d4-clothing-revision.md`。
 
 ## 1 专题设想
