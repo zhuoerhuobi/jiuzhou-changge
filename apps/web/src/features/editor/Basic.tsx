@@ -46,7 +46,7 @@ export function DescriptionFields({ draft, update, confirm }: { draft: EditingDr
   return <>
     <h2 className="editor-section-title">概述</h2>
     {!description ? <button type="button" className="button" onClick={() => update(current => ({ ...current, descriptions: [{ id: newId('description'), objectId: current.object.id, text: '', claimIds: [], passages: [], authoring: { method: '在线整理', aiAssisted: false, note: '' } }] }))}>撰写概述</button> : <>
-      <label>概述文字<textarea className="description-text" rows={10} required value={description.text} onChange={event => patch({ text: event.target.value })} /></label>
+      <label>概述文字<textarea className="description-text" rows={14} required placeholder="空行分段；长文可自第二段起用 ### 小标题，引文用 > 开头" value={description.text} onChange={event => patch({ text: event.target.value })} /></label>
       <ClaimChecks draft={draft} value={description.claimIds} onChange={claimIds => patch({ claimIds })} />
       <PassageFields draft={draft} update={update} />
       <label className="check-field"><input type="checkbox" checked={description.authoring.aiAssisted} onChange={event => patch({ authoring: { ...description.authoring, aiAssisted: event.target.checked } })} />AI 辅助整理</label>

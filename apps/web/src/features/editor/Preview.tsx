@@ -6,6 +6,7 @@ import { safeSourceUrl } from '@/lib/atlas';
 import { lifeSpan } from '@/lib/objects';
 import { spanLabel } from '@/lib/time';
 import { Eyebrow, Portrait, Seal } from '@/ui/marks';
+import { Prose } from '@/ui/Prose';
 
 /** 只读预览直接使用本次表单里的资料，不请求已保存的旧记录。 */
 export function EditorPreview({ draft, registry }: { draft: EditingDraft; registry: ObjectTypeRegistry }) {
@@ -20,7 +21,7 @@ export function EditorPreview({ draft, registry }: { draft: EditingDraft; regist
     <div className="tabs" role="tablist" aria-label="预览内容">{[['summary', '概要'], ['relations', '关系'], ['evidence', '证据']].map(([id, label]) => <button type="button" role="tab" key={id} aria-selected={tab === id} onClick={() => setTab(id)}>{label}</button>)}</div>
     {tab === 'summary' && <div className="preview-body">
       {image ? <figure><img src={`/${image.file}`} alt={image.caption} /><figcaption>{image.caption}</figcaption></figure> : draft.object.type === 'person' && <Portrait id={draft.object.id} name={draft.object.name} />}
-      {draft.descriptions[0] && <p className="folio-lede">{draft.descriptions[0].text}</p>}
+      {draft.descriptions[0] && <Prose text={draft.descriptions[0].text} className="folio-prose" />}
       {draft.object.names.length > 0 && <p className="preview-aliases">{draft.object.names.map(item => item.name).filter(Boolean).join('、')}</p>}
       {draft.descriptions[0]?.passages?.map((passage, index) => { const edition = draft.editions.find(item => item.id === passage.editionId); const source = draft.sources.find(item => item.id === edition?.sourceId); return <p className="form-hint" key={index}>{source?.title} {edition?.label} {passage.locator}</p>; })}
       {draft.media.filter(item => item !== image).map(item => <figure key={item.id}>{item.file && <img src={`/${item.file}`} alt={item.caption} />}<figcaption>{item.caption}</figcaption></figure>)}

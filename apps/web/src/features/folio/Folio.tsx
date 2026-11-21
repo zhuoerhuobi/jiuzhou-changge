@@ -10,6 +10,7 @@ import { compactYear, spanLabel } from '@/lib/time';
 import { safeSourceUrl } from '@/lib/atlas';
 import { CollapseIcon, CrossIcon, EvidenceMark, Eyebrow, ExpandIcon, Ornament, Portrait, Seal } from '@/ui/marks';
 import { ClaimSource } from '@/ui/ClaimSource';
+import { Prose, parseProse } from '@/ui/Prose';
 import { hasPortrait } from '@/lib/portraits';
 
 type Tab = 'summary' | 'relations' | 'evidence';
@@ -256,13 +257,18 @@ interface FolioProps {
 
 export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onEdit, onFocus, lead, onTopic, roomy, columns, expanded, onExpand, locator }: FolioProps) {
   const [tab, setTab] = useState<Tab>('summary');
-  useEffect(() => { setTab('summary'); }, [view.ref.id]);
+  const [proseOpen, setProseOpen] = useState(false);
+  useEffect(() => { setTab('summary'); setProseOpen(false); }, [view.ref.id]);
   const definition = objectType(registry, view.type);
   const extra = dossier ? view.sources.filter(source => !source.dataset) : view.sources;
   const evidenceCount = dossier ? dossier.claims.length : view.sources.length;
   const hasRelations = Boolean(related && related.total > 0);
   const active = tab === 'relations' && !hasRelations ? 'summary' : tab;
   const openById = (id: string) => onOpen(id, related?.objects.find(item => item.id === id));
+  const proseBlocks = useMemo(() => (view.description ? parseProse(view.description) : []), [view.description]);
+  const previewBlocks = proseBlocks.length > 1 && proseBlocks[0].kind === 'paragraph' && proseBlocks[0].text.length < 180 && proseBlocks[1].kind !== 'heading' ? 2 : 1;
+  const canFold = Boolean(!roomy && !expanded && view.description && (proseBlocks.length > previewBlocks || view.description.length > 260));
+  const folded = canFold && !proseOpen;
   /* 人物名竖排在绣像旁，像刻本绣像页的题名；其余对象横排。字号随字数收放 */
   const person = view.type === 'person';
   const primaryImage = dossier?.media?.find(item => item.file && item.primary);
@@ -277,7 +283,21 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
       {dossier.topics.map(place => <button key={`${place.topicId}:${place.nodeId}`} type="button" className="text-button" onClick={() => onTopic(place)}>
         {place.title} · {place.via ? `${place.nodeName}之例` : place.nodeName}</button>)}
     </p>}
-    {view.description && <p className="folio-lede">{view.description}<EvidenceMark onClick={() => setTab('evidence')} label="查看依据" /></p>}
+    {view.description && <div className={`folio-prose-wrap${folded ? ' is-collapsed' : ''}`}>
+      <Prose
+        text={view.description}
+        className={`folio-prose${proseBlocks.length > 1 ? ' is-rich' : ''}`}
+        collapsed={folded}
+        maxBlocks={previewBlocks}
+        tail={folded ? undefined : <EvidenceMark onClick={() => setTab('evidence')} label="查看依据" />}
+      />
+      {canFold && <div className="folio-prose-bar">
+        <button type="button" className="text-button folio-prose-toggle" onClick={() => setProseOpen(open => !open)}>
+          {proseOpen ? '收起正文' : '展读全文'}
+        </button>
+        {folded && <EvidenceMark onClick={() => setTab('evidence')} label="查看依据" />}
+      </div>}
+    </div>}
     {person && primaryImage && <p className="folio-image-credit">{primaryImage.caption} <a href={primaryImage.pageUrl} target="_blank" rel="noreferrer">来源</a> {primaryImage.license}</p>}
     {!lead && dossier?.media && <div className="folio-media">{dossier.media.filter(item => !(person && item === primaryImage)).map(item => <figure key={item.id}>
       {item.file && <img src={`/${item.file}`} alt={item.caption} loading="lazy" />}

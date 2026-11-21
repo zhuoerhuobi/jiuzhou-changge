@@ -4,6 +4,7 @@ import { timeBounds, useDossier, useTopics, type Dossier, type EventEntry, type 
 import { portraitIds } from '@/lib/portraits';
 import { compactYear, spanLabel } from '@/lib/time';
 import { Portrait, RedSeal } from '@/ui/marks';
+import { plainFirstSentence } from '@/ui/Prose';
 
 type Era = Chronology['eras'][number];
 
@@ -37,7 +38,7 @@ function pick<T>(items: T[], salt: number): T | undefined {
   hash ^= hash >>> 15;
   return items[(hash >>> 0) % items.length];
 }
-const firstSentence = (text: string | undefined) => (text ? text.slice(0, text.indexOf('。') + 1 || undefined) : '');
+const firstSentence = plainFirstSentence;
 
 function lifeOf(dossier: Dossier) {
   const year = (property: string) => {

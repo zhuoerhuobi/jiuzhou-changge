@@ -84,7 +84,7 @@ Media → 对象的本地/持久化资源图片或外部图文链接：来源页
 | Claim | statement、kind、subjectId，可选 property/value（文本、数值与单位、时间、对象）、relatedIds、validTime、certainty、reviewStatus |
 | Relation | relationType、fromId、toId、validTime、claimIds（至少一条）；participated 可另带 participation |
 | Evidence / Edition / Source | 证据定位到卷、篇、页与版本；来源与版本分别登记权利 |
-| ObjectDescription | objectId、text、claimIds（至少一条）、passages（所据篇章：editionId + 卷与篇名）、authoring；用一段叙事说明这个对象是什么，依所引主张与所据篇章撰写 |
+| ObjectDescription | objectId、text、claimIds（至少一条）、passages（所据篇章：editionId + 卷与篇名）、authoring；`text` 为多段白话叙述（空行分段，长文支持 `### 小标题`、`> 引文` 与 `**加粗**`；首段须为纯叙述句，供扉页“一人/一事”提取首句）；`claimIds` 作为核心事实锚点，不要求与正文逐句对应 |
 | Topic / Tour | 专题与导览，引用对象和主张；专题可带分节文章、专题树或两者；`authoring` 记录整理方法与是否由 AI 辅助 |
 | Media | objectId、kind、file、sourceUrl、pageUrl、caption、creator、license、primary、sourceId；有 file 的是本地/持久化资源图片（含仓库预置与在线上传），没有的是外部链接 |
 
