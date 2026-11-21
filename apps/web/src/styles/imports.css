@@ -26,6 +26,7 @@
 .import-summary p > span { margin-left: 24px; white-space: nowrap; }
 .import-summary b { margin: 0 3px; font: 600 var(--text-lg)/1 var(--font-num); }
 .import-summary small { color: var(--ink-3); }
+.import-bulk { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; }
 .import-recheck { flex: none; margin: 0; padding: 8px 32px; background: var(--sheet-deep); font-size: var(--text-sm); }
 .import-issues { flex: none; max-height: 220px; overflow: auto; padding: 18px 32px; background: var(--sheet); border-bottom: 1px solid var(--rule-strong); }
 .import-issues h2 { margin: 0 0 12px; font: 700 var(--text-lg)/1.5 var(--font-song); }

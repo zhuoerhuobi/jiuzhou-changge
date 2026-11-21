@@ -77,6 +77,7 @@ export function ImportWorkspace({ id, onClose, onOpen }: { id: string; onClose: 
   };
   const records = useMemo(() => job?.records.filter(row => (filter === 'all' || (filter === 'linked' ? row.linked : row.status === filter))
     && `${row.title} ${row.id} ${kindLabel[row.kind]}`.includes(query.trim())) || [], [job, filter, query]);
+  const conflictKeys = useMemo(() => (job?.records || []).filter(item => item.status === 'conflict').map(recordKey), [job]);
   useEffect(() => { setPage(0); }, [filter, query, job?.id]);
   const row = job?.records.find(record => recordKey(record) === selectedRecord);
   const canCommit = Boolean(job?.status === 'preview' && job.token && !job.issues.length && !dirty && !stale && session.user && !busy);
@@ -104,7 +105,7 @@ export function ImportWorkspace({ id, onClose, onOpen }: { id: string; onClose: 
           {Boolean(job.result.changes && job.result.changes.length > 40) && <div className="import-pagination"><button className="text-button" type="button" disabled={resultPage === 0} onClick={() => setResultPage(value => value - 1)}>上一页</button><span>{resultPage + 1} / {Math.ceil((job.result.changes?.length || 0) / 40)}</span><button className="text-button" type="button" disabled={(resultPage + 1) * 40 >= (job.result.changes?.length || 0)} onClick={() => setResultPage(value => value + 1)}>下一页</button></div>}
         </details>
       </section> : <>
-        {job.records.length > 0 && <div className="import-summary"><p>新增 <b>{job.counts.new || 0}</b> 条<span>相同 <b>{job.counts.same || 0}</b> 条</span><span>冲突 <b>{job.counts.conflict || 0}</b> 条</span>{Boolean(job.counts.linked) && <span>关联更新 <b>{job.counts.linked}</b> 条</span>}</p><small>冲突默认保留当前资料。</small></div>}
+        {job.records.length > 0 && <div className="import-summary"><p>新增 <b>{job.counts.new || 0}</b> 条<span>相同 <b>{job.counts.same || 0}</b> 条</span><span>冲突 <b>{job.counts.conflict || 0}</b> 条</span>{Boolean(job.counts.linked) && <span>关联更新 <b>{job.counts.linked}</b> 条</span>}</p>{conflictKeys.length > 0 ? <div className="import-bulk"><small>已选使用包内 {selection.size} / {conflictKeys.length}</small><button type="button" className="text-button" disabled={Boolean(busy) || selection.size === conflictKeys.length} onClick={() => setSelection(new Set(conflictKeys))}>冲突全部使用包内</button><button type="button" className="text-button" disabled={Boolean(busy) || selection.size === 0} onClick={() => setSelection(new Set())}>全部保留当前</button></div> : <small>冲突默认保留当前资料。</small>}</div>}
         {job.issues.length > 0 && <section className="import-issues" aria-label="检查问题"><h2>检查未通过</h2><ul>{job.issues.map((issue, index) => <li key={index}><b>{issue.path}</b><p>{issue.message}</p></li>)}</ul></section>}
         {(dirty || stale) && <p className="import-recheck" role="status">{stale ? '相关资料已更新，请重新检查。' : '覆盖选择已改变，请检查所选变更。'}</p>}
         {job.records.length > 0 && <div className="import-layout"><div className="import-record-pane" ref={list}>
