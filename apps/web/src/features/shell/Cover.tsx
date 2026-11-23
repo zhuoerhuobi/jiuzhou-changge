@@ -135,6 +135,7 @@ export function Cover({ chronology, tours, events, onEra, onTopic, onCulture, on
         <p>史前至一九一二<i aria-hidden="true" />中国及周边</p>
         <h1>九州长歌</h1>
         <RedSeal chars={['长', '九', '歌', '州']} />
+        <button type="button" className="cover-enter cover-enter-mobile" onClick={onEnter}>展卷<span aria-hidden="true">→</span></button>
       </header>
       <ol className="cover-eras" aria-label="从哪一段开始" onMouseLeave={() => setHovered('')}>
         {(chronology?.eras || []).map((era, index) => {

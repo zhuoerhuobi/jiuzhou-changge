@@ -9,6 +9,7 @@ import type { Division } from '@/lib/divisions';
 import { labelAnchor, type LabelAnchor } from '@/lib/polylabel';
 import { easeInOut, motionMs } from '@/lib/motion';
 import { FOLIO } from '@/app/layout';
+import { LocateIcon } from '@/ui/marks';
 
 setWorkerUrl(workerUrl);
 
@@ -138,6 +139,7 @@ interface Props {
   onVisibleTerritories: (ids: string[]) => void;
   onVisibleDivisions: (ids: string[]) => void;
   onCamera: (camera: Camera) => void;
+  onResetHome?: () => void;
 }
 
 /** 画布字体按需切片加载：先把要用到的字载入，再交给地图绘制，避免首帧落到回退字体。 */
@@ -340,12 +342,16 @@ export function HistoryMap(props: Props) {
       latest.current.onCamera({ lng: Number(center.lng.toFixed(4)), lat: Number(center.lat.toFixed(4)), zoom: Number(map.getZoom().toFixed(2)) });
     });
     map.on('click', event => {
+      const coarse = window.matchMedia('(pointer: coarse)').matches || map.getContainer().clientWidth < 640;
+      const hitTarget: Parameters<Map['queryRenderedFeatures']>[0] = coarse
+        ? [[event.point.x - 8, event.point.y - 8], [event.point.x + 8, event.point.y + 8]]
+        : event.point;
       if (latest.current.showPlaces) {
-        const place = map.queryRenderedFeatures(event.point, { layers: ['place-points', 'place-labels'] })[0];
+        const place = map.queryRenderedFeatures(hitTarget, { layers: ['place-points', 'place-labels'] })[0];
         if (place) { latest.current.onSelect(String(place.properties.id)); return; }
       }
       if (divisionsInteractive()) {
-        const label = map.queryRenderedFeatures(event.point, { layers: divisionLabelLayers })[0];
+        const label = map.queryRenderedFeatures(hitTarget, { layers: divisionLabelLayers })[0];
         const hits = map.queryRenderedFeatures(event.point, { layers: divisionHitLayers });
         const division = label || divisionHitLayers.map(layer => hits.find(feature => feature.layer.id === layer)).find(Boolean);
         if (division && latest.current.divisions.some(item => item.properties.id === division.properties.id)) { latest.current.onSelectDivision(String(division.properties.id)); return; }
@@ -539,11 +545,9 @@ export function HistoryMap(props: Props) {
     if (!bounds) return;
     const [west, south, east, north] = bounds;
     let padding = latest.current.padding;
-    if (point) {
+    if (point && map.getContainer().clientWidth >= 900) {
       // 节点的卷宗可能还在取数，先给即将展开的卷宗留出位置。
-      padding = map.getContainer().clientWidth >= 900
-        ? { ...padding, right: Math.max(padding.right, FOLIO + 48) }
-        : { ...padding, bottom: Math.ceil(window.innerHeight * 0.54) - 44 };
+      padding = { ...padding, right: Math.max(padding.right, FOLIO + 48) };
     }
     const target = map.cameraForBounds([[west, south], [east, north]], { padding, maxZoom: point ? pointZoom : focusRequest.maximumZoom || 6 });
     if (!target || target.center === undefined || target.zoom === undefined) return;
@@ -595,6 +599,7 @@ export function HistoryMap(props: Props) {
     <div className="map-zoom" aria-label="地图缩放">
       <button type="button" aria-label="放大地图" title="放大" onClick={() => mapRef.current?.zoomIn()}>＋</button>
       <button type="button" aria-label="缩小地图" title="缩小" onClick={() => mapRef.current?.zoomOut()}>−</button>
+      {props.onResetHome && <button type="button" className="map-zoom-reset" aria-label="复位全图" title="复位全图" onClick={props.onResetHome}><LocateIcon /></button>}
     </div>
   </div>;
 }

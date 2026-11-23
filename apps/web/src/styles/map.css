@@ -20,6 +20,8 @@
 .map-zoom button { width: 32px; height: 32px; border: 0; background: none; color: var(--ink-2); font: 400 17px/1 var(--font-song); transition: color var(--dur-fast), background var(--dur-fast); }
 .map-zoom button + button { border-top: 1px solid var(--rule); }
 .map-zoom button:hover { color: var(--ink); background: var(--sheet-deep); }
+.map-zoom-reset { display: none; place-items: center; }
+.map-zoom-reset svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 1.5; }
 .attribution { position: absolute; z-index: 3; right: 18px; bottom: calc(var(--foot) + 10px); display: flex; gap: 12px; font: 400 10.5px var(--font-hei); color: var(--ink-3); text-shadow: 0 0 3px var(--paper), 0 0 6px var(--paper); transition: right var(--dur-panel) var(--ease-out); }
 .has-folio .attribution { right: calc(var(--folio-w) + 18px); }
 .attribution a { text-decoration: none; }
@@ -58,9 +60,20 @@
 .map-mark.is-selected .map-mark-seal { color: var(--on-ink); background: var(--zhu); border-color: var(--zhu); }
 .map-mark.is-selected .map-mark-name { color: var(--zhu); }
 
+@media (pointer: coarse), (max-width: 899px) {
+  .map-mark-seal::before { content: ""; position: absolute; inset: -9px; }
+}
 @media (max-width: 899px) {
   .map-status, .map-toast { left: 50%; top: 62px; }
   .map-zoom, .has-folio .map-zoom { display: none; }
-  .attribution, .has-folio .attribution { left: 8px; right: 8px; bottom: calc(var(--foot) + 26px); justify-content: center; gap: 8px; font-size: 10px; }
+  .attribution, .has-folio .attribution { left: 8px; right: 8px; bottom: calc(var(--foot) + 6px); justify-content: center; gap: 8px; font-size: 10px; }
   .has-folio .attribution, .has-page .attribution { display: none; }
+}
+@media (max-width: 639px) {
+  .map-stage { inset: var(--head) 0 0 0; }
+  .map-status, .map-toast { top: calc(var(--head) + 46px); }
+  .map-zoom { display: grid; right: 10px; bottom: calc(var(--foot) + var(--tabbar) + 14px); transition: none; }
+  .map-zoom button { width: 36px; height: 36px; }
+  .map-zoom-reset { display: grid; }
+  .has-folio .map-zoom, .has-page .map-zoom, .on-cover .map-zoom, .attribution { display: none; }
 }

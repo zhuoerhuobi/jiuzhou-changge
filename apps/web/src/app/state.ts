@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { defaultRegionBounds, homeCamera, regionCamera, type Camera, type RegionBounds } from '@/lib/atlas';
+import { defaultCamera, defaultRegionBounds, regionCamera, type Camera, type RegionBounds } from '@/lib/atlas';
 
 /**
  * 时空坐标：全站唯一的全局状态（年份、视野、焦点、透镜、专题、导览），写在网址里。
@@ -33,10 +33,11 @@ function readLegacy(params: URLSearchParams): LegacyFocus | undefined {
 export function readAtlasState(): AtlasState {
   const params = new URLSearchParams(window.location.search);
   const year = numberParam(params, 'year', 1820, -10000, 1912);
+  const baseCamera = defaultCamera();
   const camera = {
-    lng: numberParam(params, 'lng', homeCamera.lng, -180, 180),
-    lat: numberParam(params, 'lat', homeCamera.lat, -85, 85),
-    zoom: numberParam(params, 'z', homeCamera.zoom, 1, 10),
+    lng: numberParam(params, 'lng', baseCamera.lng, -180, 180),
+    lat: numberParam(params, 'lat', baseCamera.lat, -85, 85),
+    zoom: numberParam(params, 'z', baseCamera.zoom, 1, 10),
   };
   const insideRegion = camera.lng >= defaultRegionBounds[0] && camera.lng <= defaultRegionBounds[2]
     && camera.lat >= defaultRegionBounds[1] && camera.lat <= defaultRegionBounds[3] && camera.zoom >= 2;
@@ -45,7 +46,7 @@ export function readAtlasState(): AtlasState {
     query: (params.get('q') || '').slice(0, 100),
     focus: (params.get('focus') || '').slice(0, 200),
     legacy: readLegacy(params),
-    camera: insideRegion ? camera : { ...homeCamera },
+    camera: insideRegion ? camera : baseCamera,
     lens: (lensIds as readonly string[]).includes(params.get('lens') || '') ? params.get('lens') as LensId : 'map',
     tour: (params.get('tour') || '').slice(0, 200),
     step: Math.max(1, Math.floor(numberParam(params, 'step', 1, 1, 999))),
@@ -104,7 +105,7 @@ export function useAtlasState(region: RegionBounds) {
 
   /** 回到扉页：网址清空，坐标复位。 */
   const leave = useCallback(() => {
-    const next: AtlasState = { ...latest.current, query: '', focus: '', legacy: undefined, camera: { ...homeCamera }, lens: 'map', tour: '', step: 1, topic: '' };
+    const next: AtlasState = { ...latest.current, query: '', focus: '', legacy: undefined, camera: defaultCamera(), lens: 'map', tour: '', step: 1, topic: '' };
     latest.current = next;
     setState(next);
     if (!coverRef.current) window.history.pushState(null, '', window.location.pathname);

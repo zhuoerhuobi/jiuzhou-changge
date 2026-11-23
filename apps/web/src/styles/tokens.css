@@ -68,9 +68,13 @@
   --shadow-float: 0 0 0 1px var(--rule-strong), 0 12px 36px rgba(60, 40, 12, 0.22); /* 浮层 */
 
   /* 版式：书口、地脚（时间脊）、卷宗的尺寸，与 app/layout.ts 一致。透镜页宽由脚本按透镜写入 --page-w */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
   --rail: 60px;
-  --head: 0px;           /* 窄屏时书口横放在顶部的高度 */
+  --head: 0px;           /* 窄屏时书口或顶栏的高度 */
   --foot: 78px;
+  --tabbar: 0px;         /* 手机端底部书口栏高度 */
+  --now-strip: 0px;      /* 手机端此刻微签条高度 */
   --folio-w: 408px;
   --page-w: 0px;
 
@@ -86,5 +90,8 @@
   color-scheme: light;
 }
 @media (max-width: 899px) {
-  :root { --rail: 0px; --head: 52px; --foot: 96px; }
+  :root { --rail: 0px; --head: calc(52px + var(--safe-top)); --foot: calc(96px + var(--safe-bottom)); --tabbar: 0px; }
+}
+@media (max-width: 639px) {
+  :root { --rail: 0px; --head: calc(48px + var(--safe-top)); --foot: 76px; --tabbar: calc(52px + var(--safe-bottom)); --now-strip: 36px; }
 }

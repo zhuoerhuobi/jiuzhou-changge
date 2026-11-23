@@ -56,3 +56,11 @@ export const ExpandIcon = () => icon(<path d="M14 5h5v5M19 5l-6.5 6.5M10 19H5v-5
 export const CollapseIcon = () => icon(<path d="M19 5l-6 6M13 6v5h5M5 19l6-6M11 18v-5H6" />);
 export const PlayIcon = () => icon(<path d="M8.5 6v12l10-6z" />);
 export const PauseIcon = () => icon(<path d="M8.5 6v12M15.5 6v12" />);
+export const MapIcon = () => icon(<><path d="M3.5 6.2 9 4l6 2.2 5.5-2.2v13.8L15 20l-6-2.2-5.5 2.2Z" /><path d="M9 4v13.8M15 6.2V20" /></>);
+export const ChronicleIcon = () => icon(<><path d="M6 4v16M10 7h9M10 12h9M10 17h6" /><circle cx="6" cy="7" r="1.3" fill="currentColor" /><circle cx="6" cy="12" r="1.3" fill="currentColor" /><circle cx="6" cy="17" r="1.3" fill="currentColor" /></>);
+export const PeopleIcon = () => icon(<><circle cx="12" cy="8.5" r="3.4" /><path d="M5.5 19.5c.8-3.4 3.4-5.2 6.5-5.2s5.7 1.8 6.5 5.2" /></>);
+export const CultureIcon = () => icon(<><path d="M6.5 4.5h11v15h-11z" /><path d="M9.5 8.5h5M9.5 12h5M9.5 15.5h3.5" /></>);
+export const VariantsIcon = () => icon(<><path d="M4.5 6h6v12h-6zM13.5 6h6v12h-6z" /><path d="M7.5 10h0M16.5 10h0" strokeWidth="2" /></>);
+export const TourIcon = () => icon(<><circle cx="12" cy="12" r="8" /><path d="m14.8 9.2-2 4.8-4.8 2 2-4.8z" /></>);
+export const LocateIcon = () => icon(<><circle cx="12" cy="12" r="5" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /><circle cx="12" cy="12" r="1.3" fill="currentColor" /></>);
+export const ChevronDownIcon = () => icon(<path d="m6.5 9.5 5.5 5.5 5.5-5.5" />);

@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode } from 'react';
+import type { FolioSnap } from '@/app/layout';
 import { objectType, type ObjectTypeRegistry } from '@/lib/catalog';
 import {
   certaintyLabel, claimKindLabel, covers, editionLabel, evidenceRelationLabel, nameAt, relationGroups, timeBounds, timeLabel,
@@ -253,12 +254,20 @@ interface FolioProps {
   onExpand?: () => void;
   /** 定位小图：地图被书页盖住时放在概要里。 */
   locator?: ReactNode;
+  mobile?: boolean;
+  viewportWidth?: number;
+  snap?: FolioSnap;
+  onSnap?: (snap: FolioSnap) => void;
+  contextBack?: string;
 }
 
-export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onEdit, onFocus, lead, onTopic, roomy, columns, expanded, onExpand, locator }: FolioProps) {
+export function Folio({ view, registry, year, dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onEdit, onFocus, lead, onTopic, roomy, columns, expanded, onExpand, locator, mobile, viewportWidth, snap = 'half', onSnap, contextBack }: FolioProps) {
   const [tab, setTab] = useState<Tab>('summary');
   const [proseOpen, setProseOpen] = useState(false);
-  useEffect(() => { setTab('summary'); setProseOpen(false); }, [view.ref.id]);
+  const [dragY, setDragY] = useState(0);
+  const [dragging, setDragging] = useState(false);
+  const dragRef = useRef({ active: false, startY: 0, startTime: 0, moved: false });
+  useEffect(() => { setTab('summary'); setProseOpen(false); setDragY(0); setDragging(false); }, [view.ref.id]);
   const definition = objectType(registry, view.type);
   const extra = dossier ? view.sources.filter(source => !source.dataset) : view.sources;
   const evidenceCount = dossier ? dossier.claims.length : view.sources.length;
@@ -267,14 +276,60 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
   const openById = (id: string) => onOpen(id, related?.objects.find(item => item.id === id));
   const proseBlocks = useMemo(() => (view.description ? parseProse(view.description) : []), [view.description]);
   const previewBlocks = proseBlocks.length > 1 && proseBlocks[0].kind === 'paragraph' && proseBlocks[0].text.length < 180 && proseBlocks[1].kind !== 'heading' ? 2 : 1;
-  const canFold = Boolean(!roomy && !expanded && view.description && (proseBlocks.length > previewBlocks || view.description.length > 260));
+  const isFullMobile = Boolean(mobile && snap === 'full');
+  const canFold = Boolean(!roomy && !expanded && !isFullMobile && view.description && (proseBlocks.length > previewBlocks || view.description.length > 260));
   const folded = canFold && !proseOpen;
   /* 人物名竖排在绣像旁，像刻本绣像页的题名；其余对象横排。字号随字数收放 */
   const person = view.type === 'person';
   const primaryImage = dossier?.media?.find(item => item.file && item.primary);
   const glyphs = [...view.title].length;
-  const upright = person && glyphs <= 6;
-  const size = Math.round((upright ? [0, 54, 54, 46, 38, 30, 25][glyphs] : glyphs <= 2 ? 68 : glyphs <= 4 ? 50 : glyphs <= 7 ? 38 : glyphs <= 11 ? 30 : 24) * (roomy ? 1.25 : 1));
+  const upright = person && glyphs <= (mobile ? 4 : 6) && (!mobile || (viewportWidth ?? 390) >= 380);
+  const size = mobile
+    ? (upright ? [0, 32, 32, 28, 24][glyphs] : glyphs <= 4 ? 30 : glyphs <= 7 ? 25 : glyphs <= 11 ? 21 : 18)
+    : Math.round((upright ? [0, 54, 54, 46, 38, 30, 25][glyphs] : glyphs <= 2 ? 68 : glyphs <= 4 ? 50 : glyphs <= 7 ? 38 : glyphs <= 11 ? 30 : 24) * (roomy ? 1.25 : 1));
+
+  function onDragStart(event: PointerEvent<HTMLDivElement>) {
+    if (!mobile || !onSnap) return;
+    if ((event.target as HTMLElement).closest('button, a')) return;
+    dragRef.current = { active: true, startY: event.clientY, startTime: performance.now(), moved: false };
+    setDragging(true);
+    event.currentTarget.setPointerCapture(event.pointerId);
+  }
+  function onDragMove(event: PointerEvent<HTMLDivElement>) {
+    if (!dragRef.current.active) return;
+    const dy = event.clientY - dragRef.current.startY;
+    if (Math.abs(dy) > 4) dragRef.current.moved = true;
+    const clamped = snap === 'full' ? Math.max(0, dy) : Math.max(-180, dy);
+    setDragY(clamped);
+  }
+  function onDragEnd(event: PointerEvent<HTMLDivElement>) {
+    if (!dragRef.current.active || !onSnap) return;
+    const dy = event.clientY - dragRef.current.startY;
+    const dt = Math.max(1, performance.now() - dragRef.current.startTime);
+    const velocity = dy / dt;
+    dragRef.current.active = false;
+    setDragging(false);
+    setDragY(0);
+    if (!dragRef.current.moved) return;
+    const up = dy < -55 || velocity < -0.45;
+    const down = dy > 55 || velocity > 0.45;
+    if (up) onSnap(snap === 'peek' ? 'half' : 'full');
+    else if (down) {
+      if (snap === 'full') onSnap('half');
+      else if (snap === 'half') onSnap('peek');
+      else onClose();
+    }
+  }
+  const cycleSnap = () => {
+    if (!onSnap) return;
+    onSnap(snap === 'peek' ? 'half' : snap === 'half' ? 'full' : 'half');
+  };
+  const selectTab = (next: Tab) => {
+    setTab(next);
+    if (mobile && onSnap && snap === 'peek') onSnap('half');
+  };
+  const backLabel = back || (mobile ? contextBack : undefined);
+  const handleBack = back ? onBack : onClose;
   /* 概要分两部分：叙述（本节、版本条、专题入口、概述、注）与列表（属性、对阵、世系、经历、此地发生） */
   const story = <>
     {lead}
@@ -317,29 +372,36 @@ export function Folio({ view, registry, year, dossier, dossierState, related, ba
   </>;
   const notes = view.notes.map(note => <p className="folio-note" key={note.label + note.text}><b>{note.label}</b>{note.text}{note.refs && note.refs.length > 0 && <EvidenceMark onClick={() => setTab('evidence')} />}</p>);
   const hasLists = view.facts.length > 0 || [view.sides, view.lineage, view.career, view.here].some(list => list && list.length > 0);
-  return <section className={`folio ${roomy ? 'is-roomy' : ''} ${columns ? 'is-columns' : ''} ${expanded ? 'is-expanded' : ''}`} aria-label={`${view.title}卷宗`}>
-    <header className="folio-top">
-      {back ? <button type="button" className="folio-back" onClick={onBack}><span aria-hidden="true">‹</span>{back}</button>
-        : <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
-      <span className="folio-tools">
-        {onEdit && <button className="text-button" type="button" onClick={onEdit}>编辑</button>}
-        {onExpand && <button className="icon-button" type="button" onClick={onExpand} aria-label={expanded ? '收起卷宗' : '展开卷宗'} title={expanded ? '收起' : '展开'}>{expanded ? <CollapseIcon /> : <ExpandIcon />}</button>}
-        <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
-      </span>
-    </header>
-    <div className={`folio-head ${person ? 'is-person' : ''} ${upright ? 'is-upright' : ''}`} key={view.ref.id}>
-      {person && (primaryImage ? <figure className="portrait portrait-md"><img src={`/${primaryImage.file}`} alt={primaryImage.caption} /></figure> : <Portrait id={view.ref.id} name={view.title} />)}
-      <h2 className="folio-title" style={{ fontSize: size }}>{view.title}</h2>
-      <div className="folio-meta">
-        {back && <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
-        {view.subtitle && <p className="folio-subtitle">{view.subtitle}</p>}
-        {view.span && <p className="folio-span">{view.span.label} {view.span.original && <span className="folio-original">{view.span.original} · </span>}{spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => setTab('evidence')} label="查看依据" />}</p>}
+  const mobileClass = mobile ? `is-${snap}${dragging ? ' is-dragging' : ''}` : '';
+  return <section className={`folio ${roomy ? 'is-roomy' : ''} ${columns ? 'is-columns' : ''} ${expanded ? 'is-expanded' : ''} ${mobileClass}`}
+    style={mobile && dragY ? { transform: `translateY(${dragY}px)` } : undefined}
+    aria-label={`${view.title}卷宗`}>
+    <div className="folio-drag-zone" onPointerDown={onDragStart} onPointerMove={onDragMove} onPointerUp={onDragEnd} onPointerCancel={onDragEnd}>
+      {mobile && <button type="button" className="folio-grabber" onClick={cycleSnap} aria-label={snap === 'full' ? '收起至半屏' : '展开卷宗'}><span aria-hidden="true" /></button>}
+      <header className="folio-top">
+        {backLabel ? <button type="button" className="folio-back" onClick={handleBack}><span aria-hidden="true">‹</span>{backLabel}</button>
+          : <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
+        <span className="folio-tools">
+          {onEdit && <button className="text-button" type="button" onClick={onEdit}>编辑</button>}
+          {mobile && onSnap ? <button className="icon-button" type="button" onClick={() => onSnap(snap === 'full' ? 'half' : 'full')} aria-label={snap === 'full' ? '收起卷宗' : '展开卷宗'} title={snap === 'full' ? '收起' : '展开'}>{snap === 'full' ? <CollapseIcon /> : <ExpandIcon />}</button>
+            : onExpand && <button className="icon-button" type="button" onClick={onExpand} aria-label={expanded ? '收起卷宗' : '展开卷宗'} title={expanded ? '收起' : '展开'}>{expanded ? <CollapseIcon /> : <ExpandIcon />}</button>}
+          <button className="icon-button" type="button" onClick={onClose} aria-label="关闭卷宗"><CrossIcon /></button>
+        </span>
+      </header>
+      <div className={`folio-head ${person ? 'is-person' : ''} ${upright ? 'is-upright' : ''}`} key={view.ref.id}>
+        {person && (primaryImage ? <figure className="portrait portrait-md"><img src={`/${primaryImage.file}`} alt={primaryImage.caption} /></figure> : <Portrait id={view.ref.id} name={view.title} />)}
+        <h2 className="folio-title" style={{ fontSize: size }}>{view.title}</h2>
+        <div className="folio-meta">
+          {backLabel && <span className="folio-type"><Seal registry={registry} type={view.type} size="sm" />{definition?.label || '对象'}</span>}
+          {view.subtitle && <p className="folio-subtitle">{view.subtitle}</p>}
+          {view.span && <p className="folio-span">{view.span.label} {view.span.original && <span className="folio-original">{view.span.original} · </span>}{spanLabel(view.span.start, view.span.end)}{view.span.hasEvidence && <EvidenceMark onClick={() => selectTab('evidence')} label="查看依据" />}</p>}
+        </div>
       </div>
     </div>
     <div className="tabs folio-tabs" role="tablist" aria-label="卷宗内容">
-      <button type="button" role="tab" aria-selected={active === 'summary'} onClick={() => setTab('summary')}>概要</button>
-      {hasRelations && <button type="button" role="tab" aria-selected={active === 'relations'} onClick={() => setTab('relations')}>关系<small>{related!.total}</small></button>}
-      <button type="button" role="tab" aria-selected={active === 'evidence'} onClick={() => setTab('evidence')}>证据<small>{evidenceCount}</small></button>
+      <button type="button" role="tab" aria-selected={active === 'summary'} onClick={() => selectTab('summary')}>概要</button>
+      {hasRelations && <button type="button" role="tab" aria-selected={active === 'relations'} onClick={() => selectTab('relations')}>关系<small>{related!.total}</small></button>}
+      <button type="button" role="tab" aria-selected={active === 'evidence'} onClick={() => selectTab('evidence')}>证据<small>{evidenceCount}</small></button>
     </div>
     <div className="folio-body" key={`${view.ref.id}:${active}`}>
       {active === 'summary' && (columns && (hasLists || locator)

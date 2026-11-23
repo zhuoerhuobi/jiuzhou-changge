@@ -54,6 +54,7 @@ export function ImportWorkspace({ id, onClose, onOpen }: { id: string; onClose: 
   const [page, setPage] = useState(0);
   const [resultPage, setResultPage] = useState(0);
   const [stale, setStale] = useState(false);
+  const [mobileDetail, setMobileDetail] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const list = useRef<HTMLDivElement>(null);
   const dirty = Boolean(job && JSON.stringify([...selection].sort()) !== JSON.stringify([...job.overwrite].sort()));
@@ -108,14 +109,20 @@ export function ImportWorkspace({ id, onClose, onOpen }: { id: string; onClose: 
         {job.records.length > 0 && <div className="import-summary"><p>新增 <b>{job.counts.new || 0}</b> 条<span>相同 <b>{job.counts.same || 0}</b> 条</span><span>冲突 <b>{job.counts.conflict || 0}</b> 条</span>{Boolean(job.counts.linked) && <span>关联更新 <b>{job.counts.linked}</b> 条</span>}</p>{conflictKeys.length > 0 ? <div className="import-bulk"><small>已选使用包内 {selection.size} / {conflictKeys.length}</small><button type="button" className="text-button" disabled={Boolean(busy) || selection.size === conflictKeys.length} onClick={() => setSelection(new Set(conflictKeys))}>冲突全部使用包内</button><button type="button" className="text-button" disabled={Boolean(busy) || selection.size === 0} onClick={() => setSelection(new Set())}>全部保留当前</button></div> : <small>冲突默认保留当前资料。</small>}</div>}
         {job.issues.length > 0 && <section className="import-issues" aria-label="检查问题"><h2>检查未通过</h2><ul>{job.issues.map((issue, index) => <li key={index}><b>{issue.path}</b><p>{issue.message}</p></li>)}</ul></section>}
         {(dirty || stale) && <p className="import-recheck" role="status">{stale ? '相关资料已更新，请重新检查。' : '覆盖选择已改变，请检查所选变更。'}</p>}
-        {job.records.length > 0 && <div className="import-layout"><div className="import-record-pane" ref={list}>
+        {job.records.length > 0 && <div className={`import-layout ${mobileDetail ? 'shows-detail' : ''}`}><div className="import-record-pane" ref={list}>
           <div className="import-filters edit-form"><label>检索记录<input type="search" value={query} onChange={event => setQuery(event.target.value)} /></label><label>记录状态<select value={filter} onChange={event => setFilter(event.target.value as typeof filter)}><option value="all">全部</option>{Object.entries(recordStatusLabel).map(([key, label]) => <option key={key} value={key}>{label}</option>)}</select></label></div>
-          <ul className="import-records">{records.slice(page * 40, (page + 1) * 40).map(record => <li key={recordKey(record)} className={selectedRecord === recordKey(record) ? 'is-selected' : undefined}><button type="button" aria-pressed={selectedRecord === recordKey(record)} onClick={() => setSelectedRecord(recordKey(record))}><small>{kindLabel[record.kind]}<span>{recordStatusLabel[record.status]}</span></small><b>{record.title}</b></button>
+          <ul className="import-records">{records.slice(page * 40, (page + 1) * 40).map(record => <li key={recordKey(record)} className={selectedRecord === recordKey(record) ? 'is-selected' : undefined}><button type="button" aria-pressed={selectedRecord === recordKey(record)} onClick={() => { setSelectedRecord(recordKey(record)); setMobileDetail(true); }}><small>{kindLabel[record.kind]}<span>{recordStatusLabel[record.status]}</span></small><b>{record.title}</b></button>
             {record.status === 'conflict' && <label className="import-choice"><span className="sr-only">{record.title}的处理方式</span><select aria-label={`${record.title}的处理方式`} value={selection.has(recordKey(record)) ? 'overwrite' : 'keep'} disabled={Boolean(busy)} onChange={event => setSelection(current => { const next = new Set(current); if (event.target.value === 'overwrite') next.add(recordKey(record)); else next.delete(recordKey(record)); return next; })}><option value="keep">保留当前</option><option value="overwrite">使用包内</option></select></label>}
           </li>)}</ul>
           {!records.length && <p className="form-note">没有符合条件的记录。</p>}
           {records.length > 40 && <div className="import-pagination"><button type="button" className="text-button" disabled={page === 0} onClick={() => { setPage(value => value - 1); list.current?.scrollTo({ top: 0 }); }}>上一页</button><span>{page + 1} / {Math.ceil(records.length / 40)}</span><button type="button" className="text-button" disabled={(page + 1) * 40 >= records.length} onClick={() => { setPage(value => value + 1); list.current?.scrollTo({ top: 0 }); }}>下一页</button></div>}
-        </div><div className="import-detail-pane">{row && <RecordComparison job={job} row={row} onStale={() => setStale(true)} />}</div></div>}
+        </div><div className="import-detail-pane">
+          {row && <div className="import-mobile-back">
+            <button type="button" className="text-button" onClick={() => setMobileDetail(false)}>‹ 返回记录目录</button>
+            {row.status === 'conflict' && <label className="import-choice"><span className="sr-only">{row.title}的处理方式</span><select aria-label={`${row.title}的处理方式`} value={selection.has(recordKey(row)) ? 'overwrite' : 'keep'} disabled={Boolean(busy)} onChange={event => setSelection(current => { const next = new Set(current); if (event.target.value === 'overwrite') next.add(recordKey(row)); else next.delete(recordKey(row)); return next; })}><option value="keep">保留当前</option><option value="overwrite">使用包内</option></select></label>}
+          </div>}
+          {row && <RecordComparison job={job} row={row} onStale={() => setStale(true)} />}
+        </div></div>}
       </>}
       <footer className="import-actions">{job.status !== 'committed' ? <><button type="button" className="text-button" disabled={Boolean(busy)} onClick={async () => { setBusy('cancel'); setError(''); try { await request(`/api/v1/imports/${job.id}`, 'DELETE'); receive({ ...job, status: 'cancelled', records: [] }); } catch (cause) { setError(errorMessage(cause)); } finally { setBusy(null); } }}>取消任务</button>
         <button type="button" className="button" disabled={Boolean(busy) || !session.user} onClick={() => void perform('check', () => request<ImportJob>(`/api/v1/imports/${job.id}/preview`, 'POST', { overwrite: [...selection] }))}>检查所选变更</button>

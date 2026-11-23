@@ -130,3 +130,12 @@ button:disabled { cursor: default; opacity: 0.5; }
   .member-actions { grid-column: 1 / -1; justify-content: flex-end; padding-top: 6px; }
   .settings-title-row .button { padding-inline: 12px; white-space: nowrap; }
 }
+@media (max-width: 639px) {
+  .authoring-workspace { padding-top: var(--safe-top); padding-bottom: var(--safe-bottom); }
+  .edit-form input:not([type="checkbox"]), .edit-form select, .edit-form textarea { font-size: 16px; min-height: 42px; }
+  .field-pair { grid-template-columns: minmax(0, 1fr); }
+  .editor-head { padding: 10px 12px; gap: 10px; }
+  .editor-content, .editor-preview-pane { padding: 18px 16px 40px; }
+  .editor-nav { padding: 0 12px; }
+  .editor-nav button { min-height: 42px; }
+}

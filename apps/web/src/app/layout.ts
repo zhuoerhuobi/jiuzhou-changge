@@ -11,20 +11,32 @@ export const FOLIO = 408;
 const FOLIO_WIDE = 920;
 /** 地图至少露出这么宽，否则让出整幅。 */
 const MAP_MIN = 420;
+export const MOBILE = 640;
 const WIDE = 900;
 
 export type PageKind = 'chronicle' | 'people' | 'sources' | 'variants' | 'periods' | 'gallery' | 'tree' | 'article' | 'tour';
+export type FolioSnap = 'peek' | 'half' | 'full';
 
 const pageWidths: Record<Exclude<PageKind, 'gallery' | 'people' | 'tree'>, number> = { chronicle: 440, sources: 560, variants: 560, periods: 560, article: 620, tour: 400 };
 
 export function useViewport() {
-  const [width, setWidth] = useState(() => window.innerWidth);
+  const [size, setSize] = useState(() => ({ width: window.innerWidth, height: window.innerHeight }));
   useEffect(() => {
-    const listener = () => setWidth(window.innerWidth);
+    const listener = () => setSize({ width: window.innerWidth, height: window.innerHeight });
     window.addEventListener('resize', listener);
     return () => window.removeEventListener('resize', listener);
   }, []);
-  return { width, wide: width >= WIDE };
+  return { width: size.width, height: size.height, mobile: size.width < MOBILE, wide: size.width >= WIDE };
+}
+
+export function folioSheetHeight(snap: FolioSnap, viewportHeight: number) {
+  if (snap === 'full') return viewportHeight;
+  if (snap === 'peek') return Math.round(Math.max(196, Math.min(252, viewportHeight * 0.28)));
+  return Math.round(Math.max(300, viewportHeight * 0.52));
+}
+
+export function tourSheetHeight(collapsed: boolean, viewportHeight: number) {
+  return collapsed ? 104 : Math.round(Math.max(240, Math.min(370, viewportHeight * 0.42)));
 }
 
 export interface Layout {
@@ -84,7 +96,10 @@ export function layoutOf(kind: PageKind | null, viewport: number, folio: boolean
 export const MASTHEAD = 360;
 
 /** 地图画幅（书口与地脚之间）里没有被书页盖住的范围，供镜头与标注使用。 */
-export function mapPadding(viewport: number, layout: Layout) {
-  if (viewport < WIDE) return { left: 20, right: 20, top: 24, bottom: layout.folio ? Math.round(window.innerHeight * 0.54) - 44 : 28 };
+export function mapPadding(viewport: number, layout: Layout, mobileOverlay?: { topPx: number; bottomPx: number }) {
+  if (viewport < MOBILE && mobileOverlay) {
+    return { left: 16, right: 16, top: mobileOverlay.topPx, bottom: mobileOverlay.bottomPx };
+  }
+  if (viewport < WIDE) return { left: 20, right: 20, top: 24, bottom: layout.folio ? Math.round(window.innerHeight * 0.54) : 28 };
   return { left: layout.page + 48, right: layout.folio + 48, top: 48, bottom: 40 };
 }

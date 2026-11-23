@@ -81,6 +81,7 @@
 .import-result li > b { flex: 1; font: 700 var(--text-md)/1.7 var(--font-song); overflow-wrap: anywhere; }
 .import-result li > button { flex: none; }
 .import-workspace .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.import-mobile-back { display: none; }
 @media (max-width: 899px) {
   .management-actions .button { font-size: var(--text-xs); padding: 6px 8px; letter-spacing: 0.08em; }
   .import-workspace .editor-head { grid-template-columns: auto minmax(0, 1fr) auto; }
@@ -108,4 +109,13 @@
   .import-result { padding: 28px 20px; }
   .import-result li { flex-wrap: wrap; gap: 6px 12px; }
   .import-result li > b { flex-basis: 65%; }
+}
+@media (max-width: 639px) {
+  .import-layout { display: flex; flex-direction: column; overflow: hidden; }
+  .import-record-pane { flex: 1; max-height: none; border-bottom: 0; padding: 14px 16px; }
+  .import-detail-pane { display: none; flex: 1; padding: 16px 16px 28px; overflow: auto; }
+  .import-layout.shows-detail .import-record-pane { display: none; }
+  .import-layout.shows-detail .import-detail-pane { display: block; }
+  .import-mobile-back { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--rule-strong); }
+  .import-filters input, .import-filters select, .import-choice select { font-size: 16px !important; }
 }

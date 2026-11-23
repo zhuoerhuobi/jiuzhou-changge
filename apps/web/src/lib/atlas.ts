@@ -76,6 +76,10 @@ export type RegionBounds = [number, number, number, number];
 export const defaultRegionBounds: RegionBounds = [70, 10, 146, 60];
 export const homeCamera: Camera = { lng: 108, lat: 34, zoom: 4 };
 
+export function defaultCamera(viewportWidth = typeof window !== 'undefined' ? window.innerWidth : 1280): Camera {
+  return viewportWidth < 640 ? { lng: 106.5, lat: 35.5, zoom: 3.1 } : { ...homeCamera };
+}
+
 export function regionCamera(camera: Camera, bounds: RegionBounds = defaultRegionBounds): Camera {
   return {
     lng: Math.max(bounds[0], Math.min(bounds[2], camera.lng)),

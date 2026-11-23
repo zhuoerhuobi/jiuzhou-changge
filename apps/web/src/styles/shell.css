@@ -1,5 +1,5 @@
 /* 版式骨架：地图铺满；左侧书口，下方地脚（时间脊），右侧卷宗，书口旁是透镜页。题签与此刻写在地图左上。 */
-.atlas-app { position: relative; height: 100dvh; min-height: 540px; overflow: hidden; }
+.atlas-app { position: relative; height: 100dvh; min-height: 0; overflow: hidden; }
 
 /* ---------- 书口 ---------- */
 .rail { position: absolute; z-index: 7; inset: 0 auto 0 0; width: var(--rail); display: flex; flex-direction: column; align-items: center; background: var(--sheet); border-right: 1px solid var(--rule-strong); }
@@ -90,6 +90,7 @@
 .palette-field input { flex: 1; min-width: 0; border: 0; background: none; outline: 0; font: 400 var(--text-xl) var(--font-song); color: var(--ink); }
 .palette-field input::placeholder { color: var(--ink-4); }
 .palette-field input::-webkit-search-cancel-button { display: none; }
+.palette-hint { display: none; }
 .palette-results { max-height: min(52vh, 520px); overflow: auto; padding: 4px 0 10px; border-top: 1px solid var(--rule-strong); }
 .palette-scope { margin: 12px 20px 4px; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.2em; color: var(--ink-3); }
 .palette-empty { margin: 14px 20px; }
@@ -160,4 +161,83 @@
   .settings-nav button { padding: 10px 0; }
   .settings-nav button[aria-current="page"] { background: none; box-shadow: inset 0 -2px var(--frame); }
   .settings-content { flex: 1; min-height: 0; padding: 24px 20px 28px; }
+}
+
+/* ---------- 手机端（< 640px）：极简顶栏、底部书口导航栏、此刻微签条与纸页弹层 ---------- */
+@media (max-width: 639px) {
+  .palette-backdrop { padding: 0; align-items: stretch; }
+  .palette { width: 100%; height: 100dvh; display: flex; flex-direction: column; padding-top: var(--safe-top); padding-bottom: var(--safe-bottom); box-shadow: none; }
+  .palette-field { flex: none; height: 54px; padding: 0 10px 0 16px; border-bottom: 1px solid var(--rule-strong); }
+  .palette-field input { font-size: 17px; }
+  .palette-hint { margin: 18px 16px; font: 400 13px/1.7 var(--font-song); color: var(--ink-3); }
+  .palette-results { flex: 1; min-height: 0; max-height: none; border-top: 0; }
+  .result-row { min-height: 48px; padding: 10px 16px; }
+  .result-row small { max-width: 150px; }
+
+  .settings { width: 100%; height: 100dvh; margin: 0; border: 0; box-shadow: none; padding-top: var(--safe-top); padding-bottom: var(--safe-bottom); }
+  .settings-head { margin: 0 16px; padding: 12px 0; }
+  .settings-nav { margin: 0 16px; }
+  .settings-content { padding: 20px 16px 28px; }
+
+  .rail.is-mobile { height: var(--head); padding: var(--safe-top) 6px 0 8px; gap: 6px; justify-content: space-between; }
+  .rail.is-mobile .rail-brand { width: 38px; height: 42px; }
+  .rail.is-mobile .rail-tools { gap: 2px; }
+  .rail.is-mobile .rail-tool { width: 38px; height: 42px; }
+  .mobile-coord { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; }
+  .mobile-tiqian { flex: none; max-width: 92px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 4px 7px; border: 1.5px solid var(--frame); background: var(--sheet-strong); box-shadow: inset 0 0 0 1.5px var(--sheet-strong), inset 0 0 0 2.5px var(--frame); font: 900 13px/1.15 var(--font-song); letter-spacing: 0.08em; color: var(--ink); }
+  .mobile-year-btn { display: inline-flex; align-items: baseline; gap: 3px; min-width: 0; min-height: 40px; padding: 2px 4px; border: 0; background: none; color: var(--ink); }
+  .mobile-year-btn small { font: 700 13px/1 var(--font-song); }
+  .mobile-year-btn b { font: 600 26px/1 var(--font-num); letter-spacing: -0.01em; font-variant-numeric: lining-nums; }
+  .mobile-ganzhi { margin-left: 4px; font: 700 12px/1 var(--font-song); letter-spacing: 0.1em; color: var(--zhu); }
+
+  .mobile-tabbar { position: absolute; z-index: 8; left: 0; right: 0; bottom: 0; height: var(--tabbar); padding-bottom: var(--safe-bottom); display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); background: var(--sheet); border-top: 1px solid var(--rule-strong); }
+  .on-cover .mobile-tabbar, .on-cover .mobile-now-strip { display: none; }
+  .mobile-tab { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 0; background: none; padding: 4px 2px; color: var(--ink-3); }
+  .mobile-tab svg { width: 19px; height: 19px; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .mobile-tab span { font: 700 11.5px/1.1 var(--font-song); letter-spacing: 0.06em; }
+  .mobile-tab small { position: absolute; top: 4px; right: 8px; padding: 0 3px; font: 500 9.5px/1.3 var(--font-num); color: var(--zhu); background: var(--sheet-strong); }
+  .mobile-tab.is-active { color: var(--ink); }
+  .mobile-tab.is-active::before { content: ""; position: absolute; top: -1px; left: 16%; right: 16%; height: 2px; background: var(--zhu); }
+
+  .mobile-now-strip { position: absolute; z-index: 3; left: 8px; right: 8px; top: calc(var(--head) + 6px); min-height: 34px; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 3px 10px; background: rgba(246, 240, 226, 0.9); border: 1px solid var(--rule-strong); backdrop-filter: blur(2px); }
+  .mobile-now-summary { display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; min-height: 28px; border: 0; background: none; padding: 0; text-align: left; font: 700 12.5px/1.2 var(--font-song); color: var(--ink); }
+  .mobile-now-summary svg { width: 14px; height: 14px; stroke: var(--ink-3); stroke-width: 1.6; flex: none; margin-left: auto; }
+  .mobile-now-regimes { display: inline-flex; align-items: center; gap: 8px; min-width: 0; overflow: hidden; white-space: nowrap; }
+  .mobile-now-chip { display: inline-flex; align-items: center; gap: 4px; }
+  .mobile-now-chip .dab { width: 8px; height: 8px; }
+  .mobile-now-regimes small, .mobile-now-count { font: 400 11.5px/1 var(--font-hei); color: var(--ink-3); white-space: nowrap; }
+  .mobile-now-steps { display: flex; align-items: center; gap: 4px; flex: none; border-left: 1px solid var(--rule-strong); padding-left: 6px; }
+  .mobile-now-steps button { border: 0; background: none; padding: 4px 5px; min-height: 28px; font: 500 12px/1 var(--font-song); color: var(--ink-2); white-space: nowrap; }
+  .mobile-now-steps button:disabled { color: var(--ink-4); opacity: 0.55; }
+
+  .mobile-sheet-backdrop { position: fixed; inset: 0; z-index: 18; display: flex; align-items: flex-end; justify-content: center; background: rgba(46, 34, 14, 0.28); animation: ink-in var(--dur-ink) ease-out; }
+  .mobile-action-sheet, .year-modal, .mobile-now-sheet { width: 100%; background: var(--sheet-strong); border-top: 1.5px solid var(--frame); box-shadow: var(--shadow-float); animation: page-from-below var(--dur-panel) var(--ease-out); }
+  .mobile-action-sheet { padding: 8px 20px calc(16px + var(--safe-bottom)); }
+  .mobile-sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0 8px; border-bottom: 1px solid var(--rule-strong); }
+  .mobile-sheet-head h3 { margin: 0; font: 900 18px/1.2 var(--font-song); letter-spacing: 0.08em; }
+  .mobile-sheet-sub { display: block; margin-top: 2px; font: 400 11.5px var(--font-hei); letter-spacing: 0.14em; color: var(--ink-3); }
+
+  .year-modal { padding: 8px 20px calc(18px + var(--safe-bottom)); }
+  .year-modal-form { display: grid; gap: 14px; padding-top: 14px; }
+  .year-modal-sign { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--frame); }
+  .year-modal-sign button { min-height: 40px; border: 0; background: none; font: 700 14px var(--font-song); color: var(--ink-2); }
+  .year-modal-sign button + button { border-left: 1px solid var(--frame); }
+  .year-modal-sign button[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+  .year-modal-input { display: flex; align-items: baseline; gap: 12px; border-bottom: 1.5px solid var(--frame); padding-bottom: 4px; }
+  .year-modal-input input { flex: 1; min-width: 0; border: 0; background: none; outline: 0; font: 600 32px/1.1 var(--font-num); color: var(--ink); }
+  .year-modal-input span { font: 400 13px var(--font-song); color: var(--ink-3); white-space: nowrap; }
+  .year-modal-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .year-modal-steps button { min-height: 38px; border: 1px solid var(--rule-strong); background: var(--sheet); font: 500 13px var(--font-hei); color: var(--ink-2); }
+  .year-modal-actions { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; }
+  .year-modal-actions .button { padding: 9px 12px; }
+
+  .mobile-now-sheet { display: flex; flex-direction: column; max-height: 76dvh; padding: 6px 18px calc(12px + var(--safe-bottom)); }
+  .mobile-now-tabs { margin-top: 10px; gap: 20px; }
+  .mobile-now-body { flex: 1; min-height: 0; overflow-y: auto; padding: 12px 0 8px; overscroll-behavior: contain; }
+  .mobile-regime-list { max-width: none; gap: 6px 14px; margin: 0 0 12px; }
+  .mobile-regime-list .regime-chip { min-height: 36px; font-size: 14px; }
+  .mobile-event-list { list-style: none; margin: 0 0 12px; padding: 0; border-top: 1px solid var(--rule); }
+  .mobile-event-list li { border-bottom: 1px solid var(--rule); }
+  .mobile-event-list .now-event { padding: 8px 2px; }
+  .mobile-sheet-steps button { min-height: 40px; padding: 6px 0; }
 }

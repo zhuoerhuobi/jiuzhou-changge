@@ -70,6 +70,7 @@ export function CommandPalette(props: Props) {
           onKeyDown={event => { if (event.key === 'Enter') list.current?.querySelector<HTMLButtonElement>('.result-row')?.click(); }} />
         <button type="button" className="icon-button" onClick={props.onClose} aria-label="关闭搜索"><CrossIcon /></button>
       </label>
+      {!typed && <p className="palette-hint">可搜政权、人物、事件、制度、区划或地名</p>}
       {typed && <div className="palette-results" role="listbox" ref={list}>
         {total === 0 && <p className="palette-empty">没有匹配。</p>}
         {props.objects.length > 0 && <p className="palette-scope">不限年份</p>}

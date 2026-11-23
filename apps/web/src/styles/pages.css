@@ -37,7 +37,11 @@
 /* ---------- 人物：画像墙。有画像的排图，其余排姓名目录 ---------- */
 .page.is-wall .page-head { padding-left: 44px; padding-right: 30px; }
 .page.is-wall .page-body { padding: 0 44px 36px; }
-.wall-tools { display: flex; justify-content: flex-end; margin: 14px 0 -6px; }
+.chronicle-jump { display: none; }
+.wall-tools { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin: 14px 0 -6px; }
+.wall-filter { flex: 1; max-width: 180px; min-width: 0; border: 0; border-bottom: 1px solid var(--rule-strong); background: none; padding: 4px 2px; font: 400 13px/1.4 var(--font-hei); color: var(--ink); outline: 0; }
+.wall-filter:focus { border-color: var(--ink); }
+.wall-filter::placeholder { color: var(--ink-4); }
 .wall-tools .text-button[aria-pressed="true"] { border-color: var(--ink); }
 .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 30px 26px; max-width: 1500px; padding: 26px 0 30px; }
 .wall-tile { display: grid; justify-items: center; align-content: start; gap: 3px; padding: 0; border: 0; background: none; color: var(--ink); text-align: center; }
@@ -128,9 +132,7 @@
 .tour-nav { display: flex; align-items: center; justify-content: space-between; padding: 12px 30px 16px; border-top: 1px solid var(--rule); }
 
 @media (max-width: 899px) {
-  .page { left: 0; top: 52px; border-right: 0; animation-name: page-from-below; }
-  /* 窄屏一次只看一张：打开卷宗时透镜页暂收，关上卷宗回到列表 */
-  .has-folio .page:not(.is-tour) { display: none; }
+  .page { left: 0; top: var(--head); border-right: 0; animation-name: page-from-below; }
   .page-head { min-height: 0; padding: 14px 8px 10px 18px; }
   .page-head h2 { font-size: var(--text-xl); }
   .page-body { padding: 0 18px 18px; }
@@ -146,5 +148,50 @@
   .tour-body { padding: 12px 18px 4px; }
   .tour-body h3 { font-size: var(--text-2xl); }
   .tour-nav { padding: 8px 18px 10px; }
-  .has-page.page-tour .folio { max-height: calc(62dvh - 52px - var(--foot)); }
+}
+@media (max-width: 899px) and (min-width: 640px) {
+  /* 平板一次只看一张：打开卷宗时透镜页暂收，关上卷宗回到列表 */
+  .has-folio .page:not(.is-tour) { display: none; }
+  .has-page.page-tour .folio { max-height: calc(62dvh - var(--head) - var(--foot)); }
+}
+@media (max-width: 639px) {
+  .page { right: 0; bottom: var(--tabbar); width: auto; }
+  .page-chronicle .page, .page-people .page, .page-variants .page { bottom: calc(var(--foot) + var(--tabbar)); }
+  .page-head { padding: 10px 10px 8px 16px; gap: 10px; }
+  .page-head p { font-size: 13px; }
+  .page-body { padding: 0 16px 20px; }
+  .page.is-wall .page-head { padding: 10px 10px 8px 16px; }
+  .page.is-wall .page-body { padding: 0 16px 22px; }
+  .wall-tools { position: sticky; top: 0; z-index: 2; justify-content: space-between; margin: 0 -16px; padding: 8px 16px; background: var(--sheet); border-bottom: 1px solid var(--rule); }
+  .wall-filter { max-width: none; font-size: 16px; }
+  .wall { gap: 18px 12px; padding: 14px 0 18px; }
+  .wall-names { columns: 1; padding-top: 8px; }
+  .wall-names button { min-height: 44px; padding: 9px 2px; }
+
+  .chronicle-jump { display: flex; justify-content: flex-end; padding: 8px 0 0; }
+  .chronicle > li { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 12px 0; }
+  .chronicle-year { display: flex; align-items: baseline; gap: 8px; }
+  .chronicle-year b { font-size: 20px; }
+  .chronicle-lives { gap: 4px; }
+  .chronicle-lives button { padding: 3px 2px; }
+
+  .volumes > li > button, .period-head { min-height: 46px; }
+  .account { padding: 10px 12px 12px; background: var(--sheet-strong); }
+
+  .page.is-tour { top: auto; bottom: 0; z-index: 9; max-height: min(44dvh, 380px); border-top: 1.5px solid var(--frame); padding-bottom: var(--safe-bottom); }
+  .page.is-tour .page-head { padding-top: 2px; }
+  .tour-grabber { margin: 0; }
+  .tour-steps { padding: 0 16px; }
+  .tour-steps li { width: auto; }
+  .tour-steps button { min-width: 52px; padding: 10px 8px; white-space: nowrap; text-align: center; }
+  .tour-body { padding: 10px 16px 4px; }
+  .tour-body h3 { font-size: 22px; }
+  .tour-nav { padding: 8px 16px 10px; }
+  .page.is-tour.is-collapsed { max-height: none; }
+  .tour-peek-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 10px 10px 16px; }
+  .tour-peek-main { display: flex; align-items: baseline; gap: 8px; min-width: 0; flex: 1; border: 0; background: none; padding: 6px 0; text-align: left; }
+  .tour-peek-main small { flex: none; font: 500 13px/1 var(--font-num); color: var(--zhu); }
+  .tour-peek-main b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 15px/1.2 var(--font-song); }
+  .tour-peek-actions { display: flex; align-items: center; gap: 6px; flex: none; }
+  .tour-peek-actions .text-button { min-width: 32px; min-height: 36px; border-bottom: 0; font-size: 20px; }
 }

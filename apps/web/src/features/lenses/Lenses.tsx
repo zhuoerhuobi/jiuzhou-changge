@@ -98,6 +98,11 @@ export function ChronicleLens({ range, year, registry, focusId, events, onOpen, 
     {!range && <p className="lens-muted">正在确定年代范围…</p>}
     {failed && <p className="lens-muted">年表暂不可读。</p>}
     {range && !failed && !years.length && <p className="lens-muted">{events ? '这段时间暂无记录。' : '正在整理…'}</p>}
+    {shownYear !== null && <div className="chronicle-jump">
+      <button type="button" className="text-button" onClick={() => current.current?.scrollIntoView({ block: 'center', behavior: 'smooth' })}>
+        定位至 {compactYear(shownYear)} 年
+      </button>
+    </div>}
     <ol className="chronicle">
       {years.map(([value, block]) => <li key={value} ref={value === shownYear ? current : undefined} className={value === year ? 'is-current' : ''}>
         <div className="chronicle-year"><b>{compactYear(value)}</b><small>{ganzhi(value)}</small></div>
@@ -138,8 +143,11 @@ export function PeopleWall({ focusId, year, era, onOpen, onClose }: {
   const range = useMemo(() => (era ? { start: era.startYear, end: era.endYear } : null), [era]);
   const { data, error, loading, retry } = usePeople(range);
   const [alive, setAlive] = useState(false);
+  const [filter, setFilter] = useState('');
+  useEffect(() => { setFilter(''); }, [era?.name]);
   const living = (item: ObjectSummary) => item.spanBasis === 'own' && item.startYear != null && item.endYear != null && item.startYear <= year && year <= item.endYear;
-  const people = (data?.items || []).filter(item => !alive || living(item));
+  const query = filter.trim();
+  const people = (data?.items || []).filter(item => (!alive || living(item)) && (!query || item.name.includes(query)));
   const pictured = people.filter(item => hasPortrait(item.id));
   const named = people.filter(item => !hasPortrait(item.id));
   const livingCount = (data?.items || []).filter(living).length;
@@ -151,9 +159,11 @@ export function PeopleWall({ focusId, year, era, onOpen, onClose }: {
     {(!range || loading) && <p className="lens-muted" role="status">{data ? `已载入 ${data.items.length} / ${data.total} 人，正在加载其余人物…` : '正在加载人物…'}</p>}
     {data && !data.items.length && <p className="lens-muted">这个时期暂无人物。</p>}
     {data && data.items.length > 0 && <div ref={body}>
-      {livingCount > 0 && <p className="wall-tools">
-        <button type="button" className="text-button" aria-pressed={alive} onClick={() => setAlive(!alive)}>{alive ? `全部 ${data.items.length} 人` : `${compactYear(year)} 年在世 ${livingCount} 人`}</button>
-      </p>}
+      {(livingCount > 0 || data.items.length > 20) && <div className="wall-tools">
+        {data.items.length > 20 && <input type="search" className="wall-filter" value={filter} onChange={event => setFilter(event.target.value)} placeholder="筛本朝人名" aria-label="筛选本朝人名" />}
+        {livingCount > 0 && <button type="button" className="text-button" aria-pressed={alive} onClick={() => setAlive(!alive)}>{alive ? `全部 ${data.items.length} 人` : `${compactYear(year)} 年在世 ${livingCount} 人`}</button>}
+      </div>}
+      {query && !people.length && <p className="lens-muted">本朝无匹配“{query}”的人物。</p>}
       {pictured.length > 0 && <div className="wall">
         {pictured.map(item => <button key={item.id} type="button" className={`wall-tile ${item.id === focusId ? 'is-focus' : ''}`} onClick={() => onOpen(item.id)}>
           <Portrait id={item.id} name={item.name} size="fill" />
