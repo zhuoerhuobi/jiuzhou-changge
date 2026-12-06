@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { LngLat, Map, Marker, setWorkerUrl, type ExpressionSpecification, type GeoJSONSource, type LayerSpecification, type StyleSpecification } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
-import type { FeatureCollection, Point } from 'geojson';
+import type { FeatureCollection, LineString, Point } from 'geojson';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { Camera, HistoricalPlace, RegionBounds } from '@/lib/atlas';
 import type { Territory } from '@/lib/territories';
 import type { Division } from '@/lib/divisions';
 import { labelAnchor, type LabelAnchor } from '@/lib/polylabel';
-import { easeInOut, motionMs } from '@/lib/motion';
+import { easeInOut, motionMs, reducedMotion } from '@/lib/motion';
+import { portraitUrl } from '@/lib/portraits';
 import { FOLIO } from '@/app/layout';
 import { LocateIcon } from '@/ui/marks';
 
@@ -39,14 +40,38 @@ const territoryLayers: LayerSpecification[] = [
 ];
 const ghostLayers = territoryLayers.map(layer => ({ ...layer, id: `ghost-${layer.id}`, source: `ghost-${(layer as { source: string }).source}` }) as LayerSpecification);
 /** 各疆域图层的满值不透明度；detail 是放大到区划层级时按缩放退淡的分档。 */
-const territoryOpacity: { layer: string; property: 'fill-opacity' | 'line-opacity'; base: number; detail?: number[] }[] = [
-  { layer: 'relation-fill', property: 'fill-opacity', base: 0.06 },
-  { layer: 'territory-fill', property: 'fill-opacity', base: 0.13, detail: [4.5, 0.13, 6, 0.06, 8, 0.03] },
-  { layer: 'territory-band', property: 'line-opacity', base: 0.3, detail: [4.5, 0.3, 6, 0.12, 8, 0.05] },
-  { layer: 'territory-edge', property: 'line-opacity', base: 0.7 },
-  { layer: 'relation-edge', property: 'line-opacity', base: 0.7 },
+const territoryOpacity: {
+  layer: string; property: 'fill-opacity' | 'line-opacity'; base: number;
+  highlight?: { primary: number; ally: number; rival: number; dim: number };
+  detail?: number[];
+}[] = [
+  { layer: 'relation-fill', property: 'fill-opacity', base: 0.06, highlight: { primary: 0.06, ally: 0.06, rival: 0.06, dim: 0.02 } },
+  { layer: 'territory-fill', property: 'fill-opacity', base: 0.13, highlight: { primary: 0.24, ally: 0.16, rival: 0.16, dim: 0.04 }, detail: [4.5, 0.13, 6, 0.06, 8, 0.03] },
+  { layer: 'territory-band', property: 'line-opacity', base: 0.3, highlight: { primary: 0.45, ally: 0.32, rival: 0.32, dim: 0.1 }, detail: [4.5, 0.3, 6, 0.12, 8, 0.05] },
+  { layer: 'territory-edge', property: 'line-opacity', base: 0.7, highlight: { primary: 0.92, ally: 0.78, rival: 0.78, dim: 0.25 } },
+  { layer: 'relation-edge', property: 'line-opacity', base: 0.7, highlight: { primary: 0.7, ally: 0.7, rival: 0.7, dim: 0.25 } },
 ];
-function opacityValue(entry: typeof territoryOpacity[number], scale: number, detailed: boolean): ExpressionSpecification | number {
+function roleScaleExpr(scale: number, hl: NonNullable<typeof territoryOpacity[number]['highlight']>, dimOthers: boolean): ExpressionSpecification {
+  const noneVal = (dimOthers ? hl.dim : hl.ally) * scale;
+  return ['case',
+    ['==', ['get', 'highlightRole'], 'primary'], hl.primary * scale,
+    ['==', ['get', 'highlightRole'], 'ally'], hl.ally * scale,
+    ['==', ['get', 'highlightRole'], 'rival'], hl.rival * scale,
+    ['==', ['get', 'highlightRole'], 'none'], noneVal,
+    hl.ally * scale,
+  ] as unknown as ExpressionSpecification;
+}
+function opacityValue(entry: typeof territoryOpacity[number], scale: number, detailed: boolean, theaterDim?: { active: boolean; dimOthers: boolean }): ExpressionSpecification | number {
+  if (theaterDim?.active && entry.highlight) {
+    if (detailed && entry.detail) {
+      const ratio = (v: number) => v / entry.base;
+      const hl = entry.highlight;
+      return ['interpolate', ['linear'], ['zoom'],
+        ...entry.detail.map((value, index) => index % 2 ? roleScaleExpr(scale * ratio(value), hl, theaterDim.dimOthers) : value),
+      ] as unknown as ExpressionSpecification;
+    }
+    return roleScaleExpr(scale, entry.highlight, theaterDim.dimOthers);
+  }
   if (detailed && entry.detail) return ['interpolate', ['linear'], ['zoom'], ...entry.detail.map((value, index) => index % 2 ? value * scale : value)] as ExpressionSpecification;
   return entry.base * scale;
 }
@@ -83,6 +108,7 @@ const mapStyle: StyleSpecification = {
     'ghost-territory-borders': { type: 'geojson', data: emptyCollection },
     divisions: { type: 'geojson', data: emptyCollection },
     'division-names': { type: 'geojson', data: emptyCollection },
+    'theater-routes': { type: 'geojson', data: emptyCollection },
   },
   layers: [
     { id: 'sea', type: 'background', paint: { 'background-color': '#bcd3c8' } },
@@ -100,6 +126,9 @@ const mapStyle: StyleSpecification = {
     { id: 'division-selected-edge', type: 'line', source: 'divisions', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': zhu, 'line-width': 1.8 } },
     { id: 'territory-selected-glow', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': zhu, 'line-width': 8, 'line-blur': 6, 'line-opacity': 0.25 } },
     { id: 'territory-selected-edge', type: 'line', source: 'territory-borders', filter: ['==', ['get', 'id'], ''], paint: { 'line-color': zhu, 'line-width': 1.8 } },
+    { id: 'theater-route-wash', type: 'line', source: 'theater-routes', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 7, 'line-blur': 4, 'line-opacity': 0.2 } },
+    { id: 'theater-route-ink-solid', type: 'line', source: 'theater-routes', filter: ['==', ['get', 'dashed'], false], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 2.4, 'line-opacity': 0.88 } },
+    { id: 'theater-route-ink-dashed', type: 'line', source: 'theater-routes', filter: ['==', ['get', 'dashed'], true], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 2.2, 'line-dasharray': [4, 3], 'line-opacity': 0.86 } },
     { id: 'place-points', type: 'circle', source: 'places', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 2, 8, 4], 'circle-color': '#f4ecdb', 'circle-stroke-color': '#2b241b', 'circle-stroke-width': 1.1 } },
     ...divisionLabels,
     { id: 'place-labels', type: 'symbol', source: 'places', minzoom: 4.5, layout: { 'text-field': ['get', 'name'], 'text-font': fonts, 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 11, 8, 14], 'text-offset': [0, 0.9], 'text-anchor': 'top', 'text-padding': 4, 'text-max-width': 8 }, paint: { 'text-color': '#2b241b', 'text-halo-color': 'rgba(244,236,219,0.9)', 'text-halo-width': 1.5 } },
@@ -114,6 +143,24 @@ const mapStyle: StyleSpecification = {
  */
 /** 地图印记：事件（事）、人物经历（编号）、文明对象（类型印，如物、文）；faint 为读专题时本年之外的落点。 */
 export interface MapMark { key: string; objectId: string; lngLat: [number, number]; kind: 'event' | 'trace' | 'culture'; label: string; note?: string; order?: number; seal?: string; faint?: boolean; approximate: boolean; selected: boolean }
+
+export interface MapTheaterRoute {
+  id: string; label: string; points: [number, number][]; curve: 'straight' | 'arc_left' | 'arc_right';
+  style: 'advance' | 'retreat' | 'expedition' | 'envoy'; color: string; order: number;
+}
+export interface MapTheaterPin {
+  key: string; objectId: string; lngLat: [number, number]; style: 'portrait' | 'event' | 'city';
+  label: string; sublabel?: string; emphasis: 'primary' | 'secondary';
+}
+export interface MapTheaterPolity { objectId: string; role: 'primary' | 'ally' | 'rival'; colorOverride?: string | null }
+export interface MapTheaterOverlay {
+  routes: MapTheaterRoute[];
+  pins: MapTheaterPin[];
+  highlightPolities: MapTheaterPolity[];
+  dimOtherPolities: boolean;
+  replayNonce?: number;
+  hideZoomControls?: boolean;
+}
 
 export interface FocusRequest { bounds?: [number, number, number, number]; point?: [number, number]; zoom?: number; nonce: number; maximumZoom?: number; fitVisibleMap?: boolean }
 interface Props {
@@ -135,6 +182,7 @@ interface Props {
   onSelectTerritory: (id: string) => void;
   onSelectDivision: (id: string) => void;
   marks: MapMark[];
+  theater?: MapTheaterOverlay;
   onSelectObject: (objectId: string) => void;
   onVisibleTerritories: (ids: string[]) => void;
   onVisibleDivisions: (ids: string[]) => void;
@@ -160,10 +208,52 @@ function whenTilesReady(map: Map, sources: string[]): Promise<void> {
   });
 }
 
+function sampleCurve(points: [number, number][], curve: MapTheaterRoute['curve']): [number, number][] {
+  if (points.length < 2) return points;
+  if (curve === 'straight') {
+    const out: [number, number][] = [];
+    for (let i = 0; i < points.length - 1; i++) {
+      const [x0, y0] = points[i];
+      const [x1, y1] = points[i + 1];
+      const segs = 20;
+      for (let s = 0; s < segs; s++) {
+        const t = s / segs;
+        out.push([x0 + (x1 - x0) * t, y0 + (y1 - y0) * t]);
+      }
+    }
+    out.push(points[points.length - 1]);
+    return out;
+  }
+  const sign = curve === 'arc_left' ? 1 : -1;
+  const out: [number, number][] = [];
+  for (let i = 0; i < points.length - 1; i++) {
+    const [x0, y0] = points[i];
+    const [x1, y1] = points[i + 1];
+    const dx = x1 - x0;
+    const dy = y1 - y0;
+    const cx = (x0 + x1) / 2 - dy * 0.14 * sign;
+    const cy = (y0 + y1) / 2 + dx * 0.14 * sign;
+    const segs = 32;
+    for (let s = 0; s < segs; s++) {
+      const t = s / segs;
+      const u = 1 - t;
+      out.push([u * u * x0 + 2 * u * t * cx + t * t * x1, u * u * y0 + 2 * u * t * cy + t * t * y1]);
+    }
+  }
+  out.push(points[points.length - 1]);
+  return out;
+}
+
+function headingDeg(a: [number, number], b: [number, number]) {
+  const dx = (b[0] - a[0]) * Math.cos(((a[1] + b[1]) * Math.PI) / 360);
+  const dy = b[1] - a[1];
+  return (Math.atan2(-dy, dx) * 180) / Math.PI;
+}
+
 interface LabelEntry { marker: Marker; element: HTMLButtonElement; territory: Territory; anchor: LabelAnchor }
 
 export function HistoryMap(props: Props) {
-  const { places, territories, divisions, selected, selectedTerritory, selectedDivision, camera, regionBounds, showPlaces, showTerritories, showDivisions, hasVisibleDivisions, focusRequest } = props;
+  const { places, territories, divisions, selected, selectedTerritory, selectedDivision, camera, regionBounds, showPlaces, showTerritories, showDivisions, hasVisibleDivisions, focusRequest, theater } = props;
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<Map | null>(null);
   const stoppingCamera = useRef(false);
@@ -175,6 +265,9 @@ export function HistoryMap(props: Props) {
   const labels = useRef<LabelEntry[]>([]);
   const leavingLabels = useRef(new Set<Marker>());
   const markEntries = useRef(new globalThis.Map<string, Marker>());
+  const theaterPinEntries = useRef(new globalThis.Map<string, Marker>());
+  const theaterRouteMarkers = useRef<Marker[]>([]);
+  const routeAnim = useRef(0);
   /** 主图层上现在画着的一帧，换年时交给残影图层。 */
   const shownFrame = useRef<{ fills: FeatureCollection; borders: FeatureCollection } | null>(null);
   const fade = useRef({ frame: 0, progress: 1 });
@@ -191,9 +284,11 @@ export function HistoryMap(props: Props) {
     const map = mapRef.current;
     if (!map) return;
     fade.current.progress = progress;
+    const th = latest.current.theater;
+    const theaterDim = th && th.highlightPolities.length > 0 ? { active: true, dimOthers: th.dimOtherPolities } : undefined;
     for (const entry of territoryOpacity) {
-      map.setPaintProperty(entry.layer, entry.property, opacityValue(entry, progress, detailed.current));
-      map.setPaintProperty(`ghost-${entry.layer}`, entry.property, opacityValue(entry, ghostScale(entry.base, progress), detailed.current));
+      map.setPaintProperty(entry.layer, entry.property, opacityValue(entry, progress, detailed.current, theaterDim));
+      map.setPaintProperty(`ghost-${entry.layer}`, entry.property, opacityValue(entry, ghostScale(entry.base, progress), detailed.current, theaterDim));
     }
   }
 
@@ -373,12 +468,14 @@ export function HistoryMap(props: Props) {
     const observer = new ResizeObserver(() => { map.resize(); setViewportRevision(value => value + 1); });
     observer.observe(container.current);
     return () => {
-      cancelAnimationFrame(frame); cancelAnimationFrame(fade.current.frame);
+      cancelAnimationFrame(frame); cancelAnimationFrame(fade.current.frame); cancelAnimationFrame(routeAnim.current);
       territoryUpdate.current++; divisionUpdate.current++; placeUpdate.current++;
       loadedTerritories.current = null; loadedDivisions.current = null; shownFrame.current = null;
       labels.current.forEach(entry => entry.marker.remove()); labels.current = [];
       leavingLabels.current.forEach(marker => marker.remove()); leavingLabels.current.clear();
       markEntries.current.forEach(marker => marker.remove()); markEntries.current.clear();
+      theaterPinEntries.current.forEach(marker => marker.remove()); theaterPinEntries.current.clear();
+      theaterRouteMarkers.current.forEach(marker => marker.remove()); theaterRouteMarkers.current = [];
       observer.disconnect(); map.remove(); mapRef.current = null;
     };
   }, []);
@@ -393,23 +490,47 @@ export function HistoryMap(props: Props) {
     });
   }, [places, ready]);
 
+  const highlightKey = theater?.highlightPolities.map(item => `${item.objectId}:${item.role}:${item.colorOverride || ''}`).join('|') || '';
+  const dimOthersKey = Boolean(theater?.dimOtherPolities);
+
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
     const token = ++territoryUpdate.current;
     const stale = () => token !== territoryUpdate.current || mapRef.current !== map;
     cancelAnimationFrame(fade.current.frame);
+    const hlMap = new globalThis.Map((theater?.highlightPolities || []).map(item => [item.objectId, item]));
     const fills: FeatureCollection = {
       type: 'FeatureCollection',
       features: territories.map(territory => {
         const properties = { ...territory.properties };
         delete properties.borderGeometry;
-        return { ...territory, properties };
+        const hl = hlMap.get(territory.properties.entityId);
+        return {
+          ...territory,
+          properties: {
+            ...properties,
+            color: hl?.colorOverride || properties.color,
+            highlightRole: hl ? hl.role : hlMap.size > 0 ? 'none' : 'ally',
+          },
+        };
       }),
     };
     const borders: FeatureCollection = {
       type: 'FeatureCollection',
-      features: territories.map(territory => ({ type: 'Feature', properties: { id: territory.properties.id, kind: territory.properties.kind, color: territory.properties.color }, geometry: territory.properties.borderGeometry || territory.geometry })),
+      features: territories.map(territory => {
+        const hl = hlMap.get(territory.properties.entityId);
+        return {
+          type: 'Feature',
+          properties: {
+            id: territory.properties.id,
+            kind: territory.properties.kind,
+            color: hl?.colorOverride || territory.properties.color,
+            highlightRole: hl ? hl.role : hlMap.size > 0 ? 'none' : 'ally',
+          },
+          geometry: territory.properties.borderGeometry || territory.geometry,
+        };
+      }),
     };
     const previous = shownFrame.current;
     const duration = previous && latest.current.showTerritories ? motionMs('--dur-dissolve') : 0;
@@ -442,7 +563,7 @@ export function HistoryMap(props: Props) {
       console.error('疆域数据更新失败', error);
       setFailure(true);
     });
-  }, [territories, ready]);
+  }, [territories, ready, highlightKey, dimOthersKey]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -592,14 +713,164 @@ export function HistoryMap(props: Props) {
     layoutMarks();
   }, [props.marks, ready]);
 
+  /* ---------- 剧场增强：动态墨线路径 ---------- */
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    cancelAnimationFrame(routeAnim.current);
+    theaterRouteMarkers.current.forEach(marker => marker.remove());
+    theaterRouteMarkers.current = [];
+    const src = map.getSource('theater-routes') as GeoJSONSource | undefined;
+    const routes = theater?.routes || [];
+    if (!src || !routes.length) {
+      src?.setData(emptyCollection);
+      return;
+    }
+    const sampled = [...routes]
+      .sort((a, b) => a.order - b.order)
+      .map(route => ({ route, pts: sampleCurve(route.points, route.curve) }))
+      .filter(item => item.pts.length >= 2);
+    const toFeatures = (progressByIndex: number[]): FeatureCollection<LineString> => ({
+      type: 'FeatureCollection',
+      features: sampled.flatMap(({ route, pts }, idx) => {
+        const p = progressByIndex[idx];
+        if (p <= 0) return [];
+        const count = Math.max(2, Math.round(pts.length * p));
+        return [{
+          type: 'Feature' as const,
+          properties: {
+            id: route.id,
+            color: route.color,
+            dashed: route.style === 'expedition' || route.style === 'envoy',
+          },
+          geometry: { type: 'LineString' as const, coordinates: pts.slice(0, count) },
+        }];
+      }),
+    });
+    const addAnnotations = () => {
+      if (mapRef.current !== map) return;
+      for (const { route, pts } of sampled) {
+        const end = pts[pts.length - 1];
+        const prev = pts[pts.length - 2];
+        const arrow = document.createElement('span');
+        arrow.className = 'theater-route-arrow';
+        arrow.style.color = route.color;
+        const deg = headingDeg(prev, end).toFixed(1);
+        arrow.innerHTML = `<svg viewBox="0 0 14 14" style="transform:rotate(${deg}deg)"><path d="M2 2.5 11.5 7 2 11.5 4.4 7Z" fill="currentColor"/></svg>`;
+        theaterRouteMarkers.current.push(new Marker({ element: arrow, anchor: 'center' }).setLngLat(end).addTo(map));
+        if (route.label) {
+          const mid = pts[Math.floor(pts.length / 2)];
+          const tag = document.createElement('span');
+          tag.className = 'theater-route-label';
+          tag.textContent = route.label;
+          tag.style.setProperty('--route-color', route.color);
+          theaterRouteMarkers.current.push(new Marker({ element: tag, anchor: 'center' }).setLngLat(mid).addTo(map));
+        }
+      }
+    };
+    if (reducedMotion()) {
+      src.setData(toFeatures(sampled.map(() => 1)));
+      addAnnotations();
+      return;
+    }
+    const perMs = 850;
+    const staggerMs = 260;
+    const totalMs = perMs + Math.max(0, sampled.length - 1) * staggerMs;
+    let started = 0;
+    let annotated = false;
+    const tick = (now: number) => {
+      if (!started) started = now;
+      const elapsed = Math.max(0, now - started - 260);
+      const progresses = sampled.map((_, idx) => Math.min(1, Math.max(0, (elapsed - idx * staggerMs) / perMs)));
+      src.setData(toFeatures(progresses));
+      if (elapsed < totalMs) {
+        routeAnim.current = requestAnimationFrame(tick);
+      } else if (!annotated) {
+        annotated = true;
+        addAnnotations();
+      }
+    };
+    src.setData(emptyCollection);
+    routeAnim.current = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(routeAnim.current);
+  }, [theater?.routes, theater?.replayNonce, ready]);
+
+  /* ---------- 剧场增强：城池微型人物落点（同城自动扇形防重叠） ---------- */
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    const pins = theater?.pins || [];
+    const clusters: MapTheaterPin[][] = [];
+    for (const pin of pins) {
+      const group = clusters.find(g => {
+        const [lng, lat] = g[0].lngLat;
+        return Math.hypot(lng - pin.lngLat[0], lat - pin.lngLat[1]) < 0.08;
+      });
+      if (group) group.push(pin);
+      else clusters.push([pin]);
+    }
+    const next = new globalThis.Map<string, Marker>();
+    for (const group of clusters) {
+      const n = group.length;
+      group.forEach((pin, idx) => {
+        let offset: [number, number] = [0, 0];
+        if (n === 2) offset = [idx === 0 ? -24 : 24, idx === 0 ? -10 : 10];
+        else if (n > 2) {
+          const angle = -Math.PI / 2 + (idx * 2 * Math.PI) / n;
+          offset = [Math.round(Math.cos(angle) * 30), Math.round(Math.sin(angle) * 28)];
+        }
+        let marker = theaterPinEntries.current.get(pin.key);
+        if (!marker) {
+          const el = document.createElement('button');
+          el.type = 'button';
+          el.className = 'theater-pin';
+          el.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectObject(el.dataset.objectId || ''); });
+          marker = new Marker({ element: el, anchor: 'center', offset }).setLngLat(pin.lngLat).addTo(map);
+        } else {
+          marker.setOffset(offset);
+          marker.setLngLat(pin.lngLat);
+        }
+        const el = marker.getElement();
+        el.dataset.objectId = pin.objectId;
+        el.classList.toggle('is-portrait', pin.style === 'portrait');
+        el.classList.toggle('is-event', pin.style === 'event');
+        el.classList.toggle('is-city', pin.style === 'city');
+        el.classList.toggle('is-primary', pin.emphasis === 'primary');
+        el.title = [pin.label, pin.sublabel].filter(Boolean).join(' · ');
+        el.replaceChildren();
+        if (pin.style === 'portrait') {
+          const img = document.createElement('img');
+          img.src = portraitUrl(pin.objectId);
+          img.alt = pin.label;
+          img.onerror = () => { img.onerror = null; img.src = '/portraits/default.webp'; };
+          const name = document.createElement('span');
+          name.className = 'theater-pin-name';
+          name.textContent = pin.label;
+          el.append(img, name);
+        } else {
+          const dot = document.createElement('span');
+          dot.className = 'theater-pin-seal';
+          dot.textContent = pin.style === 'event' ? '事' : '城';
+          const name = document.createElement('span');
+          name.className = 'theater-pin-name';
+          name.textContent = pin.label;
+          el.append(dot, name);
+        }
+        next.set(pin.key, marker);
+      });
+    }
+    theaterPinEntries.current.forEach((marker, key) => { if (!next.has(key)) marker.remove(); });
+    theaterPinEntries.current = next;
+  }, [theater?.pins, ready]);
+
   return <div className="map-stage">
     <div ref={container} className="map-canvas" aria-label="可缩放和平移的中国及周边历史地图" />
     <div className="map-grain" aria-hidden="true" />
     {failure && <div className="map-status" role="status">底图加载遇到问题，请刷新页面重试。</div>}
-    <div className="map-zoom" aria-label="地图缩放">
+    {!theater?.hideZoomControls && <div className="map-zoom" aria-label="地图缩放">
       <button type="button" aria-label="放大地图" title="放大" onClick={() => mapRef.current?.zoomIn()}>＋</button>
       <button type="button" aria-label="缩小地图" title="缩小" onClick={() => mapRef.current?.zoomOut()}>−</button>
       {props.onResetHome && <button type="button" className="map-zoom-reset" aria-label="复位全图" title="复位全图" onClick={props.onResetHome}><LocateIcon /></button>}
-    </div>
+    </div>}
   </div>;
 }

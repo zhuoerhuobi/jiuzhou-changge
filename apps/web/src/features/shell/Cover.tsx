@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { eraAt, usePeriods, type Chronology, type Period } from '@/lib/catalog';
-import { timeBounds, useDossier, useTopics, type Dossier, type EventEntry, type TopicListing, type Tour } from '@/lib/knowledge';
+import { timeBounds, useDossier, useTopics, type Dossier, type EventEntry, type ExhibitionListing, type TopicListing } from '@/lib/knowledge';
 import { portraitIds } from '@/lib/portraits';
 import { compactYear, spanLabel } from '@/lib/time';
 import { Portrait, RedSeal } from '@/ui/marks';
@@ -102,9 +102,9 @@ function Picks({ topics, events, onPerson, onEvent, onQuestion }: {
  * 扉页：网址不带参数时的第一屏。书名竖排在左，朝代按先后排成一列列书页，点哪一段就从哪一段翻开；
  * 下面是文明专题与导览两个入口。朝代下的数字是本库收录的人物与事件数。
  */
-export function Cover({ chronology, tours, events, onEra, onTopic, onCulture, onTour, onEnter, onPerson, onEvent, onQuestion }: {
-  chronology: Chronology | null; tours: Tour[]; events: EventEntry[] | null;
-  onEra: (era: Era) => void; onTopic: (id: string) => void; onCulture: () => void; onTour: (id: string) => void; onEnter: () => void;
+export function Cover({ chronology, exhibitions, events, onEra, onTopic, onCulture, onExhibition, onExhibitions, onEnter, onPerson, onEvent, onQuestion }: {
+  chronology: Chronology | null; exhibitions: ExhibitionListing[]; events: EventEntry[] | null;
+  onEra: (era: Era) => void; onTopic: (id: string) => void; onCulture: () => void; onExhibition: (id: string) => void; onExhibitions: () => void; onEnter: () => void;
   onPerson: (id: string, year: number | null) => void; onEvent: (id: string, year: number) => void; onQuestion: (topicId: string, focusId: string) => void;
 }) {
   const { data: catalog } = usePeriods(true);
@@ -176,12 +176,12 @@ export function Cover({ chronology, tours, events, onEra, onTopic, onCulture, on
           </li>)}
         </ul>
       </div>}
-      {tours.length > 0 && <div className="cover-door">
-        <span className="cover-door-name">导览</span>
+      {exhibitions.length > 0 && <div className="cover-door">
+        <button type="button" className="cover-door-name" onClick={onExhibitions}>特展</button>
         <ul>
-          {tours.map(tour => <li key={tour.id}>
-            <button type="button" className="cover-tour" onClick={() => onTour(tour.id)}>
-              <span>{tour.title}</span><small>{tour.steps.length} 步</small>
+          {exhibitions.map(item => <li key={item.id}>
+            <button type="button" className="cover-tour" onClick={() => onExhibition(item.id)}>
+              <span>{item.title}</span><small>{item.sceneCount} 幕</small>
             </button>
           </li>)}
         </ul>

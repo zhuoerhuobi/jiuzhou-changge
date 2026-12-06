@@ -596,19 +596,104 @@ export function citationsOf(claim: Claim, view: Pick<Composition, 'evidence' | '
   });
 }
 
-export interface TourStep { title: string; text: string; year?: number | null; focusId?: string | null; objectIds: string[]; claimIds: string[] }
-export interface Tour { id: string; title: string; summary: string; topicId?: string | null; steps: TourStep[]; authoring: Authoring }
-export interface TourView extends Composition { tour: Tour }
-function isTours(value: unknown): value is Tour[] {
-  return Array.isArray(value) && value.every(item => isRecord(item) && typeof item.id === 'string' && Array.isArray(item.steps));
+export type ExhibitionGenre = 'turning_point' | 'figures' | 'inquiry' | 'comparison';
+export interface DynastyTheme {
+  eraKey: string; accent: string; accentSoft: string; paperTint?: string | null; sealText: string;
+  motif: 'tang-scroll' | 'ming-woodcut' | 'qing-court' | 'ink-stele' | 'plain';
 }
-function isTourView(value: unknown): value is TourView {
-  return isRecord(value) && isRecord(value.tour) && Array.isArray(value.claims) && Array.isArray(value.objects);
+export interface AudioTrack {
+  id: string; title: string; file: string; mood: string; loop: boolean; defaultVolume: number;
+  attribution: string; license: string;
 }
-export function useTours() {
-  return useJson('/api/v1/tours', isTours);
+export interface SceneAudioCue { mode: 'inherit' | 'play' | 'silence'; trackId?: string | null; fadeMs: number }
+export interface SceneBase {
+  id: string; act?: string | null; label?: string | null; title: string; year?: number | null; yearLabel?: string | null;
+  lead?: string | null; text: string; focusId?: string | null; objectIds: string[]; claimIds: string[];
+  audioCue?: SceneAudioCue | null; readingSeconds?: number | null;
 }
-export function useTour(id: string | null) {
-  return useJson(id ? `/api/v1/tours/${encodeURIComponent(id)}` : null, isTourView);
+export interface CoverScene extends SceneBase {
+  kind: 'cover'; kicker: string; subtitle: string; question: string; sealChars: string[];
+  heroMedia?: string | null; castIds: string[]; readingMinutes: number; sourcesNote: string;
+}
+export interface MapCameraSpec { bounds?: [number, number, number, number] | null; center?: [number, number] | null; zoom?: number | null; maxZoom?: number | null }
+export interface HighlightPolity { objectId: string; role: 'primary' | 'ally' | 'rival'; colorOverride?: string | null }
+export interface MapRouteSpec {
+  id: string; label: string; waypoints: string[]; curve: 'straight' | 'arc_left' | 'arc_right';
+  approximate: boolean; style: 'advance' | 'retreat' | 'expedition' | 'envoy';
+  colorRole: 'zhu' | 'ink' | 'ochre' | 'polity'; order: number; claimIds: string[];
+}
+export interface MapPinSpec {
+  objectId: string; anchorId: string; style: 'portrait' | 'event' | 'city';
+  label?: string | null; sublabel?: string | null; emphasis: 'primary' | 'secondary';
+}
+export interface MapScene extends SceneBase {
+  kind: 'map'; year: number; camera: MapCameraSpec; highlightPolities: HighlightPolity[];
+  dimOtherPolities: boolean; showDivisions: boolean; showPlaces: boolean;
+  routes: MapRouteSpec[]; pins: MapPinSpec[]; captionPosition: 'left' | 'right' | 'bottom';
+  transitionFromPrev: 'fly' | 'cut';
+}
+export interface StageQuote { text: string; claimId: string; sourceLabel: string }
+export interface StageFigure {
+  objectId: string; roleTag: string; side?: 'left' | 'right' | 'center' | null; lifeLabel?: string | null;
+  stance: string; quote?: StageQuote | null; emphasis: boolean;
+}
+export interface FigureTension {
+  fromId: string; toId: string; label: string;
+  kind: 'alliance' | 'conflict' | 'kin' | 'hierarchy' | 'echo'; claimId: string;
+}
+export interface PortraitsScene extends SceneBase {
+  kind: 'portraits'; arrangement: 'solo' | 'duel' | 'triad' | 'ensemble';
+  figures: StageFigure[]; tensions: FigureTension[];
+}
+export interface DeskEntry {
+  id: string; claimId: string; evidenceId?: string | null; stanceLabel: string;
+  sourceMeta: string; highlightSpans: string[]; gloss: string;
+}
+export interface DeskCase { id: string; label: string; entries: DeskEntry[] }
+export interface DeskScene extends SceneBase {
+  kind: 'desk'; question: string; context?: string | null; cases: DeskCase[];
+  witnessIds: string[]; afterthought?: string | null; verdictPolicy: 'parallel_only';
+}
+export interface JuxtaposeMetric { label: string; value: string; unit?: string | null; note?: string | null; claimId: string }
+export interface JuxtaposeColumn {
+  label: string; year?: number | null; yearLabel: string; tone: 'flourish' | 'rupture' | 'neutral';
+  summary: string; metrics: JuxtaposeMetric[]; portraitIds: string[]; objectIds: string[]; showLocator: boolean;
+}
+export interface NextLink {
+  kind: 'map' | 'object' | 'exhibition' | 'topic' | 'lens'; targetId?: string | null;
+  lens?: 'map' | 'chronicle' | 'people' | 'culture' | 'variants' | 'exhibition' | null;
+  year?: number | null; label: string; note?: string | null;
+}
+export interface JuxtaposeScene extends SceneBase {
+  kind: 'juxtapose'; mode: 'split' | 'coda'; columns: JuxtaposeColumn[]; synthesis: string; nextLinks: NextLink[];
+}
+export type ExhibitionScene = CoverScene | MapScene | PortraitsScene | DeskScene | JuxtaposeScene;
+export interface Exhibition {
+  id: string; title: string; subtitle: string; genre: ExhibitionGenre; eraLabel: string;
+  yearStart: number; yearEnd: number; researchQuestion: string; summary: string; order: number;
+  coverImage?: string | null; featuredObjectIds: string[]; theme: DynastyTheme;
+  audioTracks: AudioTrack[]; defaultTrackId?: string | null; topicId?: string | null;
+  scenes: ExhibitionScene[]; reviewStatus: string; authoring: Authoring;
+}
+export interface ExhibitionListing {
+  id: string; title: string; subtitle: string; genre: ExhibitionGenre; eraLabel: string;
+  yearStart: number; yearEnd: number; researchQuestion: string; summary: string; order: number;
+  coverImage?: string | null; theme: DynastyTheme; sceneCount: number; readingMinutes: number;
+  hasAudio: boolean; acts: string[]; featuredObjectIds: string[];
+  featuredObjects?: { id: string; name: string }[]; reviewStatus: string;
+}
+export interface ExhibitionView extends Composition { exhibition: Exhibition; media: Media[]; relations: Relation[] }
+function isExhibitions(value: unknown): value is ExhibitionListing[] {
+  return Array.isArray(value) && value.every(item => isRecord(item) && typeof item.id === 'string' && typeof item.sceneCount === 'number');
+}
+function isExhibitionView(value: unknown): value is ExhibitionView {
+  return isRecord(value) && isRecord(value.exhibition) && Array.isArray(value.exhibition.scenes) && Array.isArray(value.claims) && Array.isArray(value.objects);
+}
+export function useExhibitions(includeDrafts = false) {
+  return useJson(includeDrafts ? '/api/v1/exhibitions?include_drafts=true' : '/api/v1/exhibitions', isExhibitions);
+}
+export function useExhibition(id: string | null, includeDrafts = false) {
+  const qs = includeDrafts ? '?include_drafts=true' : '';
+  return useJson(id ? `/api/v1/exhibitions/${encodeURIComponent(id)}${qs}` : null, isExhibitionView);
 }
 

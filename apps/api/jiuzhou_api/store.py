@@ -14,10 +14,10 @@ from jiuzhou_api.domain import HistoricalObject, HistoricalTime, ObjectTypeRegis
 from jiuzhou_api.knowledge import KnowledgeBundle, time_bounds
 from jiuzhou_api.territories import TerritoryEntity, build_territory_entity
 
-SCHEMA_VERSION = 6
+SCHEMA_VERSION = 7
 LABEL_PROPERTIES = ("templeName", "eraName", "imperialTitle", "nobleTitle", "title")
 COLLECTIONS = ("objects", "claims", "relations", "sources", "editions", "evidence", "map_records",
-               "topics", "tours", "descriptions", "media")
+               "topics", "exhibitions", "descriptions", "media")
 SCHEMA = """
 CREATE TABLE metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE records (
@@ -126,6 +126,10 @@ def migrate(path: Path | None = None, *, online: bool = True) -> None:
                 )
                 connection.execute("PRAGMA user_version=6")
                 version = 6
+            if version == 6:
+                connection.execute("DELETE FROM records WHERE kind='tours'")
+                connection.execute("PRAGMA user_version=7")
+                version = 7
             if version != SCHEMA_VERSION:
                 raise ValueError(f"Unsupported database schema: {version}")
             if online:
@@ -930,23 +934,133 @@ class KnowledgeStore:
             "SELECT payload FROM records WHERE kind=? ORDER BY id", (kind,)
         )]
 
-    def composition(self, kind: str, ident: str) -> dict[str, Any] | None:
-        """A tour with every object and claim it cites, plus their provenance."""
-        item = self.get(kind, ident)
-        if item is None:
+    def exhibition_listing(self, *, include_drafts: bool = False) -> list[dict[str, Any]]:
+        """Published exhibitions (or drafts for signed-in editors), sorted by order and span."""
+        items: list[dict[str, Any]] = []
+        for ex in self.listing("exhibitions"):
+            if not include_drafts and ex.get("reviewStatus", "draft") != "published":
+                continue
+            scenes = ex.get("scenes", [])
+            acts: list[str] = []
+            for scene in scenes:
+                act = scene.get("act")
+                if act and act not in acts:
+                    acts.append(act)
+            cover_scene = scenes[0] if scenes and scenes[0].get("kind") == "cover" else {}
+            featured_ids = ex.get("featuredObjectIds", [])
+            featured_objs = [
+                {"id": obj["id"], "name": obj["name"]}
+                for obj in self.many("objects", featured_ids)
+            ]
+            items.append({
+                "id": ex["id"],
+                "title": ex["title"],
+                "subtitle": ex["subtitle"],
+                "genre": ex["genre"],
+                "eraLabel": ex["eraLabel"],
+                "yearStart": ex["yearStart"],
+                "yearEnd": ex["yearEnd"],
+                "researchQuestion": ex["researchQuestion"],
+                "summary": ex["summary"],
+                "order": ex.get("order", 100),
+                "coverImage": ex.get("coverImage"),
+                "theme": ex["theme"],
+                "sceneCount": len(scenes),
+                "readingMinutes": cover_scene.get("readingMinutes") or max(3, len(scenes)),
+                "hasAudio": bool(ex.get("audioTracks")),
+                "acts": acts,
+                "featuredObjectIds": featured_ids,
+                "featuredObjects": featured_objs,
+                "reviewStatus": ex.get("reviewStatus", "draft"),
+            })
+        return sorted(items, key=lambda item: (item["order"], item["yearStart"], item["id"]))
+
+    def exhibition_view(self, ident: str, *, include_drafts: bool = False) -> dict[str, Any] | None:
+        """An exhibition with every object, claim, provenance, media and relation it references."""
+        ex = self.get("exhibitions", ident)
+        if ex is None:
             return None
-        parts = item["steps"]
-        claims = self.many("claims", [cid for part in parts for cid in part["claimIds"]])
-        object_ids = [*item.get("objectIds", [])]
-        for part in parts:
-            object_ids.extend([*([part["focusId"]] if part.get("focusId") else []),
-                               *part.get("objectIds", [])])
+        if not include_drafts and ex.get("reviewStatus", "draft") != "published":
+            return None
+        object_ids: list[str] = [*ex.get("featuredObjectIds", [])]
+        claim_ids: list[str] = []
+        evidence_ids: list[str] = []
+        for scene in ex.get("scenes", []):
+            if scene.get("focusId"):
+                object_ids.append(scene["focusId"])
+            object_ids.extend(scene.get("objectIds", []))
+            claim_ids.extend(scene.get("claimIds", []))
+            kind = scene.get("kind")
+            if kind == "cover":
+                object_ids.extend(scene.get("castIds", []))
+            elif kind == "map":
+                for hp in scene.get("highlightPolities", []):
+                    object_ids.append(hp["objectId"])
+                for route in scene.get("routes", []):
+                    object_ids.extend(route.get("waypoints", []))
+                    claim_ids.extend(route.get("claimIds", []))
+                for pin in scene.get("pins", []):
+                    object_ids.append(pin["objectId"])
+                    object_ids.append(pin["anchorId"])
+            elif kind == "portraits":
+                for fig in scene.get("figures", []):
+                    object_ids.append(fig["objectId"])
+                    if fig.get("quote"):
+                        claim_ids.append(fig["quote"]["claimId"])
+                for tension in scene.get("tensions", []):
+                    claim_ids.append(tension["claimId"])
+            elif kind == "desk":
+                object_ids.extend(scene.get("witnessIds", []))
+                for case in scene.get("cases", []):
+                    for entry in case.get("entries", []):
+                        claim_ids.append(entry["claimId"])
+                        if entry.get("evidenceId"):
+                            evidence_ids.append(entry["evidenceId"])
+            elif kind == "juxtapose":
+                for col in scene.get("columns", []):
+                    object_ids.extend(col.get("portraitIds", []))
+                    object_ids.extend(col.get("objectIds", []))
+                    for metric in col.get("metrics", []):
+                        claim_ids.append(metric["claimId"])
+                for link in scene.get("nextLinks", []):
+                    if link.get("kind") == "object" and link.get("targetId"):
+                        object_ids.append(link["targetId"])
+
+        claims = self.many("claims", claim_ids)
         object_ids.extend(claim["subjectId"] for claim in claims)
-        evidence = self.many("evidence", [eid for claim in claims for eid in claim["evidenceIds"]])
+        for claim in claims:
+            object_ids.extend(claim.get("relatedIds", []))
+            if claim.get("value") and claim["value"].get("objectId"):
+                object_ids.append(claim["value"]["objectId"])
+        evidence = self.many("evidence", [
+            *evidence_ids,
+            *[eid for claim in claims for eid in claim["evidenceIds"]],
+        ])
         editions = self.many("editions", [entry["editionId"] for entry in evidence])
-        return {kind[:-1]: item, "objects": self.many("objects", object_ids), "claims": claims,
-                "evidence": evidence, "editions": editions,
-                "sources": self.many("sources", [entry["sourceId"] for entry in editions])}
+        unique_obj_ids = list(dict.fromkeys(object_ids))
+        obj_set = set(unique_obj_ids)
+        if unique_obj_ids:
+            marks = ",".join("?" * len(unique_obj_ids))
+            sql = (
+                f"SELECT id FROM relations WHERE from_id IN ({marks}) "
+                f"AND to_id IN ({marks}) ORDER BY id"
+            )
+            rel_ids = [
+                row[0]
+                for row in self.connection.execute(sql, [*unique_obj_ids, *unique_obj_ids])
+            ]
+        else:
+            rel_ids = []
+        return {
+            "exhibition": ex,
+            "objects": self.many("objects", unique_obj_ids),
+            "claims": claims,
+            "evidence": evidence,
+            "editions": editions,
+            "sources": self.many("sources", [entry["sourceId"] for entry in editions]),
+            "media": [item for item in self.listing("media") if item["objectId"] in obj_set],
+            "relations": self.many("relations", rel_ids),
+        }
 
     def node_year(self, node: dict[str, Any]) -> int | None:
         if node.get("year") is not None:

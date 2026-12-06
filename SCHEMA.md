@@ -12,7 +12,7 @@ SQLite `user_version=6`：保留现有知识记录、`catalogs` 与 `map_feature
 
 `npm run import:knowledge` 导入已保存的资料及默认的 `data/knowledge/*.json`，不联网；生成的数据库可独立用于正式容器。`--without-divisions` 排除本地区划几何，`--database <路径>` 指定数据库位置；缺少区划几何会在状态中明确标识。每个批次保存输入文件 SHA-256、处理方法和带时区的导入时间；同样输入重复运行不重建。批次记录不等于保留了每一版历史索引，旧索引和修订历史尚未归档。
 
-可重复传入 `--bundle <JSON路径>`，在仓库资料包之外追加 `KnowledgeBundle`：`schemaVersion: 1`，以及 objects、claims、relations、sources、editions、evidence、mapRecords、topics、tours、descriptions、batches 数组；省略的数组为空。对象和记录使用本文件的领域模型，系统时间必须显式提供。每次重建必须列出完整的附加资料包；上次资料包缺失时拒绝静默撤下，明确撤下用 `--force`。同一 ID 内容冲突时拒绝合并。导入会关联新增主张和证据的反向 ID，再校验整张图：类型及属性值类型、对象引用、关系端点类型、主张与证据双向引用、来源版本、足迹与几何所属对象，以及专题、导览与对象概述引用的对象与主张；一个对象至多一段概述。校验成功才原子替换索引，失败保留旧库。
+可重复传入 `--bundle <JSON路径>`，在仓库资料包之外追加 `KnowledgeBundle`：`schemaVersion: 1`，以及 objects、claims、relations、sources、editions、evidence、mapRecords、topics、exhibitions、descriptions、batches 数组；省略的数组为空。对象和记录使用本文件的领域模型，系统时间必须显式提供。每次重建必须列出完整的附加资料包；上次资料包缺失时拒绝静默撤下，明确撤下用 `--force`。同一 ID 内容冲突时拒绝合并。导入会关联新增主张和证据的反向 ID，再校验整张图：类型及属性值类型、对象引用、关系端点类型、主张与证据双向引用、来源版本、足迹与几何所属对象，以及专题、特展与对象概述引用的对象与主张；一个对象至多一段概述。校验成功才原子替换索引，失败保留旧库。
 
 `data/knowledge/yuan-ming.json` 是元末明初样板：15 个事件、25 位人物、8 个政权、15 个地点、3 项制度和 4 部文献（《明史》《元史》《庚申外史》《国初群雄事略》）。其中元、明与重庆府复用地图导入的对象，其余 67 个为新增。材料记载记为 `source_record`，地理关联与地图点位记为 `interpretation`，审核状态都是 draft。韩林儿死因、刘福通卒年的不同记载各自存证；《国初群雄事略》所引《通鉴博论》标为转引，原书未核。生卒未核实的保持未知。维基文库版本固定到 `oldid`，不等同任何纸本版本。
 
@@ -73,7 +73,7 @@ HistoricalObject ── type → 对象类型登记表（data/object-types.json�
 
 ObjectDescription → 对象 + 概述（整理文字 + 所据主张）
 Topic → 研究问题 + 口径说明 + 对象 + 分节（整理文字 + 所据主张）和 / 或专题树节点
-Tour  → 步骤；每一步设定年份与焦点对象，带整理文字，并引用主张
+Exhibition → 分幕；五种标准景别（cover / map / portraits / desk / juxtapose）引用库内对象、坐标、主张与证据
 Media → 对象的本地/持久化资源图片或外部图文链接：来源页、说明与许可
 ```
 
@@ -85,7 +85,7 @@ Media → 对象的本地/持久化资源图片或外部图文链接：来源页
 | Relation | relationType、fromId、toId、validTime、claimIds（至少一条）；participated 可另带 participation |
 | Evidence / Edition / Source | 证据定位到卷、篇、页与版本；来源与版本分别登记权利 |
 | ObjectDescription | objectId、text、claimIds（至少一条）、passages（所据篇章：editionId + 卷与篇名）、authoring；`text` 为多段白话叙述（空行分段，长文支持 `### 小标题`、`> 引文` 与 `**加粗**`；首段须为纯叙述句，供扉页“一人/一事”提取首句）；`claimIds` 作为核心事实锚点，不要求与正文逐句对应 |
-| Topic / Tour | 专题与导览，引用对象和主张；专题可带分节文章、专题树或两者；`authoring` 记录整理方法与是否由 AI 辅助 |
+| Topic / Exhibition | 专题与特展，引用对象、主张与证据；专题可带分节文章、专题树或两者；特展由五种标准景别组成沉浸剧场；`authoring` 记录整理方法与是否由 AI 辅助 |
 | Media | objectId、kind、file、sourceUrl、pageUrl、caption、creator、license、primary、sourceId；有 file 的是本地/持久化资源图片（含仓库预置与在线上传），没有的是外部链接 |
 
 **类型登记表**列出对象类型（id、名称、单字类型印、时间形态、空间形态、常用属性）与关系类型（名称、反向名称、允许的起止类型、是否对称）。新增类型只改登记表，接口校验 id 与类型印唯一、属性和关系引用的类型都已登记。首批对象类型：
@@ -111,7 +111,7 @@ Media → 对象的本地/持久化资源图片或外部图文链接：来源页
 
 `participated` 关系可带 `participation: {role: string, sideId: string | null}`。角色必须有文本；阵营以人物、群体或政权对象为锚，证据主张必须同时涉及参与者、事件和阵营锚。阵营只用于这场事件，不推定长期结盟；未收录阵营时为 null。比如徐达在鄱阳湖之战的角色为“前锋将领（随后还守应天）”，sideId 指朱元璋。`succeeded_by`（后继为）也可连接两个人物，表示材料记载的君主继位，证据主张须记载继位本身。`followed`（归附）连接两个人物，只表示材料记载的投奔、追随或受聘，不推定此后始终从属。人物 `title`（称号）、`nobleTitle`（爵位）、`imperialTitle`（帝号）、`deathCircumstances`（死亡记载）均为文本属性，由各条 Claim.validTime 控制适用时间，与 names[] 独立。
 
-Topic 字段：title、researchQuestion、summary、scope（地域、年代与统计口径的总说明）、year（打开专题时的页面纪年，可空）、order（文明首页排列顺序，可空，不重复）、plate（图版图片路径，可空）、objectIds、sections、nodes、lanes（专题树各列的名称，可空）、authoring；sections 与 nodes 至少有一项。每节 `{title, text, claimIds}`，claimIds 至少一条；text 是整理文字，不是史料原文。Tour 字段：title、summary、topicId（可空）、steps（至少一步）、reviewStatus、authoring；每步 `{title, text, year, focusId, objectIds, claimIds}`，text 只串联所引主张，不新增史实，year 不为 0。`authoring` 为 `{method, aiAssisted, note}`，记录整理方法，界面不显示。导入时校验专题、导览引用的对象、主张、专题与批次都已收录。
+Topic 字段：title、researchQuestion、summary、scope（地域、年代与统计口径的总说明）、year（打开专题时的页面纪年，可空）、order（文明首页排列顺序，可空，不重复）、plate（图版图片路径，可空）、objectIds、sections、nodes、lanes（专题树各列的名称，可空）、authoring；sections 与 nodes 至少有一项。每节 `{title, text, claimIds}`，claimIds 至少一条；text 是整理文字，不是史料原文。Exhibition（SQLite schema v7 取代旧 Tour）字段：title、subtitle、genre（`turning_point | figures | inquiry | comparison`）、eraLabel、yearStart、yearEnd（均非 0）、researchQuestion、summary、order、coverImage（可空）、featuredObjectIds、theme（DynastyTheme）、audioTracks（AudioTrack[]）、defaultTrackId（可空）、topicId（可空）、scenes（至少两幕，首幕须为 `cover`）、reviewStatus、authoring；每幕按 `kind` 区分 `cover` / `map` / `portraits` / `desk` / `juxtapose`，严格引用库内 `objectIds`、`claimIds` 与有效坐标 `footprint`。`authoring` 为 `{method, aiAssisted, note}`，记录整理方法，界面不显示。导入时校验专题、特展引用的对象、主张、证据、坐标、专题与批次都已收录。
 
 **专题树。** 文明透镜下一级是专题，如“文字”。专题树是共享对象图上的一个整理视图，不另存一套图。节点为对象节点 `{id, objectId, text, claimIds, lane, main, year?, figure?, plate?}` 或问题节点 `{id, kind: "question", title, text, lane, year?, attach}`。对象节点的 text 是整理文字，至少引一条主张；问题节点是思辨入口，不进知识库，不需要主张，`attach` 指向本专题的其他节点。`lane` 是列号（0—12，0 为主干），`main` 标记主干；`year` 是纵向位置的页面纪年，对象节点缺省取对象起年。`figure` 指定代表图像所属的对象，树上的小图取它的主图；缺省取节点对象自己的主图，再缺省取第一件例证的图。`plate` 是立像图片的路径（可空）：立像属艺术层的再创作，不是例证，不入 `media`；有立像的节在树上以立像为封面，画成竖幅，整棵树的行距随之放大。专题可带 `lanes`（各列的名称，按列号排列）：有列名的树在顶上标出列名，并把同一列上下相邻的两节用列线相连；列线只表示先后，不是演变主张，两节之间已有演变或影响连线时不再画。树上的边不存在专题里，而是取节点对象之间的 `evolved_into`（演变为 / 源出）与 `influenced`（影响 / 受其影响）关系：多条进入同一对象即合流，一个对象发出多条即分叉。`exemplified_by`（例见 / 例证）把“隶书”这类抽象对象连到具体的器物、文献、地点或事件，地图落点取例证对象的足迹，抽象对象本身不补坐标。“演变为”“影响”多为研究判断，所引主张标为 `interpretation`。导入校验：节点 ID 在专题内唯一，同一对象在一个专题树上只出现一次，问题节点的 attach 指向本专题的其他节点，figure 指向已收录的对象，有列名时每个节点的列号都有对应的列名，各专题的 order 不重复。
 
@@ -164,7 +164,7 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 | POST /api/v1/imports/{id}/commit | `{token}`，按已检查选择原子提交；同任务重复确认返回第一次结果 |
 | DELETE /api/v1/imports/{id} | 取消未提交任务并清理其暂存目录，204；已导入任务不提供撤回 |
 
-JSON 沿用 `KnowledgeBundle` schemaVersion 1，支持 objects、claims、evidence、relations、descriptions、sources、editions、media、topics、tours；mapRecords 非空时拒绝，地图数据仍通过原开发命令准备。ZIP 根目录放 bundle.json，随包图像位于 media/；不下载远程 URL。上传最多 100 MB，ZIP 展开最多 250 MB、5000 个成员，路径须为包内相对路径，不接受符号链接、重复路径或加密 ZIP。随包图像复用编辑器的 JPEG/PNG/WebP 解码、尺寸检查及 WebP 规范化。
+JSON 沿用 `KnowledgeBundle` schemaVersion 1，支持 objects、claims、evidence、relations、descriptions、sources、editions、media、topics、exhibitions；mapRecords 非空时拒绝，地图数据仍通过原开发命令准备。ZIP 根目录放 bundle.json，随包图像位于 media/；不下载远程 URL。上传最多 100 MB，ZIP 展开最多 250 MB、5000 个成员，路径须为包内相对路径，不接受符号链接、重复路径或加密 ZIP。随包图像复用编辑器的 JPEG/PNG/WebP 解码、尺寸检查及 WebP 规范化。
 
 记录的 createdAt、updatedAt、revision、revisionNote、importBatchId 由服务器维护，输入中这些字段可省略，比较时不计入。每种记录以稳定 ID 区分，包内重复 ID 拒绝；不按同名合并，不隐式删除现有记录，已有对象类型保持不变。对象 claimIds、主张 evidenceIds 按实际 subjectId/claimId 归属补齐；明确给出的引用会检查存在性与归属，这两组反向索引不作为内容冲突字段。补齐涉及已有记录时在预览中标记“关联更新”。其他业务字段按整条记录选用包内或当前版本。
 
@@ -253,8 +253,8 @@ User 为 `{id, username, displayName, role: admin|editor, active, createdAt, upd
 | GET /api/v1/sources/{id} | 当前知识索引中的来源快照 |
 | GET /api/v1/topics | 全部专题（不展开），另附 nodeCount、startYear、endYear（由节点纪年推出，可空）；按 order 排列，未设 order 的按 year 排在后面 |
 | GET /api/v1/topics/{id} | 专题及其节点纪年（`years`，节点 ID → 页面纪年或 null）、所引对象与例证对象、树内的演变 / 影响关系与例证关系、所引主张与追溯链、图片（`media`），以及 `alsoIn`（对象 ID → 收录它的其他专题与节点） |
-| GET /api/v1/tours | 全部导览（不展开） |
-| GET /api/v1/tours/{id} | 导览及其各步引用的对象、主张、证据、版本与来源 |
+| GET /api/v1/exhibitions | 已发布特展列表（已登录用户传 `include_drafts=true` 可含草稿） |
+| GET /api/v1/exhibitions/{id} | 特展及其全量分幕引用的对象、主张、证据、版本、来源、媒体与关系 |
 | GET /docs | FastAPI 交互式接口文档 |
 
 对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；对象有生年或卒年主张时，其时间记录先按生卒年裁剪，生前身后的称号、追赠等记录不使对象匹配生卒年以外的年份；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入、损坏或表结构版本不符的数据库返回 503。地图和知识查询共用此数据库，不回退到仓库文件。
@@ -263,4 +263,4 @@ User 为 `{id, username, displayName, role: admin|editor, active, createdAt, upd
 
 时间条目为 `{object: ObjectSummary, startYear, endYear, precision, certainty, originalText, claimIds}`。使用对象明确的 validTime，不把地图记录覆盖期拼成完整存续；未知时间不返回，开放边界为 null。按起年、止年、对象 ID 排序；同年排序不表示事件先后。types 是逗号分隔的已登记类型，空值、未知类型、年份0及反向区间均返回422。数据库未就绪时返回503。
 
-已实现离线初始化、统一查询、账户、在线修订与主应用资料包导入。专题与导览可随资料包入库，单条网页编排未实现。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。
+已实现离线初始化、统一查询、账户、在线修订与主应用资料包导入。专题与特展可随资料包入库，单条网页编排未实现。地图时点接口继续独立应用同层截面优先规则；知识对象查询保留所有原记录，不用时点显示优先级撤销材料记载。

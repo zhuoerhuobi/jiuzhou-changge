@@ -144,6 +144,38 @@ def check(raw: dict, baseline: dict, sources: dict, structure_only: bool) -> dic
                 warnings.append({"kind": "editions", "id": ident,
                                  "message": "Existing editions use this source URL/version",
                                  "candidates": duplicates})
+    for ident, ex in incoming.get("exhibitions", {}).items():
+        for scene in ex.get("scenes", []):
+            if scene.get("kind") != "desk":
+                continue
+            for case in scene.get("cases", []):
+                for entry in case.get("entries", []):
+                    spans = entry.get("highlightSpans") or []
+                    if not spans:
+                        continue
+                    claim = effective["claims"].get(entry["claimId"])
+                    if not claim:
+                        continue
+                    ev_ids = (
+                        [entry["evidenceId"]]
+                        if entry.get("evidenceId")
+                        else claim.get("evidenceIds", [])
+                    )
+                    haystack = " ".join([
+                        claim.get("statement", ""),
+                        *(effective["evidence"].get(eid, {}).get("excerpt", "") for eid in ev_ids),
+                    ])
+                    for span in spans:
+                        if compact(span) not in compact(haystack):
+                            msg = (
+                                f"{scene['id']}/{entry['id']}: highlightSpan '{span}' "
+                                "not found in cited excerpt/statement"
+                            )
+                            warnings.append({
+                                "kind": "exhibitions",
+                                "id": ident,
+                                "message": msg,
+                            })
     return {
         "format": "jiuzhou.check.v1", "ok": not issues, "issues": issues, "warnings": warnings,
         "importable": not issues and bool(changes),

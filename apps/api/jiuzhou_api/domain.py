@@ -375,15 +375,59 @@ def check_page_year(year: int | None) -> None:
         raise ValueError("Historical year notation has no year zero")
 
 
-class TourStep(Contract):
-    """A step sets the shared coordinate (year, focus) and cites the claims it relies on."""
+ExhibitionGenre = Literal["turning_point", "figures", "inquiry", "comparison"]
 
+
+class DynastyTheme(Contract):
+    """Visual accent and motif for an exhibition stage, preserving bright paper ground."""
+
+    era_key: str = Field(min_length=1)
+    accent: str = Field(pattern=r"^#[0-9a-fA-F]{6}$")
+    accent_soft: str = Field(pattern=r"^#[0-9a-fA-F]{6}$")
+    paper_tint: str | None = Field(default=None, pattern=r"^#[0-9a-fA-F]{6}$")
+    seal_text: str = Field(min_length=1, max_length=6)
+    motif: Literal["tang-scroll", "ming-woodcut", "qing-court", "ink-stele", "plain"] = "plain"
+
+
+class AudioTrack(Contract):
+    """Ambient instrumental track served under /audio/."""
+
+    id: Identifier
     title: str = Field(min_length=1)
-    text: str = Field(min_length=1, description="整理文字，只串联所引主张，不新增史实")
+    file: str = Field(pattern=r"^audio/[a-z0-9][a-z0-9/_-]*\.(mp3|ogg|opus|m4a)$")
+    mood: str = Field(min_length=1)
+    loop: bool = True
+    default_volume: float = Field(default=0.35, ge=0.0, le=1.0)
+    attribution: str = Field(min_length=1)
+    license: str = Field(min_length=1)
+
+
+class SceneAudioCue(Contract):
+    mode: Literal["inherit", "play", "silence"] = "inherit"
+    track_id: Identifier | None = None
+    fade_ms: int = Field(default=1200, ge=0, le=5000)
+
+    @model_validator(mode="after")
+    def check_track(self) -> Self:
+        if self.mode == "play" and not self.track_id:
+            raise ValueError("play audio cue requires track_id")
+        return self
+
+
+class SceneBase(Contract):
+    id: Identifier
+    act: str | None = None
+    label: str | None = None
+    title: str = Field(min_length=1)
     year: int | None = Field(default=None, description="页面纪年：公元前为负数，无公元0年")
+    year_label: str | None = None
+    lead: str | None = None
+    text: str = Field(min_length=1, description="整理文字，只串联所引主张，不新增史实")
     focus_id: Identifier | None = None
-    object_ids: list[Identifier] = Field(default_factory=list)
+    object_ids: list[Identifier] = Field(min_length=1)
     claim_ids: list[Identifier] = Field(min_length=1)
+    audio_cue: SceneAudioCue | None = None
+    reading_seconds: int | None = Field(default=None, ge=10, le=600)
 
     @model_validator(mode="after")
     def validate_year(self) -> Self:
@@ -391,13 +435,228 @@ class TourStep(Contract):
         return self
 
 
-class Tour(Record):
+class CoverScene(SceneBase):
+    kind: Literal["cover"] = "cover"
+    kicker: str = Field(min_length=1)
+    subtitle: str = Field(min_length=1)
+    question: str = Field(min_length=1)
+    seal_chars: list[str] = Field(min_length=2, max_length=4)
+    hero_media: str | None = Field(
+        default=None, pattern=r"^(media|portraits)/[a-z0-9][a-z0-9/_-]*\.webp$",
+    )
+    cast_ids: list[Identifier] = Field(default_factory=list)
+    reading_minutes: int = Field(ge=1, le=120)
+    sources_note: str = Field(min_length=1)
+
+
+class MapCameraSpec(Contract):
+    bounds: tuple[float, float, float, float] | None = None
+    center: tuple[float, float] | None = None
+    zoom: float | None = Field(default=None, ge=2.0, le=10.0)
+    max_zoom: float | None = Field(default=None, ge=2.0, le=10.0)
+
+    @model_validator(mode="after")
+    def check_target(self) -> Self:
+        if self.bounds is None and (self.center is None or self.zoom is None):
+            raise ValueError("MapCameraSpec requires either bounds or center+zoom")
+        return self
+
+
+class HighlightPolity(Contract):
+    object_id: Identifier
+    role: Literal["primary", "ally", "rival"] = "primary"
+    color_override: str | None = Field(default=None, pattern=r"^#[0-9a-fA-F]{6}$")
+
+
+class MapRoute(Contract):
+    id: Identifier
+    label: str = Field(min_length=1)
+    waypoints: list[Identifier] = Field(min_length=2)
+    curve: Literal["straight", "arc_left", "arc_right"] = "arc_right"
+    approximate: bool = True
+    style: Literal["advance", "retreat", "expedition", "envoy"] = "advance"
+    color_role: Literal["zhu", "ink", "ochre", "polity"] = "zhu"
+    order: int = Field(default=1, ge=1)
+    claim_ids: list[Identifier] = Field(min_length=1)
+
+
+class MapPin(Contract):
+    object_id: Identifier
+    anchor_id: Identifier
+    style: Literal["portrait", "event", "city"] = "city"
+    label: str | None = None
+    sublabel: str | None = None
+    emphasis: Literal["primary", "secondary"] = "primary"
+
+
+class MapScene(SceneBase):
+    kind: Literal["map"] = "map"
+    year: int = Field(description="舆图景必须指定纪年，公元前为负数，无公元0年")
+    camera: MapCameraSpec
+    highlight_polities: list[HighlightPolity] = Field(default_factory=list)
+    dim_other_polities: bool = True
+    show_divisions: bool = False
+    show_places: bool = True
+    routes: list[MapRoute] = Field(default_factory=list)
+    pins: list[MapPin] = Field(default_factory=list)
+    caption_position: Literal["left", "right", "bottom"] = "left"
+    transition_from_prev: Literal["fly", "cut"] = "fly"
+
+
+class StageQuote(Contract):
+    text: str = Field(min_length=1)
+    claim_id: Identifier
+    source_label: str = Field(min_length=1)
+
+
+class StageFigure(Contract):
+    object_id: Identifier
+    role_tag: str = Field(min_length=1)
+    side: Literal["left", "right", "center"] | None = None
+    life_label: str | None = None
+    stance: str = Field(min_length=1)
+    quote: StageQuote | None = None
+    emphasis: bool = False
+
+
+class FigureTension(Contract):
+    from_id: Identifier
+    to_id: Identifier
+    label: str = Field(min_length=1)
+    kind: Literal["alliance", "conflict", "kin", "hierarchy", "echo"]
+    claim_id: Identifier
+
+
+class PortraitsScene(SceneBase):
+    kind: Literal["portraits"] = "portraits"
+    arrangement: Literal["solo", "duel", "triad", "ensemble"]
+    figures: list[StageFigure] = Field(min_length=1, max_length=4)
+    tensions: list[FigureTension] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def check_arrangement_count(self) -> Self:
+        expected = {"solo": 1, "duel": 2, "triad": 3, "ensemble": 4}[self.arrangement]
+        if len(self.figures) != expected:
+            raise ValueError(f"arrangement={self.arrangement} requires {expected} figures")
+        return self
+
+
+class DeskEntry(Contract):
+    id: Identifier
+    claim_id: Identifier
+    evidence_id: Identifier | None = None
+    stance_label: str = Field(min_length=1)
+    source_meta: str = Field(min_length=1)
+    highlight_spans: list[str] = Field(default_factory=list)
+    gloss: str = Field(min_length=1)
+
+
+class DeskCase(Contract):
+    id: Identifier
+    label: str = Field(min_length=1)
+    entries: list[DeskEntry] = Field(min_length=2, max_length=4)
+
+
+class DeskScene(SceneBase):
+    kind: Literal["desk"] = "desk"
+    question: str = Field(min_length=1)
+    context: str | None = None
+    cases: list[DeskCase] = Field(min_length=1, max_length=2)
+    witness_ids: list[Identifier] = Field(default_factory=list)
+    afterthought: str | None = None
+    verdict_policy: Literal["parallel_only"] = "parallel_only"
+
+
+class JuxtaposeMetric(Contract):
+    label: str = Field(min_length=1)
+    value: str = Field(min_length=1)
+    unit: str | None = None
+    note: str | None = None
+    claim_id: Identifier
+
+
+class JuxtaposeColumn(Contract):
+    label: str = Field(min_length=1)
+    year: int | None = None
+    year_label: str = Field(min_length=1)
+    tone: Literal["flourish", "rupture", "neutral"] = "neutral"
+    summary: str = Field(min_length=1)
+    metrics: list[JuxtaposeMetric] = Field(default_factory=list)
+    portrait_ids: list[Identifier] = Field(default_factory=list)
+    object_ids: list[Identifier] = Field(default_factory=list)
+    show_locator: bool = False
+
+    @model_validator(mode="after")
+    def validate_column_year(self) -> Self:
+        check_page_year(self.year)
+        return self
+
+
+class NextLink(Contract):
+    kind: Literal["map", "object", "exhibition", "topic", "lens"]
+    target_id: Identifier | None = None
+    lens: Literal["map", "chronicle", "people", "culture", "variants", "exhibition"] | None = None
+    year: int | None = None
+    label: str = Field(min_length=1)
+    note: str | None = None
+
+    @model_validator(mode="after")
+    def validate_link_year(self) -> Self:
+        check_page_year(self.year)
+        return self
+
+
+class JuxtaposeScene(SceneBase):
+    kind: Literal["juxtapose"] = "juxtapose"
+    mode: Literal["split", "coda"]
+    columns: list[JuxtaposeColumn] = Field(default_factory=list, max_length=2)
+    synthesis: str = Field(min_length=1)
+    next_links: list[NextLink] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def check_columns(self) -> Self:
+        if self.mode == "split" and len(self.columns) != 2:
+            raise ValueError("split mode requires exactly 2 columns")
+        return self
+
+
+ExhibitionScene = Annotated[
+    CoverScene | MapScene | PortraitsScene | DeskScene | JuxtaposeScene,
+    Field(discriminator="kind"),
+]
+
+
+class Exhibition(Record):
     title: str = Field(min_length=1)
-    summary: str = ""
+    subtitle: str = Field(min_length=1)
+    genre: ExhibitionGenre
+    era_label: str = Field(min_length=1)
+    year_start: int
+    year_end: int
+    research_question: str = Field(min_length=1)
+    summary: str = Field(min_length=1)
+    order: int = Field(default=100, ge=0)
+    cover_image: str | None = Field(
+        default=None, pattern=r"^(media|portraits)/[a-z0-9][a-z0-9/_-]*\.webp$",
+    )
+    featured_object_ids: list[Identifier] = Field(default_factory=list)
+    theme: DynastyTheme
+    audio_tracks: list[AudioTrack] = Field(default_factory=list)
+    default_track_id: Identifier | None = None
     topic_id: Identifier | None = None
-    steps: list[TourStep] = Field(min_length=1)
+    scenes: list[ExhibitionScene] = Field(min_length=2)
     review_status: ReviewStatus = "draft"
     authoring: Authoring
+
+    @model_validator(mode="after")
+    def check_years_and_scenes(self) -> Self:
+        check_page_year(self.year_start)
+        check_page_year(self.year_end)
+        if self.year_start > self.year_end:
+            raise ValueError("year_start must not exceed year_end")
+        if self.scenes[0].kind != "cover":
+            raise ValueError("First scene of an Exhibition must have kind='cover'")
+        return self
 
 
 # Media and topic trees --------------------------------------------------------------------------

@@ -2,8 +2,8 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { LensId } from '@/app/state';
 import { compactYear } from '@/lib/time';
 import {
-  ChronicleIcon, CrossIcon, CultureIcon, LayersIcon, MapIcon, PeopleIcon,
-  RedSeal, SearchIcon, SettingsIcon, TourIcon, VariantsIcon,
+  ChronicleIcon, CrossIcon, CultureIcon, ExhibitionIcon, LayersIcon, MapIcon, PeopleIcon,
+  RedSeal, SearchIcon, SettingsIcon, VariantsIcon,
 } from '@/ui/marks';
 
 export interface LayerToggle { id: string; label: string; on: boolean; toggle: () => void }
@@ -21,11 +21,11 @@ const lenses: { id: LensId; label: string; icon: () => ReactNode }[] = [
  * 平板横放在页面顶部；手机分为顶部极简协调栏与底部五/六键书口栏。
  */
 export function Rail({
-  lens, tourActive, hasTours, tourStep, layers, onHome, onLens, onTour, onSearch, onSettings,
+  lens, hasExhibitions, layers, onHome, onLens, onSearch, onSettings,
   mobile, era, year, ganzhiText, nowOpen, showNowTrigger, onOpenYear, onToggleNow, hideTabBar,
 }: {
-  lens: LensId; tourActive: boolean; hasTours: boolean; tourStep: string; layers: LayerToggle[];
-  onHome: () => void; onLens: (id: LensId) => void; onTour: () => void; onSearch: () => void; onSettings: () => void;
+  lens: LensId; hasExhibitions: boolean; layers: LayerToggle[];
+  onHome: () => void; onLens: (id: LensId) => void; onSearch: () => void; onSettings: () => void;
   mobile?: boolean; era?: string; year?: number; ganzhiText?: string; nowOpen?: boolean; showNowTrigger?: boolean;
   onOpenYear?: () => void; onToggleNow?: () => void; hideTabBar?: boolean;
 }) {
@@ -63,14 +63,14 @@ export function Rail({
 
       {!hideTabBar && <nav className="mobile-tabbar" aria-label="透镜">
         {lenses.map(item => {
-          const active = lens === item.id && !(item.id === 'map' && tourActive);
+          const active = lens === item.id;
           const Icon = item.icon;
           return <button key={item.id} type="button" className={`mobile-tab ${active ? 'is-active' : ''}`} aria-current={active ? 'page' : undefined} onClick={() => onLens(item.id)}>
             <Icon /><span>{item.label}</span>
           </button>;
         })}
-        {hasTours && <button type="button" className={`mobile-tab ${tourActive ? 'is-active' : ''}`} aria-pressed={tourActive} onClick={onTour}>
-          <TourIcon /><span>导览</span>{tourStep && <small>{tourStep}</small>}
+        {hasExhibitions && <button type="button" className={`mobile-tab ${lens === 'exhibition' ? 'is-active' : ''}`} aria-current={lens === 'exhibition' ? 'page' : undefined} onClick={() => onLens('exhibition')}>
+          <ExhibitionIcon /><span>特展</span>
         </button>}
       </nav>}
 
@@ -97,13 +97,13 @@ export function Rail({
     </a>
     <nav className="rail-nav" aria-label="透镜">
       {lenses.map(item => {
-        const active = lens === item.id && !(item.id === 'map' && tourActive);
+        const active = lens === item.id;
         return <button key={item.id} type="button" className={`rail-lens ${active ? 'is-active' : ''}`} aria-current={active ? 'page' : undefined} onClick={() => onLens(item.id)}>{item.label}</button>;
       })}
-      {hasTours && <>
+      {hasExhibitions && <>
         <i aria-hidden="true" />
-        <button type="button" className={`rail-lens ${tourActive ? 'is-active' : ''}`} aria-pressed={tourActive} onClick={onTour}>
-          导览{tourStep && <small>{tourStep}</small>}
+        <button type="button" className={`rail-lens ${lens === 'exhibition' ? 'is-active' : ''}`} aria-current={lens === 'exhibition' ? 'page' : undefined} onClick={() => onLens('exhibition')}>
+          特展
         </button>
       </>}
     </nav>

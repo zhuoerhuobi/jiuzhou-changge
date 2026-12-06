@@ -129,7 +129,7 @@ def overview(store: Store) -> Overview:
             Module(id="people", title="人物关系"),
             Module(id="sources", title="史料考据"),
             Module(id="civilization", title="文明演进"),
-            Module(id="guide", title="AI 历史导览"),
+            Module(id="guide", title="历史特展"),
         ],
     )
 

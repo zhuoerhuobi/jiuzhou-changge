@@ -61,6 +61,11 @@ export const ChronicleIcon = () => icon(<><path d="M6 4v16M10 7h9M10 12h9M10 17h
 export const PeopleIcon = () => icon(<><circle cx="12" cy="8.5" r="3.4" /><path d="M5.5 19.5c.8-3.4 3.4-5.2 6.5-5.2s5.7 1.8 6.5 5.2" /></>);
 export const CultureIcon = () => icon(<><path d="M6.5 4.5h11v15h-11z" /><path d="M9.5 8.5h5M9.5 12h5M9.5 15.5h3.5" /></>);
 export const VariantsIcon = () => icon(<><path d="M4.5 6h6v12h-6zM13.5 6h6v12h-6z" /><path d="M7.5 10h0M16.5 10h0" strokeWidth="2" /></>);
-export const TourIcon = () => icon(<><circle cx="12" cy="12" r="8" /><path d="m14.8 9.2-2 4.8-4.8 2 2-4.8z" /></>);
+export const ExhibitionIcon = () => icon(<><path d="M5 5.5h14v13H5z" /><path d="M8.5 5.5v13M11.5 9.5h4.5M11.5 13h4.5" /></>);
+export const MusicOnIcon = () => icon(<><path d="M10 17.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM19 15.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z" /><path d="M10 17.5V6.5l9-2v11" /></>);
+export const MusicOffIcon = () => icon(<><path d="M10 17.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z" /><path d="M10 17.5V6.5l9-2v6.5M4 4l16 16" /></>);
+export const ListIcon = () => icon(<><path d="M5 7h14M5 12h14M5 17h10" /></>);
+export const ReplayIcon = () => icon(<><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4.5 9" /><path d="M4.5 4.5V9H9" /></>);
+export const FlipIcon = () => icon(<><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3" /><path d="M18 3.5V7h-3.5M6 20.5V17h3.5" /></>);
 export const LocateIcon = () => icon(<><circle cx="12" cy="12" r="5" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /><circle cx="12" cy="12" r="1.3" fill="currentColor" /></>);
 export const ChevronDownIcon = () => icon(<path d="m6.5 9.5 5.5 5.5 5.5-5.5" />);

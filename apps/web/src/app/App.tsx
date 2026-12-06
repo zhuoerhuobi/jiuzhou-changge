@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
-import { HistoryMap, type FocusRequest } from '@/features/map/HistoryMap';
+import { HistoryMap, type FocusRequest, type MapTheaterOverlay, type MapTheaterPin, type MapTheaterRoute } from '@/features/map/HistoryMap';
 import { Locator, type Spot } from '@/features/map/Locator';
 import { Rail, type LayerToggle } from '@/features/shell/Rail';
 import { Masthead, MobileNowSheet, MobileNowStrip, YearJumpModal, type RegimeChip } from '@/features/shell/Masthead';
@@ -15,16 +15,17 @@ import { TimeSpine } from '@/features/spine/TimeSpine';
 import { ChronicleLens, PeopleWall, SourcesLens, VariantsLens } from '@/features/lenses/Lenses';
 import { PeriodsLens } from '@/features/lenses/Periods';
 import { CultureLens, NodeSection, nodeContext } from '@/features/culture/Topics';
-import { TourPage } from '@/features/tour/TourPage';
+import { ExhibitionHall } from '@/features/exhibition/ExhibitionHall';
+import { ExhibitionStage } from '@/features/exhibition/ExhibitionStage';
 import { defaultCamera, defaultRegionBounds, safeSourceUrl, type Camera, type HistoricalPlace } from '@/lib/atlas';
 import type { Territory } from '@/lib/territories';
 import type { Division } from '@/lib/divisions';
 import { activeEntries, eraAt, useChronology } from '@/lib/catalog';
 import { divisionObjectId, divisionView, placeObjectId, placeView, territoryObjectId, type ObjectView } from '@/lib/objects';
-import { covers, pointNear, timeBounds, useCulturePoints, useEventIndex, useEventPoints, useTopic, useTour, useTours, type EventEntry, type KnowledgeObject, type TopicNode } from '@/lib/knowledge';
+import { covers, pointNear, timeBounds, useCulturePoints, useEventIndex, useEventPoints, useExhibition, useExhibitions, useTopic, type EventEntry, type KnowledgeObject, type NextLink, type TopicNode } from '@/lib/knowledge';
 import { compactYear, ganzhi } from '@/lib/time';
-import { MASTHEAD, folioSheetHeight, layoutOf, mapPadding, tourSheetHeight, useViewport, type FolioSnap, type PageKind } from './layout';
-import { cameraInUrl, useAtlasState, type AtlasState, type LensId } from './state';
+import { MASTHEAD, folioSheetHeight, layoutOf, mapPadding, useViewport, type FolioSnap, type PageKind } from './layout';
+import { cameraInUrl, useAtlasState, type LensId } from './state';
 import { useFocus } from './useFocus';
 import { useMapLayers } from './useMapLayers';
 import { topicFootprint, useMarks } from './useMarks';
@@ -44,7 +45,19 @@ export function App() {
   const viewport = useViewport();
   const regionRef = useRef(defaultRegionBounds);
   const { state, latest, update, cover, enter, leave, restored } = useAtlasState(regionRef.current);
-  const layers = useMapLayers(state.year, state.camera, state.legacy?.layer === 'place' || state.focus.startsWith('chgis-tgaz-'));
+  const { data: exhibitions, error: exhibitionsError } = useExhibitions(Boolean(session.user));
+  const { data: exhibitionView, error: exhibitionError } = useExhibition(
+    state.lens === 'exhibition' && state.exhibition ? state.exhibition : null,
+    Boolean(session.user),
+  );
+  const exhibitionActive = state.lens === 'exhibition' && Boolean(state.exhibition) && !cover;
+  const activeScene = useMemo(() => {
+    if (!exhibitionActive || !exhibitionView) return null;
+    const scenes = exhibitionView.exhibition.scenes;
+    return scenes.find(s => s.id === state.scene) || scenes[0] || null;
+  }, [exhibitionActive, exhibitionView, state.scene]);
+  const mapYear = exhibitionActive && activeScene?.kind === 'map' ? activeScene.year : state.year;
+  const layers = useMapLayers(mapYear, state.camera, state.legacy?.layer === 'place' || state.focus.startsWith('chgis-tgaz-'));
   const regionBounds = layers.index?.regionBounds || defaultRegionBounds;
   regionRef.current = regionBounds;
   const { registry, focusId, territory: selectedTerritory, division: selectedDivision, place: selectedPlace, dossier, dossierState, related, view } = useFocus(state, layers, update);
@@ -67,40 +80,51 @@ export function App() {
   const [trail, setTrail] = useState<Crumb[]>([]);
   /** 读者把卷宗展开成了宽页。 */
   const [expanded, setExpanded] = useState(false);
-  /** 手机端卷宗停靠态、此刻抽屉、年份跳转与导览折叠态。 */
+  /** 手机端卷宗停靠态、此刻抽屉与年份跳转。 */
   const [folioSnap, setFolioSnap] = useState<FolioSnap>('half');
   const [nowOpen, setNowOpen] = useState(false);
   const [yearJumpOpen, setYearJumpOpen] = useState(false);
-  const [tourCollapsed, setTourCollapsed] = useState(false);
-  /** 导览中卷宗默认不展开，读者点了相关对象或印记才打开。 */
-  const [tourPeek, setTourPeek] = useState(false);
+  const [autoUnlockAudio, setAutoUnlockAudio] = useState(false);
+  const [routeReplayNonce, setRouteReplayNonce] = useState(0);
+  const returnCoordRef = useRef<{ year: number; camera: Camera } | null>(null);
 
   useEffect(() => { setTrail([]); if (latest.current.focus.startsWith('chgis-tgaz-')) layers.setShowPlaces(true); }, [restored]);
   useEffect(() => { document.title = cover ? '九州长歌' : `${compactYear(state.year)} 年 · 九州长歌`; }, [state.year, cover]);
 
-  /* ---------- 文明与导览的资料 ---------- */
+  /* ---------- 文明的资料 ---------- */
   const { data: topicView, error: topicError } = useTopic(state.lens === 'culture' && state.topic ? state.topic : null);
-  const { data: tours } = useTours();
-  const { data: tourView, error: tourError } = useTour(state.tour || null);
-  const tourActive = Boolean(state.tour) && state.lens === 'map';
   const readingTopic = state.lens === 'culture' && topicView?.topic.id === state.topic ? topicView : null;
 
   /* ---------- 版式 ---------- */
-  const pageKind: PageKind | null = cover ? null : tourActive ? 'tour'
+  const pageKind: PageKind | null = cover || exhibitionActive ? null
     : state.lens === 'culture' ? (!state.topic ? 'gallery' : readingTopic?.topic.nodes.length ? 'tree' : 'article')
       : state.lens === 'map' ? null : state.lens;
-  const folioShown = Boolean(view) && !cover && (!tourActive || tourPeek);
+  const folioShown = Boolean(view) && !cover;
   const layout = useMemo(() => layoutOf(pageKind, viewport.width, folioShown, expanded), [pageKind, viewport.width, folioShown, expanded]);
   const mobileOverlay = useMemo(() => {
     if (!viewport.mobile) return undefined;
-    const topPx = !folioShown && !tourActive && !pageKind ? 46 : 16;
+    if (exhibitionActive && activeScene?.kind === 'map') {
+      return { topPx: 54, bottomPx: Math.round(Math.max(210, viewport.height * 0.38)) };
+    }
+    const topPx = !folioShown && !pageKind ? 46 : 16;
     const bottomPx = folioShown && folioSnap !== 'full'
       ? folioSheetHeight(folioSnap, viewport.height) + 16
-      : tourActive ? tourSheetHeight(tourCollapsed, viewport.height) + 16 : 144;
+      : 144;
     return { topPx, bottomPx };
-  }, [viewport.mobile, viewport.height, folioShown, folioSnap, tourActive, tourCollapsed, pageKind]);
-  const padding = useMemo(() => mapPadding(viewport.width, layout, mobileOverlay), [viewport.width, layout, mobileOverlay]);
-  const mastheadFits = !viewport.mobile && !cover && pageKind !== 'gallery' && pageKind !== 'people' && (!viewport.wide || layout.map >= MASTHEAD);
+  }, [viewport.mobile, viewport.height, folioShown, folioSnap, pageKind, exhibitionActive, activeScene?.kind]);
+  const padding = useMemo(() => {
+    if (exhibitionActive && activeScene?.kind === 'map' && !viewport.mobile) {
+      const cap = activeScene.captionPosition;
+      return {
+        left: cap === 'left' ? 408 : 56,
+        right: cap === 'right' ? 408 : 56,
+        top: 68,
+        bottom: cap === 'bottom' ? 230 : 76,
+      };
+    }
+    return mapPadding(viewport.width, layout, mobileOverlay);
+  }, [viewport.width, viewport.mobile, layout, mobileOverlay, exhibitionActive, activeScene]);
+  const mastheadFits = !viewport.mobile && !cover && !exhibitionActive && pageKind !== 'gallery' && pageKind !== 'people' && pageKind !== 'exhibition' && (!viewport.wide || layout.map >= MASTHEAD);
   /* 展开与收起只在会改变版式时给出；对开是版式定的，收不回窄页 */
   const canExpand = !viewport.wide || layoutOf(pageKind, viewport.width, true, true).folio !== layoutOf(pageKind, viewport.width, true, false).folio;
 
@@ -113,7 +137,7 @@ export function App() {
     if (!target) return;
     setFocusRequest('bounds' in target ? { bounds: target.bounds, maximumZoom: target.maxZoom, nonce: ++focusNonce.current } : { point: target.point, zoom: target.zoom, fitVisibleMap, nonce: ++focusNonce.current });
   }, []);
-  const open = useCallback((id: string) => { setTrail([]); setTourPeek(true); setNowOpen(false); update({ focus: id, legacy: undefined }); }, [update]);
+  const open = useCallback((id: string) => { setTrail([]); setNowOpen(false); update({ focus: id, legacy: undefined }); }, [update]);
   const setYear = useCallback((year: number, replace = false) => update({ year: year === 0 ? 1 : year }, replace), [update]);
 
   const { setShowPlaces, setShowTerritories, setShowDivisions } = layers;
@@ -144,7 +168,6 @@ export function App() {
   /** 打开一个事件：时间跳到事件起年，镜头只在本年有点位时随行。 */
   const openEvent = (id: string, start: number | null) => {
     setTrail([]);
-    setTourPeek(true);
     setNowOpen(false);
     setFolioSnap('half');
     const year = start !== null && start !== state.year ? start : state.year;
@@ -173,13 +196,12 @@ export function App() {
   /** 卷宗内跳到关联对象：记下来处；事件的时间就是它的坐标，不在本年时跳到事件起年；目标有点位时镜头随行。 */
   const openFromFolio = (id: string, target?: KnowledgeObject) => {
     if (view && folioShown) setTrail(previous => [...previous, { id: view.ref.id, title: view.title, year: state.year, camera: state.camera, range: spine.range }]);
-    setTourPeek(true);
-    const bounds = target?.type === 'event' && !covers(target.validTime, state.year) ? timeBounds(target.validTime) : null;
+    const bounds = !exhibitionActive && target?.type === 'event' && !covers(target.validTime, state.year) ? timeBounds(target.validTime) : null;
     const year = bounds?.start ?? state.year;
     update(year !== state.year ? { focus: id, year } : { focus: id });
     const point = target ? pointNear(target, year, true) : null;
-    if (point) focus({ point, zoom: 6 });
-    if (target?.type === 'place') setShowPlaces(true);
+    if (point && !exhibitionActive) focus({ point, zoom: 6 });
+    if (target?.type === 'place' && !exhibitionActive) setShowPlaces(true);
   };
   const goBack = () => {
     const previous = trail[trail.length - 1];
@@ -188,9 +210,8 @@ export function App() {
     update({ focus: previous.id, year: previous.year, camera: previous.camera });
     spine.setRange(previous.range);
   };
-  /* 导览中的焦点属于这一步：关上卷宗只是收起，印记仍标着 */
-  const closeFolio = () => { setTrail([]); setExpanded(false); setFolioSnap('half'); if (tourActive) setTourPeek(false); else update({ focus: '', legacy: undefined }); };
-  const openFromLens = (id: string, year?: number) => { setTrail([]); setTourPeek(true); setFolioSnap('full'); update(year !== undefined && year !== state.year ? { focus: id, year } : { focus: id }); };
+  const closeFolio = () => { setTrail([]); setExpanded(false); setFolioSnap('half'); update({ focus: '', legacy: undefined }); };
+  const openFromLens = (id: string, year?: number) => { setTrail([]); setFolioSnap('full'); update(!exhibitionActive && year !== undefined && year !== state.year ? { focus: id, year } : { focus: id }); };
 
   /* ---------- 地图印记与此刻 ---------- */
   const marks = useMarks({ year: state.year, focusId, registry, topic: readingTopic, view, related, events: points, culture: culturePoints });
@@ -227,35 +248,111 @@ export function App() {
   const focusSpan = view?.span ? { start: view.span.start, end: view.span.end }
     : view?.career?.length ? { start: Math.min(...view.career.map(step => step.start ?? Infinity)), end: Math.max(...view.career.map(step => step.start ?? -Infinity)) } : undefined;
 
-  /* ---------- 透镜、导览、专题 ---------- */
+  /* ---------- 透镜、特展、专题 ---------- */
   const setLens = (id: LensId) => { setNowOpen(false); update({ lens: id }); };
-  const goStep = (index: number, patch: Partial<AtlasState> = {}) => {
-    const step = tourView?.tour.steps[index - 1];
-    if (!tourView || !step) return;
-    setTrail([]);
-    setTourPeek(false);
-    setTourCollapsed(false);
-    const year = step.year ?? state.year;
-    update({ ...patch, lens: 'map', step: index, year, focus: step.focusId || '' });
-    const target = tourView.objects.find(item => item.id === step.focusId);
-    const point = target ? pointNear(target, year, true) : null;
-    if (point) focus({ point, zoom: 6 });
-  };
-  /* 导览资料到手后再走到起步的那一步 */
-  const pendingStep = useRef(0);
-  useEffect(() => {
-    if (!pendingStep.current || tourView?.tour.id !== state.tour) return;
-    const index = pendingStep.current;
-    pendingStep.current = 0;
-    goStep(index);
-  });
-  const startTour = (id = tours?.[0]?.id) => {
+  const enterExhibition = (id: string, withAudio = false) => {
     setNowOpen(false);
-    if (state.tour && !cover) { setLens('map'); return; }
-    if (!id) return;
-    pendingStep.current = 1;
-    (cover ? enter : update)({ tour: id, step: 1, lens: 'map' });
+    setTrail([]);
+    setAutoUnlockAudio(withAudio);
+    if (!exhibitionActive) {
+      returnCoordRef.current = { year: state.year, camera: state.camera };
+    }
+    const patch = { lens: 'exhibition' as const, exhibition: id, scene: '', focus: '' };
+    (cover ? enter : update)(patch);
   };
+  const exitExhibition = () => {
+    setAutoUnlockAudio(false);
+    setTrail([]);
+    const saved = returnCoordRef.current;
+    returnCoordRef.current = null;
+    update({
+      lens: 'exhibition',
+      exhibition: '',
+      scene: '',
+      focus: '',
+      ...(saved ? { year: saved.year, camera: saved.camera } : {}),
+    });
+  };
+  const selectExhibitionScene = (sceneId: string) => {
+    setTrail([]);
+    update({ scene: sceneId, focus: '' });
+  };
+  const handleNextLink = (link: NextLink) => {
+    setAutoUnlockAudio(false);
+    returnCoordRef.current = null;
+    if (link.kind === 'map') {
+      update({ lens: 'map', exhibition: '', scene: '', focus: '', ...(link.year != null ? { year: link.year } : {}) });
+    } else if (link.kind === 'object' && link.targetId) {
+      update({ lens: 'map', exhibition: '', scene: '', focus: link.targetId, ...(link.year != null ? { year: link.year } : {}) });
+    } else if (link.kind === 'topic' && link.targetId) {
+      update({ lens: 'culture', topic: link.targetId, exhibition: '', scene: '', focus: '' });
+    } else if (link.kind === 'exhibition' && link.targetId) {
+      enterExhibition(link.targetId, false);
+    } else if (link.kind === 'lens' && link.lens) {
+      update({ lens: link.lens, exhibition: '', scene: '', focus: '', ...(link.year != null ? { year: link.year } : {}) });
+    }
+  };
+
+  /* 剧场 MapScene 镜头同步与舞台覆盖层构建 */
+  const aimSceneCamera = useCallback(() => {
+    if (!exhibitionActive || activeScene?.kind !== 'map') return;
+    const cam = activeScene.camera;
+    if (cam.bounds) {
+      focus({ bounds: cam.bounds, maxZoom: cam.maxZoom ?? 6.5 });
+    } else if (cam.center && cam.zoom != null) {
+      focus({ point: cam.center, zoom: cam.zoom });
+    }
+  }, [exhibitionActive, activeScene, focus]);
+
+  useEffect(() => {
+    if (!exhibitionActive || activeScene?.kind !== 'map') return;
+    aimSceneCamera();
+  }, [exhibitionActive, activeScene?.id]);
+
+  const theaterOverlay = useMemo<MapTheaterOverlay | undefined>(() => {
+    if (!exhibitionActive || !exhibitionView || activeScene?.kind !== 'map') return undefined;
+    const objs = new Map(exhibitionView.objects.map(item => [item.id, item]));
+    const accent = exhibitionView.exhibition.theme.accent || '#b73a2a';
+    const routeColors: Record<string, string> = { zhu: '#b73a2a', ink: '#221c15', ochre: '#a07b40', polity: accent };
+    const routes: MapTheaterRoute[] = [];
+    for (const r of activeScene.routes) {
+      const pts = r.waypoints
+        .map(id => {
+          const obj = objs.get(id);
+          return obj ? pointNear(obj, activeScene.year, true) : null;
+        })
+        .filter((p): p is [number, number] => Boolean(p));
+      if (pts.length >= 2) {
+        routes.push({ id: r.id, label: r.label, points: pts, curve: r.curve, style: r.style, color: routeColors[r.colorRole] || accent, order: r.order });
+      }
+    }
+    const pins: MapTheaterPin[] = [];
+    for (let i = 0; i < activeScene.pins.length; i++) {
+      const p = activeScene.pins[i];
+      const anchor = objs.get(p.anchorId);
+      const target = objs.get(p.objectId);
+      const lngLat = anchor ? pointNear(anchor, activeScene.year, true) : null;
+      if (lngLat) {
+        pins.push({
+          key: `${activeScene.id}-${i}-${p.objectId}`,
+          objectId: p.objectId,
+          lngLat,
+          style: p.style,
+          label: p.label || target?.name || p.objectId,
+          sublabel: p.sublabel || undefined,
+          emphasis: p.emphasis,
+        });
+      }
+    }
+    return {
+      routes,
+      pins,
+      highlightPolities: activeScene.highlightPolities,
+      dimOtherPolities: activeScene.dimOtherPolities,
+      replayNonce: routeReplayNonce,
+      hideZoomControls: true,
+    };
+  }, [exhibitionActive, exhibitionView, activeScene, routeReplayNonce]);
   /** 点专题树的节点：年份到节点处，焦点设为对象，对象或例证有点位时镜头随行。 */
   const openNode = (node: TopicNode) => {
     if (!node.objectId || !topicView) return;
@@ -292,18 +389,19 @@ export function App() {
   const backToMap = () => { setExpanded(false); setFolioSnap('peek'); update({ lens: 'map' }); if (view?.focus) focus(view.focus, true); };
 
   const currentEraName = eraAt(chronology?.eras, state.year)?.name || '';
-  const hideMobileSpine = Boolean(viewport.mobile && (cover || tourActive || (pageKind && ['gallery', 'tree', 'article', 'sources', 'periods'].includes(pageKind))));
-  const hideTabBar = Boolean(viewport.mobile && (cover || tourActive || (folioShown && folioSnap === 'full')));
+  const hideMobileSpine = Boolean(viewport.mobile && (cover || exhibitionActive || (pageKind && ['gallery', 'tree', 'article', 'exhibition', 'sources', 'periods'].includes(pageKind))));
+  const hideTabBar = Boolean(viewport.mobile && (cover || exhibitionActive || (folioShown && folioSnap === 'full')));
   const mobileContextBack = !viewport.mobile ? undefined
-    : tourActive ? '导览'
-      : state.lens === 'people' ? '人物'
-        : state.lens === 'chronicle' ? '年表'
-          : state.lens === 'culture' ? (readingTopic ? readingTopic.topic.title : '文明')
-            : state.lens === 'variants' ? '异说'
-              : state.lens === 'sources' ? '史料'
-                : state.lens === 'periods' ? '目录' : undefined;
+    : exhibitionActive ? (exhibitionView?.exhibition.title || '特展')
+      : state.lens === 'exhibition' ? '特展'
+        : state.lens === 'people' ? '人物'
+          : state.lens === 'chronicle' ? '年表'
+            : state.lens === 'culture' ? (readingTopic ? readingTopic.topic.title : '文明')
+              : state.lens === 'variants' ? '异说'
+                : state.lens === 'sources' ? '史料'
+                  : state.lens === 'periods' ? '目录' : undefined;
 
-  const className = ['atlas-app', folioShown && 'has-folio', layout.spread && 'is-spread', pageKind && `has-page page-${pageKind}`, cover && 'on-cover', hideMobileSpine && 'hide-mobile-spine'].filter(Boolean).join(' ');
+  const className = ['atlas-app', folioShown && 'has-folio', layout.spread && 'is-spread', pageKind && `has-page page-${pageKind}`, exhibitionActive && 'in-exhibition', cover && 'on-cover', hideMobileSpine && 'hide-mobile-spine'].filter(Boolean).join(' ');
   const pick = (action: () => void) => { action(); setPaletteOpen(false); update({ query: '' }, true); };
   const sourceUrl = safeSourceUrl(layers.index?.dataset.sourceUrl);
   const layerToggles: LayerToggle[] = [
@@ -312,27 +410,47 @@ export function App() {
     { id: 'places', label: '历史地名', on: layers.showPlaces, toggle: () => layers.setShowPlaces(!layers.showPlaces) },
   ];
 
+  const liveMap = (
+    <HistoryMap
+      places={exhibitionActive ? (activeScene?.kind === 'map' && activeScene.showPlaces ? layers.places : []) : (layers.showPlaces || search.active ? (search.active ? search.places : layers.places) : [])}
+      territories={layers.drawnTerritories}
+      divisions={layers.divisionFrame.features}
+      selected={exhibitionActive ? '' : (selectedPlace?.id || '')}
+      selectedTerritory={exhibitionActive ? '' : (selectedTerritory?.properties.id || '')}
+      selectedDivision={exhibitionActive ? '' : (selectedDivision?.properties.id || '')}
+      camera={state.camera}
+      regionBounds={regionBounds}
+      showPlaces={exhibitionActive ? Boolean(activeScene?.kind === 'map' && activeScene.showPlaces) : (layers.showPlaces || search.active)}
+      showTerritories={exhibitionActive ? activeScene?.kind === 'map' : (layers.showTerritories && !layers.loadError)}
+      showDivisions={exhibitionActive ? Boolean(activeScene?.kind === 'map' && activeScene.showDivisions && layers.divisionState === 'ready') : (layers.showDivisions && layers.divisionState === 'ready')}
+      hasVisibleDivisions={layers.divisionListing.hasVisible}
+      focusRequest={focusRequest}
+      padding={padding}
+      onSelect={selectPlace}
+      onSelectTerritory={selectTerritory}
+      onSelectDivision={selectDivision}
+      marks={exhibitionActive ? [] : marks}
+      theater={theaterOverlay}
+      onSelectObject={exhibitionActive ? id => openFromLens(id) : onSelectMark}
+      onVisibleDivisions={layers.onVisibleDivisions}
+      onVisibleTerritories={layers.onVisibleTerritories}
+      onCamera={onCamera}
+      onResetHome={viewport.mobile && !exhibitionActive ? () => update({ camera: defaultCamera(viewport.width) }) : undefined}
+    />
+  );
+
   return <main className={className} style={{ '--page-w': `${layout.page}px`, ...(viewport.wide && folioShown ? { '--folio-w': `${layout.folio}px` } : {}) } as CSSProperties}>
     <div inert={Boolean(editorId || importId)}>
-    <HistoryMap
-      places={layers.showPlaces || search.active ? (search.active ? search.places : layers.places) : []} territories={layers.drawnTerritories} divisions={layers.divisionFrame.features}
-      selected={selectedPlace?.id || ''} selectedTerritory={selectedTerritory?.properties.id || ''} selectedDivision={selectedDivision?.properties.id || ''}
-      camera={state.camera} regionBounds={regionBounds} showPlaces={layers.showPlaces || search.active} showTerritories={layers.showTerritories && !layers.loadError}
-      showDivisions={layers.showDivisions && layers.divisionState === 'ready'} hasVisibleDivisions={layers.divisionListing.hasVisible}
-      focusRequest={focusRequest} padding={padding} onSelect={selectPlace} onSelectTerritory={selectTerritory}
-      onSelectDivision={selectDivision} onVisibleDivisions={layers.onVisibleDivisions} onVisibleTerritories={layers.onVisibleTerritories} onCamera={onCamera}
-      marks={marks} onSelectObject={onSelectMark} onResetHome={viewport.mobile ? () => update({ camera: defaultCamera(viewport.width) }) : undefined}
-    />
+    {liveMap}
 
-    <Rail lens={state.lens} tourActive={tourActive} hasTours={Boolean(tours?.length)}
-      tourStep={state.tour && tourView ? `${state.step}/${tourView.tour.steps.length}` : ''}
-      onHome={() => { setTrail([]); setNowOpen(false); leave(); }} onLens={setLens} onTour={() => startTour()}
+    {!exhibitionActive && <Rail lens={state.lens} hasExhibitions={Boolean(exhibitions?.length || session.user)}
+      onHome={() => { setTrail([]); setNowOpen(false); leave(); }} onLens={setLens}
       onSearch={() => setPaletteOpen(true)} onSettings={() => setSettingsOpen(true)} layers={layerToggles}
       mobile={viewport.mobile} era={currentEraName} year={state.year} ganzhiText={ganzhi(state.year)}
-      nowOpen={nowOpen} showNowTrigger={state.lens === 'map' && !tourActive}
-      onOpenYear={() => setYearJumpOpen(true)} onToggleNow={() => setNowOpen(value => !value)} hideTabBar={hideTabBar} />
+      nowOpen={nowOpen} showNowTrigger={state.lens === 'map'}
+      onOpenYear={() => setYearJumpOpen(true)} onToggleNow={() => setNowOpen(value => !value)} hideTabBar={hideTabBar} />}
 
-    {viewport.mobile && !cover && state.lens === 'map' && !tourActive && !folioShown && <MobileNowStrip
+    {viewport.mobile && !cover && !exhibitionActive && state.lens === 'map' && !folioShown && <MobileNowStrip
       year={state.year} regimes={regimes} events={eventIndex?.items || null}
       politiesCount={layers.loadError || layers.loading ? null : layers.polityRows.length}
       coverageGaps={layers.coverageGaps} onOpenSheet={() => setNowOpen(true)} onStepEvent={stepEvent} />}
@@ -344,7 +462,7 @@ export function App() {
       divisions={layers.divisionListing.items} divisionLabel={layers.divisionLabel} divisionState={layers.divisionState}
       selectedDivision={selectedDivision?.properties.id || ''} onSelectDivision={pickDivision} coverageGaps={layers.coverageGaps} />}
 
-    <div inert={Boolean(viewport.mobile && folioShown && !tourActive)}>
+    <div inert={Boolean(viewport.mobile && folioShown)}>
       {state.lens === 'chronicle' && <ChronicleLens range={spine.range || spine.eraRange} year={state.year} registry={registry} focusId={focusId}
         events={eventIndex?.items || null} onOpen={openFromLens} onClose={() => setLens('map')} />}
       {state.lens === 'people' && !cover && <PeopleWall focusId={focusId} year={state.year} era={spine.era}
@@ -353,14 +471,31 @@ export function App() {
         onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
       {state.lens === 'culture' && !cover && <CultureLens registry={registry} year={state.year} chronology={chronology} topicId={state.topic} view={topicView} viewError={topicError}
         focusId={focusId} onTopic={id => update({ topic: id })} onNode={openNode} onOpen={id => openFromLens(id)} onYear={year => setYear(year)} onClose={() => setLens('map')} mobile={viewport.mobile} />}
+      {state.lens === 'exhibition' && !state.exhibition && !cover && <ExhibitionHall exhibitions={exhibitions} error={exhibitionsError}
+        mobile={viewport.mobile} onEnterExhibition={enterExhibition} onClose={() => setLens('map')} />}
       {state.lens === 'periods' && <PeriodsLens year={state.year} registry={registry}
         onGo={(start, end, hasRecords) => { spine.setRange({ start, end }); update({ year: start, lens: hasRecords ? 'chronicle' : 'map' }); }} onClose={() => setLens('map')} />}
       {state.lens === 'sources' && <SourcesLens registry={registry} onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
     </div>
-    {tourActive && !cover && <TourPage view={tourView} error={tourError} step={state.step} registry={registry}
-      onStep={goStep} onOpen={id => { setFolioSnap('half'); openFromLens(id); }}
-      onClose={() => update({ tour: '', step: 1, ...(tourPeek ? {} : { focus: '' }) })}
-      mobile={viewport.mobile} collapsed={tourCollapsed} onToggleCollapse={() => setTourCollapsed(value => !value)} />}
+    {exhibitionActive && <ExhibitionStage
+      view={exhibitionView}
+      error={exhibitionError}
+      sceneId={state.scene}
+      registry={registry}
+      mobile={viewport.mobile}
+      hasFolio={folioShown}
+      onSelectScene={selectExhibitionScene}
+      onExit={exitExhibition}
+      onOpenObject={id => { setFolioSnap('half'); openFromLens(id); }}
+      onNextLink={handleNextLink}
+      onReplayRoutes={() => setRouteReplayNonce(n => n + 1)}
+      onResetCamera={aimSceneCamera}
+      autoUnlockAudio={autoUnlockAudio}
+    />}
+
+    {exhibitionActive && folioShown && !viewport.mobile && (
+      <div className="ex-folio-backdrop" onPointerDown={closeFolio} aria-hidden="true" />
+    )}
 
     {view && folioShown && <Folio view={view} registry={registry} year={state.year} dossier={dossier} dossierState={dossierState} related={related}
       onEdit={session.user && dossier && registry ? () => edit(focusId) : undefined}
@@ -372,24 +507,24 @@ export function App() {
       lead={nodeHere ? <NodeSection context={nodeHere} registry={registry} onNode={openNode} onOpen={openFromFolio} onTopic={id => update({ topic: id })} /> : undefined}
       mobile={viewport.mobile} viewportWidth={viewport.width} snap={folioSnap} onSnap={setFolioSnap} contextBack={mobileContextBack} />}
 
-    <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={layers.index?.changeYears || []} onYear={setYear}
-      range={spine.range} onRange={spine.setRange} focusId={focusId} focusSpan={focusSpan} compact={!viewport.wide} />
+    {!exhibitionActive && <TimeSpine chronology={chronology} year={state.year} minYear={minYear} maxYear={maxYear} changeYears={layers.index?.changeYears || []} onYear={setYear}
+      range={spine.range} onRange={spine.setRange} focusId={focusId} focusSpan={focusSpan} compact={!viewport.wide} />}
 
-    {layers.loading && !cover && <div className="map-toast" role="status"><span className="loading-dot" />正在展开 {compactYear(state.year)} 年</div>}
-    <footer className="attribution">
+    {layers.loading && !cover && !exhibitionActive && <div className="map-toast" role="status"><span className="loading-dot" />正在展开 {compactYear(state.year)} 年</div>}
+    {!exhibitionActive && <footer className="attribution">
       <a href={sourceUrl} target="_blank" rel="noreferrer">Cliopatria · CC BY 4.0</a>
       {layers.divisionIndex && <a href={safeSourceUrl(layers.divisionIndex.dataset.sourceUrl)} target="_blank" rel="noreferrer">CHGIS</a>}
       <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a>
       <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer">Terrain Tiles</a>
-    </footer>
+    </footer>}
 
-    {cover && <Cover chronology={chronology} tours={tours || []} events={eventIndex?.items || null}
+    {cover && <Cover chronology={chronology} exhibitions={exhibitions || []} events={eventIndex?.items || null}
       onPerson={(id, year) => enter({ lens: 'people', focus: id, ...(year !== null ? { year } : {}) })}
       onEvent={(id, year) => { aimOnLoad.current = id; enter({ focus: id, year }); }}
       onQuestion={(topic, focus) => enter({ lens: 'culture', topic, ...(focus ? { focus } : {}) })}
       onEra={era => enter({ year: Math.max(era.startYear, layers.index?.dataset.minYear ?? era.startYear), camera: defaultCamera(viewport.width) })}
       onTopic={id => enter({ lens: 'culture', topic: id })} onCulture={() => enter({ lens: 'culture', topic: '' })}
-      onTour={id => startTour(id)} onEnter={() => enter()} />}
+      onExhibition={id => enterExhibition(id, false)} onExhibitions={() => enter({ lens: 'exhibition' })} onEnter={() => enter()} />}
     {paletteOpen && !cover && <CommandPalette year={state.year} query={state.query} onQuery={value => update({ query: value }, true)} registry={registry} chronology={chronology}
       territories={search.territories} divisions={search.divisions} places={search.places} objects={search.objects}
       onPickTerritory={item => pick(() => pickTerritory(item))} onPickDivision={item => pick(() => pickDivision(item))}

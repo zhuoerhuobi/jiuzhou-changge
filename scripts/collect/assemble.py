@@ -23,10 +23,12 @@ from .common import (
 )
 
 NOUNS = {"objects": "object", "claims": "claim", "relations": "relation", "sources": "source",
-         "editions": "edition", "evidence": "evidence", "topics": "topic", "tours": "tour",
-         "descriptions": "description", "media": "media"}
+         "editions": "edition", "evidence": "evidence", "topics": "topic",
+         "exhibitions": "exhibition", "descriptions": "description", "media": "media"}
 REFERENCES = {"subjectId", "objectId", "relatedIds", "fromId", "toId", "sideId", "claimIds",
-              "evidenceIds", "editionId", "sourceId", "objectIds", "focusId", "topicId", "figure"}
+              "evidenceIds", "editionId", "sourceId", "objectIds", "focusId", "topicId", "figure",
+              "anchorId", "waypoints", "castIds", "witnessIds", "featuredObjectIds", "portraitIds",
+              "targetId", "evidenceId"}
 
 
 def resolve(value, ids: dict, reference: bool = False):

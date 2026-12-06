@@ -12,6 +12,7 @@ from jiuzhou_api.domain import (
     Contract,
     Edition,
     Evidence,
+    Exhibition,
     HistoricalObject,
     HistoricalTime,
     HistoricalYear,
@@ -22,7 +23,6 @@ from jiuzhou_api.domain import (
     Relation,
     Source,
     Topic,
-    Tour,
 )
 
 
@@ -44,6 +44,22 @@ def time_bounds(time: HistoricalTime | None) -> tuple[int | None, int | None]:
     start = time.start.signed if time.start else None
     end = time.end.signed if time.end else (start if time.precision == "year" else None)
     return start, end
+
+
+def resolve_point_footprint(obj: HistoricalObject, year: int) -> tuple[float, float] | None:
+    """Resolve point coordinates covering `year`, else an unbounded (`valid_time is None`) point."""
+    unbounded: tuple[float, float] | None = None
+    for fp in obj.footprints:
+        if fp.longitude is None or fp.latitude is None:
+            continue
+        if fp.valid_time is None:
+            if unbounded is None:
+                unbounded = (fp.longitude, fp.latitude)
+            continue
+        start, end = time_bounds(fp.valid_time)
+        if (start is None or start <= year) and (end is None or year <= end):
+            return (fp.longitude, fp.latitude)
+    return unbounded
 
 
 class ImportBatch(Contract):
@@ -102,7 +118,7 @@ class KnowledgeBundle(Contract):
     evidence: list[Evidence] = Field(default_factory=list)
     map_records: list[MapRecord] = Field(default_factory=list)
     topics: list[Topic] = Field(default_factory=list)
-    tours: list[Tour] = Field(default_factory=list)
+    exhibitions: list[Exhibition] = Field(default_factory=list)
     descriptions: list[ObjectDescription] = Field(default_factory=list)
     media: list[Media] = Field(default_factory=list)
     batches: list[ImportBatch] = Field(default_factory=list)
@@ -133,7 +149,7 @@ class KnowledgeBundle(Contract):
         batches = index(self.batches, "batch")
         index(self.relations, "relation")
         topics = index(self.topics, "topic")
-        index(self.tours, "tour")
+        exhibitions = index(self.exhibitions, "exhibition")
         index(self.descriptions, "description")
         index(self.media, "media")
         types = {item.id: item for item in registry.types}
@@ -254,16 +270,109 @@ class KnowledgeBundle(Contract):
                 require(ident, claims, description.id)
             for passage in description.passages:
                 require(passage.edition_id, editions, description.id)
-        for tour in self.tours:
-            if tour.import_batch_id:
-                require(tour.import_batch_id, batches, tour.id)
-            if tour.topic_id:
-                require(tour.topic_id, topics, tour.id)
-            for step in tour.steps:
-                for ident in [*([step.focus_id] if step.focus_id else []), *step.object_ids]:
-                    require(ident, objects, tour.id)
-                for ident in step.claim_ids:
-                    require(ident, claims, tour.id)
+        for exhibition in self.exhibitions:
+            if exhibition.import_batch_id:
+                require(exhibition.import_batch_id, batches, exhibition.id)
+            if exhibition.topic_id:
+                require(exhibition.topic_id, topics, exhibition.id)
+            for ident in exhibition.featured_object_ids:
+                require(ident, objects, exhibition.id)
+            track_ids = {t.id for t in exhibition.audio_tracks}
+            if len(track_ids) != len(exhibition.audio_tracks):
+                raise ValueError(f"{exhibition.id}: duplicate audio track identifiers")
+            if exhibition.default_track_id and exhibition.default_track_id not in track_ids:
+                raise ValueError(
+                    f"{exhibition.id}: unknown defaultTrackId {exhibition.default_track_id}",
+                )
+            seen_scenes: set[str] = set()
+            for scene in exhibition.scenes:
+                context = f"{exhibition.id}/{scene.id}"
+                if scene.id in seen_scenes:
+                    raise ValueError(f"{exhibition.id}: duplicate scene identifier {scene.id}")
+                seen_scenes.add(scene.id)
+                cue = scene.audio_cue
+                if cue and cue.track_id and cue.track_id not in track_ids:
+                    raise ValueError(f"{context}: unknown audioCue trackId {cue.track_id}")
+                for ident in [*([scene.focus_id] if scene.focus_id else []), *scene.object_ids]:
+                    require(ident, objects, context)
+                for ident in scene.claim_ids:
+                    require(ident, claims, context)
+                if scene.kind == "cover":
+                    for ident in scene.cast_ids:
+                        require(ident, objects, context)
+                elif scene.kind == "map":
+                    for hp in scene.highlight_polities:
+                        pol = require(hp.object_id, objects, context)
+                        if pol.type != "polity":
+                            raise ValueError(
+                                f"{context}: highlightPolity {hp.object_id} must be polity",
+                            )
+                    for route in scene.routes:
+                        rctx = f"{context}/{route.id}"
+                        for wid in route.waypoints:
+                            wp = require(wid, objects, rctx)
+                            if resolve_point_footprint(wp, scene.year) is None:
+                                raise ValueError(
+                                    f"{rctx}: waypoint {wid} lacks coordinates for {scene.year}",
+                                )
+                        for cid in route.claim_ids:
+                            require(cid, claims, rctx)
+                    for pin in scene.pins:
+                        require(pin.object_id, objects, context)
+                        anchor = require(pin.anchor_id, objects, context)
+                        if resolve_point_footprint(anchor, scene.year) is None:
+                            raise ValueError(
+                                f"{context}: pin anchor {pin.anchor_id} "
+                                f"lacks coordinates for {scene.year}",
+                            )
+                elif scene.kind == "portraits":
+                    fig_ids: set[str] = set()
+                    for fig in scene.figures:
+                        person = require(fig.object_id, objects, context)
+                        if person.type != "person":
+                            raise ValueError(f"{context}: figure {fig.object_id} must be person")
+                        fig_ids.add(fig.object_id)
+                        if fig.quote:
+                            require(fig.quote.claim_id, claims, context)
+                    for tension in scene.tensions:
+                        if tension.from_id not in fig_ids or tension.to_id not in fig_ids:
+                            raise ValueError(
+                                f"{context}: tension endpoints must appear in scene figures",
+                            )
+                        require(tension.claim_id, claims, context)
+                elif scene.kind == "desk":
+                    for wid in scene.witness_ids:
+                        require(wid, objects, context)
+                    for case in scene.cases:
+                        for entry in case.entries:
+                            ectx = f"{context}/{case.id}/{entry.id}"
+                            require(entry.claim_id, claims, ectx)
+                            if entry.evidence_id:
+                                ev = require(entry.evidence_id, evidence, ectx)
+                                if ev.claim_id != entry.claim_id:
+                                    raise ValueError(
+                                        f"{ectx}: evidence {entry.evidence_id} "
+                                        f"does not belong to {entry.claim_id}",
+                                    )
+                elif scene.kind == "juxtapose":
+                    for col in scene.columns:
+                        for pid in col.portrait_ids:
+                            person = require(pid, objects, context)
+                            if person.type != "person":
+                                raise ValueError(
+                                    f"{context}: column portrait {pid} must be person",
+                                )
+                        for oid in col.object_ids:
+                            require(oid, objects, context)
+                        for metric in col.metrics:
+                            require(metric.claim_id, claims, context)
+                    for link in scene.next_links:
+                        if link.kind == "object" and link.target_id:
+                            require(link.target_id, objects, context)
+                        elif link.kind == "topic" and link.target_id:
+                            require(link.target_id, topics, context)
+                        elif link.kind == "exhibition" and link.target_id:
+                            require(link.target_id, exhibitions, context)
         primaries: set[str] = set()
         for item in self.media:
             if item.import_batch_id:

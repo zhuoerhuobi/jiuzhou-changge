@@ -111,26 +111,6 @@
 .period-gaps li::before { content: ""; position: absolute; left: 2px; top: 0.9em; width: 4px; height: 4px; border-radius: 50%; background: var(--ink-4); }
 .period-body .text-button { margin-top: 12px; }
 
-/* ---------- 导览：一步一个年份与焦点 ---------- */
-.page.is-tour { bottom: auto; max-height: calc(100% - var(--foot)); }
-.page.is-tour .page-head { flex-wrap: wrap; }
-.page.is-tour .page-head p { order: -1; width: 100%; font: 400 var(--text-xs) var(--font-hei); letter-spacing: 0.3em; }
-.page.is-tour .page-body { display: flex; flex-direction: column; padding: 0; }
-/* 步骤排成一把年份的尺，当前一步是朱色 */
-.tour-steps { display: flex; list-style: none; margin: 0; padding: 0 30px; border-bottom: 1px solid var(--rule); }
-.tour-steps li { flex: 1; min-width: 0; }
-.tour-steps button { position: relative; width: 100%; padding: 12px 0 9px; border: 0; background: none; font: 400 var(--text-sm) var(--font-num); color: var(--ink-3); text-align: left; transition: color var(--dur-fast); }
-.tour-steps button::before { content: ""; position: absolute; left: 0; top: 0; width: 1px; height: 7px; background: var(--ink-3); }
-.tour-steps button:hover { color: var(--ink); }
-.tour-steps button[aria-current="step"] { color: var(--zhu); font-weight: 600; }
-.tour-steps button[aria-current="step"]::before { width: 2px; height: 10px; background: var(--zhu); }
-.tour-body { flex: 1; min-height: 0; overflow-y: auto; padding: 18px 30px 8px; animation: ink-in var(--dur-ink) ease-out; }
-.tour-count { margin: 0; font: 400 var(--text-md) var(--font-num); color: var(--ink-3); }
-.tour-body h3 { margin: 2px 0 10px; font: 900 var(--text-3xl)/1.2 var(--font-song); letter-spacing: 0.06em; }
-.tour-text { margin: 0 0 12px; font: 400 var(--text-md)/2 var(--font-song); text-align: justify; }
-.tour-body .cited { padding-left: 12px; border-left: 2px solid var(--ochre-soft); }
-.tour-nav { display: flex; align-items: center; justify-content: space-between; padding: 12px 30px 16px; border-top: 1px solid var(--rule); }
-
 @media (max-width: 899px) {
   .page { left: 0; top: var(--head); border-right: 0; animation-name: page-from-below; }
   .page-head { min-height: 0; padding: 14px 8px 10px 18px; }
@@ -141,18 +121,10 @@
   .wall { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 14px; padding: 18px 0 22px; }
   .period-head { grid-template-columns: auto minmax(0, 1fr); }
   .period-counts { grid-column: 1 / -1; justify-self: start; text-align: left; }
-  .page.is-tour { max-height: 38dvh; }
-  .page.is-tour .page-head p { display: none; }
-  .tour-steps { padding: 0 18px; overflow-x: auto; scrollbar-width: none; }
-  .tour-steps li { flex: none; width: 46px; }
-  .tour-body { padding: 12px 18px 4px; }
-  .tour-body h3 { font-size: var(--text-2xl); }
-  .tour-nav { padding: 8px 18px 10px; }
 }
 @media (max-width: 899px) and (min-width: 640px) {
   /* 平板一次只看一张：打开卷宗时透镜页暂收，关上卷宗回到列表 */
-  .has-folio .page:not(.is-tour) { display: none; }
-  .has-page.page-tour .folio { max-height: calc(62dvh - var(--head) - var(--foot)); }
+  .has-folio .page { display: none; }
 }
 @media (max-width: 639px) {
   .page { right: 0; bottom: var(--tabbar); width: auto; }
@@ -177,21 +149,4 @@
 
   .volumes > li > button, .period-head { min-height: 46px; }
   .account { padding: 10px 12px 12px; background: var(--sheet-strong); }
-
-  .page.is-tour { top: auto; bottom: 0; z-index: 9; max-height: min(44dvh, 380px); border-top: 1.5px solid var(--frame); padding-bottom: var(--safe-bottom); }
-  .page.is-tour .page-head { padding-top: 2px; }
-  .tour-grabber { margin: 0; }
-  .tour-steps { padding: 0 16px; }
-  .tour-steps li { width: auto; }
-  .tour-steps button { min-width: 52px; padding: 10px 8px; white-space: nowrap; text-align: center; }
-  .tour-body { padding: 10px 16px 4px; }
-  .tour-body h3 { font-size: 22px; }
-  .tour-nav { padding: 8px 16px 10px; }
-  .page.is-tour.is-collapsed { max-height: none; }
-  .tour-peek-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 10px 10px 16px; }
-  .tour-peek-main { display: flex; align-items: baseline; gap: 8px; min-width: 0; flex: 1; border: 0; background: none; padding: 6px 0; text-align: left; }
-  .tour-peek-main small { flex: none; font: 500 13px/1 var(--font-num); color: var(--zhu); }
-  .tour-peek-main b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 15px/1.2 var(--font-song); }
-  .tour-peek-actions { display: flex; align-items: center; gap: 6px; flex: none; }
-  .tour-peek-actions .text-button { min-width: 32px; min-height: 36px; border-bottom: 0; font-size: 20px; }
 }

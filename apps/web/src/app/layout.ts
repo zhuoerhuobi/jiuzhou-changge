@@ -14,10 +14,10 @@ const MAP_MIN = 420;
 export const MOBILE = 640;
 const WIDE = 900;
 
-export type PageKind = 'chronicle' | 'people' | 'sources' | 'variants' | 'periods' | 'gallery' | 'tree' | 'article' | 'tour';
+export type PageKind = 'chronicle' | 'people' | 'sources' | 'variants' | 'periods' | 'gallery' | 'tree' | 'article' | 'exhibition';
 export type FolioSnap = 'peek' | 'half' | 'full';
 
-const pageWidths: Record<Exclude<PageKind, 'gallery' | 'people' | 'tree'>, number> = { chronicle: 440, sources: 560, variants: 560, periods: 560, article: 620, tour: 400 };
+const pageWidths: Record<Exclude<PageKind, 'gallery' | 'people' | 'tree' | 'exhibition'>, number> = { chronicle: 440, sources: 560, variants: 560, periods: 560, article: 620 };
 
 export function useViewport() {
   const [size, setSize] = useState(() => ({ width: window.innerWidth, height: window.innerHeight }));
@@ -33,10 +33,6 @@ export function folioSheetHeight(snap: FolioSnap, viewportHeight: number) {
   if (snap === 'full') return viewportHeight;
   if (snap === 'peek') return Math.round(Math.max(196, Math.min(252, viewportHeight * 0.28)));
   return Math.round(Math.max(300, viewportHeight * 0.52));
-}
-
-export function tourSheetHeight(collapsed: boolean, viewportHeight: number) {
-  return collapsed ? 104 : Math.round(Math.max(240, Math.min(370, viewportHeight * 0.42)));
 }
 
 export interface Layout {
@@ -57,7 +53,7 @@ export interface Layout {
 function pageWidth(kind: PageKind | null, viewport: number) {
   if (!kind) return 0;
   const room = viewport - RAIL;
-  if (kind === 'gallery' || kind === 'people') return room;
+  if (kind === 'gallery' || kind === 'people' || kind === 'exhibition') return room;
   if (kind === 'tree') return Math.max(480, Math.min(780, room - 660));
   return Math.min(pageWidths[kind], room - 40);
 }
@@ -80,8 +76,8 @@ export function layoutOf(kind: PageKind | null, viewport: number, folio: boolean
     const width = Math.max(FOLIO, Math.min(FOLIO_WIDE, room - 360));
     return { page: room - width, folio: width, map: 0, spread: true, roomy: width >= 600, columns: width >= 820 };
   }
-  /* 与卷宗并排、会把地图挤窄的页宽；导览页不算 */
-  const beside = kind === 'tour' ? 0 : own;
+  /* 与卷宗并排、会把地图挤窄的页宽 */
+  const beside = own;
   const done = (width: number): Layout => ({
     page: own, folio: width, map: Math.max(0, room - own - width),
     spread: beside > 0 && room - beside - width < MAP_MIN, roomy: width >= 600, columns: width >= 820,

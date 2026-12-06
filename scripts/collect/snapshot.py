@@ -16,7 +16,8 @@ def from_database(path: Path) -> tuple[dict, dict, dict]:
         bundle = {field: [] for field in FIELDS.values()}
         rows = connection.execute("SELECT kind,payload FROM records ORDER BY kind,id")
         for kind, payload in rows:
-            bundle[FIELDS[kind]].append(json.loads(payload))
+            if kind in FIELDS:
+                bundle[FIELDS[kind]].append(json.loads(payload))
         metadata = dict(connection.execute(
             "SELECT key,value FROM metadata WHERE key IN ('batches','contentRevision')",
         ))

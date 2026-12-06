@@ -10,6 +10,7 @@ from jiuzhou_api.domain import (
     Claim,
     Edition,
     Evidence,
+    Exhibition,
     HistoricalObject,
     Media,
     ObjectDescription,
@@ -17,7 +18,6 @@ from jiuzhou_api.domain import (
     Relation,
     Source,
     Topic,
-    Tour,
 )
 from jiuzhou_api.knowledge import KnowledgeBundle, MapRecord, time_bounds
 from jiuzhou_api.store import KnowledgeStore, encode, life_clipper
@@ -26,7 +26,7 @@ MODELS = {
     "objects": HistoricalObject, "claims": Claim, "evidence": Evidence,
     "relations": Relation, "descriptions": ObjectDescription, "media": Media,
     "sources": Source, "editions": Edition, "map_records": MapRecord,
-    "topics": Topic, "tours": Tour,
+    "topics": Topic, "exhibitions": Exhibition,
 }
 Key = tuple[str, str]
 

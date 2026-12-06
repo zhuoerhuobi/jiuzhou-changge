@@ -1,0 +1,28 @@
+{
+  "schema": "jiuzhou.art.audio.v1",
+  "notes": "特展氛围配乐资产台账。音频文件部署于正式目录 resources/audio/，经 Nginx /audio/ 映射；文件未放置前剧场自动静默降级，绝不阻塞观展。",
+  "tracks": [
+    {
+      "id": "tang-neishang-dusk",
+      "title": "霓裳暗流",
+      "file": "audio/tang/tang-neishang-dusk.mp3",
+      "exhibitionId": "ex-tang-anshi-rebellion",
+      "acts": ["序幕", "卷上 · 盛极而暗"],
+      "instrumentation": "琵琶、古筝、洞箫",
+      "mood": "盛唐雍容渐转微寒",
+      "status": "pending_asset",
+      "license": "CC0 / 自制器乐（待放入正式目录）"
+    },
+    {
+      "id": "tang-embers",
+      "title": "山河余烬",
+      "file": "audio/tang/tang-embers.mp3",
+      "exhibitionId": "ex-tang-anshi-rebellion",
+      "acts": ["卷中 · 山河崩解", "卷下 · 余烬新局"],
+      "instrumentation": "古琴、尺八、埙",
+      "mood": "战乱苍凉与劫后余思",
+      "status": "pending_asset",
+      "license": "CC0 / 自制器乐（待放入正式目录）"
+    }
+  ]
+}

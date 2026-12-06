@@ -163,7 +163,7 @@ docker compose -f compose.yaml -f compose.build.yaml build
 docker compose up -d --wait
 ```
 
-打开 <http://127.0.0.1:18088>。Nginx 提供页面，`/api/` 转发给 API，`/media/`、`/portraits/`、`/atlas/` 直接映射 `resources/`。静态文件不存在时返回 404，页面路由才回退到首页。
+打开 <http://127.0.0.1:18088>。Nginx 提供页面，`/api/` 转发给 API，`/media/`、`/portraits/`、`/atlas/`、`/audio/` 直接映射 `resources/`（特展配乐音频文件待放入 `resources/audio/`，缺失时前端静默降级）。静态文件不存在时返回 404，页面路由才回退到首页。
 
 NAS 正式目录为 `/volume1/docker/JiuzhouChangge`，与其他 Docker 应用并列。目录只放 `compose.yaml`、`.env`、`storage/knowledge.sqlite3` 和 `resources/`，不依赖仓库检出、宿主机 Python 或 Node。API 与 Nginx 工作进程使用 UID 1000，与 NAS 目录所有者一致。镜像在同一 NAS 构建后，把这四项复制到正式目录，再运行 `docker compose up -d --wait`。
 

@@ -9,10 +9,10 @@ import { defaultCamera, defaultRegionBounds, regionCamera, type Camera, type Reg
 export interface LegacyFocus { layer: 'territory' | 'division' | 'place'; id: string }
 /** focus 是焦点对象的统一 ID，跨年份不变。 */
 /** 透镜：观察同一时空坐标的方式。切换透镜不改年份与焦点。 */
-export const lensIds = ['map', 'chronicle', 'people', 'culture', 'variants', 'sources', 'periods'] as const;
+export const lensIds = ['map', 'chronicle', 'people', 'culture', 'variants', 'exhibition', 'sources', 'periods'] as const;
 export type LensId = typeof lensIds[number];
-/** tour/step：正在走的导览及其步骤（从 1 起）；导览驱动年份、焦点与地图。topic：文明透镜里打开的专题。 */
-export interface AtlasState { year: number; query: string; focus: string; legacy?: LegacyFocus; camera: Camera; lens: LensId; tour: string; step: number; topic: string }
+/** exhibition/scene：特展大厅与剧场当前幕次；topic：文明透镜里打开的专题。 */
+export interface AtlasState { year: number; query: string; focus: string; legacy?: LegacyFocus; camera: Camera; lens: LensId; exhibition: string; scene: string; topic: string }
 
 function numberParam(params: URLSearchParams, name: string, fallback: number, min: number, max: number) {
   const raw = params.get(name);
@@ -48,8 +48,8 @@ export function readAtlasState(): AtlasState {
     legacy: readLegacy(params),
     camera: insideRegion ? camera : baseCamera,
     lens: (lensIds as readonly string[]).includes(params.get('lens') || '') ? params.get('lens') as LensId : 'map',
-    tour: (params.get('tour') || '').slice(0, 200),
-    step: Math.max(1, Math.floor(numberParam(params, 'step', 1, 1, 999))),
+    exhibition: (params.get('exhibition') || '').slice(0, 200),
+    scene: (params.get('scene') || '').slice(0, 200),
     topic: (params.get('topic') || '').slice(0, 200),
   };
 }
@@ -58,7 +58,10 @@ export function atlasUrl(state: AtlasState) {
   const params = new URLSearchParams();
   params.set('year', String(state.year));
   if (state.lens !== 'map') params.set('lens', state.lens);
-  if (state.tour) { params.set('tour', state.tour); params.set('step', String(state.step)); }
+  if (state.lens === 'exhibition' && state.exhibition) {
+    params.set('exhibition', state.exhibition);
+    if (state.scene) params.set('scene', state.scene);
+  }
   if (state.lens === 'culture' && state.topic) params.set('topic', state.topic);
   if (state.query) params.set('q', state.query);
   if (state.focus) params.set('focus', state.focus);
@@ -105,7 +108,7 @@ export function useAtlasState(region: RegionBounds) {
 
   /** 回到扉页：网址清空，坐标复位。 */
   const leave = useCallback(() => {
-    const next: AtlasState = { ...latest.current, query: '', focus: '', legacy: undefined, camera: defaultCamera(), lens: 'map', tour: '', step: 1, topic: '' };
+    const next: AtlasState = { ...latest.current, query: '', focus: '', legacy: undefined, camera: defaultCamera(), lens: 'map', exhibition: '', scene: '', topic: '' };
     latest.current = next;
     setState(next);
     if (!coverRef.current) window.history.pushState(null, '', window.location.pathname);

@@ -7,24 +7,27 @@ from contextlib import ExitStack
 from datetime import datetime
 from typing import Annotated, Any, Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import AfterValidator
 
 from jiuzhou_api.atlas import nonzero_year
 from jiuzhou_api.domain import (
     Claim,
     Contract,
+    DynastyTheme,
     Edition,
     Evidence,
+    Exhibition,
+    ExhibitionGenre,
     HistoricalObject,
     HistoricalTime,
     Media,
     ObjectDescription,
     ObjectName,
     Relation,
+    ReviewStatus,
     Source,
     Topic,
-    Tour,
 )
 from jiuzhou_api.knowledge import ImportBatch, MapRecord
 from jiuzhou_api.store import KnowledgeStore, open_store
@@ -445,25 +448,72 @@ def source_record(source_id: str, store: Store) -> dict[str, Any]:
     return record(store, "sources", source_id)
 
 
-class TourView(Contract):
-    tour: Tour
+class FeaturedObjectRef(Contract):
+    id: str
+    name: str
+
+
+class ExhibitionListing(Contract):
+    id: str
+    title: str
+    subtitle: str
+    genre: ExhibitionGenre
+    era_label: str
+    year_start: int
+    year_end: int
+    research_question: str
+    summary: str
+    order: int
+    cover_image: str | None = None
+    theme: DynastyTheme
+    scene_count: int
+    reading_minutes: int
+    has_audio: bool
+    acts: list[str]
+    featured_object_ids: list[str]
+    featured_objects: list[FeaturedObjectRef] = []
+    review_status: ReviewStatus
+
+
+class ExhibitionView(Contract):
+    exhibition: Exhibition
     objects: list[HistoricalObject]
     claims: list[Claim]
     evidence: list[Evidence]
     editions: list[Edition]
     sources: list[Source]
+    media: list[Media]
+    relations: list[Relation]
 
 
-@router.get("/tours", response_model=list[Tour])
-def tours(store: Store) -> list[dict[str, Any]]:
-    return store.listing("tours")
+def _can_view_drafts(request: Request, store: KnowledgeStore, include_drafts: bool) -> bool:
+    if not include_drafts:
+        return False
+    from jiuzhou_api.accounts import session_for
+
+    session, _ = session_for(request, store)
+    return session.user is not None
 
 
-@router.get("/tours/{tour_id}", response_model=TourView)
-def tour(tour_id: str, store: Store) -> dict[str, Any]:
-    result = store.composition("tours", tour_id)
+@router.get("/exhibitions", response_model=list[ExhibitionListing])
+def exhibitions(
+    request: Request, store: Store, include_drafts: bool = False,
+) -> list[dict[str, Any]]:
+    return store.exhibition_listing(
+        include_drafts=_can_view_drafts(request, store, include_drafts),
+    )
+
+
+@router.get("/exhibitions/{exhibition_id}", response_model=ExhibitionView)
+def exhibition(
+    exhibition_id: str, request: Request, store: Store, include_drafts: bool = False,
+) -> dict[str, Any]:
+    result = store.exhibition_view(
+        exhibition_id,
+        include_drafts=_can_view_drafts(request, store, include_drafts),
+    )
     if result is None:
-        raise HTTPException(status_code=404, detail="本库尚未收录这条导览。")
+        raise HTTPException(status_code=404, detail="本库尚未收录这个特展。")
     return result
 
 
