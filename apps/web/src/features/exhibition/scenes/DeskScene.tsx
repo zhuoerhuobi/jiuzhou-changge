@@ -1,211 +1,75 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { DeskEntry, DeskScene as DeskSceneData, ExhibitionView } from '@/lib/knowledge';
-import { compactYear } from '@/lib/time';
-import { FlipIcon, Portrait } from '@/ui/marks';
+import { useRef, useState } from 'react';
+import { citationsOf, type DeskScene as Script, type ExhibitionView } from '@/lib/knowledge';
+import { reducedMotion } from '@/lib/motion';
+import { Cast, castOf, SceneHeading, SceneNotes } from './SceneParts';
 
-function renderHighlighted(text: string, spans: string[]): ReactNode {
-  if (!spans.length) return text;
-  const normalized = spans.filter(Boolean);
-  if (!normalized.length) return text;
-  const escaped = normalized.map(s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-  const regex = new RegExp(`(${escaped.join('|')})`, 'g');
-  const parts = text.split(regex);
-  return parts.map((part, idx) =>
-    normalized.includes(part) ? <mark key={idx} className="ex-hl">{part}</mark> : <span key={idx}>{part}</span>,
-  );
+function highlighted(text: string, spans: string[]) {
+  const words = spans.filter(Boolean).sort((a, b) => b.length - a.length);
+  if (!words.length) return text;
+  const escaped = words.map(word => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  return text.split(new RegExp(`(${escaped.join('|')})`, 'g')).map((part, i) => words.includes(part) ? <mark key={i}>{part}</mark> : part);
 }
 
-export function DeskScene({
-  scene, view, mobile, onOpenObject,
-}: {
-  scene: DeskSceneData;
-  view: ExhibitionView;
-  mobile: boolean;
-  onOpenObject: (id: string) => void;
+export function DeskScene({ scene, view, onOpenObject, onInteract }: {
+  scene: Script; view: ExhibitionView; onOpenObject: (id: string) => void; onInteract: () => void;
 }) {
   const [caseIndex, setCaseIndex] = useState(0);
   const [flipped, setFlipped] = useState<Record<string, boolean>>({});
-  const [activeCard, setActiveCard] = useState(0);
-  const railRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    setCaseIndex(0);
-    setFlipped({});
-    setActiveCard(0);
-  }, [scene.id]);
-
-  const activeCase = scene.cases[Math.min(caseIndex, scene.cases.length - 1)];
-  const claims = new Map(view.claims.map(item => [item.id, item]));
-  const evidence = new Map(view.evidence.map(item => [item.id, item]));
-  const editions = new Map(view.editions.map(item => [item.id, item]));
-  const sources = new Map(view.sources.map(item => [item.id, item]));
-  const objects = new Map(view.objects.map(item => [item.id, item]));
-
-  const resolveEntry = (entry: DeskEntry) => {
-    const claim = claims.get(entry.claimId);
-    const ev = entry.evidenceId
-      ? evidence.get(entry.evidenceId)
-      : claim?.evidenceIds.map(id => evidence.get(id)).find(Boolean);
-    const ed = ev ? editions.get(ev.editionId) : undefined;
-    const src = ed ? sources.get(ed.sourceId) : undefined;
-    const quoteText = ev?.excerpt || claim?.statement || '';
-    const locator = ev ? `${src?.title || ''} · ${ev.locator}`.replace(/^ · /, '') : entry.sourceMeta;
-    return { claim, ev, quoteText, locator };
+  const [cardIndex, setCardIndex] = useState(0);
+  const rail = useRef<HTMLDivElement>(null);
+  const current = scene.cases[caseIndex];
+  const selectCase = (index: number) => {
+    onInteract();
+    setCaseIndex(index);
+    setCardIndex(0);
+    rail.current?.scrollTo({ left: 0, behavior: 'instant' });
   };
-
-  const toggleFlip = (id: string) => setFlipped(prev => ({ ...prev, [id]: !prev[id] }));
-
-  const onRailScroll = () => {
-    const el = railRef.current;
-    if (!el || !el.clientWidth) return;
-    const idx = Math.round(el.scrollLeft / el.clientWidth);
-    setActiveCard(Math.max(0, Math.min(activeCase.entries.length - 1, idx)));
+  const showCard = (index: number) => {
+    onInteract();
+    rail.current?.scrollTo({ left: index * rail.current.clientWidth, behavior: reducedMotion() ? 'instant' : 'smooth' });
   };
-
-  const scrollToCard = (idx: number) => {
-    const el = railRef.current;
-    if (!el) return;
-    el.scrollTo({ left: idx * el.clientWidth, behavior: 'smooth' });
-    setActiveCard(idx);
-  };
-
-  return <section className="ex-scene ex-desk" aria-label={scene.title}>
-    <div className="ex-stage-container">
-      <header className="ex-scene-header">
-        <div className="ex-scene-kicker">
-          <span>{scene.label || '史料案桌'}</span>
-          {(scene.yearLabel || scene.year != null) && <time>{scene.yearLabel || `${compactYear(scene.year!)} 年`}</time>}
-          <span className="ex-parallel-badge">各说并列 · 自主判断</span>
-        </div>
-        <h2>{scene.title}</h2>
-        <blockquote className="ex-desk-question">{scene.question}</blockquote>
-        {scene.context && <p className="ex-scene-lead">{scene.context}</p>}
-      </header>
-
-      {scene.cases.length > 1 && (
-        <div className="ex-desk-tabs" role="tablist" aria-label="对质案宗">
-          {scene.cases.map((c, idx) => (
-            <button
-              key={c.id}
-              type="button"
-              role="tab"
-              aria-selected={idx === caseIndex}
-              className={`ex-desk-tab ${idx === caseIndex ? 'is-active' : ''}`}
-              onClick={() => { setCaseIndex(idx); setActiveCard(0); railRef.current?.scrollTo({ left: 0 }); }}
-            >
-              {c.label}
-            </button>
-          ))}
-        </div>
-      )}
-
-      {mobile && activeCase.entries.length > 1 && (
-        <div className="ex-desk-quickstrip" aria-label="分歧速览">
-          {activeCase.entries.map((entry, idx) => (
-            <button
-              key={entry.id}
-              type="button"
-              className={`ex-quickstrip-pill ${idx === activeCard ? 'is-active' : ''}`}
-              onClick={() => scrollToCard(idx)}
-            >
-              <b>{entry.stanceLabel.replace(/《|》/g, '')}</b>
-              <span>{entry.highlightSpans[0] || '查看'}</span>
-            </button>
-          ))}
-        </div>
-      )}
-
-      <div
-        ref={railRef}
-        className={`ex-desk-cards cols-${activeCase.entries.length}`}
-        onScroll={mobile ? onRailScroll : undefined}
-        data-gesture-isolate={mobile ? 'true' : undefined}
-      >
-        {activeCase.entries.map((entry, idx) => {
-          const { claim, quoteText, locator } = resolveEntry(entry);
-          const isFlipped = Boolean(flipped[entry.id]);
-          return (
-            <article
-              key={entry.id}
-              className={`ex-desk-card ${isFlipped ? 'is-flipped' : ''}`}
-              style={{ animationDelay: `${idx * 65}ms` }}
-            >
-              <div className="ex-desk-card-head">
-                <div>
-                  <h3>{entry.stanceLabel}</h3>
-                  <span className="ex-desk-meta">{entry.sourceMeta}</span>
-                </div>
-                <button
-                  type="button"
-                  className="ex-flip-btn"
-                  aria-pressed={isFlipped}
-                  onClick={() => toggleFlip(entry.id)}
-                >
-                  <FlipIcon />
-                  <span>{isFlipped ? '回看原文' : '翻看注疏'}</span>
-                </button>
+  return <section className="ex-page ex-desk" aria-label={scene.title}><div className="ex-page-content">
+    <SceneHeading scene={scene}>{scene.question}</SceneHeading>
+    {scene.cases.length > 1 && <div className="tabs ex-case-tabs" role="tablist" aria-label="案宗">
+      {scene.cases.map((item, index) => <button key={item.id} role="tab" aria-selected={index === caseIndex} onClick={() => selectCase(index)}>{item.label}</button>)}
+    </div>}
+    {current && <>
+      <div className="ex-desk-quick" aria-label="分歧速览">{current.entries.map((entry, index) =>
+        <button key={entry.id} aria-pressed={index === cardIndex} onClick={() => showCard(index)}>
+          {entry.stanceLabel}<b>{entry.highlightSpans[0]}</b>
+        </button>)}</div>
+      <div ref={rail} className={`ex-desk-spread cols-${current.entries.length}`} onScroll={event => {
+        const el = event.currentTarget;
+        if (el.clientWidth && el.scrollWidth > el.clientWidth) setCardIndex(Math.round(el.scrollLeft / el.clientWidth));
+      }}>
+        {current.entries.map(entry => {
+          const claim = view.claims.find(item => item.id === entry.claimId);
+          const citations = claim ? citationsOf(claim, view) : [];
+          const citation = entry.evidenceId ? citations.find(c => c.evidence.id === entry.evidenceId) : citations[0];
+          const turned = Boolean(flipped[entry.id]);
+          return <article key={entry.id} className={`ex-desk-card ${turned ? 'is-flipped' : ''}`}>
+            <header><div><h3>{entry.stanceLabel}</h3><small>{entry.sourceMeta}</small></div>
+              <button aria-pressed={turned} onClick={() => { onInteract(); setFlipped(previous => ({ ...previous, [entry.id]: !turned })); }}>
+                {turned ? '回看原文' : '翻看注疏'} ↶
+              </button></header>
+            <div className="ex-desk-flipper">
+              <div className="ex-desk-face is-front" inert={turned}>
+                {citation?.evidence.excerpt ? <blockquote>{highlighted(citation.evidence.excerpt, entry.highlightSpans)}</blockquote> : <p>{claim?.statement}</p>}
+                {citation && <cite>{citation.source?.title} · {citation.evidence.locator}</cite>}
               </div>
-
-              {!isFlipped ? (
-                <div className="ex-desk-face is-front">
-                  <blockquote className="ex-desk-excerpt">
-                    {renderHighlighted(quoteText, entry.highlightSpans)}
-                  </blockquote>
-                  {claim && <p className="ex-desk-statement">{claim.statement}</p>}
-                  <footer className="ex-desk-locator">
-                    <span>{locator}</span>
-                  </footer>
-                </div>
-              ) : (
-                <div className="ex-desk-face is-back">
-                  <p className="ex-desk-gloss-label">编者注疏（不作裁定）</p>
-                  <p className="ex-desk-gloss">{entry.gloss}</p>
-                  <footer className="ex-desk-locator">
-                    <span>{locator}</span>
-                    {claim && (
-                      <button type="button" className="text-button" onClick={() => onOpenObject(claim.subjectId)}>
-                        查 {objects.get(claim.subjectId)?.name || '对象'} 卷宗 →
-                      </button>
-                    )}
-                  </footer>
-                </div>
-              )}
-            </article>
-          );
+              <div className="ex-desk-face is-back" inert={!turned}>
+                <h4>注疏</h4><p>{entry.gloss}</p>{claim && <p className="ex-desk-claim">{claim.statement}</p>}
+              </div>
+            </div>
+          </article>;
         })}
       </div>
-
-      {mobile && activeCase.entries.length > 1 && (
-        <div className="ex-desk-dots" aria-hidden="true">
-          {activeCase.entries.map((entry, idx) => (
-            <span key={entry.id} className={idx === activeCard ? 'is-active' : ''} />
-          ))}
-        </div>
-      )}
-
-      <div className="ex-desk-foot">
-        <div className="ex-desk-prose-block">
-          <p className="ex-scene-prose">{scene.text}</p>
-          {scene.afterthought && <p className="ex-desk-afterthought">{scene.afterthought}</p>}
-        </div>
-        {scene.witnessIds.length > 0 && (
-          <div className="ex-witnesses" aria-label="相关证人">
-            <span className="ex-witnesses-label">当事者卷宗</span>
-            <div className="ex-witnesses-list">
-              {scene.witnessIds.map(id => {
-                const person = objects.get(id);
-                if (!person) return null;
-                return (
-                  <button key={id} type="button" className="ex-witness-btn" onClick={() => onOpenObject(id)}>
-                    <Portrait id={id} name={person.name} size="sm" />
-                    <span>{person.name}</span>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        )}
-      </div>
-    </div>
-  </section>;
+      <div className="ex-desk-dots">{current.entries.map((entry, i) => <button key={entry.id} aria-label={entry.stanceLabel}
+        aria-pressed={i === cardIndex} onClick={() => showCard(i)} />)}</div>
+    </>}
+    <footer className="ex-desk-foot"><Cast people={castOf(view, scene.witnessIds)} onOpen={onOpenObject} />
+      <SceneNotes scene={scene} view={view} label="编者按 · 展开详述">
+        {scene.context && <p>{scene.context}</p>}{scene.afterthought && <p>{scene.afterthought}</p>}
+      </SceneNotes></footer>
+  </div></section>;
 }

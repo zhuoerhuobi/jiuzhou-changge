@@ -1,12 +1,26 @@
 import type { AudioTrack, SceneAudioCue } from '@/lib/knowledge';
 
 const STORAGE_KEY = 'jzcg.exhibition.audio';
+const probes = new Map<string, Promise<boolean>>();
+
+/** 开发服务器可能给缺失的静态文件返回 HTML 扉页。只把可用的媒体响应交给播放器。 */
+export function probeAudioAvailable(file: string): Promise<boolean> {
+  const path = '/' + file.replace(/^\/+/, '');
+  let probe = probes.get(path);
+  if (!probe) {
+    probe = fetch(path, { method: 'HEAD' })
+      .then(response => response.ok && !response.headers.get('content-type')?.includes('text/html'))
+      .catch(() => false);
+    probes.set(path, probe);
+  }
+  return probe;
+}
 
 export type AudioStatus = 'idle' | 'playing' | 'muted' | 'unavailable';
 
 /**
  * 双槽交叉淡化音频引擎：
- * - 合规默认待启，用户手势点击「配乐启幕」或「乐」小印后解锁；
+ * - 读者点击「乐」小印后解锁；
  * - 切卷或换曲时双槽交叉淡入淡出，退展 600ms 柔和停止；
  * - 音频文件缺失（404）或浏览器阻止播放时静默降级，不阻断观展。
  */
@@ -32,13 +46,7 @@ export class ExhibitionAudioEngine {
   }
 
   private emit() {
-    if (!this.tracks.size || !this.available) {
-      this.listener?.('unavailable');
-      return;
-    }
-    if (this.muted) this.listener?.('muted');
-    else if (this.unlocked && this.activeTrackId) this.listener?.('playing');
-    else this.listener?.('idle');
+    this.listener?.(this.status());
   }
 
   private onVisibility = () => {
@@ -57,7 +65,8 @@ export class ExhibitionAudioEngine {
   status(): AudioStatus {
     if (!this.tracks.size || !this.available) return 'unavailable';
     if (this.muted) return 'muted';
-    if (this.unlocked && this.activeTrackId) return 'playing';
+    const audio = this.slots[this.activeSlot];
+    if (this.unlocked && this.activeTrackId && audio && !audio.paused) return 'playing';
     return 'idle';
   }
 
@@ -81,11 +90,11 @@ export class ExhibitionAudioEngine {
     if (current) {
       if (this.muted) {
         current.pause();
-      } else {
+      } else if (current.dataset.trackId === this.activeTrackId && this.activeTrackId) {
         const track = this.tracks.get(this.activeTrackId);
         current.volume = track?.defaultVolume ?? 0.35;
         void current.play().catch(() => { this.available = false; this.emit(); });
-      }
+      } else this.applyCue(cue, fallbackTrackId);
     } else if (!this.muted) {
       this.applyCue(cue || { mode: 'play', trackId: fallbackTrackId, fadeMs: 900 }, fallbackTrackId);
     }
@@ -100,9 +109,10 @@ export class ExhibitionAudioEngine {
       this.emit();
       return;
     }
-    const nextId = cue?.mode === 'play' ? cue.trackId || '' : this.activeTrackId || fallbackTrackId || '';
+    const requested = cue?.mode === 'play' ? cue.trackId : this.activeTrackId;
+    const nextId = requested && this.tracks.has(requested) ? requested : fallbackTrackId || '';
     if (!nextId || !this.tracks.has(nextId)) { this.emit(); return; }
-    if (nextId === this.activeTrackId && this.slots[this.activeSlot]) {
+    if (this.slots[this.activeSlot]?.dataset.trackId === nextId && nextId === this.activeTrackId) {
       this.emit();
       return;
     }
@@ -116,19 +126,23 @@ export class ExhibitionAudioEngine {
     const oldSlot = this.activeSlot;
     const newSlot: 0 | 1 = oldSlot === 0 ? 1 : 0;
     const oldAudio = this.slots[oldSlot];
-    this.slots[newSlot]?.pause();
-    const audio = new Audio(`/${track.file}`);
+    this.clearSlot(newSlot);
+    const audio = new Audio('/' + track.file.replace(/^\/+/, ''));
+    audio.dataset.trackId = track.id;
     audio.loop = track.loop;
     audio.volume = 0;
     audio.preload = 'auto';
     audio.onerror = () => {
+      if (this.slots[this.activeSlot] !== audio) return;
       this.available = false;
-      this.slots[newSlot] = null;
+      this.clearSlot(newSlot);
+      this.clearSlot(oldSlot);
       this.emit();
     };
     this.slots[newSlot] = audio;
     this.activeSlot = newSlot;
     void audio.play().then(() => {
+      if (this.slots[this.activeSlot] !== audio || this.activeTrackId !== track.id || !this.unlocked) return;
       this.emit();
       const targetVol = track.defaultVolume;
       const startVolOld = oldAudio?.volume ?? 0;
@@ -141,13 +155,25 @@ export class ExhibitionAudioEngine {
         if (oldAudio) oldAudio.volume = Number((startVolOld * (1 - p)).toFixed(3));
         if (p >= 1) {
           window.clearInterval(this.fadeTimer);
-          if (oldAudio) { oldAudio.pause(); oldAudio.src = ''; this.slots[oldSlot] = null; }
+          this.clearSlot(oldSlot);
         }
       }, 40);
     }).catch(() => {
-      this.slots[newSlot] = null;
+      if (this.slots[this.activeSlot] !== audio) return;
+      this.clearSlot(newSlot);
+      this.unlocked = false;
       this.emit();
     });
+  }
+
+  private clearSlot(index: 0 | 1) {
+    const audio = this.slots[index];
+    if (!audio) return;
+    audio.onerror = null;
+    audio.pause();
+    audio.removeAttribute('src');
+    audio.load();
+    this.slots[index] = null;
   }
 
   private fadeOutAll(fadeMs: number) {
@@ -165,16 +191,17 @@ export class ExhibitionAudioEngine {
       if (b) b.volume = Number((startB * (1 - p)).toFixed(3));
       if (p >= 1) {
         window.clearInterval(this.fadeTimer);
-        [0, 1].forEach(idx => {
-          const el = this.slots[idx as 0 | 1];
-          if (el) { el.pause(); el.src = ''; this.slots[idx as 0 | 1] = null; }
-        });
+        this.clearSlot(0);
+        this.clearSlot(1);
       }
     }, 40);
   }
 
   dispose() {
     document.removeEventListener('visibilitychange', this.onVisibility);
-    this.fadeOutAll(500);
+    this.listener = null;
+    this.unlocked = false;
+    if (this.slots.some(Boolean)) this.fadeOutAll(600);
+    else window.clearInterval(this.fadeTimer);
   }
 }
