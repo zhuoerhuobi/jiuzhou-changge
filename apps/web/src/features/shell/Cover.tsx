@@ -104,7 +104,7 @@ function Picks({ topics, events, onPerson, onEvent, onQuestion }: {
  */
 export function Cover({ chronology, exhibitions, events, onEra, onTopic, onCulture, onExhibition, onExhibitions, onEnter, onPerson, onEvent, onQuestion }: {
   chronology: Chronology | null; exhibitions: ExhibitionListing[]; events: EventEntry[] | null;
-  onEra: (era: Era) => void; onTopic: (id: string) => void; onCulture: () => void; onExhibition: (id: string) => void; onExhibitions: () => void; onEnter: () => void;
+  onEra: (era: Era) => void; onTopic: (id: string) => void; onCulture: () => void; onExhibition: (id: string, autoPlay?: boolean) => void; onExhibitions: () => void; onEnter: () => void;
   onPerson: (id: string, year: number | null) => void; onEvent: (id: string, year: number) => void; onQuestion: (topicId: string, focusId: string) => void;
 }) {
   const { data: catalog } = usePeriods(true);
@@ -183,6 +183,7 @@ export function Cover({ chronology, exhibitions, events, onEra, onTopic, onCultu
             <button type="button" className="cover-tour" onClick={() => onExhibition(item.id)}>
               <span>{item.title}</span><small>{item.sceneCount} 幕</small>
             </button>
+            <button type="button" className="ex-cover-play" aria-label={`自动播放《${item.title}》`} title="自动播放" onClick={() => onExhibition(item.id, true)}>▶</button>
           </li>)}
         </ul>
       </div>}
