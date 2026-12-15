@@ -1,7 +1,6 @@
-import { useEffect, useLayoutEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { ObjectTypeRegistry } from '@/lib/catalog';
 import type { ExhibitionScene, ExhibitionView, NextLink } from '@/lib/knowledge';
-import { reducedMotion } from '@/lib/motion';
 import { compactYear } from '@/lib/time';
 import { CrossIcon } from '@/ui/marks';
 import { ExhibitionAudioEngine, probeAudioAvailable, type AudioStatus } from './audio';
@@ -37,25 +36,6 @@ interface StageProps extends ScrollScore {
   onNextLink: (link: NextLink) => void;
 }
 
-function Year({ year }: { year: number }) {
-  const node = useRef<HTMLTimeElement>(null);
-  const initial = useRef(year), current = useRef(year);
-  useLayoutEffect(() => {
-    const from = current.current, start = performance.now();
-    let frame = 0;
-    function draw(now: number) {
-      const t = from === year || reducedMotion() ? 1 : Math.min(1, (now - start) / 420);
-      const value = Math.round(from + (year - from) * (1 - (1 - t) ** 3));
-      current.current = value || (year > from ? 1 : -1);
-      if (node.current) node.current.textContent = compactYear(current.current);
-      if (t < 1) frame = requestAnimationFrame(draw);
-    }
-    draw(start);
-    return () => cancelAnimationFrame(frame);
-  }, [year]);
-  return <time ref={node}>{compactYear(initial.current)}</time>;
-}
-
 function useSoundtrack(view: ExhibitionView, index: number) {
   const [status, setStatus] = useState<AudioStatus>('unavailable');
   const engine = useRef<ExhibitionAudioEngine | null>(null);
@@ -80,14 +60,6 @@ function useSoundtrack(view: ExhibitionView, index: number) {
   return { status, toggle: () => engine.current?.toggle(cue, fallback.current) };
 }
 
-function canScrollInside(target: EventTarget | null, scroll: HTMLElement, delta: number) {
-  for (let el = target instanceof Element ? target : null; el && el !== scroll; el = el.parentElement) {
-    if (el.scrollHeight <= el.clientHeight + 1 || !/^(auto|scroll)$/.test(getComputedStyle(el).overflowY)) continue;
-    if (delta < 0 ? el.scrollTop > 1 : el.scrollTop + el.clientHeight < el.scrollHeight - 1) return true;
-  }
-  return false;
-}
-
 export function ExhibitionStage(props: StageProps) {
   if (!props.view || !props.timeline.length) return <div className="ex-loading">
     <button className="ex-cta is-secondary" onClick={props.onExit}>‹ 退展</button>
@@ -96,173 +68,176 @@ export function ExhibitionStage(props: StageProps) {
   return <Reader {...props} view={props.view} />;
 }
 
+/** 拖动时预览题名，松开才换年份和镜头。键盘调节立即生效。 */
+function SceneTrack({ timeline, activeIndex, onSeek }: Pick<StageProps, 'timeline' | 'activeIndex'> & { onSeek: (i: number) => void }) {
+  const [hover, setHover] = useState<number | null>(null);
+  const [drag, setDrag] = useState<number | null>(null);
+  const last = timeline.length - 1;
+  const i = drag ?? activeIndex;
+  const preview = drag ?? hover;
+  const item = preview === null ? null : timeline[preview];
+  const percent = (n: number) => n * 100 / Math.max(last, 1);
+  return <div className="ex-track" onPointerLeave={() => setHover(null)}
+    onPointerMove={e => {
+      if (e.pointerType !== 'mouse') return;
+      const box = e.currentTarget.getBoundingClientRect();
+      setHover(Math.max(0, Math.min(last, Math.round((e.clientX - box.left) / box.width * last))));
+    }}>
+    <div className="ex-track-fill" style={{ transform: `scaleX(${last ? i / last : 0})` }} />
+    {timeline.map(({ scene, act }, j) => <i key={scene.id} className={`${i === j ? 'here' : ''} ${timeline[j - 1]?.act !== act ? 'chapter' : ''}`}
+      style={{ left: `${percent(j)}%` }} />)}
+    {item && <span className="ex-track-tip" style={{ left: `${percent(item.index)}%` }}>
+      <time>{compactYear(item.displayYear)}</time>{item.scene.title}
+    </span>}
+    <input type="range" min={0} max={last} step={1} value={i} aria-label="跳转到指定一幕"
+      aria-valuetext={`${timeline[i].act} · ${timeline[i].scene.title}`}
+      onPointerDown={e => { e.currentTarget.setPointerCapture(e.pointerId); setDrag(i); }}
+      onChange={e => drag !== null ? setDrag(e.currentTarget.valueAsNumber) : onSeek(e.currentTarget.valueAsNumber)}
+      onPointerUp={e => { onSeek(e.currentTarget.valueAsNumber); setDrag(null); setHover(null); }}
+      onPointerCancel={() => setDrag(null)} onLostPointerCapture={() => setDrag(null)} />
+  </div>;
+}
+
 function Reader(props: StageProps & { view: ExhibitionView }) {
-  const { view, timeline, activeIndex, mobile, hasFolio, mapExplore, onExploreChange } = props;
+  const { view, timeline, activeIndex, mobile, hasFolio, mapExplore, onExploreChange, scrollRef } = props;
   const { exhibition } = view;
-  const beat = timeline[activeIndex], { scene } = beat;
-  const [toc, setToc] = useState(false);
+  const { scene, act, displayYear } = timeline[activeIndex];
   const [transparentId, setTransparentId] = useState('');
-  const { stageRef, scrollRef, cursor, play, playing, pause, go, speed, setSpeed, replayRoutes } = useExhibitionScroll(props, transparentId);
+  const { pagesRef, cursor, play, playing, pause, go, step, speed, setSpeed, replayRoutes, progress } = useExhibitionScroll(props);
   const sound = useSoundtrack(view, activeIndex);
-  const tocButton = useRef<HTMLButtonElement>(null);
-  const closeTocButton = useRef<HTMLButtonElement>(null);
-  const drag = useRef<{ id: number; y: number; index?: number; moved: boolean } | null>(null);
-  const select = (index: number) => { setToc(false); go(index); };
-  const closeToc = () => { setToc(false); requestAnimationFrame(() => tocButton.current?.focus()); };
+  const toc = useRef<HTMLDialogElement>(null);
+  const last = timeline.length - 1;
+  const togglePlay = () => playing ? pause() : play();
+  const openObject = (id: string) => {
+    pause();
+    props.onSyncScene(timeline[cursor.current]?.scene.id || scene.id);
+    props.onOpenObject(id);
+  };
   const atBeat = (index: number, action: () => void) => {
+    pause();
     if (cursor.current !== index) go(index, false);
     action();
   };
-  const togglePlay = () => { if (playing) pause(); else play(); };
-  const openObject = (id: string) => { pause(); props.onSyncScene(timeline[cursor.current].scene.id); props.onOpenObject(id); };
+  const showToc = () => {
+    pause();
+    toc.current?.showModal();
+    toc.current?.querySelector<HTMLButtonElement>('[aria-current]')?.focus({ preventScroll: true });
+    toc.current?.querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest' });
+  };
 
   useEffect(() => {
-    if (hasFolio || mapExplore || toc) pause();
-    if (toc) closeTocButton.current?.focus();
-  }, [hasFolio, mapExplore, toc, pause]);
-
+    if (hasFolio || mapExplore) pause();
+  }, [hasFolio, mapExplore, pause]);
   useEffect(() => {
+    // 滚轮或触摸只中止自动展卷，页内滚动、滚动惯性和轨迹板交给浏览器。
     const scroll = scrollRef.current!;
-    const wheel = (event: WheelEvent) => {
-      pause();
-      if (mobile || hasFolio || toc || mapExplore || event.ctrlKey || event.metaKey || !event.deltaY) return;
-      const delta = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? scroll.clientHeight : 1);
-      if (canScrollInside(event.target, scroll, delta)) return;
-      event.preventDefault();
-      scroll.scrollTop += delta;
-    };
-    const contact = (event: Event) => {
+    const interrupt = (event: Event) => {
       if (event.target instanceof Element && event.target.closest('[data-ex-playback]')) return;
       pause();
-      if (event.target instanceof Element && event.target.closest('.map-stage') && cursor.current >= 0) {
-        props.onSyncScene(timeline[cursor.current].scene.id);
-      }
     };
     const hidden = () => { if (document.hidden) pause(); };
-    window.addEventListener('wheel', wheel, { passive: false });
-    window.addEventListener('pointerdown', contact, true);
-    window.addEventListener('touchstart', contact, { passive: true, capture: true });
+    scroll.addEventListener('wheel', pause, { passive: true });
+    scroll.addEventListener('pointerdown', interrupt, true);
     document.addEventListener('visibilitychange', hidden);
     return () => {
-      window.removeEventListener('wheel', wheel);
-      window.removeEventListener('pointerdown', contact, true);
-      window.removeEventListener('touchstart', contact, true);
+      scroll.removeEventListener('wheel', pause);
+      scroll.removeEventListener('pointerdown', interrupt, true);
       document.removeEventListener('visibilitychange', hidden);
     };
-  }, [mobile, hasFolio, toc, mapExplore, pause, timeline, scrollRef, cursor, props.onSyncScene]);
+  }, [scrollRef, pause]);
 
   useEffect(() => {
     const key = (event: KeyboardEvent) => {
-      if (event.defaultPrevented || event.altKey || event.metaKey || event.ctrlKey) return;
-      if (event.target instanceof Element && event.target.closest('input, textarea, select, [contenteditable=true]')) return;
+      if (event.defaultPrevented || event.altKey || event.metaKey || event.ctrlKey || document.querySelector('dialog[open]')) return;
       if (event.key === 'Escape') {
         event.preventDefault(); pause();
         if (hasFolio) props.onCloseFolio();
-        else if (toc) closeToc();
         else if (mapExplore) onExploreChange(false);
+        else if (transparentId) { props.onOverrideMapYear(null); setTransparentId(''); }
         else props.onExit();
         return;
       }
-      if (hasFolio || toc || mapExplore) return;
-      const control = event.target instanceof Element && event.target.closest('button, a, summary, [role=button]');
+      if (hasFolio || mapExplore || event.target instanceof Element && event.target.closest('textarea,select,[contenteditable=true],input:not([type=range])')) return;
+      if (event.target instanceof HTMLInputElement && event.key.toLowerCase() !== 'p') return;
+      const control = event.target instanceof Element && event.target.closest('button,a,summary,[role=button]');
       if (event.key.toLowerCase() === 'p' || (event.key === ' ' && !control)) {
         event.preventDefault(); if (!event.repeat) togglePlay(); return;
       }
-      if (control && control.closest('[data-ex-playback]') && [' ', 'Enter'].includes(event.key)) return;
-      pause();
-      if (['ArrowDown', 'ArrowRight', 'PageDown'].includes(event.key)) { event.preventDefault(); go(cursor.current + 1); }
-      if (['ArrowUp', 'ArrowLeft', 'PageUp'].includes(event.key)) { event.preventDefault(); go(cursor.current - 1); }
+      if (event.key === 'Home' || event.key === 'End') { event.preventDefault(); go(event.key === 'Home' ? 0 : last); }
+      else if (['ArrowRight', 'PageDown'].includes(event.key)) { event.preventDefault(); step(1); }
+      else if (['ArrowLeft', 'PageUp'].includes(event.key)) { event.preventDefault(); step(-1); }
+      else if (event.key === 'ArrowUp' || event.key === 'ArrowDown' || event.key === 'Tab') pause();
     };
     window.addEventListener('keydown', key);
     return () => window.removeEventListener('keydown', key);
   });
 
-  const scrub = (event: ReactPointerEvent<HTMLElement>) => {
-    const scroll = scrollRef.current!, rect = event.currentTarget.getBoundingClientRect();
-    if (rect.height) scroll.scrollTop = Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height)) * (scroll.scrollHeight - scroll.clientHeight);
-  };
-  const modal = hasFolio || toc;
+  useEffect(() => { setTransparentId(''); }, [scene.id]);
   const beforeYear = timeline.find(b => b.scene.kind === 'map')?.mapYear ?? exhibition.yearStart;
-  const split = scene.kind === 'juxtapose' && scene.mode === 'split';
-  return <div ref={stageRef} className={`ex-stage ${mobile ? 'is-mobile' : ''} ${mapExplore ? 'is-exploring' : ''} ${split ? 'is-comparing' : ''}`}>
-    <div className="ex-veil" aria-hidden="true" />
-    <div ref={scrollRef} className="ex-scroll" inert={modal || mapExplore} tabIndex={0} aria-label={exhibition.title}
-      onClickCapture={e => { if (e.target instanceof Element && !e.target.closest('[data-ex-playback]')) pause(); }}>
+  const title = exhibition.title.split('：')[0];
+  return <div className={`ex-stage${mapExplore ? ' is-exploring' : ''}`}>
+    <div className="ex-pages" ref={pagesRef} inert={hasFolio || mapExplore} onClickCapture={e => {
+      if (!(e.target as Element).closest('[data-ex-playback]')) pause();
+    }}>
       {timeline.map(item => {
         const s = item.scene;
-        return <div key={s.id} data-scene={s.id} className="ex-beat">
-          {s.kind === 'cover' && <CoverScene scene={s} view={view} onStart={() => go(item.index + 1)} onPlay={play} onOpenObject={openObject} />}
+        return <div key={s.id} data-scene={s.id}
+          className={`ex-beat${item.index === activeIndex ? ' is-active' : ''}`}>
+          {s.kind === 'cover' && <CoverScene scene={s} view={view} onStart={() => go(item.index + 1)} onOpenObject={openObject} />}
           {s.kind === 'map' && <MapScene scene={s} view={view} registry={props.registry} onOpenObject={openObject}
-            onExplore={() => atBeat(item.index, () => { pause(); onExploreChange(true); })} onReplay={() => atBeat(item.index, replayRoutes)} />}
+            onExplore={() => { go(item.index, false); onExploreChange(true); }}
+            onReplay={() => atBeat(item.index, replayRoutes)} />}
           {s.kind === 'portraits' && <PortraitsScene scene={s} view={view} onOpenObject={openObject} />}
-          {s.kind === 'desk' && <DeskScene scene={s} view={view} onOpenObject={openObject} onInteract={pause} />}
+          {s.kind === 'desk' && <DeskScene scene={s} view={view} onOpenObject={openObject} />}
           {s.kind === 'juxtapose' && <JuxtaposeScene scene={s} view={view} beforeYear={beforeYear} afterYear={item.mapYear}
             selectedYear={item.index === activeIndex ? props.mapYear : item.mapYear} transparent={transparentId === s.id}
             onYear={year => atBeat(item.index, () => props.onOverrideMapYear(year))}
-            onTransparent={() => atBeat(item.index, () => setTransparentId(transparentId === s.id ? '' : s.id))}
+            onTransparent={() => {
+              go(item.index, false);
+              props.onOverrideMapYear(null);
+              setTransparentId(transparentId === s.id ? '' : s.id);
+            }}
             onOpenObject={openObject} onRestart={() => go(0)} onNextLink={props.onNextLink} />}
         </div>;
       })}
     </div>
-    <div className="ex-mobile-progress" aria-hidden="true" />
-    <div className="ex-hud-left" inert={modal || mapExplore}>
-      <button onClick={props.onExit}>‹ 退展</button>
-      {activeIndex > 0 && <span><b>{exhibition.title.split('：')[0]}</b> {beat.act}</span>}
-    </div>
-    <div className="ex-hud-right" inert={modal || mapExplore}>
-      <div className="ex-year" title={scene.yearLabel ?? undefined}><Year year={beat.displayYear} />
-        <small>{mobile ? scene.title : (scene.yearLabel || '').replace(/[（(].*/, '')}</small></div>
-      <button className="ex-play" data-ex-playback aria-label={playing ? '暂停自动展卷' : '自动展卷'} aria-pressed={playing} onClick={togglePlay}>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" /><circle className="ex-ring" cx="16" cy="16" r="13" pathLength="100" /></svg>
-        <span aria-hidden="true">{playing ? '❚❚' : '▶'}</span><b>{playing ? '暂停' : '展卷'}</b>
+    <header className="ex-mast" inert={hasFolio}>
+      <button className="ex-leave" onClick={mapExplore ? () => onExploreChange(false) : props.onExit}>
+        <span aria-hidden="true">‹</span>{mapExplore ? '回到长卷' : '退展'}
       </button>
-      {playing && <button className="ex-speed" data-ex-playback aria-label="切换播放倍速" onClick={() => setSpeed(speed === 1 ? 1.5 : 1)}>{speed}×</button>}
-      <button ref={tocButton} aria-expanded={toc} onClick={() => { pause(); setToc(true); }}>目录</button>
-      {sound.status !== 'unavailable' && <button className="ex-music" aria-label="配乐" aria-pressed={sound.status === 'playing'} onClick={sound.toggle}>乐</button>}
-    </div>
-    <nav className="ex-spine" aria-label="分卷刻度尺" inert={modal || mapExplore}
-      onPointerDown={e => {
-        if (!e.isPrimary || e.button !== 0) return;
-        pause();
-        const target = (e.target as Element).closest<HTMLElement>('[data-index]');
-        drag.current = { id: e.pointerId, y: e.clientY, index: target ? Number(target.dataset.index) : undefined, moved: false };
-        e.currentTarget.setPointerCapture(e.pointerId);
-      }} onPointerMove={e => {
-        const start = drag.current;
-        if (!start || start.id !== e.pointerId) return;
-        if (Math.abs(e.clientY - start.y) > 3) start.moved = true;
-        if (start.moved) scrub(e);
-      }} onPointerUp={e => {
-        const start = drag.current;
-        if (!start || start.id !== e.pointerId) return;
-        if (!start.moved && start.index != null) go(start.index);
-        else scrub(e);
-        drag.current = null;
-        e.currentTarget.releasePointerCapture(e.pointerId);
-      }} onLostPointerCapture={() => { drag.current = null; }}>
-      {timeline.map((item, i) => <button key={item.scene.id} data-index={i}
-        className={`${item.act !== timeline[i - 1]?.act ? 'is-act' : ''} is-${item.scene.kind}`}
-        aria-label={item.scene.title} aria-current={i === activeIndex ? 'step' : undefined} onClick={e => { if (!e.detail) go(i); }}>
-        <span>{item.act} · {compactYear(item.displayYear)} · {item.scene.title}</span>
-      </button>)}<i className="ex-spine-cursor" />
+      <div className="ex-breadcrumb"><strong>{title}</strong><span>{act}</span></div>
+      <div className="ex-controls" hidden={mapExplore}>
+        {sound.status !== 'unavailable' && <button className="ex-music" aria-label="配乐" aria-pressed={sound.status === 'playing'} onClick={sound.toggle}>乐</button>}
+        {playing && <button data-ex-playback className="ex-speed" aria-label="切换播放倍速" onClick={() => setSpeed(speed === 1 ? 1.5 : 1)}>{speed}×</button>}
+        <button className="ex-play" data-ex-playback aria-label={playing ? '暂停自动展卷' : '自动展卷'} aria-pressed={playing} onClick={togglePlay}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" />
+            {playing ? <path d="M9 8v8m6-8v8" /> : <path d="M10 8l6 4-6 4z" fill="currentColor" />}</svg>
+          {!mobile && (playing ? '暂停' : '自动展卷')}
+        </button>
+        <button className="ex-index" aria-haspopup="dialog" onClick={showToc}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2m3 0h13M3 12h2m3 0h13M3 18h2m3 0h13" /></svg>目录
+        </button>
+      </div>
+    </header>
+    <nav className="ex-ruler" aria-label="分卷刻度尺" inert={hasFolio} hidden={mapExplore}>
+      <button className="ex-prev" aria-label="上一节" disabled={!activeIndex} onClick={() => step(-1)}><span aria-hidden="true">‹</span></button>
+      <div className="ex-counter"><b>{String(activeIndex + 1).padStart(2, '0')}</b> / {timeline.length}</div>
+      <SceneTrack timeline={timeline} activeIndex={activeIndex} onSeek={i => go(i, false)} />
+      <span className="ex-current"><time>{compactYear(transparentId ? props.mapYear : displayYear)}</time>{!mobile && <span>{scene.title}</span>}</span>
+      <button className="ex-next" aria-label={activeIndex === last ? '重展全卷' : '下一节'}
+        onClick={() => activeIndex === last ? go(0) : step(1)}><span aria-hidden="true">{activeIndex === last ? '↺' : '›'}</span></button>
+      <span ref={progress} className="ex-elapsed" hidden={!playing} />
     </nav>
-    {mapExplore && <div className="ex-explore-slip" inert={hasFolio}><span>自由浏览舆图 · 点击标点查卷宗</span>
-      <button onClick={() => onExploreChange(false)}>回到长卷</button></div>}
-    {toc && <div className="ex-toc-shade" onClick={e => { if (e.target === e.currentTarget) closeToc(); }}>
-      <aside className="ex-toc" aria-label="分卷目录" role="dialog" aria-modal="true" onKeyDown={event => {
-        if (event.key !== 'Tab') return;
-        const buttons = event.currentTarget.querySelectorAll('button');
-        const first = buttons[0], last = buttons[buttons.length - 1];
-        if (event.shiftKey && event.target === first) { event.preventDefault(); last.focus(); }
-        if (!event.shiftKey && event.target === last) { event.preventDefault(); first.focus(); }
-      }}>
-        <header><h2>分卷目录</h2><button ref={closeTocButton} className="icon-button" aria-label="关闭目录" onClick={closeToc}><CrossIcon /></button></header>
-        {timeline.map((item, i) => <div key={item.scene.id}>
+    <dialog className="ex-toc" ref={toc} aria-label="分卷目录" onClick={e => { if (e.target === toc.current) toc.current?.close(); }}>
+      <div className="ex-dialog-sheet">
+        <header><h2>分卷目录</h2><button className="icon-button" aria-label="关闭目录" onClick={() => toc.current?.close()}><CrossIcon /></button></header>
+        <div className="ex-contents">{timeline.map((item, i) => <div key={item.scene.id}>
           {item.act !== timeline[i - 1]?.act && <h3>{item.act}</h3>}
-          <button aria-current={i === activeIndex ? 'step' : undefined} onClick={() => select(i)}>
-            <span>{item.scene.title}</span><time>{compactYear(item.displayYear)}</time></button>
-        </div>)}
-      </aside>
-    </div>}
+          <button aria-current={i === activeIndex ? 'step' : undefined} onClick={() => { toc.current?.close(); go(i); }}>
+            <small>{String(i + 1).padStart(2, '0')}</small><span>{item.scene.title}</span><time>{compactYear(item.displayYear)}</time>
+          </button>
+        </div>)}</div>
+      </div>
+    </dialog>
   </div>;
 }

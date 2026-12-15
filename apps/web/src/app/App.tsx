@@ -54,22 +54,27 @@ export function App() {
   const { state, latest, update, cover, enter, leave, restored } = useAtlasState(regionRef.current);
   const { data: exhibitions, error: exhibitionsError } = useExhibitions(Boolean(session.user));
   const { data: exhibitionView, error: exhibitionError } = useExhibition(
-    state.lens === 'exhibition' && state.exhibition ? state.exhibition : null,
+    state.lens === 'exhibition' ? state.exhibition || (exhibitions?.length === 1 ? exhibitions[0].id : null) : null,
     Boolean(session.user),
   );
   const exhibitionActive = state.lens === 'exhibition' && Boolean(state.exhibition) && !cover;
   const timeline = useMemo(() => exhibitionView ? compileExhibitionTimeline(exhibitionView) : [], [exhibitionView]);
   const [reading, setReading] = useState<{ id: string; exhibition: string; restored: number } | null>(null);
+  const [lastRead, setLastRead] = useState<{ exhibition: string; scene: string } | null>(null);
   const [overrideYear, setOverrideYear] = useState<number | null>(null);
   const [mapExplore, setMapExplore] = useState(false);
+  const [visibleMap, setVisibleMap] = useState('');
   const routeProgressRef = useRef(0);
+  const exhibitionScroll = useRef<HTMLDivElement>(null);
   const canvasRedraw = useRef<(() => void) | null>(null);
   const redrawReady = useCallback((draw: (() => void) | null) => { canvasRedraw.current = draw; }, []);
   const readingId = reading?.exhibition === state.exhibition && reading.restored === restored ? reading.id : state.scene;
   const beat = timeline.find(item => item.scene.id === readingId) ?? timeline[0];
   const activeScene = beat?.scene;
   const comparing = activeScene?.kind === 'juxtapose' && activeScene.mode === 'split';
-  const mapYear = exhibitionActive && beat ? (comparing ? overrideYear ?? beat.mapYear : beat.mapYear) : state.year;
+  const mapBeat = (!mapExplore && !comparing && timeline.find(item => item.scene.id === visibleMap)) || beat;
+  const mapScene = mapBeat?.scene.kind === 'map' ? mapBeat.scene : null;
+  const mapYear = exhibitionActive && mapBeat ? (comparing ? overrideYear ?? mapBeat.mapYear : mapBeat.mapYear) : state.year;
   const layers = useMapLayers(mapYear, state.camera, state.legacy?.layer === 'place' || state.focus.startsWith('chgis-tgaz-'));
   const regionBounds = layers.index?.regionBounds || defaultRegionBounds;
   regionRef.current = regionBounds;
@@ -141,13 +146,13 @@ export function App() {
   }, [viewport.mobile, viewport.height, folioShown, folioSnap, pageKind, exhibitionActive, activeScene?.kind]);
   const padding = useMemo(() => {
     if (exhibitionActive) {
-      const caption = !mapExplore && activeScene?.kind === 'map' ? activeScene.captionPosition : null;
-      if (viewport.mobile) return { left: 16, right: 16, top: 52, bottom: caption ? Math.round(viewport.height * 0.43) : 62 };
-      const side = Math.round(Math.min(352, viewport.width * 0.34) + 38);
-      return { left: caption && caption !== 'right' ? side : 50, right: caption === 'right' ? side : 64, top: 72, bottom: 52 };
+      if (viewport.width < 800) return { left: 36, right: 36, top: 36, bottom: 66 };
+      const caption = !mapExplore && mapScene?.captionPosition;
+      const side = Math.round(viewport.width * .12);
+      return { left: caption && caption !== 'right' ? side : 68, right: caption === 'right' ? side : 68, top: 74, bottom: 88 };
     }
     return mapPadding(viewport.width, layout, mobileOverlay);
-  }, [viewport.width, viewport.height, viewport.mobile, layout, mobileOverlay, exhibitionActive, activeScene, mapExplore]);
+  }, [viewport.width, viewport.height, viewport.mobile, layout, mobileOverlay, exhibitionActive, mapScene, mapExplore]);
   const mastheadFits = !viewport.mobile && !cover && !exhibitionActive && pageKind !== 'gallery' && pageKind !== 'people' && pageKind !== 'exhibition' && (!viewport.wide || layout.map >= MASTHEAD);
   /* 展开与收起只在会改变版式时给出；对开是版式定的，收不回窄页 */
   const canExpand = !viewport.wide || layoutOf(pageKind, viewport.width, true, true).folio !== layoutOf(pageKind, viewport.width, true, false).folio;
@@ -307,7 +312,7 @@ export function App() {
 
   /* ---------- 透镜、特展、专题 ---------- */
   const setLens = (id: LensId) => { setNowOpen(false); update({ lens: id }); };
-  const enterExhibition = (id: string, play = false) => {
+  const enterExhibition = (id: string, play = false, scene = '') => {
     setNowOpen(false);
     setTrail([]);
     setAutoPlay(play);
@@ -317,10 +322,12 @@ export function App() {
     if (!exhibitionActive) {
       returnCoordRef.current = { year: state.year, camera: state.camera };
     }
-    const patch = { lens: 'exhibition' as const, exhibition: id, scene: '', focus: '' };
+    const patch = { lens: 'exhibition' as const, exhibition: id, scene, focus: '' };
     (cover ? enter : update)(patch);
   };
   const exitExhibition = () => {
+    setLastRead(beat && beat.index > 0 && beat.index < timeline.length - 1
+      ? { exhibition: state.exhibition, scene: beat.scene.id } : null);
     setAutoPlay(false);
     setMapExplore(false);
     setOverrideYear(null);
@@ -364,10 +371,10 @@ export function App() {
   };
 
   const theaterOverlay = useMemo<MapTheaterOverlay | undefined>(() => exhibitionActive ? {
-    camera: beat?.camera, cameraPadding: padding, interactive: mapExplore, routeProgressRef, onRedrawReady: redrawReady,
-    routes: beat?.routes ?? [], echoRoutes: beat?.echoRoutes ?? [], pins: beat?.pins ?? [], showPins: activeScene?.kind === 'map',
-    highlightPolities: beat?.highlightPolities ?? [], dimOtherPolities: beat?.dimOtherPolities ?? false, hideZoomControls: true,
-  } : undefined, [exhibitionActive, beat, padding, mapExplore, redrawReady, activeScene]);
+    camera: mapBeat?.camera, cameraPadding: padding, interactive: mapExplore, routeProgressRef, onRedrawReady: redrawReady,
+    routes: mapBeat?.routes ?? [], echoRoutes: mapBeat?.echoRoutes ?? [], pins: mapBeat?.pins ?? [], showPins: Boolean(mapScene),
+    highlightPolities: mapBeat?.highlightPolities ?? [], dimOtherPolities: mapBeat?.dimOtherPolities ?? false, hideZoomControls: true,
+  } : undefined, [exhibitionActive, mapBeat, padding, mapExplore, redrawReady, mapScene]);
   /** 点专题树的节点：年份到节点处，焦点设为对象，对象或例证有点位时镜头随行。 */
   const openNode = (node: TopicNode) => {
     if (!node.objectId || !topicView) return;
@@ -427,7 +434,7 @@ export function App() {
 
   const liveMap = (
     <HistoryMap
-      places={exhibitionActive ? (activeScene?.kind === 'map' && activeScene.showPlaces ? layers.places : noPlaces) : (layers.showPlaces || search.active ? (search.active ? search.places : layers.places) : noPlaces)}
+      places={exhibitionActive ? (mapScene?.showPlaces ? layers.places : noPlaces) : (layers.showPlaces || search.active ? (search.active ? search.places : layers.places) : noPlaces)}
       territories={layers.drawnTerritories}
       divisions={layers.divisionFrame.features}
       selected={exhibitionActive ? '' : (selectedPlace?.id || '')}
@@ -435,9 +442,9 @@ export function App() {
       selectedDivision={exhibitionActive ? '' : (selectedDivision?.properties.id || '')}
       camera={state.camera}
       regionBounds={regionBounds}
-      showPlaces={exhibitionActive ? Boolean(activeScene?.kind === 'map' && activeScene.showPlaces) : (layers.showPlaces || search.active)}
+      showPlaces={exhibitionActive ? Boolean(mapScene?.showPlaces) : (layers.showPlaces || search.active)}
       showTerritories={exhibitionActive || (layers.showTerritories && !layers.loadError)}
-      showDivisions={exhibitionActive ? Boolean(activeScene?.kind === 'map' && activeScene.showDivisions && layers.divisionState === 'ready') : (layers.showDivisions && layers.divisionState === 'ready')}
+      showDivisions={exhibitionActive ? Boolean(mapScene?.showDivisions && layers.divisionState === 'ready') : (layers.showDivisions && layers.divisionState === 'ready')}
       hasVisibleDivisions={layers.divisionListing.hasVisible}
       focusRequest={focusRequest}
       padding={padding}
@@ -446,7 +453,7 @@ export function App() {
       onSelectDivision={selectDivision}
       marks={exhibitionActive ? noMarks : marks}
       theater={theaterOverlay}
-      onSelectObject={exhibitionActive ? id => openFromLens(id) : onSelectMark}
+      onSelectObject={exhibitionActive ? id => { if (mapScene) syncScene(mapScene.id); openFromLens(id); } : onSelectMark}
       onVisibleDivisions={layers.onVisibleDivisions}
       onVisibleTerritories={layers.onVisibleTerritories}
       onCamera={onCamera}
@@ -456,7 +463,20 @@ export function App() {
 
   return <main className={className} style={{ '--page-w': `${layout.page}px`, ...(viewport.wide && folioShown ? { '--folio-w': `${layout.folio}px` } : {}) } as CSSProperties}>
     <div inert={Boolean(editorId || importId)}>
-    {liveMap}
+    <div ref={exhibitionScroll} className={exhibitionActive ? `ex-scroll${mapExplore ? ' is-exploring' : ''}${folioShown ? ' is-locked' : ''}${comparing ? ' is-comparing' : ''}${mapScene?.captionPosition === 'right' ? ' has-right-caption' : ''}` : undefined}
+      tabIndex={exhibitionActive ? 0 : undefined} aria-label={exhibitionActive ? exhibitionView?.exhibition.title : undefined}>
+      {liveMap}
+      {exhibitionActive && <ExhibitionStage
+        key={state.exhibition} view={exhibitionView} error={exhibitionError} sceneId={state.scene}
+        registry={registry} mobile={viewport.mobile} hasFolio={Boolean(state.focus)}
+        timeline={timeline} activeIndex={beat?.index ?? 0} restored={restored}
+        onActiveScene={activeBeatChanged} onVisibleMap={setVisibleMap} onSyncScene={syncScene} onOverrideMapYear={setOverrideYear}
+        mapYear={mapYear} mapExplore={mapExplore} onExploreChange={setMapExplore}
+        scrollRef={exhibitionScroll} routeProgressRef={routeProgressRef} canvasRedraw={canvasRedraw}
+        onCloseFolio={closeFolio} onExit={exitExhibition}
+        onOpenObject={id => openFromLens(id)} onNextLink={handleNextLink} autoPlay={autoPlay}
+      />}
+    </div>
 
     {!exhibitionActive && <Rail lens={state.lens} hasExhibitions={Boolean(exhibitions?.length || session.user)}
       onHome={() => { setTrail([]); setNowOpen(false); leave(); }} onLens={setLens}
@@ -487,38 +507,13 @@ export function App() {
         onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
       {state.lens === 'culture' && !cover && <CultureLens registry={registry} year={state.year} chronology={chronology} topicId={state.topic} view={topicView} viewError={topicError}
         focusId={focusId} onTopic={id => update({ topic: id })} onNode={openNode} onOpen={id => openFromLens(id)} onYear={year => setYear(year)} onClose={() => setLens('map')} mobile={viewport.mobile} />}
-      {state.lens === 'exhibition' && !state.exhibition && !cover && <ExhibitionHall exhibitions={exhibitions} error={exhibitionsError}
+      {state.lens === 'exhibition' && !state.exhibition && !cover && <ExhibitionHall exhibitions={exhibitions} view={exhibitionView} error={exhibitionsError}
+        resume={lastRead?.exhibition === exhibitionView?.exhibition.id ? lastRead?.scene : undefined}
         onEnterExhibition={enterExhibition} onClose={() => setLens('map')} />}
       {state.lens === 'periods' && <PeriodsLens year={state.year} registry={registry}
         onGo={(start, end, hasRecords) => { spine.setRange({ start, end }); update({ year: start, lens: hasRecords ? 'chronicle' : 'map' }); }} onClose={() => setLens('map')} />}
       {state.lens === 'sources' && <SourcesLens registry={registry} onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
     </div>
-    {exhibitionActive && <ExhibitionStage
-      key={state.exhibition}
-      view={exhibitionView}
-      error={exhibitionError}
-      sceneId={state.scene}
-      registry={registry}
-      mobile={viewport.mobile}
-      hasFolio={Boolean(state.focus)}
-      timeline={timeline}
-      activeIndex={beat?.index ?? 0}
-      restored={restored}
-      onActiveScene={activeBeatChanged}
-      onSyncScene={syncScene}
-      onOverrideMapYear={setOverrideYear}
-      mapYear={mapYear}
-      mapExplore={mapExplore}
-      onExploreChange={setMapExplore}
-      routeProgressRef={routeProgressRef}
-      canvasRedraw={canvasRedraw}
-      onCloseFolio={closeFolio}
-      onExit={exitExhibition}
-      onOpenObject={id => { setFolioSnap('half'); open(id); }}
-      onNextLink={handleNextLink}
-      autoPlay={autoPlay}
-    />}
-
     {exhibitionActive && folioShown && !viewport.mobile && (
       <div className="ex-folio-backdrop" onPointerDown={closeFolio} aria-hidden="true" />
     )}

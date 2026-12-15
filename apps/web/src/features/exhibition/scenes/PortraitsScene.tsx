@@ -1,49 +1,52 @@
 import { useState } from 'react';
-import { CitedClaims } from '@/features/culture/Topics';
 import type { ExhibitionView, PortraitsScene as Script } from '@/lib/knowledge';
-import { Engraving, SceneHeading, SceneNotes } from './SceneParts';
+import { Engraving, Narrative, SceneHeading, SceneNotes } from './SceneParts';
+import { Manuscript } from './Manuscript';
 
-export function PortraitsScene({ scene, view, onOpenObject }: { scene: Script; view: ExhibitionView; onOpenObject: (id: string) => void }) {
-  const [hover, setHover] = useState('');
-  const [chosen, setChosen] = useState<number | null>(null);
-  const tension = chosen === null ? null : scene.tensions[chosen];
-  const highlighted = new Set<string>();
-  if (hover) {
-    highlighted.add(hover);
-    scene.tensions.filter(t => t.fromId === hover || t.toId === hover).forEach(t => { highlighted.add(t.fromId); highlighted.add(t.toId); });
-  } else if (tension) { highlighted.add(tension.fromId); highlighted.add(tension.toId); }
-  const claim = tension && view.claims.find(item => item.id === tension.claimId);
+export function PortraitsScene({ scene, view, onOpenObject }: {
+  scene: Script; view: ExhibitionView; onOpenObject: (id: string) => void;
+}) {
   const duel = scene.arrangement === 'duel';
   const figures = duel ? [...scene.figures].sort((a, b) => Number(a.side === 'right') - Number(b.side === 'right')) : scene.figures;
-  const tensions = <div className="ex-tensions">
-    {duel && <svg className="ex-tension-axis" viewBox="0 0 180 38" fill="none" aria-hidden="true">
-      <path d="M1 19h61l18-7 10 7-10 7-18-7m117 0h-61l-18-7-10 7 10 7 18-7" />
-      <path d="M90 4v30" strokeDasharray="2 3" />
-    </svg>}
-    {scene.tensions.map((t, index) => <button key={index} aria-expanded={chosen === index}
-      onClick={() => setChosen(chosen === index ? null : index)}>{t.label}</button>)}
-  </div>;
+  const [selected, setSelected] = useState(() => Math.max(0, figures.findIndex(f => f.emphasis)));
+  const person = figures[selected];
+  const manuscript = view.media.find(m => m.objectId === scene.focusId && m.file && m.id === 'tx-media-jizhi-wengao-npm-000060');
+  const [showPeople, setShowPeople] = useState(false);
+  const nameOf = (id: string) => view.objects.find(o => o.id === id)?.name;
+  const names = figures.map(f => nameOf(f.objectId) || f.roleTag);
   return <section className={`ex-page ex-portraits is-${scene.arrangement}`} aria-label={scene.title}>
-    <div className="ex-page-content"><SceneHeading scene={scene} />
-      <div className="ex-gallery">
-        {figures.map(figure => {
-          const name = view.objects.find(item => item.id === figure.objectId)?.name ?? figure.roleTag;
-          return <article key={figure.objectId} className={highlighted.size && !highlighted.has(figure.objectId) ? 'is-dim' : ''}
-            onMouseEnter={() => setHover(figure.objectId)} onMouseLeave={() => setHover('')}
-            onFocus={() => setHover(figure.objectId)} onBlur={() => setHover('')}>
-            <button className="ex-figure" onClick={() => onOpenObject(figure.objectId)}>
-              <Engraving id={figure.objectId} name={name} /><strong>{name}</strong>
-            </button>
-            <div className="ex-figure-note">{figure.roleTag}<time>{figure.lifeLabel}</time></div>
-            <p>{figure.stance}</p>
-            {figure.quote && <blockquote>{figure.quote.text}<cite>{figure.quote.sourceLabel}</cite></blockquote>}
-          </article>;
+    <div className="ex-spread">
+      <article className="ex-story">
+        <SceneHeading scene={scene} />
+        <Narrative scene={scene} view={view} onOpenObject={onOpenObject} />
+        {manuscript && <blockquote className="ex-hand">父陷子死，巢傾卵覆</blockquote>}
+        {manuscript && <button className="ex-text-link ex-change-view" aria-pressed={showPeople}
+          onClick={() => setShowPeople(!showPeople)}>{showPeople ? '《祭侄文稿》' : '看同时期人物'}</button>}
+        <SceneNotes scene={scene} view={view} />
+      </article>
+      {manuscript && !showPeople ? <Manuscript media={manuscript} onOpen={() => onOpenObject(manuscript.objectId)} /> : <div className="ex-players">
+        <div className="ex-gallery">{figures.map((figure, i) =>
+          <button key={figure.objectId} className="ex-figure" aria-pressed={duel ? undefined : selected === i}
+            onClick={() => duel ? onOpenObject(figure.objectId) : setSelected(i)}>
+            <Engraving id={figure.objectId} name={names[i]} />
+            <strong>{names[i]}</strong><small>{figure.roleTag}</small>
+            {duel && <span className="ex-stance">{figure.stance}</span>}
+          </button>)}</div>
+        {!duel && <div className="ex-character" key={person.objectId} aria-live="polite">
+          <header><b>{names[selected]}</b><time>{person.lifeLabel}</time>
+            <button className="ex-text-link" onClick={() => onOpenObject(person.objectId)}>查看卷宗 <span aria-hidden="true">›</span></button>
+          </header>
+          <p>{person.stance}</p>
+          {person.quote && <blockquote>{person.quote.text}<cite>{person.quote.sourceLabel}</cite></blockquote>}
+        </div>}
+        {scene.tensions.map(t => {
+          const claim = view.claims.find(c => c.id === t.claimId);
+          return claim && <details className="ex-relation" key={t.claimId}>
+            <summary>{nameOf(t.fromId)}<i />{t.label}<i />{nameOf(t.toId)}</summary>
+            <p>{claim.statement}</p>
+          </details>;
         })}
-        {duel && tensions}
-      </div>
-      {!duel && tensions}
-      {claim && <div className="ex-tension-source"><CitedClaims claims={[claim]} view={view} /></div>}
-      <SceneNotes scene={scene} view={view} />
+      </div>}
     </div>
   </section>;
 }
