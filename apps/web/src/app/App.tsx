@@ -75,12 +75,16 @@ export function App() {
   const mapBeat = (!mapExplore && !comparing && timeline.find(item => item.scene.id === visibleMap)) || beat;
   const mapScene = mapBeat?.scene.kind === 'map' ? mapBeat.scene : null;
   const mapYear = exhibitionActive && mapBeat ? (comparing ? overrideYear ?? mapBeat.mapYear : mapBeat.mapYear) : state.year;
+  // 图文幕可借用上一幅舆图，卷宗里的记载始终按读者打开它的那一幕归年。
+  const folioYear = exhibitionActive && !comparing
+    ? (timeline.find(b => b.scene.id === state.scene) ?? beat)?.displayYear ?? mapYear
+    : mapYear;
   const layers = useMapLayers(mapYear, state.camera, state.legacy?.layer === 'place' || state.focus.startsWith('chgis-tgaz-'));
   const regionBounds = layers.index?.regionBounds || defaultRegionBounds;
   regionRef.current = regionBounds;
   const { registry, focusId, territory: selectedTerritory, division: selectedDivision, place: selectedPlace,
     dossier, dossierState, related, view, retryDossier, relationsError, retryRelations } = useFocus(
-    exhibitionActive ? { ...state, year: mapYear } : state, layers, update);
+    exhibitionActive ? { ...state, year: folioYear } : state, layers, update);
 
   const minYear = chronology?.eras[0]?.startYear ?? layers.index?.dataset.minYear ?? -3400;
   const maxYear = chronology?.eras.at(-1)?.endYear ?? layers.index?.dataset.maxYear ?? 1912;
@@ -325,9 +329,12 @@ export function App() {
     const patch = { lens: 'exhibition' as const, exhibition: id, scene, focus: '' };
     (cover ? enter : update)(patch);
   };
-  const exitExhibition = () => {
+  const rememberExhibition = () => {
     setLastRead(beat && beat.index > 0 && beat.index < timeline.length - 1
       ? { exhibition: state.exhibition, scene: beat.scene.id } : null);
+  };
+  const exitExhibition = () => {
+    rememberExhibition();
     setAutoPlay(false);
     setMapExplore(false);
     setOverrideYear(null);
@@ -353,6 +360,7 @@ export function App() {
     setOverrideYear(null);
   }, [latest, restored]);
   const handleNextLink = (link: NextLink) => {
+    rememberExhibition();
     setAutoPlay(false);
     setMapExplore(false);
     setOverrideYear(null);
@@ -370,6 +378,16 @@ export function App() {
     }
   };
 
+  const openFolioMap = (year: number, locate = false) => {
+    if (!view) return;
+    setTrail([]);
+    if (locate) {
+      setExpanded(false);
+      if (viewport.mobile) setFolioSnap('peek');
+    }
+    aimOnLoad.current = focusId;
+    handleNextLink({ kind: 'object', label: view.title, targetId: focusId, year });
+  };
   const theaterOverlay = useMemo<MapTheaterOverlay | undefined>(() => exhibitionActive ? {
     camera: mapBeat?.camera, cameraPadding: padding, interactive: mapExplore, routeProgressRef, onRedrawReady: redrawReady,
     routes: mapBeat?.routes ?? [], echoRoutes: mapBeat?.echoRoutes ?? [], pins: mapBeat?.pins ?? [], showPins: Boolean(mapScene),
@@ -533,12 +551,20 @@ export function App() {
       retryRelations={relationsError ? retryRelations : undefined}
       url={(id, pair, at) => atlasUrl({ ...state, focus: id, year: readingYear(id), pair, at })}
       onPair={other => readNext(focusId, state.year, other.id)}
-      view={view} registry={registry} year={mapYear} dossier={dossier} dossierState={dossierState} related={related}
+      view={view} registry={registry} year={folioYear} dossier={dossier} dossierState={dossierState} related={related}
       onEdit={session.user && dossier && registry ? () => edit(focusId) : undefined}
       roomy={layout.roomy} columns={layout.columns} expanded={expanded} onExpand={canExpand ? () => { setExpanded(!expanded); aimOnLoad.current = focusId; } : undefined}
       locator={spot ? <Locator spot={spot} onOpen={backToMap} /> : undefined}
-      back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio} onYear={year => setYear(year)}
-      onClose={closeFolio} onFocus={() => { if (viewport.mobile) { if (state.lens !== 'map') update({ lens: 'map' }); setFolioSnap('peek'); focus(view.focus, true); } else focus(view.focus); }}
+      back={trail[trail.length - 1]?.title} onBack={goBack} onOpen={openFromFolio}
+      onYear={year => exhibitionActive ? openFolioMap(year) : setYear(year)}
+      onClose={closeFolio} onFocus={() => {
+        if (exhibitionActive) { openFolioMap(folioYear, true); return; }
+        if (viewport.mobile) {
+          if (state.lens !== 'map') update({ lens: 'map' });
+          setFolioSnap('peek');
+          focus(view.focus, true);
+        } else focus(view.focus);
+      }}
       onTopic={place => { setTrail([]); update({ lens: 'culture', topic: place.topicId, focus: place.via || view.ref.id }); }}
       lead={nodeHere ? <NodeSection context={nodeHere} registry={registry} onNode={openNode} onOpen={openFromFolio} onTopic={id => update({ topic: id })} /> : undefined}
       mobile={viewport.mobile} viewportWidth={viewport.width} snap={folioSnap} onSnap={setFolioSnap} contextBack={mobileContextBack} />}

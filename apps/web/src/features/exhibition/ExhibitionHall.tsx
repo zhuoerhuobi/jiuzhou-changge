@@ -48,7 +48,8 @@ export function ExhibitionHall({ exhibitions, view, error, resume, onEnterExhibi
             <i />{compactYear(single.yearStart)} — {compactYear(single.yearEnd)}</p>
           <h2>{title}<RedSeal chars={sealOrder(single.theme.sealText)} label={single.theme.sealText} /></h2>
           {sub && <p className="ex-deck">{sub}</p>}
-          <p className="ex-question">{single.researchQuestion}</p>
+          <p className="ex-question">{single.researchQuestion.split(/(?<=，)/).map((phrase, i) =>
+            <span className="ex-phrase" key={i}>{phrase}</span>)}</p>
           <div className="ex-hall-start">{actions(single.id)}
             <small>{single.sceneCount} 幕 · 约 {single.readingMinutes} 分钟</small>
             {bookmark && <button className="ex-resume" onClick={() => onEnterExhibition(single.id, false, bookmark.id)}>
