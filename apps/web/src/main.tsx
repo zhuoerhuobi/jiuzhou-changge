@@ -13,6 +13,7 @@ import './styles/shell.css';
 import './styles/map.css';
 import './styles/spine.css';
 import './styles/folio.css';
+import './styles/reading.css';
 import './styles/pages.css';
 import './styles/culture.css';
 import './styles/exhibition.css';

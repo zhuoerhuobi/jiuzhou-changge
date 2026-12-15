@@ -43,6 +43,21 @@
 .wall-filter:focus { border-color: var(--ink); }
 .wall-filter::placeholder { color: var(--ink-4); }
 .wall-tools .text-button[aria-pressed="true"] { border-color: var(--ink); }
+.wall-pairs { display: flex; align-items: center; gap: 18px; max-width: 1500px; margin-top: 14px; border-bottom: 1px solid var(--rule); }
+.wall-pairs h3 { flex: none; margin: 0; writing-mode: vertical-rl; font: 500 var(--text-xs)/1.4 var(--font-hei); letter-spacing: .15em; color: var(--ink-2); }
+.wall-pairs > div { display: flex; gap: 26px; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--rule-strong) transparent; scroll-snap-type: x proximity; }
+.wall-pairs button {
+  display: flex; align-items: center; gap: 13px; flex: none; padding: 14px 6px 15px;
+  text-align: left; background: none; border: 0; scroll-snap-align: start;
+}
+.wall-pairs button:focus-visible { outline-offset: -2px; }
+.wall-pairs button:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.wall-pair-art { display: flex; align-items: center; }
+.wall-pair-art .portrait-sm { width: 33px; box-shadow: 0 0 0 2px var(--sheet); }
+.wall-pair-art .portrait-sm:first-child { margin: 0 -7px 8px 0; }
+.wall-pair-art .portrait-sm + .portrait-sm { margin-top: 8px; z-index: 1; }
+.wall-pairs b { display: block; font: 700 var(--text-md)/1.6 var(--font-song); }
+.wall-pairs small { color: var(--ink-2); font: 400 var(--text-xs)/1.5 var(--font-hei); }
 .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 30px 26px; max-width: 1500px; padding: 26px 0 30px; }
 .wall-tile { display: grid; justify-items: center; align-content: start; gap: 3px; padding: 0; border: 0; background: none; color: var(--ink); text-align: center; }
 .portrait-fill { width: calc(100% - 8px); max-width: 132px; margin: 4px 4px 8px; border: 1px solid var(--ink-2); box-shadow: 0 0 0 2px var(--sheet), 0 0 0 4px var(--frame); transition: box-shadow var(--dur-fast); }
@@ -136,6 +151,8 @@
   .page.is-wall .page-body { padding: 0 16px 22px; }
   .wall-tools { position: sticky; top: 0; z-index: 2; justify-content: space-between; margin: 0 -16px; padding: 8px 16px; background: var(--sheet); border-bottom: 1px solid var(--rule); }
   .wall-filter { max-width: none; font-size: 16px; }
+  .wall-pairs { gap: 12px; margin-top: 0; }
+  .wall-pairs > div { gap: 10px; }
   .wall { gap: 18px 12px; padding: 14px 0 18px; }
   .wall-names { columns: 1; padding-top: 8px; }
   .wall-names button { min-height: 44px; padding: 9px 2px; }

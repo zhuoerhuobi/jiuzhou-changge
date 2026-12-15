@@ -6,7 +6,8 @@ import { Masthead, MobileNowSheet, MobileNowStrip, YearJumpModal, type RegimeChi
 import { CommandPalette } from '@/features/shell/CommandPalette';
 import { Cover } from '@/features/shell/Cover';
 import { Settings } from '@/features/shell/Settings';
-import { Folio } from '@/features/folio/Folio';
+import { Folio, type Bookmark } from '@/features/folio/Folio';
+import { CrossIcon } from '@/ui/marks';
 import { Editor } from '@/features/editor/Editor';
 import { ImportWorkspace } from '@/features/imports/ImportWorkspace';
 import { useSession } from '@/lib/session';
@@ -26,7 +27,7 @@ import { divisionObjectId, divisionView, placeObjectId, placeView, territoryObje
 import { covers, pointNear, timeBounds, useCulturePoints, useEventIndex, useEventPoints, useExhibition, useExhibitions, useTopic, type EventEntry, type KnowledgeObject, type NextLink, type TopicNode } from '@/lib/knowledge';
 import { compactYear, ganzhi } from '@/lib/time';
 import { MASTHEAD, folioSheetHeight, layoutOf, mapPadding, useViewport, type FolioSnap, type PageKind } from './layout';
-import { cameraInUrl, useAtlasState, type LensId } from './state';
+import { atlasUrl, cameraInUrl, useAtlasState, type LensId } from './state';
 import { useFocus } from './useFocus';
 import { useMapLayers } from './useMapLayers';
 import { topicFootprint, useMarks } from './useMarks';
@@ -34,7 +35,10 @@ import { useSearch } from './useSearch';
 import { useSpineWindow, type YearRange } from './useSpineWindow';
 
 /** 卷宗内跳转时记下的来处：卷宗、年份、镜头与时间脊视窗一并恢复。 */
-interface Crumb { id: string; title: string; year: number; camera: Camera; range: YearRange | null }
+interface Crumb {
+  id: string; title: string; pair?: string; at?: string; year: number; camera: Camera;
+  range: YearRange | null; snap: FolioSnap; expanded: boolean; bookmark?: Bookmark;
+}
 const noMarks: MapMark[] = [];
 const noPlaces: HistoricalPlace[] = [];
 
@@ -69,7 +73,9 @@ export function App() {
   const layers = useMapLayers(mapYear, state.camera, state.legacy?.layer === 'place' || state.focus.startsWith('chgis-tgaz-'));
   const regionBounds = layers.index?.regionBounds || defaultRegionBounds;
   regionRef.current = regionBounds;
-  const { registry, focusId, territory: selectedTerritory, division: selectedDivision, place: selectedPlace, dossier, dossierState, related, view } = useFocus(exhibitionActive ? { ...state, year: mapYear } : state, layers, update);
+  const { registry, focusId, territory: selectedTerritory, division: selectedDivision, place: selectedPlace,
+    dossier, dossierState, related, view, retryDossier, relationsError, retryRelations } = useFocus(
+    exhibitionActive ? { ...state, year: mapYear } : state, layers, update);
 
   const minYear = chronology?.eras[0]?.startYear ?? layers.index?.dataset.minYear ?? -3400;
   const maxYear = chronology?.eras.at(-1)?.endYear ?? layers.index?.dataset.maxYear ?? 1912;
@@ -87,17 +93,24 @@ export function App() {
   const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null);
   const focusNonce = useRef(0);
   const [trail, setTrail] = useState<Crumb[]>([]);
+  const bookmark = useRef<(() => Bookmark) | null>(null);
   /** 读者把卷宗展开成了宽页。 */
   const [expanded, setExpanded] = useState(false);
   /** 手机端卷宗停靠态、此刻抽屉与年份跳转。 */
-  const [folioSnap, setFolioSnap] = useState<FolioSnap>('half');
+  const [folioSnap, setFolioSnap] = useState<FolioSnap>(state.pair || state.at ? 'full' : 'half');
   const [nowOpen, setNowOpen] = useState(false);
   const [yearJumpOpen, setYearJumpOpen] = useState(false);
   const [autoPlay, setAutoPlay] = useState(false);
   const returnCoordRef = useRef<{ year: number; camera: Camera } | null>(null);
 
   useEffect(() => {
-    setTrail([]); setMapExplore(false); setAutoPlay(false); setOverrideYear(null);
+    const entry = history.state;
+    setTrail(entry?.trail || []); setMapExplore(false); setAutoPlay(false); setOverrideYear(null);
+    if (entry?.reading) {
+      setFolioSnap(entry.reading.snap);
+      setExpanded(entry.reading.expanded);
+      spine.setRange(entry.reading.range);
+    } else if (latest.current.pair || latest.current.at) setFolioSnap('full');
     if (latest.current.focus.startsWith('chgis-tgaz-')) layers.setShowPlaces(true);
   }, [restored]);
   useEffect(() => {
@@ -113,7 +126,7 @@ export function App() {
   const pageKind: PageKind | null = cover || exhibitionActive ? null
     : state.lens === 'culture' ? (!state.topic ? 'gallery' : readingTopic?.topic.nodes.length ? 'tree' : 'article')
       : state.lens === 'map' ? null : state.lens;
-  const folioShown = Boolean(view) && !cover;
+  const folioShown = Boolean(focusId) && !cover;
   const layout = useMemo(() => layoutOf(pageKind, viewport.width, folioShown, expanded), [pageKind, viewport.width, folioShown, expanded]);
   const mobileOverlay = useMemo(() => {
     if (!viewport.mobile) return undefined;
@@ -204,21 +217,54 @@ export function App() {
     const point = pointOf(id);
     if (point) focus({ point, zoom: 6 });
   };
-  /** 卷宗内跳到关联对象：记下来处；事件的时间就是它的坐标，不在本年时跳到事件起年；目标有点位时镜头随行。 */
-  const openFromFolio = (id: string, target?: KnowledgeObject) => {
-    if (view && folioShown) setTrail(previous => [...previous, { id: view.ref.id, title: view.title, year: state.year, camera: state.camera, range: spine.range }]);
+  const remember = () => {
+    const mark = bookmark.current?.();
+    const reading: Crumb = {
+      id: focusId, title: mark?.title || view?.title || '', year: state.year, camera: state.camera,
+      range: spine.range, pair: state.pair, at: state.at, snap: folioSnap, expanded, bookmark: mark,
+    };
+    history.replaceState({ ...history.state, reading, trail }, '');
+    return reading;
+  };
+  const readNext = (id: string, year: number, pair?: string, at?: string) => {
+    if (id === focusId && pair === state.pair && at === state.at) return;
+    const next = [...trail, remember()];
+    setTrail(next);
+    if (viewport.mobile && (pair || at || folioSnap === 'peek')) setFolioSnap('full');
+    update({ focus: id, year, pair, at, legacy: undefined });
+    history.replaceState({ trail: next, fromFolio: true }, '');
+  };
+  const readingYear = (id: string) => {
+    if (exhibitionActive || id === focusId) return state.year;
+    const entry = eventIndex?.items.find(e => e.id === id);
+    if (entry && (state.year < entry.startYear || state.year > (entry.endYear ?? entry.startYear))) return entry.startYear;
+    return state.year;
+  };
+  /** 卷宗内跳转。正文提到的事件也沿用事件起年，特展中的镜头和年份保持不变。 */
+  const openFromFolio = (id: string, target?: KnowledgeObject, at?: string) => {
     const bounds = !exhibitionActive && target?.type === 'event' && !covers(target.validTime, state.year) ? timeBounds(target.validTime) : null;
-    const year = bounds?.start ?? state.year;
-    update(year !== state.year ? { focus: id, year } : { focus: id });
+    const year = bounds?.start ?? readingYear(id);
+    if (!target && !exhibitionActive && !eventIndex) pendingJump.current = id;
+    readNext(id, year, undefined, at);
+    const type = target?.type || dossier?.reading?.mentions.find(m => m.id === id)?.type;
     const point = target ? pointNear(target, year, true) : null;
     if (point && !exhibitionActive) focus({ point, zoom: 6 });
-    if (target?.type === 'place' && !exhibitionActive) setShowPlaces(true);
+    if (!exhibitionActive && !target && (type === 'event' || type === 'place')) aimOnLoad.current = id;
+    if (!exhibitionActive && type === 'place') setShowPlaces(true);
   };
   const goBack = () => {
     const previous = trail[trail.length - 1];
     if (!previous) return;
+    if (history.state?.fromFolio) {
+      remember();
+      history.back();
+      return;
+    }
     setTrail(trail.slice(0, -1));
-    update({ focus: previous.id, year: previous.year, camera: previous.camera });
+    update({ focus: previous.id, pair: previous.pair, at: previous.at, year: previous.year, camera: previous.camera });
+    history.replaceState({ reading: previous, trail: trail.slice(0, -1) }, '');
+    setFolioSnap(previous.snap);
+    setExpanded(previous.expanded);
     spine.setRange(previous.range);
   };
   const closeFolio = () => { setTrail([]); setExpanded(false); setFolioSnap('half'); update({ focus: '', legacy: undefined }); };
@@ -435,6 +481,7 @@ export function App() {
       {state.lens === 'chronicle' && <ChronicleLens range={spine.range || spine.eraRange} year={state.year} registry={registry} focusId={focusId}
         events={eventIndex?.items || null} onOpen={openFromLens} onClose={() => setLens('map')} />}
       {state.lens === 'people' && !cover && <PeopleWall focusId={focusId} year={state.year} era={spine.era}
+        onPair={(focus, pair) => { setTrail([]); setFolioSnap('full'); update({ focus, pair }); }}
         onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
       {state.lens === 'variants' && <VariantsLens range={spine.eraRange} era={spine.era?.name || ''} registry={registry} focusId={focusId}
         onOpen={id => openFromLens(id)} onClose={() => setLens('map')} />}
@@ -476,7 +523,22 @@ export function App() {
       <div className="ex-folio-backdrop" onPointerDown={closeFolio} aria-hidden="true" />
     )}
 
-    {view && folioShown && <Folio view={view} registry={registry} year={mapYear} dossier={dossier} dossierState={dossierState} related={related}
+    {!view && folioShown && <section className={`folio folio-pending ${viewport.mobile ? 'is-' + folioSnap : ''}`} aria-label="卷宗">
+      <header className="folio-top">
+        {trail.length ? <button type="button" className="folio-back" onClick={goBack}>‹ {trail.at(-1)?.title}</button> : <span />}
+        <button type="button" className="icon-button" onClick={closeFolio} aria-label="关闭卷宗"><CrossIcon /></button>
+      </header>
+      {dossierState === 'unavailable' ? <p className="folio-quiet" role="alert">卷宗暂不可读。
+        <button type="button" className="text-button" onClick={retryDossier}>重新加载</button></p>
+        : <p className="folio-quiet" role="status">正在调取卷宗…</p>}
+    </section>}
+    {view && folioShown && <Folio key={JSON.stringify([focusId, state.pair, state.at])} ref={bookmark}
+      saved={history.state?.reading?.bookmark} pairId={state.pair} at={state.at}
+      backId={trail.at(-1)?.pair ? undefined : trail.at(-1)?.id}
+      retryRelations={relationsError ? retryRelations : undefined}
+      url={(id, pair, at) => atlasUrl({ ...state, focus: id, year: readingYear(id), pair, at })}
+      onPair={other => readNext(focusId, state.year, other.id)}
+      view={view} registry={registry} year={mapYear} dossier={dossier} dossierState={dossierState} related={related}
       onEdit={session.user && dossier && registry ? () => edit(focusId) : undefined}
       roomy={layout.roomy} columns={layout.columns} expanded={expanded} onExpand={canExpand ? () => { setExpanded(!expanded); aimOnLoad.current = focusId; } : undefined}
       locator={spot ? <Locator spot={spot} onOpen={backToMap} /> : undefined}

@@ -30,6 +30,7 @@ from jiuzhou_api.domain import (
     Topic,
 )
 from jiuzhou_api.knowledge import ImportBatch, MapRecord
+from jiuzhou_api.reading import Reading, reading
 from jiuzhou_api.store import KnowledgeStore, open_store
 
 router = APIRouter(prefix="/api/v1", tags=["历史知识"])
@@ -108,6 +109,7 @@ class TopicPlacement(Contract):
 
 class Dossier(Contract):
     object: HistoricalObject
+    reading: Reading
     claims: list[Claim]
     evidence: list[Evidence]
     editions: list[Edition]
@@ -309,6 +311,7 @@ def dossier(object_id: str, store: Store) -> dict[str, Any]:
     result = store.dossier(object_id)
     if result is None:
         raise HTTPException(status_code=404, detail="本库尚未收录这个对象。")
+    result["reading"] = reading(store.connection, result["object"])
     return result
 
 
@@ -316,7 +319,7 @@ def dossier(object_id: str, store: Store) -> dict[str, Any]:
 def object_relations(
     object_id: str, store: Store, year: Year | None = None,
     relation_type: Annotated[str | None, Query(alias="relationType")] = None,
-    limit: Limit = 30, offset: Offset = 0,
+    limit: Annotated[int, Query(ge=1, le=200)] = 30, offset: Offset = 0,
 ) -> dict[str, Any]:
     record(store, "objects", object_id)
     if relation_type and relation_type not in {

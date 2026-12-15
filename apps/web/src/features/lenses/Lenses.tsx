@@ -8,6 +8,7 @@ import { hasPortrait } from '@/lib/portraits';
 import { compactYear, ganzhi, spanLabel } from '@/lib/time';
 import { Eyebrow, Portrait, Seal, VariantMark } from '@/ui/marks';
 import { Page } from '@/ui/Page';
+import { jointStories } from '@/features/folio/stories';
 
 import type { YearRange } from '@/app/useSpineWindow';
 
@@ -137,8 +138,9 @@ const lifeLabel = (item: ObjectSummary) => {
  * 人物：当前时期的画像墙。有画像的排图，其余排姓名目录，都按生年先后；点人打开卷宗。
  * 人物之间的关系在卷宗的关系栏里。
  */
-export function PeopleWall({ focusId, year, era, onOpen, onClose }: {
+export function PeopleWall({ focusId, year, era, onOpen, onPair, onClose }: {
   focusId: string; year: number; era: Chronology['eras'][number] | null; onOpen: (id: string) => void; onClose: () => void;
+  onPair: (focus: string, pair: string) => void;
 }) {
   const range = useMemo(() => (era ? { start: era.startYear, end: era.endYear } : null), [era]);
   const { data, error, loading, retry } = usePeople(range);
@@ -150,6 +152,12 @@ export function PeopleWall({ focusId, year, era, onOpen, onClose }: {
   const people = (data?.items || []).filter(item => (!alive || living(item)) && (!query || item.name.includes(query)));
   const pictured = people.filter(item => hasPortrait(item.id));
   const named = people.filter(item => !hasPortrait(item.id));
+  const peopleById = new Map(people.map(p => [p.id, p]));
+  const stories = jointStories.flatMap(({ ids, title }) => {
+    const first = peopleById.get(ids[0]);
+    const second = peopleById.get(ids[1]);
+    return first && second ? [{ first, second, title }] : [];
+  });
   const livingCount = (data?.items || []).filter(living).length;
   /* 从别处带着焦点进来时，把这个人滚到视野里 */
   const body = useRef<HTMLDivElement>(null);
@@ -163,6 +171,17 @@ export function PeopleWall({ focusId, year, era, onOpen, onClose }: {
         {data.items.length > 20 && <input type="search" className="wall-filter" value={filter} onChange={event => setFilter(event.target.value)} placeholder="筛本朝人名" aria-label="筛选本朝人名" />}
         {livingCount > 0 && <button type="button" className="text-button" aria-pressed={alive} onClick={() => setAlive(!alive)}>{alive ? `全部 ${data.items.length} 人` : `${compactYear(year)} 年在世 ${livingCount} 人`}</button>}
       </div>}
+      {stories.length > 0 && <section className="wall-pairs" aria-label="并传小记">
+        <h3>并传小记</h3>
+        <div>{stories.map(({ first, second, title }) => <button key={title} type="button"
+          onClick={() => onPair(first.id, second.id)}>
+          <span className="wall-pair-art" aria-hidden="true">
+            <Portrait id={first.id} name={first.name} size="sm" />
+            <Portrait id={second.id} name={second.name} size="sm" />
+          </span>
+          <span><b>{title}</b><small>{first.name}与{second.name}</small></span>
+        </button>)}</div>
+      </section>}
       {query && !people.length && <p className="lens-muted">本朝无匹配“{query}”的人物。</p>}
       {pictured.length > 0 && <div className="wall">
         {pictured.map(item => <button key={item.id} type="button" className={`wall-tile ${item.id === focusId ? 'is-focus' : ''}`} onClick={() => onOpen(item.id)}>

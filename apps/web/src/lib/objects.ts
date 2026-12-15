@@ -16,7 +16,7 @@ import { spanLabel, compactYear } from './time';
  * 以后人物、事件、制度等类型接入时只需新增适配，不改卷宗组件。
  */
 export interface ObjectRef { type: string; id: string }
-export interface ObjectFact { label: string; value: string; note?: string; missing?: boolean }
+export interface ObjectFact { label: string; value: string; links?: { id: string; name: string }[]; note?: string; missing?: boolean }
 export interface ObjectNote { label: string; text: string; refs?: SourceLink[] }
 /** dataset：图层数据集本身的链接；知识库卷宗可用时，证据卡已给出同一出处，不再重复列出。 */
 export interface SourceLink { title: string; url?: string; detail?: string; dataset?: boolean }
@@ -206,7 +206,7 @@ export function knowledgeView(dossier: Dossier, year: number, registry: ObjectTy
   if (object.type === 'event' && related) {
     const places = eventPlaces(object.id, related);
     const precision = object.footprints.find(item => item.form === 'point')?.precision;
-    facts.push({ label: '地点', value: places.map(item => item.name).join('、') || '未收录', missing: !places.length, note: places.length && precision === 'approximate' ? '近似点位' : undefined });
+    facts.push({ label: '地点', value: places.map(item => item.name).join('、') || '未收录', links: places, missing: !places.length, note: places.length && precision === 'approximate' ? '近似点位' : undefined });
   }
   if (point && object.type !== 'event') facts.push({ label: '位置', value: `${point[0].toFixed(2)}° E · ${point[1].toFixed(2)}° N` });
 

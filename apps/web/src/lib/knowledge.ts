@@ -80,7 +80,12 @@ export interface Passage { editionId: string; locator: string }
 export interface ObjectDescription { id: string; objectId: string; text: string; claimIds: string[]; passages?: Passage[] }
 /** 对象在专题树中的位置：本身是节点（via 为空），或是某节点对象的例证。 */
 export interface TopicPlacement { topicId: string; title: string; nodeId: string; nodeName: string; via?: string | null }
-export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null; topics?: TopicPlacement[]; media?: Media[] }
+export interface ReadingRef { id: string; type: string; name: string }
+export interface Backlink extends ReadingRef { excerpt: string; term: string }
+export interface Mention extends Backlink { hits: { start: number; text: string; repeat: boolean }[]; lead: string }
+export interface Peer extends ReadingRef { events: { id: string; name: string; claimIds: string[] }[] }
+export interface Reading { mentions: Mention[]; mentionedBy: Backlink[]; peers: Peer[] }
+export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null; topics?: TopicPlacement[]; media?: Media[]; reading?: Reading }
 export interface Participation { role: string; sideId?: string | null }
 export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
 /** 相邻对象的短属性（庙号、年号、称号），供世系等列表直接显示。 */
@@ -99,7 +104,7 @@ export function useDossier(id: string) {
   return useJson(id ? `/api/v1/objects/${encodeURIComponent(id)}/dossier` : null, isDossier);
 }
 export function useRelations(id: string) {
-  return useJson(id ? `/api/v1/objects/${encodeURIComponent(id)}/relations?limit=100` : null, isRelated);
+  return useJson(id ? `/api/v1/objects/${encodeURIComponent(id)}/relations?limit=200` : null, isRelated);
 }
 
 /* ---------- 时间 ---------- */
@@ -187,6 +192,7 @@ export function relationGroups(focusId: string, related: RelatedObjects, registr
     const sideId = relation.participation?.sideId;
     const previous = group.rows.get(otherId);
     if (previous) {
+      previous.relation.claimIds = [...new Set([...previous.relation.claimIds, ...relation.claimIds])];
       const starts = [previous.start, bounds?.start ?? null].filter((item): item is number => item !== null);
       const ends = [previous.end, bounds?.end ?? null].filter((item): item is number => item !== null);
       previous.start = starts.length ? Math.min(...starts) : null;
@@ -195,7 +201,7 @@ export function relationGroups(focusId: string, related: RelatedObjects, registr
       previous.span = previous.start !== null && previous.end !== null ? spanLabel(previous.start, previous.end) : previous.span;
     } else {
       group.rows.set(otherId, {
-        relation, otherId, other: objects.get(otherId), current: covers(relation.validTime, year), span: timeLabel(relation.validTime),
+        relation: { ...relation }, otherId, other: objects.get(otherId), current: covers(relation.validTime, year), span: timeLabel(relation.validTime),
         role: relation.participation?.role, side: sideId ? `${objects.get(sideId)?.name || sideId}方` : undefined,
         start: bounds?.start ?? null, end: bounds?.end ?? null,
       });
