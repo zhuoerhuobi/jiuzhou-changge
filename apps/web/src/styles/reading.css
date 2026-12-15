@@ -1,0 +1,142 @@
+/* 专名号。只在悬停、键盘聚焦或回到原句时加深。 */
+.folio, .reading-preview { --link-ink: #285b58; --link-line: #719693; }
+.folio.is-following, .folio.folio-pending { animation: none; }
+.folio-pending .folio-top { margin-right: 18px; }
+.folio-pending .folio-quiet { margin: 24px 30px; }
+.folio-pending [role="status"] { animation: ink-in var(--dur-ink) 140ms ease-out backwards; }
+.reading-word {
+  color: var(--link-ink); text-decoration: underline var(--link-line) 1px;
+  text-underline-offset: .26em; text-decoration-skip-ink: none;
+  transition: background var(--dur-fast), text-decoration-color var(--dur-fast);
+}
+.reading-word.is-short, .relation-row small span { white-space: nowrap; }
+.reading-word.is-repeat:not(:hover, :focus-visible) { color: inherit; text-decoration-color: transparent; }
+.reading-word:hover, .reading-word:focus-visible {
+  background: color-mix(in srgb, var(--sea) 55%, transparent); text-decoration-color: currentColor;
+}
+.reading-word.is-located { color: var(--zhu); background: var(--zhu-wash); text-decoration-color: currentColor; }
+.reading-preview {
+  position: fixed; z-index: 100; pointer-events: none; width: min(292px, calc(100vw - 24px));
+  display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 14px;
+  padding: 13px 15px; border: 1px solid var(--rule-strong); background: var(--sheet-strong);
+  box-shadow: 0 5px 20px rgba(52, 43, 28, .13); animation: ink-in var(--dur-ink) ease-out;
+  font: 400 14px/1.65 var(--font-song);
+}
+.reading-imprint { display: inline-grid; place-items: center; }
+.reading-preview .portrait-sm { width: 50px; }
+.reading-preview b { font-size: 17px; }
+.reading-preview small { margin-left: 10px; color: var(--ink-3); font: 400 var(--text-xs) var(--font-hei); }
+.preview-text, .reading-ref small {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
+  color: var(--ink-2); margin-top: 3px;
+}
+
+/* 并传是卷宗的一则旁读，沿用原有画像与版框。 */
+.story-entries { margin: 22px 0; }
+.story-entry, .reading-ref, .pair-end, .pair-passage, .pair-event a, .pair-others a { text-decoration: none; }
+.story-entry {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px;
+  padding: 12px 5px; border-bottom: 1px solid var(--rule);
+}
+.story-entry .portrait-sm { width: 39px; }
+.story-entry b, .story-entry small { display: block; font: 700 var(--text-lg)/1.55 var(--font-song); }
+.story-entry small { font: 400 var(--text-sm)/1.7 var(--font-song); color: var(--ink-2); }
+.story-entry > span:last-child, .pair-event a > span { color: var(--ink-3); font: 400 24px/1 var(--font-num); }
+.story-entry:hover, .reading-row:hover, .pair-passage:hover, .pair-event a:hover, .pair-others a:hover { background: var(--sheet-deep); }
+
+/* 同一个人可以从正文、共同事件和他卷里的记载分别抵达。各栏独立计数。 */
+.reading-sections {
+  display: flex; align-items: center; gap: 0 12px; flex-wrap: wrap; margin: -8px 0 15px;
+}
+.reading-sections button {
+  position: relative; padding: 8px 0; background: transparent; border: 0;
+  font: 400 var(--text-xs)/1.6 var(--font-hei); color: var(--ink-2); white-space: nowrap;
+}
+.reading-sections button[aria-pressed="true"] { color: var(--link-ink); font-weight: 500; }
+.reading-sections button[aria-pressed="true"]::after {
+  content: ''; position: absolute; height: 2px; bottom: 2px; left: 0; right: 0; background: currentColor;
+}
+.reading-sections button:hover { color: var(--ink); }
+.reading-sections small { margin-left: 3px; font: 400 14px/1 var(--font-num); font-variant-numeric: lining-nums; }
+.relation-row { grid-template-columns: minmax(0, 1fr) auto auto; }
+.relation-row > button:first-child { grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; }
+.relation-row > button:first-child .portrait, .relation-row > button:first-child .seal { grid-row: 1 / 3; }
+.relation-row > button:first-child small { grid-column: 2; text-align: left; max-width: none; }
+.relation-row > button:first-child small:empty { display: none; }
+.relation-list b { white-space: normal; }
+.relation-list .is-other-year b { color: var(--ink-2); }
+.reading-pair-link {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 38px; min-width: 42px;
+  color: var(--link-ink); font: 400 var(--text-sm) var(--font-song); letter-spacing: .08em;
+  text-decoration: underline var(--link-line); text-underline-offset: .3em; white-space: nowrap;
+}
+.reading-pair-link:hover { text-decoration-color: currentColor; }
+.folio-tools .reading-pair-link { margin-right: 6px; }
+.reading-list { max-width: 44em; }
+.reading-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; border-bottom: 1px solid var(--rule); }
+.reading-ref { display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 13px 0; align-items: start; }
+.reading-ref b, .pair-passage b { font: 700 var(--text-md)/1.45 var(--font-song); }
+.reading-ref small { -webkit-line-clamp: 2; font: 400 var(--text-sm)/1.7 var(--font-song); }
+.reading-snippet { display: block; margin-top: 4px; color: var(--ink-2); font: 400 14px/1.8 var(--font-song); }
+.reading-snippet mark { background: transparent; color: var(--link-ink); text-decoration: underline var(--link-line); text-underline-offset: .25em; }
+.reading-more { margin-top: 14px; padding: 8px 0; }
+.folio.is-roomy .reading-sections { gap: 0 28px; }
+.folio.is-roomy .reading-sections button { font-size: var(--text-sm); }
+.folio.is-columns .reading-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; max-width: none; }
+.folio.is-columns .reading-more { justify-self: start; grid-column: 1 / -1; }
+
+/* 对读页，两侧是可继续翻阅的卷宗。 */
+.pair-page { max-width: 38em; margin: 0 auto; padding: 0 0 var(--safe-bottom, 0px); }
+.pair-heading {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(60px, .9fr) minmax(0, 1fr);
+  align-items: center; gap: 5px; margin: 4px auto 22px;
+}
+.pair-end { display: grid; justify-items: center; gap: 13px; text-align: center; min-width: 0; }
+.pair-end .portrait-md { width: 78px; transition: box-shadow var(--dur-fast); }
+.pair-end .seal-lg { width: 56px; height: 56px; font: 700 28px var(--font-song); }
+.pair-end b { font: 900 19px/1.45 var(--font-song); letter-spacing: .04em; overflow-wrap: anywhere; }
+.pair-end:hover b { color: var(--link-ink); text-decoration: underline var(--link-line); text-underline-offset: .25em; }
+.pair-heading h2 {
+  display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0 0 32px;
+  font: 500 var(--text-xs)/1.55 var(--font-hei); letter-spacing: .13em; color: var(--link-ink); text-align: center;
+}
+.pair-heading h2::before, .pair-heading h2::after { content: ""; height: 1px; background: var(--link-line); flex: 1; min-width: 8px; }
+.pair-story { padding: 18px 0 0; border-top: 1px solid var(--rule-strong); }
+.pair-story h3 { margin: 0 0 10px; font: 900 var(--text-xl)/1.5 var(--font-song); letter-spacing: .08em; }
+.pair-story p { margin: 0; font: 400 var(--text-md)/1.95 var(--font-song); text-align: justify; }
+.pair-section { margin-top: 24px; }
+.pair-section .eyebrow { margin-bottom: 6px; }
+.pair-section .eyebrow > span:first-child { white-space: normal; overflow-wrap: anywhere; }
+.pair-section .eyebrow > span:first-child::before { flex: none; }
+.pair-time, .pair-role { font-size: var(--text-xs); color: var(--ink-2); letter-spacing: 0; }
+.pair-event { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 10px; border-bottom: 1px solid var(--rule); }
+.pair-event a { display: flex; gap: 14px; align-items: baseline; padding: 10px 3px; }
+.pair-event a small { font: 400 var(--text-sm) var(--font-song); color: var(--ink-2); }
+.pair-event a b { flex: 1; font: 700 var(--text-md)/1.55 var(--font-song); }
+.pair-event .mark-zheng { margin: 0 5px; }
+.pair-sources { grid-column: 1 / -1; }
+.pair-passage { display: block; padding: 10px 3px 12px; border-bottom: 1px solid var(--rule); }
+.pair-passage > span:first-child { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.pair-passage small { white-space: nowrap; color: var(--link-ink); font: 400 var(--text-xs) var(--font-hei); }
+.pair-others { display: flex; gap: 12px 8px; flex-wrap: wrap; padding-top: 8px; }
+.pair-others a { display: grid; gap: 5px; justify-items: center; min-width: 56px; padding: 6px 3px; font: 700 var(--text-sm)/1.5 var(--font-song); }
+.pair-others .portrait-sm { width: 38px; }
+.folio.is-roomy .pair-end .portrait-md { width: 108px; }
+.folio.is-roomy .pair-heading { max-width: 465px; margin-bottom: 26px; }
+.folio.is-roomy .pair-end b, .folio.is-roomy .pair-story h3 { font-size: 24px; }
+.folio.is-roomy .pair-story p { font-size: 16px; line-height: 2.05; }
+@media (max-width: 639px) {
+  .reading-sections { justify-content: space-between; gap: 0 5px; }
+  .reading-sections button { min-height: 42px; }
+  .reading-pair-link { min-height: 44px; min-width: 44px; }
+  .relation-row { gap: 7px; }
+  .relation-row .mark-zheng { margin-right: 9px; }
+  .pair-heading { margin-top: 0; }
+  .pair-end .portrait-md { width: min(19vw, 78px); }
+  .pair-end b { font-size: 17px; }
+  .pair-event .mark-zheng { margin-right: 12px; }
+}
+@media (max-width: 355px) {
+  .reading-sections small { display: block; margin: 2px 0; }
+  .pair-heading h2 { gap: 3px; }
+}

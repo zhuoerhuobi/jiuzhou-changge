@@ -12,7 +12,7 @@ export interface LegacyFocus { layer: 'territory' | 'division' | 'place'; id: st
 export const lensIds = ['map', 'chronicle', 'people', 'culture', 'variants', 'exhibition', 'sources', 'periods'] as const;
 export type LensId = typeof lensIds[number];
 /** exhibition/scene：特展大厅与剧场当前幕次；topic：文明透镜里打开的专题。 */
-export interface AtlasState { year: number; query: string; focus: string; legacy?: LegacyFocus; camera: Camera; lens: LensId; exhibition: string; scene: string; topic: string }
+export interface AtlasState { year: number; query: string; focus: string; pair?: string; at?: string; legacy?: LegacyFocus; camera: Camera; lens: LensId; exhibition: string; scene: string; topic: string }
 
 function numberParam(params: URLSearchParams, name: string, fallback: number, min: number, max: number) {
   const raw = params.get(name);
@@ -41,10 +41,14 @@ export function readAtlasState(): AtlasState {
   };
   const insideRegion = camera.lng >= defaultRegionBounds[0] && camera.lng <= defaultRegionBounds[2]
     && camera.lat >= defaultRegionBounds[1] && camera.lat <= defaultRegionBounds[3] && camera.zoom >= 2;
+  const focus = (params.get('focus') || '').slice(0, 200);
+  const pair = (params.get('with') || '').slice(0, 200);
   return {
     year: Number.isInteger(year) && year !== 0 ? year : 1820,
     query: (params.get('q') || '').slice(0, 100),
-    focus: (params.get('focus') || '').slice(0, 200),
+    focus,
+    pair: focus && pair && pair !== focus ? pair : undefined,
+    at: focus && !pair ? params.get('at')?.slice(0, 200) : undefined,
     legacy: readLegacy(params),
     camera: insideRegion ? camera : baseCamera,
     lens: (lensIds as readonly string[]).includes(params.get('lens') || '') ? params.get('lens') as LensId : 'map',
@@ -66,6 +70,8 @@ export function atlasUrl(state: AtlasState) {
   if (state.query) params.set('q', state.query);
   if (state.focus) params.set('focus', state.focus);
   else if (state.legacy) params.set(state.legacy.layer, state.legacy.id);
+  if (state.focus && state.pair) params.set('with', state.pair);
+  else if (state.focus && state.at) params.set('at', state.at);
   params.set('lng', state.camera.lng.toFixed(4));
   params.set('lat', state.camera.lat.toFixed(4));
   params.set('z', state.camera.zoom.toFixed(2));
@@ -91,12 +97,12 @@ export function useAtlasState(region: RegionBounds) {
   regionRef.current = region;
 
   const update = useCallback((patch: Partial<AtlasState>, replace = false) => {
-    const next = { ...latest.current, ...patch, camera: regionCamera(patch.camera || latest.current.camera, regionRef.current) };
+    const next = { ...latest.current, ...('focus' in patch ? { pair: undefined, at: undefined } : {}), ...patch, camera: regionCamera(patch.camera || latest.current.camera, regionRef.current) };
     latest.current = next;
     setState(next);
     if (coverRef.current) return;
     const url = atlasUrl(next);
-    if (`${window.location.pathname}${window.location.search}` !== url) window.history[replace ? 'replaceState' : 'pushState'](null, '', url);
+    if (`${window.location.pathname}${window.location.search}` !== url) window.history[replace ? 'replaceState' : 'pushState'](replace ? history.state : null, '', url);
   }, []);
 
   /** 离开扉页：从这里开始写网址。 */
@@ -108,7 +114,7 @@ export function useAtlasState(region: RegionBounds) {
 
   /** 回到扉页：网址清空，坐标复位。 */
   const leave = useCallback(() => {
-    const next: AtlasState = { ...latest.current, query: '', focus: '', legacy: undefined, camera: defaultCamera(), lens: 'map', exhibition: '', scene: '', topic: '' };
+    const next: AtlasState = { ...latest.current, query: '', focus: '', pair: undefined, at: undefined, legacy: undefined, camera: defaultCamera(), lens: 'map', exhibition: '', scene: '', topic: '' };
     latest.current = next;
     setState(next);
     if (!coverRef.current) window.history.pushState(null, '', window.location.pathname);

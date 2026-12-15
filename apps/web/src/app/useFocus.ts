@@ -18,8 +18,8 @@ export function useFocus(state: AtlasState, layers: MapLayers, update: (patch: P
   const division = focusId ? divisionFrame.features.find(item => divisionObjectId(item) === focusId) : undefined;
   const place = focusId ? places.find(item => placeObjectId(item) === focusId) : undefined;
   const { data: entityDetail } = useTerritoryEntity(territory?.properties.entityId || null);
-  const { data: dossier, error: dossierError } = useDossier(focusId);
-  const { data: related } = useRelations(focusId);
+  const { data: dossier, error: dossierError, retry: retryDossier } = useDossier(focusId);
+  const { data: related, error: relationsError, retry: retryRelations } = useRelations(focusId);
   const mapView: ObjectView | null = territory ? territoryView(territory, state.year, pigmentOf(territory), entityDetail)
     : division ? divisionView(division)
       : place ? placeView(place) : null;
@@ -39,7 +39,8 @@ export function useFocus(state: AtlasState, layers: MapLayers, update: (patch: P
   }, [state.legacy, frame.loading, frame.features, divisionFrame.loading, divisionFrame.features, placeData, index, divisionIndex, update]);
 
   return {
-    registry, focusId, territory, division, place, dossier, related, view,
+    registry, focusId, territory, division, place, dossier, related, view, retryDossier,
+    relationsError, retryRelations,
     dossierState: (dossier ? 'ready' : dossierError ? 'unavailable' : 'loading') as 'ready' | 'unavailable' | 'loading',
   };
 }

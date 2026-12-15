@@ -119,6 +119,14 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 
 关系分页的 objects 除邻接对象外，也包含本页 participation.sideId 所需的阵营锚对象，便于直接显示阵营名称；`labels` 列出这些对象的庙号、年号、帝号、爵位与称号（`{subjectId, property, text, validTime}`），供世系等列表直接显示。卷宗接口另返回 `description`（对象概述，可空；所据篇章的版本与来源并入 editions、sources）与 `references`（属性值指向的对象，如都城），前端据此显示概述与对象名称；另返回 `topics`：对象所在的专题树节点 `{topicId, title, nodeId, nodeName, via}`，对象本身是节点时 via 为空，作为某节点对象的例证时 via 为该节点对象的 ID。
 
+卷宗的 `reading` 为只读浏览信息，基于当前 SQLite 快照计算，不写回原文、主张或关系表。三组条目都以 `id`、`type`、`name` 标识相邻对象，空组返回空数组。
+
+- `mentions` 按正文首次出现顺序列出所提对象。`term` 为第一次命中的原词，`excerpt` 为其所在句的节选，`lead` 取目标概述开头，`hits` 给出 `{start, text, repeat}`。start 是未去除换行、加粗标记的 `description.text` 中从零计数的 UTF-16 偏移，repeat 表示本行此前已提到同一对象。
+- `mentionedBy` 反向列出提到当前对象的卷宗及对应的 `term`、`excerpt`。这两组共用一次识别结果。匹配范围为有概述的对象及已收录的人物、事件、作品，优先完整长名，兼用分期名称和有统治关系支持的朝代加庙号。略过自指、孤立单字、歧义未解的同名、小标题和独立引文，书名内部不再拆词。索引随数据库构建时间、内容修订号变化而重建。
+- `peers` 仅用于人物。每项的 `events` 列出双方各有 `participated` 关系的同一事件，格式为 `{id, name, claimIds}`，保留两端关系引用的主张并去重。共同涉及一事不能推断二人曾见面或同属一方。
+
+页面用 `focus=A&with=B` 表示一份对读，按两端的直接关系、共同事件、概述摘句组成，任一类存在即可打开。`focus=A&at=B` 表示展开 A 的正文并定位到 B。两种链接仍保留年份、透镜和地图视角。随附的对读小记由 Gemini 依据修订 540 的概述与相关记载整理，保存在 `apps/web/src/features/folio/stories.ts`，仅作阅读层文案。
+
 ## 历代年表
 
 `data/chronology.json` 供时间脊使用：eras 按中国主要王朝与分裂时期分别切分连续导航窗口，人工“时长折中”权重决定宽度，段内年份线性；通常以后朝建立年衔接，三国与晋以280年西晋平吴为界，清以1644年入关衔接，导航窗口不等于任何单一政权的完整存续。entries 独立保存政权与时期区间（regime / period），可标 approxStart/approxEnd 与说明，每条引用登记的来源。与疆域勘正分期重合的条目取勘正年份；条带只表示存续区间，不表示疆域或正统次序。条目起止年均含在内；仅一家存续的区间用该政权的颜色，多家并立或处在时期（period）区间内的由客户端合成一条，不分家。
@@ -239,8 +247,8 @@ User 为 `{id, username, displayName, role: admin|editor, active, createdAt, upd
 | GET /api/v1/variants?start=1271&end=1368 | 年代与闭区间相交、且有 certainty 为 disputed 的主张的对象，按年代、对象 ID 排列：`{items: [{subject: ObjectSummary, groups: [{property, claims}]}], total, limit, offset, evidence, editions, sources}`。同一属性的主张归成一组，没有属性的归入 property 为 null 的一组；evidence、editions、sources 只含本页主张所引的记录。对象按自身的起讫年归位，没有时按本库记录覆盖的年份，再没有则取最早的相关对象自身年代的中点，全无年代的不返回。limit 1—100（默认30）、offset 从0起 |
 | GET /api/v1/objects/resolve?layer=atlas&recordId=hvd_112264 | 将现有地图记录解析为稳定对象；layer 为 territories/china-divisions/atlas |
 | GET /api/v1/objects/{id} | 对象本体，含分期名称、足迹与主张 ID |
-| GET /api/v1/objects/{id}/dossier | 对象、全部主张、证据、版本与来源组成的结构化卷宗 |
-| GET /api/v1/objects/{id}/relations | 双向关系与邻接对象；year、relationType、limit、offset 可选 |
+| GET /api/v1/objects/{id}/dossier | 结构化卷宗，含对象、概述、全部主张、证据、版本、来源及 reading |
+| GET /api/v1/objects/{id}/relations | 双向关系与邻接对象，year、relationType、limit、offset 可选。limit 为 1 至 200，默认 30 |
 | GET /api/v1/objects/{id}/map-records | 分页列出原始地图记录；year、limit、offset 可选，不含几何 |
 | GET /api/v1/claims?start=1351&end=1398&types=person&properties=birth,death&certainty=disputed | 按主张自身年代（时间值，否则 validTime）与区间相交、主题对象类型、属性和确定程度筛选；条件均可选，指定年代时未知时间不返回；返回 `{claim, subject, startYear, endYear}` 分页 |
 | GET /api/v1/claims/{id} | 单条主张 |
