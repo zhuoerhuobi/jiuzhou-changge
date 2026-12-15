@@ -124,16 +124,6 @@ function paintRoute(ctx: CanvasRenderingContext2D, trace: Trace, p: number, stil
       ctx.stroke();
     }
   }
-  if (route.label && p > 0.42) {
-    const mid = nib(points, 0.5);
-    const offset = Math.cos(mid.angle) >= 0 ? -13 : 13;
-    const x = mid.x - offset * Math.sin(mid.angle), y = mid.y + offset * Math.cos(mid.angle);
-    ctx.globalAlpha = clamp((p - 0.42) / 0.20);
-    ctx.strokeStyle = 'rgba(246, 240, 226, 0.92)';
-    ctx.lineWidth = 4;
-    ctx.strokeText(route.label, x, y);
-    ctx.fillText(route.label, x, y);
-  }
 }
 
 /** 相机、尺寸或剧本路线改变时才重算投影。滚动帧只画屏幕上的笔迹。 */

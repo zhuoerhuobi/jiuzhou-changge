@@ -138,6 +138,8 @@ function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | nul
     {state === 'unavailable' && <p className="folio-quiet">暂无收录，下面是图层出处。</p>}
     {dossier && <>
       <Passages dossier={dossier} />
+      {!dossier.claims.length && dossier.description?.claimIds.length ?
+        dossier.description.claimIds.map(id => <ClaimSource key={id} claimId={id} />) : <>
       <Eyebrow aside={<span className="count">{current.length}</span>}>{compactYear(year)} 年的记载</Eyebrow>
       {current.length ? current.map(claim => <ClaimCard key={claim.id} claim={claim} dossier={dossier} />)
         : <p className="folio-quiet">本年暂无记载。</p>}
@@ -148,6 +150,7 @@ function EvidencePanel({ dossier, state, year, extra }: { dossier: Dossier | nul
           <ClaimCard claim={claim} dossier={dossier} />
         </details>)}
       </details>}
+      </>}
     </>}
     {extra.length > 0 && <>
       {dossier && <Ornament />}
@@ -289,7 +292,7 @@ export function Folio({ ref, saved, pairId, at, backId, retryRelations, url, onP
   const dragRef = useRef({ active: false, startY: 0, startTime: 0, moved: false });
   const definition = objectType(registry, view.type);
   const extra = dossier ? view.sources.filter(source => !source.dataset) : view.sources;
-  const evidenceCount = dossier ? dossier.claims.length : view.sources.length;
+  const evidenceCount = dossier ? dossier.claims.length || dossier.description?.claimIds.length || 0 : view.sources.length;
   const id = view.ref.id;
   const reading = dossier?.reading;
   const sections = sectionsFor(reading, related?.total || 0);

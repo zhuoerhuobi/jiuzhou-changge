@@ -148,7 +148,7 @@ export interface MapTheaterRoute {
 }
 export interface MapTheaterPin {
   key: string; objectId: string; lngLat: [number, number]; style: 'portrait' | 'event' | 'city';
-  label: string; sublabel?: string; emphasis: 'primary' | 'secondary';
+  label: string; sublabel?: string; location?: string; emphasis: 'primary' | 'secondary';
 }
 export interface MapTheaterPolity { objectId: string; role: 'primary' | 'ally' | 'rival'; colorOverride?: string | null }
 export interface MapTheaterOverlay {
@@ -315,14 +315,18 @@ export function HistoryMap(props: Props) {
       const radius = entry.anchor.radius * worldSize;
       const glyphs = Math.max(1, [...entry.element.textContent || ''].length);
       const fitted = Math.min(46, radius * 1.5, (radius * 2.4) / (glyphs * 1.1));
-      const size = Math.max(13, fitted);
+      const size = Math.max(13, latest.current.theater?.showPins ? Math.min(21, fitted) : fitted);
       const point = map.project(entry.anchor.lngLat);
       const half = (size * glyphs * 1.1) / 2 + 4;
       const box: [number, number, number, number] = [point.x - half, point.y - size / 2, point.x + half, point.y + size / 2];
       const overlaps = placed.some(other => box[0] < other[2] && box[2] > other[0] && box[1] < other[3] && box[3] > other[1]);
       const safe = latest.current.padding;
       const inside = box[0] > safe.left - 40 && box[2] < canvas.clientWidth - safe.right + 40 && box[1] > safe.top - 30 && box[3] < canvas.clientHeight - safe.bottom + 20;
-      const show = visible && fitted >= 13 && inside && !overlaps;
+      const nearPin = latest.current.theater?.showPins && latest.current.theater.pins.some(pin => {
+        const pos = map.project(pin.lngLat);
+        return Math.abs(pos.x - point.x) < half + 50 && Math.abs(pos.y - point.y) < 75;
+      });
+      const show = visible && fitted >= 13 && inside && !overlaps && !nearPin;
       entry.element.style.fontSize = `${Math.round(size)}px`;
       entry.element.hidden = !show;
       entry.element.classList.toggle('is-selected', entry.territory.properties.id === latest.current.selectedTerritory);
@@ -606,7 +610,7 @@ export function HistoryMap(props: Props) {
     for (const layer of ['place-points', 'place-labels', 'selected-halo', 'selected-point']) map.setLayoutProperty(layer, 'visibility', showPlaces ? 'visible' : 'none');
     for (const layer of territoryVisibleLayers) map.setLayoutProperty(layer, 'visibility', showTerritories ? 'visible' : 'none');
     layoutLabels();
-  }, [selected, selectedTerritory, showPlaces, showTerritories, ready]);
+  }, [selected, selectedTerritory, showPlaces, showTerritories, theater?.pins, theater?.showPins, ready]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -729,7 +733,7 @@ export function HistoryMap(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     const shot = latest.current.theater?.camera;
-    if (!map || !ready || !shot || latest.current.theater?.interactive || !map.getContainer().clientWidth || !map.getContainer().clientHeight) return;
+    if (!map || !ready || !shot || (!shot.bounds && !shot.center) || latest.current.theater?.interactive || !map.getContainer().clientWidth || !map.getContainer().clientHeight) return;
     const target = shot.bounds
       ? map.cameraForBounds(shot.bounds, { padding: latest.current.theater?.cameraPadding, maxZoom: shot.maxZoom ?? map.getMaxZoom() })
       : shot;
@@ -740,81 +744,84 @@ export function HistoryMap(props: Props) {
     const delta = Math.abs(map.getZoom() - zoom);
     if (distance < 1 && delta < 0.01) return;
     const event = { atlasCamera: true };
-    if (reducedMotion()) map.jumpTo({ center, zoom }, event);
-    else if (delta > 0.9 || distance > map.getContainer().clientWidth * 0.45) {
-      map.flyTo({ center, zoom, duration: 1250, curve: 1.15 }, event);
-    } else map.easeTo({ center, zoom, duration: 950, easing: t => 1 - (1 - t) ** 3 }, event);
+    if (reducedMotion() || delta > 1.8 || distance > map.getContainer().clientWidth) map.jumpTo({ center, zoom }, event);
+    else map.easeTo({ center, zoom, duration: 440, easing: t => 1 - (1 - t) ** 3 }, event);
   }, [theater?.camera?.key, theater?.interactive, pad?.left, pad?.right, pad?.top, pad?.bottom, ready, viewportRevision]);
 
-  /* ---------- 剧场增强：城池微型人物落点（同城自动扇形防重叠） ---------- */
+  /* 以屏幕像素避让，牵引线指回原落点。河阳与洛阳等相近地点在窄屏也能分别点按。 */
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
     const pins = theater?.pins || [];
-    const clusters: MapTheaterPin[][] = [];
-    for (const pin of pins) {
-      const group = clusters.find(g => {
-        const [lng, lat] = g[0].lngLat;
-        return Math.hypot(lng - pin.lngLat[0], lat - pin.lngLat[1]) < 0.08;
-      });
-      if (group) group.push(pin);
-      else clusters.push([pin]);
-    }
     const next = new globalThis.Map<string, Marker>();
-    for (const group of clusters) {
-      const n = group.length;
-      group.forEach((pin, idx) => {
-        let offset: [number, number] = [0, 0];
-        if (n === 2) offset = [idx === 0 ? -24 : 24, idx === 0 ? -10 : 10];
-        else if (n > 2) {
-          const angle = -Math.PI / 2 + (idx * 2 * Math.PI) / n;
-          offset = [Math.round(Math.cos(angle) * 30), Math.round(Math.sin(angle) * 28)];
-        }
-        let marker = theaterPinEntries.current.get(pin.key);
-        if (!marker) {
-          const el = document.createElement('button');
-          el.type = 'button';
-          el.className = 'theater-pin';
-          el.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectObject(el.dataset.objectId || ''); });
-          marker = new Marker({ element: el, anchor: 'center', offset }).setLngLat(pin.lngLat).addTo(map);
-        } else {
-          marker.setOffset(offset);
-          marker.setLngLat(pin.lngLat);
-        }
-        const el = marker.getElement();
-        el.dataset.objectId = pin.objectId;
-        el.classList.toggle('is-portrait', pin.style === 'portrait');
-        el.classList.toggle('is-event', pin.style === 'event');
-        el.classList.toggle('is-city', pin.style === 'city');
-        el.classList.toggle('is-primary', pin.emphasis === 'primary');
-        el.title = [pin.label, pin.sublabel].filter(Boolean).join(' · ');
-        const inner = document.createElement('span');
-        inner.className = 'theater-pin-inner';
-        el.replaceChildren(inner);
-        if (pin.style === 'portrait') {
-          const img = document.createElement('img');
-          img.src = portraitUrl(pin.objectId);
-          img.alt = pin.label;
-          img.onerror = () => { img.onerror = null; img.src = '/portraits/default.webp'; };
-          const name = document.createElement('span');
-          name.className = 'theater-pin-name';
-          name.textContent = pin.label;
-          inner.append(img, name);
-        } else {
-          const dot = document.createElement('span');
-          dot.className = 'map-mark-seal';
-          dot.textContent = pin.style === 'event' ? '事' : '城';
-          const name = document.createElement('span');
-          name.className = 'theater-pin-name';
-          name.textContent = pin.label;
-          inner.append(dot, name);
-        }
-        next.set(pin.key, marker);
-      });
+    for (const pin of pins) {
+      let marker = theaterPinEntries.current.get(pin.key);
+      if (!marker) {
+        const el = document.createElement('button');
+        el.type = 'button';
+        el.className = 'theater-pin';
+        el.addEventListener('click', event => { event.stopPropagation(); latest.current.onSelectObject(pin.objectId); });
+        marker = new Marker({ element: el, anchor: 'center' }).setLngLat(pin.lngLat).addTo(map);
+      }
+      const el = marker.getElement();
+      el.dataset.objectId = pin.objectId;
+      el.classList.toggle('is-portrait', pin.style === 'portrait');
+      el.classList.toggle('is-primary', pin.emphasis === 'primary');
+      el.title = [...new Set([pin.label, pin.location, pin.sublabel].filter(Boolean))].join(' · ');
+      el.setAttribute('aria-label', el.title);
+      const inner = document.createElement('span');
+      inner.className = 'theater-pin-inner';
+      el.replaceChildren(inner);
+      if (pin.style === 'portrait') {
+        const img = document.createElement('img');
+        img.src = portraitUrl(pin.objectId);
+        img.alt = '';
+        img.onerror = () => { img.onerror = null; img.src = '/portraits/default.webp'; };
+        inner.append(img);
+      } else {
+        const dot = document.createElement('span');
+        dot.className = 'map-mark-seal';
+        dot.textContent = pin.style === 'event' ? '事' : '城';
+        inner.append(dot);
+      }
+      const label = document.createElement('span');
+      label.className = 'theater-pin-name';
+      label.textContent = pin.label;
+      if (pin.location && pin.location !== pin.label) {
+        const place = document.createElement('small');
+        place.textContent = pin.location;
+        label.append(place);
+      }
+      inner.append(label);
+      next.set(pin.key, marker);
     }
     theaterPinEntries.current.forEach((marker, key) => { if (!next.has(key)) marker.remove(); });
     theaterPinEntries.current = next;
-  }, [theater?.pins, ready]);
+    const arrange = () => {
+      const taken: number[][] = [];
+      const { clientWidth: w, clientHeight: h } = map.getContainer();
+      const offsets: [number, number][] = [[0, 0], [48, -20], [-48, -20], [52, 20], [-52, 20], [0, -52], [0, 72], [-62, -42], [62, -42], [-90, 0], [90, 0]];
+      for (const marker of next.values()) {
+        const el = marker.getElement();
+        const label = el.querySelector<HTMLElement>('.theater-pin-name')!;
+        const { x, y } = map.project(marker.getLngLat());
+        const half = Math.max(el.offsetWidth, label.offsetWidth) / 2 + 4;
+        const radius = el.offsetHeight / 2 + 4;
+        const [dx, dy] = offsets.find(([ox, oy]) => {
+          const l = x + ox - half, r = x + ox + half, t = y + oy - radius, b = y + oy + radius + label.offsetHeight;
+          if (l < 0 || r > w || t < 0 || b > h || taken.some(([a, b1, c, d]) => r > a && l < c && t < d && b > b1)) return false;
+          taken.push([l, t, r, b]);
+          return true;
+        }) || offsets[0];
+        marker.setOffset([dx, dy]);
+        el.style.setProperty('--leader-length', Math.hypot(dx, dy) + 'px');
+        el.style.setProperty('--leader-angle', Math.atan2(-dy, -dx) + 'rad');
+      }
+    };
+    arrange();
+    map.on('moveend', arrange);
+    return () => { map.off('moveend', arrange); };
+  }, [theater?.pins, ready, viewportRevision]);
 
   useEffect(() => {
     const hidden = theater?.showPins === false;
