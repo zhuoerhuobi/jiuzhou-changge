@@ -79,15 +79,19 @@ export interface Source { id: string; title: string; creators: string[]; sourceT
 export interface Passage { editionId: string; locator: string }
 export interface ObjectDescription { id: string; objectId: string; text: string; claimIds: string[]; passages?: Passage[] }
 /** 对象在专题树中的位置：本身是节点（via 为空），或是某节点对象的例证。 */
+export interface ExhibitionPlacement {
+  exhibitionId: string; title: string; sceneId: string; heading: string;
+  year?: number | null; yearLabel?: string | null; text: string;
+}
 export interface TopicPlacement { topicId: string; title: string; nodeId: string; nodeName: string; via?: string | null }
 export interface ReadingRef { id: string; type: string; name: string }
 export interface Backlink extends ReadingRef { excerpt: string; term: string }
 export interface Mention extends Backlink { hits: { start: number; text: string; repeat: boolean }[]; lead: string }
 export interface Peer extends ReadingRef { events: { id: string; name: string; claimIds: string[] }[] }
 export interface Reading { mentions: Mention[]; mentionedBy: Backlink[]; peers: Peer[] }
-export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null; topics?: TopicPlacement[]; media?: Media[]; reading?: Reading }
+export interface Dossier { object: KnowledgeObject; claims: Claim[]; evidence: Evidence[]; editions: Edition[]; sources: Source[]; references?: KnowledgeObject[]; description?: ObjectDescription | null; topics?: TopicPlacement[]; exhibitions?: ExhibitionPlacement[]; media?: Media[]; reading?: Reading }
 export interface Participation { role: string; sideId?: string | null }
-export interface Relation { id: string; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
+export interface Relation { id: string; summary?: string | null; relationType: string; fromId: string; toId: string; validTime?: HistoricalTime | null; claimIds: string[]; participation?: Participation | null }
 /** 相邻对象的短属性（庙号、年号、称号），供世系等列表直接显示。 */
 export interface ObjectLabel { subjectId: string; property: string; text: string; validTime?: HistoricalTime | null }
 export interface RelatedObjects { items: Relation[]; total: number; objects: KnowledgeObject[]; labels?: ObjectLabel[] }
@@ -192,6 +196,9 @@ export function relationGroups(focusId: string, related: RelatedObjects, registr
     const sideId = relation.participation?.sideId;
     const previous = group.rows.get(otherId);
     if (previous) {
+      if (relation.summary && previous.relation.summary !== relation.summary) {
+        previous.relation.summary = [previous.relation.summary, relation.summary].filter(Boolean).join('\n');
+      }
       previous.relation.claimIds = [...new Set([...previous.relation.claimIds, ...relation.claimIds])];
       const starts = [previous.start, bounds?.start ?? null].filter((item): item is number => item !== null);
       const ends = [previous.end, bounds?.end ?? null].filter((item): item is number => item !== null);
@@ -612,20 +619,26 @@ export interface AudioTrack {
   attribution: string; license: string;
 }
 export interface SceneAudioCue { mode: 'inherit' | 'play' | 'silence'; trackId?: string | null; fadeMs: number }
+export interface ReadingNote {
+  objectId: string; aliases: string[]; text?: string | null; relationId?: string | null;
+  relatedIds: string[]; claimIds: string[];
+}
 export interface SceneBase {
+  nextDate?: { paragraph: number; year: number; label: string } | null;
+  formerIds: string[]; notes: ReadingNote[]; cases: DeskCase[]; heroMedia?: string | null;
   id: string; act?: string | null; label?: string | null; title: string; year?: number | null; yearLabel?: string | null;
   lead?: string | null; text: string; focusId?: string | null; objectIds: string[]; claimIds: string[];
   audioCue?: SceneAudioCue | null; readingSeconds?: number | null;
 }
 export interface CoverScene extends SceneBase {
   kind: 'cover'; kicker: string; subtitle: string; question: string; sealChars: string[];
-  heroMedia?: string | null; castIds: string[]; readingMinutes: number; sourcesNote: string;
+  castIds: string[]; readingMinutes: number; sourcesNote: string;
 }
 export interface MapCameraSpec { bounds?: [number, number, number, number] | null; center?: [number, number] | null; zoom?: number | null; maxZoom?: number | null }
 export interface HighlightPolity { objectId: string; role: 'primary' | 'ally' | 'rival'; colorOverride?: string | null }
 export interface MapRouteSpec {
   id: string; label: string; waypoints: string[]; curve: 'straight' | 'arc_left' | 'arc_right';
-  approximate: boolean; style: 'advance' | 'retreat' | 'expedition' | 'envoy';
+  approximate: boolean; startAt: number; endAt: number; style: 'advance' | 'retreat' | 'expedition' | 'envoy';
   colorRole: 'zhu' | 'ink' | 'ochre' | 'polity'; order: number; claimIds: string[];
 }
 export interface MapPinSpec {
@@ -633,6 +646,7 @@ export interface MapPinSpec {
   label?: string | null; sublabel?: string | null; emphasis: 'primary' | 'secondary';
 }
 export interface MapScene extends SceneBase {
+  startCamera?: MapCameraSpec | null; mobileCamera?: MapCameraSpec | null;
   kind: 'map'; year: number; camera: MapCameraSpec; highlightPolities: HighlightPolity[];
   dimOtherPolities: boolean; showDivisions: boolean; showPlaces: boolean;
   routes: MapRouteSpec[]; pins: MapPinSpec[]; captionPosition: 'left' | 'right' | 'bottom';
@@ -673,8 +687,14 @@ export interface NextLink {
 export interface JuxtaposeScene extends SceneBase {
   kind: 'juxtapose'; mode: 'split' | 'coda'; columns: JuxtaposeColumn[]; synthesis: string; nextLinks: NextLink[];
 }
-export type ExhibitionScene = CoverScene | MapScene | PortraitsScene | DeskScene | JuxtaposeScene;
+export interface PlateLine { text: string; label?: string | null; highlight?: string | null }
+export interface PlateScene extends SceneBase {
+  kind: 'plate'; mediaId?: string | null; lines: PlateLine[]; heading?: string | null; byline?: string | null;
+  verse?: StageQuote | null;
+}
+export type ExhibitionScene = CoverScene | MapScene | PortraitsScene | DeskScene | JuxtaposeScene | PlateScene;
 export interface Exhibition {
+  continuous: boolean; revision: number;
   id: string; title: string; subtitle: string; genre: ExhibitionGenre; eraLabel: string;
   yearStart: number; yearEnd: number; researchQuestion: string; summary: string; order: number;
   coverImage?: string | null; featuredObjectIds: string[]; theme: DynastyTheme;
@@ -682,6 +702,7 @@ export interface Exhibition {
   scenes: ExhibitionScene[]; reviewStatus: string; authoring: Authoring;
 }
 export interface ExhibitionListing {
+  continuous: boolean;
   id: string; title: string; subtitle: string; genre: ExhibitionGenre; eraLabel: string;
   yearStart: number; yearEnd: number; researchQuestion: string; summary: string; order: number;
   coverImage?: string | null; theme: DynastyTheme; sceneCount: number; readingMinutes: number;

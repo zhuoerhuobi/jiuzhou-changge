@@ -310,13 +310,13 @@
 .ex-current time { color: var(--zhu); font: 500 22px/1 var(--font-num); font-variant-numeric: lining-nums; }
 .ex-current > span { font: 500 14px/1.5 var(--font-song); text-overflow: ellipsis; overflow: hidden; }
 .ex-elapsed { position: absolute; top: -1px; left: 0; right: 0; transform: scaleX(0); transform-origin: left; height: 2px; background: var(--ex-jade); }
-.ex-stage dialog {
+.ex-stage:where(:not(.lf-reader)) dialog {
   position: fixed; inset: 0 0 0 auto; height: 100dvh; max-height: none; width: min(92vw, 550px); max-width: none;
   color: var(--ink); background: var(--sheet-strong); border: 0; border-left: 1px solid var(--rule-strong);
   padding: 0; margin: 0; pointer-events: auto; overscroll-behavior: contain;
 }
-.ex-stage dialog[open] { animation: page-from-right var(--dur-panel) var(--ease-out); }
-.ex-stage dialog::backdrop { background: rgb(36 31 19 / 25%); }
+.ex-stage:where(:not(.lf-reader)) dialog[open] { animation: page-from-right var(--dur-panel) var(--ease-out); }
+.ex-stage:where(:not(.lf-reader)) dialog::backdrop { background: rgb(36 31 19 / 25%); }
 .ex-dialog-sheet { display: flex; flex-direction: column; height: 100%; }
 .ex-dialog-sheet > header { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin: 0 30px; padding: calc(18px + var(--safe-top, 0px)) 0 18px; border-bottom: 3px double var(--rule-strong); }
 .ex-dialog-sheet h2 { font: 900 24px/1.45 var(--font-song); }

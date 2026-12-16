@@ -3,7 +3,7 @@ import type { FolioSnap } from '@/app/layout';
 import { objectType, type ObjectTypeRegistry } from '@/lib/catalog';
 import {
   certaintyLabel, claimKindLabel, covers, editionLabel, evidenceRelationLabel, nameAt, relationGroups, timeBounds, timeLabel,
-  type Claim, type Dossier, type KnowledgeObject, type ReadingRef, type RelatedObjects, type TopicPlacement,
+  type Claim, type Dossier, type ExhibitionPlacement, type KnowledgeObject, type ReadingRef, type RelatedObjects, type TopicPlacement,
 } from '@/lib/knowledge';
 import type { ObjectVersions, ObjectView, SourceLink } from '@/lib/objects';
 import type { CareerStep, Side } from '@/lib/knowledge';
@@ -186,6 +186,7 @@ function RelationsPanel({ focusId, related, registry, year, nav, opened, expand 
             {row.other && <PairLink id={focusId} other={row.other} nav={nav} />}
             {row.relation.claimIds.length > 0 && <EvidenceMark expanded={cited === row.relation.id} onClick={() => setCited(cited === row.relation.id ? '' : row.relation.id)} />}
           </div>
+          {row.relation.summary && <p className="relation-summary">{row.relation.summary}</p>}
           {cited === row.relation.id && row.relation.claimIds.map(id => <ClaimSource key={id} claimId={id} />)}
         </li>)}
       </ul>
@@ -238,6 +239,29 @@ function Career({ title, steps, registry, onOpen }: { title: string; steps: Care
   </section>;
 }
 
+function ExhibitionEntries({ entries, current, visit, year }: {
+  entries: ExhibitionPlacement[]; year: number; current?: string; visit?: (id: string, scene: string) => void;
+}) {
+  const choices = current ? entries.filter(item => item.sceneId === current)
+    : entries.filter((item, i) => entries.findIndex(e => e.exhibitionId === item.exhibitionId && e.text === item.text) === i);
+  const [index, select] = useState<number | null>(null);
+  const distance = (entry: ExhibitionPlacement) => entry.year == null ? Infinity : Math.abs(year - entry.year);
+  const item = index === null
+    ? choices.reduce<ExhibitionPlacement | undefined>((near, entry) => !near || distance(entry) < distance(near) ? entry : near, undefined)
+    : choices[index];
+  if (!item) return null;
+  return <details className="folio-exhibitions" open={current && choices.length ? true : undefined}>
+    <summary>特展　{item.title}{current && ' · ' + item.heading}</summary>
+    {choices.length > 1 && <div>{choices.map((entry, i) =>
+      <button key={entry.exhibitionId + '/' + entry.sceneId} type="button" title={entry.yearLabel ?? undefined} aria-pressed={item === entry}
+        onClick={() => select(i)}>{entry.heading}</button>)}</div>}
+    <p>{item.text}</p>
+    {!current && visit && <button className="text-button" type="button" onClick={() => visit(item.exhibitionId, item.sceneId)}>
+      {item.yearLabel}　{item.heading} <span aria-hidden="true">›</span>
+    </button>}
+  </details>;
+}
+
 interface FolioProps {
   ref?: Ref<() => Bookmark>;
   saved?: Bookmark;
@@ -263,6 +287,8 @@ interface FolioProps {
   /** 概要栏最上方的附加内容，如专题里的“本节”。 */
   lead?: ReactNode;
   onTopic?: (place: TopicPlacement) => void;
+  onExhibition?: (id: string, scene: string) => void;
+  currentScene?: string;
   /** 宽卷宗（对开或展开）：roomy 时画像与图放大，columns 时正文在左、列表在右。 */
   roomy?: boolean;
   columns?: boolean;
@@ -279,7 +305,7 @@ interface FolioProps {
 }
 
 export function Folio({ ref, saved, pairId, at, backId, retryRelations, url, onPair, view, registry, year,
-  dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onEdit, onFocus, lead, onTopic,
+  dossier, dossierState, related, back, onBack, onOpen, onYear, onClose, onEdit, onFocus, lead, onTopic, onExhibition, currentScene,
   roomy, columns, expanded, onExpand, locator, mobile, viewportWidth, snap = 'half', onSnap, contextBack }: FolioProps) {
   const [tab, setTab] = useState<Tab>(saved?.tab ?? 'summary');
   const [proseOpen, setProseOpen] = useState(saved?.proseOpen ?? Boolean(at));
@@ -380,8 +406,11 @@ export function Folio({ ref, saved, pairId, at, backId, retryRelations, url, onP
   const backLabel = back || (pairId ? view.title : mobile ? contextBack : undefined);
   const handleBack = back ? onBack : pairId ? () => openById(id) : onClose;
   /* 概要分两部分：叙述（本节、版本条、专题入口、概述、注）与列表（属性、对阵、世系、经历、此地发生） */
+  const exhibitions = !!dossier?.exhibitions?.length && <ExhibitionEntries entries={dossier.exhibitions}
+    current={currentScene} year={year} visit={onExhibition} />;
   const story = <>
     {lead}
+    {currentScene && exhibitions}
     {view.versions && <VersionStrip versions={view.versions} pigment={view.pigment} onYear={onYear} />}
     {!lead && onTopic && dossier?.topics && dossier.topics.length > 0 && <p className="folio-note folio-topics"><b>专题</b>
       {dossier.topics.map(place => <button key={`${place.topicId}:${place.nodeId}`} type="button" className="text-button" onClick={() => onTopic(place)}>
@@ -402,6 +431,7 @@ export function Folio({ ref, saved, pairId, at, backId, retryRelations, url, onP
         {folded && <EvidenceMark onClick={() => setTab('evidence')} label="查看依据" />}
       </div>}
     </div>}
+    {!currentScene && exhibitions}
     <StoryEntries id={id} stories={stories} nav={nav} registry={registry} />
     {person && primaryImage && <p className="folio-image-credit">{primaryImage.caption} <a href={primaryImage.pageUrl} target="_blank" rel="noreferrer">来源</a> {primaryImage.license}</p>}
     {!lead && dossier?.media && <div className="folio-media">{dossier.media.filter(item => !(person && item === primaryImage)).map(item => <figure key={item.id}>

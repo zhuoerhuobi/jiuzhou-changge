@@ -82,6 +82,8 @@ export function PairPage({ subject, pair, reading, related, registry, year, nav 
           {subject.name} · {label} · {other.name}
         </Eyebrow>
         {row.role && <p className="pair-role">{[row.side, row.role].filter(Boolean).join(' · ')}</p>}
+        {row.relation.summary && <StoryText text={row.relation.summary} nav={nav} registry={registry}
+          refs={[subject, other, ...(related?.objects || []), ...(reading?.mentions || [])]} />}
         {(!fold || expanded) && row.relation.claimIds.map(id => <ClaimSource key={id} claimId={id} />)}
       </section>;
     })}

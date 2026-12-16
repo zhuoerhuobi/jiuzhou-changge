@@ -370,6 +370,10 @@ def build_preview(store: KnowledgeStore, job: dict, bundle: KnowledgeBundle, ove
     ):
         for item in view.matching(kind, field, values, array=array):
             collections[kind][item.id] = item
+    shared = {ident for kind, ident in view.pending
+              if kind in {"relations", "media", "evidence"} and view.originals.get((kind, ident))}
+    for ident in store.exhibitions_using(shared):
+        collections["exhibitions"][ident] = view.get("exhibitions", ident)
     maps = view.matching("map_records", "editionId", {
         ident for kind, ident in view.pending if kind == "editions"
     })

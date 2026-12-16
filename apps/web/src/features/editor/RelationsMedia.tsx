@@ -30,6 +30,7 @@ export function RelationFields({ draft, update, registry, confirm, focusId }: { 
       <p className="relation-reading">{nameOf(relation.fromId)} · {definition?.label} · {nameOf(relation.toId)}</p>
       <ObjectPicker key={`${relation.id}:${outgoing}`} label="另一方对象" value={(outgoing ? relation.toId : relation.fromId) || null} draft={draft} update={update} types={outgoing ? definition?.toTypes : definition?.fromTypes} onChange={id => patch(outgoing ? { toId: id || '' } : { fromId: id || '' })} />
       <TimeFields label="关系年代" value={relation.validTime} onChange={validTime => patch({ validTime })} />
+      <label>关系简述<textarea rows={4} value={relation.summary ?? ''} onChange={event => patch({ summary: event.target.value || null })} /></label>
       <ClaimChecks draft={draft} value={relation.claimIds} onChange={claimIds => patch({ claimIds })} />
       <p className="form-hint">依据须同时记载双方；可在“记载与出处”中补充涉及对象。</p>
       {relation.relationType === 'participated' && <fieldset className="editor-group"><legend>参与身份</legend>

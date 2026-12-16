@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { citationsOf, type DeskScene as Script, type ExhibitionView } from '@/lib/knowledge';
 import { Cast, castOf, Narrative, SceneHeading, SceneNotes } from './SceneParts';
 
-function highlighted(text: string, spans: string[]) {
+export function highlighted(text: string, spans: string[]) {
   const words = spans.filter(Boolean).sort((a, b) => b.length - a.length);
   if (!words.length) return text;
   const escaped = words.map(word => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));

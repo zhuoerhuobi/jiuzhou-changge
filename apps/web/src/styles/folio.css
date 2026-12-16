@@ -110,6 +110,14 @@
 .relation-row > button:hover { background: var(--sheet-deep); }
 .relation-row .portrait-sm { width: 24px; }
 .relation-row .mark-zheng { margin: 0 4px 0 0; }
+.folio-exhibitions { margin: 16px 0; border-block: 1px solid var(--rule); padding: 11px 0; break-inside: avoid; }
+.folio-exhibitions summary { cursor: pointer; color: #285953; font: 700 15px/1.65 var(--font-song); }
+.folio-exhibitions > div { display: flex; gap: 6px 14px; flex-wrap: wrap; margin: 10px 0; }
+.folio-exhibitions > div button { border: none; background: none; color: var(--ink-2); padding: 3px 0; font: 400 14px/1.6 var(--font-song); }
+.folio-exhibitions > div button[aria-pressed=true] { color: var(--zhu); text-decoration: underline; text-underline-offset: 4px; }
+.folio-exhibitions p { margin: 10px 0 6px; color: var(--ink-2); font: 400 15px/1.9 var(--font-song); }
+.folio-exhibitions .text-button { margin-bottom: 5px; padding-block: 5px; }
+.relation-list .relation-summary { margin: 0 4px 13px; color: var(--ink-2); font: 400 var(--text-md)/1.9 var(--font-song); white-space: pre-line; }
 .relation-list .claim-source { margin: 2px 0 10px; }
 .relation-list b { font: 700 var(--text-md) var(--font-song); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .relation-list small { max-width: 190px; font: 400 var(--text-xs)/1.5 var(--font-hei); color: var(--ink-3); text-align: right; }

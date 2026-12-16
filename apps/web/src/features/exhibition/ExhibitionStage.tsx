@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type RefObject } from 'react';
 import type { ObjectTypeRegistry } from '@/lib/catalog';
 import type { ExhibitionScene, ExhibitionView, NextLink } from '@/lib/knowledge';
 import { compactYear } from '@/lib/time';
 import { CrossIcon } from '@/ui/marks';
 import { ExhibitionAudioEngine, probeAudioAvailable, type AudioStatus } from './audio';
 import { useExhibitionScroll, type ScrollScore } from './useExhibitionScroll';
+import { LongformReader } from './LongformReader';
 import { CoverScene } from './scenes/CoverScene';
 import { DeskScene } from './scenes/DeskScene';
 import { JuxtaposeScene } from './scenes/JuxtaposeScene';
@@ -19,7 +20,8 @@ export function buildExtensionContext(view: ExhibitionView, scene: ExhibitionSce
     focusId, activeClaimIds: scene.claimIds, visibleObjectIds: scene.objectIds };
 }
 
-interface StageProps extends ScrollScore {
+export interface StageProps extends ScrollScore {
+  noteOpener: RefObject<((id: string) => void) | null>;
   view: ExhibitionView | null;
   error: boolean;
   mobile: boolean;
@@ -32,7 +34,7 @@ interface StageProps extends ScrollScore {
   onExploreChange: (explore: boolean) => void;
   onCloseFolio: () => void;
   onExit: () => void;
-  onOpenObject: (id: string) => void;
+  onOpenObject: (id: string, year?: number, origin?: string) => void;
   onNextLink: (link: NextLink) => void;
 }
 
@@ -65,6 +67,7 @@ export function ExhibitionStage(props: StageProps) {
     <button className="ex-cta is-secondary" onClick={props.onExit}>‹ 退展</button>
     <p role="status">{props.error ? '特展暂不可读。' : '正在展卷…'}</p>
   </div>;
+  if (props.view.exhibition.continuous) return <LongformReader {...props} view={props.view} />;
   return <Reader {...props} view={props.view} />;
 }
 

@@ -183,7 +183,11 @@ export function createTheaterCanvas(canvas: HTMLCanvasElement, map: LibreMap) {
       }
       const stagger = Math.min(0.10, 0.35 / Math.max(1, active.length - 1));
       const span = 1 - stagger * (active.length - 1);
-      active.forEach((trace, i) => paintRoute(ctx, trace, clamp((p - i * stagger) / span), motion.matches));
+      active.forEach((trace, i) => {
+        const start = trace.route.startAt ?? i * stagger;
+        const end = trace.route.endAt ?? start + span;
+        paintRoute(ctx, trace, clamp((p - start) / (end - start)), motion.matches);
+      });
     },
   };
 }

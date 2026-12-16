@@ -23,6 +23,7 @@ export function topicFootprint(objects: (KnowledgeObject | undefined)[], year: n
 interface Input {
   year: number;
   focusId: string;
+  placement?: MapMark;
   registry: ObjectTypeRegistry | null;
   /** 读专题时的专题树；有它时地图只亮本专题的落点。 */
   topic: TopicView | null;
@@ -36,7 +37,7 @@ interface Input {
  * 地图印记，三种情形取其一：读专题时是本专题节点与例证的落点；
  * 聚焦人物（或其他有经历的对象）时是其经历的编号点，不连线；否则是本年的事件与文明对象。
  */
-export function useMarks({ year, focusId, registry, topic, view, related, events, culture }: Input): MapMark[] {
+export function useMarks({ placement, year, focusId, registry, topic, view, related, events, culture }: Input): MapMark[] {
   return useMemo(() => {
     const sealOf = (type: string) => objectType(registry, type)?.seal;
     if (topic) {
@@ -78,6 +79,7 @@ export function useMarks({ year, focusId, registry, topic, view, related, events
         approximate: feature.properties.precision !== 'exact', selected: id === focusId,
       }];
     });
-    return [...marksOf(events, 'event'), ...marksOf(culture, 'culture')];
-  }, [view, related, events, culture, focusId, registry, year, topic]);
+    const marks = [...marksOf(events, 'event'), ...marksOf(culture, 'culture')];
+    return placement ? [placement, ...marks.filter(m => m.objectId !== placement.objectId)] : marks;
+  }, [view, related, events, culture, focusId, registry, year, topic, placement]);
 }

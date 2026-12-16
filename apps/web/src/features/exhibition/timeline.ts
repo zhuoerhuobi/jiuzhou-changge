@@ -1,4 +1,4 @@
-import { covers, type ExhibitionScene, type ExhibitionView, type HighlightPolity, type MapScene } from '@/lib/knowledge';
+import { covers, type ExhibitionScene, type ExhibitionView, type HighlightPolity, type MapCameraSpec, type MapScene } from '@/lib/knowledge';
 import type { MapTheaterPin, MapTheaterRoute } from '@/features/map/HistoryMap';
 
 export interface SceneCamera {
@@ -16,6 +16,8 @@ export interface SceneBeatMeta {
   displayYear: number;
   mapYear: number;
   camera: SceneCamera;
+  startCamera?: SceneCamera;
+  mobileCamera?: SceneCamera;
   routes: MapTheaterRoute[];
   echoRoutes: MapTheaterRoute[];
   pins: MapTheaterPin[];
@@ -24,8 +26,8 @@ export interface SceneBeatMeta {
   autoPlayMs: number;
 }
 
-function scriptedCamera(scene: MapScene): SceneCamera {
-  const { bounds, center, zoom, maxZoom } = scene.camera;
+function scriptedCamera(scene: MapScene, spec: MapCameraSpec = scene.camera): SceneCamera {
+  const { bounds, center, zoom, maxZoom } = spec;
   return { key: scene.id, bounds: bounds ?? undefined, center: center ?? undefined, zoom: zoom ?? undefined, maxZoom: maxZoom ?? undefined };
 }
 
@@ -58,7 +60,8 @@ export function compileExhibitionTimeline(view: ExhibitionView): SceneBeatMeta[]
       for (const route of scene.routes) {
         const points = route.waypoints.map(id => point(id, scene.year));
         if (points.length < 2 || !points.every(p => p !== null)) continue;
-        routes.push({ id: route.id, points, curve: route.curve, label: route.label, style: route.style, order: route.order, color: colors[route.colorRole] });
+        routes.push({ id: route.id, points, curve: route.curve, label: route.label, style: route.style, order: route.order,
+          ...(view.exhibition.continuous && { startAt: route.startAt, endAt: route.endAt }), color: colors[route.colorRole] });
       }
       routes.sort((a, b) => a.order - b.order);
       echoRoutes = previousRoutes;
@@ -78,7 +81,9 @@ export function compileExhibitionTimeline(view: ExhibitionView): SceneBeatMeta[]
     }
     return {
       index, scene, act: scene.act || '正文', displayYear: scene.year ?? mapYear, mapYear, camera,
-      routes, echoRoutes, pins, highlightPolities: lastMap?.highlightPolities ?? [],
+      startCamera: scene.kind === 'map' && scene.startCamera ? scriptedCamera(scene, scene.startCamera) : undefined,
+      mobileCamera: scene.kind === 'map' && scene.mobileCamera ? scriptedCamera(scene, scene.mobileCamera) : undefined,
+      routes, echoRoutes: view.exhibition.continuous ? [] : echoRoutes, pins, highlightPolities: lastMap?.highlightPolities ?? [],
       dimOtherPolities: lastMap?.dimOtherPolities ?? false,
       autoPlayMs: 1000 * (scene.readingSeconds ?? Math.max(12, Math.ceil(((scene.lead?.length || 0) + scene.text.length) / 5))),
     };

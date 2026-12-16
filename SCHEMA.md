@@ -73,7 +73,7 @@ HistoricalObject ── type → 对象类型登记表（data/object-types.json�
 
 ObjectDescription → 对象 + 概述（整理文字 + 所据主张）
 Topic → 研究问题 + 口径说明 + 对象 + 分节（整理文字 + 所据主张）和 / 或专题树节点
-Exhibition → 分幕；五种标准景别（cover / map / portraits / desk / juxtapose）引用库内对象、坐标、主张与证据
+Exhibition → 分卷、场景与段落，引用库内对象、关系、坐标、主张、证据与图像
 Media → 对象的本地/持久化资源图片或外部图文链接：来源页、说明与许可
 ```
 
@@ -82,10 +82,10 @@ Media → 对象的本地/持久化资源图片或外部图文链接：来源页
 | HistoricalObject | 稳定 id、type、名称与分时期名称、外部标识、存续时间、空间足迹、主张 |
 | Footprint | point（经纬度）或 region/route（geometryRef 指向图层记录）；exact / approximate / schematic；需有主张或来源 |
 | Claim | statement、kind、subjectId，可选 property/value（文本、数值与单位、时间、对象）、relatedIds、validTime、certainty、reviewStatus |
-| Relation | relationType、fromId、toId、validTime、claimIds（至少一条）；participated 可另带 participation |
+| Relation | relationType、fromId、toId、validTime、claimIds（至少一条）、可选的 summary，participated 可另带 participation |
 | Evidence / Edition / Source | 证据定位到卷、篇、页与版本；来源与版本分别登记权利 |
 | ObjectDescription | objectId、text、claimIds（至少一条）、passages（所据篇章：editionId + 卷与篇名）、authoring；`text` 为多段白话叙述（空行分段，长文支持 `### 小标题`、`> 引文` 与 `**加粗**`；首段须为纯叙述句，供扉页“一人/一事”提取首句）；`claimIds` 作为核心事实锚点，不要求与正文逐句对应 |
-| Topic / Exhibition | 专题与特展，引用对象、主张与证据；专题可带分节文章、专题树或两者；特展由五种标准景别组成沉浸剧场；`authoring` 记录整理方法与是否由 AI 辅助 |
+| Topic / Exhibition | 专题与特展，引用对象、主张与证据；专题可带分节文章、专题树或两者；特展按 scenes 顺序或分卷连读；`authoring` 记录整理方法与是否由 AI 辅助 |
 | Media | objectId、kind、file、sourceUrl、pageUrl、caption、creator、license、primary、sourceId；有 file 的是本地/持久化资源图片（含仓库预置与在线上传），没有的是外部链接 |
 
 **类型登记表**列出对象类型（id、名称、单字类型印、时间形态、空间形态、常用属性）与关系类型（名称、反向名称、允许的起止类型、是否对称）。新增类型只改登记表，接口校验 id 与类型印唯一、属性和关系引用的类型都已登记。首批对象类型：
@@ -126,6 +126,18 @@ Topic 字段：title、researchQuestion、summary、scope（地域、年代与�
 - `peers` 仅用于人物。每项的 `events` 列出双方各有 `participated` 关系的同一事件，格式为 `{id, name, claimIds}`，保留两端关系引用的主张并去重。共同涉及一事不能推断二人曾见面或同属一方。
 
 页面用 `focus=A&with=B` 表示一份对读，按两端的直接关系、共同事件、概述摘句组成，任一类存在即可打开。`focus=A&at=B` 表示展开 A 的正文并定位到 B。两种链接仍保留年份、透镜和地图视角。随附的对读小记由 Gemini 依据修订 540 的概述与相关记载整理，保存在 `apps/web/src/features/folio/stories.ts`，仅作阅读层文案。
+
+## 特展与卷宗
+
+`Relation.summary` 是可空的关系简述，提供时须含非空白字符。卷宗、对读页和引用这条关系的特展共读该字段，依据仍由关系的 `claimIds` 提供。在线修订与资料包导入均校验受影响的特展。若展文仍引用某条关系，不能清空其简述、删除关系或将其改到无关对象上。
+
+`Exhibition.continuous` 默认为 false。旧特展按既有方式读取 cover、map、portraits、desk 和 juxtapose。连读特展首项为 cover，正文按 act 分卷，使用 map、portraits 和 plate。标题用于目录，text 用空行分段。查询列表也返回 continuous，acts 和 readingMinutes 用于大厅。
+
+- 各段的 `formerIds` 可承接旧链接，全展的 id 与 formerIds 不可重复。`nextDate` 可在同一场景内更换纪年。paragraph 从零计，须指向第二段或以后的实际段落，year 是页面纪年，label 是题签文字。
+- `notes` 的每项以 objectId 指向唯一对象，aliases 列出原文中的别称，relatedIds 指向可继续阅读的对象，claimIds 指向这条注释的依据。text 与 relationId 必须提供一项且只能提供一项。使用 relationId 时，当前对象必须是这条关系的一端。连读模式中的绣像与地图标记都须有相应注释。cases 可附至多两组史料异文，条目引用的 evidenceId 必须属于对应的 claimId。
+- map 的 camera 是终点。可指定同结构的 startCamera 和 mobileCamera，分别给出起点和窄屏终点。路线的 startAt 和 endAt 是段内进度，满足 `0 ≤ startAt < endAt ≤ 1`，默认覆盖整段。坐标依旧来自相应年代的点位，缺省年代的点可用作地望。
+- plate 供连读特展使用。在 heroMedia、mediaId、lines 中选择一种图版。heroMedia 沿用引首画资源路径，mediaId 要求馆藏图片有文件且属于 focusId。移录的 lines 每行有 text，可选 label 和原句中的 highlight。提供移录时必填 byline，可附 heading。verse 复用 StageQuote 的原文、claimId 和 sourceLabel。
+- 卷宗返回 `exhibitions` 数组，按已发布展文中的出场次序提供 exhibitionId、title、sceneId、heading、year、yearLabel、text。关系简述按请求时的记录读取，展览草稿不出现在卷宗中。没有相应条目时返回空数组。
 
 ## 历代年表
 
@@ -247,7 +259,7 @@ User 为 `{id, username, displayName, role: admin|editor, active, createdAt, upd
 | GET /api/v1/variants?start=1271&end=1368 | 年代与闭区间相交、且有 certainty 为 disputed 的主张的对象，按年代、对象 ID 排列：`{items: [{subject: ObjectSummary, groups: [{property, claims}]}], total, limit, offset, evidence, editions, sources}`。同一属性的主张归成一组，没有属性的归入 property 为 null 的一组；evidence、editions、sources 只含本页主张所引的记录。对象按自身的起讫年归位，没有时按本库记录覆盖的年份，再没有则取最早的相关对象自身年代的中点，全无年代的不返回。limit 1—100（默认30）、offset 从0起 |
 | GET /api/v1/objects/resolve?layer=atlas&recordId=hvd_112264 | 将现有地图记录解析为稳定对象；layer 为 territories/china-divisions/atlas |
 | GET /api/v1/objects/{id} | 对象本体，含分期名称、足迹与主张 ID |
-| GET /api/v1/objects/{id}/dossier | 结构化卷宗，含对象、概述、全部主张、证据、版本、来源及 reading |
+| GET /api/v1/objects/{id}/dossier | 结构化卷宗，含对象、概述、全部主张、证据、版本、来源、reading 与已发布的特展条目 exhibitions |
 | GET /api/v1/objects/{id}/relations | 双向关系与邻接对象，year、relationType、limit、offset 可选。limit 为 1 至 200，默认 30 |
 | GET /api/v1/objects/{id}/map-records | 分页列出原始地图记录；year、limit、offset 可选，不含几何 |
 | GET /api/v1/claims?start=1351&end=1398&types=person&properties=birth,death&certainty=disputed | 按主张自身年代（时间值，否则 validTime）与区间相交、主题对象类型、属性和确定程度筛选；条件均可选，指定年代时未知时间不返回；返回 `{claim, subject, startYear, endYear}` 分页 |
@@ -261,8 +273,8 @@ User 为 `{id, username, displayName, role: admin|editor, active, createdAt, upd
 | GET /api/v1/sources/{id} | 当前知识索引中的来源快照 |
 | GET /api/v1/topics | 全部专题（不展开），另附 nodeCount、startYear、endYear（由节点纪年推出，可空）；按 order 排列，未设 order 的按 year 排在后面 |
 | GET /api/v1/topics/{id} | 专题及其节点纪年（`years`，节点 ID → 页面纪年或 null）、所引对象与例证对象、树内的演变 / 影响关系与例证关系、所引主张与追溯链、图片（`media`），以及 `alsoIn`（对象 ID → 收录它的其他专题与节点） |
-| GET /api/v1/exhibitions | 已发布特展列表（已登录用户传 `include_drafts=true` 可含草稿） |
-| GET /api/v1/exhibitions/{id} | 特展及其全量分幕引用的对象、主张、证据、版本、来源、媒体与关系 |
+| GET /api/v1/exhibitions | 已发布特展列表，含 continuous 与 acts（已登录用户传 `include_drafts=true` 可含草稿） |
+| GET /api/v1/exhibitions/{id} | 特展及场景、随文注释和异文引用的对象、主张、证据、版本、来源、媒体与关系 |
 | GET /docs | FastAPI 交互式接口文档 |
 
 对象 `year` 筛选表示该年有已收录时间记录，`start`/`end` 表示区间内有这类记录（须成对给出，不可与 year 同用），均不宣称完整存续；对象有生年或卒年主张时，其时间记录先按生卒年裁剪，生前身后的称号、追赠等记录不使对象匹配生卒年以外的年份；未知时间不匹配年份筛选，未限定 year 时仍可查询。`bbox=west,south,east,north` 是视野相交筛选，不是点在历史疆域内的精确判定；与 year 同用时必须同一条足迹同时匹配时空。来源筛选表示对象含该来源的引用。未知对象返回 404，非法筛选返回 422，未导入、损坏或表结构版本不符的数据库返回 503。地图和知识查询共用此数据库，不回退到仓库文件。

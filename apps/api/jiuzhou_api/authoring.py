@@ -79,6 +79,7 @@ class RelationInput(Contract):
     valid_time: HistoricalTime | None = None
     claim_ids: list[Identifier] = Field(min_length=1)
     participation: Participation | None = None
+    summary: str | None = Field(default=None, min_length=1, pattern=r"\S")
 
 
 class DescriptionInput(Contract):
@@ -313,8 +314,12 @@ def save_editing(data: EditorSave, access: tuple, *, creating: bool) -> dict[str
     claims = {item.id for item in collections["claims"]}
     if any(item.claim_id not in claims for item in collections["evidence"]):
         raise HTTPException(422, "出处须属于当前对象的记载。")
+    shared = {key for kind, key in removed}
+    shared.update(record_id for kind, record_id in pending
+                  if kind in {"relations", "media", "evidence"} and originals[kind, record_id])
     bundle = KnowledgeBundle(
         objects=[pending["objects", ident]], **collections,
+        exhibitions=[resolve("exhibitions", key) for key in store.exhibitions_using(shared)],
         sources=[item for (kind, _), item in pending.items() if kind == "sources"],
         editions=[item for (kind, _), item in pending.items() if kind == "editions"],
     )
