@@ -168,8 +168,10 @@ export function App() {
     if (continuous) {
       if (mapExplore) return { left: 40, right: 40, top: 84, bottom: 90 };
       const edge = Math.round(Math.min(viewport.width * .055, 108));
-      return compactArt ? { left: 34, right: 34, top: 23, bottom: 65 }
-        : { left: edge + 35, right: edge, top: Math.min(104, Math.round(viewport.height * .21)), bottom: Math.min(123, Math.round(viewport.height * .24)) };
+      if (compactArt) return { left: 39, right: 39, top: viewport.height <= 650 ? 86 : 117, bottom: viewport.height <= 650 ? 88 : 112 };
+      const short = viewport.height <= 540;
+      return { left: Math.round(viewport.width * .235), right: edge, top: short ? 44 : 100,
+        bottom: Math.round(viewport.height * (short ? .44 : .355)) };
     }
     if (exhibitionActive) {
       if (viewport.width < 800) return { left: 36, right: 36, top: 36, bottom: 66 };

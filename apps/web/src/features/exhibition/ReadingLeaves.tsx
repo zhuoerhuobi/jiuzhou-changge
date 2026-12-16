@@ -1,64 +1,9 @@
-import { memo, type ReactNode } from 'react';
-import type { ExhibitionScene, ExhibitionView, PlateScene } from '@/lib/knowledge';
-import { portraitUrl } from '@/lib/portraits';
-import { ExpandIcon } from '@/ui/marks';
-import { LivingPainting } from './LivingPainting';
+import type { ReactNode } from 'react';
+import type { ExhibitionScene } from '@/lib/knowledge';
 import type { Sheet } from './ReadingSheet';
+import type { Gallery } from './GalleryParts';
 
 type Open = (sheet: Sheet) => void;
-interface Context { view: ExhibitionView; open: Open }
-
-function SourceLeaf({ scene }: { scene: PlateScene }) {
-  const longest = Math.max(...scene.lines.map(line => line.text.length));
-  return <figure className={'lf-leaf' + (longest >= 14 ? ' lf-dense' : '')}>
-    <div>
-      {scene.heading && <b>{scene.heading}</b>}
-      {scene.lines.map(({ label, text, highlight }, i) => {
-        const start = highlight ? text.indexOf(highlight) : -1;
-        return <div className="lf-line" key={i}>
-          {label && <small>{label}</small>}
-          <p>{highlight && start >= 0
-            ? <>{text.slice(0, start)}<em>{highlight}</em>{text.slice(start + highlight.length)}</>
-            : text}</p>
-        </div>;
-      })}
-      <figcaption>{scene.byline}</figcaption>
-    </div>
-  </figure>;
-}
-
-export function Illustration({ view, scene, open, paused, moving }: Context & {
-  scene: ExhibitionScene; paused: boolean; moving: boolean;
-}) {
-  if (scene.heroMedia) return <LivingPainting src={scene.heroMedia} paused={paused} moving={moving} />;
-  if (scene.kind === 'portraits') return <div className="lf-pane">
-    <div className="lf-group">{scene.figures.map(person => {
-      const name = view.objects.find(o => o.id === person.objectId)?.name;
-      return <button key={person.objectId} className="lf-figure"
-        onClick={() => open({ kind: 'object', scene, id: person.objectId })}>
-        <span><img src={portraitUrl(person.objectId)} alt="" width={300} height={400} /></span>
-        <b>{name}</b><small>{person.roleTag}</small>
-      </button>;
-    })}</div>
-  </div>;
-  if (scene.kind !== 'plate') return null;
-  const media = view.media.find(item => item.id === scene.mediaId);
-  return <div className="lf-pane">
-    {scene.lines.length > 0 && <SourceLeaf scene={scene} />}
-    {media?.file && <figure className="lf-manuscript">
-      <button onClick={() => open({ kind: 'scan', scene })} aria-label="放大手稿">
-        <img src={'/' + media.file} alt={media.caption} width={1600} height={1198} />
-        <span><ExpandIcon /> 放大手稿</span>
-      </button>
-      <figcaption>{media.caption}　<a href={media.pageUrl} target="_blank" rel="noreferrer">{media.license} ↗</a></figcaption>
-    </figure>}
-  </div>;
-}
-
-export function atDate(scene: ExhibitionScene, later: boolean): ExhibitionScene {
-  return scene.nextDate && later
-    ? { ...scene, year: scene.nextDate.year, yearLabel: scene.nextDate.label } : scene;
-}
 
 function prose(text: string, scene: ExhibitionScene, names: Map<string, string>, seen: Set<string>, open: Open) {
   const terms = new Map<string, string>();
@@ -92,34 +37,13 @@ function prose(text: string, scene: ExhibitionScene, names: Map<string, string>,
   return pieces;
 }
 
-/** The entire volume stays in the DOM for find, copy, keyboard and native scrolling. */
-export const ReadingLeaves = memo(function ReadingLeaves({ view, open, go, finish }: Context & {
-  go: (index: number) => void; finish: () => void;
-}) {
-  const { scenes, title } = view.exhibition;
-  const names = new Map(view.objects.map(o => [o.id, o.name]));
-  const seen = new Set<string>();
-  return <>{scenes.map((scene, i) => {
-    const first = i === 0, last = i === scenes.length - 1;
-    const chapter = first || scene.act !== scenes[i - 1].act;
-    const [volume, heading] = (scene.act || '').split(' · ');
-    if (chapter) seen.clear();
-    return <section key={scene.id} data-section={scene.id} aria-label={scene.title}
-      className={'lf-section' + (first ? ' lf-first' : chapter ? ' lf-chapter' : last ? ' lf-last' : '')}>
-      {chapter && <header>
-        <div className="lf-kicker">{first ? volume + '　' + heading : volume}</div>
-        {first ? <h1>{title}</h1> : <h2>{heading}</h2>}
-      </header>}
-      {scene.text.split(/\n\n/).map((p, j) => <p key={j} data-paragraph={j}>{prose(p, atDate(scene, !!scene.nextDate && j >= scene.nextDate.paragraph), names, seen, open)}</p>)}
-      {scene.kind === 'plate' && scene.verse && <figure className="lf-verse">
-        <blockquote>{scene.verse.text.split(/(?<=，)/).map(line => <span key={line}>{line}</span>)}</blockquote>
-        <figcaption>{prose(scene.verse.sourceLabel, scene, names, new Set(), open)}</figcaption>
-      </figure>}
-      {first && <button className="lf-down" onClick={() => go(1)}>向下展卷　↓</button>}
-      {scene.cases.length > 0 && <button className="lf-compare" onClick={() => open({ kind: 'compare', scene })}>
-        查看史料异同　<span>›</span>
-      </button>}
-      {last && <footer><button onClick={() => go(0)}>重返卷首　↑</button><button onClick={finish}>退出特展</button></footer>}
-    </section>;
-  })}</>;
-});
+
+export function Caption({ gallery }: { gallery: Gallery }) {
+  const { cue, names, open } = gallery;
+  const scene = cue.scene;
+  if (cue.title || cue.verse) return null;
+  const when = { ...scene, year: cue.year, yearLabel: cue.date };
+  return <article className="gs-caption" aria-live="polite" aria-atomic="true" aria-label={scene.title} data-section={scene.id} data-part={cue.part}>
+    <p key={cue.index}>{prose(cue.text, when, names, new Set(), open)}</p>
+  </article>;
+}

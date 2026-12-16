@@ -179,6 +179,8 @@ function placeCityLabels(map: Map, pins: Iterable<Marker>) {
       return true;
     }) ?? choices[0];
     const pin = label.parentElement!;
+    // A travelling shot may take an entire settlement off screen. Never strand its label on the edge.
+    pin.parentElement!.classList.toggle('is-offsheet', x < 5 || y < 5 || x > width - 5 || y > height - 5);
     pin.style.setProperty('--leader-length', Math.hypot(dx, dy) + 'px');
     pin.style.setProperty('--leader-angle', Math.atan2(dy, dx) + 'rad');
     label.style.transform = `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px))`;
@@ -774,29 +776,46 @@ export function HistoryMap(props: Props) {
   useLayoutEffect(() => {
     const map = mapRef.current;
     const shot = latest.current.theater?.camera;
-    if (!map || !ready || !shot || (!shot.bounds && !shot.center) || latest.current.theater?.interactive || !map.getContainer().clientWidth || !map.getContainer().clientHeight) return;
+    if (!map || !ready || !shot || (!shot.bounds && !shot.center) ||
+      !map.getContainer().clientWidth || !map.getContainer().clientHeight) return;
     const target = shot.bounds
       ? map.cameraForBounds(shot.bounds, { padding: latest.current.theater?.cameraPadding, maxZoom: shot.maxZoom ?? map.getMaxZoom() })
       : shot;
     if (!target?.center || target.zoom == null) return;
     const center = LngLat.convert(target.center);
     const zoom = Math.max(map.getMinZoom(), target.zoom);
+    if (latest.current.theater?.interactive) {
+      if (latest.current.theater.continuous) map.jumpTo({ center, zoom }, { atlasCamera: true });
+      return;
+    }
     if (latest.current.theater?.continuous) {
       // 只在读者滚动时调整镜头。地图自身的 render 和 move 只重投影墨迹。
+      const frames = shot.travel?.flatMap(({ at, bounds }) => {
+        const frame = map.cameraForBounds(bounds, { padding: pad, maxZoom: shot.maxZoom ?? 7.7 });
+        return frame?.center && frame.zoom != null ? [{ at, center: LngLat.convert(frame.center), zoom: frame.zoom }] : [];
+      });
       const spec = latest.current.theater.startCamera;
       const start = spec?.bounds
         ? map.cameraForBounds(spec.bounds, { padding: pad, maxZoom: spec.maxZoom ?? map.getMaxZoom() })
         : spec;
       const from = start?.center ? LngLat.convert(start.center) : center;
       const z = Math.max(map.getMinZoom(), start?.zoom ?? zoom);
+      const path = frames?.length ? frames : [{ at: 0, center: from, zoom: z }];
+      const end = path.at(-1)!;
+      if (end.at < 1) path.push(end.at > .8 ? { ...end, at: 1 } : { at: 1, center, zoom });
       let last = -1;
       const follow = () => {
         const progress = latest.current.theater?.routeProgressRef.current ?? 0;
-        const p = reducedMotion() ? 1 : progress * progress * (3 - 2 * progress);
-        if (last === p) return;
-        last = p;
-        map.jumpTo({ center: [from.lng + (center.lng - from.lng) * p, from.lat + (center.lat - from.lat) * p],
-          zoom: z + (zoom - z) * p }, { atlasCamera: true });
+        const at = reducedMotion() ? -2 : progress;
+        if (last === at) return;
+        last = at;
+        if (at < 0) { map.jumpTo({ center, zoom }, { atlasCamera: true }); return; }
+        const next = path.findIndex((frame, i) => i > 0 && frame.at >= at);
+        const a = path[next - 1], b = path[next];
+        const u = (at - a.at) / (b.at - a.at);
+        const p = u * u * (3 - 2 * u);
+        map.jumpTo({ center: [a.center.lng + (b.center.lng - a.center.lng) * p,
+          a.center.lat + (b.center.lat - a.center.lat) * p], zoom: a.zoom + (b.zoom - a.zoom) * p }, { atlasCamera: true });
       };
       scrubCamera.current = follow;
       follow();
