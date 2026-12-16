@@ -17,6 +17,7 @@ import './styles/reading.css';
 import './styles/pages.css';
 import './styles/culture.css';
 import './styles/exhibition.css';
+import './styles/longform.css';
 import './styles/cover.css';
 import './styles/design.css';
 import './styles/authoring.css';

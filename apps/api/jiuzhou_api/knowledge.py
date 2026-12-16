@@ -147,11 +147,11 @@ class KnowledgeBundle(Contract):
         evidence = index(self.evidence, "evidence")
         maps = index(self.map_records, "map record")
         batches = index(self.batches, "batch")
-        index(self.relations, "relation")
+        relations = index(self.relations, "relation")
         topics = index(self.topics, "topic")
         exhibitions = index(self.exhibitions, "exhibition")
         index(self.descriptions, "description")
-        index(self.media, "media")
+        media = index(self.media, "media")
         types = {item.id: item for item in registry.types}
         relation_types = {item.id: item for item in registry.relation_types}
 
@@ -287,9 +287,10 @@ class KnowledgeBundle(Contract):
             seen_scenes: set[str] = set()
             for scene in exhibition.scenes:
                 context = f"{exhibition.id}/{scene.id}"
-                if scene.id in seen_scenes:
-                    raise ValueError(f"{exhibition.id}: duplicate scene identifier {scene.id}")
-                seen_scenes.add(scene.id)
+                for key in [scene.id, *scene.former_ids]:
+                    if key in seen_scenes:
+                        raise ValueError(f"{exhibition.id}: duplicate scene identifier {key}")
+                    seen_scenes.add(key)
                 cue = scene.audio_cue
                 if cue and cue.track_id and cue.track_id not in track_ids:
                     raise ValueError(f"{context}: unknown audioCue trackId {cue.track_id}")
@@ -297,7 +298,39 @@ class KnowledgeBundle(Contract):
                     require(ident, objects, context)
                 for ident in scene.claim_ids:
                     require(ident, claims, context)
-                if scene.kind == "cover":
+                noted: set[str] = set()
+                for note in scene.notes:
+                    if note.object_id in noted:
+                        raise ValueError(f"{context}: duplicate note for {note.object_id}")
+                    noted.add(note.object_id)
+                    require(note.object_id, objects, context)
+                    for target in note.related_ids:
+                        require(target, objects, context)
+                    for cid in note.claim_ids:
+                        require(cid, claims, context)
+                    if note.relation_id:
+                        link = require(note.relation_id, relations, context)
+                        if note.object_id not in {link.from_id, link.to_id} or not link.summary:
+                            raise ValueError(f"{context}: invalid note relation {link.id}")
+                for case in scene.cases:
+                    for entry in case.entries:
+                        ectx = f"{context}/{case.id}/{entry.id}"
+                        require(entry.claim_id, claims, ectx)
+                        if entry.evidence_id:
+                            ev = require(entry.evidence_id, evidence, ectx)
+                            if ev.claim_id != entry.claim_id:
+                                raise ValueError(
+                                    f"{ectx}: evidence {entry.evidence_id} "
+                                    f"does not belong to {entry.claim_id}",
+                                )
+                if scene.kind == "plate":
+                    if scene.media_id:
+                        plate = require(scene.media_id, media, context)
+                        if not plate.file or plate.object_id != scene.focus_id:
+                            raise ValueError(f"{context}: invalid plate image {plate.id}")
+                    if scene.verse:
+                        require(scene.verse.claim_id, claims, context)
+                elif scene.kind == "cover":
                     for ident in scene.cast_ids:
                         require(ident, objects, context)
                 elif scene.kind == "map":
@@ -343,17 +376,6 @@ class KnowledgeBundle(Contract):
                 elif scene.kind == "desk":
                     for wid in scene.witness_ids:
                         require(wid, objects, context)
-                    for case in scene.cases:
-                        for entry in case.entries:
-                            ectx = f"{context}/{case.id}/{entry.id}"
-                            require(entry.claim_id, claims, ectx)
-                            if entry.evidence_id:
-                                ev = require(entry.evidence_id, evidence, ectx)
-                                if ev.claim_id != entry.claim_id:
-                                    raise ValueError(
-                                        f"{ectx}: evidence {entry.evidence_id} "
-                                        f"does not belong to {entry.claim_id}",
-                                    )
                 elif scene.kind == "juxtapose":
                     for col in scene.columns:
                         for pid in col.portrait_ids:

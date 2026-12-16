@@ -107,6 +107,16 @@ class TopicPlacement(Contract):
     via: str | None = None
 
 
+class ExhibitionPlacement(Contract):
+    exhibition_id: str
+    title: str
+    scene_id: str
+    heading: str
+    year: int | None = None
+    year_label: str | None = None
+    text: str
+
+
 class Dossier(Contract):
     object: HistoricalObject
     reading: Reading
@@ -117,6 +127,7 @@ class Dossier(Contract):
     references: list[HistoricalObject] = []
     description: ObjectDescription | None = None
     topics: list[TopicPlacement] = []
+    exhibitions: list[ExhibitionPlacement] = []
     media: list[Media] = []
 
 
@@ -457,6 +468,7 @@ class FeaturedObjectRef(Contract):
 
 
 class ExhibitionListing(Contract):
+    continuous: bool = False
     id: str
     title: str
     subtitle: str

@@ -2,6 +2,8 @@ import { useState } from 'react';
 import type { ExhibitionGenre, ExhibitionListing, ExhibitionView } from '@/lib/knowledge';
 import { compactYear } from '@/lib/time';
 import { CrossIcon, RedSeal } from '@/ui/marks';
+import { LivingPainting } from './LivingPainting';
+import { lastSpot } from './useLongform';
 import { sealOrder } from './scenes/SceneParts';
 
 const genreLabels: Record<ExhibitionGenre, string> = {
@@ -13,7 +15,7 @@ export function ExhibitionHall({ exhibitions, view, error, resume, onEnterExhibi
   view: ExhibitionView | null;
   error: boolean;
   resume?: string;
-  onEnterExhibition: (id: string, autoPlay?: boolean, scene?: string) => void;
+  onEnterExhibition: (id: string, autoPlay?: boolean, scene?: string, resume?: boolean) => void;
   onClose: () => void;
 }) {
   const [genre, setGenre] = useState<ExhibitionGenre | 'all'>('all');
@@ -21,8 +23,9 @@ export function ExhibitionHall({ exhibitions, view, error, resume, onEnterExhibi
   const single = exhibitions?.length === 1 ? exhibitions[0] : null;
   const [title, sub] = single?.title.split('：') || [];
   const scenes = view?.exhibition.id === single?.id ? view?.exhibition.scenes : undefined;
-  const bookmark = scenes?.find(scene => scene.id === resume);
-  const chapters = scenes?.filter((s, i) => s.kind !== 'cover' && !(s.kind === 'juxtapose' && s.mode === 'coda')
+  const place = view?.exhibition.continuous && lastSpot(view.exhibition);
+  const bookmark = scenes?.find(scene => scene.id === (place ? place.scene : resume));
+  const chapters = scenes?.filter((s, i) => (single?.continuous || s.kind !== 'cover') && !(s.kind === 'juxtapose' && s.mode === 'coda')
     && s.act && s.act !== scenes[i - 1]?.act) ?? [];
   const actions = (id: string) => <div className="ex-actions">
     <button className="ex-cta" onClick={() => onEnterExhibition(id)}>{id === 'ex-tang-anshi-rebellion' ? '展卷入长安' : '展卷观展'} <span aria-hidden="true">›</span></button>
@@ -41,18 +44,19 @@ export function ExhibitionHall({ exhibitions, view, error, resume, onEnterExhibi
     {!exhibitions && <p role="status">{error ? '特展目录暂不可读。' : '正在展卷…'}</p>}
     {exhibitions?.length === 0 && <p>本库尚未收录已发布特展。</p>}
     {single ? <>
-      <article className="ex-hall-book">
-        {single.coverImage && <img className="ex-painting" alt="" fetchPriority="high" src={'/' + single.coverImage} />}
+      <article className={single.continuous ? "ex-hall-book lf-hall" : "ex-hall-book"}>
+        {single.coverImage && single.continuous ? <LivingPainting src={single.coverImage} /> : single.coverImage && <img className="ex-painting" alt="" fetchPriority="high" src={'/' + single.coverImage} />}
         <div className="ex-hall-copy">
           <p className="ex-period">{single.reviewStatus !== 'published' ? '草稿 · ' : ''}{single.eraLabel}
             <i />{compactYear(single.yearStart)} — {compactYear(single.yearEnd)}</p>
           <h2>{title}<RedSeal chars={sealOrder(single.theme.sealText)} label={single.theme.sealText} /></h2>
           {sub && <p className="ex-deck">{sub}</p>}
+          {single.continuous ? <p className="lf-opening">{single.researchQuestion}</p> :
           <p className="ex-question">{single.researchQuestion.split(/(?<=，)/).map((phrase, i) =>
-            <span className="ex-phrase" key={i}>{phrase}</span>)}</p>
+            <span className="ex-phrase" key={i}>{phrase}</span>)}</p>}
           <div className="ex-hall-start">{actions(single.id)}
-            <small>{single.sceneCount} 幕 · 约 {single.readingMinutes} 分钟</small>
-            {bookmark && <button className="ex-resume" onClick={() => onEnterExhibition(single.id, false, bookmark.id)}>
+            <small>{single.continuous ? single.acts.length + ' 卷' : single.sceneCount + ' 幕'} · 约 {single.readingMinutes} 分钟</small>
+            {bookmark && <button className="ex-resume" onClick={() => onEnterExhibition(single.id, false, bookmark.id, true)}>
               接着上次读 <b>{bookmark.title}</b> <span aria-hidden="true">›</span>
             </button>}
           </div>

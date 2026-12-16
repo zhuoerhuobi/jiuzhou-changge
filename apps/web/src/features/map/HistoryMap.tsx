@@ -143,6 +143,7 @@ const mapStyle: StyleSpecification = {
 export interface MapMark { key: string; objectId: string; lngLat: [number, number]; kind: 'event' | 'trace' | 'culture'; label: string; note?: string; order?: number; seal?: string; faint?: boolean; approximate: boolean; selected: boolean }
 
 export interface MapTheaterRoute {
+  startAt?: number; endAt?: number;
   id: string; label: string; points: [number, number][]; curve: 'straight' | 'arc_left' | 'arc_right';
   style: 'advance' | 'retreat' | 'expedition' | 'envoy'; color: string; order: number;
 }
@@ -150,9 +151,45 @@ export interface MapTheaterPin {
   key: string; objectId: string; lngLat: [number, number]; style: 'portrait' | 'event' | 'city';
   label: string; sublabel?: string; location?: string; emphasis: 'primary' | 'secondary';
 }
+/** Keep city seals on their coordinates, even when their labels need to move. */
+function placeCityLabels(map: Map, pins: Iterable<Marker>) {
+  const { clientWidth: width, clientHeight: height } = map.getContainer();
+  const entries = Array.from(pins, pin => {
+    const { x, y } = map.project(pin.getLngLat());
+    const label = pin.getElement().querySelector<HTMLElement>('.theater-pin-name')!;
+    return { x, y, label, hw: label.offsetWidth / 2, hh: label.offsetHeight / 2 };
+  });
+  const used = entries.map(({ x, y }) => [x - 10, y - 10, x + 10, y + 10]);
+  const bottom = height - (height < 500 ? 48 : 100);
+  for (const { x, y, hw, hh, label } of entries) {
+    const a = hw + 14, b = hh + 14;
+    // 当两座城相距不足一个地名宽度时，先往两侧排，名下仍有落点。
+    const neighbor = entries.find(p => p.label !== label && Math.abs(p.y - y) < b && Math.abs(p.x - x) < a + p.hw);
+    const side = neighbor && neighbor.x > x ? -a : a;
+    const choices = [
+      ...(neighbor ? [[side, 0], [side, b], [side, -b]] : []),
+      [0, b], [0, -b], [a, 0], [-a, 0], [a, b], [-a, b], [a, -b], [-a, -b],
+      [0, 2.5 * b], [0, -2.5 * b], [a, 2.5 * b], [-a, 2.5 * b], [a, -2.5 * b], [-a, -2.5 * b],
+    ];
+    const [dx, dy] = choices.find(([ox, oy]) => {
+      const l = x + ox - hw - 2, r = x + ox + hw + 2, t = y + oy - hh - 2, d = y + oy + hh + 2;
+      if (l < 2 || r > width - 2 || t < 2 || d > bottom || used.some(([left, top, right, end]) =>
+        r > left && l < right && t < end && d > top)) return false;
+      used.push([l, t, r, d]);
+      return true;
+    }) ?? choices[0];
+    const pin = label.parentElement!;
+    pin.style.setProperty('--leader-length', Math.hypot(dx, dy) + 'px');
+    pin.style.setProperty('--leader-angle', Math.atan2(dy, dx) + 'rad');
+    label.style.transform = `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px))`;
+  }
+}
+
 export interface MapTheaterPolity { objectId: string; role: 'primary' | 'ally' | 'rival'; colorOverride?: string | null }
 export interface MapTheaterOverlay {
   camera?: SceneCamera;
+  startCamera?: SceneCamera;
+  continuous?: boolean;
   cameraPadding?: Props['padding'];
   interactive?: boolean;
   routeProgressRef: RefObject<number>;
@@ -220,6 +257,7 @@ export function HistoryMap(props: Props) {
   const { places, territories, divisions, selected, selectedTerritory, selectedDivision, camera, regionBounds, showPlaces, showTerritories, showDivisions, hasVisibleDivisions, focusRequest, theater } = props;
   const container = useRef<HTMLDivElement>(null);
   const inkCanvas = useRef<HTMLCanvasElement>(null);
+  const scrubCamera = useRef<(() => void) | null>(null);
   const drawInk = useRef<(() => void) | null>(null);
   const mapRef = useRef<Map | null>(null);
   const wasInTheater = useRef(Boolean(theater));
@@ -395,7 +433,7 @@ export function HistoryMap(props: Props) {
     const territoriesInteractive = () => latest.current.showTerritories && loadedTerritories.current === latest.current.territories;
     const divisionsInteractive = () => latest.current.showDivisions && loadedDivisions.current === latest.current.divisions;
     const reportVisible = () => {
-      if (!map.getLayer('territory-hit')) return;
+      if (latest.current.theater?.continuous || !map.getLayer('territory-hit')) return;
       const ids = territoriesInteractive() ? Array.from(new Set(map.queryRenderedFeatures({ layers: ['territory-hit'] }).map(feature => String(feature.properties.id)))) : [];
       latest.current.onVisibleTerritories(ids);
       const divisionIds = divisionsInteractive() ? Array.from(new Set(map.queryRenderedFeatures({ layers: divisionHitLayers }).map(feature => String(feature.properties.id)))) : [];
@@ -714,7 +752,10 @@ export function HistoryMap(props: Props) {
 
   useEffect(() => {
     const callback = theater?.onRedrawReady;
-    callback?.(drawInk.current);
+    callback?.(() => {
+      scrubCamera.current?.();
+      drawInk.current?.();
+    });
     return () => callback?.(null);
   }, [theater?.onRedrawReady, ready]);
 
@@ -730,7 +771,7 @@ export function HistoryMap(props: Props) {
   }, [theater?.interactive, ready]);
 
   const pad = theater?.cameraPadding;
-  useEffect(() => {
+  useLayoutEffect(() => {
     const map = mapRef.current;
     const shot = latest.current.theater?.camera;
     if (!map || !ready || !shot || (!shot.bounds && !shot.center) || latest.current.theater?.interactive || !map.getContainer().clientWidth || !map.getContainer().clientHeight) return;
@@ -740,13 +781,34 @@ export function HistoryMap(props: Props) {
     if (!target?.center || target.zoom == null) return;
     const center = LngLat.convert(target.center);
     const zoom = Math.max(map.getMinZoom(), target.zoom);
+    if (latest.current.theater?.continuous) {
+      // 只在读者滚动时调整镜头。地图自身的 render 和 move 只重投影墨迹。
+      const spec = latest.current.theater.startCamera;
+      const start = spec?.bounds
+        ? map.cameraForBounds(spec.bounds, { padding: pad, maxZoom: spec.maxZoom ?? map.getMaxZoom() })
+        : spec;
+      const from = start?.center ? LngLat.convert(start.center) : center;
+      const z = Math.max(map.getMinZoom(), start?.zoom ?? zoom);
+      let last = -1;
+      const follow = () => {
+        const progress = latest.current.theater?.routeProgressRef.current ?? 0;
+        const p = reducedMotion() ? 1 : progress * progress * (3 - 2 * progress);
+        if (last === p) return;
+        last = p;
+        map.jumpTo({ center: [from.lng + (center.lng - from.lng) * p, from.lat + (center.lat - from.lat) * p],
+          zoom: z + (zoom - z) * p }, { atlasCamera: true });
+      };
+      scrubCamera.current = follow;
+      follow();
+      return () => { scrubCamera.current = null; };
+    }
     const distance = map.project(center).dist(map.project(map.getCenter()));
     const delta = Math.abs(map.getZoom() - zoom);
     if (distance < 1 && delta < 0.01) return;
     const event = { atlasCamera: true };
     if (reducedMotion() || delta > 1.8 || distance > map.getContainer().clientWidth) map.jumpTo({ center, zoom }, event);
     else map.easeTo({ center, zoom, duration: 440, easing: t => 1 - (1 - t) ** 3 }, event);
-  }, [theater?.camera?.key, theater?.interactive, pad?.left, pad?.right, pad?.top, pad?.bottom, ready, viewportRevision]);
+  }, [theater?.camera, theater?.startCamera, theater?.interactive, pad?.left, pad?.right, pad?.top, pad?.bottom, ready, viewportRevision]);
 
   /* 以屏幕像素避让，牵引线指回原落点。河阳与洛阳等相近地点在窄屏也能分别点按。 */
   useEffect(() => {
@@ -798,6 +860,10 @@ export function HistoryMap(props: Props) {
     theaterPinEntries.current.forEach((marker, key) => { if (!next.has(key)) marker.remove(); });
     theaterPinEntries.current = next;
     const arrange = () => {
+      if (theater?.continuous) {
+        placeCityLabels(map, next.values());
+        return;
+      }
       const taken: number[][] = [];
       const { clientWidth: w, clientHeight: h } = map.getContainer();
       const offsets: [number, number][] = [[0, 0], [48, -20], [-48, -20], [52, 20], [-52, 20], [0, -52], [0, 72], [-62, -42], [62, -42], [-90, 0], [90, 0]];
@@ -821,7 +887,7 @@ export function HistoryMap(props: Props) {
     arrange();
     map.on('moveend', arrange);
     return () => { map.off('moveend', arrange); };
-  }, [theater?.pins, ready, viewportRevision]);
+  }, [theater?.pins, theater?.continuous, ready, viewportRevision]);
 
   useEffect(() => {
     const hidden = theater?.showPins === false;

@@ -691,10 +691,46 @@ class KnowledgeStore:
                 "sources": self.many("sources", source_ids),
                 "references": self.many("objects", references),
                 "description": description, "topics": self.placements(object_id),
+                "exhibitions": self.exhibition_placements(object_id),
                 "media": [json.loads(row[0]) for row in self.connection.execute(
                     "SELECT payload FROM records WHERE kind='media' "
                     "AND json_extract(payload,'$.objectId')=? ORDER BY id", (object_id,),
                 )]}
+
+    def exhibitions_using(self, ids: set[str]) -> list[str]:
+        """Revalidate the referring scenes when a shared record is removed or retargeted."""
+        if not ids:
+            return []
+        return [row[0] for row in self.connection.execute(
+            "SELECT id FROM records WHERE kind='exhibitions' AND EXISTS ("
+            "SELECT 1 FROM json_tree(payload,'$.scenes') t WHERE t.type='text' "
+            "AND t.atom IN (SELECT value FROM json_each(?))) ORDER BY id",
+            (json.dumps(sorted(ids)),),
+        )]
+
+    def exhibition_placements(self, object_id: str) -> list[dict[str, Any]]:
+        """Read the published notes in narrative order, without duplicating their prose."""
+        result = []
+        for row in self.connection.execute(
+            "SELECT payload FROM records WHERE kind='exhibitions' AND instr(payload,?)>0 "
+            "AND json_extract(payload,'$.reviewStatus')='published' ORDER BY id", (object_id,),
+        ):
+            exhibition = json.loads(row[0])
+            for scene in exhibition["scenes"]:
+                for note in scene.get("notes", []):
+                    if note["objectId"] != object_id:
+                        continue
+                    text = note.get("text")
+                    if note.get("relationId"):
+                        relation = self.get("relations", note["relationId"])
+                        text = relation["summary"]
+                    result.append({
+                        "exhibitionId": exhibition["id"], "title": exhibition["title"],
+                        "sceneId": scene["id"], "heading": scene["title"],
+                        "year": scene.get("year"), "yearLabel": scene.get("yearLabel"),
+                        "text": text,
+                    })
+        return result
 
     def placements(self, object_id: str) -> list[dict[str, Any]]:
         """Topic tree nodes holding this object, directly or through an exemplified_by relation."""
@@ -965,6 +1001,7 @@ class KnowledgeStore:
                 "order": ex.get("order", 100),
                 "coverImage": ex.get("coverImage"),
                 "theme": ex["theme"],
+                "continuous": ex.get("continuous", False),
                 "sceneCount": len(scenes),
                 "readingMinutes": cover_scene.get("readingMinutes") or max(3, len(scenes)),
                 "hasAudio": bool(ex.get("audioTracks")),
@@ -984,14 +1021,28 @@ class KnowledgeStore:
             return None
         object_ids: list[str] = [*ex.get("featuredObjectIds", [])]
         claim_ids: list[str] = []
+        note_relations: list[str] = []
         evidence_ids: list[str] = []
         for scene in ex.get("scenes", []):
             if scene.get("focusId"):
                 object_ids.append(scene["focusId"])
             object_ids.extend(scene.get("objectIds", []))
             claim_ids.extend(scene.get("claimIds", []))
+            for note in scene.get("notes", []):
+                object_ids.append(note["objectId"])
+                object_ids.extend(note.get("relatedIds", []))
+                claim_ids.extend(note.get("claimIds", []))
+                if note.get("relationId"):
+                    note_relations.append(note["relationId"])
+            for case in scene.get("cases", []):
+                for entry in case.get("entries", []):
+                    claim_ids.append(entry["claimId"])
+                    if entry.get("evidenceId"):
+                        evidence_ids.append(entry["evidenceId"])
             kind = scene.get("kind")
-            if kind == "cover":
+            if kind == "plate" and scene.get("verse"):
+                claim_ids.append(scene["verse"]["claimId"])
+            elif kind == "cover":
                 object_ids.extend(scene.get("castIds", []))
             elif kind == "map":
                 for hp in scene.get("highlightPolities", []):
@@ -1011,11 +1062,6 @@ class KnowledgeStore:
                     claim_ids.append(tension["claimId"])
             elif kind == "desk":
                 object_ids.extend(scene.get("witnessIds", []))
-                for case in scene.get("cases", []):
-                    for entry in case.get("entries", []):
-                        claim_ids.append(entry["claimId"])
-                        if entry.get("evidenceId"):
-                            evidence_ids.append(entry["evidenceId"])
             elif kind == "juxtapose":
                 for col in scene.get("columns", []):
                     object_ids.extend(col.get("portraitIds", []))
@@ -1026,6 +1072,9 @@ class KnowledgeStore:
                     if link.get("kind") == "object" and link.get("targetId"):
                         object_ids.append(link["targetId"])
 
+        for relation in self.many("relations", note_relations):
+            object_ids.extend([relation["fromId"], relation["toId"]])
+            claim_ids.extend(relation["claimIds"])
         claims = self.many("claims", claim_ids)
         object_ids.extend(claim["subjectId"] for claim in claims)
         for claim in claims:

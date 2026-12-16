@@ -27,7 +27,7 @@ const fields: Record<WritableKind, string[]> = {
   object: ['type', 'name', 'names', 'externalIds', 'validTime', 'footprints', 'claimIds'],
   claims: ['subjectId', 'statement', 'kind', 'property', 'value', 'relatedIds', 'validTime', 'qualifiers', 'evidenceIds', 'certainty'],
   evidence: ['claimId', 'editionId', 'locator', 'relation', 'excerpt', 'interpretation', 'url'],
-  relations: ['relationType', 'fromId', 'toId', 'validTime', 'claimIds', 'participation'],
+  relations: ['relationType', 'fromId', 'toId', 'validTime', 'claimIds', 'participation', 'summary'],
   descriptions: ['objectId', 'text', 'claimIds', 'passages', 'authoring'],
   sources: ['title', 'creators', 'sourceType', 'url', 'coverage', 'objectId', 'rights'],
   editions: ['sourceId', 'label', 'publisher', 'publication', 'url', 'rights'],

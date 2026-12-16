@@ -292,6 +292,7 @@ class Relation(Record):
     valid_time: HistoricalTime | None = None
     claim_ids: list[Identifier] = Field(min_length=1)
     participation: Participation | None = None
+    summary: str | None = Field(default=None, min_length=1, pattern=r"\S")
 
     @model_validator(mode="after")
     def validate_participation(self) -> Self:
@@ -414,6 +415,45 @@ class SceneAudioCue(Contract):
         return self
 
 
+class DeskEntry(Contract):
+    id: Identifier
+    claim_id: Identifier
+    evidence_id: Identifier | None = None
+    stance_label: str = Field(min_length=1)
+    source_meta: str = Field(min_length=1)
+    highlight_spans: list[str] = Field(default_factory=list)
+    gloss: str = Field(min_length=1)
+
+
+class DeskCase(Contract):
+    id: Identifier
+    label: str = Field(min_length=1)
+    entries: list[DeskEntry] = Field(min_length=2, max_length=4)
+
+
+class ReadingNote(Contract):
+    """A contextual gloss, or a shared account of one of this object's relations."""
+
+    object_id: Identifier
+    aliases: list[Identifier] = Field(default_factory=list)
+    text: str | None = Field(default=None, min_length=1, pattern=r"\S")
+    relation_id: Identifier | None = None
+    related_ids: list[Identifier] = Field(default_factory=list)
+    claim_ids: list[Identifier] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def check_note(self) -> Self:
+        if bool(self.text) == bool(self.relation_id):
+            raise ValueError("Provide text or relationId for a reading note")
+        return self
+
+
+class SceneDate(Contract):
+    paragraph: int = Field(ge=1, description="切换纪年的段落，从 0 起算")
+    year: int
+    label: str = Field(min_length=1)
+
+
 class SceneBase(Contract):
     id: Identifier
     act: str | None = None
@@ -426,12 +466,23 @@ class SceneBase(Contract):
     focus_id: Identifier | None = None
     object_ids: list[Identifier] = Field(min_length=1)
     claim_ids: list[Identifier] = Field(min_length=1)
+    hero_media: str | None = Field(
+        default=None, pattern=r"^(media|portraits)/[a-z0-9][a-z0-9/_-]*\.webp$",
+    )
+    next_date: SceneDate | None = None
+    former_ids: list[Identifier] = Field(default_factory=list)
+    notes: list[ReadingNote] = Field(default_factory=list)
+    cases: list[DeskCase] = Field(default_factory=list, max_length=2)
     audio_cue: SceneAudioCue | None = None
     reading_seconds: int | None = Field(default=None, ge=10, le=600)
 
     @model_validator(mode="after")
     def validate_year(self) -> Self:
         check_page_year(self.year)
+        if self.next_date:
+            check_page_year(self.next_date.year)
+            if self.next_date.paragraph >= len(self.text.split("\n\n")):
+                raise ValueError("nextDate must refer to a paragraph in the scene")
         return self
 
 
@@ -441,9 +492,6 @@ class CoverScene(SceneBase):
     subtitle: str = Field(min_length=1)
     question: str = Field(min_length=1)
     seal_chars: list[str] = Field(min_length=2, max_length=4)
-    hero_media: str | None = Field(
-        default=None, pattern=r"^(media|portraits)/[a-z0-9][a-z0-9/_-]*\.webp$",
-    )
     cast_ids: list[Identifier] = Field(default_factory=list)
     reading_minutes: int = Field(ge=1, le=120)
     sources_note: str = Field(min_length=1)
@@ -474,10 +522,18 @@ class MapRoute(Contract):
     waypoints: list[Identifier] = Field(min_length=2)
     curve: Literal["straight", "arc_left", "arc_right"] = "arc_right"
     approximate: bool = True
+    start_at: float = Field(default=0, ge=0, lt=1)
+    end_at: float = Field(default=1, gt=0, le=1)
     style: Literal["advance", "retreat", "expedition", "envoy"] = "advance"
     color_role: Literal["zhu", "ink", "ochre", "polity"] = "zhu"
     order: int = Field(default=1, ge=1)
     claim_ids: list[Identifier] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def check_interval(self) -> Self:
+        if self.end_at <= self.start_at:
+            raise ValueError("endAt must follow startAt")
+        return self
 
 
 class MapPin(Contract):
@@ -493,6 +549,8 @@ class MapScene(SceneBase):
     kind: Literal["map"] = "map"
     year: int = Field(description="舆图景必须指定纪年，公元前为负数，无公元0年")
     camera: MapCameraSpec
+    start_camera: MapCameraSpec | None = None
+    mobile_camera: MapCameraSpec | None = None
     highlight_polities: list[HighlightPolity] = Field(default_factory=list)
     dim_other_polities: bool = True
     show_divisions: bool = False
@@ -539,22 +597,6 @@ class PortraitsScene(SceneBase):
         if len(self.figures) != expected:
             raise ValueError(f"arrangement={self.arrangement} requires {expected} figures")
         return self
-
-
-class DeskEntry(Contract):
-    id: Identifier
-    claim_id: Identifier
-    evidence_id: Identifier | None = None
-    stance_label: str = Field(min_length=1)
-    source_meta: str = Field(min_length=1)
-    highlight_spans: list[str] = Field(default_factory=list)
-    gloss: str = Field(min_length=1)
-
-
-class DeskCase(Contract):
-    id: Identifier
-    label: str = Field(min_length=1)
-    entries: list[DeskEntry] = Field(min_length=2, max_length=4)
 
 
 class DeskScene(SceneBase):
@@ -620,13 +662,42 @@ class JuxtaposeScene(SceneBase):
         return self
 
 
+class PlateLine(Contract):
+    text: str = Field(min_length=1)
+    label: str | None = None
+    highlight: str | None = None
+
+
+class PlateScene(SceneBase):
+    """A continuously read illustration, collection image or typeset source leaf."""
+
+    kind: Literal["plate"] = "plate"
+    media_id: Identifier | None = None
+    lines: list[PlateLine] = Field(default_factory=list)
+    heading: str | None = None
+    byline: str | None = None
+    verse: StageQuote | None = None
+
+    @model_validator(mode="after")
+    def check_plate(self) -> Self:
+        if sum(map(bool, (self.media_id, self.hero_media, self.lines))) != 1:
+            raise ValueError("A plate needs exactly one image, media record or text selection")
+        if self.lines and not self.byline:
+            raise ValueError("Provide the source for a typeset selection")
+        for line in self.lines:
+            if line.highlight and line.highlight not in line.text:
+                raise ValueError("The highlighted text must occur in the source line")
+        return self
+
+
 ExhibitionScene = Annotated[
-    CoverScene | MapScene | PortraitsScene | DeskScene | JuxtaposeScene,
+    CoverScene | MapScene | PortraitsScene | DeskScene | JuxtaposeScene | PlateScene,
     Field(discriminator="kind"),
 ]
 
 
 class Exhibition(Record):
+    continuous: bool = False
     title: str = Field(min_length=1)
     subtitle: str = Field(min_length=1)
     genre: ExhibitionGenre
@@ -654,6 +725,19 @@ class Exhibition(Record):
         check_page_year(self.year_end)
         if self.year_start > self.year_end:
             raise ValueError("year_start must not exceed year_end")
+        if self.continuous:
+            for scene in self.scenes:
+                if scene.kind not in {"cover", "map", "portraits", "plate"}:
+                    raise ValueError("Use cases or a plate for a continuous reading")
+                targets = {note.object_id for note in scene.notes}
+                if scene.kind == "portraits" and any(
+                    f.object_id not in targets for f in scene.figures
+                ):
+                    raise ValueError(f"{scene.id}: each portrait needs a reading note")
+                if scene.kind == "map" and any(p.object_id not in targets for p in scene.pins):
+                    raise ValueError(f"{scene.id}: each pin needs a reading note")
+        if not self.continuous and any(s.kind == "plate" for s in self.scenes):
+            raise ValueError("A plate requires the continuous reader")
         if self.scenes[0].kind != "cover":
             raise ValueError("First scene of an Exhibition must have kind='cover'")
         return self

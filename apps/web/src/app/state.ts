@@ -97,12 +97,15 @@ export function useAtlasState(region: RegionBounds) {
   regionRef.current = region;
 
   const update = useCallback((patch: Partial<AtlasState>, replace = false) => {
+    const previous = latest.current;
     const next = { ...latest.current, ...('focus' in patch ? { pair: undefined, at: undefined } : {}), ...patch, camera: regionCamera(patch.camera || latest.current.camera, regionRef.current) };
     latest.current = next;
     setState(next);
     if (coverRef.current) return;
     const url = atlasUrl(next);
-    if (`${window.location.pathname}${window.location.search}` !== url) window.history[replace ? 'replaceState' : 'pushState'](replace ? history.state : null, '', url);
+    const keep = previous.exhibition && previous.exhibition === next.exhibition && next.lens === 'exhibition'
+      && history.state?.longform ? { longform: history.state.longform } : null;
+    if (`${window.location.pathname}${window.location.search}` !== url) window.history[replace ? 'replaceState' : 'pushState'](replace ? history.state : keep, '', url);
   }, []);
 
   /** 离开扉页：从这里开始写网址。 */

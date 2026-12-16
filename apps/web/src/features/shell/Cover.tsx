@@ -181,7 +181,7 @@ export function Cover({ chronology, exhibitions, events, onEra, onTopic, onCultu
         <ul>
           {exhibitions.map(item => <li key={item.id}>
             <button type="button" className="cover-tour" onClick={() => onExhibition(item.id)}>
-              <span>{item.title}</span><small>{item.sceneCount} 幕</small>
+              <span>{item.title}</span><small>{item.continuous ? item.acts.length + ' 卷' : item.sceneCount + ' 幕'}</small>
             </button>
             <button type="button" className="ex-cover-play" aria-label={`自动播放《${item.title}》`} title="自动播放" onClick={() => onExhibition(item.id, true)}>▶</button>
           </li>)}
