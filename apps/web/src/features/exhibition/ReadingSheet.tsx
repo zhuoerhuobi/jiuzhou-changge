@@ -3,6 +3,7 @@ import { citationsOf, type ExhibitionScene, type ExhibitionView } from '@/lib/kn
 import { safeSourceUrl } from '@/lib/atlas';
 import { hasPortrait } from '@/lib/portraits';
 import { CrossIcon, Portrait } from '@/ui/marks';
+import { catalogue, credit, plates } from './ManuscriptTable';
 import { highlighted } from './scenes/DeskScene';
 
 export type Sheet =
@@ -67,6 +68,12 @@ export function Sources({ scene, view, ids }: {
         </div>)}
       </article>;
     })}
+    {scene.id === 'family-letter' && <aside className="gs-provenance">
+      <p>{credit}</p>
+      <a href={catalogue} target="_blank" rel="noreferrer">故宫典藏　↗</a>
+      <a href={plates} target="_blank" rel="noreferrer">原图　↗</a>
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0　↗</a>
+    </aside>}
     {!ids && <small className="lf-credit">{view.exhibition.scenes[0].kind === 'cover' && view.exhibition.scenes[0].sourcesNote}</small>}
   </>;
 }

@@ -1,15 +1,15 @@
 import { useLayoutEffect, useRef } from 'react';
-import type { Media } from '@/lib/knowledge';
+import { InkRoll, credit, plates } from './ManuscriptTable';
 import { CrossIcon } from '@/ui/marks';
 
 type Point = { x: number; y: number };
 const origin = { x: 0, y: 0 };
 const clamp = (v: number, half: number) => Math.max(-half, Math.min(half, v));
 
-export function ScanReader({ media, close }: { media: Media; close: () => void }) {
+export function ScanReader({ close }: { close: () => void }) {
   const modal = useRef<HTMLDialogElement>(null);
   const area = useRef<HTMLDivElement>(null);
-  const image = useRef<HTMLImageElement>(null);
+  const image = useRef<HTMLDivElement>(null);
   const change = useRef<(factor: number, detail?: boolean) => void>(() => {});
   useLayoutEffect(() => {
     const dialog = modal.current!, panel = area.current!, img = image.current!;
@@ -28,7 +28,7 @@ export function ScanReader({ media, close }: { media: Media; close: () => void }
       render(next, to.x - (from.x - x) * next / scale, to.y - (from.y - y) * next / scale);
     };
     change.current = (factor, detail) => {
-      if (detail) render(3.5, (.5 - .366) * img.clientWidth * 3.5, .03 * img.clientHeight * 3.5);
+      if (detail) render(3.5, (.5 - .389) * img.clientWidth * 3.5, -.06 * img.clientHeight * 3.5);
       else if (!factor) render(1, 0, 0);
       else zoom(factor, origin);
     };
@@ -75,17 +75,17 @@ export function ScanReader({ media, close }: { media: Media; close: () => void }
       dialog.close();
     };
   }, []);
-  return <dialog className="lf-scan" ref={modal} aria-label={media.caption} onCancel={e => { e.preventDefault(); close(); }}>
-    <header><span>{media.caption}</span><button aria-label="返回正文" onClick={close}><CrossIcon /></button></header>
+  return <dialog className="lf-scan" ref={modal} aria-label="放大手稿" onCancel={e => { e.preventDefault(); close(); }}>
+    <header><span><a href={plates} target="_blank" rel="noreferrer">{credit} ↗</a></span><button aria-label="返回正文" onClick={close}><CrossIcon /></button></header>
     <div className="lf-scan-window" ref={area}>
-      <img draggable={false} ref={image} src={'/' + media.file} alt={media.caption} />
+      <InkRoll frame={image} />
     </div>
     <footer>
       <button onClick={() => change.current(.75)} aria-label="缩小">−</button>
       <button onClick={() => change.current(1.35)} aria-label="放大">＋</button>
       <button onClick={() => change.current(0)}>复位</button>
       <button onClick={() => change.current(0, true)}>聚焦涂改处</button>
-      <a href={media.pageUrl} target="_blank" rel="noreferrer">{media.license} ↗</a>
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0 ↗</a>
     </footer>
   </dialog>;
 }

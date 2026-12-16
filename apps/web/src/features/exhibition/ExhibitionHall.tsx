@@ -3,6 +3,7 @@ import type { ExhibitionGenre, ExhibitionListing, ExhibitionView } from '@/lib/k
 import { compactYear } from '@/lib/time';
 import { CrossIcon, RedSeal } from '@/ui/marks';
 import { LivingPainting } from './LivingPainting';
+import { artRoot, fourScrolls } from './sequence';
 import { lastSpot } from './useLongform';
 import { sealOrder } from './scenes/SceneParts';
 
@@ -18,17 +19,23 @@ export function ExhibitionHall({ exhibitions, view, error, resume, onEnterExhibi
   onEnterExhibition: (id: string, autoPlay?: boolean, scene?: string, resume?: boolean) => void;
   onClose: () => void;
 }) {
+  const [look, preview] = useState(-1);
   const [genre, setGenre] = useState<ExhibitionGenre | 'all'>('all');
   const genres = [...new Set(exhibitions?.map(item => item.genre))];
   const single = exhibitions?.length === 1 ? exhibitions[0] : null;
+  const staged = single?.id === fourScrolls && single.continuous;
   const [title, sub] = single?.title.split('：') || [];
   const scenes = view?.exhibition.id === single?.id ? view?.exhibition.scenes : undefined;
   const place = view?.exhibition.continuous && lastSpot(view.exhibition);
   const bookmark = scenes?.find(scene => scene.id === (place ? place.scene : resume));
   const chapters = scenes?.filter((s, i) => (single?.continuous || s.kind !== 'cover') && !(s.kind === 'juxtapose' && s.mode === 'coda')
     && s.act && s.act !== scenes[i - 1]?.act) ?? [];
+  const excerpt = staged && look >= 0
+    ? scenes?.find(s => s.id === ['changan', 'yuyang', 'suiyang', 'temple'][look])
+    : undefined;
+  const previewText = excerpt?.text.split('\n\n')[look === 2 ? 2 : 0]?.split(/(?<=。)/).slice(0, look === 1 ? 1 : 2).join('');
   const actions = (id: string) => <div className="ex-actions">
-    <button className="ex-cta" onClick={() => onEnterExhibition(id)}>{id === 'ex-tang-anshi-rebellion' ? '展卷入长安' : '展卷观展'} <span aria-hidden="true">›</span></button>
+    <button className="ex-cta" onClick={() => onEnterExhibition(id)}>{id === fourScrolls ? '展卷入长安' : '展卷观展'} <span aria-hidden="true">›</span></button>
     <button className="ex-play" onClick={() => onEnterExhibition(id, true)}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M10 8l6 4-6 4z" fill="currentColor" /></svg>
       自动展卷
@@ -45,13 +52,17 @@ export function ExhibitionHall({ exhibitions, view, error, resume, onEnterExhibi
     {exhibitions?.length === 0 && <p>本库尚未收录已发布特展。</p>}
     {single ? <>
       <article className={single.continuous ? "ex-hall-book lf-hall" : "ex-hall-book"}>
-        {single.coverImage && single.continuous ? <LivingPainting src={single.coverImage} /> : single.coverImage && <img className="ex-painting" alt="" fetchPriority="high" src={'/' + single.coverImage} />}
+        {single.coverImage && single.continuous ? <LivingPainting src={single.coverImage} paused={look >= 0 && window.innerWidth >= 800} /> : single.coverImage && <img className="ex-painting" alt="" fetchPriority="high" src={'/' + single.coverImage} />}
+        {staged && <div className="gs-preview" aria-hidden="true">
+          {['dawn', 'pass', 'besiege', 'temple'].map((key, i) => <img key={key} data-show={look === i}
+            src={artRoot + key + '.webp'} alt="" fetchPriority="low" />)}
+        </div>}
         <div className="ex-hall-copy">
-          <p className="ex-period">{single.reviewStatus !== 'published' ? '草稿 · ' : ''}{single.eraLabel}
-            <i />{compactYear(single.yearStart)} — {compactYear(single.yearEnd)}</p>
+          <p className="ex-period">{single.reviewStatus !== 'published' ? '草稿 · ' : ''}{chapters[look]?.act || single.eraLabel}
+            <i />{chapters[look] ? compactYear(chapters[look].year!) + ' — ' + compactYear(chapters[look+1]?.year ?? single.yearEnd) : compactYear(single.yearStart) + ' — ' + compactYear(single.yearEnd)}</p>
           <h2>{title}<RedSeal chars={sealOrder(single.theme.sealText)} label={single.theme.sealText} /></h2>
           {sub && <p className="ex-deck">{sub}</p>}
-          {single.continuous ? <p className="lf-opening">{single.researchQuestion}</p> :
+          {single.continuous ? <p className="lf-opening">{previewText || single.researchQuestion}</p> :
           <p className="ex-question">{single.researchQuestion.split(/(?<=，)/).map((phrase, i) =>
             <span className="ex-phrase" key={i}>{phrase}</span>)}</p>}
           <div className="ex-hall-start">{actions(single.id)}
@@ -63,9 +74,12 @@ export function ExhibitionHall({ exhibitions, view, error, resume, onEnterExhibi
         </div>
       </article>
       {chapters.length > 0 && <nav className="ex-chapters" aria-label="分卷提纲">
-        {chapters.map(item => {
+        {chapters.map((item, i) => {
           const [name, label] = item.act!.split(' · ');
-          return <button key={item.id} onClick={() => onEnterExhibition(single.id, false, item.id)}>
+          return <button key={item.id} data-peek={look === i}
+            onPointerEnter={e => { if (staged && e.pointerType === 'mouse') preview(i); }}
+            onPointerLeave={() => preview(-1)} onFocus={() => { if (staged && window.innerWidth >= 800) preview(i); }} onBlur={() => preview(-1)}
+            onClick={() => onEnterExhibition(single.id, false, item.id)}>
             <span><small>{label ? name : ''}</small><b>{label || name}</b></span>
             <time>{item.year != null ? compactYear(item.year) : ''}</time>
           </button>;

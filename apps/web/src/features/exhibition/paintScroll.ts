@@ -56,16 +56,16 @@ function fog(g: CanvasRenderingContext2D, t: number, river=false) {
   }
   g.restore();
 }
-function stroke(g: CanvasRenderingContext2D, color: string, width: number, points: Point[]) {
+export function stroke(g: CanvasRenderingContext2D, color: string, width: number, points: Point[]) {
   g.strokeStyle=color;g.lineWidth=width;g.beginPath();g.moveTo(...points[0]);
   for(let i=1;i<points.length;i++)g.lineTo(...points[i]);
   g.stroke();
 }
-function oval(g: CanvasRenderingContext2D, x: number, y: number, rx: number, ry: number, color: string, rot=0) {
+export function oval(g: CanvasRenderingContext2D, x: number, y: number, rx: number, ry: number, color: string, rot=0) {
   g.fillStyle=color;
   g.beginPath(); g.ellipse(x,y,rx,ry,rot,0,TAU);g.fill();
 }
-function glow(g: CanvasRenderingContext2D, x: number, y: number, rx: number, ry: number, color: string, power: number, mode: GlobalCompositeOperation = 'screen') {
+export function glow(g: CanvasRenderingContext2D, x: number, y: number, rx: number, ry: number, color: string, power: number, mode: GlobalCompositeOperation = 'screen') {
   g.save();g.translate(x,y);g.scale(rx,ry);g.globalCompositeOperation=mode;
   g.globalAlpha=clamp(power);
   const r=g.createRadialGradient(0,0,0,0,0,1);
@@ -74,7 +74,7 @@ function glow(g: CanvasRenderingContext2D, x: number, y: number, rx: number, ry:
 }
 /* Flight rig. The wrists lag the shoulders; the outer flight feathers
    turn edge-on during recovery. Reproject the two wings after banking. */
-function bird(g: CanvasRenderingContext2D, x: number, y: number, unit: number, phase: number, glide: number, angle: number, yaw: number, bank: number) {
+export function bird(g: CanvasRenderingContext2D, x: number, y: number, unit: number, phase: number, glide: number, angle: number, yaw: number, bank: number) {
   g.save();g.translate(x,y);g.scale(unit,unit);g.rotate(angle);
   const st=sin(phase), depth=cos(phase);
   const lift=.18+mix(1.01*st,.045,glide);
@@ -152,7 +152,7 @@ function flock(g: CanvasRenderingContext2D, t: number, river=false) {
   g.restore();
 }
 
-function banner(g: CanvasRenderingContext2D, t: number, x: number, y: number, k: number, phase: number, muted=false) {
+export function banner(g: CanvasRenderingContext2D, t: number, x: number, y: number, k: number, phase: number, muted=false) {
   const wind=breeze(t);
   g.save();g.translate(x,y);g.scale(k,k);
   g.globalAlpha=muted?.55:.76;
@@ -192,7 +192,7 @@ const flakes=Array.from({length:500},(_,i)=>{
     depth:d,r:.65+1.84*d,phase:random(i+3298)*TAU,speed:15+26*random(i+277)+d*49};
 });
 let softFlake: HTMLCanvasElement;
-function snow(g: CanvasRenderingContext2D, t: number, indoors: boolean) {
+export function snow(g: CanvasRenderingContext2D, t: number, indoors: boolean) {
   g.save();
   if(indoors)g.clip(courtyard);
   if(!softFlake) {
